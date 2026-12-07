@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/databet-the-state-of-the-industry-esports-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/databet-the-state-of-the-industry-esports-betting-2026/data.json",
+  "title": "DATA.BET: the state of the industry – esports betting — CryptoCasinoMedia",
+  "description": "Bogdan Holovnov, Head of Esports at DATA.BET, talks about esports’ shift away from hype-driven growth toward sustainable business models, which titles and tournaments continue to lead the industry, what needs to change to bring more young players into the spor",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/DATA.BET-esports-betting.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/databet-the-state-of-the-industry-esports-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DATA.BET: the state of the industry – esports betting",
+        "description": "Bogdan Holovnov, Head of Esports at DATA.BET, talks about esports’ shift away from hype-driven growth toward sustainable business models, which titles and tournaments continue to lead the industry, what needs to change to bring more young players into the spor",
+        "datePublished": "2026-08-19T09:00:00Z",
+        "dateModified": "2026-08-19T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/databet-the-state-of-the-industry-esports-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/DATA.BET-esports-betting.jpg?v=3",
+          "caption": "DATA.BET: the state of the industry – esports betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Bogdan Holovnov , Head of Esports at DATA.BET , talks about esports’ shift away from hype-driven growth toward sustainable business models, which titles and tournaments continue to lead the industry, what needs to change to bring more young players into the sport, how esports can better position itself with betting operators, and where the company is headed next. I think the global esports landscape is in a much healthier and more mature position than it was a few years ago. The era of expecting endless investment, ‘free money,’ and unrealistic growth has largely passed, and organisations are becoming more pragmatic, focusing on sustainable business models rather than chasing growth at any cost. To my mind, one of the clearest signs of this maturity is the ecosystem around major tournament organisers. The biggest TOs now have a much better understanding of the industry’s economics and are securing long-term partnerships with both endemic and, increasingly, non-endemic sponsors. That diversification is an important indicator that esports is becoming a more established entertainment product. The same shift is happening among esports teams. Leading clubs are making decisions based on long-term financial planning and a clear market position rather than intuition or aggressive spending.",
+        "dateline": "2026-08-19 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bogdan Holovnov , Head of Esports at DATA.BET , talks about esports’ shift away from hype-driven growth toward sustainable business models, which titles and tournaments continue to lead the industry, what needs to change to bring more young players into the sport, how esports can better position itself with betting operators, and where the company is headed next."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I think the global esports landscape is in a much healthier and more mature position than it was a few years ago. The era of expecting endless investment, ‘free money,’ and unrealistic growth has largely passed, and organisations are becoming more pragmatic, focusing on sustainable business models rather than chasing growth at any cost."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DATA.BET: the state of the industry – esports betting",
+            "item": "https://cryptocasinomedia.com/press-releases/databet-the-state-of-the-industry-esports-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48342893",
+    "slug": "databet-the-state-of-the-industry-esports-betting-2026",
+    "title": "DATA.BET: the state of the industry – esports betting",
+    "publishedAt": "2026-08-19T09:00:00Z",
+    "modifiedAt": "2026-08-19T09:00:00Z",
+    "dateline": "2026-08-19 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/08/19/data-bet-esports-betting-2/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/DATA.BET-esports-betting.jpg?v=3",
+    "excerpt": "Bogdan Holovnov, Head of Esports at DATA.BET, talks about esports’ shift away from hype-driven growth toward sustainable business models, which titles and tournaments continue to lead the industry, what needs to change to bring more young players into the spor",
+    "lede": "Bogdan Holovnov , Head of Esports at DATA.BET , talks about esports’ shift away from hype-driven growth toward sustainable business models, which titles and tournaments continue to lead the industry, what needs to change to bring more young players into the sport, how esports can better position itself with betting operators, and where the company is headed next.",
+    "body": [
+      "Bogdan Holovnov , Head of Esports at DATA.BET , talks about esports’ shift away from hype-driven growth toward sustainable business models, which titles and tournaments continue to lead the industry, what needs to change to bring more young players into the sport, how esports can better position itself with betting operators, and where the company is headed next.",
+      "I think the global esports landscape is in a much healthier and more mature position than it was a few years ago. The era of expecting endless investment, ‘free money,’ and unrealistic growth has largely passed, and organisations are becoming more pragmatic, focusing on sustainable business models rather than chasing growth at any cost.",
+      "To my mind, one of the clearest signs of this maturity is the ecosystem around major tournament organisers.",
+      "The biggest TOs now have a much better understanding of the industry’s economics and are securing long-term partnerships with both endemic and, increasingly, non-endemic sponsors.",
+      "That diversification is an important indicator that esports is becoming a more established entertainment product.",
+      "The same shift is happening among esports teams. Leading clubs are making decisions based on long-term financial planning and a clear market position rather than intuition or aggressive spending."
+    ]
+  }
+}

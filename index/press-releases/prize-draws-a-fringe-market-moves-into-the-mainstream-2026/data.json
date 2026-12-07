@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prize-draws-a-fringe-market-moves-into-the-mainstream-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prize-draws-a-fringe-market-moves-into-the-mainstream-2026/data.json",
+  "title": "Prize draws: A fringe market moves into the mainstream — CryptoCasinoMedia",
+  "description": "Prize draws are fast becoming a mainstream, social-first growth engine full of opportunity for traditional operators. Currently they sit outside full gambling regulation, but how long can that regulatory gap hold?",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/11/a-prize-draw-winner-celebrates-win-with-elite-competitions-ceo-alex-beckett.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prize-draws-a-fringe-market-moves-into-the-mainstream-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prize draws: A fringe market moves into the mainstream",
+        "description": "Prize draws are fast becoming a mainstream, social-first growth engine full of opportunity for traditional operators. Currently they sit outside full gambling regulation, but how long can that regulatory gap hold?",
+        "datePublished": "2026-05-08T09:28:18Z",
+        "dateModified": "2026-05-08T09:28:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prize-draws-a-fringe-market-moves-into-the-mainstream-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/11/a-prize-draw-winner-celebrates-win-with-elite-competitions-ceo-alex-beckett.jpg?v=3",
+          "caption": "Prize draws: A fringe market moves into the mainstream",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "For a long time, Britain’s prize-draw sector existed on the fringes of gambling: part lottery, part ecommerce spectacle, part social-media push. Traditional betting executives tended to dismiss the model as unsophisticated, volatile and peripheral to “real” gaming. That view is changing quickly. Recent white papers , rising acquisition costs in online gambling and growing regulatory pressure on traditional casino products are forcing operators to reassess what prize draws actually represent. Increasingly, they are not being viewed merely as niche raffle businesses, but as a potentially scalable engagement layer sitting somewhere between lottery, social commerce and iGaming. Britain’s prize draw competition (PDC) market now generates an estimated £1.3 billion in annual revenue and attracts around 7.4 million active players, according to Rokker’s April report. Yet that still compares with roughly 30–35 million UK adults participating in traditional lottery-style products, suggesting considerable headroom for expansion. The attraction for gambling operators is obvious. Traditional online casino and sportsbook markets are becoming more expensive, more saturated and more heavily regulated. Prize draws, by contrast, currently sit outside the UK’s Remote Gaming Duty regime and remain exempt from Gambling Commission licensing requirements, provided operators comply with free-entry rules. “One of the key advantages in the UK is that prize draws are not currently subject to Remote Gaming Duty,” says Jamie Pinner, senior leader at DrawHouse, a prize draw operator in the UK. “That makes them a far more efficient revenue stream than sportsbook or casino products, at least for the time being.” That gap is widely seen as a short-term regulatory window, Pinner says. “Over the next few years, I expect the market will move toward regulation. If that happens, major betting operators will already be in a strong position because they have the infrastructure, compliance frameworks and customer bases ready to scale quickly.”",
+        "dateline": "2026-05-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a long time, Britain’s prize-draw sector existed on the fringes of gambling: part lottery, part ecommerce spectacle, part social-media push. Traditional betting executives tended to dismiss the model as unsophisticated, volatile and peripheral to “real” gaming. That view is changing quickly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recent white papers , rising acquisition costs in online gambling and growing regulatory pressure on traditional casino products are forcing operators to reassess what prize draws actually represent. Increasingly, they are not being viewed merely as niche raffle businesses, but as a potentially scalable engagement layer sitting somewhere between lottery, social commerce and iGaming."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prize draws: A fringe market moves into the mainstream",
+            "item": "https://cryptocasinomedia.com/press-releases/prize-draws-a-fringe-market-moves-into-the-mainstream-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38785069",
+    "slug": "prize-draws-a-fringe-market-moves-into-the-mainstream-2026",
+    "title": "Prize draws: A fringe market moves into the mainstream",
+    "publishedAt": "2026-05-08T09:28:18Z",
+    "modifiedAt": "2026-05-08T09:28:18Z",
+    "dateline": "2026-05-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/lottery/prize-draws/prize-draws-fringe-market-moving-mainstream-uk/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/11/a-prize-draw-winner-celebrates-win-with-elite-competitions-ceo-alex-beckett.jpg?v=3",
+    "excerpt": "Prize draws are fast becoming a mainstream, social-first growth engine full of opportunity for traditional operators. Currently they sit outside full gambling regulation, but how long can that regulatory gap hold?",
+    "lede": "For a long time, Britain’s prize-draw sector existed on the fringes of gambling: part lottery, part ecommerce spectacle, part social-media push. Traditional betting executives tended to dismiss the model as unsophisticated, volatile and peripheral to “real” gaming. That view is changing quickly.",
+    "body": [
+      "For a long time, Britain’s prize-draw sector existed on the fringes of gambling: part lottery, part ecommerce spectacle, part social-media push. Traditional betting executives tended to dismiss the model as unsophisticated, volatile and peripheral to “real” gaming. That view is changing quickly.",
+      "Recent white papers , rising acquisition costs in online gambling and growing regulatory pressure on traditional casino products are forcing operators to reassess what prize draws actually represent. Increasingly, they are not being viewed merely as niche raffle businesses, but as a potentially scalable engagement layer sitting somewhere between lottery, social commerce and iGaming.",
+      "Britain’s prize draw competition (PDC) market now generates an estimated £1.3 billion in annual revenue and attracts around 7.4 million active players, according to Rokker’s April report. Yet that still compares with roughly 30–35 million UK adults participating in traditional lottery-style products, suggesting considerable headroom for expansion.",
+      "The attraction for gambling operators is obvious. Traditional online casino and sportsbook markets are becoming more expensive, more saturated and more heavily regulated. Prize draws, by contrast, currently sit outside the UK’s Remote Gaming Duty regime and remain exempt from Gambling Commission licensing requirements, provided operators comply with free-entry rules.",
+      "“One of the key advantages in the UK is that prize draws are not currently subject to Remote Gaming Duty,” says Jamie Pinner, senior leader at DrawHouse, a prize draw operator in the UK. “That makes them a far more efficient revenue stream than sportsbook or casino products, at least for the time being.”",
+      "That gap is widely seen as a short-term regulatory window, Pinner says. “Over the next few years, I expect the market will move toward regulation. If that happens, major betting operators will already be in a strong position because they have the infrastructure, compliance frameworks and customer bases ready to scale quickly.”"
+    ]
+  }
+}

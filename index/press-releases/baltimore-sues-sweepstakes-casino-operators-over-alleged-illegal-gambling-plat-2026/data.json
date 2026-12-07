@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-operators-over-alleged-illegal-gambling-plat-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-operators-over-alleged-illegal-gambling-plat-2026/data.json",
+  "title": "Baltimore Sues Sweepstakes Casino Operators Over Alleged Illegal Gambling Platforms — CryptoCasinoMedia",
+  "description": "Baltimore has filed a lawsuit against six major sweepstakes casino operators, alleging their dual-currency platforms constitute illegal online gambling under Maryland law. The City of Baltimore has filed a civil lawsuit against six major sweepstakes casino ope",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/baltimore-inner-harbor-skyline-116033.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-operators-over-alleged-illegal-gambling-plat-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Baltimore Sues Sweepstakes Casino Operators Over Alleged Illegal Gambling Platforms",
+        "description": "Baltimore has filed a lawsuit against six major sweepstakes casino operators, alleging their dual-currency platforms constitute illegal online gambling under Maryland law. The City of Baltimore has filed a civil lawsuit against six major sweepstakes casino ope",
+        "datePublished": "2026-03-05T11:25:00Z",
+        "dateModified": "2026-03-05T11:25:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-operators-over-alleged-illegal-gambling-plat-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/baltimore-inner-harbor-skyline-116033.jpg?v=3",
+          "caption": "Baltimore Sues Sweepstakes Casino Operators Over Alleged Illegal Gambling Platforms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Baltimore has filed a lawsuit against six major sweepstakes casino operators, alleging their dual-currency platforms constitute illegal online gambling under Maryland law. The City of Baltimore has filed a civil lawsuit against six major sweepstakes casino operators, accusing them of running illegal online gambling platforms disguised as legal sweepstakes. Filed March 4 in the Circuit Court for Baltimore City, the complaint names six operators: VGW Holdings (Chumba Casino and LuckyLand Slots), B2Services (McLuck), Yellow Social Interactive (Pulsz), Sweepsteaks Limited (Stake.us), High 5 Games (High 5 Casino), and Blazesoft (Fortune Coins). Baltimore alleges the companies violated the city’s Consumer Protection Ordinance by offering casino-style games to residents despite online casino gambling being illegal in Maryland. “These companies are targeting our communities, including young people and minors, and profiting while ignoring the law,” Baltimore Mayor Brandon Scott said. “No company, especially those operating from overseas, gets to profit here while flouting our laws and endangering our residents.” The city is seeking civil penalties , restitution for affected consumers, and an injunction preventing the platforms from continuing to operate in Baltimore.",
+        "dateline": "2026-03-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Baltimore has filed a lawsuit against six major sweepstakes casino operators, alleging their dual-currency platforms constitute illegal online gambling under Maryland law."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The City of Baltimore has filed a civil lawsuit against six major sweepstakes casino operators, accusing them of running illegal online gambling platforms disguised as legal sweepstakes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Baltimore Sues Sweepstakes Casino Operators Over Alleged Illegal Gambling Platforms",
+            "item": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-operators-over-alleged-illegal-gambling-plat-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38196333",
+    "slug": "baltimore-sues-sweepstakes-casino-operators-over-alleged-illegal-gambling-plat-2026",
+    "title": "Baltimore Sues Sweepstakes Casino Operators Over Alleged Illegal Gambling Platforms",
+    "publishedAt": "2026-03-05T11:25:00Z",
+    "modifiedAt": "2026-03-05T11:25:00Z",
+    "dateline": "2026-03-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/116032/baltimore-sues-sweepstakes-casino-operators",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/baltimore-inner-harbor-skyline-116033.jpg?v=3",
+    "excerpt": "Baltimore has filed a lawsuit against six major sweepstakes casino operators, alleging their dual-currency platforms constitute illegal online gambling under Maryland law. The City of Baltimore has filed a civil lawsuit against six major sweepstakes casino ope",
+    "lede": "Baltimore has filed a lawsuit against six major sweepstakes casino operators, alleging their dual-currency platforms constitute illegal online gambling under Maryland law.",
+    "body": [
+      "Baltimore has filed a lawsuit against six major sweepstakes casino operators, alleging their dual-currency platforms constitute illegal online gambling under Maryland law.",
+      "The City of Baltimore has filed a civil lawsuit against six major sweepstakes casino operators, accusing them of running illegal online gambling platforms disguised as legal sweepstakes.",
+      "Filed March 4 in the Circuit Court for Baltimore City, the complaint names six operators: VGW Holdings (Chumba Casino and LuckyLand Slots), B2Services (McLuck), Yellow Social Interactive (Pulsz), Sweepsteaks Limited (Stake.us), High 5 Games (High 5 Casino), and Blazesoft (Fortune Coins).",
+      "Baltimore alleges the companies violated the city’s Consumer Protection Ordinance by offering casino-style games to residents despite online casino gambling being illegal in Maryland.",
+      "“These companies are targeting our communities, including young people and minors, and profiting while ignoring the law,” Baltimore Mayor Brandon Scott said. “No company, especially those operating from overseas, gets to profit here while flouting our laws and endangering our residents.”",
+      "The city is seeking civil penalties , restitution for affected consumers, and an injunction preventing the platforms from continuing to operate in Baltimore."
+    ]
+  }
+}

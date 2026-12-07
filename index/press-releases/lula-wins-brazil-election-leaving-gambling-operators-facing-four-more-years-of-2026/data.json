@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lula-wins-brazil-election-leaving-gambling-operators-facing-four-more-years-of-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lula-wins-brazil-election-leaving-gambling-operators-facing-four-more-years-of-2026/data.json",
+  "title": "Lula Wins Brazil Election, Leaving Gambling Operators Facing Four More Years Of Uncertainty — CryptoCasinoMedia",
+  "description": "Lula’s reelection has left Brazil’s gambling operators wondering whether they will be allowed back into a market they spent millions entering. Brazilian President Luiz Inácio Lula da Silva has won a fourth term with 51.79% of the vote, defeating Flávio Bolsona",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/Lula-Wins-Brazil-Election-Leaving-Gambling-Operators-Facing-Four-More-Years-Of-Uncertainty.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lula-wins-brazil-election-leaving-gambling-operators-facing-four-more-years-of-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lula Wins Brazil Election, Leaving Gambling Operators Facing Four More Years Of Uncertainty",
+        "description": "Lula’s reelection has left Brazil’s gambling operators wondering whether they will be allowed back into a market they spent millions entering. Brazilian President Luiz Inácio Lula da Silva has won a fourth term with 51.79% of the vote, defeating Flávio Bolsona",
+        "datePublished": "2026-10-26T16:42:33Z",
+        "dateModified": "2026-10-26T16:42:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lula-wins-brazil-election-leaving-gambling-operators-facing-four-more-years-of-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/Lula-Wins-Brazil-Election-Leaving-Gambling-Operators-Facing-Four-More-Years-Of-Uncertainty.png?v=3",
+          "caption": "Lula Wins Brazil Election, Leaving Gambling Operators Facing Four More Years Of Uncertainty",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Lula’s reelection has left Brazil’s gambling operators wondering whether they will be allowed back into a market they spent millions entering. Brazilian President Luiz Inácio Lula da Silva has won a fourth term with 51.79% of the vote, defeating Flávio Bolsonaro, who received 48.21%, according to Brazil’s Superior Electoral Court (TSE). But the result offers little reassurance to gambling companies shut out of the country since September. Lula’s victory on Oct. 25 follows his government’s Sept. 25 decision to ban online sports betting and casino gaming , effectively shutting down a regulated market that his own administration helped establish. Operators are now waiting to find out whether they can resume business under a president who has just won another four years in office. For Sérgio Paulino, founder of All Bettors , the outlook seems bleak. “Gambling in Brazil will suffer immensely,” he told Gambling Insider, warning that operators could face higher taxes, tougher advertising restrictions and a prolonged period of uncertainty. The government spent years establishing the rules for legal gambling, only to shut down the market less than two years after it opened. Lula’s re-election leaves operators facing the possibility that the ban could outlast the current legal challenges. Flutter Entertainment, which suspended its Brazilian sports betting and iGaming operations following the September measure, told Gambling Insider that it had no immediate additional comment on the election result. The company said it was reviewing whether it had anything further to add to its earlier statement opposing the prohibition.",
+        "dateline": "2026-10-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lula’s reelection has left Brazil’s gambling operators wondering whether they will be allowed back into a market they spent millions entering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazilian President Luiz Inácio Lula da Silva has won a fourth term with 51.79% of the vote, defeating Flávio Bolsonaro, who received 48.21%, according to Brazil’s Superior Electoral Court (TSE). But the result offers little reassurance to gambling companies shut out of the country since September."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lula Wins Brazil Election, Leaving Gambling Operators Facing Four More Years Of Uncertainty",
+            "item": "https://cryptocasinomedia.com/press-releases/lula-wins-brazil-election-leaving-gambling-operators-facing-four-more-years-of-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78091960",
+    "slug": "lula-wins-brazil-election-leaving-gambling-operators-facing-four-more-years-of-2026",
+    "title": "Lula Wins Brazil Election, Leaving Gambling Operators Facing Four More Years Of Uncertainty",
+    "publishedAt": "2026-10-26T16:42:33Z",
+    "modifiedAt": "2026-10-26T16:42:33Z",
+    "dateline": "2026-10-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197605/lula-brazil-election-gambling-operators",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/Lula-Wins-Brazil-Election-Leaving-Gambling-Operators-Facing-Four-More-Years-Of-Uncertainty.png?v=3",
+    "excerpt": "Lula’s reelection has left Brazil’s gambling operators wondering whether they will be allowed back into a market they spent millions entering. Brazilian President Luiz Inácio Lula da Silva has won a fourth term with 51.79% of the vote, defeating Flávio Bolsona",
+    "lede": "Lula’s reelection has left Brazil’s gambling operators wondering whether they will be allowed back into a market they spent millions entering.",
+    "body": [
+      "Lula’s reelection has left Brazil’s gambling operators wondering whether they will be allowed back into a market they spent millions entering.",
+      "Brazilian President Luiz Inácio Lula da Silva has won a fourth term with 51.79% of the vote, defeating Flávio Bolsonaro, who received 48.21%, according to Brazil’s Superior Electoral Court (TSE). But the result offers little reassurance to gambling companies shut out of the country since September.",
+      "Lula’s victory on Oct. 25 follows his government’s Sept. 25 decision to ban online sports betting and casino gaming , effectively shutting down a regulated market that his own administration helped establish. Operators are now waiting to find out whether they can resume business under a president who has just won another four years in office.",
+      "For Sérgio Paulino, founder of All Bettors , the outlook seems bleak. “Gambling in Brazil will suffer immensely,” he told Gambling Insider, warning that operators could face higher taxes, tougher advertising restrictions and a prolonged period of uncertainty.",
+      "The government spent years establishing the rules for legal gambling, only to shut down the market less than two years after it opened. Lula’s re-election leaves operators facing the possibility that the ban could outlast the current legal challenges.",
+      "Flutter Entertainment, which suspended its Brazilian sports betting and iGaming operations following the September measure, told Gambling Insider that it had no immediate additional comment on the election result. The company said it was reviewing whether it had anything further to add to its earlier statement opposing the prohibition."
+    ]
+  }
+}

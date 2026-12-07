@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ice-2027-launches-dedicated-indie-game-zone-for-emerging-studios-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ice-2027-launches-dedicated-indie-game-zone-for-emerging-studios-2026/data.json",
+  "title": "ICE 2027 launches dedicated Indie Game Zone for emerging studios — CryptoCasinoMedia",
+  "description": "Applications for the Indie Game Zone are open",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/indie-space.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ice-2027-launches-dedicated-indie-game-zone-for-emerging-studios-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ICE 2027 launches dedicated Indie Game Zone for emerging studios",
+        "description": "Applications for the Indie Game Zone are open",
+        "datePublished": "2026-10-06T11:16:10Z",
+        "dateModified": "2026-10-06T11:16:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ice-2027-launches-dedicated-indie-game-zone-for-emerging-studios-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/indie-space.png?v=3",
+          "caption": "ICE 2027 launches dedicated Indie Game Zone for emerging studios",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "World Gaming (WG), the organiser of ICE Barcelona, has unveiled plans for a new Indie Game Zone at the 2027 edition of the show. This specially curated area within the event’s newly established Technology and Innovation Hall is designed to spotlight independent game studios. It will provide early-stage developers with a unique platform to present their original casino and iGaming content directly to global operators and industry decision-makers. The Indie Game Zone is targeted at studios that have been operating for 10 years or less and who have not yet achieved the scale or visibility of established suppliers in the sector. WG expressed its desire to offer these smaller creators an opportunity to showcase new intellectual property and innovative game concepts. Studios interested in the zone can lease modular “pods” starting from €12,500. Each pod includes a branded cabinet, TV display, logo placement, stools, 500K electrical socket, and a listing with a profile on the ICE website.",
+        "dateline": "2026-10-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "World Gaming (WG), the organiser of ICE Barcelona, has unveiled plans for a new Indie Game Zone at the 2027 edition of the show."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This specially curated area within the event’s newly established Technology and Innovation Hall is designed to spotlight independent game studios."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ICE 2027 launches dedicated Indie Game Zone for emerging studios",
+            "item": "https://cryptocasinomedia.com/press-releases/ice-2027-launches-dedicated-indie-game-zone-for-emerging-studios-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60358936",
+    "slug": "ice-2027-launches-dedicated-indie-game-zone-for-emerging-studios-2026",
+    "title": "ICE 2027 launches dedicated Indie Game Zone for emerging studios",
+    "publishedAt": "2026-10-06T11:16:10Z",
+    "modifiedAt": "2026-10-06T11:16:10Z",
+    "dateline": "2026-10-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/ice-2027-launches-dedicated-indie-game-zone-emerging-studios/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/indie-space.png?v=3",
+    "excerpt": "Applications for the Indie Game Zone are open",
+    "lede": "World Gaming (WG), the organiser of ICE Barcelona, has unveiled plans for a new Indie Game Zone at the 2027 edition of the show.",
+    "body": [
+      "World Gaming (WG), the organiser of ICE Barcelona, has unveiled plans for a new Indie Game Zone at the 2027 edition of the show.",
+      "This specially curated area within the event’s newly established Technology and Innovation Hall is designed to spotlight independent game studios.",
+      "It will provide early-stage developers with a unique platform to present their original casino and iGaming content directly to global operators and industry decision-makers.",
+      "The Indie Game Zone is targeted at studios that have been operating for 10 years or less and who have not yet achieved the scale or visibility of established suppliers in the sector.",
+      "WG expressed its desire to offer these smaller creators an opportunity to showcase new intellectual property and innovative game concepts.",
+      "Studios interested in the zone can lease modular “pods” starting from €12,500. Each pod includes a branded cabinet, TV display, logo placement, stools, 500K electrical socket, and a listing with a profile on the ICE website."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-confront-the-future-of-affiliate-strategy-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-confront-the-future-of-affiliate-strategy-2026/data.json",
+  "title": "Affiliate Leaders Summit to confront the future of affiliate strategy — CryptoCasinoMedia",
+  "description": "The Affiliate Leaders Summit will tackle rising advertising regulation, emerging market opportunities, and the future of the affiliate model head-on through its Future of Affiliate Strategy track. Taking place on Wednesday, 30 September 2026, the track will br",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Affiliate-Leaders-Summit-SBC-Summit-4.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-confront-the-future-of-affiliate-strategy-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Affiliate Leaders Summit to confront the future of affiliate strategy",
+        "description": "The Affiliate Leaders Summit will tackle rising advertising regulation, emerging market opportunities, and the future of the affiliate model head-on through its Future of Affiliate Strategy track. Taking place on Wednesday, 30 September 2026, the track will br",
+        "datePublished": "2026-08-20T12:03:27Z",
+        "dateModified": "2026-08-20T12:03:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-confront-the-future-of-affiliate-strategy-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Affiliate-Leaders-Summit-SBC-Summit-4.jpg?v=3",
+          "caption": "Affiliate Leaders Summit to confront the future of affiliate strategy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Affiliate Leaders Summit will tackle rising advertising regulation, emerging market opportunities, and the future of the affiliate model head-on through its Future of Affiliate Strategy track. Taking place on Wednesday, 30 September 2026 , the track will bring together affiliate executives, operators, media leaders and performance marketing specialists to examine how regulation, technology, changing audience behaviour and international expansion are reshaping affiliate strategy. Rasmus Sojmark , CEO and Founder of SBC, said: “Affiliates have always been quick to adapt, but right now there’s just so much coming at them at once. AI is changing how people find brands. Regulation keeps shifting. Attribution is getting harder to pin down. Having the right knowledge has never mattered more. “The Affiliate Leaders Summit, and this track especially, is about looking ahead, helping affiliates arrive prepared and ready to make the most of these changes.” The track will open with Ad Crackdowns = Affiliate Minefield , examining how affiliates can maintain conversion as advertising restrictions and platform enforcement have become increasingly difficult to navigate. Featuring Vadim Aidlin (CEO, Mamuta Media), Laila Bertagnolli (CEO, Deal Machines), Rene Gabriel (Sales Director, Livesport) and Leanne Muleba (Chief Operations Officer, Matching Visions), the panel will explore which traffic sources remain viable, how affiliates can keep content compliant as rules change and the commercial consequences of falling behind new advertising requirements. Attention then turns to the longer-term sustainability of existing affiliate models during Future Shock: The Predictions Affiliates Don’t Want to Hear , featuring Pierre Cadena (COO, Catena Media), Stephen Clibbon (Head of Affiliates, VL Partners), Jenny Gonzalez (Co-Founder and Chief Executive Officer, Rocahead), Elena Granishevskaia (Head of Affiliate Marketing, M88 Mansion), Milorad Matejic (COO, Gentoo), and Yonit Shvinkelstain (Co-Founder, Leverage). AI, regulation and growing platform control are reshaping customer acquisition, and the panel will challenge assumptions about which affiliate models, markets and traffic sources can still deliver. Discussion will cover the future of SEO, attribution and CPA models, and how affiliates can prepare as traditional acquisition strategies stop paying off.",
+        "dateline": "2026-08-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Affiliate Leaders Summit will tackle rising advertising regulation, emerging market opportunities, and the future of the affiliate model head-on through its Future of Affiliate Strategy track."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place on Wednesday, 30 September 2026 , the track will bring together affiliate executives, operators, media leaders and performance marketing specialists to examine how regulation, technology, changing audience behaviour and international expansion are reshaping affiliate strategy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Affiliate Leaders Summit to confront the future of affiliate strategy",
+            "item": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-confront-the-future-of-affiliate-strategy-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41841067",
+    "slug": "affiliate-leaders-summit-to-confront-the-future-of-affiliate-strategy-2026",
+    "title": "Affiliate Leaders Summit to confront the future of affiliate strategy",
+    "publishedAt": "2026-08-20T12:03:27Z",
+    "modifiedAt": "2026-08-20T12:03:27Z",
+    "dateline": "2026-08-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/2026/08/20/affiliate-leaders-summit-3/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Affiliate-Leaders-Summit-SBC-Summit-4.jpg?v=3",
+    "excerpt": "The Affiliate Leaders Summit will tackle rising advertising regulation, emerging market opportunities, and the future of the affiliate model head-on through its Future of Affiliate Strategy track. Taking place on Wednesday, 30 September 2026, the track will br",
+    "lede": "The Affiliate Leaders Summit will tackle rising advertising regulation, emerging market opportunities, and the future of the affiliate model head-on through its Future of Affiliate Strategy track.",
+    "body": [
+      "The Affiliate Leaders Summit will tackle rising advertising regulation, emerging market opportunities, and the future of the affiliate model head-on through its Future of Affiliate Strategy track.",
+      "Taking place on Wednesday, 30 September 2026 , the track will bring together affiliate executives, operators, media leaders and performance marketing specialists to examine how regulation, technology, changing audience behaviour and international expansion are reshaping affiliate strategy.",
+      "Rasmus Sojmark , CEO and Founder of SBC, said: “Affiliates have always been quick to adapt, but right now there’s just so much coming at them at once. AI is changing how people find brands. Regulation keeps shifting. Attribution is getting harder to pin down. Having the right knowledge has never mattered more.",
+      "“The Affiliate Leaders Summit, and this track especially, is about looking ahead, helping affiliates arrive prepared and ready to make the most of these changes.”",
+      "The track will open with Ad Crackdowns = Affiliate Minefield , examining how affiliates can maintain conversion as advertising restrictions and platform enforcement have become increasingly difficult to navigate. Featuring Vadim Aidlin (CEO, Mamuta Media), Laila Bertagnolli (CEO, Deal Machines), Rene Gabriel (Sales Director, Livesport) and Leanne Muleba (Chief Operations Officer, Matching Visions), the panel will explore which traffic sources remain viable, how affiliates can keep content compliant as rules change and the commercial consequences of falling behind new advertising requirements.",
+      "Attention then turns to the longer-term sustainability of existing affiliate models during Future Shock: The Predictions Affiliates Don’t Want to Hear , featuring Pierre Cadena (COO, Catena Media), Stephen Clibbon (Head of Affiliates, VL Partners), Jenny Gonzalez (Co-Founder and Chief Executive Officer, Rocahead), Elena Granishevskaia (Head of Affiliate Marketing, M88 Mansion), Milorad Matejic (COO, Gentoo), and Yonit Shvinkelstain (Co-Founder, Leverage). AI, regulation and growing platform control are reshaping customer acquisition, and the panel will challenge assumptions about which affiliate models, markets and traffic sources can still deliver. Discussion will cover the future of SEO, attribution and CPA models, and how affiliates can prepare as traditional acquisition strategies stop paying off."
+    ]
+  }
+}

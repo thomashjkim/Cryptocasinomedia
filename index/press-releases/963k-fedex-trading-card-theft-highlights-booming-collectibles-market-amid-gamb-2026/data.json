@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/963k-fedex-trading-card-theft-highlights-booming-collectibles-market-amid-gamb-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/963k-fedex-trading-card-theft-highlights-booming-collectibles-market-amid-gamb-2026/data.json",
+  "title": "$963K FedEx Trading Card Theft Highlights Booming Collectibles Market Amid Gambling Scrutiny — CryptoCasinoMedia",
+  "description": "Santa Ana police confirm nearly $1 million in sports and Pokémon cards were stolen from a FedEx truck, as digital card ripping and box breaks face growing questions over gambling regulation. Nearly $1 million worth of trading cards has been stolen from a FedEx",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/963K-FedEx-Trading-Card-Theft-Highlights-Booming-Collectibles-Market-Amid-Gambling-Scrutiny.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/963k-fedex-trading-card-theft-highlights-booming-collectibles-market-amid-gamb-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "$963K FedEx Trading Card Theft Highlights Booming Collectibles Market Amid Gambling Scrutiny",
+        "description": "Santa Ana police confirm nearly $1 million in sports and Pokémon cards were stolen from a FedEx truck, as digital card ripping and box breaks face growing questions over gambling regulation. Nearly $1 million worth of trading cards has been stolen from a FedEx",
+        "datePublished": "2026-10-20T20:37:13Z",
+        "dateModified": "2026-10-20T20:37:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/963k-fedex-trading-card-theft-highlights-booming-collectibles-market-amid-gamb-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/963K-FedEx-Trading-Card-Theft-Highlights-Booming-Collectibles-Market-Amid-Gambling-Scrutiny.png?v=3",
+          "caption": "$963K FedEx Trading Card Theft Highlights Booming Collectibles Market Amid Gambling Scrutiny",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Santa Ana police confirm nearly $1 million in sports and Pokémon cards were stolen from a FedEx truck, as digital card ripping and box breaks face growing questions over gambling regulation. Nearly $1 million worth of trading cards has been stolen from a FedEx truck in Southern California, putting a spotlight on the sums now changing hands in the collectibles market. The theft also comes as trading cards find a new audience through digital ripping platforms and gambling-style products. The Santa Ana Police Department confirmed to Gambling Insider that the theft took place on Oct. 13, at 1610 E. St. Andrew Place, where an officer responded to Professional Sports Authenticator (PSA) following reports of stolen trading cards. “Approximately two pallets were stolen, and a third pallet was disturbed,” the department told Gambling Insider. “The pallets contained various trading cards, including, but not limited to, sports cards and Pokémon cards.” “As of right now I just appreciate everyone’s willingness to help spread the word and to keep an eye out for the cards that were stolen.” – SKY-B Police said the estimated value of the stolen cards at the time of the incident was $963,000, although the exact figure has yet to be determined. “The investigation remains ongoing,” the department added, encouraging anyone with information to contact authorities.",
+        "dateline": "2026-10-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Santa Ana police confirm nearly $1 million in sports and Pokémon cards were stolen from a FedEx truck, as digital card ripping and box breaks face growing questions over gambling regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nearly $1 million worth of trading cards has been stolen from a FedEx truck in Southern California, putting a spotlight on the sums now changing hands in the collectibles market. The theft also comes as trading cards find a new audience through digital ripping platforms and gambling-style products."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "$963K FedEx Trading Card Theft Highlights Booming Collectibles Market Amid Gambling Scrutiny",
+            "item": "https://cryptocasinomedia.com/press-releases/963k-fedex-trading-card-theft-highlights-booming-collectibles-market-amid-gamb-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-25845001",
+    "slug": "963k-fedex-trading-card-theft-highlights-booming-collectibles-market-amid-gamb-2026",
+    "title": "$963K FedEx Trading Card Theft Highlights Booming Collectibles Market Amid Gambling Scrutiny",
+    "publishedAt": "2026-10-20T20:37:13Z",
+    "modifiedAt": "2026-10-20T20:37:13Z",
+    "dateline": "2026-10-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197295/fedex-psa-trading-cards-theft-collectibles-gambling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/963K-FedEx-Trading-Card-Theft-Highlights-Booming-Collectibles-Market-Amid-Gambling-Scrutiny.png?v=3",
+    "excerpt": "Santa Ana police confirm nearly $1 million in sports and Pokémon cards were stolen from a FedEx truck, as digital card ripping and box breaks face growing questions over gambling regulation. Nearly $1 million worth of trading cards has been stolen from a FedEx",
+    "lede": "Santa Ana police confirm nearly $1 million in sports and Pokémon cards were stolen from a FedEx truck, as digital card ripping and box breaks face growing questions over gambling regulation.",
+    "body": [
+      "Santa Ana police confirm nearly $1 million in sports and Pokémon cards were stolen from a FedEx truck, as digital card ripping and box breaks face growing questions over gambling regulation.",
+      "Nearly $1 million worth of trading cards has been stolen from a FedEx truck in Southern California, putting a spotlight on the sums now changing hands in the collectibles market. The theft also comes as trading cards find a new audience through digital ripping platforms and gambling-style products.",
+      "The Santa Ana Police Department confirmed to Gambling Insider that the theft took place on Oct. 13, at 1610 E. St. Andrew Place, where an officer responded to Professional Sports Authenticator (PSA) following reports of stolen trading cards.",
+      "“Approximately two pallets were stolen, and a third pallet was disturbed,” the department told Gambling Insider. “The pallets contained various trading cards, including, but not limited to, sports cards and Pokémon cards.”",
+      "“As of right now I just appreciate everyone’s willingness to help spread the word and to keep an eye out for the cards that were stolen.” – SKY-B",
+      "Police said the estimated value of the stolen cards at the time of the incident was $963,000, although the exact figure has yet to be determined. “The investigation remains ongoing,” the department added, encouraging anyone with information to contact authorities."
+    ]
+  }
+}

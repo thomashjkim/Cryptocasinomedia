@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/jesper-svensson-regulation-localisation-and-new-opportunities-for-betsson-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/jesper-svensson-regulation-localisation-and-new-opportunities-for-betsson-2026/data.json",
+  "title": "Jesper Svensson: regulation, localisation and new opportunities for Betsson — CryptoCasinoMedia",
+  "description": "Ahead of his appearance at SBC Summit in Lisbon, where he will be speaking on a panel entitled “Super CEO Panel: The Industry Speaks”, Betsson CEO Jesper Svensson gave SBC a sneak peek into the operator’s strategic priorities in 2026, from market expansion and",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Betsson-Group-CEO-Jesper-Svensson-02-e1786434397642.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/jesper-svensson-regulation-localisation-and-new-opportunities-for-betsson-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Jesper Svensson: regulation, localisation and new opportunities for Betsson",
+        "description": "Ahead of his appearance at SBC Summit in Lisbon, where he will be speaking on a panel entitled “Super CEO Panel: The Industry Speaks”, Betsson CEO Jesper Svensson gave SBC a sneak peek into the operator’s strategic priorities in 2026, from market expansion and",
+        "datePublished": "2026-08-11T08:00:00Z",
+        "dateModified": "2026-08-11T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/jesper-svensson-regulation-localisation-and-new-opportunities-for-betsson-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Betsson-Group-CEO-Jesper-Svensson-02-e1786434397642.jpg?v=3",
+          "caption": "Jesper Svensson: regulation, localisation and new opportunities for Betsson",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Ahead of his appearance at SBC Summit in Lisbon, where he will be speaking on a panel entitled “Super CEO Panel: The Industry Speaks”, Betsson CEO Jesper Svensson gave SBC a sneak peek into the operator’s strategic priorities in 2026, from market expansion and new technologies, to marking his tenth year as CEO. The iGaming industry has gone through some significant changes over the last ten years. With markets such as Brazil, Ontario, and several US states introducing gambling regulations, in one form or another, the landscape is very different now compared to what it was in 2016. But one thing that has remained consistent is Betsson’s ambition to scale its international footprint – now active in 25 key markets across Europe, South America and North America. In 2026, that footprint could grow even further, most recently through Betsson’s agreement to acquire Rhino Entertainment Group’s Canadian B2C business, alongside certain B2B technology assets for approximately CAD $100m. “We’ve always had our eyes on Canada,” Svensson told SBC Managing Director, Andrew McCarron. “We have maintained small operations there over time. But this gave us the opportunity to take a leap into the market and really make our mark – quickly and efficiently. That has been really exciting for us. Rhino Entertainment Group has really good traction and a very good team in place that can really drive this growth forward for us.”",
+        "dateline": "2026-08-11 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ahead of his appearance at SBC Summit in Lisbon, where he will be speaking on a panel entitled “Super CEO Panel: The Industry Speaks”, Betsson CEO Jesper Svensson gave SBC a sneak peek into the operator’s strategic priorities in 2026, from market expansion and new technologies, to marking his tenth year as CEO."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The iGaming industry has gone through some significant changes over the last ten years. With markets such as Brazil, Ontario, and several US states introducing gambling regulations, in one form or another, the landscape is very different now compared to what it was in 2016."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Jesper Svensson: regulation, localisation and new opportunities for Betsson",
+            "item": "https://cryptocasinomedia.com/press-releases/jesper-svensson-regulation-localisation-and-new-opportunities-for-betsson-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33253797",
+    "slug": "jesper-svensson-regulation-localisation-and-new-opportunities-for-betsson-2026",
+    "title": "Jesper Svensson: regulation, localisation and new opportunities for Betsson",
+    "publishedAt": "2026-08-11T08:00:00Z",
+    "modifiedAt": "2026-08-11T08:00:00Z",
+    "dateline": "2026-08-11 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/08/11/jesper-svensson-betsson-ceo/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Betsson-Group-CEO-Jesper-Svensson-02-e1786434397642.jpg?v=3",
+    "excerpt": "Ahead of his appearance at SBC Summit in Lisbon, where he will be speaking on a panel entitled “Super CEO Panel: The Industry Speaks”, Betsson CEO Jesper Svensson gave SBC a sneak peek into the operator’s strategic priorities in 2026, from market expansion and",
+    "lede": "Ahead of his appearance at SBC Summit in Lisbon, where he will be speaking on a panel entitled “Super CEO Panel: The Industry Speaks”, Betsson CEO Jesper Svensson gave SBC a sneak peek into the operator’s strategic priorities in 2026, from market expansion and new technologies, to marking his tenth year as CEO.",
+    "body": [
+      "Ahead of his appearance at SBC Summit in Lisbon, where he will be speaking on a panel entitled “Super CEO Panel: The Industry Speaks”, Betsson CEO Jesper Svensson gave SBC a sneak peek into the operator’s strategic priorities in 2026, from market expansion and new technologies, to marking his tenth year as CEO.",
+      "The iGaming industry has gone through some significant changes over the last ten years. With markets such as Brazil, Ontario, and several US states introducing gambling regulations, in one form or another, the landscape is very different now compared to what it was in 2016.",
+      "But one thing that has remained consistent is Betsson’s ambition to scale its international footprint – now active in 25 key markets across Europe, South America and North America.",
+      "In 2026, that footprint could grow even further, most recently through Betsson’s agreement to acquire Rhino Entertainment Group’s Canadian B2C business, alongside certain B2B technology assets for approximately CAD $100m.",
+      "“We’ve always had our eyes on Canada,” Svensson told SBC Managing Director, Andrew McCarron.",
+      "“We have maintained small operations there over time. But this gave us the opportunity to take a leap into the market and really make our mark – quickly and efficiently. That has been really exciting for us. Rhino Entertainment Group has really good traction and a very good team in place that can really drive this growth forward for us.”"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/maryland-sets-march-11-hearings-on-igaming-multi-state-online-poker-and-sweeps-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/maryland-sets-march-11-hearings-on-igaming-multi-state-online-poker-and-sweeps-2026/data.json",
+  "title": "Maryland Sets March 11 Hearings on iGaming, Multi-State Online Poker and Sweepstakes Ban — CryptoCasinoMedia",
+  "description": "Maryland lawmakers will hold hearings on March 11 on a trio of bills to legalize online casinos and multistate poker, as well as a separate measure to shut down sweepstakes-style gambling platforms. Lawmakers in Maryland will revisit online gambling expansion ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/maryland-state-house-annapolis-capitol-110970.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/maryland-sets-march-11-hearings-on-igaming-multi-state-online-poker-and-sweeps-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Maryland Sets March 11 Hearings on iGaming, Multi-State Online Poker and Sweepstakes Ban",
+        "description": "Maryland lawmakers will hold hearings on March 11 on a trio of bills to legalize online casinos and multistate poker, as well as a separate measure to shut down sweepstakes-style gambling platforms. Lawmakers in Maryland will revisit online gambling expansion ",
+        "datePublished": "2026-02-12T10:24:22Z",
+        "dateModified": "2026-02-12T10:24:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/maryland-sets-march-11-hearings-on-igaming-multi-state-online-poker-and-sweeps-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/maryland-state-house-annapolis-capitol-110970.jpg?v=3",
+          "caption": "Maryland Sets March 11 Hearings on iGaming, Multi-State Online Poker and Sweepstakes Ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Maryland lawmakers will hold hearings on March 11 on a trio of bills to legalize online casinos and multistate poker, as well as a separate measure to shut down sweepstakes-style gambling platforms. Lawmakers in Maryland will revisit online gambling expansion next month, with hearings scheduled for March 11 on three internet gaming bills introduced by Sen. Ron Watson , as well as a separate bipartisan sweepstakes enforcement bill. Watson’s package would authorize full online casino gaming (iGaming), create a standalone framework for regulated online poker with potential multistate agreements, and place the issue before voters in a required statewide referendum. At the same time, a parallel bill sponsored by Sen. Jeff Waldstreicher and Sen. Chris West would crack down on illegal gambling, including sweepstakes casinos. SB 885 is the core iGaming authorization bill. It creates licenses and directs the Maryland State Lottery and Gaming Control Commission (the Commission) to regulate online casino play. Licenses would be available primarily to existing video lottery (casino) operators and sports wagering licensees, with certain Maryland-headquartered employers meeting specific thresholds also eligible to apply. Applicants can partner with one online operator (a single “skin”).",
+        "dateline": "2026-02-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Maryland lawmakers will hold hearings on March 11 on a trio of bills to legalize online casinos and multistate poker, as well as a separate measure to shut down sweepstakes-style gambling platforms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers in Maryland will revisit online gambling expansion next month, with hearings scheduled for March 11 on three internet gaming bills introduced by Sen. Ron Watson , as well as a separate bipartisan sweepstakes enforcement bill."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Maryland Sets March 11 Hearings on iGaming, Multi-State Online Poker and Sweepstakes Ban",
+            "item": "https://cryptocasinomedia.com/press-releases/maryland-sets-march-11-hearings-on-igaming-multi-state-online-poker-and-sweeps-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33758316",
+    "slug": "maryland-sets-march-11-hearings-on-igaming-multi-state-online-poker-and-sweeps-2026",
+    "title": "Maryland Sets March 11 Hearings on iGaming, Multi-State Online Poker and Sweepstakes Ban",
+    "publishedAt": "2026-02-12T10:24:22Z",
+    "modifiedAt": "2026-02-12T10:24:22Z",
+    "dateline": "2026-02-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110968/maryland-igaming-online-poker-sweepstakes-hearings",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/maryland-state-house-annapolis-capitol-110970.jpg?v=3",
+    "excerpt": "Maryland lawmakers will hold hearings on March 11 on a trio of bills to legalize online casinos and multistate poker, as well as a separate measure to shut down sweepstakes-style gambling platforms. Lawmakers in Maryland will revisit online gambling expansion ",
+    "lede": "Maryland lawmakers will hold hearings on March 11 on a trio of bills to legalize online casinos and multistate poker, as well as a separate measure to shut down sweepstakes-style gambling platforms.",
+    "body": [
+      "Maryland lawmakers will hold hearings on March 11 on a trio of bills to legalize online casinos and multistate poker, as well as a separate measure to shut down sweepstakes-style gambling platforms.",
+      "Lawmakers in Maryland will revisit online gambling expansion next month, with hearings scheduled for March 11 on three internet gaming bills introduced by Sen. Ron Watson , as well as a separate bipartisan sweepstakes enforcement bill.",
+      "Watson’s package would authorize full online casino gaming (iGaming), create a standalone framework for regulated online poker with potential multistate agreements, and place the issue before voters in a required statewide referendum.",
+      "At the same time, a parallel bill sponsored by Sen. Jeff Waldstreicher and Sen. Chris West would crack down on illegal gambling, including sweepstakes casinos.",
+      "SB 885 is the core iGaming authorization bill. It creates licenses and directs the Maryland State Lottery and Gaming Control Commission (the Commission) to regulate online casino play.",
+      "Licenses would be available primarily to existing video lottery (casino) operators and sports wagering licensees, with certain Maryland-headquartered employers meeting specific thresholds also eligible to apply. Applicants can partner with one online operator (a single “skin”)."
+    ]
+  }
+}

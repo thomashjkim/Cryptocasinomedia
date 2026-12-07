@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/celebrity-gambling-ads-face-diminishing-returns-as-super-bowl-nears-poll-finds-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/celebrity-gambling-ads-face-diminishing-returns-as-super-bowl-nears-poll-finds-2026/data.json",
+  "title": "Celebrity Gambling Ads Face Diminishing Returns as Super Bowl Nears, Poll Finds — CryptoCasinoMedia",
+  "description": "Celebrity endorsements have long been a go-to tactic for gambling operators looking to acquire new customers, particularly around marquee events like the Super Bowl. But as sportsbooks prepare to spend millions on star-driven commercials ahead of this year’s g",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/gambling-advertising-audience-yougov-105339.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/celebrity-gambling-ads-face-diminishing-returns-as-super-bowl-nears-poll-finds-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Celebrity Gambling Ads Face Diminishing Returns as Super Bowl Nears, Poll Finds",
+        "description": "Celebrity endorsements have long been a go-to tactic for gambling operators looking to acquire new customers, particularly around marquee events like the Super Bowl. But as sportsbooks prepare to spend millions on star-driven commercials ahead of this year’s g",
+        "datePublished": "2026-01-22T15:46:11Z",
+        "dateModified": "2026-01-22T15:46:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/celebrity-gambling-ads-face-diminishing-returns-as-super-bowl-nears-poll-finds-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/gambling-advertising-audience-yougov-105339.jpg?v=3",
+          "caption": "Celebrity Gambling Ads Face Diminishing Returns as Super Bowl Nears, Poll Finds",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Celebrity endorsements have long been a go-to tactic for gambling operators looking to acquire new customers, particularly around marquee events like the Super Bowl. But as sportsbooks prepare to spend millions on star-driven commercials ahead of this year’s game, new survey data suggests those partnerships may no longer deliver the impact they once did. A recent study from online research and analytics group YouGov raises questions about whether celebrity-backed gambling ads still meaningfully influence U.S. consumers — even as operators continue to pour money into them. The data shows that about 70% of U.S. adults say that seeing a celebrity in a gambling ad doesn’t change their opinion on the product . Among U.S. gamblers, the figure drops to 42%, indicating a more responsive audience, though still a minority. About 10% of gamblers go as far as saying that celebrity collaborations actively hurt their perception of the brand. The findings come as sportsbook operators continue to flood consumers with advertising, increasing pressure on brands to stand out in an increasingly crowded market. About 43% of gamblers in the YouGov survey believe celebrity endorsements help brands stand out. Four in ten gamblers even say that they’re more likely to consider gambling with a brand if they see a celebrity featured . The type of celebrity also influences people. Most U.S. gamblers see professional athletes and gambling professionals as the most suitable ambassadors . Meanwhile, reality television stars are the least.",
+        "dateline": "2026-01-22 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Celebrity endorsements have long been a go-to tactic for gambling operators looking to acquire new customers, particularly around marquee events like the Super Bowl. But as sportsbooks prepare to spend millions on star-driven commercials ahead of this year’s game, new survey data suggests those partnerships may no longer deliver the impact they once did."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A recent study from online research and analytics group YouGov raises questions about whether celebrity-backed gambling ads still meaningfully influence U.S. consumers — even as operators continue to pour money into them."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Celebrity Gambling Ads Face Diminishing Returns as Super Bowl Nears, Poll Finds",
+            "item": "https://cryptocasinomedia.com/press-releases/celebrity-gambling-ads-face-diminishing-returns-as-super-bowl-nears-poll-finds-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50395433",
+    "slug": "celebrity-gambling-ads-face-diminishing-returns-as-super-bowl-nears-poll-finds-2026",
+    "title": "Celebrity Gambling Ads Face Diminishing Returns as Super Bowl Nears, Poll Finds",
+    "publishedAt": "2026-01-22T15:46:11Z",
+    "modifiedAt": "2026-01-22T15:46:11Z",
+    "dateline": "2026-01-22 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/105336/celebrity-gambling-ads-diminishing-returns-super-bowl",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/gambling-advertising-audience-yougov-105339.jpg?v=3",
+    "excerpt": "Celebrity endorsements have long been a go-to tactic for gambling operators looking to acquire new customers, particularly around marquee events like the Super Bowl. But as sportsbooks prepare to spend millions on star-driven commercials ahead of this year’s g",
+    "lede": "Celebrity endorsements have long been a go-to tactic for gambling operators looking to acquire new customers, particularly around marquee events like the Super Bowl. But as sportsbooks prepare to spend millions on star-driven commercials ahead of this year’s game, new survey data suggests those partnerships may no longer deliver the impact they once did.",
+    "body": [
+      "Celebrity endorsements have long been a go-to tactic for gambling operators looking to acquire new customers, particularly around marquee events like the Super Bowl. But as sportsbooks prepare to spend millions on star-driven commercials ahead of this year’s game, new survey data suggests those partnerships may no longer deliver the impact they once did.",
+      "A recent study from online research and analytics group YouGov raises questions about whether celebrity-backed gambling ads still meaningfully influence U.S. consumers — even as operators continue to pour money into them.",
+      "The data shows that about 70% of U.S. adults say that seeing a celebrity in a gambling ad doesn’t change their opinion on the product . Among U.S. gamblers, the figure drops to 42%, indicating a more responsive audience, though still a minority.",
+      "About 10% of gamblers go as far as saying that celebrity collaborations actively hurt their perception of the brand. The findings come as sportsbook operators continue to flood consumers with advertising, increasing pressure on brands to stand out in an increasingly crowded market.",
+      "About 43% of gamblers in the YouGov survey believe celebrity endorsements help brands stand out. Four in ten gamblers even say that they’re more likely to consider gambling with a brand if they see a celebrity featured .",
+      "The type of celebrity also influences people. Most U.S. gamblers see professional athletes and gambling professionals as the most suitable ambassadors . Meanwhile, reality television stars are the least."
+    ]
+  }
+}

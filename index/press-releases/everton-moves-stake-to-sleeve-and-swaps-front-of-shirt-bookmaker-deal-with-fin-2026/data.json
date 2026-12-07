@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/everton-moves-stake-to-sleeve-and-swaps-front-of-shirt-bookmaker-deal-with-fin-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/everton-moves-stake-to-sleeve-and-swaps-front-of-shirt-bookmaker-deal-with-fin-2026/data.json",
+  "title": "Everton moves Stake to sleeve and swaps front-of-shirt bookmaker deal with financial spread betting — CryptoCasinoMedia",
+  "description": "Everton has swapped its front-of-shirt sponsorship deal with international betting firm Stake with CMC Markets, a share trading and spread betting platform. The deal with CMC Markets has been the subject of rumours since March, and comes ahead of a self-impose",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Nathan-Patterson-Everton-player.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/everton-moves-stake-to-sleeve-and-swaps-front-of-shirt-bookmaker-deal-with-fin-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Everton moves Stake to sleeve and swaps front-of-shirt bookmaker deal with financial spread betting",
+        "description": "Everton has swapped its front-of-shirt sponsorship deal with international betting firm Stake with CMC Markets, a share trading and spread betting platform. The deal with CMC Markets has been the subject of rumours since March, and comes ahead of a self-impose",
+        "datePublished": "2026-07-01T09:30:05Z",
+        "dateModified": "2026-07-01T09:30:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/everton-moves-stake-to-sleeve-and-swaps-front-of-shirt-bookmaker-deal-with-fin-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Nathan-Patterson-Everton-player.jpg?v=3",
+          "caption": "Everton moves Stake to sleeve and swaps front-of-shirt bookmaker deal with financial spread betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Everton has swapped its front-of-shirt sponsorship deal with international betting firm Stake with CMC Markets , a share trading and spread betting platform. The deal with CMC Markets has been the subject of rumours since March , and comes ahead of a self-imposed ban on front-of-shirt deals between Premier League clubs and betting companies from the 2026/27 season. CMC’s logo will be displayed on the front of Everton’s men’s women’s and under-21s kits from 2026/27 onwards, with the duration of the deal unconfirmed. All the club has revealed so far is that the deal is ‘multi-year’. The company’s branding will also be displayed across Everton’s matchday and digital channels, including branding at the men’s Hill Dickinson Stadium , the women’s stadium and historic Everton ground Goodison Park , and the Finch Farm training ground. Lord Peter Cruddas , Founder and Chief Executive Officer of CMC Markets, said: “Football is one of the few passions in life that inspires lifelong commitment because, like financial markets, you invest in your club long-term. “Supporters are passionate about their clubs, and at CMC Markets, we are passionate about investing and trading. We see that same mindset among many of our clients. They are loyal and strive to achieve success through patience, resilience and confidence.",
+        "dateline": "2026-07-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Everton has swapped its front-of-shirt sponsorship deal with international betting firm Stake with CMC Markets , a share trading and spread betting platform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal with CMC Markets has been the subject of rumours since March , and comes ahead of a self-imposed ban on front-of-shirt deals between Premier League clubs and betting companies from the 2026/27 season."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Everton moves Stake to sleeve and swaps front-of-shirt bookmaker deal with financial spread betting",
+            "item": "https://cryptocasinomedia.com/press-releases/everton-moves-stake-to-sleeve-and-swaps-front-of-shirt-bookmaker-deal-with-fin-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62166642",
+    "slug": "everton-moves-stake-to-sleeve-and-swaps-front-of-shirt-bookmaker-deal-with-fin-2026",
+    "title": "Everton moves Stake to sleeve and swaps front-of-shirt bookmaker deal with financial spread betting",
+    "publishedAt": "2026-07-01T09:30:05Z",
+    "modifiedAt": "2026-07-01T09:30:05Z",
+    "dateline": "2026-07-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/07/01/everton-cmc-markets-stake/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Nathan-Patterson-Everton-player.jpg?v=3",
+    "excerpt": "Everton has swapped its front-of-shirt sponsorship deal with international betting firm Stake with CMC Markets, a share trading and spread betting platform. The deal with CMC Markets has been the subject of rumours since March, and comes ahead of a self-impose",
+    "lede": "Everton has swapped its front-of-shirt sponsorship deal with international betting firm Stake with CMC Markets , a share trading and spread betting platform.",
+    "body": [
+      "Everton has swapped its front-of-shirt sponsorship deal with international betting firm Stake with CMC Markets , a share trading and spread betting platform.",
+      "The deal with CMC Markets has been the subject of rumours since March , and comes ahead of a self-imposed ban on front-of-shirt deals between Premier League clubs and betting companies from the 2026/27 season.",
+      "CMC’s logo will be displayed on the front of Everton’s men’s women’s and under-21s kits from 2026/27 onwards, with the duration of the deal unconfirmed. All the club has revealed so far is that the deal is ‘multi-year’.",
+      "The company’s branding will also be displayed across Everton’s matchday and digital channels, including branding at the men’s Hill Dickinson Stadium , the women’s stadium and historic Everton ground Goodison Park , and the Finch Farm training ground.",
+      "Lord Peter Cruddas , Founder and Chief Executive Officer of CMC Markets, said: “Football is one of the few passions in life that inspires lifelong commitment because, like financial markets, you invest in your club long-term.",
+      "“Supporters are passionate about their clubs, and at CMC Markets, we are passionate about investing and trading. We see that same mindset among many of our clients. They are loyal and strive to achieve success through patience, resilience and confidence."
+    ]
+  }
+}

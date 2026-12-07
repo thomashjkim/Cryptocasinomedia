@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/data.json",
+  "title": "Nevada Gaming Commission limits salon login requirement to wagering guests — CryptoCasinoMedia",
+  "description": "The Nevada Gaming Commission amended its gaming salon rules to remove the mandatory login requirement for non-wagering visitors.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/cc6959bd-a84b-4992-911c-db2ad5e7797f.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada Gaming Commission limits salon login requirement to wagering guests",
+        "description": "The Nevada Gaming Commission amended its gaming salon rules to remove the mandatory login requirement for non-wagering visitors.",
+        "datePublished": "2026-09-21T16:05:48Z",
+        "dateModified": "2026-09-21T16:05:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/cc6959bd-a84b-4992-911c-db2ad5e7797f.jpg?v=3",
+          "caption": "Nevada Gaming Commission limits salon login requirement to wagering guests",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Nevada Gaming Commission amended its gaming salon rules to remove the mandatory login requirement for non-wagering visitors. US.- The Nevada Gaming Commission (NGC) has made a minor change to gaming salon regulations to limit mandatory guest registration to people who intend to wager. The change modifies Regulation 5.200 by adding the term “wagering” to clarify that visitors who do not gamble will no longer have to log in before entering a salon. The commission introduced the broader registration requirement last year, requiring all gaming salon patrons to log in before accessing the premises. According to John Michela , senior deputy attorney general at the Nevada Attorney General’s Office, the industry did not oppose the original rule but later found its application “somewhat burdensome.” The amendment initially faced opposition from Commissioner George Markantonis , who warned that limiting registration to bettors could create a potential loophole in that casinos could see people enter gaming salons who are not known to the staff because they are not required to register. Michela acknowledged the concern but noted that gaming salons had no such login requirement before last year . See also: Google expands gambling ad certification rules to all markets",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Nevada Gaming Commission amended its gaming salon rules to remove the mandatory login requirement for non-wagering visitors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Nevada Gaming Commission (NGC) has made a minor change to gaming salon regulations to limit mandatory guest registration to people who intend to wager. The change modifies Regulation 5.200 by adding the term “wagering” to clarify that visitors who do not gamble will no longer have to log in before entering a salon."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada Gaming Commission limits salon login requirement to wagering guests",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-95104858",
+    "slug": "nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026",
+    "title": "Nevada Gaming Commission limits salon login requirement to wagering guests",
+    "publishedAt": "2026-09-21T16:05:48Z",
+    "modifiedAt": "2026-09-21T16:05:48Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/cc6959bd-a84b-4992-911c-db2ad5e7797f.jpg?v=3",
+    "excerpt": "The Nevada Gaming Commission amended its gaming salon rules to remove the mandatory login requirement for non-wagering visitors.",
+    "lede": "The Nevada Gaming Commission amended its gaming salon rules to remove the mandatory login requirement for non-wagering visitors.",
+    "body": [
+      "The Nevada Gaming Commission amended its gaming salon rules to remove the mandatory login requirement for non-wagering visitors.",
+      "US.- The Nevada Gaming Commission (NGC) has made a minor change to gaming salon regulations to limit mandatory guest registration to people who intend to wager. The change modifies Regulation 5.200 by adding the term “wagering” to clarify that visitors who do not gamble will no longer have to log in before entering a salon.",
+      "The commission introduced the broader registration requirement last year, requiring all gaming salon patrons to log in before accessing the premises. According to John Michela , senior deputy attorney general at the Nevada Attorney General’s Office, the industry did not oppose the original rule but later found its application “somewhat burdensome.”",
+      "The amendment initially faced opposition from Commissioner George Markantonis , who warned that limiting registration to bettors could create a potential loophole in that casinos could see people enter gaming salons who are not known to the staff because they are not required to register. Michela acknowledged the concern but noted that gaming salons had no such login requirement before last year .",
+      "See also: Google expands gambling ad certification rules to all markets"
+    ]
+  }
+}

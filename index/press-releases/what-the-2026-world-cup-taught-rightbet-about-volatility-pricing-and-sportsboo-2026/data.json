@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/what-the-2026-world-cup-taught-rightbet-about-volatility-pricing-and-sportsboo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-the-2026-world-cup-taught-rightbet-about-volatility-pricing-and-sportsboo-2026/data.json",
+  "title": "What the 2026 World Cup taught RightBet about volatility, pricing and sportsbook risk — CryptoCasinoMedia",
+  "description": "The 2026 FIFA World Cup rewrote football’s record books long before the final whistle. Expanded to 48 teams, staged across three host nations and featuring 104 matches, the tournament presented sportsbooks with an operational challenge unlike anything they had",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shutterstock_525066424-e1786357768854.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/what-the-2026-world-cup-taught-rightbet-about-volatility-pricing-and-sportsboo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "What the 2026 World Cup taught RightBet about volatility, pricing and sportsbook risk",
+        "description": "The 2026 FIFA World Cup rewrote football’s record books long before the final whistle. Expanded to 48 teams, staged across three host nations and featuring 104 matches, the tournament presented sportsbooks with an operational challenge unlike anything they had",
+        "datePublished": "2026-08-10T08:30:00Z",
+        "dateModified": "2026-08-10T08:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/what-the-2026-world-cup-taught-rightbet-about-volatility-pricing-and-sportsboo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shutterstock_525066424-e1786357768854.jpg?v=3",
+          "caption": "What the 2026 World Cup taught RightBet about volatility, pricing and sportsbook risk",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The 2026 FIFA World Cup rewrote football’s record books long before the final whistle. Expanded to 48 teams, staged across three host nations and featuring 104 matches, the tournament presented sportsbooks with an operational challenge unlike anything they had experienced before. While the additional fixtures created unprecedented betting opportunities, they also introduced greater uncertainty. Unfamiliar international matchups, dramatic momentum swings and a host of surprise results tested pricing models that had been refined across decades of domestic football data. Reflecting on the competition, Liam Normanton, representing RightBet , told SBC News that the biggest takeaway wasn’t simply that volatility had increased, but that operators needed to become far more deliberate in how they managed it. “The tournament confirmed that margin and volatility move together, not in opposition,” Normanton explained. “RightBet’s World Cup football book ran a noticeably higher margin than RightBet’s regular domestic football book, but that outperformance sat on top of some genuinely violent day-to-day swings, moving from a significant single-day loss to a significant single-day gain within 48 hours at points during the knockout stage. “The lesson wasn’t to avoid volatility. It was that volatility needs to be underwritten deliberately, market by market, rather than assumed to average out over the tournament.”",
+        "dateline": "2026-08-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The 2026 FIFA World Cup rewrote football’s record books long before the final whistle. Expanded to 48 teams, staged across three host nations and featuring 104 matches, the tournament presented sportsbooks with an operational challenge unlike anything they had experienced before."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While the additional fixtures created unprecedented betting opportunities, they also introduced greater uncertainty. Unfamiliar international matchups, dramatic momentum swings and a host of surprise results tested pricing models that had been refined across decades of domestic football data."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "What the 2026 World Cup taught RightBet about volatility, pricing and sportsbook risk",
+            "item": "https://cryptocasinomedia.com/press-releases/what-the-2026-world-cup-taught-rightbet-about-volatility-pricing-and-sportsboo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50460631",
+    "slug": "what-the-2026-world-cup-taught-rightbet-about-volatility-pricing-and-sportsboo-2026",
+    "title": "What the 2026 World Cup taught RightBet about volatility, pricing and sportsbook risk",
+    "publishedAt": "2026-08-10T08:30:00Z",
+    "modifiedAt": "2026-08-10T08:30:00Z",
+    "dateline": "2026-08-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/08/10/rightbet-world-cup-lessons/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shutterstock_525066424-e1786357768854.jpg?v=3",
+    "excerpt": "The 2026 FIFA World Cup rewrote football’s record books long before the final whistle. Expanded to 48 teams, staged across three host nations and featuring 104 matches, the tournament presented sportsbooks with an operational challenge unlike anything they had",
+    "lede": "The 2026 FIFA World Cup rewrote football’s record books long before the final whistle. Expanded to 48 teams, staged across three host nations and featuring 104 matches, the tournament presented sportsbooks with an operational challenge unlike anything they had experienced before.",
+    "body": [
+      "The 2026 FIFA World Cup rewrote football’s record books long before the final whistle. Expanded to 48 teams, staged across three host nations and featuring 104 matches, the tournament presented sportsbooks with an operational challenge unlike anything they had experienced before.",
+      "While the additional fixtures created unprecedented betting opportunities, they also introduced greater uncertainty. Unfamiliar international matchups, dramatic momentum swings and a host of surprise results tested pricing models that had been refined across decades of domestic football data.",
+      "Reflecting on the competition, Liam Normanton, representing RightBet , told SBC News that the biggest takeaway wasn’t simply that volatility had increased, but that operators needed to become far more deliberate in how they managed it.",
+      "“The tournament confirmed that margin and volatility move together, not in opposition,” Normanton explained.",
+      "“RightBet’s World Cup football book ran a noticeably higher margin than RightBet’s regular domestic football book, but that outperformance sat on top of some genuinely violent day-to-day swings, moving from a significant single-day loss to a significant single-day gain within 48 hours at points during the knockout stage.",
+      "“The lesson wasn’t to avoid volatility. It was that volatility needs to be underwritten deliberately, market by market, rather than assumed to average out over the tournament.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/petersburg-creates-a-board-for-live-casino-virginia-funds-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/petersburg-creates-a-board-for-live-casino-virginia-funds-2026/data.json",
+  "title": "Petersburg creates a board for Live! Casino Virginia funds — CryptoCasinoMedia",
+  "description": "The seven-member board will recommend how to use 5 per cent of Cordish’s annual benefit payments, and City Council decides.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2023/01/500-com-to-acquire-bitcoin-mining-machines.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/petersburg-creates-a-board-for-live-casino-virginia-funds-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Petersburg creates a board for Live! Casino Virginia funds",
+        "description": "The seven-member board will recommend how to use 5 per cent of Cordish’s annual benefit payments, and City Council decides.",
+        "datePublished": "2026-10-27T14:41:21Z",
+        "dateModified": "2026-10-27T14:41:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/petersburg-creates-a-board-for-live-casino-virginia-funds-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2023/01/500-com-to-acquire-bitcoin-mining-machines.jpg?v=3",
+          "caption": "Petersburg creates a board for Live! Casino Virginia funds",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The seven-member board will recommend how to use 5 per cent of Cordish’s annual benefit payments, and City Council decides. US.- Petersburg, Virginia, has established a seven-member Local Advisory Board to recommend how a portion of the payments linked to the Cordish Companies’ upcoming Live! Casino Virginia will be invested in the community. The city and casino developer, The board will review funding requests and submit recommendations to Petersburg City Council, which will make the final allocation decisions. Under the Petersburg casino agreement, the city will reserve 5 per cent of Cordish’s annual benefit payments for projects beyond those funded through its regular share of casino tax revenue. Eligible priorities include education, housing improvements, economic development and support for local non-profit organisations. The board brings together representatives from local government, the Virginia legislature, economic development and casino management. Its members are: Mayor Sam Parham said said the board would help direct funding towards projects and services for residents, including young people and older adults. Under a 2024 agreement, Cordish is to pay Petersburg US$16m over 10 years . The company made a separate, one-time US$15m payment when the temporary casino opened in January. Located off I-95, the venue has 75,000 square feet of gaming space, more than 900 slot machines and over 30 table games. Since opening, it has generated more than US$105m in adjusted gross revenue and over US$16m in state and local tax revenue.",
+        "dateline": "2026-10-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The seven-member board will recommend how to use 5 per cent of Cordish’s annual benefit payments, and City Council decides."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Petersburg, Virginia, has established a seven-member Local Advisory Board to recommend how a portion of the payments linked to the Cordish Companies’ upcoming Live! Casino Virginia will be invested in the community. The city and casino developer, The board will review funding requests and submit recommendations to Petersburg City Council, which will make the final allocation decisions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Petersburg creates a board for Live! Casino Virginia funds",
+            "item": "https://cryptocasinomedia.com/press-releases/petersburg-creates-a-board-for-live-casino-virginia-funds-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74198169",
+    "slug": "petersburg-creates-a-board-for-live-casino-virginia-funds-2026",
+    "title": "Petersburg creates a board for Live! Casino Virginia funds",
+    "publishedAt": "2026-10-27T14:41:21Z",
+    "modifiedAt": "2026-10-27T14:41:21Z",
+    "dateline": "2026-10-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/petersburg-live-casino-advisory-board",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2023/01/500-com-to-acquire-bitcoin-mining-machines.jpg?v=3",
+    "excerpt": "The seven-member board will recommend how to use 5 per cent of Cordish’s annual benefit payments, and City Council decides.",
+    "lede": "The seven-member board will recommend how to use 5 per cent of Cordish’s annual benefit payments, and City Council decides.",
+    "body": [
+      "The seven-member board will recommend how to use 5 per cent of Cordish’s annual benefit payments, and City Council decides.",
+      "US.- Petersburg, Virginia, has established a seven-member Local Advisory Board to recommend how a portion of the payments linked to the Cordish Companies’ upcoming Live! Casino Virginia will be invested in the community. The city and casino developer, The board will review funding requests and submit recommendations to Petersburg City Council, which will make the final allocation decisions.",
+      "Under the Petersburg casino agreement, the city will reserve 5 per cent of Cordish’s annual benefit payments for projects beyond those funded through its regular share of casino tax revenue. Eligible priorities include education, housing improvements, economic development and support for local non-profit organisations.",
+      "The board brings together representatives from local government, the Virginia legislature, economic development and casino management. Its members are:",
+      "Mayor Sam Parham said said the board would help direct funding towards projects and services for residents, including young people and older adults.",
+      "Under a 2024 agreement, Cordish is to pay Petersburg US$16m over 10 years . The company made a separate, one-time US$15m payment when the temporary casino opened in January. Located off I-95, the venue has 75,000 square feet of gaming space, more than 900 slot machines and over 30 table games. Since opening, it has generated more than US$105m in adjusted gross revenue and over US$16m in state and local tax revenue."
+    ]
+  }
+}

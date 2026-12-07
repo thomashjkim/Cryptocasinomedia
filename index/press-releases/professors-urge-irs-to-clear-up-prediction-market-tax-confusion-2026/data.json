@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/professors-urge-irs-to-clear-up-prediction-market-tax-confusion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/professors-urge-irs-to-clear-up-prediction-market-tax-confusion-2026/data.json",
+  "title": "Professors Urge IRS to Clear Up Prediction Market Tax Confusion — CryptoCasinoMedia",
+  "description": "Tax professors argue prediction market gains should be ordinary income as uncertainty risks giving platforms an advantage over traditional sportsbooks. Prediction markets may look and feel increasingly like financial trading, but when it comes to tax, two US p",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Professors-Urge-IRS-to-Clear-Up-Prediction-Market-Tax-Confusion.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/professors-urge-irs-to-clear-up-prediction-market-tax-confusion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Professors Urge IRS to Clear Up Prediction Market Tax Confusion",
+        "description": "Tax professors argue prediction market gains should be ordinary income as uncertainty risks giving platforms an advantage over traditional sportsbooks. Prediction markets may look and feel increasingly like financial trading, but when it comes to tax, two US p",
+        "datePublished": "2026-09-28T09:41:15Z",
+        "dateModified": "2026-09-28T09:41:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/professors-urge-irs-to-clear-up-prediction-market-tax-confusion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Professors-Urge-IRS-to-Clear-Up-Prediction-Market-Tax-Confusion.png?v=3",
+          "caption": "Professors Urge IRS to Clear Up Prediction Market Tax Confusion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tax professors argue prediction market gains should be ordinary income as uncertainty risks giving platforms an advantage over traditional sportsbooks. Prediction markets may look and feel increasingly like financial trading, but when it comes to tax , two US professors argue that most people using them are essentially gambling — and they want the IRS to say so. Jay A. Soled , Distinguished Professor of Taxation at Rutgers Business School, and Mirit Eyal-Cohen , Joseph D. Peeler Professor of Law at the University of Alabama School of Law, are calling on the agency to clear up what has become a significant gray area for prediction market users. In a forthcoming Tax Notes article shared with Gambling Insider , the professors argue that prediction market gains should generally be taxed as ordinary income, while losses should face the same restrictions that apply to traditional gambling. Pleased to see my article with Jay Soled “Betting on Tomorrow” featured in the Roundup on TaxProf Blog about the tax implications of prediction markets and emerging financial technologies. https://t.co/sVxTRpSUUF “The issue of the taxation of gains and losses associated with prediction market participation is too significant to ignore,” they write. “Given the gravity of the stakes, the IRS should take a formal position and lift the veil of uncertainty surrounding this issue.”",
+        "dateline": "2026-09-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tax professors argue prediction market gains should be ordinary income as uncertainty risks giving platforms an advantage over traditional sportsbooks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets may look and feel increasingly like financial trading, but when it comes to tax , two US professors argue that most people using them are essentially gambling — and they want the IRS to say so."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Professors Urge IRS to Clear Up Prediction Market Tax Confusion",
+            "item": "https://cryptocasinomedia.com/press-releases/professors-urge-irs-to-clear-up-prediction-market-tax-confusion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11528094",
+    "slug": "professors-urge-irs-to-clear-up-prediction-market-tax-confusion-2026",
+    "title": "Professors Urge IRS to Clear Up Prediction Market Tax Confusion",
+    "publishedAt": "2026-09-28T09:41:15Z",
+    "modifiedAt": "2026-09-28T09:41:15Z",
+    "dateline": "2026-09-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196133/irs-prediction-market-tax-rules",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Professors-Urge-IRS-to-Clear-Up-Prediction-Market-Tax-Confusion.png?v=3",
+    "excerpt": "Tax professors argue prediction market gains should be ordinary income as uncertainty risks giving platforms an advantage over traditional sportsbooks. Prediction markets may look and feel increasingly like financial trading, but when it comes to tax, two US p",
+    "lede": "Tax professors argue prediction market gains should be ordinary income as uncertainty risks giving platforms an advantage over traditional sportsbooks.",
+    "body": [
+      "Tax professors argue prediction market gains should be ordinary income as uncertainty risks giving platforms an advantage over traditional sportsbooks.",
+      "Prediction markets may look and feel increasingly like financial trading, but when it comes to tax , two US professors argue that most people using them are essentially gambling — and they want the IRS to say so.",
+      "Jay A. Soled , Distinguished Professor of Taxation at Rutgers Business School, and Mirit Eyal-Cohen , Joseph D. Peeler Professor of Law at the University of Alabama School of Law, are calling on the agency to clear up what has become a significant gray area for prediction market users.",
+      "In a forthcoming Tax Notes article shared with Gambling Insider , the professors argue that prediction market gains should generally be taxed as ordinary income, while losses should face the same restrictions that apply to traditional gambling.",
+      "Pleased to see my article with Jay Soled “Betting on Tomorrow” featured in the Roundup on TaxProf Blog about the tax implications of prediction markets and emerging financial technologies. https://t.co/sVxTRpSUUF",
+      "“The issue of the taxation of gains and losses associated with prediction market participation is too significant to ignore,” they write. “Given the gravity of the stakes, the IRS should take a formal position and lift the veil of uncertainty surrounding this issue.”"
+    ]
+  }
+}

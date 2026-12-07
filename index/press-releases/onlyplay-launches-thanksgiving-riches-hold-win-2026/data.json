@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/data.json",
+  "title": "ONLYPLAY launches Thanksgiving Riches: Hold & Win — CryptoCasinoMedia",
+  "description": "The Thanksgiving-themed slot combines Hold & Win mechanics, four fixed jackpots and a Comeback Feature.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/Onlyplay-Thanksgiving-Riches-Hold-and-Win-Cover-photo.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ONLYPLAY launches Thanksgiving Riches: Hold & Win",
+        "description": "The Thanksgiving-themed slot combines Hold & Win mechanics, four fixed jackpots and a Comeback Feature.",
+        "datePublished": "2026-11-13T11:39:14Z",
+        "dateModified": "2026-11-13T11:39:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/Onlyplay-Thanksgiving-Riches-Hold-and-Win-Cover-photo.jpg?v=3",
+          "caption": "ONLYPLAY launches Thanksgiving Riches: Hold & Win",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The Thanksgiving-themed slot combines Hold & Win mechanics, four fixed jackpots and a Comeback Feature. ONLYPLAY has introduced Thanksgiving Riches: Hold & Win, a festive video slot built around a turkey mascot, autumn-inspired visuals and five progressive bonus levels. The game combines its Hold & Win mechanic with four non-progressive jackpots, a Comeback Feature and an optional Bonus Chance feature designed to increase the appearance frequency of Special symbols. Press release.- ONLYPLAY has announced the release of Thanksgiving Riches: Hold & Win , a festive video slot filled with autumn charm, golden coins and exciting bonus features. Led by a cheerful turkey mascot, this colourful game serves up a feast of fortune and surprises. The game captures the spirit of Thanksgiving with rich orange and golden tones, pumpkins, autumn harvest decorations and a cosy countryside atmosphere. From farm-inspired details to sparkling coins and overflowing treasure pots, every element adds to the holiday mood. The playful turkey mascot takes centre stage, bringing personality and humour to a celebration where fortune is always on the menu. Behind its cheerful appearance, Thanksgiving Riches: Hold & Win offers a feature-rich experience built around progressive bonus levels. Players collect Special symbols in a meter above the reels, with 5 Special symbols triggering the Hold & Win Bonus. Once activated, valuable coins lock into place, and each new coin resets the counter to 3 respins, creating more opportunities to collect rewards. The excitement grows as players progress through five bonus levels, gradually unlocking Collect symbols, Mystery Coins, multipliers and the Comeback Feature . Collect symbols gather the values of coins on the field, including jackpot prizes, while Mystery Coins add another layer of anticipation. Multiplier positions bring additional winning possibilities, making each upgraded bonus even more rewarding.",
+        "dateline": "2026-11-13 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Thanksgiving-themed slot combines Hold & Win mechanics, four fixed jackpots and a Comeback Feature."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ONLYPLAY has introduced Thanksgiving Riches: Hold & Win, a festive video slot built around a turkey mascot, autumn-inspired visuals and five progressive bonus levels. The game combines its Hold & Win mechanic with four non-progressive jackpots, a Comeback Feature and an optional Bonus Chance feature designed to increase the appearance frequency of Special symbols."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ONLYPLAY launches Thanksgiving Riches: Hold & Win",
+            "item": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17834575",
+    "slug": "onlyplay-launches-thanksgiving-riches-hold-win-2026",
+    "title": "ONLYPLAY launches Thanksgiving Riches: Hold & Win",
+    "publishedAt": "2026-11-13T11:39:14Z",
+    "modifiedAt": "2026-11-13T11:39:14Z",
+    "dateline": "2026-11-13 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/onlyplay-thanksgiving-riches-slot",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/Onlyplay-Thanksgiving-Riches-Hold-and-Win-Cover-photo.jpg?v=3",
+    "excerpt": "The Thanksgiving-themed slot combines Hold & Win mechanics, four fixed jackpots and a Comeback Feature.",
+    "lede": "The Thanksgiving-themed slot combines Hold & Win mechanics, four fixed jackpots and a Comeback Feature.",
+    "body": [
+      "The Thanksgiving-themed slot combines Hold & Win mechanics, four fixed jackpots and a Comeback Feature.",
+      "ONLYPLAY has introduced Thanksgiving Riches: Hold & Win, a festive video slot built around a turkey mascot, autumn-inspired visuals and five progressive bonus levels. The game combines its Hold & Win mechanic with four non-progressive jackpots, a Comeback Feature and an optional Bonus Chance feature designed to increase the appearance frequency of Special symbols.",
+      "Press release.- ONLYPLAY has announced the release of Thanksgiving Riches: Hold & Win , a festive video slot filled with autumn charm, golden coins and exciting bonus features. Led by a cheerful turkey mascot, this colourful game serves up a feast of fortune and surprises.",
+      "The game captures the spirit of Thanksgiving with rich orange and golden tones, pumpkins, autumn harvest decorations and a cosy countryside atmosphere. From farm-inspired details to sparkling coins and overflowing treasure pots, every element adds to the holiday mood. The playful turkey mascot takes centre stage, bringing personality and humour to a celebration where fortune is always on the menu.",
+      "Behind its cheerful appearance, Thanksgiving Riches: Hold & Win offers a feature-rich experience built around progressive bonus levels. Players collect Special symbols in a meter above the reels, with 5 Special symbols triggering the Hold & Win Bonus. Once activated, valuable coins lock into place, and each new coin resets the counter to 3 respins, creating more opportunities to collect rewards.",
+      "The excitement grows as players progress through five bonus levels, gradually unlocking Collect symbols, Mystery Coins, multipliers and the Comeback Feature . Collect symbols gather the values of coins on the field, including jackpot prizes, while Mystery Coins add another layer of anticipation. Multiplier positions bring additional winning possibilities, making each upgraded bonus even more rewarding."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/we-know-these-markets-sportpesa-confident-it-will-stay-ahead-of-competition-ac-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/we-know-these-markets-sportpesa-confident-it-will-stay-ahead-of-competition-ac-2026/data.json",
+  "title": "“We know these markets” – SportPesa confident it will stay ahead of competition across Africa — CryptoCasinoMedia",
+  "description": "There’s something of a rush underway across key African betting markets, with more and more international operators searching for new customers and revenue streams and finding themselves coming up against entrenched competitors – ones like SportPesa. Active in",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Africa-technolgy-concept.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/we-know-these-markets-sportpesa-confident-it-will-stay-ahead-of-competition-ac-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "“We know these markets” – SportPesa confident it will stay ahead of competition across Africa",
+        "description": "There’s something of a rush underway across key African betting markets, with more and more international operators searching for new customers and revenue streams and finding themselves coming up against entrenched competitors – ones like SportPesa. Active in",
+        "datePublished": "2026-07-15T09:00:00Z",
+        "dateModified": "2026-07-15T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/we-know-these-markets-sportpesa-confident-it-will-stay-ahead-of-competition-ac-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Africa-technolgy-concept.jpg?v=3",
+          "caption": "“We know these markets” – SportPesa confident it will stay ahead of competition across Africa",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "There’s something of a rush underway across key African betting markets , with more and more international operators searching for new customers and revenue streams and finding themselves coming up against entrenched competitors – ones like SportPesa . Active in Kenya, South Africa and Tanzania, SportPesa has been a major player in African iGaming for over a decade. But with more major multinationals like bet365 , Kaizen Gaming and Super Group expanding in Africa, is the firm worried about growing competition? Not at all, the firm’s Chief Commercial Officer, Jason Gibson , tells SBC News, ahead of his appearance at the SBC Summit in Lisbon. In an exclusive interview, Gibson shares his perspective on the highs, lows and future prospects of the African betting industry. SBC News: SportPesa was founded in Kenya over 10 years ago. What have been the most significant developments in the Kenyan betting market since then, in your view? Jason Gibson: The market has changed a huge amount since 2014, and technology has probably been the biggest driver of that. Customers have access to much better apps and websites than they did ten years ago, and that has opened the door to a much wider range of products, including casino games. But what is interesting for us is that, even with all of that change, some things have stayed very consistent. SportPesa was the first betting company to bring SMS and USSD betting to the market, and those are still popular ways for our customers to bet today. So yes, the technology has moved on, the casino offer has grown, and the app experience is much more advanced, but 10 years on, SMS and USSD betting are still important.",
+        "dateline": "2026-07-15 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There’s something of a rush underway across key African betting markets , with more and more international operators searching for new customers and revenue streams and finding themselves coming up against entrenched competitors – ones like SportPesa ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Active in Kenya, South Africa and Tanzania, SportPesa has been a major player in African iGaming for over a decade. But with more major multinationals like bet365 , Kaizen Gaming and Super Group expanding in Africa, is the firm worried about growing competition?"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "“We know these markets” – SportPesa confident it will stay ahead of competition across Africa",
+            "item": "https://cryptocasinomedia.com/press-releases/we-know-these-markets-sportpesa-confident-it-will-stay-ahead-of-competition-ac-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46699452",
+    "slug": "we-know-these-markets-sportpesa-confident-it-will-stay-ahead-of-competition-ac-2026",
+    "title": "“We know these markets” – SportPesa confident it will stay ahead of competition across Africa",
+    "publishedAt": "2026-07-15T09:00:00Z",
+    "modifiedAt": "2026-07-15T09:00:00Z",
+    "dateline": "2026-07-15 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/07/15/sportpesa-africa-sports-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Africa-technolgy-concept.jpg?v=3",
+    "excerpt": "There’s something of a rush underway across key African betting markets, with more and more international operators searching for new customers and revenue streams and finding themselves coming up against entrenched competitors – ones like SportPesa. Active in",
+    "lede": "There’s something of a rush underway across key African betting markets , with more and more international operators searching for new customers and revenue streams and finding themselves coming up against entrenched competitors – ones like SportPesa .",
+    "body": [
+      "There’s something of a rush underway across key African betting markets , with more and more international operators searching for new customers and revenue streams and finding themselves coming up against entrenched competitors – ones like SportPesa .",
+      "Active in Kenya, South Africa and Tanzania, SportPesa has been a major player in African iGaming for over a decade. But with more major multinationals like bet365 , Kaizen Gaming and Super Group expanding in Africa, is the firm worried about growing competition?",
+      "Not at all, the firm’s Chief Commercial Officer, Jason Gibson , tells SBC News, ahead of his appearance at the SBC Summit in Lisbon. In an exclusive interview, Gibson shares his perspective on the highs, lows and future prospects of the African betting industry.",
+      "SBC News: SportPesa was founded in Kenya over 10 years ago. What have been the most significant developments in the Kenyan betting market since then, in your view?",
+      "Jason Gibson: The market has changed a huge amount since 2014, and technology has probably been the biggest driver of that. Customers have access to much better apps and websites than they did ten years ago, and that has opened the door to a much wider range of products, including casino games.",
+      "But what is interesting for us is that, even with all of that change, some things have stayed very consistent. SportPesa was the first betting company to bring SMS and USSD betting to the market, and those are still popular ways for our customers to bet today. So yes, the technology has moved on, the casino offer has grown, and the app experience is much more advanced, but 10 years on, SMS and USSD betting are still important."
+    ]
+  }
+}

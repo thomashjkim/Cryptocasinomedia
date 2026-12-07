@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-set-to-drop-from-volatile-ftse100-index-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-set-to-drop-from-volatile-ftse100-index-2026/data.json",
+  "title": "Entain set to drop from volatile FTSE100 index — CryptoCasinoMedia",
+  "description": "City analysts expect Entain to be downgraded from the FTSE100 to the FTSE250 in the forthcoming quarterly review of the FTSE UK Index Series. Entain and volume housebuilder Persimmon are identified as the two companies most likely to leave the blue-chip index ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/London-Stock-Exchange-e1787823888854.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-set-to-drop-from-volatile-ftse100-index-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain set to drop from volatile FTSE100 index",
+        "description": "City analysts expect Entain to be downgraded from the FTSE100 to the FTSE250 in the forthcoming quarterly review of the FTSE UK Index Series. Entain and volume housebuilder Persimmon are identified as the two companies most likely to leave the blue-chip index ",
+        "datePublished": "2026-08-27T09:42:41Z",
+        "dateModified": "2026-08-27T09:42:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-set-to-drop-from-volatile-ftse100-index-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/London-Stock-Exchange-e1787823888854.jpg?v=3",
+          "caption": "Entain set to drop from volatile FTSE100 index",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "City analysts expect Entain to be downgraded from the FTSE100 to the FTSE250 in the forthcoming quarterly review of the FTSE UK Index Series . Entain and volume housebuilder Persimmon are identified as the two companies most likely to leave the blue-chip index when FTSE Russell completes its latest ranking of UK-listed companies by market capitalisation. The anticipated demotion follows a sustained decline in Entain’s valuation . Its shares currently trade at around 530p, approximately 42% below their 52-week high of 916p. On a year-to-date basis the share price decline is closer to 30%, with the stock having ended 2025 at approximately 767p. Investor sentiment towards Entain reflects wider concerns surrounding UK and European gambling PLCs, as operators contend with higher taxes across core markets. Investors have subsequently placed a higher demand on cost controls, savings and profitability. In the UK, Remote Gaming Duty increased from 21% to 40% in April , to be followed by a rise in General Betting Duty from 15% to 25% next April. Operators have also faced tougher tax and regulatory conditions in markets including the Netherlands, France and Germany.",
+        "dateline": "2026-08-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "City analysts expect Entain to be downgraded from the FTSE100 to the FTSE250 in the forthcoming quarterly review of the FTSE UK Index Series ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain and volume housebuilder Persimmon are identified as the two companies most likely to leave the blue-chip index when FTSE Russell completes its latest ranking of UK-listed companies by market capitalisation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain set to drop from volatile FTSE100 index",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-set-to-drop-from-volatile-ftse100-index-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66331781",
+    "slug": "entain-set-to-drop-from-volatile-ftse100-index-2026",
+    "title": "Entain set to drop from volatile FTSE100 index",
+    "publishedAt": "2026-08-27T09:42:41Z",
+    "modifiedAt": "2026-08-27T09:42:41Z",
+    "dateline": "2026-08-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/08/27/entain-ftse-100-index/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/London-Stock-Exchange-e1787823888854.jpg?v=3",
+    "excerpt": "City analysts expect Entain to be downgraded from the FTSE100 to the FTSE250 in the forthcoming quarterly review of the FTSE UK Index Series. Entain and volume housebuilder Persimmon are identified as the two companies most likely to leave the blue-chip index ",
+    "lede": "City analysts expect Entain to be downgraded from the FTSE100 to the FTSE250 in the forthcoming quarterly review of the FTSE UK Index Series .",
+    "body": [
+      "City analysts expect Entain to be downgraded from the FTSE100 to the FTSE250 in the forthcoming quarterly review of the FTSE UK Index Series .",
+      "Entain and volume housebuilder Persimmon are identified as the two companies most likely to leave the blue-chip index when FTSE Russell completes its latest ranking of UK-listed companies by market capitalisation.",
+      "The anticipated demotion follows a sustained decline in Entain’s valuation . Its shares currently trade at around 530p, approximately 42% below their 52-week high of 916p. On a year-to-date basis the share price decline is closer to 30%, with the stock having ended 2025 at approximately 767p.",
+      "Investor sentiment towards Entain reflects wider concerns surrounding UK and European gambling PLCs, as operators contend with higher taxes across core markets.",
+      "Investors have subsequently placed a higher demand on cost controls, savings and profitability.",
+      "In the UK, Remote Gaming Duty increased from 21% to 40% in April , to be followed by a rise in General Betting Duty from 15% to 25% next April. Operators have also faced tougher tax and regulatory conditions in markets including the Netherlands, France and Germany."
+    ]
+  }
+}

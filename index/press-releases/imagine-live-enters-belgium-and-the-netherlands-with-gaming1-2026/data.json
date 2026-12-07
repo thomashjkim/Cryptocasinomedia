@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/imagine-live-enters-belgium-and-the-netherlands-with-gaming1-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/imagine-live-enters-belgium-and-the-netherlands-with-gaming1-2026/data.json",
+  "title": "Imagine Live enters Belgium and the Netherlands with Gaming1 — CryptoCasinoMedia",
+  "description": "The partnership marks the live casino provider’s first operator agreement in both regulated European markets.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/Imagine-Live-Gaming1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/imagine-live-enters-belgium-and-the-netherlands-with-gaming1-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Imagine Live enters Belgium and the Netherlands with Gaming1",
+        "description": "The partnership marks the live casino provider’s first operator agreement in both regulated European markets.",
+        "datePublished": "2026-11-02T10:46:06Z",
+        "dateModified": "2026-11-02T10:46:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/imagine-live-enters-belgium-and-the-netherlands-with-gaming1-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/Imagine-Live-Gaming1.jpg?v=3",
+          "caption": "Imagine Live enters Belgium and the Netherlands with Gaming1",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The partnership marks the live casino provider’s first operator agreement in both regulated European markets. Press release.- Imagine Live has partnered with Gaming1 to launch its live casino portfolio in Belgium and the Netherlands , marking its first operator agreement in both markets. The partnership covers the integration of Imagine Live’s content into the Gaming1 group’s offering in the two countries, in accordance with the applicable requirements in each jurisdiction. Gaming1’s technological expertise and knowledge of local regulatory requirements are central to the collaboration. The two companies will work together to introduce the portfolio in line with each market’s requirements, with regulatory compliance and player protection remaining key priorities . The planned rollout covers live dealer games and game show formats, with the scope and timing of deployment to be determined for each market in accordance with applicable regulatory requirements. Imagine Live develops and produces its content across its own studios in Armenia, Romania and Spain, where it now operates more than 200 tables. Since its launch in 2022, the company has expanded its portfolio to 19 game types. Belgium and the Netherlands are the latest markets in Imagine Live’s European expansion. Securing Gaming1 as its first operator partner in both countries gives the company an important starting point as it looks to develop further relationships with licensed operators across the region.",
+        "dateline": "2026-11-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The partnership marks the live casino provider’s first operator agreement in both regulated European markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Imagine Live has partnered with Gaming1 to launch its live casino portfolio in Belgium and the Netherlands , marking its first operator agreement in both markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Imagine Live enters Belgium and the Netherlands with Gaming1",
+            "item": "https://cryptocasinomedia.com/press-releases/imagine-live-enters-belgium-and-the-netherlands-with-gaming1-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28865926",
+    "slug": "imagine-live-enters-belgium-and-the-netherlands-with-gaming1-2026",
+    "title": "Imagine Live enters Belgium and the Netherlands with Gaming1",
+    "publishedAt": "2026-11-02T10:46:06Z",
+    "modifiedAt": "2026-11-02T10:46:06Z",
+    "dateline": "2026-11-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/imagine-live-gaming1-belgium-netherlands",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/Imagine-Live-Gaming1.jpg?v=3",
+    "excerpt": "The partnership marks the live casino provider’s first operator agreement in both regulated European markets.",
+    "lede": "The partnership marks the live casino provider’s first operator agreement in both regulated European markets.",
+    "body": [
+      "The partnership marks the live casino provider’s first operator agreement in both regulated European markets.",
+      "Press release.- Imagine Live has partnered with Gaming1 to launch its live casino portfolio in Belgium and the Netherlands , marking its first operator agreement in both markets.",
+      "The partnership covers the integration of Imagine Live’s content into the Gaming1 group’s offering in the two countries, in accordance with the applicable requirements in each jurisdiction.",
+      "Gaming1’s technological expertise and knowledge of local regulatory requirements are central to the collaboration. The two companies will work together to introduce the portfolio in line with each market’s requirements, with regulatory compliance and player protection remaining key priorities .",
+      "The planned rollout covers live dealer games and game show formats, with the scope and timing of deployment to be determined for each market in accordance with applicable regulatory requirements. Imagine Live develops and produces its content across its own studios in Armenia, Romania and Spain, where it now operates more than 200 tables. Since its launch in 2022, the company has expanded its portfolio to 19 game types.",
+      "Belgium and the Netherlands are the latest markets in Imagine Live’s European expansion. Securing Gaming1 as its first operator partner in both countries gives the company an important starting point as it looks to develop further relationships with licensed operators across the region."
+    ]
+  }
+}

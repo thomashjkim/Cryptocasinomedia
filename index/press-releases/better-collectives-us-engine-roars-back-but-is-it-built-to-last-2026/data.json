@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/data.json",
+  "title": "Better Collective’s US engine roars back, but is it built to last? — CryptoCasinoMedia",
+  "description": "Better Collective’s H1 results arrived last week, showing its first period of reported growth since H1 2024, creating a moment of cautious relief for a company that has spent much of the past two years in transition. A 7% increase in group income to €175m, wit",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/maxresdefault-6a8dc17b74d3c-6ae072939e3bc.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Better Collective’s US engine roars back, but is it built to last?",
+        "description": "Better Collective’s H1 results arrived last week, showing its first period of reported growth since H1 2024, creating a moment of cautious relief for a company that has spent much of the past two years in transition. A 7% increase in group income to €175m, wit",
+        "datePublished": "2026-08-25T16:23:45Z",
+        "dateModified": "2026-08-25T16:23:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/maxresdefault-6a8dc17b74d3c-6ae072939e3bc.jpg?v=3",
+          "caption": "Better Collective’s US engine roars back, but is it built to last?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Better Collective’s H1 results arrived last week, showing its first period of reported growth since H1 2024, creating a moment of cautious relief for a company that has spent much of the past two years in transition. A 7% increase in group income to €175m, with EBITDA up 17% to €52m, driven almost entirely by a resurgent North American media portfolio. The turnaround comes as Better Collective’s leadership tells investors it has successfully reignited its US media engine. But the picture elsewhere in the business is far less rosy, with UK and Brazilian cost pressures continuing to weigh on bottom-line profit. On this episode of iGaming Daily, Charlie Horner sits down with SBC Editor-at-Large Ted Menmuir and SBC News Editor Ted Orme-Clay to unpack what the results really say about Better Collective’s direction of travel. “US media is by far outpacing Better Collective’s heritage portfolio in Europe and international,” Menmuir said, pointing to brands like The Action Network, Vegas Insider and RotoWire as the core of that growth. “It is the growth engine of the business. But how long can it just last on one vertical?” Part of that answer, both hosts agreed, lies in diversification.",
+        "dateline": "2026-08-25 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Better Collective’s H1 results arrived last week, showing its first period of reported growth since H1 2024, creating a moment of cautious relief for a company that has spent much of the past two years in transition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A 7% increase in group income to €175m, with EBITDA up 17% to €52m, driven almost entirely by a resurgent North American media portfolio. The turnaround comes as Better Collective’s leadership tells investors it has successfully reignited its US media engine."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Better Collective’s US engine roars back, but is it built to last?",
+            "item": "https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71115014",
+    "slug": "better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026",
+    "title": "Better Collective’s US engine roars back, but is it built to last?",
+    "publishedAt": "2026-08-25T16:23:45Z",
+    "modifiedAt": "2026-08-25T16:23:45Z",
+    "dateline": "2026-08-25 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/08/25/better-collectives-us-engine-roars-back-but-is-it-built-to-last/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/maxresdefault-6a8dc17b74d3c-6ae072939e3bc.jpg?v=3",
+    "excerpt": "Better Collective’s H1 results arrived last week, showing its first period of reported growth since H1 2024, creating a moment of cautious relief for a company that has spent much of the past two years in transition. A 7% increase in group income to €175m, wit",
+    "lede": "Better Collective’s H1 results arrived last week, showing its first period of reported growth since H1 2024, creating a moment of cautious relief for a company that has spent much of the past two years in transition.",
+    "body": [
+      "Better Collective’s H1 results arrived last week, showing its first period of reported growth since H1 2024, creating a moment of cautious relief for a company that has spent much of the past two years in transition.",
+      "A 7% increase in group income to €175m, with EBITDA up 17% to €52m, driven almost entirely by a resurgent North American media portfolio. The turnaround comes as Better Collective’s leadership tells investors it has successfully reignited its US media engine.",
+      "But the picture elsewhere in the business is far less rosy, with UK and Brazilian cost pressures continuing to weigh on bottom-line profit.",
+      "On this episode of iGaming Daily, Charlie Horner sits down with SBC Editor-at-Large Ted Menmuir and SBC News Editor Ted Orme-Clay to unpack what the results really say about Better Collective’s direction of travel.",
+      "“US media is by far outpacing Better Collective’s heritage portfolio in Europe and international,” Menmuir said, pointing to brands like The Action Network, Vegas Insider and RotoWire as the core of that growth. “It is the growth engine of the business. But how long can it just last on one vertical?”",
+      "Part of that answer, both hosts agreed, lies in diversification."
+    ]
+  }
+}

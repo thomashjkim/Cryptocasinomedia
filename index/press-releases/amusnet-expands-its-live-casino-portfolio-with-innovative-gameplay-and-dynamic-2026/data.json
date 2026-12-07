@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/data.json",
+  "title": "Amusnet expands its live casino portfolio with innovative gameplay and dynamic roulette — CryptoCasinoMedia",
+  "description": "Crazy Mine Live Slot introduces the company’s first two-tiered jackpot structure, while Virtual Dynamic Roulette offers multipliers of up to 4444x.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/live-casino-1200x800-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Amusnet expands its live casino portfolio with innovative gameplay and dynamic roulette",
+        "description": "Crazy Mine Live Slot introduces the company’s first two-tiered jackpot structure, while Virtual Dynamic Roulette offers multipliers of up to 4444x.",
+        "datePublished": "2026-11-02T11:32:48Z",
+        "dateModified": "2026-11-02T11:32:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/live-casino-1200x800-1.jpg?v=3",
+          "caption": "Amusnet expands its live casino portfolio with innovative gameplay and dynamic roulette",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Crazy Mine Live Slot introduces the company’s first two-tiered jackpot structure, while Virtual Dynamic Roulette offers multipliers of up to 4444x. Press release.- Amusnet continues to strengthen its live casino portfolio with distinctive gaming experiences that combine engaging mechanics, immersive presentation, and innovative reward structures. With Crazy Mine Live Slot and Virtual Dynamic Roulette , the company introduces new concepts designed to diversify operators’ offerings and bring fresh possibilities to live casino entertainment. Crazy Mine Live Slot takes players on an underground treasure hunt led by Grindie the Dwarf, a new character in the Amusnet portfolio. Combining a distinctive mining theme with feature-driven gameplay, the title introduces Amusnet’s first two-tiered jackpot structure within a single game in its live casino portfolio. The base game features the signature Jackpot Cards mechanic, while the Hold & Win bonus round incorporates a four-level static jackpot system. Grindie appears as an Expanding Wild Symbol , stretching across the entire reel and activating TNT to enhance winning potential. Three Minecart Gems introduce distinct mechanics: Mystery triggers jackpots and reveals additional rows, Multi boosts rewards with multipliers, and Collect gathers accumulated prize values. Additional features, including the Lucky Crystal and Axe Symbol, add further opportunities to activate game mechanics and expand the grid. During the Hold & Win bonus round, the game transitions to a 5×6 grid, with up to three additional rows available to unlock. Fast-paced five-spin rounds and configurable autoplay options complete the experience. Virtual Dynamic Roulette brings a flexible approach to roulette gameplay, combining six dynamic paytable options within a single title. Featuring multipliers of 36x, 72x, 120x, 500x, 2000x, and 4444x, the game offers a range of betting experiences and potential payouts of up to 4444x. This configuration adds versatility to the roulette portfolio, enabling operators to offer players more choice within one game. Together, these releases reflect Amusnet ’s continued focus on developing high-quality live casino content through distinctive concepts, engaging gameplay mechanics, and flexible gaming experiences. By expanding its portfolio across live slot entertainment and roulette, Amusnet continues to provide operators with new opportunities to differentiate their offerings and enhance their casino content mix.",
+        "dateline": "2026-11-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Crazy Mine Live Slot introduces the company’s first two-tiered jackpot structure, while Virtual Dynamic Roulette offers multipliers of up to 4444x."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Amusnet continues to strengthen its live casino portfolio with distinctive gaming experiences that combine engaging mechanics, immersive presentation, and innovative reward structures. With Crazy Mine Live Slot and Virtual Dynamic Roulette , the company introduces new concepts designed to diversify operators’ offerings and bring fresh possibilities to live casino entertainment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Amusnet expands its live casino portfolio with innovative gameplay and dynamic roulette",
+            "item": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1791912",
+    "slug": "amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026",
+    "title": "Amusnet expands its live casino portfolio with innovative gameplay and dynamic roulette",
+    "publishedAt": "2026-11-02T11:32:48Z",
+    "modifiedAt": "2026-11-02T11:32:48Z",
+    "dateline": "2026-11-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/amusnet-live-casino-new-games",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/live-casino-1200x800-1.jpg?v=3",
+    "excerpt": "Crazy Mine Live Slot introduces the company’s first two-tiered jackpot structure, while Virtual Dynamic Roulette offers multipliers of up to 4444x.",
+    "lede": "Crazy Mine Live Slot introduces the company’s first two-tiered jackpot structure, while Virtual Dynamic Roulette offers multipliers of up to 4444x.",
+    "body": [
+      "Crazy Mine Live Slot introduces the company’s first two-tiered jackpot structure, while Virtual Dynamic Roulette offers multipliers of up to 4444x.",
+      "Press release.- Amusnet continues to strengthen its live casino portfolio with distinctive gaming experiences that combine engaging mechanics, immersive presentation, and innovative reward structures. With Crazy Mine Live Slot and Virtual Dynamic Roulette , the company introduces new concepts designed to diversify operators’ offerings and bring fresh possibilities to live casino entertainment.",
+      "Crazy Mine Live Slot takes players on an underground treasure hunt led by Grindie the Dwarf, a new character in the Amusnet portfolio. Combining a distinctive mining theme with feature-driven gameplay, the title introduces Amusnet’s first two-tiered jackpot structure within a single game in its live casino portfolio. The base game features the signature Jackpot Cards mechanic, while the Hold & Win bonus round incorporates a four-level static jackpot system.",
+      "Grindie appears as an Expanding Wild Symbol , stretching across the entire reel and activating TNT to enhance winning potential. Three Minecart Gems introduce distinct mechanics: Mystery triggers jackpots and reveals additional rows, Multi boosts rewards with multipliers, and Collect gathers accumulated prize values. Additional features, including the Lucky Crystal and Axe Symbol, add further opportunities to activate game mechanics and expand the grid. During the Hold & Win bonus round, the game transitions to a 5×6 grid, with up to three additional rows available to unlock. Fast-paced five-spin rounds and configurable autoplay options complete the experience.",
+      "Virtual Dynamic Roulette brings a flexible approach to roulette gameplay, combining six dynamic paytable options within a single title. Featuring multipliers of 36x, 72x, 120x, 500x, 2000x, and 4444x, the game offers a range of betting experiences and potential payouts of up to 4444x. This configuration adds versatility to the roulette portfolio, enabling operators to offer players more choice within one game.",
+      "Together, these releases reflect Amusnet ’s continued focus on developing high-quality live casino content through distinctive concepts, engaging gameplay mechanics, and flexible gaming experiences. By expanding its portfolio across live slot entertainment and roulette, Amusnet continues to provide operators with new opportunities to differentiate their offerings and enhance their casino content mix."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/data.json",
+  "title": "Bally’s Intralot debt remains formidable as evoke takeover nears — CryptoCasinoMedia",
+  "description": "Bally’s Intralot has declared adjusted net debt of over €1.6bn as it presses ahead with its acquisition of William Hill and Mr Green parent company evoke. Publishing its H1 2026 financial results this week, the group revealed that debt had increased by around ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Man-carrying-a-boulder-e1788255142935.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Intralot debt remains formidable as evoke takeover nears",
+        "description": "Bally’s Intralot has declared adjusted net debt of over €1.6bn as it presses ahead with its acquisition of William Hill and Mr Green parent company evoke. Publishing its H1 2026 financial results this week, the group revealed that debt had increased by around ",
+        "datePublished": "2026-09-01T08:00:00Z",
+        "dateModified": "2026-09-01T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Man-carrying-a-boulder-e1788255142935.jpg?v=3",
+          "caption": "Bally’s Intralot debt remains formidable as evoke takeover nears",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Bally’s Intralot has declared adjusted net debt of over €1.6bn as it presses ahead with its acquisition of William Hill and Mr Green parent compan y evoke . Publishing its H1 2026 financial results this week, the group revealed that debt had increased by around €135m from the year prior, largely driven by a €86m payment relating to its electronic gaming machine licence in Victoria, Australia. A further €20.5m came from investing activities, €675m from net interest payments, €20.8m from treasury share transactions and €14.5m from transaction fees and bond issuance costs. Although it amounted to just €20.5m of adjusted net debt, investment has been a particularly significant area for Bally’s Intralot over the past year. The firm was formed via M&A in July 2025 when Intralot acquired Bally’s International Interactive (BII), the international B2B assets of Bally’s Corporation . Bally’s Corporation subsequently became a major shareholder in the new business, and Robeson Reeves , the American firm’s Chief Executive Officer, later took on the same leadership role at the newly formed, Athens Euronext-listed Bally’s Intralot. One year down the line, Bally’s Intralot has revealed that BII contributed €377.6m to group revenue and €132.8m to adjusted EBITDA over the past six months. Due to the Bally’s Intralot merger taking place last July, there are no year-over-year comparatives.",
+        "dateline": "2026-09-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s Intralot has declared adjusted net debt of over €1.6bn as it presses ahead with its acquisition of William Hill and Mr Green parent compan y evoke ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Publishing its H1 2026 financial results this week, the group revealed that debt had increased by around €135m from the year prior, largely driven by a €86m payment relating to its electronic gaming machine licence in Victoria, Australia."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Intralot debt remains formidable as evoke takeover nears",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15653080",
+    "slug": "ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026",
+    "title": "Bally’s Intralot debt remains formidable as evoke takeover nears",
+    "publishedAt": "2026-09-01T08:00:00Z",
+    "modifiedAt": "2026-09-01T08:00:00Z",
+    "dateline": "2026-09-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/01/ballys-intralot-evoke-debt/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Man-carrying-a-boulder-e1788255142935.jpg?v=3",
+    "excerpt": "Bally’s Intralot has declared adjusted net debt of over €1.6bn as it presses ahead with its acquisition of William Hill and Mr Green parent company evoke. Publishing its H1 2026 financial results this week, the group revealed that debt had increased by around ",
+    "lede": "Bally’s Intralot has declared adjusted net debt of over €1.6bn as it presses ahead with its acquisition of William Hill and Mr Green parent compan y evoke .",
+    "body": [
+      "Bally’s Intralot has declared adjusted net debt of over €1.6bn as it presses ahead with its acquisition of William Hill and Mr Green parent compan y evoke .",
+      "Publishing its H1 2026 financial results this week, the group revealed that debt had increased by around €135m from the year prior, largely driven by a €86m payment relating to its electronic gaming machine licence in Victoria, Australia.",
+      "A further €20.5m came from investing activities, €675m from net interest payments, €20.8m from treasury share transactions and €14.5m from transaction fees and bond issuance costs.",
+      "Although it amounted to just €20.5m of adjusted net debt, investment has been a particularly significant area for Bally’s Intralot over the past year. The firm was formed via M&A in July 2025 when Intralot acquired Bally’s International Interactive (BII), the international B2B assets of Bally’s Corporation .",
+      "Bally’s Corporation subsequently became a major shareholder in the new business, and Robeson Reeves , the American firm’s Chief Executive Officer, later took on the same leadership role at the newly formed, Athens Euronext-listed Bally’s Intralot.",
+      "One year down the line, Bally’s Intralot has revealed that BII contributed €377.6m to group revenue and €132.8m to adjusted EBITDA over the past six months. Due to the Bally’s Intralot merger taking place last July, there are no year-over-year comparatives."
+    ]
+  }
+}

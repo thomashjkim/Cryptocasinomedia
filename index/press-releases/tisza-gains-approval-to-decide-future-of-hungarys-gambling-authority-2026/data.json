@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tisza-gains-approval-to-decide-future-of-hungarys-gambling-authority-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tisza-gains-approval-to-decide-future-of-hungarys-gambling-authority-2026/data.json",
+  "title": "TISZA gains approval to decide future of Hungary’s gambling authority — CryptoCasinoMedia",
+  "description": "In Hungary, Parliament is moving towards the reorganisation of the governance of gambling licences, privileges and concessions led by the TISZA government. On Friday, 2 October, Parliament approved to reduce or limit the powers of the Supervisory Authority for",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Budapest-Hungary.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tisza-gains-approval-to-decide-future-of-hungarys-gambling-authority-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TISZA gains approval to decide future of Hungary’s gambling authority",
+        "description": "In Hungary, Parliament is moving towards the reorganisation of the governance of gambling licences, privileges and concessions led by the TISZA government. On Friday, 2 October, Parliament approved to reduce or limit the powers of the Supervisory Authority for",
+        "datePublished": "2026-10-05T07:30:00Z",
+        "dateModified": "2026-10-05T07:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tisza-gains-approval-to-decide-future-of-hungarys-gambling-authority-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Budapest-Hungary.jpg?v=3",
+          "caption": "TISZA gains approval to decide future of Hungary’s gambling authority",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In Hungary, Parliament is moving towards the reorganisation of the governance of gambling licences, privileges and concessions led by the TISZA government. On Friday, 2 October, Parliament approved to reduce or limit the powers of the Supervisory Authority for Regulated Activities (SZTFH) and to dismantle its Concessions Council . The move points towards a review of the under-scrutiny agency, and a possible termination of its authoritative powers on gaming licences, a measure sought by PM Péter Magyar and Finance Minister András Kármán. The measure passed with 135 votes in favour, 46 against and six abstentions, primarily passed by TISZA members and its commanding two-thirds supermajority in Hungary’s National Asse m bly. Established in 2021, SZTFH oversees gambling alongside tobacco, mining, cybersecurity and other regulated activities. Its wide remit has placed it within the TISZA government’s broader examination of state institutions. The decision brings forward growing speculation of a broader institutional overhaul of gambling licences. The review of the duties of the SZTFH, an agency that faces backlash of cronyism over its handling of gaming concessions under the Fidesz government of Viktor Orban .",
+        "dateline": "2026-10-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Hungary, Parliament is moving towards the reorganisation of the governance of gambling licences, privileges and concessions led by the TISZA government."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, 2 October, Parliament approved to reduce or limit the powers of the Supervisory Authority for Regulated Activities (SZTFH) and to dismantle its Concessions Council ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TISZA gains approval to decide future of Hungary’s gambling authority",
+            "item": "https://cryptocasinomedia.com/press-releases/tisza-gains-approval-to-decide-future-of-hungarys-gambling-authority-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2967287",
+    "slug": "tisza-gains-approval-to-decide-future-of-hungarys-gambling-authority-2026",
+    "title": "TISZA gains approval to decide future of Hungary’s gambling authority",
+    "publishedAt": "2026-10-05T07:30:00Z",
+    "modifiedAt": "2026-10-05T07:30:00Z",
+    "dateline": "2026-10-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/10/05/tisza-hungary-gambling-authority/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Budapest-Hungary.jpg?v=3",
+    "excerpt": "In Hungary, Parliament is moving towards the reorganisation of the governance of gambling licences, privileges and concessions led by the TISZA government. On Friday, 2 October, Parliament approved to reduce or limit the powers of the Supervisory Authority for",
+    "lede": "In Hungary, Parliament is moving towards the reorganisation of the governance of gambling licences, privileges and concessions led by the TISZA government.",
+    "body": [
+      "In Hungary, Parliament is moving towards the reorganisation of the governance of gambling licences, privileges and concessions led by the TISZA government.",
+      "On Friday, 2 October, Parliament approved to reduce or limit the powers of the Supervisory Authority for Regulated Activities (SZTFH) and to dismantle its Concessions Council .",
+      "The move points towards a review of the under-scrutiny agency, and a possible termination of its authoritative powers on gaming licences, a measure sought by PM Péter Magyar and Finance Minister András Kármán.",
+      "The measure passed with 135 votes in favour, 46 against and six abstentions, primarily passed by TISZA members and its commanding two-thirds supermajority in Hungary’s National Asse m bly.",
+      "Established in 2021, SZTFH oversees gambling alongside tobacco, mining, cybersecurity and other regulated activities. Its wide remit has placed it within the TISZA government’s broader examination of state institutions.",
+      "The decision brings forward growing speculation of a broader institutional overhaul of gambling licences. The review of the duties of the SZTFH, an agency that faces backlash of cronyism over its handling of gaming concessions under the Fidesz government of Viktor Orban ."
+    ]
+  }
+}

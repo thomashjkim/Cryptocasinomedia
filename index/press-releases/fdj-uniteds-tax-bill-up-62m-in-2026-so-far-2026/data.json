@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/data.json",
+  "title": "FDJ United’s tax bill up €62m in 2026 so far — CryptoCasinoMedia",
+  "description": "Dutch and British headwinds are continuing to drag down FDJ United, with the group putting its faith in action plans in two nations which have emerged as two of the most troubled gambling markets in western Europe. The French gambling group detailed in its yea",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/French-flag-and-euros-e1792662745285.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FDJ United’s tax bill up €62m in 2026 so far",
+        "description": "Dutch and British headwinds are continuing to drag down FDJ United, with the group putting its faith in action plans in two nations which have emerged as two of the most troubled gambling markets in western Europe. The French gambling group detailed in its yea",
+        "datePublished": "2026-10-22T08:00:00Z",
+        "dateModified": "2026-10-22T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/French-flag-and-euros-e1792662745285.jpg?v=3",
+          "caption": "FDJ United’s tax bill up €62m in 2026 so far",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Dutch and British headwinds are continuing to drag down FDJ United , with the group putting its faith in action plans in two nations which have emerged as two of the most troubled gambling markets in western Europe . The French gambling group detailed in its year-to-date (YTD) accounts, published following market closure in Paris late yesterday afternoon, that gross gaming revenue (GGR) would have risen by 5.7% had the Netherlands and UK been excluded from reporting. Action plans have been implemented in both markets, which FDJ United hopes will allow for a gradual improvement in performance. The group’s main asset in both markets is the Unibet sportsbook, while the 32red online casino is also active in the UK, with both integrated into FDJ United’s business in 2024 via the acquisition of Sweden’s Kindred Group . Overall, FDJ’s revenue over the nine month period between January-September 2026 declined 5.6% to €2.57bn (£2.15bn), while GGR dropped 2.8% to €6.26bn. Once again, high gaming taxes have continued to hound the company – with rates of 59.3% on online betting GGR in France , 37.8% on all online gaming GGR in the Netherlands, and 40% on online casino GGR in the UK .",
+        "dateline": "2026-10-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dutch and British headwinds are continuing to drag down FDJ United , with the group putting its faith in action plans in two nations which have emerged as two of the most troubled gambling markets in western Europe ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The French gambling group detailed in its year-to-date (YTD) accounts, published following market closure in Paris late yesterday afternoon, that gross gaming revenue (GGR) would have risen by 5.7% had the Netherlands and UK been excluded from reporting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FDJ United’s tax bill up €62m in 2026 so far",
+            "item": "https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-95760089",
+    "slug": "fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026",
+    "title": "FDJ United’s tax bill up €62m in 2026 so far",
+    "publishedAt": "2026-10-22T08:00:00Z",
+    "modifiedAt": "2026-10-22T08:00:00Z",
+    "dateline": "2026-10-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/22/fdj-united-2026-tax/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/French-flag-and-euros-e1792662745285.jpg?v=3",
+    "excerpt": "Dutch and British headwinds are continuing to drag down FDJ United, with the group putting its faith in action plans in two nations which have emerged as two of the most troubled gambling markets in western Europe. The French gambling group detailed in its yea",
+    "lede": "Dutch and British headwinds are continuing to drag down FDJ United , with the group putting its faith in action plans in two nations which have emerged as two of the most troubled gambling markets in western Europe .",
+    "body": [
+      "Dutch and British headwinds are continuing to drag down FDJ United , with the group putting its faith in action plans in two nations which have emerged as two of the most troubled gambling markets in western Europe .",
+      "The French gambling group detailed in its year-to-date (YTD) accounts, published following market closure in Paris late yesterday afternoon, that gross gaming revenue (GGR) would have risen by 5.7% had the Netherlands and UK been excluded from reporting.",
+      "Action plans have been implemented in both markets, which FDJ United hopes will allow for a gradual improvement in performance.",
+      "The group’s main asset in both markets is the Unibet sportsbook, while the 32red online casino is also active in the UK, with both integrated into FDJ United’s business in 2024 via the acquisition of Sweden’s Kindred Group .",
+      "Overall, FDJ’s revenue over the nine month period between January-September 2026 declined 5.6% to €2.57bn (£2.15bn), while GGR dropped 2.8% to €6.26bn.",
+      "Once again, high gaming taxes have continued to hound the company – with rates of 59.3% on online betting GGR in France , 37.8% on all online gaming GGR in the Netherlands, and 40% on online casino GGR in the UK ."
+    ]
+  }
+}

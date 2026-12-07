@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gamcare-warns-world-cup-could-trigger-rise-in-online-gambling-harm-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamcare-warns-world-cup-could-trigger-rise-in-online-gambling-harm-2026/data.json",
+  "title": "GamCare Warns World Cup Could Trigger Rise in Online Gambling Harm — CryptoCasinoMedia",
+  "description": "The charity reported an 11% increase in National Gambling Helpline contacts following the 2022 World Cup. It warns that young adults may be particularly vulnerable during this summer’s tournament. GamCare has warned that the 2026 FIFA World Cup could lead to a",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/world-cup-fan-watching-football-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gamcare-warns-world-cup-could-trigger-rise-in-online-gambling-harm-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GamCare Warns World Cup Could Trigger Rise in Online Gambling Harm",
+        "description": "The charity reported an 11% increase in National Gambling Helpline contacts following the 2022 World Cup. It warns that young adults may be particularly vulnerable during this summer’s tournament. GamCare has warned that the 2026 FIFA World Cup could lead to a",
+        "datePublished": "2026-06-11T14:55:01Z",
+        "dateModified": "2026-06-11T14:55:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gamcare-warns-world-cup-could-trigger-rise-in-online-gambling-harm-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/world-cup-fan-watching-football-.jpg?v=3",
+          "caption": "GamCare Warns World Cup Could Trigger Rise in Online Gambling Harm",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The charity reported an 11% increase in National Gambling Helpline contacts following the 2022 World Cup . It warns that young adults may be particularly vulnerable during this summer’s tournament. GamCare has warned that the 2026 FIFA World Cup could lead to an increase in gambling-related harm, citing an 11% increase in National Gambling Helpline contacts following the 2022 tournament and a post-pandemic high in online gambling-related support requests. According to the charity, which operates the U.K. National Gambling Helpline, 81.5% of the 3,053 people who disclosed a form of gambling while seeking support in 2026 cited online gambling. The figure represents the highest proportion recorded since 2021. GamCare said major sporting tournaments have historically coincided with increased demand for support services. The charity reported that contacts to the National Gambling Helpline rose from 8,802 in December 2022 to 9,742 in January 2023. The figures represent an 11% month-on-month increase following the World Cup in Qatar. Ahead of this year’s tournament, GamCare warned that an expanded schedule and additional opportunities to gamble online could create risks for people already experiencing gambling-related harm.",
+        "dateline": "2026-06-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The charity reported an 11% increase in National Gambling Helpline contacts following the 2022 World Cup . It warns that young adults may be particularly vulnerable during this summer’s tournament."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GamCare has warned that the 2026 FIFA World Cup could lead to an increase in gambling-related harm, citing an 11% increase in National Gambling Helpline contacts following the 2022 tournament and a post-pandemic high in online gambling-related support requests."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GamCare Warns World Cup Could Trigger Rise in Online Gambling Harm",
+            "item": "https://cryptocasinomedia.com/press-releases/gamcare-warns-world-cup-could-trigger-rise-in-online-gambling-harm-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59876517",
+    "slug": "gamcare-warns-world-cup-could-trigger-rise-in-online-gambling-harm-2026",
+    "title": "GamCare Warns World Cup Could Trigger Rise in Online Gambling Harm",
+    "publishedAt": "2026-06-11T14:55:01Z",
+    "modifiedAt": "2026-06-11T14:55:01Z",
+    "dateline": "2026-06-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/166532/gamcare-world-cup-online-gambling-harm-warning",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/world-cup-fan-watching-football-.jpg?v=3",
+    "excerpt": "The charity reported an 11% increase in National Gambling Helpline contacts following the 2022 World Cup. It warns that young adults may be particularly vulnerable during this summer’s tournament. GamCare has warned that the 2026 FIFA World Cup could lead to a",
+    "lede": "The charity reported an 11% increase in National Gambling Helpline contacts following the 2022 World Cup . It warns that young adults may be particularly vulnerable during this summer’s tournament.",
+    "body": [
+      "The charity reported an 11% increase in National Gambling Helpline contacts following the 2022 World Cup . It warns that young adults may be particularly vulnerable during this summer’s tournament.",
+      "GamCare has warned that the 2026 FIFA World Cup could lead to an increase in gambling-related harm, citing an 11% increase in National Gambling Helpline contacts following the 2022 tournament and a post-pandemic high in online gambling-related support requests.",
+      "According to the charity, which operates the U.K. National Gambling Helpline, 81.5% of the 3,053 people who disclosed a form of gambling while seeking support in 2026 cited online gambling. The figure represents the highest proportion recorded since 2021.",
+      "GamCare said major sporting tournaments have historically coincided with increased demand for support services.",
+      "The charity reported that contacts to the National Gambling Helpline rose from 8,802 in December 2022 to 9,742 in January 2023. The figures represent an 11% month-on-month increase following the World Cup in Qatar.",
+      "Ahead of this year’s tournament, GamCare warned that an expanded schedule and additional opportunities to gamble online could create risks for people already experiencing gambling-related harm."
+    ]
+  }
+}

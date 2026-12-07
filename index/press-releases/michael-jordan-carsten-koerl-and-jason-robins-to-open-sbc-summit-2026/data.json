@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michael-jordan-carsten-koerl-and-jason-robins-to-open-sbc-summit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michael-jordan-carsten-koerl-and-jason-robins-to-open-sbc-summit-2026/data.json",
+  "title": "Michael Jordan, Carsten Koerl, and Jason Robins to Open SBC Summit 2026 — CryptoCasinoMedia",
+  "description": "SBC Summit 2026 to Host Landmark Leadership Keynote Featuring Sports Business Titans Michael Jordan, Carsten Koerl, and Jason Robins Lisbon, Portugal — SBC Summit 2026 will host one of the most high-profile keynote sessions ever staged in Europe by bringing to",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/PR_-1920-x-1080.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michael-jordan-carsten-koerl-and-jason-robins-to-open-sbc-summit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michael Jordan, Carsten Koerl, and Jason Robins to Open SBC Summit 2026",
+        "description": "SBC Summit 2026 to Host Landmark Leadership Keynote Featuring Sports Business Titans Michael Jordan, Carsten Koerl, and Jason Robins Lisbon, Portugal — SBC Summit 2026 will host one of the most high-profile keynote sessions ever staged in Europe by bringing to",
+        "datePublished": "2026-07-06T09:00:00Z",
+        "dateModified": "2026-07-06T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michael-jordan-carsten-koerl-and-jason-robins-to-open-sbc-summit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/PR_-1920-x-1080.jpg?v=3",
+          "caption": "Michael Jordan, Carsten Koerl, and Jason Robins to Open SBC Summit 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC Summit 2026 to Host Landmark Leadership Keynote Featuring Sports Business Titans Michael Jordan, Carsten Koerl, and Jason Robins Lisbon, Portugal — SBC Summit 2026 will host one of the most high-profile keynote sessions ever staged in Europe by bringing together three of the most influential figures in global sports business: Basketball icon, investor, and philanthropist Michael Jordan, Sportradar founder and CEO Carsten Koerl, and DraftKings co-founder, CEO, and chairman of the board Jason Robins, hosted by former Sky Sports News presenter, broadcaster, and journalist, Kirsty Gallacher. The headline keynote, titled “Leadership in Sports Business,” will take place on Tuesday 29 September on the first day of SBC Summit 2026 in Lisbon and will explore the evolution of sports, technology, media, data, and fan engagement through the perspective of three leaders who have helped shape the modern sports ecosystem. As part of the discussion, the connection between sports betting and iGaming will be examined, highlighting how the two sectors are increasingly operating in parallel and in collaboration. Broader leadership themes will also be explored including building global businesses at scale, decision‑making under pressure, and how leaders navigate change across fast‑moving sports and technology markets. SBC CEO and Founder Rasmus Sojmark described the session as a defining moment for the event. “This is the kind of conversation that transcends our industry,” said Sojmark. “To have Michael Jordan, Carsten Koerl, and Jason Robins on stage together is something truly special. These are individuals who have each changed the way people engage with sports and business in completely different ways — through performance, technology, innovation, and vision. Bringing them together at SBC Summit reflects both the scale of where this industry is today and where it is heading.”",
+        "dateline": "2026-07-06 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit 2026 to Host Landmark Leadership Keynote Featuring Sports Business Titans Michael Jordan, Carsten Koerl, and Jason Robins"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lisbon, Portugal — SBC Summit 2026 will host one of the most high-profile keynote sessions ever staged in Europe by bringing together three of the most influential figures in global sports business: Basketball icon, investor, and philanthropist Michael Jordan, Sportradar founder and CEO Carsten Koerl, and DraftKings co-founder, CEO, and chairman of the board Jason Robins, hosted by former Sky Sports News presenter, broadcaster, and journalist, Kirsty Gallacher."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michael Jordan, Carsten Koerl, and Jason Robins to Open SBC Summit 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/michael-jordan-carsten-koerl-and-jason-robins-to-open-sbc-summit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63067404",
+    "slug": "michael-jordan-carsten-koerl-and-jason-robins-to-open-sbc-summit-2026",
+    "title": "Michael Jordan, Carsten Koerl, and Jason Robins to Open SBC Summit 2026",
+    "publishedAt": "2026-07-06T09:00:00Z",
+    "modifiedAt": "2026-07-06T09:00:00Z",
+    "dateline": "2026-07-06 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/07/06/michael-jordan-carsten-koerl-jason-robins-sbc-summit-2026-keynote/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/PR_-1920-x-1080.jpg?v=3",
+    "excerpt": "SBC Summit 2026 to Host Landmark Leadership Keynote Featuring Sports Business Titans Michael Jordan, Carsten Koerl, and Jason Robins Lisbon, Portugal — SBC Summit 2026 will host one of the most high-profile keynote sessions ever staged in Europe by bringing to",
+    "lede": "SBC Summit 2026 to Host Landmark Leadership Keynote Featuring Sports Business Titans Michael Jordan, Carsten Koerl, and Jason Robins",
+    "body": [
+      "SBC Summit 2026 to Host Landmark Leadership Keynote Featuring Sports Business Titans Michael Jordan, Carsten Koerl, and Jason Robins",
+      "Lisbon, Portugal — SBC Summit 2026 will host one of the most high-profile keynote sessions ever staged in Europe by bringing together three of the most influential figures in global sports business: Basketball icon, investor, and philanthropist Michael Jordan, Sportradar founder and CEO Carsten Koerl, and DraftKings co-founder, CEO, and chairman of the board Jason Robins, hosted by former Sky Sports News presenter, broadcaster, and journalist, Kirsty Gallacher.",
+      "The headline keynote, titled “Leadership in Sports Business,” will take place on Tuesday 29 September on the first day of SBC Summit 2026 in Lisbon and will explore the evolution of sports, technology, media, data, and fan engagement through the perspective of three leaders who have helped shape the modern sports ecosystem.",
+      "As part of the discussion, the connection between sports betting and iGaming will be examined, highlighting how the two sectors are increasingly operating in parallel and in collaboration. Broader leadership themes will also be explored including building global businesses at scale, decision‑making under pressure, and how leaders navigate change across fast‑moving sports and technology markets.",
+      "SBC CEO and Founder Rasmus Sojmark described the session as a defining moment for the event.",
+      "“This is the kind of conversation that transcends our industry,” said Sojmark. “To have Michael Jordan, Carsten Koerl, and Jason Robins on stage together is something truly special. These are individuals who have each changed the way people engage with sports and business in completely different ways — through performance, technology, innovation, and vision. Bringing them together at SBC Summit reflects both the scale of where this industry is today and where it is heading.”"
+    ]
+  }
+}

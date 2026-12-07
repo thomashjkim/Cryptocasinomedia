@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/washington-court-grants-preliminary-injunction-against-kalshi-rejects-federal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/washington-court-grants-preliminary-injunction-against-kalshi-rejects-federal-2026/data.json",
+  "title": "Washington Court Grants Preliminary Injunction Against Kalshi, Rejects Federal Preemption Arguments — CryptoCasinoMedia",
+  "description": "The court found Washington is likely to succeed on claims that Kalshi’s event contracts violate state gambling laws, rejecting the operator’s argument that federal law preempts state enforcement. A Washington state judge has granted a preliminary injunction ag",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/washington-court-preliminary-injunction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/washington-court-grants-preliminary-injunction-against-kalshi-rejects-federal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Washington Court Grants Preliminary Injunction Against Kalshi, Rejects Federal Preemption Arguments",
+        "description": "The court found Washington is likely to succeed on claims that Kalshi’s event contracts violate state gambling laws, rejecting the operator’s argument that federal law preempts state enforcement. A Washington state judge has granted a preliminary injunction ag",
+        "datePublished": "2026-07-21T08:05:50Z",
+        "dateModified": "2026-07-21T08:05:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/washington-court-grants-preliminary-injunction-against-kalshi-rejects-federal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/washington-court-preliminary-injunction-.jpg?v=3",
+          "caption": "Washington Court Grants Preliminary Injunction Against Kalshi, Rejects Federal Preemption Arguments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The court found Washington is likely to succeed on claims that Kalshi’s event contracts violate state gambling laws, rejecting the operator’s argument that federal law preempts state enforcement. A Washington state judge has granted a preliminary injunction against Kalshi. The court found that the state is likely to succeed on multiple claims alleging that the prediction market operator’s sports-event contracts violate Washington gambling laws and that the Commodity Exchange Act (CEA) does not preempt them. Excerpts from the order, first shared by gambling attorney Daniel Wallach on X , show the court repeatedly characterized Kalshi’s offerings as illegal gambling. The judge concluded: Kalshi transacts business in King County by offering, operating, conducting, marketing, promoting, and/or distributing unlicensed and illegal gambling activities, including, without limitation, illegal gambling games, bookmaking, and professional gambling with respect to betting on sports, elections, politics, entertainment, culture, and mentions markets (collectively, Illegal Gambling Activities).” Kalshi knowingly accepts and receives money from Washington consumers through its online betting platform. By facilitating wagers and collecting fees, Kalshi profits from its betting platform.” According to Wallach, courts have now issued 23 decisions on requests for preliminary injunctions or temporary restraining orders in prediction market cases, with states prevailing in 19 of them.",
+        "dateline": "2026-07-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The court found Washington is likely to succeed on claims that Kalshi’s event contracts violate state gambling laws, rejecting the operator’s argument that federal law preempts state enforcement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Washington state judge has granted a preliminary injunction against Kalshi. The court found that the state is likely to succeed on multiple claims alleging that the prediction market operator’s sports-event contracts violate Washington gambling laws and that the Commodity Exchange Act (CEA) does not preempt them."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Washington Court Grants Preliminary Injunction Against Kalshi, Rejects Federal Preemption Arguments",
+            "item": "https://cryptocasinomedia.com/press-releases/washington-court-grants-preliminary-injunction-against-kalshi-rejects-federal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79066761",
+    "slug": "washington-court-grants-preliminary-injunction-against-kalshi-rejects-federal-2026",
+    "title": "Washington Court Grants Preliminary Injunction Against Kalshi, Rejects Federal Preemption Arguments",
+    "publishedAt": "2026-07-21T08:05:50Z",
+    "modifiedAt": "2026-07-21T08:05:50Z",
+    "dateline": "2026-07-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/175782/washington-preliminary-injunction-kalshi",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/washington-court-preliminary-injunction-.jpg?v=3",
+    "excerpt": "The court found Washington is likely to succeed on claims that Kalshi’s event contracts violate state gambling laws, rejecting the operator’s argument that federal law preempts state enforcement. A Washington state judge has granted a preliminary injunction ag",
+    "lede": "The court found Washington is likely to succeed on claims that Kalshi’s event contracts violate state gambling laws, rejecting the operator’s argument that federal law preempts state enforcement.",
+    "body": [
+      "The court found Washington is likely to succeed on claims that Kalshi’s event contracts violate state gambling laws, rejecting the operator’s argument that federal law preempts state enforcement.",
+      "A Washington state judge has granted a preliminary injunction against Kalshi. The court found that the state is likely to succeed on multiple claims alleging that the prediction market operator’s sports-event contracts violate Washington gambling laws and that the Commodity Exchange Act (CEA) does not preempt them.",
+      "Excerpts from the order, first shared by gambling attorney Daniel Wallach on X , show the court repeatedly characterized Kalshi’s offerings as illegal gambling. The judge concluded:",
+      "Kalshi transacts business in King County by offering, operating, conducting, marketing, promoting, and/or distributing unlicensed and illegal gambling activities, including, without limitation, illegal gambling games, bookmaking, and professional gambling with respect to betting on sports, elections, politics, entertainment, culture, and mentions markets (collectively, Illegal Gambling Activities).”",
+      "Kalshi knowingly accepts and receives money from Washington consumers through its online betting platform. By facilitating wagers and collecting fees, Kalshi profits from its betting platform.”",
+      "According to Wallach, courts have now issued 23 decisions on requests for preliminary injunctions or temporary restraining orders in prediction market cases, with states prevailing in 19 of them."
+    ]
+  }
+}

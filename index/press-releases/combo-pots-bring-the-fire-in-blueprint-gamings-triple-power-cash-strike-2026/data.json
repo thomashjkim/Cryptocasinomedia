@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/data.json",
+  "title": "Combo pots bring the fire in Blueprint Gaming’s Triple Power Cash Strike — CryptoCasinoMedia",
+  "description": "Blueprint Gaming has released Triple Power Cash Strike, expanding its slot portfolio with a fireball-fuelled mechanic and multiple modifiers across global regulated markets.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Blueprint-Gaming-Triple-Power-Cash-Strike.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Combo pots bring the fire in Blueprint Gaming’s Triple Power Cash Strike",
+        "description": "Blueprint Gaming has released Triple Power Cash Strike, expanding its slot portfolio with a fireball-fuelled mechanic and multiple modifiers across global regulated markets.",
+        "datePublished": "2026-09-10T08:20:32Z",
+        "dateModified": "2026-09-10T08:20:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Blueprint-Gaming-Triple-Power-Cash-Strike.jpg?v=3",
+          "caption": "Combo pots bring the fire in Blueprint Gaming’s Triple Power Cash Strike",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Blueprint Gaming has released Triple Power Cash Strike, expanding its slot portfolio with a fireball-fuelled mechanic and multiple modifiers across global regulated markets. Press release.- Blueprint Gaming brings the heat in its latest release, Triple Power Cash Strike , with the newest iteration of the renowned series leading with explosive fireballs that power up pots and spark bonus play with an array of modifiers. With various titles from the Cash Strike family consistently ranking in the supplier’s top 10 revenue-generating markets, the 5×3, 12,500x max win offering looks set to build on the impressive momentum established across regulated territories worldwide. The pots mechanic returns in the form of multi-coloured fireballs following its series debut in the rich success of Triple Action Cash Strike. Any time a fireball lands, it is collected by its matching Triple Power Pot above the reel set. Randomly, a collected fireball can trigger the Power Spins bonus game with up to three modifiers in play. If the bonus game is triggered via the green fireball, the feature will play out with the Expand enhancement, with any green scatters that land unlocking up to three additional rows . If bonus play takes place with the Collect modifier active, any red scatters that land will scoop up all cash prize values in view. Lastly, if power spins unfolds with multi, any blue scatter symbol that hits can award multipliers of up to 5x.",
+        "dateline": "2026-09-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blueprint Gaming has released Triple Power Cash Strike, expanding its slot portfolio with a fireball-fuelled mechanic and multiple modifiers across global regulated markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Blueprint Gaming brings the heat in its latest release, Triple Power Cash Strike , with the newest iteration of the renowned series leading with explosive fireballs that power up pots and spark bonus play with an array of modifiers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Combo pots bring the fire in Blueprint Gaming’s Triple Power Cash Strike",
+            "item": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4853537",
+    "slug": "combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026",
+    "title": "Combo pots bring the fire in Blueprint Gaming’s Triple Power Cash Strike",
+    "publishedAt": "2026-09-10T08:20:32Z",
+    "modifiedAt": "2026-09-10T08:20:32Z",
+    "dateline": "2026-09-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Blueprint-Gaming-Triple-Power-Cash-Strike.jpg?v=3",
+    "excerpt": "Blueprint Gaming has released Triple Power Cash Strike, expanding its slot portfolio with a fireball-fuelled mechanic and multiple modifiers across global regulated markets.",
+    "lede": "Blueprint Gaming has released Triple Power Cash Strike, expanding its slot portfolio with a fireball-fuelled mechanic and multiple modifiers across global regulated markets.",
+    "body": [
+      "Blueprint Gaming has released Triple Power Cash Strike, expanding its slot portfolio with a fireball-fuelled mechanic and multiple modifiers across global regulated markets.",
+      "Press release.- Blueprint Gaming brings the heat in its latest release, Triple Power Cash Strike , with the newest iteration of the renowned series leading with explosive fireballs that power up pots and spark bonus play with an array of modifiers.",
+      "With various titles from the Cash Strike family consistently ranking in the supplier’s top 10 revenue-generating markets, the 5×3, 12,500x max win offering looks set to build on the impressive momentum established across regulated territories worldwide.",
+      "The pots mechanic returns in the form of multi-coloured fireballs following its series debut in the rich success of Triple Action Cash Strike.",
+      "Any time a fireball lands, it is collected by its matching Triple Power Pot above the reel set. Randomly, a collected fireball can trigger the Power Spins bonus game with up to three modifiers in play.",
+      "If the bonus game is triggered via the green fireball, the feature will play out with the Expand enhancement, with any green scatters that land unlocking up to three additional rows . If bonus play takes place with the Collect modifier active, any red scatters that land will scoop up all cash prize values in view. Lastly, if power spins unfolds with multi, any blue scatter symbol that hits can award multipliers of up to 5x."
+    ]
+  }
+}

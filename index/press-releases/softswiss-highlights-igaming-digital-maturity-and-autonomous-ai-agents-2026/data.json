@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-highlights-igaming-digital-maturity-and-autonomous-ai-agents-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-highlights-igaming-digital-maturity-and-autonomous-ai-agents-2026/data.json",
+  "title": "SOFTSWISS highlights igaming digital maturity and autonomous AI agents — CryptoCasinoMedia",
+  "description": "SOFTSWISS explores key insights from its upcoming 2027 iGaming Trends Report.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-2027-iGaming-Trends-Report1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-highlights-igaming-digital-maturity-and-autonomous-ai-agents-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SOFTSWISS highlights igaming digital maturity and autonomous AI agents",
+        "description": "SOFTSWISS explores key insights from its upcoming 2027 iGaming Trends Report.",
+        "datePublished": "2026-10-01T16:26:13Z",
+        "dateModified": "2026-10-01T16:26:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-highlights-igaming-digital-maturity-and-autonomous-ai-agents-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-2027-iGaming-Trends-Report1.jpg?v=3",
+          "caption": "SOFTSWISS highlights igaming digital maturity and autonomous AI agents",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "SOFTSWISS explores key insights from its upcoming 2027 iGaming Trends Report. Press release.- SOFTSWISS brought together international media, tech experts, and industry leaders near Lisbon to explore key insights from its upcoming 2027 iGaming Trends Report . The discussions showcased how igaming outperforms other digital industries, scoring 4.67 out of 5 on SOFTSWISS’s new Digital Maturity Index. Experts from SOFTSWISS, Amazon Web Services, Pentasia, WorldGaming, and Google discussed AI, regulation, new markets, and the future of digital growth. The event took place near Lisbon ahead of the SBC Summit and was moderated by Elliott Gotkine , an Emmy-winning journalist and former CNN and Bloomberg TV presenter. The discussion explored what igaming can teach the wider digital economy and what the sector can learn from other industries. The report’s new “Beyond iGaming” chapter compares igaming with other digitally driven industries, including e-commerce, sports, film, gaming, streaming, e-pharma, and crypto. This broader perspective shaped the event’s central discussion: how digital businesses are responding to the same challenges across different markets, from AI adoption and cybersecurity to regulation, customer acquisition, and trust.",
+        "dateline": "2026-10-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SOFTSWISS explores key insights from its upcoming 2027 iGaming Trends Report."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- SOFTSWISS brought together international media, tech experts, and industry leaders near Lisbon to explore key insights from its upcoming 2027 iGaming Trends Report . The discussions showcased how igaming outperforms other digital industries, scoring 4.67 out of 5 on SOFTSWISS’s new Digital Maturity Index. Experts from SOFTSWISS, Amazon Web Services, Pentasia, WorldGaming, and Google discussed AI, regulation, new markets, and the future of digital growth."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SOFTSWISS highlights igaming digital maturity and autonomous AI agents",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-highlights-igaming-digital-maturity-and-autonomous-ai-agents-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44915202",
+    "slug": "softswiss-highlights-igaming-digital-maturity-and-autonomous-ai-agents-2026",
+    "title": "SOFTSWISS highlights igaming digital maturity and autonomous AI agents",
+    "publishedAt": "2026-10-01T16:26:13Z",
+    "modifiedAt": "2026-10-01T16:26:13Z",
+    "dateline": "2026-10-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/softswiss-igaming-trends-report-2027",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-2027-iGaming-Trends-Report1.jpg?v=3",
+    "excerpt": "SOFTSWISS explores key insights from its upcoming 2027 iGaming Trends Report.",
+    "lede": "SOFTSWISS explores key insights from its upcoming 2027 iGaming Trends Report.",
+    "body": [
+      "SOFTSWISS explores key insights from its upcoming 2027 iGaming Trends Report.",
+      "Press release.- SOFTSWISS brought together international media, tech experts, and industry leaders near Lisbon to explore key insights from its upcoming 2027 iGaming Trends Report . The discussions showcased how igaming outperforms other digital industries, scoring 4.67 out of 5 on SOFTSWISS’s new Digital Maturity Index. Experts from SOFTSWISS, Amazon Web Services, Pentasia, WorldGaming, and Google discussed AI, regulation, new markets, and the future of digital growth.",
+      "The event took place near Lisbon ahead of the SBC Summit and was moderated by Elliott Gotkine , an Emmy-winning journalist and former CNN and Bloomberg TV presenter.",
+      "The discussion explored what igaming can teach the wider digital economy and what the sector can learn from other industries.",
+      "The report’s new “Beyond iGaming” chapter compares igaming with other digitally driven industries, including e-commerce, sports, film, gaming, streaming, e-pharma, and crypto.",
+      "This broader perspective shaped the event’s central discussion: how digital businesses are responding to the same challenges across different markets, from AI adoption and cybersecurity to regulation, customer acquisition, and trust."
+    ]
+  }
+}

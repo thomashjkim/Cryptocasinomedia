@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/labour-chair-presses-for-tetherbet-investigation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/labour-chair-presses-for-tetherbet-investigation-2026/data.json",
+  "title": "Labour Chair presses for Tether.bet investigation — CryptoCasinoMedia",
+  "description": "Labour Chair Bridget Phillipson is pushing for the UK’s Gambling Commission to investigate the now-defunct betting firm Tether.bet. SBC News reported earlier this week that the high-stakes gambling site, which is not licensed in the UK, had shut down its domai",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Bridget-Phillipson-Labour-Chair.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/labour-chair-presses-for-tetherbet-investigation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Labour Chair presses for Tether.bet investigation",
+        "description": "Labour Chair Bridget Phillipson is pushing for the UK’s Gambling Commission to investigate the now-defunct betting firm Tether.bet. SBC News reported earlier this week that the high-stakes gambling site, which is not licensed in the UK, had shut down its domai",
+        "datePublished": "2026-08-19T09:00:00Z",
+        "dateModified": "2026-08-19T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/labour-chair-presses-for-tetherbet-investigation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Bridget-Phillipson-Labour-Chair.jpg?v=3",
+          "caption": "Labour Chair presses for Tether.bet investigation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Labour Chair Bridget Phillipson is pushing for the UK’s Gambling Commission to investigate the now-defunct betting firm Tether.bet . SBC News reported earlier this week that the high-stakes gambling site, which is not licensed in the UK, had shut down its domain. It is now redirecting users to another platform, NNVIP88 . The closure comes amid media coverage of Tether.bet’s links to George Cottrell , a prominent financial supporter of Reform UK Leader and re-elected MP for Clacton-on-Sea, Nigel Farage , were widely discussed in the British media. However, there is no evidence to suggest the closure and probes into Cottrell’s support for Farage and his political movement are connected. George Cottrell, his betting activity, and his logistical support to Nigel Farage and Reform UK have been thrust into the UK media spotlight after a 2025 High Court claim. The claim alleged that Cottrell acted as an intermediary, or “whale”, to connect high-roller VIP UK punters in the UK with offshore bookmakers.",
+        "dateline": "2026-08-19 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Tether",
+            "sameAs": "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Labour Chair Bridget Phillipson is pushing for the UK’s Gambling Commission to investigate the now-defunct betting firm Tether.bet ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC News reported earlier this week that the high-stakes gambling site, which is not licensed in the UK, had shut down its domain. It is now redirecting users to another platform, NNVIP88 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Labour Chair presses for Tether.bet investigation",
+            "item": "https://cryptocasinomedia.com/press-releases/labour-chair-presses-for-tetherbet-investigation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51224646",
+    "slug": "labour-chair-presses-for-tetherbet-investigation-2026",
+    "title": "Labour Chair presses for Tether.bet investigation",
+    "publishedAt": "2026-08-19T09:00:00Z",
+    "modifiedAt": "2026-08-19T09:00:00Z",
+    "dateline": "2026-08-19 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/08/19/labour-press-for-tetherbet-investigation/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Bridget-Phillipson-Labour-Chair.jpg?v=3",
+    "excerpt": "Labour Chair Bridget Phillipson is pushing for the UK’s Gambling Commission to investigate the now-defunct betting firm Tether.bet. SBC News reported earlier this week that the high-stakes gambling site, which is not licensed in the UK, had shut down its domai",
+    "lede": "Labour Chair Bridget Phillipson is pushing for the UK’s Gambling Commission to investigate the now-defunct betting firm Tether.bet .",
+    "body": [
+      "Labour Chair Bridget Phillipson is pushing for the UK’s Gambling Commission to investigate the now-defunct betting firm Tether.bet .",
+      "SBC News reported earlier this week that the high-stakes gambling site, which is not licensed in the UK, had shut down its domain. It is now redirecting users to another platform, NNVIP88 .",
+      "The closure comes amid media coverage of Tether.bet’s links to George Cottrell , a prominent financial supporter of Reform UK Leader and re-elected MP for Clacton-on-Sea, Nigel Farage , were widely discussed in the British media.",
+      "However, there is no evidence to suggest the closure and probes into Cottrell’s support for Farage and his political movement are connected.",
+      "George Cottrell, his betting activity, and his logistical support to Nigel Farage and Reform UK have been thrust into the UK media spotlight after a 2025 High Court claim.",
+      "The claim alleged that Cottrell acted as an intermediary, or “whale”, to connect high-roller VIP UK punters in the UK with offshore bookmakers."
+    ]
+  }
+}

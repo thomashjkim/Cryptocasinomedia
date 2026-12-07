@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/data.json",
+  "title": "Betway to become Manchester United’s official principal partner from 2026/27 — CryptoCasinoMedia",
+  "description": "Betway’s branding will not appear on front of the team’s shirts as the voluntary sponsorship ban comes into action in the 2026/27 season.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/michal-lis-pbkzrno79n0-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betway to become Manchester United’s official principal partner from 2026/27",
+        "description": "Betway’s branding will not appear on front of the team’s shirts as the voluntary sponsorship ban comes into action in the 2026/27 season.",
+        "datePublished": "2026-08-05T10:45:03Z",
+        "dateModified": "2026-08-05T10:45:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/michal-lis-pbkzrno79n0-unsplash-scaled.jpg?v=3",
+          "caption": "Betway to become Manchester United’s official principal partner from 2026/27",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Manchester United has entered into a multi-year sponsorship agreement with Super Group brand Betway. The sponsorship agreement will see Betway become the club’s official principal partner and exclusive global betting partner starting from the 2026/27 season. Announced on Tuesday , the partnership represents the largest sponsorship investment undertaken by Betway to date. Under the new agreement, Betway’s logo will feature prominently on the training kits worn by both Manchester United’s men’s and women’s teams. However, branding will not feature across the front of the team’s shirts as of the 2026/27 Premier League season, due to the incoming front-of-shirt sponsorship ban . The brand will be visible during matchdays at Old Trafford and at the club’s training base, the Progress with Unity Stadium.",
+        "dateline": "2026-08-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Manchester United has entered into a multi-year sponsorship agreement with Super Group brand Betway."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The sponsorship agreement will see Betway become the club’s official principal partner and exclusive global betting partner starting from the 2026/27 season."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betway to become Manchester United’s official principal partner from 2026/27",
+            "item": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45529088",
+    "slug": "betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026",
+    "title": "Betway to become Manchester United’s official principal partner from 2026/27",
+    "publishedAt": "2026-08-05T10:45:03Z",
+    "modifiedAt": "2026-08-05T10:45:03Z",
+    "dateline": "2026-08-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/sponsorship/betway-to-become-manchester-uniteds-official-principal-partner-from-2026-27/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/michal-lis-pbkzrno79n0-unsplash-scaled.jpg?v=3",
+    "excerpt": "Betway’s branding will not appear on front of the team’s shirts as the voluntary sponsorship ban comes into action in the 2026/27 season.",
+    "lede": "Manchester United has entered into a multi-year sponsorship agreement with Super Group brand Betway.",
+    "body": [
+      "Manchester United has entered into a multi-year sponsorship agreement with Super Group brand Betway.",
+      "The sponsorship agreement will see Betway become the club’s official principal partner and exclusive global betting partner starting from the 2026/27 season.",
+      "Announced on Tuesday , the partnership represents the largest sponsorship investment undertaken by Betway to date.",
+      "Under the new agreement, Betway’s logo will feature prominently on the training kits worn by both Manchester United’s men’s and women’s teams.",
+      "However, branding will not feature across the front of the team’s shirts as of the 2026/27 Premier League season, due to the incoming front-of-shirt sponsorship ban .",
+      "The brand will be visible during matchdays at Old Trafford and at the club’s training base, the Progress with Unity Stadium."
+    ]
+  }
+}

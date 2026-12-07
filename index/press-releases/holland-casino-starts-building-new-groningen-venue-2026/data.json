@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/holland-casino-starts-building-new-groningen-venue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/holland-casino-starts-building-new-groningen-venue-2026/data.json",
+  "title": "Holland Casino starts building new Groningen venue — CryptoCasinoMedia",
+  "description": "The project marks the operator’s return to the city nearly a decade after its previous casino was destroyed by fire.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2023/03/1679485857Agreement.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/holland-casino-starts-building-new-groningen-venue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Holland Casino starts building new Groningen venue",
+        "description": "The project marks the operator’s return to the city nearly a decade after its previous casino was destroyed by fire.",
+        "datePublished": "2026-11-02T19:44:36Z",
+        "dateModified": "2026-11-02T19:44:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/holland-casino-starts-building-new-groningen-venue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2023/03/1679485857Agreement.jpg?v=3",
+          "caption": "Holland Casino starts building new Groningen venue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The project marks the operator’s return to the city nearly a decade after its previous casino was destroyed by fire. Holland Casino has begun construction of a new casino in Groningen at Businesspark Ter Borch, nearly a decade after its former venue was destroyed by fire. The development represents a major milestone in the operator’s return to the city and comes as the company continues to expand both its land-based and online activities in the regulated Dutch market. The Netherlands.- Holland Casino has officially started construction of a new casino in Businesspark Ter Borch , marking the next phase in its return to Groningen after nearly a decade. The operator has been without a permanent casino in the northern Dutch city since a fire destroyed the previous venue in 2017 . Businesspark Ter Borch was selected as the preferred relocation site in 2023 following an evaluation process. Authorities believe the location beside the A7 motorway will improve access for visitors travelling from Groningen, Drenthe and neighbouring regions. The location could also help the company attract visitors from Germany as the border is 40 minutes away by car. Employees, construction partners and local representatives gathered for a ceremonial ground-breaking event on Friday as work commenced. The state-owned operator said the project would create a venue focused on sustainability, accessibility and hospitality, while reflecting the expectations of modern customers. Chief executive Petra de Ruiter described the occasion as the culmination of years of planning. “We are not only building a new building, but also a place where guests feel welcome and where our employees can work with pride,” she said.",
+        "dateline": "2026-11-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The project marks the operator’s return to the city nearly a decade after its previous casino was destroyed by fire."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Holland Casino has begun construction of a new casino in Groningen at Businesspark Ter Borch, nearly a decade after its former venue was destroyed by fire. The development represents a major milestone in the operator’s return to the city and comes as the company continues to expand both its land-based and online activities in the regulated Dutch market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Holland Casino starts building new Groningen venue",
+            "item": "https://cryptocasinomedia.com/press-releases/holland-casino-starts-building-new-groningen-venue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24639493",
+    "slug": "holland-casino-starts-building-new-groningen-venue-2026",
+    "title": "Holland Casino starts building new Groningen venue",
+    "publishedAt": "2026-11-02T19:44:36Z",
+    "modifiedAt": "2026-11-02T19:44:36Z",
+    "dateline": "2026-11-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/holland-casino-groningen-construction",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2023/03/1679485857Agreement.jpg?v=3",
+    "excerpt": "The project marks the operator’s return to the city nearly a decade after its previous casino was destroyed by fire.",
+    "lede": "The project marks the operator’s return to the city nearly a decade after its previous casino was destroyed by fire.",
+    "body": [
+      "The project marks the operator’s return to the city nearly a decade after its previous casino was destroyed by fire.",
+      "Holland Casino has begun construction of a new casino in Groningen at Businesspark Ter Borch, nearly a decade after its former venue was destroyed by fire. The development represents a major milestone in the operator’s return to the city and comes as the company continues to expand both its land-based and online activities in the regulated Dutch market.",
+      "The Netherlands.- Holland Casino has officially started construction of a new casino in Businesspark Ter Borch , marking the next phase in its return to Groningen after nearly a decade. The operator has been without a permanent casino in the northern Dutch city since a fire destroyed the previous venue in 2017 .",
+      "Businesspark Ter Borch was selected as the preferred relocation site in 2023 following an evaluation process. Authorities believe the location beside the A7 motorway will improve access for visitors travelling from Groningen, Drenthe and neighbouring regions. The location could also help the company attract visitors from Germany as the border is 40 minutes away by car.",
+      "Employees, construction partners and local representatives gathered for a ceremonial ground-breaking event on Friday as work commenced. The state-owned operator said the project would create a venue focused on sustainability, accessibility and hospitality, while reflecting the expectations of modern customers.",
+      "Chief executive Petra de Ruiter described the occasion as the culmination of years of planning. “We are not only building a new building, but also a place where guests feel welcome and where our employees can work with pride,” she said."
+    ]
+  }
+}

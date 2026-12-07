@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wynn-resorts-q2-beats-on-macau-hold-as-las-vegas-and-boston-earnings-slide-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wynn-resorts-q2-beats-on-macau-hold-as-las-vegas-and-boston-earnings-slide-2026/data.json",
+  "title": "Wynn Resorts Q2 Beats on Macau Hold as Las Vegas and Boston Earnings Slide — CryptoCasinoMedia",
+  "description": "Wynn Resorts (WYNN) Q2 2026 earnings results comfortably cleared Wall Street’s second-quarter bar on both the top and bottom lines. But the beat was narrower in quality than the headline suggests. Released after the closing bell on August 4, 2026, the Wynn Res",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/wynn-resorts-q2-2026-earnings-results.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wynn-resorts-q2-beats-on-macau-hold-as-las-vegas-and-boston-earnings-slide-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wynn Resorts Q2 Beats on Macau Hold as Las Vegas and Boston Earnings Slide",
+        "description": "Wynn Resorts (WYNN) Q2 2026 earnings results comfortably cleared Wall Street’s second-quarter bar on both the top and bottom lines. But the beat was narrower in quality than the headline suggests. Released after the closing bell on August 4, 2026, the Wynn Res",
+        "datePublished": "2026-08-05T12:42:06Z",
+        "dateModified": "2026-08-05T12:42:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wynn-resorts-q2-beats-on-macau-hold-as-las-vegas-and-boston-earnings-slide-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/wynn-resorts-q2-2026-earnings-results.jpg?v=3",
+          "caption": "Wynn Resorts Q2 Beats on Macau Hold as Las Vegas and Boston Earnings Slide",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Wynn Resorts (WYNN) Q2 2026 earnings results comfortably cleared Wall Street’s second-quarter bar on both the top and bottom lines. But the beat was narrower in quality than the headline suggests. Released after the closing bell on August 4, 2026, the Wynn Resorts results showed total operating revenues of $1.86 billion, a 6.9% increase over the $1.74 billion booked in Q2 2025 and roughly $25 million ahead of the $1.83 billion consensus. Adjusted earnings (non-GAAP) of $1.24 per diluted share beat the $0.99 consensus by 25.3% and rose 13.8% year on year. But consolidated earnings grew only because an exceptional run of table-game hold at Wynn Palace more than offset declines at every other property the company owns. The earnings line is less flattering. Consolidated adjusted property EBITDAR rose just 2.9% to $568.3 million, and the consolidated margin slipped to 30.6% from 31.8% . GAAP net income attributable to Wynn Resorts more than doubled to $140.1 million from $66.2 million — diluted EPS of $1.32 (GAAP) against $0.64. Our Infographic shows the non-GAAP adjusted diluted EPS. That swing is largely non-operating: a $43.3 million gain on the change in derivatives fair value (versus a $1.1 million loss a year ago) and a much smaller foreign-currency remeasurement charge ($2.7 million versus $36.2 million), together account for about $77 million of pre-tax movement.",
+        "dateline": "2026-08-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wynn Resorts (WYNN) Q2 2026 earnings results comfortably cleared Wall Street’s second-quarter bar on both the top and bottom lines. But the beat was narrower in quality than the headline suggests."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Released after the closing bell on August 4, 2026, the Wynn Resorts results showed total operating revenues of $1.86 billion, a 6.9% increase over the $1.74 billion booked in Q2 2025 and roughly $25 million ahead of the $1.83 billion consensus."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wynn Resorts Q2 Beats on Macau Hold as Las Vegas and Boston Earnings Slide",
+            "item": "https://cryptocasinomedia.com/press-releases/wynn-resorts-q2-beats-on-macau-hold-as-las-vegas-and-boston-earnings-slide-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84644970",
+    "slug": "wynn-resorts-q2-beats-on-macau-hold-as-las-vegas-and-boston-earnings-slide-2026",
+    "title": "Wynn Resorts Q2 Beats on Macau Hold as Las Vegas and Boston Earnings Slide",
+    "publishedAt": "2026-08-05T12:42:06Z",
+    "modifiedAt": "2026-08-05T12:42:06Z",
+    "dateline": "2026-08-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/181907/wynn-resorts-q2-beats-on-macau-hold-as-las-vegas-and-boston-earnings-slide",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/wynn-resorts-q2-2026-earnings-results.jpg?v=3",
+    "excerpt": "Wynn Resorts (WYNN) Q2 2026 earnings results comfortably cleared Wall Street’s second-quarter bar on both the top and bottom lines. But the beat was narrower in quality than the headline suggests. Released after the closing bell on August 4, 2026, the Wynn Res",
+    "lede": "Wynn Resorts (WYNN) Q2 2026 earnings results comfortably cleared Wall Street’s second-quarter bar on both the top and bottom lines. But the beat was narrower in quality than the headline suggests.",
+    "body": [
+      "Wynn Resorts (WYNN) Q2 2026 earnings results comfortably cleared Wall Street’s second-quarter bar on both the top and bottom lines. But the beat was narrower in quality than the headline suggests.",
+      "Released after the closing bell on August 4, 2026, the Wynn Resorts results showed total operating revenues of $1.86 billion, a 6.9% increase over the $1.74 billion booked in Q2 2025 and roughly $25 million ahead of the $1.83 billion consensus.",
+      "Adjusted earnings (non-GAAP) of $1.24 per diluted share beat the $0.99 consensus by 25.3% and rose 13.8% year on year. But consolidated earnings grew only because an exceptional run of table-game hold at Wynn Palace more than offset declines at every other property the company owns.",
+      "The earnings line is less flattering. Consolidated adjusted property EBITDAR rose just 2.9% to $568.3 million, and the consolidated margin slipped to 30.6% from 31.8% .",
+      "GAAP net income attributable to Wynn Resorts more than doubled to $140.1 million from $66.2 million — diluted EPS of $1.32 (GAAP) against $0.64. Our Infographic shows the non-GAAP adjusted diluted EPS.",
+      "That swing is largely non-operating: a $43.3 million gain on the change in derivatives fair value (versus a $1.1 million loss a year ago) and a much smaller foreign-currency remeasurement charge ($2.7 million versus $36.2 million), together account for about $77 million of pre-tax movement."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/zenith-expands-oneapi-ecosystem-with-100hp-gaming-integration-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/zenith-expands-oneapi-ecosystem-with-100hp-gaming-integration-2026/data.json",
+  "title": "Zenith expands OneAPI ecosystem with 100HP Gaming integration — CryptoCasinoMedia",
+  "description": "100HP Gaming’s portfolio now available to Zenith operator partners through award-winning OneAPI aggregation platform.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/image_1200x800.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/zenith-expands-oneapi-ecosystem-with-100hp-gaming-integration-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Zenith expands OneAPI ecosystem with 100HP Gaming integration",
+        "description": "100HP Gaming’s portfolio now available to Zenith operator partners through award-winning OneAPI aggregation platform.",
+        "datePublished": "2026-09-02T10:48:29Z",
+        "dateModified": "2026-09-02T10:48:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/zenith-expands-oneapi-ecosystem-with-100hp-gaming-integration-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/image_1200x800.png?v=3",
+          "caption": "Zenith expands OneAPI ecosystem with 100HP Gaming integration",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "100HP Gaming’s portfolio now available to Zenith operator partners through award-winning OneAPI aggregation platform. Press release.- Zenith has integrated 100HP Gaming ‘s portfolio into its award-winning OneAPI aggregation platform , making the provider’s crash and instant win titles available to operators globally. As part of the agreement, Zenith’s operator partners will gain access to 100HP Gaming’s full catalogue of crash and instant win titles, including Tappy Bird, Punch It, Spin Ra and Swipe Girls. The studio’s games combine fast-paced mechanics and player personalisation features that have proven to drive retention rates for operators. The integration adds a growing category of fast-paced, mobile-first content to Zenith’s OneAPI platform , responding to increasing player demand for crash and instant win formats across global markets. With 100HP Gaming now live on OneAPI, operators can deploy the studio’s content across markets through a single endpoint, removing the need for direct integration and reducing operational overhead from the outset. The partnership reflects Zenith’s continued focus on expanding into high-growth content categories, with crash and instant win formats seeing some of the strongest player engagement numbers across both emerging and established markets.",
+        "dateline": "2026-09-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "100HP Gaming’s portfolio now available to Zenith operator partners through award-winning OneAPI aggregation platform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Zenith has integrated 100HP Gaming ‘s portfolio into its award-winning OneAPI aggregation platform , making the provider’s crash and instant win titles available to operators globally."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Zenith expands OneAPI ecosystem with 100HP Gaming integration",
+            "item": "https://cryptocasinomedia.com/press-releases/zenith-expands-oneapi-ecosystem-with-100hp-gaming-integration-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65472872",
+    "slug": "zenith-expands-oneapi-ecosystem-with-100hp-gaming-integration-2026",
+    "title": "Zenith expands OneAPI ecosystem with 100HP Gaming integration",
+    "publishedAt": "2026-09-02T10:48:29Z",
+    "modifiedAt": "2026-09-02T10:48:29Z",
+    "dateline": "2026-09-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/zenith-expands-oneapi-ecosystem-with-100hp-gaming-integration",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/image_1200x800.png?v=3",
+    "excerpt": "100HP Gaming’s portfolio now available to Zenith operator partners through award-winning OneAPI aggregation platform.",
+    "lede": "100HP Gaming’s portfolio now available to Zenith operator partners through award-winning OneAPI aggregation platform.",
+    "body": [
+      "100HP Gaming’s portfolio now available to Zenith operator partners through award-winning OneAPI aggregation platform.",
+      "Press release.- Zenith has integrated 100HP Gaming ‘s portfolio into its award-winning OneAPI aggregation platform , making the provider’s crash and instant win titles available to operators globally.",
+      "As part of the agreement, Zenith’s operator partners will gain access to 100HP Gaming’s full catalogue of crash and instant win titles, including Tappy Bird, Punch It, Spin Ra and Swipe Girls. The studio’s games combine fast-paced mechanics and player personalisation features that have proven to drive retention rates for operators.",
+      "The integration adds a growing category of fast-paced, mobile-first content to Zenith’s OneAPI platform , responding to increasing player demand for crash and instant win formats across global markets.",
+      "With 100HP Gaming now live on OneAPI, operators can deploy the studio’s content across markets through a single endpoint, removing the need for direct integration and reducing operational overhead from the outset.",
+      "The partnership reflects Zenith’s continued focus on expanding into high-growth content categories, with crash and instant win formats seeing some of the strongest player engagement numbers across both emerging and established markets."
+    ]
+  }
+}

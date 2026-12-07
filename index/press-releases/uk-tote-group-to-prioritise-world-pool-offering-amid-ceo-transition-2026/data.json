@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-tote-group-to-prioritise-world-pool-offering-amid-ceo-transition-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-tote-group-to-prioritise-world-pool-offering-amid-ceo-transition-2026/data.json",
+  "title": "UK Tote Group to prioritise World Pool offering amid CEO transition — CryptoCasinoMedia",
+  "description": "As part of a broader restructering the operator will wind down its online betting business, outside of the World Pool product.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/12/horse-race-1665688_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-tote-group-to-prioritise-world-pool-offering-amid-ceo-transition-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK Tote Group to prioritise World Pool offering amid CEO transition",
+        "description": "As part of a broader restructering the operator will wind down its online betting business, outside of the World Pool product.",
+        "datePublished": "2026-10-08T10:12:11Z",
+        "dateModified": "2026-10-08T10:12:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-tote-group-to-prioritise-world-pool-offering-amid-ceo-transition-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/12/horse-race-1665688_1280.jpg?v=3",
+          "caption": "UK Tote Group to prioritise World Pool offering amid CEO transition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Tuesday, the UK Tote Group , announced the appointment of a new chief executive as well as a shift in focus on horse racing pool betting as it aims to accelerate growth in its World Pool operations. James Coxon, who brings more than two decades of experience in the betting and gaming sector, will succeed current chief executive Alex Frost at the end of this year. His previous roles have included senior positions at DraftKings, following the SBTech acquisition and, most recently, as chief operating officer at Gaming Innovation Group, Frost, who has led the Tote for nearly nine years, will remain with the company as an executive director until 2027 before transitioning to a non-executive director role on the board. “It has been a great honour to lead the Tote through what has at times been an extraordinarily challenging backdrop for British racing and the wider betting industry,” he said. “I am immensely proud of the foundations we have established which will underpin its future for many years to come.” John Williamson, chairman of the Tote’s board, expressed gratitude for Frost’s significant contributions and welcomed Coxon, describing him as “exceptionally well placed to lead the Tote through its next phase of development”.",
+        "dateline": "2026-10-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Tuesday, the UK Tote Group , announced the appointment of a new chief executive as well as a shift in focus on horse racing pool betting as it aims to accelerate growth in its World Pool operations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "James Coxon, who brings more than two decades of experience in the betting and gaming sector, will succeed current chief executive Alex Frost at the end of this year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK Tote Group to prioritise World Pool offering amid CEO transition",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-tote-group-to-prioritise-world-pool-offering-amid-ceo-transition-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78230949",
+    "slug": "uk-tote-group-to-prioritise-world-pool-offering-amid-ceo-transition-2026",
+    "title": "UK Tote Group to prioritise World Pool offering amid CEO transition",
+    "publishedAt": "2026-10-08T10:12:11Z",
+    "modifiedAt": "2026-10-08T10:12:11Z",
+    "dateline": "2026-10-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/uk-tote-group-to-prioritise-world-pool-offering-amid-ceo-transition/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/12/horse-race-1665688_1280.jpg?v=3",
+    "excerpt": "As part of a broader restructering the operator will wind down its online betting business, outside of the World Pool product.",
+    "lede": "On Tuesday, the UK Tote Group , announced the appointment of a new chief executive as well as a shift in focus on horse racing pool betting as it aims to accelerate growth in its World Pool operations.",
+    "body": [
+      "On Tuesday, the UK Tote Group , announced the appointment of a new chief executive as well as a shift in focus on horse racing pool betting as it aims to accelerate growth in its World Pool operations.",
+      "James Coxon, who brings more than two decades of experience in the betting and gaming sector, will succeed current chief executive Alex Frost at the end of this year.",
+      "His previous roles have included senior positions at DraftKings, following the SBTech acquisition and, most recently, as chief operating officer at Gaming Innovation Group,",
+      "Frost, who has led the Tote for nearly nine years, will remain with the company as an executive director until 2027 before transitioning to a non-executive director role on the board.",
+      "“It has been a great honour to lead the Tote through what has at times been an extraordinarily challenging backdrop for British racing and the wider betting industry,” he said. “I am immensely proud of the foundations we have established which will underpin its future for many years to come.”",
+      "John Williamson, chairman of the Tote’s board, expressed gratitude for Frost’s significant contributions and welcomed Coxon, describing him as “exceptionally well placed to lead the Tote through its next phase of development”."
+    ]
+  }
+}

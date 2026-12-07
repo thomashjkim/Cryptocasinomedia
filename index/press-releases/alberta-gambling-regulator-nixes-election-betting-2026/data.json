@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alberta-gambling-regulator-nixes-election-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alberta-gambling-regulator-nixes-election-betting-2026/data.json",
+  "title": "Alberta Gambling Regulator Nixes Election Betting — CryptoCasinoMedia",
+  "description": "Election betting will be a no-go when Alberta’s competitive online gambling market opens later this year. Alberta has said ‘hell naw’ to election betting. On Tuesday, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) published a bulletin alerting prosp",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/alberta-election-betting.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alberta-gambling-regulator-nixes-election-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alberta Gambling Regulator Nixes Election Betting",
+        "description": "Election betting will be a no-go when Alberta’s competitive online gambling market opens later this year. Alberta has said ‘hell naw’ to election betting. On Tuesday, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) published a bulletin alerting prosp",
+        "datePublished": "2026-03-19T21:17:58Z",
+        "dateModified": "2026-03-19T21:17:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alberta-gambling-regulator-nixes-election-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/alberta-election-betting.jpg?v=3",
+          "caption": "Alberta Gambling Regulator Nixes Election Betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Election betting will be a no-go when Alberta’s competitive online gambling market opens later this year . Alberta has said ‘hell naw’ to election betting. On Tuesday, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) published a bulletin alerting prospective online gambling operators to a new rule banning political wagers. The regulatory shift involves an amendment to section 4.6, ‘Sports and Event Betting’ of Alberta’s Standards and Requirements for Internet Gaming (SRIG). The one-line addition, 4.6.5. p. expressly prohibits election betting: Bets on political events (e.g., elections, by-elections, leadership contests) are prohibited.”",
+        "dateline": "2026-03-19 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Election betting will be a no-go when Alberta’s competitive online gambling market opens later this year ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Tuesday, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) published a bulletin alerting prospective online gambling operators to a new rule banning political wagers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alberta Gambling Regulator Nixes Election Betting",
+            "item": "https://cryptocasinomedia.com/press-releases/alberta-gambling-regulator-nixes-election-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22868104",
+    "slug": "alberta-gambling-regulator-nixes-election-betting-2026",
+    "title": "Alberta Gambling Regulator Nixes Election Betting",
+    "publishedAt": "2026-03-19T21:17:58Z",
+    "modifiedAt": "2026-03-19T21:17:58Z",
+    "dateline": "2026-03-19 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/118369/alberta-regulator-bans-election-betting",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/alberta-election-betting.jpg?v=3",
+    "excerpt": "Election betting will be a no-go when Alberta’s competitive online gambling market opens later this year. Alberta has said ‘hell naw’ to election betting. On Tuesday, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) published a bulletin alerting prosp",
+    "lede": "Election betting will be a no-go when Alberta’s competitive online gambling market opens later this year .",
+    "body": [
+      "Election betting will be a no-go when Alberta’s competitive online gambling market opens later this year .",
+      "Alberta has said ‘hell naw’ to election betting.",
+      "On Tuesday, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) published a bulletin alerting prospective online gambling operators to a new rule banning political wagers.",
+      "The regulatory shift involves an amendment to section 4.6, ‘Sports and Event Betting’ of Alberta’s Standards and Requirements for Internet Gaming (SRIG).",
+      "The one-line addition, 4.6.5. p. expressly prohibits election betting:",
+      "Bets on political events (e.g., elections, by-elections, leadership contests) are prohibited.”"
+    ]
+  }
+}

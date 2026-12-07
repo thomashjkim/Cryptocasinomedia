@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/data.json",
+  "title": "Spain’s DGOJ sets €700 daily deposit cap across all online operators — CryptoCasinoMedia",
+  "description": "Spain’s regulator will cap each player’s combined deposits across every licensed operator from March 2027, with the DGOJ checking compliance in real time.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/pexels-36869355.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Spain’s DGOJ sets €700 daily deposit cap across all online operators",
+        "description": "Spain’s regulator will cap each player’s combined deposits across every licensed operator from March 2027, with the DGOJ checking compliance in real time.",
+        "datePublished": "2026-10-25T15:37:43Z",
+        "dateModified": "2026-10-25T15:37:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/pexels-36869355.jpg?v=3",
+          "caption": "Spain’s DGOJ sets €700 daily deposit cap across all online operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Spain’s Directorate General for Gambling Regulation (DGOJ) has introduced a single deposit cap that follows each player across every licensed online operator, set by default at €700 a day, €1,750 a week and €3,300 over four weeks. The system is being tested now and becomes binding on 26 March 2027. Spain’s consumer affairs ministry, which oversees the DGOJ, launched the cap last Wednesday and switched on a Player Portal at the same time, the regulator’s release dated 21 October shows. iGaming Business reported the rollout on 23 October. Until now, Spanish deposit limits were set per operator, so a customer with five accounts in effect had five separate allowances. The new model counts deposits per person: once the combined total across all licensed sites reaches the cap, no operator may take a further deposit, the regulator said. Andrés Barragán, Spain’s secretary general for consumer affairs and gambling, promoted the launch on Bluesky the same morning. “We are launching a new tool to help limit losses on betting. By default, limits will apply to daily, weekly and monthly deposits, effective across all platforms at once,” he wrote (translated from Spanish). Players may lower, raise or switch off the joint cap, but only through a dedicated procedure that the DGOJ says carries reinforced information on gambling risks. The ministry describes the joint limit as an extra layer: the existing per-operator limits remain in force underneath it. By default, limits will apply to daily, weekly and monthly deposits, effective across all platforms at once.",
+        "dateline": "2026-10-25 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spain’s Directorate General for Gambling Regulation (DGOJ) has introduced a single deposit cap that follows each player across every licensed online operator, set by default at €700 a day, €1,750 a week and €3,300 over four weeks. The system is being tested now and becomes binding on 26 March 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spain’s consumer affairs ministry, which oversees the DGOJ, launched the cap last Wednesday and switched on a Player Portal at the same time, the regulator’s release dated 21 October shows. iGaming Business reported the rollout on 23 October."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Spain’s DGOJ sets €700 daily deposit cap across all online operators",
+            "item": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20057883",
+    "slug": "spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026",
+    "title": "Spain’s DGOJ sets €700 daily deposit cap across all online operators",
+    "publishedAt": "2026-10-25T15:37:43Z",
+    "modifiedAt": "2026-10-25T15:37:43Z",
+    "dateline": "2026-10-25 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/25/spain-dgoj-joint-deposit-limits-all-operators/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/pexels-36869355.jpg?v=3",
+    "excerpt": "Spain’s regulator will cap each player’s combined deposits across every licensed operator from March 2027, with the DGOJ checking compliance in real time.",
+    "lede": "Spain’s Directorate General for Gambling Regulation (DGOJ) has introduced a single deposit cap that follows each player across every licensed online operator, set by default at €700 a day, €1,750 a week and €3,300 over four weeks. The system is being tested now and becomes binding on 26 March 2027.",
+    "body": [
+      "Spain’s Directorate General for Gambling Regulation (DGOJ) has introduced a single deposit cap that follows each player across every licensed online operator, set by default at €700 a day, €1,750 a week and €3,300 over four weeks. The system is being tested now and becomes binding on 26 March 2027.",
+      "Spain’s consumer affairs ministry, which oversees the DGOJ, launched the cap last Wednesday and switched on a Player Portal at the same time, the regulator’s release dated 21 October shows. iGaming Business reported the rollout on 23 October.",
+      "Until now, Spanish deposit limits were set per operator, so a customer with five accounts in effect had five separate allowances. The new model counts deposits per person: once the combined total across all licensed sites reaches the cap, no operator may take a further deposit, the regulator said.",
+      "Andrés Barragán, Spain’s secretary general for consumer affairs and gambling, promoted the launch on Bluesky the same morning. “We are launching a new tool to help limit losses on betting. By default, limits will apply to daily, weekly and monthly deposits, effective across all platforms at once,” he wrote (translated from Spanish).",
+      "Players may lower, raise or switch off the joint cap, but only through a dedicated procedure that the DGOJ says carries reinforced information on gambling risks. The ministry describes the joint limit as an extra layer: the existing per-operator limits remain in force underneath it.",
+      "By default, limits will apply to daily, weekly and monthly deposits, effective across all platforms at once."
+    ]
+  }
+}

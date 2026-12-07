@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tim-miller-sets-sights-on-gambling-black-market-with-new-consultancy-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tim-miller-sets-sights-on-gambling-black-market-with-new-consultancy-2026/data.json",
+  "title": "Tim Miller sets sights on gambling black market with new consultancy — CryptoCasinoMedia",
+  "description": "The former Gambling Commission executive cautioned against “simplistic, blunt approaches like ever-increasing tax hikes or blanket prohibitions”.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tim-miller-sets-sights-on-gambling-black-market-with-new-consultancy-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tim Miller sets sights on gambling black market with new consultancy",
+        "description": "The former Gambling Commission executive cautioned against “simplistic, blunt approaches like ever-increasing tax hikes or blanket prohibitions”.",
+        "datePublished": "2026-09-23T10:54:59Z",
+        "dateModified": "2026-09-23T10:54:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tim-miller-sets-sights-on-gambling-black-market-with-new-consultancy-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+          "caption": "Tim Miller sets sights on gambling black market with new consultancy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Tim Miller, former executive director for policy and research with the UK Gambling Commission , has launched an international advisory firm, GamReg Consulting. In a statement on Wednesday , Miller laid out how the firm will be aimed at helping governments and regulators navigate rapid and complex changes in the global gambling industry as well as the illegal gambling market. GamReg Consulting will provide expert support in regulatory design and implementation to jurisdictions facing technological innovation and rising political scrutiny. It will also aim to meet the increasing demands for consumer protection. The company plans to collaborate with commercial providers that supply regulatory bodies. A core focus of GamReg’s consultancy will be combatting illegal gambling markets. The firm intends to guide clients in aligning regulation, industry practices and technological solutions to ensure consumers have strong incentives to remain within licensed markets.",
+        "dateline": "2026-09-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tim Miller, former executive director for policy and research with the UK Gambling Commission , has launched an international advisory firm, GamReg Consulting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a statement on Wednesday , Miller laid out how the firm will be aimed at helping governments and regulators navigate rapid and complex changes in the global gambling industry as well as the illegal gambling market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tim Miller sets sights on gambling black market with new consultancy",
+            "item": "https://cryptocasinomedia.com/press-releases/tim-miller-sets-sights-on-gambling-black-market-with-new-consultancy-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80981622",
+    "slug": "tim-miller-sets-sights-on-gambling-black-market-with-new-consultancy-2026",
+    "title": "Tim Miller sets sights on gambling black market with new consultancy",
+    "publishedAt": "2026-09-23T10:54:59Z",
+    "modifiedAt": "2026-09-23T10:54:59Z",
+    "dateline": "2026-09-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/tim-miller-gambling-black-market-with-new-consultancy/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+    "excerpt": "The former Gambling Commission executive cautioned against “simplistic, blunt approaches like ever-increasing tax hikes or blanket prohibitions”.",
+    "lede": "Tim Miller, former executive director for policy and research with the UK Gambling Commission , has launched an international advisory firm, GamReg Consulting.",
+    "body": [
+      "Tim Miller, former executive director for policy and research with the UK Gambling Commission , has launched an international advisory firm, GamReg Consulting.",
+      "In a statement on Wednesday , Miller laid out how the firm will be aimed at helping governments and regulators navigate rapid and complex changes in the global gambling industry as well as the illegal gambling market.",
+      "GamReg Consulting will provide expert support in regulatory design and implementation to jurisdictions facing technological innovation and rising political scrutiny.",
+      "It will also aim to meet the increasing demands for consumer protection.",
+      "The company plans to collaborate with commercial providers that supply regulatory bodies. A core focus of GamReg’s consultancy will be combatting illegal gambling markets.",
+      "The firm intends to guide clients in aligning regulation, industry practices and technological solutions to ensure consumers have strong incentives to remain within licensed markets."
+    ]
+  }
+}

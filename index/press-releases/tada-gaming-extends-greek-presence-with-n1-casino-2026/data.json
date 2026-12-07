@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-greek-presence-with-n1-casino-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-greek-presence-with-n1-casino-2026/data.json",
+  "title": "TaDa Gaming extends Greek presence with N1 Casino — CryptoCasinoMedia",
+  "description": "N1 Casino players will have access to TaDa Gaming’s titles.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/TaDaN1-Casino.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-greek-presence-with-n1-casino-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TaDa Gaming extends Greek presence with N1 Casino",
+        "description": "N1 Casino players will have access to TaDa Gaming’s titles.",
+        "datePublished": "2026-09-02T11:11:30Z",
+        "dateModified": "2026-09-02T11:11:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-greek-presence-with-n1-casino-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/TaDaN1-Casino.jpg?v=3",
+          "caption": "TaDa Gaming extends Greek presence with N1 Casino",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "N1 Casino players will have access to TaDa Gaming’s titles. Press release.- TaDa Gaming has focused on regulated igaming markets since launch, securing entry with leading operators through its multiple licences, including MGA, UKGC, Ontario’s AGCO and Hellenic Gaming Authority. The latest integration for the ambitious content provider has come through an agreement with the established N1 Casino Greece , reinforcing TaDa’s presence in one of the top ten regulated igaming markets in Europe. Tailored gaming experiences have landed with players internationally through TaDa’s “glocalisation” strategy for global core mechanics/local content; and N1 Casino players will have immediate access to TaDa’s certified and top-performing titles . These include Hit the Cash’s Clover Coins 3×3 and Joker Coins, which is currently TaDa’s most successful game in Europe. The TriLuck slots, beginning with 3 Coin Treasures 2, are also part of the agreement. N1 Casino Greece was founded in 2021. Licensed by the Hellenic Gaming Authority, N1 Casino offers a premium online gaming experience with a wide selection of top casino games from leading providers, fast and secure transactions and player-focused promotions, plus an invitation-only VIP club. The platform is designed to deliver smooth gameplay, trusted service and an engaging entertainment experience for players and is known for its generous welcome package and excellent bonus offers.",
+        "dateline": "2026-09-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "N1 Casino players will have access to TaDa Gaming’s titles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- TaDa Gaming has focused on regulated igaming markets since launch, securing entry with leading operators through its multiple licences, including MGA, UKGC, Ontario’s AGCO and Hellenic Gaming Authority. The latest integration for the ambitious content provider has come through an agreement with the established N1 Casino Greece , reinforcing TaDa’s presence in one of the top ten regulated igaming markets in Europe."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TaDa Gaming extends Greek presence with N1 Casino",
+            "item": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-greek-presence-with-n1-casino-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33199648",
+    "slug": "tada-gaming-extends-greek-presence-with-n1-casino-2026",
+    "title": "TaDa Gaming extends Greek presence with N1 Casino",
+    "publishedAt": "2026-09-02T11:11:30Z",
+    "modifiedAt": "2026-09-02T11:11:30Z",
+    "dateline": "2026-09-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/tada-gaming-extends-greek-presence-with-n1-casino",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/TaDaN1-Casino.jpg?v=3",
+    "excerpt": "N1 Casino players will have access to TaDa Gaming’s titles.",
+    "lede": "N1 Casino players will have access to TaDa Gaming’s titles.",
+    "body": [
+      "N1 Casino players will have access to TaDa Gaming’s titles.",
+      "Press release.- TaDa Gaming has focused on regulated igaming markets since launch, securing entry with leading operators through its multiple licences, including MGA, UKGC, Ontario’s AGCO and Hellenic Gaming Authority. The latest integration for the ambitious content provider has come through an agreement with the established N1 Casino Greece , reinforcing TaDa’s presence in one of the top ten regulated igaming markets in Europe.",
+      "Tailored gaming experiences have landed with players internationally through TaDa’s “glocalisation” strategy for global core mechanics/local content; and N1 Casino players will have immediate access to TaDa’s certified and top-performing titles .",
+      "These include Hit the Cash’s Clover Coins 3×3 and Joker Coins, which is currently TaDa’s most successful game in Europe. The TriLuck slots, beginning with 3 Coin Treasures 2, are also part of the agreement.",
+      "N1 Casino Greece was founded in 2021. Licensed by the Hellenic Gaming Authority, N1 Casino offers a premium online gaming experience with a wide selection of top casino games from leading providers, fast and secure transactions and player-focused promotions, plus an invitation-only VIP club.",
+      "The platform is designed to deliver smooth gameplay, trusted service and an engaging entertainment experience for players and is known for its generous welcome package and excellent bonus offers."
+    ]
+  }
+}

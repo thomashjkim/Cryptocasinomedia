@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/why-the-fatf-matters-to-gambling-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-the-fatf-matters-to-gambling-operators-2026/data.json",
+  "title": "Why the FATF matters to gambling operators — CryptoCasinoMedia",
+  "description": "The global AML watchdog sits outside gambling regulation, yet its decisions can reshape entire markets. How much influence does FATF really have?",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/10/FATF.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/why-the-fatf-matters-to-gambling-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Why the FATF matters to gambling operators",
+        "description": "The global AML watchdog sits outside gambling regulation, yet its decisions can reshape entire markets. How much influence does FATF really have?",
+        "datePublished": "2026-06-18T10:32:57Z",
+        "dateModified": "2026-06-18T10:32:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/why-the-fatf-matters-to-gambling-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/10/FATF.jpg?v=3",
+          "caption": "Why the FATF matters to gambling operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The gambling industry likes to think of itself as global. Players move across borders, payments settle in seconds and operators scale across jurisdictions with relative ease. Yet beneath this apparent fluidity sits a constraint more powerful than most gambling regulators: the Financial Action Task Force (FATF). FATF does not license casinos, approve betting platforms or regulate online wallets. Instead, it sets anti-money laundering (AML), counter-terrorist financing and sanctions-related financial crime standards that its 200-plus member jurisdictions are expected to implement. Its most visible tool is reputational rather than legal: the black, grey and white lists of jurisdictions with strategic deficiencies. Every few years, those lists are updated. The February 2026 plenary added Kuwait and Papua New Guinea to the grey list , bringing the total to 22 jurisdictions under increased monitoring, with no removals in that cycle. Two countries – Algeria and Namibia – are now considered close to exit. For gambling operators, the significance is not the listing itself. It is what happens next. FATF’s influence over gambling is indirect but far-reaching. It operates through banks, payment service providers (PSPs), acquirers and regulators rather than through gambling-specific rules. Richard Williams of Keystone Law describes the mechanism plainly: “FATF status has a direct impact on regulators and hence operators. It also has an indirect impact on banks, payment processors and compliance teams.” This indirectness is precisely what gives FATF its reach. A grey listing does not prohibit gambling activity in a jurisdiction, but it does change the risk profile applied by every financial intermediary involved in moving money in and out of it. Payments become slower, customer checks become stricter and onboarding takes longer. Tamsin Blow of CMS Law notes that while FATF does not regulate gambling directly, it sets standards that “should be implemented by its over 200 member countries”, meaning gambling regulators must integrate FATF expectations into licensing and supervision. The UK Gambling Commission, she adds, expects “robust” checks where higher-risk jurisdictions are involved.",
+        "dateline": "2026-06-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The gambling industry likes to think of itself as global. Players move across borders, payments settle in seconds and operators scale across jurisdictions with relative ease. Yet beneath this apparent fluidity sits a constraint more powerful than most gambling regulators: the Financial Action Task Force (FATF)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FATF does not license casinos, approve betting platforms or regulate online wallets. Instead, it sets anti-money laundering (AML), counter-terrorist financing and sanctions-related financial crime standards that its 200-plus member jurisdictions are expected to implement. Its most visible tool is reputational rather than legal: the black, grey and white lists of jurisdictions with strategic deficiencies."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Why the FATF matters to gambling operators",
+            "item": "https://cryptocasinomedia.com/press-releases/why-the-fatf-matters-to-gambling-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-9623310",
+    "slug": "why-the-fatf-matters-to-gambling-operators-2026",
+    "title": "Why the FATF matters to gambling operators",
+    "publishedAt": "2026-06-18T10:32:57Z",
+    "modifiedAt": "2026-06-18T10:32:57Z",
+    "dateline": "2026-06-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/money-laundering/why-the-fatf-actually-matters-to-gambling-operators/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/10/FATF.jpg?v=3",
+    "excerpt": "The global AML watchdog sits outside gambling regulation, yet its decisions can reshape entire markets. How much influence does FATF really have?",
+    "lede": "The gambling industry likes to think of itself as global. Players move across borders, payments settle in seconds and operators scale across jurisdictions with relative ease. Yet beneath this apparent fluidity sits a constraint more powerful than most gambling regulators: the Financial Action Task Force (FATF).",
+    "body": [
+      "The gambling industry likes to think of itself as global. Players move across borders, payments settle in seconds and operators scale across jurisdictions with relative ease. Yet beneath this apparent fluidity sits a constraint more powerful than most gambling regulators: the Financial Action Task Force (FATF).",
+      "FATF does not license casinos, approve betting platforms or regulate online wallets. Instead, it sets anti-money laundering (AML), counter-terrorist financing and sanctions-related financial crime standards that its 200-plus member jurisdictions are expected to implement. Its most visible tool is reputational rather than legal: the black, grey and white lists of jurisdictions with strategic deficiencies.",
+      "Every few years, those lists are updated. The February 2026 plenary added Kuwait and Papua New Guinea to the grey list , bringing the total to 22 jurisdictions under increased monitoring, with no removals in that cycle. Two countries – Algeria and Namibia – are now considered close to exit. For gambling operators, the significance is not the listing itself. It is what happens next.",
+      "FATF’s influence over gambling is indirect but far-reaching. It operates through banks, payment service providers (PSPs), acquirers and regulators rather than through gambling-specific rules. Richard Williams of Keystone Law describes the mechanism plainly: “FATF status has a direct impact on regulators and hence operators. It also has an indirect impact on banks, payment processors and compliance teams.”",
+      "This indirectness is precisely what gives FATF its reach. A grey listing does not prohibit gambling activity in a jurisdiction, but it does change the risk profile applied by every financial intermediary involved in moving money in and out of it. Payments become slower, customer checks become stricter and onboarding takes longer.",
+      "Tamsin Blow of CMS Law notes that while FATF does not regulate gambling directly, it sets standards that “should be implemented by its over 200 member countries”, meaning gambling regulators must integrate FATF expectations into licensing and supervision. The UK Gambling Commission, she adds, expects “robust” checks where higher-risk jurisdictions are involved."
+    ]
+  }
+}

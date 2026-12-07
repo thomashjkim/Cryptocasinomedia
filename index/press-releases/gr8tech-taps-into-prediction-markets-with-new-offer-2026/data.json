@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gr8tech-taps-into-prediction-markets-with-new-offer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-taps-into-prediction-markets-with-new-offer-2026/data.json",
+  "title": "GR8_TECH taps into prediction markets with new offer — CryptoCasinoMedia",
+  "description": "Prediction markets have been taking over the news over the last 12 months, so it is no surprise that GR8_TECH has decided to tap into the billion-dollar market and introduce a tech stack of its own. The iGaming technology and software provider is adding predic",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/GR8_Tech.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gr8tech-taps-into-prediction-markets-with-new-offer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GR8_TECH taps into prediction markets with new offer",
+        "description": "Prediction markets have been taking over the news over the last 12 months, so it is no surprise that GR8_TECH has decided to tap into the billion-dollar market and introduce a tech stack of its own. The iGaming technology and software provider is adding predic",
+        "datePublished": "2026-10-29T15:49:23Z",
+        "dateModified": "2026-10-29T15:49:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gr8tech-taps-into-prediction-markets-with-new-offer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/GR8_Tech.jpg?v=3",
+          "caption": "GR8_TECH taps into prediction markets with new offer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Prediction markets have been taking over the news over the last 12 months, so it is no surprise that GR8_TECH has decided to tap into the billion-dollar market and introduce a tech stack of its own. The iGaming technology and software provider is adding prediction markets to its GREAT_TURNKEY and GREAT_CRYPTO TURNKEY solutions, which allows operators a novice way to capture high-value and crypto players. The offer includes a wide variety of markets, such as crypto, finance, science and tech, culture, business, same-day events, news, and politics – with perhaps the most prominent example of the latter over the last few weeks being the Presidential race between Lula da Silva and Flávio Bolsonaro in Brazil. With the elections now over, Lula is back in power , and those familiar with the country’s politics relating to the industry will know that the gambling prohibition he introduced on 25 September will remain in place, at least for now. Prediction markets themselves have been banned in Brazil long before Lula’s restrictions came into effect, with Polymarket and Kalshi – the two biggest prediction platforms in the world – being the first to go, alongside 25 other providers. Still, for operators active in other international markets where prediction markets can be offered, GR8_TECH promises no additional costs for the implementation of the new solution, and an opportunity to bump their GGR by at least 5% per month.",
+        "dateline": "2026-10-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets have been taking over the news over the last 12 months, so it is no surprise that GR8_TECH has decided to tap into the billion-dollar market and introduce a tech stack of its own."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The iGaming technology and software provider is adding prediction markets to its GREAT_TURNKEY and GREAT_CRYPTO TURNKEY solutions, which allows operators a novice way to capture high-value and crypto players."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GR8_TECH taps into prediction markets with new offer",
+            "item": "https://cryptocasinomedia.com/press-releases/gr8tech-taps-into-prediction-markets-with-new-offer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65876816",
+    "slug": "gr8tech-taps-into-prediction-markets-with-new-offer-2026",
+    "title": "GR8_TECH taps into prediction markets with new offer",
+    "publishedAt": "2026-10-29T15:49:23Z",
+    "modifiedAt": "2026-10-29T15:49:23Z",
+    "dateline": "2026-10-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/10/29/gr8-tech-prediction-markets/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/GR8_Tech.jpg?v=3",
+    "excerpt": "Prediction markets have been taking over the news over the last 12 months, so it is no surprise that GR8_TECH has decided to tap into the billion-dollar market and introduce a tech stack of its own. The iGaming technology and software provider is adding predic",
+    "lede": "Prediction markets have been taking over the news over the last 12 months, so it is no surprise that GR8_TECH has decided to tap into the billion-dollar market and introduce a tech stack of its own.",
+    "body": [
+      "Prediction markets have been taking over the news over the last 12 months, so it is no surprise that GR8_TECH has decided to tap into the billion-dollar market and introduce a tech stack of its own.",
+      "The iGaming technology and software provider is adding prediction markets to its GREAT_TURNKEY and GREAT_CRYPTO TURNKEY solutions, which allows operators a novice way to capture high-value and crypto players.",
+      "The offer includes a wide variety of markets, such as crypto, finance, science and tech, culture, business, same-day events, news, and politics – with perhaps the most prominent example of the latter over the last few weeks being the Presidential race between Lula da Silva and Flávio Bolsonaro in Brazil.",
+      "With the elections now over, Lula is back in power , and those familiar with the country’s politics relating to the industry will know that the gambling prohibition he introduced on 25 September will remain in place, at least for now.",
+      "Prediction markets themselves have been banned in Brazil long before Lula’s restrictions came into effect, with Polymarket and Kalshi – the two biggest prediction platforms in the world – being the first to go, alongside 25 other providers.",
+      "Still, for operators active in other international markets where prediction markets can be offered, GR8_TECH promises no additional costs for the implementation of the new solution, and an opportunity to bump their GGR by at least 5% per month."
+    ]
+  }
+}

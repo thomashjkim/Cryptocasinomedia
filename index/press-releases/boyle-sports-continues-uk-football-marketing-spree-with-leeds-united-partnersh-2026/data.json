@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/boyle-sports-continues-uk-football-marketing-spree-with-leeds-united-partnersh-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/boyle-sports-continues-uk-football-marketing-spree-with-leeds-united-partnersh-2026/data.json",
+  "title": "BOYLE Sports continues UK football marketing spree with Leeds United partnership — CryptoCasinoMedia",
+  "description": "BOYLE Sports has strengthened its UK expansion strategy via a multi-year partnership with Leeds United, becoming the Premier League club’s official betting partner in the UK and Ireland. The agreement builds on the operator’s commitment to grow its presence in",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Boyle-Sports-partners-with-Leeds-United.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/boyle-sports-continues-uk-football-marketing-spree-with-leeds-united-partnersh-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BOYLE Sports continues UK football marketing spree with Leeds United partnership",
+        "description": "BOYLE Sports has strengthened its UK expansion strategy via a multi-year partnership with Leeds United, becoming the Premier League club’s official betting partner in the UK and Ireland. The agreement builds on the operator’s commitment to grow its presence in",
+        "datePublished": "2026-07-29T15:23:16Z",
+        "dateModified": "2026-07-29T15:23:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/boyle-sports-continues-uk-football-marketing-spree-with-leeds-united-partnersh-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Boyle-Sports-partners-with-Leeds-United.jpg?v=3",
+          "caption": "BOYLE Sports continues UK football marketing spree with Leeds United partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "BOYLE Sports has strengthened its UK expansion strategy via a multi-year partnership with Leeds United , becoming the Premier League club’s official betting partner in the UK and Ireland. The agreement builds on the operator’s commitment to grow its presence in the British market, following last year’s announcement of a £100m-plus investment in the UK . It also adds another high-profile football partnership to BOYLE Sports’ sponsorship portfolio, which was given a seismic boost last month as the firm secured an extension on its front-of-shirt sponsorship deal with now-Championship side West Ham United . Under the deal, BOYLE Sports branding will be displayed around Leeds’ Elland Road stadium, including LED advertising during matchdays and permanent signage in the John Charles Stand . The partnership will also include exclusive competitions, digital content and fan engagement initiatives designed to connect supporters with both the bookmaker and Leeds. “Leeds United is one of the biggest and most iconic clubs in English football, with a fanbase whose passion and loyalty are second to none,” said Gill Blake-Swift , Director of Brand at BOYLE Sports.",
+        "dateline": "2026-07-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BOYLE Sports has strengthened its UK expansion strategy via a multi-year partnership with Leeds United , becoming the Premier League club’s official betting partner in the UK and Ireland."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The agreement builds on the operator’s commitment to grow its presence in the British market, following last year’s announcement of a £100m-plus investment in the UK ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BOYLE Sports continues UK football marketing spree with Leeds United partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/boyle-sports-continues-uk-football-marketing-spree-with-leeds-united-partnersh-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18647931",
+    "slug": "boyle-sports-continues-uk-football-marketing-spree-with-leeds-united-partnersh-2026",
+    "title": "BOYLE Sports continues UK football marketing spree with Leeds United partnership",
+    "publishedAt": "2026-07-29T15:23:16Z",
+    "modifiedAt": "2026-07-29T15:23:16Z",
+    "dateline": "2026-07-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/29/boyle-sports-leeds-united/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Boyle-Sports-partners-with-Leeds-United.jpg?v=3",
+    "excerpt": "BOYLE Sports has strengthened its UK expansion strategy via a multi-year partnership with Leeds United, becoming the Premier League club’s official betting partner in the UK and Ireland. The agreement builds on the operator’s commitment to grow its presence in",
+    "lede": "BOYLE Sports has strengthened its UK expansion strategy via a multi-year partnership with Leeds United , becoming the Premier League club’s official betting partner in the UK and Ireland.",
+    "body": [
+      "BOYLE Sports has strengthened its UK expansion strategy via a multi-year partnership with Leeds United , becoming the Premier League club’s official betting partner in the UK and Ireland.",
+      "The agreement builds on the operator’s commitment to grow its presence in the British market, following last year’s announcement of a £100m-plus investment in the UK .",
+      "It also adds another high-profile football partnership to BOYLE Sports’ sponsorship portfolio, which was given a seismic boost last month as the firm secured an extension on its front-of-shirt sponsorship deal with now-Championship side West Ham United .",
+      "Under the deal, BOYLE Sports branding will be displayed around Leeds’ Elland Road stadium, including LED advertising during matchdays and permanent signage in the John Charles Stand .",
+      "The partnership will also include exclusive competitions, digital content and fan engagement initiatives designed to connect supporters with both the bookmaker and Leeds.",
+      "“Leeds United is one of the biggest and most iconic clubs in English football, with a fanbase whose passion and loyalty are second to none,” said Gill Blake-Swift , Director of Brand at BOYLE Sports."
+    ]
+  }
+}

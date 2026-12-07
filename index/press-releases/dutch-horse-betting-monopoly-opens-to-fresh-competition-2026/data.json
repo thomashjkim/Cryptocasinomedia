@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dutch-horse-betting-monopoly-opens-to-fresh-competition-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-horse-betting-monopoly-opens-to-fresh-competition-2026/data.json",
+  "title": "Dutch horse betting monopoly opens to fresh competition — CryptoCasinoMedia",
+  "description": "The winner will gain exclusive rights to land-based horse race pool betting while helping fund the Dutch equestrian sector.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/1ddb5150-a01d-4cab-89e4-67e38a8a61ef.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dutch-horse-betting-monopoly-opens-to-fresh-competition-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dutch horse betting monopoly opens to fresh competition",
+        "description": "The winner will gain exclusive rights to land-based horse race pool betting while helping fund the Dutch equestrian sector.",
+        "datePublished": "2026-10-29T18:17:41Z",
+        "dateModified": "2026-10-29T18:17:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dutch-horse-betting-monopoly-opens-to-fresh-competition-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/1ddb5150-a01d-4cab-89e4-67e38a8a61ef.jpg?v=3",
+          "caption": "Dutch horse betting monopoly opens to fresh competition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The winner will gain exclusive rights to land-based horse race pool betting while helping fund the Dutch equestrian sector. The Dutch Gaming Authority (KSA) has confirmed that applications for the Netherlands’ next exclusive horse racing betting licence will open in January 2027, launching a competitive process for one of the country’s few remaining gambling monopolies. The successful applicant will secure sole rights to offer land-based totalisator betting on horse and trotting races for five years, while also taking on obligations to support the Dutch racing industry. With the current licence held by ZEbetting & Gaming Nederland due to expire, the tender could determine whether a new operator enters the market. The Netherlands.- The Dutch gambling regulator Kansspelautoriteit (KSA) has confirmed that applications for the Netherlands’ next exclusive horse racing betting licence will open in January 2027 . The opening of the application window will begin the process to award a monopoly permit covering land-based pool betting for the next five years . The licence will grant a single operator the right to offer totalisator betting on horse and trotting races from July 1 2027 until June 30 2032. Under Dutch gambling legislation, only one company is permitted to provide pool betting services. The current licence is held by ZEbetting & Gaming Nederland , whose existing authorisation expires on June 30 2027. The totalisator framework applies exclusively to land-based betting activities at racetracks and physical betting locations, while online horse racing betting remains regulated separately under the country’s remote gambling regime introduced in 2021 . The KSA stated that the forthcoming award process will be conducted through a transparent and competitive procedure. The regulator plans to publish application documents and submission requirements on its website in December. The application period will then run from January 4 to 31 2027. Prospective applicants will be required to pay a non-refundable processing fee of €40,900 , an increase of almost 28 per cent from the €32,000 charged during the previous licensing round.",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The winner will gain exclusive rights to land-based horse race pool betting while helping fund the Dutch equestrian sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Dutch Gaming Authority (KSA) has confirmed that applications for the Netherlands’ next exclusive horse racing betting licence will open in January 2027, launching a competitive process for one of the country’s few remaining gambling monopolies. The successful applicant will secure sole rights to offer land-based totalisator betting on horse and trotting races for five years, while also taking on obligations to support the Dutch racing industry. With the current licence held by ZEbetting & Gaming Nederland due to expire, the tender could determine whether a new operator enters the market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dutch horse betting monopoly opens to fresh competition",
+            "item": "https://cryptocasinomedia.com/press-releases/dutch-horse-betting-monopoly-opens-to-fresh-competition-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60056722",
+    "slug": "dutch-horse-betting-monopoly-opens-to-fresh-competition-2026",
+    "title": "Dutch horse betting monopoly opens to fresh competition",
+    "publishedAt": "2026-10-29T18:17:41Z",
+    "modifiedAt": "2026-10-29T18:17:41Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dutch-horse-betting-licence",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/1ddb5150-a01d-4cab-89e4-67e38a8a61ef.jpg?v=3",
+    "excerpt": "The winner will gain exclusive rights to land-based horse race pool betting while helping fund the Dutch equestrian sector.",
+    "lede": "The winner will gain exclusive rights to land-based horse race pool betting while helping fund the Dutch equestrian sector.",
+    "body": [
+      "The winner will gain exclusive rights to land-based horse race pool betting while helping fund the Dutch equestrian sector.",
+      "The Dutch Gaming Authority (KSA) has confirmed that applications for the Netherlands’ next exclusive horse racing betting licence will open in January 2027, launching a competitive process for one of the country’s few remaining gambling monopolies. The successful applicant will secure sole rights to offer land-based totalisator betting on horse and trotting races for five years, while also taking on obligations to support the Dutch racing industry. With the current licence held by ZEbetting & Gaming Nederland due to expire, the tender could determine whether a new operator enters the market.",
+      "The Netherlands.- The Dutch gambling regulator Kansspelautoriteit (KSA) has confirmed that applications for the Netherlands’ next exclusive horse racing betting licence will open in January 2027 . The opening of the application window will begin the process to award a monopoly permit covering land-based pool betting for the next five years .",
+      "The licence will grant a single operator the right to offer totalisator betting on horse and trotting races from July 1 2027 until June 30 2032. Under Dutch gambling legislation, only one company is permitted to provide pool betting services. The current licence is held by ZEbetting & Gaming Nederland , whose existing authorisation expires on June 30 2027.",
+      "The totalisator framework applies exclusively to land-based betting activities at racetracks and physical betting locations, while online horse racing betting remains regulated separately under the country’s remote gambling regime introduced in 2021 . The KSA stated that the forthcoming award process will be conducted through a transparent and competitive procedure.",
+      "The regulator plans to publish application documents and submission requirements on its website in December. The application period will then run from January 4 to 31 2027. Prospective applicants will be required to pay a non-refundable processing fee of €40,900 , an increase of almost 28 per cent from the €32,000 charged during the previous licensing round."
+    ]
+  }
+}

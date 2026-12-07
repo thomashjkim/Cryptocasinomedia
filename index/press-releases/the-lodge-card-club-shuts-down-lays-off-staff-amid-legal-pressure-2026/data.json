@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-lodge-card-club-shuts-down-lays-off-staff-amid-legal-pressure-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-lodge-card-club-shuts-down-lays-off-staff-amid-legal-pressure-2026/data.json",
+  "title": "The Lodge Card Club Shuts Down, Lays Off Staff Amid Legal Pressure — CryptoCasinoMedia",
+  "description": "The Lodge Card Club near Austin has shut down indefinitely and laid off its entire staff after Texas authorities challenged the legality of its business model. The Lodge Card Club in Round Rock, Texas, near Austin, is shutting down indefinitely and laying off ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/texas-poker-club-cards-chips-legal-150615.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-lodge-card-club-shuts-down-lays-off-staff-amid-legal-pressure-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Lodge Card Club Shuts Down, Lays Off Staff Amid Legal Pressure",
+        "description": "The Lodge Card Club near Austin has shut down indefinitely and laid off its entire staff after Texas authorities challenged the legality of its business model. The Lodge Card Club in Round Rock, Texas, near Austin, is shutting down indefinitely and laying off ",
+        "datePublished": "2026-03-25T14:33:25Z",
+        "dateModified": "2026-03-25T14:33:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-lodge-card-club-shuts-down-lays-off-staff-amid-legal-pressure-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/texas-poker-club-cards-chips-legal-150615.jpg?v=3",
+          "caption": "The Lodge Card Club Shuts Down, Lays Off Staff Amid Legal Pressure",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Lodge Card Club near Austin has shut down indefinitely and laid off its entire staff after Texas authorities challenged the legality of its business model. The Lodge Card Club in Round Rock, Texas, near Austin, is shutting down indefinitely and laying off its entire staff, citing ongoing legal pressure from local authorities. The club has remained closed since March 10, when the Texas Alcoholic Beverage Commission (TABC) raided the card room , seizing evidence and freezing assets. Poker professionals Doug Polk, Andrew Neeme, and Brad Owen are among the owners of the club. All three are among the most recognizable figures in modern poker streaming and YouTube. Polk, Jake Abdalla, and Jason Levin are majority owners, with Neeme and Owen among the smaller investors. Levin sent an email to all employees, confirming the club will remain closed “for the foreseeable future” and that all staff would be let go. Levin started the message by writing, “This is the hardest message I’ve ever had to write.”",
+        "dateline": "2026-03-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Lodge Card Club near Austin has shut down indefinitely and laid off its entire staff after Texas authorities challenged the legality of its business model."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Lodge Card Club in Round Rock, Texas, near Austin, is shutting down indefinitely and laying off its entire staff, citing ongoing legal pressure from local authorities. The club has remained closed since March 10, when the Texas Alcoholic Beverage Commission (TABC) raided the card room , seizing evidence and freezing assets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Lodge Card Club Shuts Down, Lays Off Staff Amid Legal Pressure",
+            "item": "https://cryptocasinomedia.com/press-releases/the-lodge-card-club-shuts-down-lays-off-staff-amid-legal-pressure-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-72657533",
+    "slug": "the-lodge-card-club-shuts-down-lays-off-staff-amid-legal-pressure-2026",
+    "title": "The Lodge Card Club Shuts Down, Lays Off Staff Amid Legal Pressure",
+    "publishedAt": "2026-03-25T14:33:25Z",
+    "modifiedAt": "2026-03-25T14:33:25Z",
+    "dateline": "2026-03-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/150614/the-lodge-card-club-texas-shutdown-layoffs-raid",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/texas-poker-club-cards-chips-legal-150615.jpg?v=3",
+    "excerpt": "The Lodge Card Club near Austin has shut down indefinitely and laid off its entire staff after Texas authorities challenged the legality of its business model. The Lodge Card Club in Round Rock, Texas, near Austin, is shutting down indefinitely and laying off ",
+    "lede": "The Lodge Card Club near Austin has shut down indefinitely and laid off its entire staff after Texas authorities challenged the legality of its business model.",
+    "body": [
+      "The Lodge Card Club near Austin has shut down indefinitely and laid off its entire staff after Texas authorities challenged the legality of its business model.",
+      "The Lodge Card Club in Round Rock, Texas, near Austin, is shutting down indefinitely and laying off its entire staff, citing ongoing legal pressure from local authorities. The club has remained closed since March 10, when the Texas Alcoholic Beverage Commission (TABC) raided the card room , seizing evidence and freezing assets.",
+      "Poker professionals Doug Polk, Andrew Neeme, and Brad Owen are among the owners of the club. All three are among the most recognizable figures in modern poker streaming and YouTube.",
+      "Polk, Jake Abdalla, and Jason Levin are majority owners, with Neeme and Owen among the smaller investors.",
+      "Levin sent an email to all employees, confirming the club will remain closed “for the foreseeable future” and that all staff would be let go.",
+      "Levin started the message by writing, “This is the hardest message I’ve ever had to write.”"
+    ]
+  }
+}

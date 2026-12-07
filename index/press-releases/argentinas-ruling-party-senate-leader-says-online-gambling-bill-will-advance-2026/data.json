@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/argentinas-ruling-party-senate-leader-says-online-gambling-bill-will-advance-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/argentinas-ruling-party-senate-leader-says-online-gambling-bill-will-advance-2026/data.json",
+  "title": "Argentina’s ruling-party Senate leader says online gambling bill will advance — CryptoCasinoMedia",
+  "description": "President Javier Milei’s Senate bloc leader has signalled movement on legislation targeting underage gambling and betting advertising.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Argentina.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/argentinas-ruling-party-senate-leader-says-online-gambling-bill-will-advance-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Argentina’s ruling-party Senate leader says online gambling bill will advance",
+        "description": "President Javier Milei’s Senate bloc leader has signalled movement on legislation targeting underage gambling and betting advertising.",
+        "datePublished": "2026-11-09T15:01:39Z",
+        "dateModified": "2026-11-09T15:01:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/argentinas-ruling-party-senate-leader-says-online-gambling-bill-will-advance-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Argentina.jpg?v=3",
+          "caption": "Argentina’s ruling-party Senate leader says online gambling bill will advance",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Patricia Bullrich, who leads President Javier Milei’s La Libertad Avanza bloc in Argentina’s Senate, has said senators will consider legislation to prevent gambling harm among children and restrict online betting advertising “in the coming weeks”. Bullrich served as Milei’s security minister before taking her Senate seat last December. She made the announcement on 6 November. The bill has been waiting for Senate approval since the Chamber of Deputies passed it in November 2024. “Child gambling addiction is not a game,” she wrote on X . “It destroys children’s lives and hits families who often don’t know how to help them. We are going to deal with this law in the Senate in the coming weeks. Limits need to be set.” Bullrich’s announcement signals movement on a bill that has been awaiting Senate approval for two years. Her intervention came days before Pope Leo XIV’s visit to Argentina. It also followed renewed pressure from the Catholic Church , whose Episcopal Commission for Social Ministry (CEPAS) has launched a petition urging senators to approve the bill. In a letter to senators, CEPAS warned that “doing nothing is also a decision”. People close to Bullrich said the text would be dealt with in committee before 20 November, Ámbito reported . She did not give a date for a debate or a floor vote.",
+        "dateline": "2026-11-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Patricia Bullrich, who leads President Javier Milei’s La Libertad Avanza bloc in Argentina’s Senate, has said senators will consider legislation to prevent gambling harm among children and restrict online betting advertising “in the coming weeks”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bullrich served as Milei’s security minister before taking her Senate seat last December. She made the announcement on 6 November. The bill has been waiting for Senate approval since the Chamber of Deputies passed it in November 2024."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Argentina’s ruling-party Senate leader says online gambling bill will advance",
+            "item": "https://cryptocasinomedia.com/press-releases/argentinas-ruling-party-senate-leader-says-online-gambling-bill-will-advance-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11989842",
+    "slug": "argentinas-ruling-party-senate-leader-says-online-gambling-bill-will-advance-2026",
+    "title": "Argentina’s ruling-party Senate leader says online gambling bill will advance",
+    "publishedAt": "2026-11-09T15:01:39Z",
+    "modifiedAt": "2026-11-09T15:01:39Z",
+    "dateline": "2026-11-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/argentina-senate-bullrich-online-gambling-bill/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Argentina.jpg?v=3",
+    "excerpt": "President Javier Milei’s Senate bloc leader has signalled movement on legislation targeting underage gambling and betting advertising.",
+    "lede": "Patricia Bullrich, who leads President Javier Milei’s La Libertad Avanza bloc in Argentina’s Senate, has said senators will consider legislation to prevent gambling harm among children and restrict online betting advertising “in the coming weeks”.",
+    "body": [
+      "Patricia Bullrich, who leads President Javier Milei’s La Libertad Avanza bloc in Argentina’s Senate, has said senators will consider legislation to prevent gambling harm among children and restrict online betting advertising “in the coming weeks”.",
+      "Bullrich served as Milei’s security minister before taking her Senate seat last December. She made the announcement on 6 November. The bill has been waiting for Senate approval since the Chamber of Deputies passed it in November 2024.",
+      "“Child gambling addiction is not a game,” she wrote on X . “It destroys children’s lives and hits families who often don’t know how to help them. We are going to deal with this law in the Senate in the coming weeks. Limits need to be set.”",
+      "Bullrich’s announcement signals movement on a bill that has been awaiting Senate approval for two years.",
+      "Her intervention came days before Pope Leo XIV’s visit to Argentina. It also followed renewed pressure from the Catholic Church , whose Episcopal Commission for Social Ministry (CEPAS) has launched a petition urging senators to approve the bill. In a letter to senators, CEPAS warned that “doing nothing is also a decision”.",
+      "People close to Bullrich said the text would be dealt with in committee before 20 November, Ámbito reported . She did not give a date for a debate or a floor vote."
+    ]
+  }
+}

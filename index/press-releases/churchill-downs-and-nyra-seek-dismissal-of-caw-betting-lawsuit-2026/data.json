@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/churchill-downs-and-nyra-seek-dismissal-of-caw-betting-lawsuit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/churchill-downs-and-nyra-seek-dismissal-of-caw-betting-lawsuit-2026/data.json",
+  "title": "Churchill Downs and NYRA seek dismissal of CAW betting lawsuit — CryptoCasinoMedia",
+  "description": "The companies are among several defendants challenging a class action over the treatment of computer-assisted wagering operators in pari-mutuel betting pools.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/1154539a-9f63-40de-a501-ff59364254c2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/churchill-downs-and-nyra-seek-dismissal-of-caw-betting-lawsuit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Churchill Downs and NYRA seek dismissal of CAW betting lawsuit",
+        "description": "The companies are among several defendants challenging a class action over the treatment of computer-assisted wagering operators in pari-mutuel betting pools.",
+        "datePublished": "2026-09-24T12:55:08Z",
+        "dateModified": "2026-09-24T12:55:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/churchill-downs-and-nyra-seek-dismissal-of-caw-betting-lawsuit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/1154539a-9f63-40de-a501-ff59364254c2.jpg?v=3",
+          "caption": "Churchill Downs and NYRA seek dismissal of CAW betting lawsuit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The companies are among several defendants challenging a class action over the treatment of computer-assisted wagering operators in pari-mutuel betting pools. U.S.- Churchill Downs and the New York Racing Association (NYRA) have asked a federal court in New York to dismiss a class action lawsuit that claims computer-assisted wagering (CAW) operations receive unfair advantages in pari-mutuel betting pools. A hearing is scheduled for October 9 at the US District Court for the Eastern District of New York. The class action was filed last year by Ryan Dickey on behalf of seven bettors. It names Churchill Downs, NYRA, The Stronach Group and several wagering technology companies, alleging that their relationships with CAW operations violate federal and state laws. At the centre of the dispute is how CAW operators participate in pari-mutuel pools . Unlike fixed-odds betting, pari-mutuel wagering combines bets into a common pool, with the remaining funds distributed among winning tickets after the track takes its share. The complainants argue that some high-volume CAW operators receive preferential conditions, including refunds and access to advanced wagering technology . They also allege that these bettors can place large volumes of wagers shortly before betting closes, potentially changing the final odds after other customers have already placed their bets. According to the plaintiffs, relationships among racetracks, advance-deposit wagering platforms and tote companies give some defendants significant influence over the infrastructure used to operate betting pools. The defendants dispute the basis of the lawsuit and argue that the claimants have not demonstrated a direct financial loss caused by the alleged practices. They also say the bettors have not identified specific wagers where CAW activity resulted in a measurable reduction in their payouts.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The companies are among several defendants challenging a class action over the treatment of computer-assisted wagering operators in pari-mutuel betting pools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Churchill Downs and the New York Racing Association (NYRA) have asked a federal court in New York to dismiss a class action lawsuit that claims computer-assisted wagering (CAW) operations receive unfair advantages in pari-mutuel betting pools. A hearing is scheduled for October 9 at the US District Court for the Eastern District of New York."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Churchill Downs and NYRA seek dismissal of CAW betting lawsuit",
+            "item": "https://cryptocasinomedia.com/press-releases/churchill-downs-and-nyra-seek-dismissal-of-caw-betting-lawsuit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78152180",
+    "slug": "churchill-downs-and-nyra-seek-dismissal-of-caw-betting-lawsuit-2026",
+    "title": "Churchill Downs and NYRA seek dismissal of CAW betting lawsuit",
+    "publishedAt": "2026-09-24T12:55:08Z",
+    "modifiedAt": "2026-09-24T12:55:08Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/churchill-downs-and-nyra-seek-dismissal-of-caw-betting-lawsuit",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/1154539a-9f63-40de-a501-ff59364254c2.jpg?v=3",
+    "excerpt": "The companies are among several defendants challenging a class action over the treatment of computer-assisted wagering operators in pari-mutuel betting pools.",
+    "lede": "The companies are among several defendants challenging a class action over the treatment of computer-assisted wagering operators in pari-mutuel betting pools.",
+    "body": [
+      "The companies are among several defendants challenging a class action over the treatment of computer-assisted wagering operators in pari-mutuel betting pools.",
+      "U.S.- Churchill Downs and the New York Racing Association (NYRA) have asked a federal court in New York to dismiss a class action lawsuit that claims computer-assisted wagering (CAW) operations receive unfair advantages in pari-mutuel betting pools. A hearing is scheduled for October 9 at the US District Court for the Eastern District of New York.",
+      "The class action was filed last year by Ryan Dickey on behalf of seven bettors. It names Churchill Downs, NYRA, The Stronach Group and several wagering technology companies, alleging that their relationships with CAW operations violate federal and state laws.",
+      "At the centre of the dispute is how CAW operators participate in pari-mutuel pools . Unlike fixed-odds betting, pari-mutuel wagering combines bets into a common pool, with the remaining funds distributed among winning tickets after the track takes its share.",
+      "The complainants argue that some high-volume CAW operators receive preferential conditions, including refunds and access to advanced wagering technology . They also allege that these bettors can place large volumes of wagers shortly before betting closes, potentially changing the final odds after other customers have already placed their bets. According to the plaintiffs, relationships among racetracks, advance-deposit wagering platforms and tote companies give some defendants significant influence over the infrastructure used to operate betting pools.",
+      "The defendants dispute the basis of the lawsuit and argue that the claimants have not demonstrated a direct financial loss caused by the alleged practices. They also say the bettors have not identified specific wagers where CAW activity resulted in a measurable reduction in their payouts."
+    ]
+  }
+}

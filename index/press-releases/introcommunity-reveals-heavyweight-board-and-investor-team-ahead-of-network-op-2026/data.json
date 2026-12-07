@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/introcommunity-reveals-heavyweight-board-and-investor-team-ahead-of-network-op-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/introcommunity-reveals-heavyweight-board-and-investor-team-ahead-of-network-op-2026/data.json",
+  "title": "Intro.community reveals heavyweight board and investor team ahead of network opening — CryptoCasinoMedia",
+  "description": "Intro.community has confirmed a new board and investor line-up spanning iGaming, sports media and Nordic banking ahead of a wider, invite-only opening of its professional network this Autumn. David Flynn, whose career includes board and C-level roles at LCKY G",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Intro.community.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/introcommunity-reveals-heavyweight-board-and-investor-team-ahead-of-network-op-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Intro.community reveals heavyweight board and investor team ahead of network opening",
+        "description": "Intro.community has confirmed a new board and investor line-up spanning iGaming, sports media and Nordic banking ahead of a wider, invite-only opening of its professional network this Autumn. David Flynn, whose career includes board and C-level roles at LCKY G",
+        "datePublished": "2026-09-07T10:30:00Z",
+        "dateModified": "2026-09-07T10:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/introcommunity-reveals-heavyweight-board-and-investor-team-ahead-of-network-op-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Intro.community.jpg?v=3",
+          "caption": "Intro.community reveals heavyweight board and investor team ahead of network opening",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Intro.community has confirmed a new board and investor line-up spanning iGaming, sports media and Nordic banking ahead of a wider, invite-only opening of its professional network this Autumn. David Flynn , whose career includes board and C-level roles at LCKY Group, Microgaming, NYX Gaming Group and Solance , has joined as Chairman. Britt Boeskov , formerly Chief Experience Officer at Kindred Group (now FDJ United ) , has also joined the board. She currently holds board positions at Better Collective, Mindway.ai, GAMING1 and MAG Interactive . The board is further strengthened by Danny Keens , former SVP Sports and Media Partnerships at Twitter (now X ) and a former executive at ESPN and 60 Minutes , as well as Erik M. Throndsen , who recently retired as Regional Director at SpareBank 1 Sør-Norge . Flynn said Intro already has 26 investors across 11 countries, with the network spanning iGaming and the Nordic investment community. “Intro has already proven that warm introductions work best for business and this is how we have grown our investor base at such an early stage,” he continued.",
+        "dateline": "2026-09-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Intro.community has confirmed a new board and investor line-up spanning iGaming, sports media and Nordic banking ahead of a wider, invite-only opening of its professional network this Autumn."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "David Flynn , whose career includes board and C-level roles at LCKY Group, Microgaming, NYX Gaming Group and Solance , has joined as Chairman."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Intro.community reveals heavyweight board and investor team ahead of network opening",
+            "item": "https://cryptocasinomedia.com/press-releases/introcommunity-reveals-heavyweight-board-and-investor-team-ahead-of-network-op-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6268326",
+    "slug": "introcommunity-reveals-heavyweight-board-and-investor-team-ahead-of-network-op-2026",
+    "title": "Intro.community reveals heavyweight board and investor team ahead of network opening",
+    "publishedAt": "2026-09-07T10:30:00Z",
+    "modifiedAt": "2026-09-07T10:30:00Z",
+    "dateline": "2026-09-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/09/07/intro-reveals-board/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Intro.community.jpg?v=3",
+    "excerpt": "Intro.community has confirmed a new board and investor line-up spanning iGaming, sports media and Nordic banking ahead of a wider, invite-only opening of its professional network this Autumn. David Flynn, whose career includes board and C-level roles at LCKY G",
+    "lede": "Intro.community has confirmed a new board and investor line-up spanning iGaming, sports media and Nordic banking ahead of a wider, invite-only opening of its professional network this Autumn.",
+    "body": [
+      "Intro.community has confirmed a new board and investor line-up spanning iGaming, sports media and Nordic banking ahead of a wider, invite-only opening of its professional network this Autumn.",
+      "David Flynn , whose career includes board and C-level roles at LCKY Group, Microgaming, NYX Gaming Group and Solance , has joined as Chairman.",
+      "Britt Boeskov , formerly Chief Experience Officer at Kindred Group (now FDJ United ) , has also joined the board. She currently holds board positions at Better Collective, Mindway.ai, GAMING1 and MAG Interactive .",
+      "The board is further strengthened by Danny Keens , former SVP Sports and Media Partnerships at Twitter (now X ) and a former executive at ESPN and 60 Minutes , as well as Erik M. Throndsen , who recently retired as Regional Director at SpareBank 1 Sør-Norge .",
+      "Flynn said Intro already has 26 investors across 11 countries, with the network spanning iGaming and the Nordic investment community.",
+      "“Intro has already proven that warm introductions work best for business and this is how we have grown our investor base at such an early stage,” he continued."
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-nfl-sued-over-addiction-amplifying-microbetting-design-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-nfl-sued-over-addiction-amplifying-microbetting-design-2026/data.json",
+  "title": "DraftKings, FanDuel, NFL Sued Over ‘Addiction-Amplifying’ Microbetting Design — CryptoCasinoMedia",
+  "description": "DraftKings, FanDuel, and the NFL face a new lawsuit alleging their microbetting products are designed to drive addiction through high-speed, continuous wagering. A new Pennsylvania lawsuit alleges that through data provided by the NFL and Genius Sports, DraftK",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/mobile-sports-betting-smartphone-150572.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-nfl-sued-over-addiction-amplifying-microbetting-design-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings, FanDuel, NFL Sued Over ‘Addiction-Amplifying’ Microbetting Design",
+        "description": "DraftKings, FanDuel, and the NFL face a new lawsuit alleging their microbetting products are designed to drive addiction through high-speed, continuous wagering. A new Pennsylvania lawsuit alleges that through data provided by the NFL and Genius Sports, DraftK",
+        "datePublished": "2026-03-25T10:05:02Z",
+        "dateModified": "2026-03-25T10:05:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-nfl-sued-over-addiction-amplifying-microbetting-design-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/mobile-sports-betting-smartphone-150572.jpg?v=3",
+          "caption": "DraftKings, FanDuel, NFL Sued Over ‘Addiction-Amplifying’ Microbetting Design",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "DraftKings, FanDuel, and the NFL face a new lawsuit alleging their microbetting products are designed to drive addiction through high-speed, continuous wagering. A new Pennsylvania lawsuit alleges that through data provided by the NFL and Genius Sports, DraftKings and FanDuel have “intentionally” and “defectively” designed their online sports betting platforms into a “relentless, always-on addiction-amplifying machine.” The Public Health Advocacy Institute (PHAI) filed the complaint on behalf of plaintiffs Christopher Sage and Terry Thompson, claiming they developed severe gambling disorders after using the sportsbook apps. At the center of the case is the argument that online sportsbooks constitute a defective and dangerous product, particularly through their live, in-game microbetting. The complaint alleges the operators have “weaponized advancements in mobile technology and artificial intelligence” to funnel users toward microbetting. The suit defines microbetting as wagers on a “virtually limitless array of events” during a game, allowing users to bet continuously as odds update in real time and removing traditional barriers such as time, location, and pacing. It claims that the format now enables bettors to wager “from anywhere, 24 hours a day, 7 days a week.”",
+        "dateline": "2026-03-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          },
+          {
+            "@type": "Thing",
+            "name": "FanDuel",
+            "sameAs": "https://www.fanduel.com/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings, FanDuel, and the NFL face a new lawsuit alleging their microbetting products are designed to drive addiction through high-speed, continuous wagering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new Pennsylvania lawsuit alleges that through data provided by the NFL and Genius Sports, DraftKings and FanDuel have “intentionally” and “defectively” designed their online sports betting platforms into a “relentless, always-on addiction-amplifying machine.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings, FanDuel, NFL Sued Over ‘Addiction-Amplifying’ Microbetting Design",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-nfl-sued-over-addiction-amplifying-microbetting-design-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22346178",
+    "slug": "draftkings-fanduel-nfl-sued-over-addiction-amplifying-microbetting-design-2026",
+    "title": "DraftKings, FanDuel, NFL Sued Over ‘Addiction-Amplifying’ Microbetting Design",
+    "publishedAt": "2026-03-25T10:05:02Z",
+    "modifiedAt": "2026-03-25T10:05:02Z",
+    "dateline": "2026-03-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/150571/draftkings-fanduel-nfl-lawsuit-microbetting-addiction",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/mobile-sports-betting-smartphone-150572.jpg?v=3",
+    "excerpt": "DraftKings, FanDuel, and the NFL face a new lawsuit alleging their microbetting products are designed to drive addiction through high-speed, continuous wagering. A new Pennsylvania lawsuit alleges that through data provided by the NFL and Genius Sports, DraftK",
+    "lede": "DraftKings, FanDuel, and the NFL face a new lawsuit alleging their microbetting products are designed to drive addiction through high-speed, continuous wagering.",
+    "body": [
+      "DraftKings, FanDuel, and the NFL face a new lawsuit alleging their microbetting products are designed to drive addiction through high-speed, continuous wagering.",
+      "A new Pennsylvania lawsuit alleges that through data provided by the NFL and Genius Sports, DraftKings and FanDuel have “intentionally” and “defectively” designed their online sports betting platforms into a “relentless, always-on addiction-amplifying machine.”",
+      "The Public Health Advocacy Institute (PHAI) filed the complaint on behalf of plaintiffs Christopher Sage and Terry Thompson, claiming they developed severe gambling disorders after using the sportsbook apps.",
+      "At the center of the case is the argument that online sportsbooks constitute a defective and dangerous product, particularly through their live, in-game microbetting.",
+      "The complaint alleges the operators have “weaponized advancements in mobile technology and artificial intelligence” to funnel users toward microbetting.",
+      "The suit defines microbetting as wagers on a “virtually limitless array of events” during a game, allowing users to bet continuously as odds update in real time and removing traditional barriers such as time, location, and pacing. It claims that the format now enables bettors to wager “from anywhere, 24 hours a day, 7 days a week.”"
+    ]
+  }
+}

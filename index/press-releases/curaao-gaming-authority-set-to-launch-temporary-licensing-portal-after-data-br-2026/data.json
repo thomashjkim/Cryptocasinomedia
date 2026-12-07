@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/data.json",
+  "title": "Curaçao Gaming Authority set to launch temporary licensing portal after data breach — CryptoCasinoMedia",
+  "description": "Curaçao’s gambling regulator is replacing its licensing portal after a data breach exposed confidential information belonging to licence holders.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2021/12/curacao-g522ea229d_1920-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Curaçao Gaming Authority set to launch temporary licensing portal after data breach",
+        "description": "Curaçao’s gambling regulator is replacing its licensing portal after a data breach exposed confidential information belonging to licence holders.",
+        "datePublished": "2026-10-20T10:23:40Z",
+        "dateModified": "2026-10-20T10:23:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2021/12/curacao-g522ea229d_1920-scaled.jpg?v=3",
+          "caption": "Curaçao Gaming Authority set to launch temporary licensing portal after data breach",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Curaçao Gaming Authority (CGA) has moved to contain a serious data breach affecting its online gambling licensing portal. In a press release issued on Monday , the CGA said it planned to launch a temporary replacement of the system on Tuesday in response to the breach. The breach was discovered on 17 September when CGA investigators determined that a security researcher from Germany had gained unauthorised access to the authority’s licensing portal and its database. According to the CGA, the intruder had accessed and published personal and confidential information belonging to licence holders. The unauthorised access is said to have occurred between December 2025 and September 2026. The CGA said the affected portal and its supporting database were managed by an external provider. The authority took the affected portal offline for investigation after uncovering the breach.",
+        "dateline": "2026-10-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Curaçao Gaming Authority (CGA) has moved to contain a serious data breach affecting its online gambling licensing portal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a press release issued on Monday , the CGA said it planned to launch a temporary replacement of the system on Tuesday in response to the breach."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Curaçao Gaming Authority set to launch temporary licensing portal after data breach",
+            "item": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52557266",
+    "slug": "curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026",
+    "title": "Curaçao Gaming Authority set to launch temporary licensing portal after data breach",
+    "publishedAt": "2026-10-20T10:23:40Z",
+    "modifiedAt": "2026-10-20T10:23:40Z",
+    "dateline": "2026-10-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/curacao-gaming-authority-launch-new-licensing-portal-data-breach/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2021/12/curacao-g522ea229d_1920-scaled.jpg?v=3",
+    "excerpt": "Curaçao’s gambling regulator is replacing its licensing portal after a data breach exposed confidential information belonging to licence holders.",
+    "lede": "The Curaçao Gaming Authority (CGA) has moved to contain a serious data breach affecting its online gambling licensing portal.",
+    "body": [
+      "The Curaçao Gaming Authority (CGA) has moved to contain a serious data breach affecting its online gambling licensing portal.",
+      "In a press release issued on Monday , the CGA said it planned to launch a temporary replacement of the system on Tuesday in response to the breach.",
+      "The breach was discovered on 17 September when CGA investigators determined that a security researcher from Germany had gained unauthorised access to the authority’s licensing portal and its database.",
+      "According to the CGA, the intruder had accessed and published personal and confidential information belonging to licence holders. The unauthorised access is said to have occurred between December 2025 and September 2026.",
+      "The CGA said the affected portal and its supporting database were managed by an external provider.",
+      "The authority took the affected portal offline for investigation after uncovering the breach."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/payne-vici-caesars-working-on-las-vegas-nba-arena-project-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/payne-vici-caesars-working-on-las-vegas-nba-arena-project-2026/data.json",
+  "title": "Payne: VICI, Caesars working on Las Vegas NBA arena project — CryptoCasinoMedia",
+  "description": "VICI Properties and Caesars are the latest hopefuls to throw their hats into the Las Vegas NBA arena ring.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/10/floor-plan-1857175_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/payne-vici-caesars-working-on-las-vegas-nba-arena-project-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Payne: VICI, Caesars working on Las Vegas NBA arena project",
+        "description": "VICI Properties and Caesars are the latest hopefuls to throw their hats into the Las Vegas NBA arena ring.",
+        "datePublished": "2026-07-31T22:06:31Z",
+        "dateModified": "2026-07-31T22:06:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/payne-vici-caesars-working-on-las-vegas-nba-arena-project-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/10/floor-plan-1857175_1280.jpg?v=3",
+          "caption": "Payne: VICI, Caesars working on Las Vegas NBA arena project",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Real estate investment trust VICI Properties reported total revenue of $1.1 billion in Q2, a 5% increase year-over-year, but the most noteworthy announcement came during the company’s call with analysts , when COO John Payne announced that VICI is working on a potential Las Vegas NBA arena project with its biggest tenant, Caesars Entertainment. When asked about VICI’s relationships with Caesars and MGM, now that the former is on track to go private and the latter is weighing a takeover offer, VICI CEO Ed Pitoniak said that conversations “haven’t fundamentally changed” with either. Pitoniak added that in fact, VICI was in the midst of discussions for an exciting opportunity in Las Vegas, before turning the call over to Payne. VICI, the world’s largest casino REIT, was formed in 2017 as a spin-off from Caesars during the company’s bankruptcy reorganisation. The REIT, which ended the second quarter with total assets of $48.3 billion, owns 50 acres of land in conjunction with the casino giant, behind three Caesars properties – the Paris, Horseshoe and Planet Hollywood. Alongside Caesars COO Sean McBurney, VICI is developing a plan to house the arena that could be built for the new NBA team, Payne noted. “That’s just an example of us working with one of our partners,” he explained. NBA owners voted in March to explore Las Vegas as a potential expansion site. This month, owners convened for another round of meetings in Las Vegas amid the league’s annual Summer League tournament there, but no vote on finalising the expansion was held . NBA Commissioner Adam Silver did say, however, that the interest in an expansion team was “music to my ears”.",
+        "dateline": "2026-07-31 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Real estate investment trust VICI Properties reported total revenue of $1.1 billion in Q2, a 5% increase year-over-year, but the most noteworthy announcement came during the company’s call with analysts , when COO John Payne announced that VICI is working on a potential Las Vegas NBA arena project with its biggest tenant, Caesars Entertainment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When asked about VICI’s relationships with Caesars and MGM, now that the former is on track to go private and the latter is weighing a takeover offer, VICI CEO Ed Pitoniak said that conversations “haven’t fundamentally changed” with either."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Payne: VICI, Caesars working on Las Vegas NBA arena project",
+            "item": "https://cryptocasinomedia.com/press-releases/payne-vici-caesars-working-on-las-vegas-nba-arena-project-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6851142",
+    "slug": "payne-vici-caesars-working-on-las-vegas-nba-arena-project-2026",
+    "title": "Payne: VICI, Caesars working on Las Vegas NBA arena project",
+    "publishedAt": "2026-07-31T22:06:31Z",
+    "modifiedAt": "2026-07-31T22:06:31Z",
+    "dateline": "2026-07-31 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/property-development/las-vegas-arena-vici-caesars/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/10/floor-plan-1857175_1280.jpg?v=3",
+    "excerpt": "VICI Properties and Caesars are the latest hopefuls to throw their hats into the Las Vegas NBA arena ring.",
+    "lede": "Real estate investment trust VICI Properties reported total revenue of $1.1 billion in Q2, a 5% increase year-over-year, but the most noteworthy announcement came during the company’s call with analysts , when COO John Payne announced that VICI is working on a potential Las Vegas NBA arena project with its biggest tenant, Caesars Entertainment.",
+    "body": [
+      "Real estate investment trust VICI Properties reported total revenue of $1.1 billion in Q2, a 5% increase year-over-year, but the most noteworthy announcement came during the company’s call with analysts , when COO John Payne announced that VICI is working on a potential Las Vegas NBA arena project with its biggest tenant, Caesars Entertainment.",
+      "When asked about VICI’s relationships with Caesars and MGM, now that the former is on track to go private and the latter is weighing a takeover offer, VICI CEO Ed Pitoniak said that conversations “haven’t fundamentally changed” with either.",
+      "Pitoniak added that in fact, VICI was in the midst of discussions for an exciting opportunity in Las Vegas, before turning the call over to Payne. VICI, the world’s largest casino REIT, was formed in 2017 as a spin-off from Caesars during the company’s bankruptcy reorganisation.",
+      "The REIT, which ended the second quarter with total assets of $48.3 billion, owns 50 acres of land in conjunction with the casino giant, behind three Caesars properties – the Paris, Horseshoe and Planet Hollywood. Alongside Caesars COO Sean McBurney, VICI is developing a plan to house the arena that could be built for the new NBA team, Payne noted.",
+      "“That’s just an example of us working with one of our partners,” he explained.",
+      "NBA owners voted in March to explore Las Vegas as a potential expansion site. This month, owners convened for another round of meetings in Las Vegas amid the league’s annual Summer League tournament there, but no vote on finalising the expansion was held . NBA Commissioner Adam Silver did say, however, that the interest in an expansion team was “music to my ears”."
+    ]
+  }
+}

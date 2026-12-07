@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/worldgaming-partners-with-softswiss-on-2027-igaming-trends-report-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldgaming-partners-with-softswiss-on-2027-igaming-trends-report-2026/data.json",
+  "title": "WorldGaming partners with SOFTSWISS on 2027 iGaming Trends Report — CryptoCasinoMedia",
+  "description": "SOFTSWISS’ 2027 iGaming Trends Report will include expanded research, thanks to its access to WorldGaming’s significant professional network.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/800x500.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/worldgaming-partners-with-softswiss-on-2027-igaming-trends-report-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "WorldGaming partners with SOFTSWISS on 2027 iGaming Trends Report",
+        "description": "SOFTSWISS’ 2027 iGaming Trends Report will include expanded research, thanks to its access to WorldGaming’s significant professional network.",
+        "datePublished": "2026-07-15T09:30:55Z",
+        "dateModified": "2026-07-15T09:30:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/worldgaming-partners-with-softswiss-on-2027-igaming-trends-report-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/800x500.png?v=3",
+          "caption": "WorldGaming partners with SOFTSWISS on 2027 iGaming Trends Report",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "WorldGaming has partnered with SOFTSWISS on the fifth edition of their iGaming Trends Report, providing operators, suppliers, affiliates and investors with data-backed forecasts and practical analyses to help them anticipate market evolution and make informed decisions. The collaboration incorporates data and reach from WorldGaming’s established brands, including ICE, iGB, and GGB, and positions the 2027 iGaming Trends Report as the definitive benchmark for understanding the evolving global iGaming landscape. Five years ago, SOFTSWISS pioneered industry research with the launch of the first iGaming Trends Report. It recognised early on that data-driven insights are fundamental to navigating market evolution. The report has since become the most widely read annual research publication in the industry. To date, the iGaming Trends Report has reached more than 32,000 downloads. The previous edition drew on a survey of over 350 iGaming professionals, combined with independent analytics and internal expertise from more than 30+ SOFTSWISS specialists. For the 2027 edition, the partnership with WorldGaming (formerly Clarion Gaming) expands the research’s scope and authority. Through WorldGaming’s industry-leading platforms – ICE, iGB and GGB – the report gains access to one of the industry’s largest professional networks. This has helped enrich the data foundation with insights from thousands of decision-makers across the global iGaming ecosystem.",
+        "dateline": "2026-07-15 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WorldGaming has partnered with SOFTSWISS on the fifth edition of their iGaming Trends Report, providing operators, suppliers, affiliates and investors with data-backed forecasts and practical analyses to help them anticipate market evolution and make informed decisions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The collaboration incorporates data and reach from WorldGaming’s established brands, including ICE, iGB, and GGB, and positions the 2027 iGaming Trends Report as the definitive benchmark for understanding the evolving global iGaming landscape."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "WorldGaming partners with SOFTSWISS on 2027 iGaming Trends Report",
+            "item": "https://cryptocasinomedia.com/press-releases/worldgaming-partners-with-softswiss-on-2027-igaming-trends-report-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1976352",
+    "slug": "worldgaming-partners-with-softswiss-on-2027-igaming-trends-report-2026",
+    "title": "WorldGaming partners with SOFTSWISS on 2027 iGaming Trends Report",
+    "publishedAt": "2026-07-15T09:30:55Z",
+    "modifiedAt": "2026-07-15T09:30:55Z",
+    "dateline": "2026-07-15 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/worldgaming-partners-softswiss-2027-igaming-trends-report/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/800x500.png?v=3",
+    "excerpt": "SOFTSWISS’ 2027 iGaming Trends Report will include expanded research, thanks to its access to WorldGaming’s significant professional network.",
+    "lede": "WorldGaming has partnered with SOFTSWISS on the fifth edition of their iGaming Trends Report, providing operators, suppliers, affiliates and investors with data-backed forecasts and practical analyses to help them anticipate market evolution and make informed decisions.",
+    "body": [
+      "WorldGaming has partnered with SOFTSWISS on the fifth edition of their iGaming Trends Report, providing operators, suppliers, affiliates and investors with data-backed forecasts and practical analyses to help them anticipate market evolution and make informed decisions.",
+      "The collaboration incorporates data and reach from WorldGaming’s established brands, including ICE, iGB, and GGB, and positions the 2027 iGaming Trends Report as the definitive benchmark for understanding the evolving global iGaming landscape.",
+      "Five years ago, SOFTSWISS pioneered industry research with the launch of the first iGaming Trends Report. It recognised early on that data-driven insights are fundamental to navigating market evolution. The report has since become the most widely read annual research publication in the industry.",
+      "To date, the iGaming Trends Report has reached more than 32,000 downloads. The previous edition drew on a survey of over 350 iGaming professionals, combined with independent analytics and internal expertise from more than 30+ SOFTSWISS specialists.",
+      "For the 2027 edition, the partnership with WorldGaming (formerly Clarion Gaming) expands the research’s scope and authority. Through WorldGaming’s industry-leading platforms – ICE, iGB and GGB – the report gains access to one of the industry’s largest professional networks.",
+      "This has helped enrich the data foundation with insights from thousands of decision-makers across the global iGaming ecosystem."
+    ]
+  }
+}

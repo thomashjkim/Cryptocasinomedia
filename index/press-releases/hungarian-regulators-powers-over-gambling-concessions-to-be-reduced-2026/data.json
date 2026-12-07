@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hungarian-regulators-powers-over-gambling-concessions-to-be-reduced-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hungarian-regulators-powers-over-gambling-concessions-to-be-reduced-2026/data.json",
+  "title": "Hungarian regulator’s powers over gambling concessions to be reduced — CryptoCasinoMedia",
+  "description": "Lawmakers have approved measures that would eliminate a requirement for SZTFH approval on concession tenders",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/05404ae5-46bb-40b8-9117-992a0dc8da12.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hungarian-regulators-powers-over-gambling-concessions-to-be-reduced-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hungarian regulator’s powers over gambling concessions to be reduced",
+        "description": "Lawmakers have approved measures that would eliminate a requirement for SZTFH approval on concession tenders",
+        "datePublished": "2026-10-05T18:46:17Z",
+        "dateModified": "2026-10-05T18:46:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hungarian-regulators-powers-over-gambling-concessions-to-be-reduced-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/05404ae5-46bb-40b8-9117-992a0dc8da12.jpg?v=3",
+          "caption": "Hungarian regulator’s powers over gambling concessions to be reduced",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Lawmakers have approved measures that would eliminate a requirement for SZTFH approval on concession tenders Hungary.- The Hungarian parliament has approved measures that reduce the powers of the country’s Supervisory Authority for Regulated Activities (SZTFH) thus advancing the new TISZA government’s plans to overhaul the system for overseeing gambling licences as well as other regulated sectors. Lawmakers voted on Friday, (October 2), to limit the regulatory authority’s responsibilities and dismantle its Concessions Council , whose advisers were appointed during the previous Fidesz government. The legislation was backed by 135 MPs, while 46 voted against and six abstained. The measure was largely supported by members of Prime Minister Péter Magyar’s TISZA party , which holds a two-thirds supermajority in Hungary’s National Assembly. Created in 2021, the SZTFH is responsible for overseeing gambling, alongside sectors including tobacco, mining and cybersecurity. Its mandate has brought it under scrutiny amid a government review of various state institutions. The authority has faced criticism over its management of gaming concessions awarded during Viktor Orbán’s Fidesz administration, with opponents alleging cronyism in the process. The reforms originate from Bill T/639 , submitted by the government on September 8. If fully implemented, the new arrangements would eliminate the need for SZTFH approval on concession tenders, invitations to bid, and the conclusion, amendment or termination of concession agreements. The government has also tasked ministers with examining how gaming concessions were awarded under the regulator’s oversight. Parties involved in relevant gambling contracts have been given 30 days to provide details of ownership structures and management arrangements.",
+        "dateline": "2026-10-05 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers have approved measures that would eliminate a requirement for SZTFH approval on concession tenders"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hungary.- The Hungarian parliament has approved measures that reduce the powers of the country’s Supervisory Authority for Regulated Activities (SZTFH) thus advancing the new TISZA government’s plans to overhaul the system for overseeing gambling licences as well as other regulated sectors."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hungarian regulator’s powers over gambling concessions to be reduced",
+            "item": "https://cryptocasinomedia.com/press-releases/hungarian-regulators-powers-over-gambling-concessions-to-be-reduced-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92452862",
+    "slug": "hungarian-regulators-powers-over-gambling-concessions-to-be-reduced-2026",
+    "title": "Hungarian regulator’s powers over gambling concessions to be reduced",
+    "publishedAt": "2026-10-05T18:46:17Z",
+    "modifiedAt": "2026-10-05T18:46:17Z",
+    "dateline": "2026-10-05 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/hungarian-regulators-powers-over-gambling-concessions-to-be-reduced",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/05404ae5-46bb-40b8-9117-992a0dc8da12.jpg?v=3",
+    "excerpt": "Lawmakers have approved measures that would eliminate a requirement for SZTFH approval on concession tenders",
+    "lede": "Lawmakers have approved measures that would eliminate a requirement for SZTFH approval on concession tenders",
+    "body": [
+      "Lawmakers have approved measures that would eliminate a requirement for SZTFH approval on concession tenders",
+      "Hungary.- The Hungarian parliament has approved measures that reduce the powers of the country’s Supervisory Authority for Regulated Activities (SZTFH) thus advancing the new TISZA government’s plans to overhaul the system for overseeing gambling licences as well as other regulated sectors.",
+      "Lawmakers voted on Friday, (October 2), to limit the regulatory authority’s responsibilities and dismantle its Concessions Council , whose advisers were appointed during the previous Fidesz government. The legislation was backed by 135 MPs, while 46 voted against and six abstained. The measure was largely supported by members of Prime Minister Péter Magyar’s TISZA party , which holds a two-thirds supermajority in Hungary’s National Assembly.",
+      "Created in 2021, the SZTFH is responsible for overseeing gambling, alongside sectors including tobacco, mining and cybersecurity. Its mandate has brought it under scrutiny amid a government review of various state institutions. The authority has faced criticism over its management of gaming concessions awarded during Viktor Orbán’s Fidesz administration, with opponents alleging cronyism in the process.",
+      "The reforms originate from Bill T/639 , submitted by the government on September 8. If fully implemented, the new arrangements would eliminate the need for SZTFH approval on concession tenders, invitations to bid, and the conclusion, amendment or termination of concession agreements.",
+      "The government has also tasked ministers with examining how gaming concessions were awarded under the regulator’s oversight. Parties involved in relevant gambling contracts have been given 30 days to provide details of ownership structures and management arrangements."
+    ]
+  }
+}

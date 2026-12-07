@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bet365-ups-compliance-game-with-natural-choice-solas-compliance-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-ups-compliance-game-with-natural-choice-solas-compliance-2026/data.json",
+  "title": "bet365 ups compliance game with “natural choice” Solas Compliance — CryptoCasinoMedia",
+  "description": "Gambling companies large and small are dealing with the increasing costs of compliance, with major operators like bet365 looking for outside help. The online betting giant has struck a deal with Solas Compliance, a marketing compliance platform which utilises ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/compliance-tech-concept-e1790076831874.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bet365-ups-compliance-game-with-natural-choice-solas-compliance-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "bet365 ups compliance game with “natural choice” Solas Compliance",
+        "description": "Gambling companies large and small are dealing with the increasing costs of compliance, with major operators like bet365 looking for outside help. The online betting giant has struck a deal with Solas Compliance, a marketing compliance platform which utilises ",
+        "datePublished": "2026-09-22T10:10:00Z",
+        "dateModified": "2026-09-22T10:10:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bet365-ups-compliance-game-with-natural-choice-solas-compliance-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/compliance-tech-concept-e1790076831874.jpg?v=3",
+          "caption": "bet365 ups compliance game with “natural choice” Solas Compliance",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Gambling companies large and small are dealing with the increasing costs of compliance , with major operators like bet365 looking for outside help. The online betting giant has struck a deal with Solas Compliance , a marketing compliance platform which utilises AI solutions to support firms in highly regulated industries. Marketing is an area of the modern betting business which has found itself under a particularly bright regulatory spotlight, one easily seen in some of bet365’s markets. Its home market of the UK has seen marketing heavily scrutinised over the past couple of years, with policymakers recently reiterating a call for a total ban on gambling advertising , while in Australia the government is introducing a wide ranging package of reforms . “We’re delighted to be partnering with Solas Compliance,” said Nathan Dale , Head of Marketing Compliance at bet365. “As a global business, it’s essential that our award-winning marketing activity meets the highest compliance standards in every market we operate in, and that responsible marketing remains central to everything we do.",
+        "dateline": "2026-09-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gambling companies large and small are dealing with the increasing costs of compliance , with major operators like bet365 looking for outside help."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The online betting giant has struck a deal with Solas Compliance , a marketing compliance platform which utilises AI solutions to support firms in highly regulated industries."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "bet365 ups compliance game with “natural choice” Solas Compliance",
+            "item": "https://cryptocasinomedia.com/press-releases/bet365-ups-compliance-game-with-natural-choice-solas-compliance-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-30222433",
+    "slug": "bet365-ups-compliance-game-with-natural-choice-solas-compliance-2026",
+    "title": "bet365 ups compliance game with “natural choice” Solas Compliance",
+    "publishedAt": "2026-09-22T10:10:00Z",
+    "modifiedAt": "2026-09-22T10:10:00Z",
+    "dateline": "2026-09-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/09/22/bet365-solas-compliance/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/compliance-tech-concept-e1790076831874.jpg?v=3",
+    "excerpt": "Gambling companies large and small are dealing with the increasing costs of compliance, with major operators like bet365 looking for outside help. The online betting giant has struck a deal with Solas Compliance, a marketing compliance platform which utilises ",
+    "lede": "Gambling companies large and small are dealing with the increasing costs of compliance , with major operators like bet365 looking for outside help.",
+    "body": [
+      "Gambling companies large and small are dealing with the increasing costs of compliance , with major operators like bet365 looking for outside help.",
+      "The online betting giant has struck a deal with Solas Compliance , a marketing compliance platform which utilises AI solutions to support firms in highly regulated industries.",
+      "Marketing is an area of the modern betting business which has found itself under a particularly bright regulatory spotlight, one easily seen in some of bet365’s markets.",
+      "Its home market of the UK has seen marketing heavily scrutinised over the past couple of years, with policymakers recently reiterating a call for a total ban on gambling advertising , while in Australia the government is introducing a wide ranging package of reforms .",
+      "“We’re delighted to be partnering with Solas Compliance,” said Nathan Dale , Head of Marketing Compliance at bet365.",
+      "“As a global business, it’s essential that our award-winning marketing activity meets the highest compliance standards in every market we operate in, and that responsible marketing remains central to everything we do."
+    ]
+  }
+}

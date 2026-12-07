@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/romanian-govt-urged-to-step-in-as-casino-sector-shrinks-rapidly-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/romanian-govt-urged-to-step-in-as-casino-sector-shrinks-rapidly-2026/data.json",
+  "title": "Romanian gov’t urged to step in as casino sector shrinks rapidly — CryptoCasinoMedia",
+  "description": "Romania’s gambling trade body has called for government protection for land-based businesses facing the prospect of a licensing limbo. FEDBET, which represents 90% of the gambling market, argues that Emergency Government Ordinance (OUG) 7/2026 has placed Roman",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/06/Romania-685ec12aeffc5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/romanian-govt-urged-to-step-in-as-casino-sector-shrinks-rapidly-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Romanian gov’t urged to step in as casino sector shrinks rapidly",
+        "description": "Romania’s gambling trade body has called for government protection for land-based businesses facing the prospect of a licensing limbo. FEDBET, which represents 90% of the gambling market, argues that Emergency Government Ordinance (OUG) 7/2026 has placed Roman",
+        "datePublished": "2026-11-13T08:00:00Z",
+        "dateModified": "2026-11-13T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/romanian-govt-urged-to-step-in-as-casino-sector-shrinks-rapidly-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/06/Romania-685ec12aeffc5.jpg?v=3",
+          "caption": "Romanian gov’t urged to step in as casino sector shrinks rapidly",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Romania’s gambling trade body has called for government protection for land-based businesses facing the prospect of a licensing limbo. FEDBET , which represents 90% of the gambling market, argues that Emergency Government Ordinance (OUG) 7/2026 has placed Romania’s physical gambling businesses in a very difficult spot. According to FEDBET, around 8,500 jobs have been affected because of the OUG since February. Furthermore, FEDBET highlighted that individual slot machine licenses have dropped from 43,306 in March to 15,462 by 1 November – corresponding to official data from the national regulator, the ONJN . A FEDBET spokesperson told SBC News that much of that net decrease is directly attributable to local authorities failing to adopt the required decisions, rather than for other commercial or regulatory reasons. FEDBET responded: “Based on the information available to FEDBET and the feedback from our members, we believe that the entire decrease between March and November is attributable to the regulatory uncertainty and the failure of local authorities to adopt the decisions required under OUG No. 7/2026. “While we cannot provide a 100% verified, machine-by-machine assessment of the reasons behind each withdrawal, FEDBET represents approximately 90% of the Romanian gambling market, and we are not aware of cases among our members where machines were withdrawn for other commercial or regulatory reasons.”",
+        "dateline": "2026-11-13 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Romania’s gambling trade body has called for government protection for land-based businesses facing the prospect of a licensing limbo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FEDBET , which represents 90% of the gambling market, argues that Emergency Government Ordinance (OUG) 7/2026 has placed Romania’s physical gambling businesses in a very difficult spot."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Romanian gov’t urged to step in as casino sector shrinks rapidly",
+            "item": "https://cryptocasinomedia.com/press-releases/romanian-govt-urged-to-step-in-as-casino-sector-shrinks-rapidly-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-13017178",
+    "slug": "romanian-govt-urged-to-step-in-as-casino-sector-shrinks-rapidly-2026",
+    "title": "Romanian gov’t urged to step in as casino sector shrinks rapidly",
+    "publishedAt": "2026-11-13T08:00:00Z",
+    "modifiedAt": "2026-11-13T08:00:00Z",
+    "dateline": "2026-11-13 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/11/13/romania-gambling-licensing/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/06/Romania-685ec12aeffc5.jpg?v=3",
+    "excerpt": "Romania’s gambling trade body has called for government protection for land-based businesses facing the prospect of a licensing limbo. FEDBET, which represents 90% of the gambling market, argues that Emergency Government Ordinance (OUG) 7/2026 has placed Roman",
+    "lede": "Romania’s gambling trade body has called for government protection for land-based businesses facing the prospect of a licensing limbo.",
+    "body": [
+      "Romania’s gambling trade body has called for government protection for land-based businesses facing the prospect of a licensing limbo.",
+      "FEDBET , which represents 90% of the gambling market, argues that Emergency Government Ordinance (OUG) 7/2026 has placed Romania’s physical gambling businesses in a very difficult spot.",
+      "According to FEDBET, around 8,500 jobs have been affected because of the OUG since February. Furthermore, FEDBET highlighted that individual slot machine licenses have dropped from 43,306 in March to 15,462 by 1 November – corresponding to official data from the national regulator, the ONJN .",
+      "A FEDBET spokesperson told SBC News that much of that net decrease is directly attributable to local authorities failing to adopt the required decisions, rather than for other commercial or regulatory reasons.",
+      "FEDBET responded: “Based on the information available to FEDBET and the feedback from our members, we believe that the entire decrease between March and November is attributable to the regulatory uncertainty and the failure of local authorities to adopt the decisions required under OUG No. 7/2026.",
+      "“While we cannot provide a 100% verified, machine-by-machine assessment of the reasons behind each withdrawal, FEDBET represents approximately 90% of the Romanian gambling market, and we are not aware of cases among our members where machines were withdrawn for other commercial or regulatory reasons.”"
+    ]
+  }
+}

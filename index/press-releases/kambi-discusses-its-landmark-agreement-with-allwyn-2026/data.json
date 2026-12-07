@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/data.json",
+  "title": "Kambi discusses its landmark agreement with Allwyn — CryptoCasinoMedia",
+  "description": "Kambi has entered into a landmark agreement with Allwyn covering sportsbook source-code licensing and a long-term trading services partnership. Kambi CEO Werner Becher speaks with SBC News about what the deal means, why it validates the technology built over m",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Kambi.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kambi discusses its landmark agreement with Allwyn",
+        "description": "Kambi has entered into a landmark agreement with Allwyn covering sportsbook source-code licensing and a long-term trading services partnership. Kambi CEO Werner Becher speaks with SBC News about what the deal means, why it validates the technology built over m",
+        "datePublished": "2026-11-12T10:00:00Z",
+        "dateModified": "2026-11-12T10:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Kambi.webp?v=3",
+          "caption": "Kambi discusses its landmark agreement with Allwyn",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kambi has entered into a landmark agreement with Allwyn covering sportsbook source-code licensing and a long-term trading services partnership. Kambi CEO Werner Becher speaks with SBC News about what the deal means, why it validates the technology built over more than 15 years and how it could create new opportunities for the business. Allwyn will use Kambi’s sportsbook source code as the technology foundation for bringing its sports betting brands onto a single platform, supported by a multi-year implementation programme. Alongside the licence, Kambi will provide its proprietary AI-powered trading and risk management capabilities under a separate long-term services agreement. For Kambi, the significance goes beyond a single transaction. The agreement demonstrates the strategic and commercial value of sportsbook technology developed over more than 15 years, establishes an ongoing trading relationship with a major tier one operator and opens the possibility of extracting further value from those capabilities through similar selective partnerships in the future. Werner Becher: This is a significant agreement covering two important parts of Kambi’s technology. Firstly, Allwyn will receive a perpetual, global licence to Kambi’s sportsbook source code, which will provide the technology foundation for bringing its sports betting brands onto a single platform. Kambi will also support a multi-year implementation programme through 2029. Secondly, and importantly, our AI-powered trading and risk management technology will be delivered to Allwyn through a separate long-term trading services agreement. So, this is much more than a source-code transaction. It combines a platform licence and implementation programme with an ongoing trading partnership.",
+        "dateline": "2026-11-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kambi has entered into a landmark agreement with Allwyn covering sportsbook source-code licensing and a long-term trading services partnership. Kambi CEO Werner Becher speaks with SBC News about what the deal means, why it validates the technology built over more than 15 years and how it could create new opportunities for the business."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allwyn will use Kambi’s sportsbook source code as the technology foundation for bringing its sports betting brands onto a single platform, supported by a multi-year implementation programme. Alongside the licence, Kambi will provide its proprietary AI-powered trading and risk management capabilities under a separate long-term services agreement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kambi discusses its landmark agreement with Allwyn",
+            "item": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66772331",
+    "slug": "kambi-discusses-its-landmark-agreement-with-allwyn-2026",
+    "title": "Kambi discusses its landmark agreement with Allwyn",
+    "publishedAt": "2026-11-12T10:00:00Z",
+    "modifiedAt": "2026-11-12T10:00:00Z",
+    "dateline": "2026-11-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/11/12/kambi-ceo-deal-allwyn/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Kambi.webp?v=3",
+    "excerpt": "Kambi has entered into a landmark agreement with Allwyn covering sportsbook source-code licensing and a long-term trading services partnership. Kambi CEO Werner Becher speaks with SBC News about what the deal means, why it validates the technology built over m",
+    "lede": "Kambi has entered into a landmark agreement with Allwyn covering sportsbook source-code licensing and a long-term trading services partnership. Kambi CEO Werner Becher speaks with SBC News about what the deal means, why it validates the technology built over more than 15 years and how it could create new opportunities for the business.",
+    "body": [
+      "Kambi has entered into a landmark agreement with Allwyn covering sportsbook source-code licensing and a long-term trading services partnership. Kambi CEO Werner Becher speaks with SBC News about what the deal means, why it validates the technology built over more than 15 years and how it could create new opportunities for the business.",
+      "Allwyn will use Kambi’s sportsbook source code as the technology foundation for bringing its sports betting brands onto a single platform, supported by a multi-year implementation programme. Alongside the licence, Kambi will provide its proprietary AI-powered trading and risk management capabilities under a separate long-term services agreement.",
+      "For Kambi, the significance goes beyond a single transaction. The agreement demonstrates the strategic and commercial value of sportsbook technology developed over more than 15 years, establishes an ongoing trading relationship with a major tier one operator and opens the possibility of extracting further value from those capabilities through similar selective partnerships in the future.",
+      "Werner Becher: This is a significant agreement covering two important parts of Kambi’s technology.",
+      "Firstly, Allwyn will receive a perpetual, global licence to Kambi’s sportsbook source code, which will provide the technology foundation for bringing its sports betting brands onto a single platform. Kambi will also support a multi-year implementation programme through 2029. Secondly, and importantly, our AI-powered trading and risk management technology will be delivered to Allwyn through a separate long-term trading services agreement.",
+      "So, this is much more than a source-code transaction. It combines a platform licence and implementation programme with an ongoing trading partnership."
+    ]
+  }
+}

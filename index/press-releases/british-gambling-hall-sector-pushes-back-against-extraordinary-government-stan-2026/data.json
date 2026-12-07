@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/british-gambling-hall-sector-pushes-back-against-extraordinary-government-stan-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/british-gambling-hall-sector-pushes-back-against-extraordinary-government-stan-2026/data.json",
+  "title": "British gambling hall sector pushes back against “extraordinary” government stance — CryptoCasinoMedia",
+  "description": "Bacta has expressed its disappointment at the government’s characterisation of the sector as “dodgy”.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/4bf93a6f-21ab-4718-89bf-6c06b1caae35.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/british-gambling-hall-sector-pushes-back-against-extraordinary-government-stan-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "British gambling hall sector pushes back against “extraordinary” government stance",
+        "description": "Bacta has expressed its disappointment at the government’s characterisation of the sector as “dodgy”.",
+        "datePublished": "2026-09-08T23:13:31Z",
+        "dateModified": "2026-09-08T23:13:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/british-gambling-hall-sector-pushes-back-against-extraordinary-government-stan-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/4bf93a6f-21ab-4718-89bf-6c06b1caae35.jpg?v=3",
+          "caption": "British gambling hall sector pushes back against “extraordinary” government stance",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bacta has expressed its disappointment at the government’s characterisation of the sector as “dodgy”. UK.- Bacta , the trade body representing Britain’s gaming centre and amusement arcade sector, has hit back at recent government rhetoric. Writing on the organisation’s website, Director of Communications Allaster Gair warns of a “dangerous idea taking hold in British politics” arguing that the government has been portraying parts of the industry as “dodgy” and using taxation and regulation as a punishment. “That principle should concern every business sector, not just gambling,” Gair argues. “The Prime Minister’s recent description of parts of our sector as “dodgy” was not merely disappointing. It was an extraordinary way to characterise legitimate businesses which are licensed, closely regulated, inspected by local authorities and required to meet extensive social responsibility obligations”. He poses the question of which lawful business will be judged socially unacceptable next. Andy Burnham has only been prime minister since July 20, but has already highlighted plans to remove the “aim to permit” principle from the Gambling Act 2005, potentially giving local authorities more power to reject new gambling premises even when an operator satisfies licensing objectives. There have also been hints at a reduction in business rate relief for gaming venues and reports that Chancellor John Healey is considering a rise in Machine Gaming Duty for the Autumn Budget . Bacta argues that the announcements have been accompanied by an “exaggerated” claim that betting shops and amusement arcades are “rapidly spreading” across Britain’s high streets, a suggestion that’s contradicted by the evidence. Gambling Commission figures show that the number of licensed gambling premises has been falling for years, Gair notes. The number of adult gaming centres has declined by around 12 per cent since 2015, while the wider land-based gambling sector has also contracted significantly. This is a story of a regulated high street sector operating from fewer venues and under mounting financial pressure, rather than a story of uncontrolled proliferation.",
+        "dateline": "2026-09-08 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bacta has expressed its disappointment at the government’s characterisation of the sector as “dodgy”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Bacta , the trade body representing Britain’s gaming centre and amusement arcade sector, has hit back at recent government rhetoric. Writing on the organisation’s website, Director of Communications Allaster Gair warns of a “dangerous idea taking hold in British politics” arguing that the government has been portraying parts of the industry as “dodgy” and using taxation and regulation as a punishment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "British gambling hall sector pushes back against “extraordinary” government stance",
+            "item": "https://cryptocasinomedia.com/press-releases/british-gambling-hall-sector-pushes-back-against-extraordinary-government-stan-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99275715",
+    "slug": "british-gambling-hall-sector-pushes-back-against-extraordinary-government-stan-2026",
+    "title": "British gambling hall sector pushes back against “extraordinary” government stance",
+    "publishedAt": "2026-09-08T23:13:31Z",
+    "modifiedAt": "2026-09-08T23:13:31Z",
+    "dateline": "2026-09-08 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/british-gambling-hall-sector-pushes-back-against-extraordinary-government-stance",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/4bf93a6f-21ab-4718-89bf-6c06b1caae35.jpg?v=3",
+    "excerpt": "Bacta has expressed its disappointment at the government’s characterisation of the sector as “dodgy”.",
+    "lede": "Bacta has expressed its disappointment at the government’s characterisation of the sector as “dodgy”.",
+    "body": [
+      "Bacta has expressed its disappointment at the government’s characterisation of the sector as “dodgy”.",
+      "UK.- Bacta , the trade body representing Britain’s gaming centre and amusement arcade sector, has hit back at recent government rhetoric. Writing on the organisation’s website, Director of Communications Allaster Gair warns of a “dangerous idea taking hold in British politics” arguing that the government has been portraying parts of the industry as “dodgy” and using taxation and regulation as a punishment.",
+      "“That principle should concern every business sector, not just gambling,” Gair argues. “The Prime Minister’s recent description of parts of our sector as “dodgy” was not merely disappointing. It was an extraordinary way to characterise legitimate businesses which are licensed, closely regulated, inspected by local authorities and required to meet extensive social responsibility obligations”. He poses the question of which lawful business will be judged socially unacceptable next.",
+      "Andy Burnham has only been prime minister since July 20, but has already highlighted plans to remove the “aim to permit” principle from the Gambling Act 2005, potentially giving local authorities more power to reject new gambling premises even when an operator satisfies licensing objectives. There have also been hints at a reduction in business rate relief for gaming venues and reports that Chancellor John Healey is considering a rise in Machine Gaming Duty for the Autumn Budget .",
+      "Bacta argues that the announcements have been accompanied by an “exaggerated” claim that betting shops and amusement arcades are “rapidly spreading” across Britain’s high streets, a suggestion that’s contradicted by the evidence.",
+      "Gambling Commission figures show that the number of licensed gambling premises has been falling for years, Gair notes. The number of adult gaming centres has declined by around 12 per cent since 2015, while the wider land-based gambling sector has also contracted significantly. This is a story of a regulated high street sector operating from fewer venues and under mounting financial pressure, rather than a story of uncontrolled proliferation."
+    ]
+  }
+}

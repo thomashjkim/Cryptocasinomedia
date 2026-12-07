@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ninth-circuit-signals-skepticism-on-prediction-markets-bid-to-bypass-state-gam-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ninth-circuit-signals-skepticism-on-prediction-markets-bid-to-bypass-state-gam-2026/data.json",
+  "title": "Ninth Circuit Signals Skepticism on Prediction Markets’ Bid to Bypass State Gambling Laws — CryptoCasinoMedia",
+  "description": "Ninth Circuit judges questioned whether prediction markets’ sports event contracts are meaningfully different from sports betting and whether federal law can override state regulation. The United States Court of Appeals for the Ninth Circuit judges expressed s",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/ninth-circuit-prediction-markets-gavel-us-154882.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ninth-circuit-signals-skepticism-on-prediction-markets-bid-to-bypass-state-gam-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ninth Circuit Signals Skepticism on Prediction Markets’ Bid to Bypass State Gambling Laws",
+        "description": "Ninth Circuit judges questioned whether prediction markets’ sports event contracts are meaningfully different from sports betting and whether federal law can override state regulation. The United States Court of Appeals for the Ninth Circuit judges expressed s",
+        "datePublished": "2026-04-17T14:35:01Z",
+        "dateModified": "2026-04-17T14:35:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ninth-circuit-signals-skepticism-on-prediction-markets-bid-to-bypass-state-gam-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/ninth-circuit-prediction-markets-gavel-us-154882.jpg?v=3",
+          "caption": "Ninth Circuit Signals Skepticism on Prediction Markets’ Bid to Bypass State Gambling Laws",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ninth Circuit judges questioned whether prediction markets’ sports event contracts are meaningfully different from sports betting and whether federal law can override state regulation. The United States Court of Appeals for the Ninth Circuit judges expressed skepticism that sports-based event contracts differ meaningfully from traditional betting during April 16 oral arguments in a consolidated case involving North American Derivatives Exchange Inc. (Crypto.com), Robinhood, and Kalshi against Nevada. The panel repeatedly questioned whether the contracts qualify as federally regulated “swaps” under the Commodity Exchange Act (CEA), whether that designation preempts state gambling laws, and how the Commodity Futures Trading Commission’s (CFTC) Rule 40.11 applies to such products. From the outset, members of the panel showed clear discomfort with the industry’s attempt to distinguish its products from gambling. U.S. Circuit Judge Ryan Nelson bluntly rejected Crypto.com attorney Shay Dvoretzky’s argument that exchange-traded contracts differ in substance from sportsbook wagers: This is sophistry to the nth degree… It’s still the house.”",
+        "dateline": "2026-04-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ninth Circuit judges questioned whether prediction markets’ sports event contracts are meaningfully different from sports betting and whether federal law can override state regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The United States Court of Appeals for the Ninth Circuit judges expressed skepticism that sports-based event contracts differ meaningfully from traditional betting during April 16 oral arguments in a consolidated case involving North American Derivatives Exchange Inc. (Crypto.com), Robinhood, and Kalshi against Nevada."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ninth Circuit Signals Skepticism on Prediction Markets’ Bid to Bypass State Gambling Laws",
+            "item": "https://cryptocasinomedia.com/press-releases/ninth-circuit-signals-skepticism-on-prediction-markets-bid-to-bypass-state-gam-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18335608",
+    "slug": "ninth-circuit-signals-skepticism-on-prediction-markets-bid-to-bypass-state-gam-2026",
+    "title": "Ninth Circuit Signals Skepticism on Prediction Markets’ Bid to Bypass State Gambling Laws",
+    "publishedAt": "2026-04-17T14:35:01Z",
+    "modifiedAt": "2026-04-17T14:35:01Z",
+    "dateline": "2026-04-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/154881/ninth-circuit-prediction-markets-nevada-case",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/ninth-circuit-prediction-markets-gavel-us-154882.jpg?v=3",
+    "excerpt": "Ninth Circuit judges questioned whether prediction markets’ sports event contracts are meaningfully different from sports betting and whether federal law can override state regulation. The United States Court of Appeals for the Ninth Circuit judges expressed s",
+    "lede": "Ninth Circuit judges questioned whether prediction markets’ sports event contracts are meaningfully different from sports betting and whether federal law can override state regulation.",
+    "body": [
+      "Ninth Circuit judges questioned whether prediction markets’ sports event contracts are meaningfully different from sports betting and whether federal law can override state regulation.",
+      "The United States Court of Appeals for the Ninth Circuit judges expressed skepticism that sports-based event contracts differ meaningfully from traditional betting during April 16 oral arguments in a consolidated case involving North American Derivatives Exchange Inc. (Crypto.com), Robinhood, and Kalshi against Nevada.",
+      "The panel repeatedly questioned whether the contracts qualify as federally regulated “swaps” under the Commodity Exchange Act (CEA), whether that designation preempts state gambling laws, and how the Commodity Futures Trading Commission’s (CFTC) Rule 40.11 applies to such products.",
+      "From the outset, members of the panel showed clear discomfort with the industry’s attempt to distinguish its products from gambling.",
+      "U.S. Circuit Judge Ryan Nelson bluntly rejected Crypto.com attorney Shay Dvoretzky’s argument that exchange-traded contracts differ in substance from sportsbook wagers:",
+      "This is sophistry to the nth degree… It’s still the house.”"
+    ]
+  }
+}

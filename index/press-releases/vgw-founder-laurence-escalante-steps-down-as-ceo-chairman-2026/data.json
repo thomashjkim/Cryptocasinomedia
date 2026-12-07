@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/vgw-founder-laurence-escalante-steps-down-as-ceo-chairman-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-founder-laurence-escalante-steps-down-as-ceo-chairman-2026/data.json",
+  "title": "VGW Founder Laurence Escalante Steps Down as CEO, Chairman — CryptoCasinoMedia",
+  "description": "The founder of the sweepstakes casino giant resigned after spending six months on leave as the company faces mounting regulatory pressure in the U.S. Laurence Escalante has resigned as CEO and Executive Chairman of sweepstakes casino operator VGW. That ends hi",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/corporate-boardroom-vgw-ceo-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/vgw-founder-laurence-escalante-steps-down-as-ceo-chairman-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "VGW Founder Laurence Escalante Steps Down as CEO, Chairman",
+        "description": "The founder of the sweepstakes casino giant resigned after spending six months on leave as the company faces mounting regulatory pressure in the U.S. Laurence Escalante has resigned as CEO and Executive Chairman of sweepstakes casino operator VGW. That ends hi",
+        "datePublished": "2026-07-06T12:14:27Z",
+        "dateModified": "2026-07-06T12:14:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/vgw-founder-laurence-escalante-steps-down-as-ceo-chairman-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/corporate-boardroom-vgw-ceo-.jpg?v=3",
+          "caption": "VGW Founder Laurence Escalante Steps Down as CEO, Chairman",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The founder of the sweepstakes casino giant resigned after spending six months on leave as the company faces mounting regulatory pressure in the U.S. Laurence Escalante has resigned as CEO and Executive Chairman of sweepstakes casino operator VGW. That ends his leadership of the company he founded in 2010 at a time when it faces growing legal and regulatory challenges in its largest market. The resignation took effect immediately. Escalante had been on a leave of absence since January after Western Australia Police charged him with multiple family-violence and drug-related offenses. VGW, which operates Chumba Casino, LuckyLand Slots, Global Poker, LuckyLand Casino and United Slots, said the charges were personal in nature and unrelated to its operations. Acting CEO Mats Johnson will continue leading the business while VGW conducts a global search for a permanent chief executive. Escalante said he was stepping down to focus on personal matters, including his private business interests, investments, and philanthropic work through his family office. “Laurence started VGW 16 years ago and grew it from an innovative idea in Perth into one of Australia’s largest unlisted businesses and overseas success stories,” Johnson said .",
+        "dateline": "2026-07-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The founder of the sweepstakes casino giant resigned after spending six months on leave as the company faces mounting regulatory pressure in the U.S."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Laurence Escalante has resigned as CEO and Executive Chairman of sweepstakes casino operator VGW. That ends his leadership of the company he founded in 2010 at a time when it faces growing legal and regulatory challenges in its largest market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "VGW Founder Laurence Escalante Steps Down as CEO, Chairman",
+            "item": "https://cryptocasinomedia.com/press-releases/vgw-founder-laurence-escalante-steps-down-as-ceo-chairman-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80793014",
+    "slug": "vgw-founder-laurence-escalante-steps-down-as-ceo-chairman-2026",
+    "title": "VGW Founder Laurence Escalante Steps Down as CEO, Chairman",
+    "publishedAt": "2026-07-06T12:14:27Z",
+    "modifiedAt": "2026-07-06T12:14:27Z",
+    "dateline": "2026-07-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/169899/vgw-founder-ceo-laurence-escalante-steps-down",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/corporate-boardroom-vgw-ceo-.jpg?v=3",
+    "excerpt": "The founder of the sweepstakes casino giant resigned after spending six months on leave as the company faces mounting regulatory pressure in the U.S. Laurence Escalante has resigned as CEO and Executive Chairman of sweepstakes casino operator VGW. That ends hi",
+    "lede": "The founder of the sweepstakes casino giant resigned after spending six months on leave as the company faces mounting regulatory pressure in the U.S.",
+    "body": [
+      "The founder of the sweepstakes casino giant resigned after spending six months on leave as the company faces mounting regulatory pressure in the U.S.",
+      "Laurence Escalante has resigned as CEO and Executive Chairman of sweepstakes casino operator VGW. That ends his leadership of the company he founded in 2010 at a time when it faces growing legal and regulatory challenges in its largest market.",
+      "The resignation took effect immediately. Escalante had been on a leave of absence since January after Western Australia Police charged him with multiple family-violence and drug-related offenses.",
+      "VGW, which operates Chumba Casino, LuckyLand Slots, Global Poker, LuckyLand Casino and United Slots, said the charges were personal in nature and unrelated to its operations. Acting CEO Mats Johnson will continue leading the business while VGW conducts a global search for a permanent chief executive.",
+      "Escalante said he was stepping down to focus on personal matters, including his private business interests, investments, and philanthropic work through his family office.",
+      "“Laurence started VGW 16 years ago and grew it from an innovative idea in Perth into one of Australia’s largest unlisted businesses and overseas success stories,” Johnson said ."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/data.json",
+  "title": "Novig Gets Massachusetts Stay, Seeks Same in New Mexico — CryptoCasinoMedia",
+  "description": "Novig is moving to pause two of its five state-regulator lawsuits while other prediction market cases play out. A federal judge granted Novig and Massachusetts’ request to put their prediction market litigation on hold, as the operator and New Mexico officials",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/novig-massachusetts-new-mexico-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Novig Gets Massachusetts Stay, Seeks Same in New Mexico",
+        "description": "Novig is moving to pause two of its five state-regulator lawsuits while other prediction market cases play out. A federal judge granted Novig and Massachusetts’ request to put their prediction market litigation on hold, as the operator and New Mexico officials",
+        "datePublished": "2026-08-26T13:11:41Z",
+        "dateModified": "2026-08-26T13:11:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/novig-massachusetts-new-mexico-.jpg?v=3",
+          "caption": "Novig Gets Massachusetts Stay, Seeks Same in New Mexico",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Novig is moving to pause two of its five state-regulator lawsuits while other prediction market cases play out. A federal judge granted Novig and Massachusetts’ request to put their prediction market litigation on hold, as the operator and New Mexico officials separately asked for a similar halt in proceedings. U.S. District Judge F. Dennis Saylor IV granted a joint motion from Novig and Massachusetts officials on Aug. 25. The case is now stayed until the Massachusetts Supreme Judicial Court rules on Kalshi’s appeal of a preliminary injunction barring it from offering sports event contracts without a state license. The court heard arguments in May . The agreement also prevents Massachusetts from initiating or maintaining civil or criminal enforcement against Novig over its sports-related event contracts until at least 14 days after the stay ends. Novig and Massachusetts had argued that Kalshi’s appeal presents legal questions similar to those raised by Novig and that waiting for its resolution would “promote judicial economy and limit duplicative litigation.” The court also dismissed Massachusetts Gaming Commission officials named in the lawsuit without prejudice. That left Attorney General Andrea Joy Campbell as the remaining defendant.",
+        "dateline": "2026-08-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Novig is moving to pause two of its five state-regulator lawsuits while other prediction market cases play out."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge granted Novig and Massachusetts’ request to put their prediction market litigation on hold, as the operator and New Mexico officials separately asked for a similar halt in proceedings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Novig Gets Massachusetts Stay, Seeks Same in New Mexico",
+            "item": "https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49823057",
+    "slug": "novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026",
+    "title": "Novig Gets Massachusetts Stay, Seeks Same in New Mexico",
+    "publishedAt": "2026-08-26T13:11:41Z",
+    "modifiedAt": "2026-08-26T13:11:41Z",
+    "dateline": "2026-08-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/193443/novig-massachusetts-new-mexico-stay-prediction-market-lawsuit",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/novig-massachusetts-new-mexico-.jpg?v=3",
+    "excerpt": "Novig is moving to pause two of its five state-regulator lawsuits while other prediction market cases play out. A federal judge granted Novig and Massachusetts’ request to put their prediction market litigation on hold, as the operator and New Mexico officials",
+    "lede": "Novig is moving to pause two of its five state-regulator lawsuits while other prediction market cases play out.",
+    "body": [
+      "Novig is moving to pause two of its five state-regulator lawsuits while other prediction market cases play out.",
+      "A federal judge granted Novig and Massachusetts’ request to put their prediction market litigation on hold, as the operator and New Mexico officials separately asked for a similar halt in proceedings.",
+      "U.S. District Judge F. Dennis Saylor IV granted a joint motion from Novig and Massachusetts officials on Aug. 25. The case is now stayed until the Massachusetts Supreme Judicial Court rules on Kalshi’s appeal of a preliminary injunction barring it from offering sports event contracts without a state license. The court heard arguments in May .",
+      "The agreement also prevents Massachusetts from initiating or maintaining civil or criminal enforcement against Novig over its sports-related event contracts until at least 14 days after the stay ends.",
+      "Novig and Massachusetts had argued that Kalshi’s appeal presents legal questions similar to those raised by Novig and that waiting for its resolution would “promote judicial economy and limit duplicative litigation.”",
+      "The court also dismissed Massachusetts Gaming Commission officials named in the lawsuit without prejudice. That left Attorney General Andrea Joy Campbell as the remaining defendant."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/onjn-reports-good-progress-on-gambling-oversight-improvement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/onjn-reports-good-progress-on-gambling-oversight-improvement-2026/data.json",
+  "title": "ONJN reports good progress on gambling oversight improvement — CryptoCasinoMedia",
+  "description": "Romania’s gambling authority, ONJN, has made significant progress towards modernising its internal control mechanisms according to a report by the country’s Court of Auditors. The same auditing body uncovered a massive scandal at the start of 2025, when it rev",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Romania-Parliament.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/onjn-reports-good-progress-on-gambling-oversight-improvement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ONJN reports good progress on gambling oversight improvement",
+        "description": "Romania’s gambling authority, ONJN, has made significant progress towards modernising its internal control mechanisms according to a report by the country’s Court of Auditors. The same auditing body uncovered a massive scandal at the start of 2025, when it rev",
+        "datePublished": "2026-08-19T12:00:00Z",
+        "dateModified": "2026-08-19T12:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/onjn-reports-good-progress-on-gambling-oversight-improvement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Romania-Parliament.jpg?v=3",
+          "caption": "ONJN reports good progress on gambling oversight improvement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Romania’s gambling authority, ONJN , has made significant progress towards modernising its internal control mechanisms according to a report by the country’s Court of Auditors . The same auditing body uncovered a massive scandal at the start of 2025, when it revealed that more than €900m in taxes were missing from ONJN’s records. This led to an immediate fallout at the top of the gambling regulator, with the then-President resigning and clearing the way for current gambling regulatory boss, Vlad-Cristian Soare . Since taking the reins in May 2025, Soare has committed to improving the transparency and effectiveness of how the gambling authority operates, the results of which have now been confirmed by the Court of Auditors in its 2025 report . One of the crucial areas that has seen significant improvement on ONJN’s side is the monitoring of monthly declarations of land-based operators, which the Court of Auditors said was completely absent in 2024. Since then, the ONJN reportedly investigated declarations going back the last five fiscal years and initiated the necessary procedures when funds had to be recouped. Probes were also launched into suspected GGR manipulation by a number of online gambling operators.",
+        "dateline": "2026-08-19 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Romania’s gambling authority, ONJN , has made significant progress towards modernising its internal control mechanisms according to a report by the country’s Court of Auditors ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The same auditing body uncovered a massive scandal at the start of 2025, when it revealed that more than €900m in taxes were missing from ONJN’s records."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ONJN reports good progress on gambling oversight improvement",
+            "item": "https://cryptocasinomedia.com/press-releases/onjn-reports-good-progress-on-gambling-oversight-improvement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15675273",
+    "slug": "onjn-reports-good-progress-on-gambling-oversight-improvement-2026",
+    "title": "ONJN reports good progress on gambling oversight improvement",
+    "publishedAt": "2026-08-19T12:00:00Z",
+    "modifiedAt": "2026-08-19T12:00:00Z",
+    "dateline": "2026-08-19 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/08/19/onjn-romania-audit/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Romania-Parliament.jpg?v=3",
+    "excerpt": "Romania’s gambling authority, ONJN, has made significant progress towards modernising its internal control mechanisms according to a report by the country’s Court of Auditors. The same auditing body uncovered a massive scandal at the start of 2025, when it rev",
+    "lede": "Romania’s gambling authority, ONJN , has made significant progress towards modernising its internal control mechanisms according to a report by the country’s Court of Auditors .",
+    "body": [
+      "Romania’s gambling authority, ONJN , has made significant progress towards modernising its internal control mechanisms according to a report by the country’s Court of Auditors .",
+      "The same auditing body uncovered a massive scandal at the start of 2025, when it revealed that more than €900m in taxes were missing from ONJN’s records.",
+      "This led to an immediate fallout at the top of the gambling regulator, with the then-President resigning and clearing the way for current gambling regulatory boss, Vlad-Cristian Soare .",
+      "Since taking the reins in May 2025, Soare has committed to improving the transparency and effectiveness of how the gambling authority operates, the results of which have now been confirmed by the Court of Auditors in its 2025 report .",
+      "One of the crucial areas that has seen significant improvement on ONJN’s side is the monitoring of monthly declarations of land-based operators, which the Court of Auditors said was completely absent in 2024.",
+      "Since then, the ONJN reportedly investigated declarations going back the last five fiscal years and initiated the necessary procedures when funds had to be recouped. Probes were also launched into suspected GGR manipulation by a number of online gambling operators."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/penn-expands-board-to-11-settles-proxy-fight-with-hg-vora-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/penn-expands-board-to-11-settles-proxy-fight-with-hg-vora-2026/data.json",
+  "title": "Penn Expands Board to 11, Settles Proxy Fight With HG Vora — CryptoCasinoMedia",
+  "description": "Penn Entertainment has expanded its board from 8 to 11 members while settling a year-long proxy fight with activist shareholder HG Vora over governance, capital allocation, and a digital pivot. Penn Entertainment has appointed three new independent directors, ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/corporate-boardroom-114060.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/penn-expands-board-to-11-settles-proxy-fight-with-hg-vora-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Penn Expands Board to 11, Settles Proxy Fight With HG Vora",
+        "description": "Penn Entertainment has expanded its board from 8 to 11 members while settling a year-long proxy fight with activist shareholder HG Vora over governance, capital allocation, and a digital pivot. Penn Entertainment has appointed three new independent directors, ",
+        "datePublished": "2026-02-24T13:51:20Z",
+        "dateModified": "2026-02-24T13:51:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/penn-expands-board-to-11-settles-proxy-fight-with-hg-vora-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/corporate-boardroom-114060.jpg?v=3",
+          "caption": "Penn Expands Board to 11, Settles Proxy Fight With HG Vora",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Penn Entertainment has expanded its board from 8 to 11 members while settling a year-long proxy fight with activist shareholder HG Vora over governance, capital allocation, and a digital pivot. Penn Entertainment has appointed three new independent directors, expanding its board to 11 members. It has also entered into a cooperation agreement with activist investor HG Vora Capital Management, formally ending a year-long proxy fight over the company’s financial performance, governance, and strategic direction. The appointments — Heather Ace, Jeffrey Fox, and Fabio Schiavolin — were disclosed in a Feb. 23 press release and detailed in a Form 8-K filed with the U.S. Securities and Exchange Commission. Under the agreement, HG Vora will abide by customary standstill and voting provisions through the 2028 annual meeting cycle. Meanwhile, Penn expands its board and supports the election of Schiavolin at its 2026 Annual Meeting. The settlement concludes a battle that began in early 2025 . HG Vora launched a proxy campaign accusing Penn of lagging its peers on financial performance and of strategic missteps, particularly in its digital pivot. The company agreed to use its “reasonable best efforts” to support Schiavolin’s election at the 2026 Annual Meeting. That includes listing him on the proxy card and recommending that shareholders vote in his favor.",
+        "dateline": "2026-02-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Penn Entertainment has expanded its board from 8 to 11 members while settling a year-long proxy fight with activist shareholder HG Vora over governance, capital allocation, and a digital pivot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Penn Entertainment has appointed three new independent directors, expanding its board to 11 members. It has also entered into a cooperation agreement with activist investor HG Vora Capital Management, formally ending a year-long proxy fight over the company’s financial performance, governance, and strategic direction."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Penn Expands Board to 11, Settles Proxy Fight With HG Vora",
+            "item": "https://cryptocasinomedia.com/press-releases/penn-expands-board-to-11-settles-proxy-fight-with-hg-vora-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55517588",
+    "slug": "penn-expands-board-to-11-settles-proxy-fight-with-hg-vora-2026",
+    "title": "Penn Expands Board to 11, Settles Proxy Fight With HG Vora",
+    "publishedAt": "2026-02-24T13:51:20Z",
+    "modifiedAt": "2026-02-24T13:51:20Z",
+    "dateline": "2026-02-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114058/penn-entertainment-settles-hg-vora-proxy-fight-adds-directors",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/corporate-boardroom-114060.jpg?v=3",
+    "excerpt": "Penn Entertainment has expanded its board from 8 to 11 members while settling a year-long proxy fight with activist shareholder HG Vora over governance, capital allocation, and a digital pivot. Penn Entertainment has appointed three new independent directors, ",
+    "lede": "Penn Entertainment has expanded its board from 8 to 11 members while settling a year-long proxy fight with activist shareholder HG Vora over governance, capital allocation, and a digital pivot.",
+    "body": [
+      "Penn Entertainment has expanded its board from 8 to 11 members while settling a year-long proxy fight with activist shareholder HG Vora over governance, capital allocation, and a digital pivot.",
+      "Penn Entertainment has appointed three new independent directors, expanding its board to 11 members. It has also entered into a cooperation agreement with activist investor HG Vora Capital Management, formally ending a year-long proxy fight over the company’s financial performance, governance, and strategic direction.",
+      "The appointments — Heather Ace, Jeffrey Fox, and Fabio Schiavolin — were disclosed in a Feb. 23 press release and detailed in a Form 8-K filed with the U.S. Securities and Exchange Commission.",
+      "Under the agreement, HG Vora will abide by customary standstill and voting provisions through the 2028 annual meeting cycle. Meanwhile, Penn expands its board and supports the election of Schiavolin at its 2026 Annual Meeting.",
+      "The settlement concludes a battle that began in early 2025 . HG Vora launched a proxy campaign accusing Penn of lagging its peers on financial performance and of strategic missteps, particularly in its digital pivot.",
+      "The company agreed to use its “reasonable best efforts” to support Schiavolin’s election at the 2026 Annual Meeting. That includes listing him on the proxy card and recommending that shareholders vote in his favor."
+    ]
+  }
+}

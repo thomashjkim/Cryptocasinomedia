@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/haiti-establishes-national-gambling-regulator-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/haiti-establishes-national-gambling-regulator-2026/data.json",
+  "title": "Haiti establishes national gambling regulator — CryptoCasinoMedia",
+  "description": "The new authority will oversee casinos, betting, borlette banks (Haiti lottery system) and other gambling activities as part of a wider regulatory and anti-financial-crime programme.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/a7tnw9-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/haiti-establishes-national-gambling-regulator-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Haiti establishes national gambling regulator",
+        "description": "The new authority will oversee casinos, betting, borlette banks (Haiti lottery system) and other gambling activities as part of a wider regulatory and anti-financial-crime programme.",
+        "datePublished": "2026-11-06T15:56:43Z",
+        "dateModified": "2026-11-06T15:56:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/haiti-establishes-national-gambling-regulator-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/a7tnw9-scaled.jpg?v=3",
+          "caption": "Haiti establishes national gambling regulator",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Haiti has established a national authority to regulate gambling and directed operators to make tax, licensing and other payments exclusively through the country’s tax administration. The Ministry of Economy and Finance announced the creation of the Autorité Nationale des Jeux de Hasard et d’Argent (ANJHA) in a public notice dated 5 October . The authority will be responsible for regulating, monitoring and supervising gambling activities nationwide, including casinos, betting and borlette banks. The ministry said the changes are intended to combat money laundering, illicit financial flows and terrorist financing. It will also aim to bring “more order, transparency and security” to the sector. Three decrees published in Haiti’s official journal, Le Moniteur, on 21 August provide the legal basis for the reform. The decrees established the regulator, set operating rules and created a tax regime specific to the gambling sector. The provisions cover licensing, operators’ obligations, protections for minors and players, anti-money-laundering measures and penalties for breaches. As outlined by the decree, the regulator will be established in Port-au-Prince with flexibility to open up offices elsewhere too. The regulator’s responsibilities will include publishing a list of authorised operators, conduct awareness around responsible gaming and ensure compliance.",
+        "dateline": "2026-11-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Haiti has established a national authority to regulate gambling and directed operators to make tax, licensing and other payments exclusively through the country’s tax administration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ministry of Economy and Finance announced the creation of the Autorité Nationale des Jeux de Hasard et d’Argent (ANJHA) in a public notice dated 5 October . The authority will be responsible for regulating, monitoring and supervising gambling activities nationwide, including casinos, betting and borlette banks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Haiti establishes national gambling regulator",
+            "item": "https://cryptocasinomedia.com/press-releases/haiti-establishes-national-gambling-regulator-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99176003",
+    "slug": "haiti-establishes-national-gambling-regulator-2026",
+    "title": "Haiti establishes national gambling regulator",
+    "publishedAt": "2026-11-06T15:56:43Z",
+    "modifiedAt": "2026-11-06T15:56:43Z",
+    "dateline": "2026-11-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/haiti-establishes-national-gambling-regulator/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/a7tnw9-scaled.jpg?v=3",
+    "excerpt": "The new authority will oversee casinos, betting, borlette banks (Haiti lottery system) and other gambling activities as part of a wider regulatory and anti-financial-crime programme.",
+    "lede": "Haiti has established a national authority to regulate gambling and directed operators to make tax, licensing and other payments exclusively through the country’s tax administration.",
+    "body": [
+      "Haiti has established a national authority to regulate gambling and directed operators to make tax, licensing and other payments exclusively through the country’s tax administration.",
+      "The Ministry of Economy and Finance announced the creation of the Autorité Nationale des Jeux de Hasard et d’Argent (ANJHA) in a public notice dated 5 October . The authority will be responsible for regulating, monitoring and supervising gambling activities nationwide, including casinos, betting and borlette banks.",
+      "The ministry said the changes are intended to combat money laundering, illicit financial flows and terrorist financing. It will also aim to bring “more order, transparency and security” to the sector.",
+      "Three decrees published in Haiti’s official journal, Le Moniteur, on 21 August provide the legal basis for the reform. The decrees established the regulator, set operating rules and created a tax regime specific to the gambling sector.",
+      "The provisions cover licensing, operators’ obligations, protections for minors and players, anti-money-laundering measures and penalties for breaches.",
+      "As outlined by the decree, the regulator will be established in Port-au-Prince with flexibility to open up offices elsewhere too. The regulator’s responsibilities will include publishing a list of authorised operators, conduct awareness around responsible gaming and ensure compliance."
+    ]
+  }
+}

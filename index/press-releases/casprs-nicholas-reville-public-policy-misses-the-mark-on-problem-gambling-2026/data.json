@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/casprs-nicholas-reville-public-policy-misses-the-mark-on-problem-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/casprs-nicholas-reville-public-policy-misses-the-mark-on-problem-gambling-2026/data.json",
+  "title": "CASPR’s Nicholas Reville: Public Policy Misses the Mark on Problem Gambling — CryptoCasinoMedia",
+  "description": "In a Q&A with Gambling Insider, CASPR co-founder Nicholas Reville discusses the industry’s fixation on post-addiction policies, state legislatures being misled by operators, and compelling anecdotal evidence that GLP-1s can treat gambling disorders. On March 4",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Nicholas-Reville-CASPR-1200.jpeg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/casprs-nicholas-reville-public-policy-misses-the-mark-on-problem-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CASPR’s Nicholas Reville: Public Policy Misses the Mark on Problem Gambling",
+        "description": "In a Q&A with Gambling Insider, CASPR co-founder Nicholas Reville discusses the industry’s fixation on post-addiction policies, state legislatures being misled by operators, and compelling anecdotal evidence that GLP-1s can treat gambling disorders. On March 4",
+        "datePublished": "2026-03-25T18:30:14Z",
+        "dateModified": "2026-03-25T18:30:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/casprs-nicholas-reville-public-policy-misses-the-mark-on-problem-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Nicholas-Reville-CASPR-1200.jpeg?v=3",
+          "caption": "CASPR’s Nicholas Reville: Public Policy Misses the Mark on Problem Gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In a Q&A with Gambling Insider, CASPR co-founder Nicholas Reville discusses the industry’s fixation on post-addiction policies, state legislatures being misled by operators, and compelling anecdotal evidence that GLP-1s can treat gambling disorders. On March 4, the Center for Addiction Science, Policy, and Research (CASPR) launched Life Savings, an initiative addressing online gambling addiction. Historically focused on substance use disorders, CASPR’s new Online Gambling Research Center came out swinging with a 50-state scorecard , model legislation, and a calculation of revenue outflows from states with legal online gambling. Nicholas Reville , co-founder and executive director of CASPR, is also the author of the group’s Substack Recursive Adaptation , where he writes about the “opportunity to solve one of the most stubborn challenges of modern society: addiction.” Reville, who is based in Providence, Rhode Island, spoke to Gambling Insider last week for the better part of an hour from the US Virgin Islands, where he was vacationing with his family. Gambling Insider: How did you end up on this path? What got you interested in substance and behavioral addictions? Nicholas Reville: I have sort of a winding background getting here. I studied public policy at Brown. I almost went into neuroscience, then moved into policy and advocacy. I started and ran an open-source software organization, co-founded an online rights-and-privacy policy organization, and then started a for-profit company.",
+        "dateline": "2026-03-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the European MiCA regulatory regime impact crypto gaming transactions and licensing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a Q&A with Gambling Insider, CASPR co-founder Nicholas Reville discusses the industry’s fixation on post-addiction policies, state legislatures being misled by operators, and compelling anecdotal evidence that GLP-1s can treat gambling disorders."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On March 4, the Center for Addiction Science, Policy, and Research (CASPR) launched Life Savings, an initiative addressing online gambling addiction. Historically focused on substance use disorders, CASPR’s new Online Gambling Research Center came out swinging with a 50-state scorecard , model legislation, and a calculation of revenue outflows from states with legal online gambling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CASPR’s Nicholas Reville: Public Policy Misses the Mark on Problem Gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/casprs-nicholas-reville-public-policy-misses-the-mark-on-problem-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41602901",
+    "slug": "casprs-nicholas-reville-public-policy-misses-the-mark-on-problem-gambling-2026",
+    "title": "CASPR’s Nicholas Reville: Public Policy Misses the Mark on Problem Gambling",
+    "publishedAt": "2026-03-25T18:30:14Z",
+    "modifiedAt": "2026-03-25T18:30:14Z",
+    "dateline": "2026-03-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/150620/caspr-nicholas-reville-public-policy-problem-gambling",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Nicholas-Reville-CASPR-1200.jpeg?v=3",
+    "excerpt": "In a Q&A with Gambling Insider, CASPR co-founder Nicholas Reville discusses the industry’s fixation on post-addiction policies, state legislatures being misled by operators, and compelling anecdotal evidence that GLP-1s can treat gambling disorders. On March 4",
+    "lede": "In a Q&A with Gambling Insider, CASPR co-founder Nicholas Reville discusses the industry’s fixation on post-addiction policies, state legislatures being misled by operators, and compelling anecdotal evidence that GLP-1s can treat gambling disorders.",
+    "body": [
+      "In a Q&A with Gambling Insider, CASPR co-founder Nicholas Reville discusses the industry’s fixation on post-addiction policies, state legislatures being misled by operators, and compelling anecdotal evidence that GLP-1s can treat gambling disorders.",
+      "On March 4, the Center for Addiction Science, Policy, and Research (CASPR) launched Life Savings, an initiative addressing online gambling addiction. Historically focused on substance use disorders, CASPR’s new Online Gambling Research Center came out swinging with a 50-state scorecard , model legislation, and a calculation of revenue outflows from states with legal online gambling.",
+      "Nicholas Reville , co-founder and executive director of CASPR, is also the author of the group’s Substack Recursive Adaptation , where he writes about the “opportunity to solve one of the most stubborn challenges of modern society: addiction.”",
+      "Reville, who is based in Providence, Rhode Island, spoke to Gambling Insider last week for the better part of an hour from the US Virgin Islands, where he was vacationing with his family.",
+      "Gambling Insider: How did you end up on this path? What got you interested in substance and behavioral addictions?",
+      "Nicholas Reville: I have sort of a winding background getting here. I studied public policy at Brown. I almost went into neuroscience, then moved into policy and advocacy. I started and ran an open-source software organization, co-founded an online rights-and-privacy policy organization, and then started a for-profit company."
+    ]
+  }
+}

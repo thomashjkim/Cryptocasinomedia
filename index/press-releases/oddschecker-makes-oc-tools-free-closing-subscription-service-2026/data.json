@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oddschecker-makes-oc-tools-free-closing-subscription-service-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddschecker-makes-oc-tools-free-closing-subscription-service-2026/data.json",
+  "title": "Oddschecker makes OC+ tools free, closing subscription service — CryptoCasinoMedia",
+  "description": "Oddschecker will end its paid subscription service, making its premium OC+ tools suite free to access from 27 October 2026. The announcement was made today in a notice to subscribers of the heritage bookmaker and odds comparison portal. The flagship brand of F",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2021/04/Screenshot-2021-04-16-at-14.02.57.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oddschecker-makes-oc-tools-free-closing-subscription-service-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Oddschecker makes OC+ tools free, closing subscription service",
+        "description": "Oddschecker will end its paid subscription service, making its premium OC+ tools suite free to access from 27 October 2026. The announcement was made today in a notice to subscribers of the heritage bookmaker and odds comparison portal. The flagship brand of F",
+        "datePublished": "2026-10-23T17:21:04Z",
+        "dateModified": "2026-10-23T17:21:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oddschecker-makes-oc-tools-free-closing-subscription-service-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2021/04/Screenshot-2021-04-16-at-14.02.57.png?v=3",
+          "caption": "Oddschecker makes OC+ tools free, closing subscription service",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Oddschecker will end its paid subscription service, making its premium OC+ tools suite free to access from 27 October 2026. The flagship brand of FairPlay Sports Media (FPSM) has offered paid subscriptions since 2024, as part of a new commercial strategy to improve audience retention for clients. The OC+ suite provides betting tools, insights and premium tipping content and unlimited odds comparison grids with price history, market tracking and AI-powered analysis and displays. Premium content includes analysis and market insights from expert tipsters s uch as Andy Holding, Ginger Joe and Liam Firkin . Subscription packages have also included reduced advertising, a racehorse share and a Racing TV discount. The notice does not specify whether these additional benefits will continue under the free offering. Oddschecker said the changes would make its tools more accessible, although the notice provided no further explanation of the commercial strategy behind ending subscription charges.",
+        "dateline": "2026-10-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oddschecker will end its paid subscription service, making its premium OC+ tools suite free to access from 27 October 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The flagship brand of FairPlay Sports Media (FPSM) has offered paid subscriptions since 2024, as part of a new commercial strategy to improve audience retention for clients."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Oddschecker makes OC+ tools free, closing subscription service",
+            "item": "https://cryptocasinomedia.com/press-releases/oddschecker-makes-oc-tools-free-closing-subscription-service-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50788960",
+    "slug": "oddschecker-makes-oc-tools-free-closing-subscription-service-2026",
+    "title": "Oddschecker makes OC+ tools free, closing subscription service",
+    "publishedAt": "2026-10-23T17:21:04Z",
+    "modifiedAt": "2026-10-23T17:21:04Z",
+    "dateline": "2026-10-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/10/23/oddschecker-makes-oc-tools-free-closing-subscription-service/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2021/04/Screenshot-2021-04-16-at-14.02.57.png?v=3",
+    "excerpt": "Oddschecker will end its paid subscription service, making its premium OC+ tools suite free to access from 27 October 2026. The announcement was made today in a notice to subscribers of the heritage bookmaker and odds comparison portal. The flagship brand of F",
+    "lede": "Oddschecker will end its paid subscription service, making its premium OC+ tools suite free to access from 27 October 2026.",
+    "body": [
+      "Oddschecker will end its paid subscription service, making its premium OC+ tools suite free to access from 27 October 2026.",
+      "The flagship brand of FairPlay Sports Media (FPSM) has offered paid subscriptions since 2024, as part of a new commercial strategy to improve audience retention for clients.",
+      "The OC+ suite provides betting tools, insights and premium tipping content and unlimited odds comparison grids with price history, market tracking and AI-powered analysis and displays.",
+      "Premium content includes analysis and market insights from expert tipsters s uch as Andy Holding, Ginger Joe and Liam Firkin .",
+      "Subscription packages have also included reduced advertising, a racehorse share and a Racing TV discount. The notice does not specify whether these additional benefits will continue under the free offering.",
+      "Oddschecker said the changes would make its tools more accessible, although the notice provided no further explanation of the commercial strategy behind ending subscription charges."
+    ]
+  }
+}

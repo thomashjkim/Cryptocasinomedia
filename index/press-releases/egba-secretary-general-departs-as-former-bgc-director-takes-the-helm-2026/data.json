@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/data.json",
+  "title": "EGBA secretary general departs as former BGC director takes the helm — CryptoCasinoMedia",
+  "description": "The interim secretary general, Pierre Tournier, will take over from long serving industry veteran Maarten Haijer.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/jjjj.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGBA secretary general departs as former BGC director takes the helm",
+        "description": "The interim secretary general, Pierre Tournier, will take over from long serving industry veteran Maarten Haijer.",
+        "datePublished": "2026-08-28T07:52:38Z",
+        "dateModified": "2026-08-28T07:52:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/jjjj.jpg?v=3",
+          "caption": "EGBA secretary general departs as former BGC director takes the helm",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The European Gaming and Betting Association (EGBA) has announced the appointment of Pierre Tournier as its interim secretary general. He will succeed long-serving chief Maarten Haijer, who is stepping down after nearly two decades with the organisation. Effective 1 September 2026, Pierre Tournier, a 15-year industry veteran, will become EGBA’s interim secretary general. Tournier joined EGBA in November 2025 as senior director and was previously the international director at the Betting and Gaming Council (BGC) and the director of government relations at Remote Gambling Association (RGA). His expertise includes coordination with national and international trade bodies and tackling the rise of illegal online gambling. Commenting on his new role, Tournier stated: “I would like to pay tribute to Maarten for his outstanding work. He leaves behind a remarkable legacy.”",
+        "dateline": "2026-08-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The European Gaming and Betting Association (EGBA) has announced the appointment of Pierre Tournier as its interim secretary general."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "He will succeed long-serving chief Maarten Haijer, who is stepping down after nearly two decades with the organisation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGBA secretary general departs as former BGC director takes the helm",
+            "item": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-98915442",
+    "slug": "egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026",
+    "title": "EGBA secretary general departs as former BGC director takes the helm",
+    "publishedAt": "2026-08-28T07:52:38Z",
+    "modifiedAt": "2026-08-28T07:52:38Z",
+    "dateline": "2026-08-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/egba-secretary-general-departs-as-previous-bgc-director-takes-the-helm/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/jjjj.jpg?v=3",
+    "excerpt": "The interim secretary general, Pierre Tournier, will take over from long serving industry veteran Maarten Haijer.",
+    "lede": "The European Gaming and Betting Association (EGBA) has announced the appointment of Pierre Tournier as its interim secretary general.",
+    "body": [
+      "The European Gaming and Betting Association (EGBA) has announced the appointment of Pierre Tournier as its interim secretary general.",
+      "He will succeed long-serving chief Maarten Haijer, who is stepping down after nearly two decades with the organisation.",
+      "Effective 1 September 2026, Pierre Tournier, a 15-year industry veteran, will become EGBA’s interim secretary general.",
+      "Tournier joined EGBA in November 2025 as senior director and was previously the international director at the Betting and Gaming Council (BGC) and the director of government relations at Remote Gambling Association (RGA).",
+      "His expertise includes coordination with national and international trade bodies and tackling the rise of illegal online gambling.",
+      "Commenting on his new role, Tournier stated: “I would like to pay tribute to Maarten for his outstanding work. He leaves behind a remarkable legacy.”"
+    ]
+  }
+}

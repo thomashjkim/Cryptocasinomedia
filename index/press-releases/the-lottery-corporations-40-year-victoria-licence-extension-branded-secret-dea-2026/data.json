@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-lottery-corporations-40-year-victoria-licence-extension-branded-secret-dea-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-lottery-corporations-40-year-victoria-licence-extension-branded-secret-dea-2026/data.json",
+  "title": "The Lottery Corporation’s 40-year Victoria licence extension branded ‘secret deal’ by shadow MP — CryptoCasinoMedia",
+  "description": "The 40-year extension marks a departure from the previous 10-year licensing terms in Victoria.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-macourt-media-1519726-31458357-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-lottery-corporations-40-year-victoria-licence-extension-branded-secret-dea-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Lottery Corporation’s 40-year Victoria licence extension branded ‘secret deal’ by shadow MP",
+        "description": "The 40-year extension marks a departure from the previous 10-year licensing terms in Victoria.",
+        "datePublished": "2026-05-06T11:27:19Z",
+        "dateModified": "2026-05-06T11:27:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-lottery-corporations-40-year-victoria-licence-extension-branded-secret-dea-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-macourt-media-1519726-31458357-scaled.jpg?v=3",
+          "caption": "The Lottery Corporation’s 40-year Victoria licence extension branded ‘secret deal’ by shadow MP",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Lottery Corporation has finalised a landmark 40-year extension to its Victorian public lottery licence, securing exclusive rights to operate commercial lotteries in Victoria until 30 June 2068. Under the terms of the agreement , Tattersall’s Sweeps Pty Ltd, the company’s Victorian subsidiary which has held the licence since 1954, will pay an upfront premium of AU$1.145 billion (US$830 million) to the Victorian government. The Lottery Corporation was formed in 2022 following the demerger of Tabcorp’s Lotteries & Keno . It runs brands The Lott and Keno. The payment is structured into two instalments: AU$250 million due on 3 July 2026 and the balance of AU$895 million payable on 1 October 2026. To finance the payment, The Lottery Corporation has secured a committed AU$1 billion bank facility and intends to utilise around AU$145 million of undrawn existing credit facilities. The extended licence tenure marks a departure from the previous practice of roughly 10-year licensing terms in Victoria. Under this practice, the licence would have been set to expire on 30 June 2028.",
+        "dateline": "2026-05-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Lottery Corporation has finalised a landmark 40-year extension to its Victorian public lottery licence, securing exclusive rights to operate commercial lotteries in Victoria until 30 June 2068."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the terms of the agreement , Tattersall’s Sweeps Pty Ltd, the company’s Victorian subsidiary which has held the licence since 1954, will pay an upfront premium of AU$1.145 billion (US$830 million) to the Victorian government."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Lottery Corporation’s 40-year Victoria licence extension branded ‘secret deal’ by shadow MP",
+            "item": "https://cryptocasinomedia.com/press-releases/the-lottery-corporations-40-year-victoria-licence-extension-branded-secret-dea-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20844041",
+    "slug": "the-lottery-corporations-40-year-victoria-licence-extension-branded-secret-dea-2026",
+    "title": "The Lottery Corporation’s 40-year Victoria licence extension branded ‘secret deal’ by shadow MP",
+    "publishedAt": "2026-05-06T11:27:19Z",
+    "modifiedAt": "2026-05-06T11:27:19Z",
+    "dateline": "2026-05-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/lottery/the-lottery-corporation-40-year-extension-victoria/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-macourt-media-1519726-31458357-scaled.jpg?v=3",
+    "excerpt": "The 40-year extension marks a departure from the previous 10-year licensing terms in Victoria.",
+    "lede": "The Lottery Corporation has finalised a landmark 40-year extension to its Victorian public lottery licence, securing exclusive rights to operate commercial lotteries in Victoria until 30 June 2068.",
+    "body": [
+      "The Lottery Corporation has finalised a landmark 40-year extension to its Victorian public lottery licence, securing exclusive rights to operate commercial lotteries in Victoria until 30 June 2068.",
+      "Under the terms of the agreement , Tattersall’s Sweeps Pty Ltd, the company’s Victorian subsidiary which has held the licence since 1954, will pay an upfront premium of AU$1.145 billion (US$830 million) to the Victorian government.",
+      "The Lottery Corporation was formed in 2022 following the demerger of Tabcorp’s Lotteries & Keno . It runs brands The Lott and Keno.",
+      "The payment is structured into two instalments: AU$250 million due on 3 July 2026 and the balance of AU$895 million payable on 1 October 2026.",
+      "To finance the payment, The Lottery Corporation has secured a committed AU$1 billion bank facility and intends to utilise around AU$145 million of undrawn existing credit facilities.",
+      "The extended licence tenure marks a departure from the previous practice of roughly 10-year licensing terms in Victoria. Under this practice, the licence would have been set to expire on 30 June 2028."
+    ]
+  }
+}

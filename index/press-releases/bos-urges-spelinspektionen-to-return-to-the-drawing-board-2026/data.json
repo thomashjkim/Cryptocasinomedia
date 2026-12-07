@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/data.json",
+  "title": "BOS urges Spelinspektionen to return to the drawing board — CryptoCasinoMedia",
+  "description": "Sweden’s Trade Association for Online Gambling (BOS) has called for a careful reconsideration of some of the regulatory gambling proposals made by the regulator, Spelinspektionen. In a letter sent to SBC News, Gustaf Hoffstedt, Secretary General of BOS, reiter",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/drawing-board.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BOS urges Spelinspektionen to return to the drawing board",
+        "description": "Sweden’s Trade Association for Online Gambling (BOS) has called for a careful reconsideration of some of the regulatory gambling proposals made by the regulator, Spelinspektionen. In a letter sent to SBC News, Gustaf Hoffstedt, Secretary General of BOS, reiter",
+        "datePublished": "2026-09-01T09:30:00Z",
+        "dateModified": "2026-09-01T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/drawing-board.jpg?v=3",
+          "caption": "BOS urges Spelinspektionen to return to the drawing board",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Sweden’s Trade Association for Online Gambling (BOS) has called for a careful reconsideration of some of the regulatory gambling proposals made by the regulator, Spelinspektionen . In a letter sent to SBC News, Gustaf Hoffstedt , Secretary General of BOS, reiterated that while the association welcomes Spelinspektionen’s proactive approach to modernising Sweden’s responsible gambling and tech infrastructure, some of the draft provisions need revisiting as they are ambiguous in their phrasing. The recommendations made by BOS focus on building more clarity around the whole engagement chain between operators and players. Spelinspektionen’s proposal to treat ‘nighttime’ play between 00AM-06AM as a marker of potential gambling harm was one of the first concerns raised by BOS. The trade body labeled the decision as ‘arbitrary’, lacking evidence-based foundations. BOS additionally cautioned that some gambling types like sports betting do occur overnight due to international sports schedules, and it would be objectively unreasonable to automatically label such play as high-risk.",
+        "dateline": "2026-09-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sweden’s Trade Association for Online Gambling (BOS) has called for a careful reconsideration of some of the regulatory gambling proposals made by the regulator, Spelinspektionen ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a letter sent to SBC News, Gustaf Hoffstedt , Secretary General of BOS, reiterated that while the association welcomes Spelinspektionen’s proactive approach to modernising Sweden’s responsible gambling and tech infrastructure, some of the draft provisions need revisiting as they are ambiguous in their phrasing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BOS urges Spelinspektionen to return to the drawing board",
+            "item": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-10102771",
+    "slug": "bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026",
+    "title": "BOS urges Spelinspektionen to return to the drawing board",
+    "publishedAt": "2026-09-01T09:30:00Z",
+    "modifiedAt": "2026-09-01T09:30:00Z",
+    "dateline": "2026-09-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/01/spelinspektionen-update/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/drawing-board.jpg?v=3",
+    "excerpt": "Sweden’s Trade Association for Online Gambling (BOS) has called for a careful reconsideration of some of the regulatory gambling proposals made by the regulator, Spelinspektionen. In a letter sent to SBC News, Gustaf Hoffstedt, Secretary General of BOS, reiter",
+    "lede": "Sweden’s Trade Association for Online Gambling (BOS) has called for a careful reconsideration of some of the regulatory gambling proposals made by the regulator, Spelinspektionen .",
+    "body": [
+      "Sweden’s Trade Association for Online Gambling (BOS) has called for a careful reconsideration of some of the regulatory gambling proposals made by the regulator, Spelinspektionen .",
+      "In a letter sent to SBC News, Gustaf Hoffstedt , Secretary General of BOS, reiterated that while the association welcomes Spelinspektionen’s proactive approach to modernising Sweden’s responsible gambling and tech infrastructure, some of the draft provisions need revisiting as they are ambiguous in their phrasing.",
+      "The recommendations made by BOS focus on building more clarity around the whole engagement chain between operators and players.",
+      "Spelinspektionen’s proposal to treat ‘nighttime’ play between 00AM-06AM as a marker of potential gambling harm was one of the first concerns raised by BOS.",
+      "The trade body labeled the decision as ‘arbitrary’, lacking evidence-based foundations.",
+      "BOS additionally cautioned that some gambling types like sports betting do occur overnight due to international sports schedules, and it would be objectively unreasonable to automatically label such play as high-risk."
+    ]
+  }
+}

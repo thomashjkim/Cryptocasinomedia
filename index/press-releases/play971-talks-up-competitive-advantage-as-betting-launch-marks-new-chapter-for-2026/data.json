@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/play971-talks-up-competitive-advantage-as-betting-launch-marks-new-chapter-for-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/play971-talks-up-competitive-advantage-as-betting-launch-marks-new-chapter-for-2026/data.json",
+  "title": "Play971 talks up competitive advantage as betting launch marks new chapter for UAE — CryptoCasinoMedia",
+  "description": "UAE’s first licensed online operator Momentum discusses horse racing’s deep roots in the Gulf, and whether legal wagering could deepen fan engagement in the UAE.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/play971-banner-withlogo.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/play971-talks-up-competitive-advantage-as-betting-launch-marks-new-chapter-for-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Play971 talks up competitive advantage as betting launch marks new chapter for UAE",
+        "description": "UAE’s first licensed online operator Momentum discusses horse racing’s deep roots in the Gulf, and whether legal wagering could deepen fan engagement in the UAE.",
+        "datePublished": "2026-06-17T07:12:32Z",
+        "dateModified": "2026-06-17T07:12:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/play971-talks-up-competitive-advantage-as-betting-launch-marks-new-chapter-for-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/play971-banner-withlogo.jpg?v=3",
+          "caption": "Play971 talks up competitive advantage as betting launch marks new chapter for UAE",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Horse racing has long occupied a special place in the Gulf. The sport is deeply embedded in the region’s culture and identity, supported by substantial investment and celebrated through internationally recognised events. Yet one feature common to racing jurisdictions from Britain to Australia has until now been absent from the United Arab Emirates: legal wagering. That changed in June 2026 with the launch of horse racing betting through Abu Dhabi-based Play971, the UAE’s first licensed sports-wagering and iGaming platform. It launched its iGaming proposition in the Emirate last November, as first reported by iGB . Its wagering offering was subsequently launched in June . The development is significant not simply because it introduces a new way for racing fans to engage with the sport, but because it represents one of the clearest signs yet that the UAE’s regulated commercial gaming market is beginning to take shape. At the centre of that effort is the General Commercial Gaming Regulatory Authority (GCGRA), the regulatory body overseeing the country’s emerging gaming framework. Play971 has been developed within that structure and, according to Philippa Bowland, commercial director for iGaming at the brand, the process involved creating something for which there was little precedent. Bowland’s career spans similarly senior roles at global gaming operators Pinnacle Sports, Flutter Entertainment and Entain. “Launching the UAE’s first and only licensed sports wagering and iGaming platform has been a significant undertaking,” she says. “Beyond the platform itself, we were establishing an entirely new category of regulated entertainment.” Momentum, the company behind Play971 and the UAE Lottery, worked closely with the regulator while building a platform designed around compliance and consumer protection, it insists. The company uses locally licensed payment providers and gaming content independently tested and certified by Gaming Laboratories International (GLI), a GCGRA-approved certifier.",
+        "dateline": "2026-06-17 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Horse racing has long occupied a special place in the Gulf. The sport is deeply embedded in the region’s culture and identity, supported by substantial investment and celebrated through internationally recognised events. Yet one feature common to racing jurisdictions from Britain to Australia has until now been absent from the United Arab Emirates: legal wagering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That changed in June 2026 with the launch of horse racing betting through Abu Dhabi-based Play971, the UAE’s first licensed sports-wagering and iGaming platform. It launched its iGaming proposition in the Emirate last November, as first reported by iGB . Its wagering offering was subsequently launched in June ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Play971 talks up competitive advantage as betting launch marks new chapter for UAE",
+            "item": "https://cryptocasinomedia.com/press-releases/play971-talks-up-competitive-advantage-as-betting-launch-marks-new-chapter-for-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14452305",
+    "slug": "play971-talks-up-competitive-advantage-as-betting-launch-marks-new-chapter-for-2026",
+    "title": "Play971 talks up competitive advantage as betting launch marks new chapter for UAE",
+    "publishedAt": "2026-06-17T07:12:32Z",
+    "modifiedAt": "2026-06-17T07:12:32Z",
+    "dateline": "2026-06-17 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/horse-racing/play971-abu-dhabi-horse-racing-betting-interview/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/play971-banner-withlogo.jpg?v=3",
+    "excerpt": "UAE’s first licensed online operator Momentum discusses horse racing’s deep roots in the Gulf, and whether legal wagering could deepen fan engagement in the UAE.",
+    "lede": "Horse racing has long occupied a special place in the Gulf. The sport is deeply embedded in the region’s culture and identity, supported by substantial investment and celebrated through internationally recognised events. Yet one feature common to racing jurisdictions from Britain to Australia has until now been absent from the United Arab Emirates: legal wagering.",
+    "body": [
+      "Horse racing has long occupied a special place in the Gulf. The sport is deeply embedded in the region’s culture and identity, supported by substantial investment and celebrated through internationally recognised events. Yet one feature common to racing jurisdictions from Britain to Australia has until now been absent from the United Arab Emirates: legal wagering.",
+      "That changed in June 2026 with the launch of horse racing betting through Abu Dhabi-based Play971, the UAE’s first licensed sports-wagering and iGaming platform. It launched its iGaming proposition in the Emirate last November, as first reported by iGB . Its wagering offering was subsequently launched in June .",
+      "The development is significant not simply because it introduces a new way for racing fans to engage with the sport, but because it represents one of the clearest signs yet that the UAE’s regulated commercial gaming market is beginning to take shape.",
+      "At the centre of that effort is the General Commercial Gaming Regulatory Authority (GCGRA), the regulatory body overseeing the country’s emerging gaming framework. Play971 has been developed within that structure and, according to Philippa Bowland, commercial director for iGaming at the brand, the process involved creating something for which there was little precedent. Bowland’s career spans similarly senior roles at global gaming operators Pinnacle Sports, Flutter Entertainment and Entain.",
+      "“Launching the UAE’s first and only licensed sports wagering and iGaming platform has been a significant undertaking,” she says. “Beyond the platform itself, we were establishing an entirely new category of regulated entertainment.”",
+      "Momentum, the company behind Play971 and the UAE Lottery, worked closely with the regulator while building a platform designed around compliance and consumer protection, it insists. The company uses locally licensed payment providers and gaming content independently tested and certified by Gaming Laboratories International (GLI), a GCGRA-approved certifier."
+    ]
+  }
+}

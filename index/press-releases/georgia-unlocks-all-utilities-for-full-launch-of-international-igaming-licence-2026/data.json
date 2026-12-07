@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/data.json",
+  "title": "Georgia unlocks all utilities for full launch of International iGaming Licence regime — CryptoCasinoMedia",
+  "description": "Following months of planning, Georgia believes that it has created the best foundation and environment to cater for the next evolution of iGaming business expanding in existing markets and new geographies. The statement comes from Random Systems Georgia, is th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-27-at-19.54.04.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Georgia unlocks all utilities for full launch of International iGaming Licence regime",
+        "description": "Following months of planning, Georgia believes that it has created the best foundation and environment to cater for the next evolution of iGaming business expanding in existing markets and new geographies. The statement comes from Random Systems Georgia, is th",
+        "datePublished": "2026-09-29T08:25:57Z",
+        "dateModified": "2026-09-29T08:25:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-27-at-19.54.04.jpg?v=3",
+          "caption": "Georgia unlocks all utilities for full launch of International iGaming Licence regime",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Following months of planning, Georgia believes that it has created the best foundation and environment to cater for the next evolution of iGaming business expanding in existing markets and new geographies. The statement comes from Random Systems Georgia, is the Selected Person by the Government of Georgia as a regulator of Gambling in Georgia. Additionally RSG is a tech and policy advisor to the government that today fulfills the mandate to fully launch an International iGaming Licence regime. Random Systems told SBC that Georgia will not merely license iGaming operators. Instead, it has developed a multi-dimensional ecosystem that integrates iGaming with all essential value chain components — including banking and fintech, compliance, BPO and more. The International iGaming License regime was soft-launched as of July 2026, developed by Random Systems to align the requirements of the government, Ministry of Finance, Revenue Service, regulators and banking sector, under a unified system of governance. The project’s ambitions were set out at SBC Summit Tbilisi on 15-16 July , where Random Systems Supervisory Board Member Vakhtang Katamadze discussed Georgia’s plans with media and gaming entrepreneur Mr. Nika Gigashvili of SMH Holdings. In Tbilisi, parliament had accepted legislation establishing permits for the international provision of online casino games, slots and sports betting. Georgian citizens are excluded from participation under the framework.",
+        "dateline": "2026-09-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Following months of planning, Georgia believes that it has created the best foundation and environment to cater for the next evolution of iGaming business expanding in existing markets and new geographies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The statement comes from Random Systems Georgia, is the Selected Person by the Government of Georgia as a regulator of Gambling in Georgia. Additionally RSG is a tech and policy advisor to the government that today fulfills the mandate to fully launch an International iGaming Licence regime."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Georgia unlocks all utilities for full launch of International iGaming Licence regime",
+            "item": "https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97121711",
+    "slug": "georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026",
+    "title": "Georgia unlocks all utilities for full launch of International iGaming Licence regime",
+    "publishedAt": "2026-09-29T08:25:57Z",
+    "modifiedAt": "2026-09-29T08:25:57Z",
+    "dateline": "2026-09-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/09/29/georgia-igaming-licece/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-27-at-19.54.04.jpg?v=3",
+    "excerpt": "Following months of planning, Georgia believes that it has created the best foundation and environment to cater for the next evolution of iGaming business expanding in existing markets and new geographies. The statement comes from Random Systems Georgia, is th",
+    "lede": "Following months of planning, Georgia believes that it has created the best foundation and environment to cater for the next evolution of iGaming business expanding in existing markets and new geographies.",
+    "body": [
+      "Following months of planning, Georgia believes that it has created the best foundation and environment to cater for the next evolution of iGaming business expanding in existing markets and new geographies.",
+      "The statement comes from Random Systems Georgia, is the Selected Person by the Government of Georgia as a regulator of Gambling in Georgia. Additionally RSG is a tech and policy advisor to the government that today fulfills the mandate to fully launch an International iGaming Licence regime.",
+      "Random Systems told SBC that Georgia will not merely license iGaming operators. Instead, it has developed a multi-dimensional ecosystem that integrates iGaming with all essential value chain components — including banking and fintech, compliance, BPO and more.",
+      "The International iGaming License regime was soft-launched as of July 2026, developed by Random Systems to align the requirements of the government, Ministry of Finance, Revenue Service, regulators and banking sector, under a unified system of governance.",
+      "The project’s ambitions were set out at SBC Summit Tbilisi on 15-16 July , where Random Systems Supervisory Board Member Vakhtang Katamadze discussed Georgia’s plans with media and gaming entrepreneur Mr. Nika Gigashvili of SMH Holdings.",
+      "In Tbilisi, parliament had accepted legislation establishing permits for the international provision of online casino games, slots and sports betting. Georgian citizens are excluded from participation under the framework."
+    ]
+  }
+}

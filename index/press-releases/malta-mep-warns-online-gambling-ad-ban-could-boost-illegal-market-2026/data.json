@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/malta-mep-warns-online-gambling-ad-ban-could-boost-illegal-market-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/malta-mep-warns-online-gambling-ad-ban-could-boost-illegal-market-2026/data.json",
+  "title": "Malta MEP warns online gambling ad ban could boost illegal market — CryptoCasinoMedia",
+  "description": "Malta MEP Peter Agius cautions that the ban could push players towards illegal operators rather than protect them.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/roof-building-skyscraper-wall-europe-pattern.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/malta-mep-warns-online-gambling-ad-ban-could-boost-illegal-market-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Malta MEP warns online gambling ad ban could boost illegal market",
+        "description": "Malta MEP Peter Agius cautions that the ban could push players towards illegal operators rather than protect them.",
+        "datePublished": "2026-06-26T11:54:54Z",
+        "dateModified": "2026-06-26T11:54:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/malta-mep-warns-online-gambling-ad-ban-could-boost-illegal-market-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/roof-building-skyscraper-wall-europe-pattern.jpg?v=3",
+          "caption": "Malta MEP warns online gambling ad ban could boost illegal market",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A ban on online gambling advertising across the European Union risks driving players towards unregulated operators, Maltese Member of the European Parliament (MEP) Peter Agius warned during a recent petition hearing, according to CasinoNieuws.nl . Agius argued that broad prohibition measures might ultimately undermine consumer protection efforts rather than enhance them. The hearing followed a petition submitted by a Cypriot citizen calling for an EU-wide prohibition on all gambling advertising. The petitioner pointed to the widespread presence of gambling marketing across social media, billboards and other channels and stressed heightened risks for vulnerable groups, including young people, older adults and those recovering from gambling addiction. While emphasising that protecting minors and preventing addiction should remain paramount objectives, Agius queried whether a sweeping ban on advertising would effectively achieve these aims. He urged policymakers to carefully consider whether such a blanket prohibition would reduce harm or merely shift demand towards illicit and unregulated operators who do not implement consumer safeguards.",
+        "dateline": "2026-06-26 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the European MiCA regulatory regime impact crypto gaming transactions and licensing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A ban on online gambling advertising across the European Union risks driving players towards unregulated operators, Maltese Member of the European Parliament (MEP) Peter Agius warned during a recent petition hearing, according to CasinoNieuws.nl ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Agius argued that broad prohibition measures might ultimately undermine consumer protection efforts rather than enhance them."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Malta MEP warns online gambling ad ban could boost illegal market",
+            "item": "https://cryptocasinomedia.com/press-releases/malta-mep-warns-online-gambling-ad-ban-could-boost-illegal-market-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63884389",
+    "slug": "malta-mep-warns-online-gambling-ad-ban-could-boost-illegal-market-2026",
+    "title": "Malta MEP warns online gambling ad ban could boost illegal market",
+    "publishedAt": "2026-06-26T11:54:54Z",
+    "modifiedAt": "2026-06-26T11:54:54Z",
+    "dateline": "2026-06-26 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/marketing-regulation/malta-mep-online-gambling-ad-ban-boost-illegal-market/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/roof-building-skyscraper-wall-europe-pattern.jpg?v=3",
+    "excerpt": "Malta MEP Peter Agius cautions that the ban could push players towards illegal operators rather than protect them.",
+    "lede": "A ban on online gambling advertising across the European Union risks driving players towards unregulated operators, Maltese Member of the European Parliament (MEP) Peter Agius warned during a recent petition hearing, according to CasinoNieuws.nl .",
+    "body": [
+      "A ban on online gambling advertising across the European Union risks driving players towards unregulated operators, Maltese Member of the European Parliament (MEP) Peter Agius warned during a recent petition hearing, according to CasinoNieuws.nl .",
+      "Agius argued that broad prohibition measures might ultimately undermine consumer protection efforts rather than enhance them.",
+      "The hearing followed a petition submitted by a Cypriot citizen calling for an EU-wide prohibition on all gambling advertising.",
+      "The petitioner pointed to the widespread presence of gambling marketing across social media, billboards and other channels and stressed heightened risks for vulnerable groups, including young people, older adults and those recovering from gambling addiction.",
+      "While emphasising that protecting minors and preventing addiction should remain paramount objectives, Agius queried whether a sweeping ban on advertising would effectively achieve these aims.",
+      "He urged policymakers to carefully consider whether such a blanket prohibition would reduce harm or merely shift demand towards illicit and unregulated operators who do not implement consumer safeguards."
+    ]
+  }
+}

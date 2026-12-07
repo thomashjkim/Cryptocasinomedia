@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kambi-turns-corner-to-growth-as-world-cup-boosts-trading-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-turns-corner-to-growth-as-world-cup-boosts-trading-2026/data.json",
+  "title": "Kambi “turns corner to growth” as World Cup boosts trading — CryptoCasinoMedia",
+  "description": "Kambi has raised EBTIDA guidance for the year-end after a strong performance in Q2, with the FIFA World Cup driving revenues and profits growth in the second half of the year. The Stockholm-listed betting technology group recorded Q2 revenue growth of 13.5% ye",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Car-going-round-a-corner.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kambi-turns-corner-to-growth-as-world-cup-boosts-trading-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kambi “turns corner to growth” as World Cup boosts trading",
+        "description": "Kambi has raised EBTIDA guidance for the year-end after a strong performance in Q2, with the FIFA World Cup driving revenues and profits growth in the second half of the year. The Stockholm-listed betting technology group recorded Q2 revenue growth of 13.5% ye",
+        "datePublished": "2026-07-22T09:22:05Z",
+        "dateModified": "2026-07-22T09:22:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kambi-turns-corner-to-growth-as-world-cup-boosts-trading-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Car-going-round-a-corner.jpg?v=3",
+          "caption": "Kambi “turns corner to growth” as World Cup boosts trading",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kambi has raised EBTIDA guidance for the year-end after a strong performance in Q2, with the FIFA World Cup driving revenues and profits growth in the second half of the year. The Stockholm-listed betting technology group recorded Q2 revenue growth of 13.5% year-over-year from €40.5m to €45.9m (£39m) and adjusted EBITDA growth of 102% to €7.6m (Q2 2025: €3.7m). H1 revenue registered a 9.1% increase to €89.4m (€81.9m) alongside EBITDA up by 83% to €13.3m (€7.2m) – as investors are told that Kambi has “ now turned a corner and returned to growth.” Similar gains were made with regards to profit as Q2 operating profit rose from €1.6m the year prior to €5.8m in Q2 2026, with the corresponding figure for the full first half of the year rising from €2.5m to €10.1m. Werner Becher, Kambi’s Chief Executive Officer, remarked that “the quarter was shaped by the FIFA World Cup, where Kambi delivered a leading product throughout the tournament”. Kambi attributed most of its revenue to America’s activity, with its operator partners there generating 57% of global turnover, up from 38% in the 2022 World Cup.",
+        "dateline": "2026-07-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kambi has raised EBTIDA guidance for the year-end after a strong performance in Q2, with the FIFA World Cup driving revenues and profits growth in the second half of the year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Stockholm-listed betting technology group recorded Q2 revenue growth of 13.5% year-over-year from €40.5m to €45.9m (£39m) and adjusted EBITDA growth of 102% to €7.6m (Q2 2025: €3.7m)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kambi “turns corner to growth” as World Cup boosts trading",
+            "item": "https://cryptocasinomedia.com/press-releases/kambi-turns-corner-to-growth-as-world-cup-boosts-trading-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44607134",
+    "slug": "kambi-turns-corner-to-growth-as-world-cup-boosts-trading-2026",
+    "title": "Kambi “turns corner to growth” as World Cup boosts trading",
+    "publishedAt": "2026-07-22T09:22:05Z",
+    "modifiedAt": "2026-07-22T09:22:05Z",
+    "dateline": "2026-07-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/22/kambi-world-cup-q2-h1-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Car-going-round-a-corner.jpg?v=3",
+    "excerpt": "Kambi has raised EBTIDA guidance for the year-end after a strong performance in Q2, with the FIFA World Cup driving revenues and profits growth in the second half of the year. The Stockholm-listed betting technology group recorded Q2 revenue growth of 13.5% ye",
+    "lede": "Kambi has raised EBTIDA guidance for the year-end after a strong performance in Q2, with the FIFA World Cup driving revenues and profits growth in the second half of the year.",
+    "body": [
+      "Kambi has raised EBTIDA guidance for the year-end after a strong performance in Q2, with the FIFA World Cup driving revenues and profits growth in the second half of the year.",
+      "The Stockholm-listed betting technology group recorded Q2 revenue growth of 13.5% year-over-year from €40.5m to €45.9m (£39m) and adjusted EBITDA growth of 102% to €7.6m (Q2 2025: €3.7m).",
+      "H1 revenue registered a 9.1% increase to €89.4m (€81.9m) alongside EBITDA up by 83% to €13.3m (€7.2m) – as investors are told that Kambi has “ now turned a corner and returned to growth.”",
+      "Similar gains were made with regards to profit as Q2 operating profit rose from €1.6m the year prior to €5.8m in Q2 2026, with the corresponding figure for the full first half of the year rising from €2.5m to €10.1m.",
+      "Werner Becher, Kambi’s Chief Executive Officer, remarked that “the quarter was shaped by the FIFA World Cup, where Kambi delivered a leading product throughout the tournament”.",
+      "Kambi attributed most of its revenue to America’s activity, with its operator partners there generating 57% of global turnover, up from 38% in the 2022 World Cup."
+    ]
+  }
+}

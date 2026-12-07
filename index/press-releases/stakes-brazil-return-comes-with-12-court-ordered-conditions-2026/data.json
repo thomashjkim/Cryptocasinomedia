@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/stakes-brazil-return-comes-with-12-court-ordered-conditions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakes-brazil-return-comes-with-12-court-ordered-conditions-2026/data.json",
+  "title": "Stake’s Brazil Return Comes With 12 Court-Ordered Conditions — CryptoCasinoMedia",
+  "description": "Stake Brazil injunction restores operations until October 25, but imposes 12 conditions and leaves the operator’s longer-term licence unresolved.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/stakes-brazil-return-court-ordered-conditions.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/stakes-brazil-return-comes-with-12-court-ordered-conditions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Stake’s Brazil Return Comes With 12 Court-Ordered Conditions",
+        "description": "Stake Brazil injunction restores operations until October 25, but imposes 12 conditions and leaves the operator’s longer-term licence unresolved.",
+        "datePublished": "2026-10-10T19:00:00Z",
+        "dateModified": "2026-10-10T19:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/stakes-brazil-return-comes-with-12-court-ordered-conditions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/stakes-brazil-return-court-ordered-conditions.webp?v=3",
+          "caption": "Stake’s Brazil Return Comes With 12 Court-Ordered Conditions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Stake has secured a partial injunction from the Federal Court of São Paulo , allowing it to resume operations in Brazil until October 25 . The order requires the company’s website to be unblocked and prevents authorities from treating its authorisation as terminated during that period, making the case the first favourable decision for a fixed-odds betting operator in the dispute over Provisional Measure 1.394/2026. The ruling offers a short-term route back into the market, not a decision on whether Brazil’s wider betting shutdown is lawful. It also leaves Stake’s request to operate through the end of its existing licence unresolved. Stake’s lawsuit, filed by law firm Bichara e Motta , asked the court to suspend the effects of the provisional measure and allow the operator to continue until December 31, 2029 , when its licence expires. Judge Cristiane Farias Rodrigues dos Santos of the 9th Federal Civil Court of São Paulo granted only part of that request. Under the injunction, the platform can operate until October 25. Authorities must not treat Stake’s authorisation as already terminated, and the blocking of its website is suspended for the period covered by the order. The date is significant because the measure itself sets October 25 as the deadline for operators’ licences to expire. The judge’s reasoning, as described in the court decision, was that the measure’s later termination date could not be brought forward by the administration. Bichara e Motta described the decision as the first favourable ruling for a fixed-odds betting operator in the legal dispute over the measure. The firm said Stake’s request for permission to continue until its licence’s original expiry remains subject to a review of the case’s merits.",
+        "dateline": "2026-10-10 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stake has secured a partial injunction from the Federal Court of São Paulo , allowing it to resume operations in Brazil until October 25 . The order requires the company’s website to be unblocked and prevents authorities from treating its authorisation as terminated during that period, making the case the first favourable decision for a fixed-odds betting operator in the dispute over Provisional Measure 1.394/2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ruling offers a short-term route back into the market, not a decision on whether Brazil’s wider betting shutdown is lawful. It also leaves Stake’s request to operate through the end of its existing licence unresolved."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Stake’s Brazil Return Comes With 12 Court-Ordered Conditions",
+            "item": "https://cryptocasinomedia.com/press-releases/stakes-brazil-return-comes-with-12-court-ordered-conditions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58634907",
+    "slug": "stakes-brazil-return-comes-with-12-court-ordered-conditions-2026",
+    "title": "Stake’s Brazil Return Comes With 12 Court-Ordered Conditions",
+    "publishedAt": "2026-10-10T19:00:00Z",
+    "modifiedAt": "2026-10-10T19:00:00Z",
+    "dateline": "2026-10-10 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/10/stake-brazil-injunction/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/stakes-brazil-return-court-ordered-conditions.webp?v=3",
+    "excerpt": "Stake Brazil injunction restores operations until October 25, but imposes 12 conditions and leaves the operator’s longer-term licence unresolved.",
+    "lede": "Stake has secured a partial injunction from the Federal Court of São Paulo , allowing it to resume operations in Brazil until October 25 . The order requires the company’s website to be unblocked and prevents authorities from treating its authorisation as terminated during that period, making the case the first favourable decision for a fixed-odds betting operator in the dispute over Provisional Measure 1.394/2026.",
+    "body": [
+      "Stake has secured a partial injunction from the Federal Court of São Paulo , allowing it to resume operations in Brazil until October 25 . The order requires the company’s website to be unblocked and prevents authorities from treating its authorisation as terminated during that period, making the case the first favourable decision for a fixed-odds betting operator in the dispute over Provisional Measure 1.394/2026.",
+      "The ruling offers a short-term route back into the market, not a decision on whether Brazil’s wider betting shutdown is lawful. It also leaves Stake’s request to operate through the end of its existing licence unresolved.",
+      "Stake’s lawsuit, filed by law firm Bichara e Motta , asked the court to suspend the effects of the provisional measure and allow the operator to continue until December 31, 2029 , when its licence expires. Judge Cristiane Farias Rodrigues dos Santos of the 9th Federal Civil Court of São Paulo granted only part of that request.",
+      "Under the injunction, the platform can operate until October 25. Authorities must not treat Stake’s authorisation as already terminated, and the blocking of its website is suspended for the period covered by the order.",
+      "The date is significant because the measure itself sets October 25 as the deadline for operators’ licences to expire. The judge’s reasoning, as described in the court decision, was that the measure’s later termination date could not be brought forward by the administration.",
+      "Bichara e Motta described the decision as the first favourable ruling for a fixed-odds betting operator in the legal dispute over the measure. The firm said Stake’s request for permission to continue until its licence’s original expiry remains subject to a review of the case’s merits."
+    ]
+  }
+}

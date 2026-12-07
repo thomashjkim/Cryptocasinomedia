@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oklahoma-passes-sweeps-casino-ban-bill-sb-1589-heads-to-governor-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oklahoma-passes-sweeps-casino-ban-bill-sb-1589-heads-to-governor-2026/data.json",
+  "title": "Oklahoma Passes Sweeps Casino Ban Bill SB 1589, Heads to Governor — CryptoCasinoMedia",
+  "description": "The Oklahoma Legislature has passed a bill that would prohibit online casino games, including those utilizing dual-currency systems used by sweepstakes casinos. The Oklahoma Legislature has approved Senate Bill 1589, a measure that broadens the state’s gamblin",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/oklahoma-online-casino-mobile-slots-158124.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oklahoma-passes-sweeps-casino-ban-bill-sb-1589-heads-to-governor-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Oklahoma Passes Sweeps Casino Ban Bill SB 1589, Heads to Governor",
+        "description": "The Oklahoma Legislature has passed a bill that would prohibit online casino games, including those utilizing dual-currency systems used by sweepstakes casinos. The Oklahoma Legislature has approved Senate Bill 1589, a measure that broadens the state’s gamblin",
+        "datePublished": "2026-05-05T08:43:05Z",
+        "dateModified": "2026-05-05T08:43:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oklahoma-passes-sweeps-casino-ban-bill-sb-1589-heads-to-governor-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/oklahoma-online-casino-mobile-slots-158124.jpg?v=3",
+          "caption": "Oklahoma Passes Sweeps Casino Ban Bill SB 1589, Heads to Governor",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The Oklahoma Legislature has passed a bill that would prohibit online casino games, including those utilizing dual-currency systems used by sweepstakes casinos. The Oklahoma Legislature has approved Senate Bill 1589, a measure that broadens the state’s gambling statute to explicitly cover online casino games and dual-currency payment systems, commonly used by sweepstakes casinos. The House passed SB 1589 by a 65-21 vote, and the Senate unanimously passed it in early March. The bill now awaits final enrollment before being sent to the governor. The legislation amends Oklahoma’s existing gambling law to include online casino-style games. It defines “online casino games” as any internet gambling that allows users to risk something of value on games via computers, mobile phones, or tablets, including slots, lottery-style products, and bingo.",
+        "dateline": "2026-05-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Oklahoma",
+            "sameAs": "https://en.wikipedia.org/wiki/Oklahoma"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Oklahoma Legislature has passed a bill that would prohibit online casino games, including those utilizing dual-currency systems used by sweepstakes casinos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Oklahoma Legislature has approved Senate Bill 1589, a measure that broadens the state’s gambling statute to explicitly cover online casino games and dual-currency payment systems, commonly used by sweepstakes casinos."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Oklahoma Passes Sweeps Casino Ban Bill SB 1589, Heads to Governor",
+            "item": "https://cryptocasinomedia.com/press-releases/oklahoma-passes-sweeps-casino-ban-bill-sb-1589-heads-to-governor-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84827663",
+    "slug": "oklahoma-passes-sweeps-casino-ban-bill-sb-1589-heads-to-governor-2026",
+    "title": "Oklahoma Passes Sweeps Casino Ban Bill SB 1589, Heads to Governor",
+    "publishedAt": "2026-05-05T08:43:05Z",
+    "modifiedAt": "2026-05-05T08:43:05Z",
+    "dateline": "2026-05-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/158120/oklahoma-sb1589-sweepstakes-casino-ban",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/oklahoma-online-casino-mobile-slots-158124.jpg?v=3",
+    "excerpt": "The Oklahoma Legislature has passed a bill that would prohibit online casino games, including those utilizing dual-currency systems used by sweepstakes casinos. The Oklahoma Legislature has approved Senate Bill 1589, a measure that broadens the state’s gamblin",
+    "lede": "The Oklahoma Legislature has passed a bill that would prohibit online casino games, including those utilizing dual-currency systems used by sweepstakes casinos.",
+    "body": [
+      "The Oklahoma Legislature has passed a bill that would prohibit online casino games, including those utilizing dual-currency systems used by sweepstakes casinos.",
+      "The Oklahoma Legislature has approved Senate Bill 1589, a measure that broadens the state’s gambling statute to explicitly cover online casino games and dual-currency payment systems, commonly used by sweepstakes casinos.",
+      "The House passed SB 1589 by a 65-21 vote, and the Senate unanimously passed it in early March.",
+      "The bill now awaits final enrollment before being sent to the governor.",
+      "The legislation amends Oklahoma’s existing gambling law to include online casino-style games.",
+      "It defines “online casino games” as any internet gambling that allows users to risk something of value on games via computers, mobile phones, or tablets, including slots, lottery-style products, and bingo."
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/diamond-king-5-certified-for-peru-and-panama-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/diamond-king-5-certified-for-peru-and-panama-2026/data.json",
+  "title": "Diamond King 5 certified for Peru and Panama — CryptoCasinoMedia",
+  "description": "The 40-game multigame arrives with a WAP-ready Diamond Tree Deluxe jackpot and two Buy Bonus titles.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/DK5_cert_Panama_Peru_1200x800_2026_.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/diamond-king-5-certified-for-peru-and-panama-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Diamond King 5 certified for Peru and Panama",
+        "description": "The 40-game multigame arrives with a WAP-ready Diamond Tree Deluxe jackpot and two Buy Bonus titles.",
+        "datePublished": "2026-10-12T14:42:39Z",
+        "dateModified": "2026-10-12T14:42:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/diamond-king-5-certified-for-peru-and-panama-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/DK5_cert_Panama_Peru_1200x800_2026_.jpg?v=3",
+          "caption": "Diamond King 5 certified for Peru and Panama",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The 40-game multigame arrives with a WAP-ready Diamond Tree Deluxe jackpot and two Buy Bonus titles. Press release.- CT Gaming continues to expand the international reach of its latest multigame solution, Diamond King 5, which has now been certified for the markets of Peru and Panama. Representing the newest chapter in CT Gaming’s successful multigame series, Diamond King 5 combines innovation with the company’s proven gaming heritage. The multigame features 40 titles, including 20 games linked to the upgraded Diamond Tree Deluxe progressive jackpot, which also supports a WAP (Wide Area Progressive) configuration, allowing the jackpot to be connected across multiple gaming machines and locations. The package also includes two Buy Bonus games, adding further variety and excitement to the player experience. Diamond King 5 also brings back the legendary Mega Jack trio , reimagined with refreshed mechanics and contemporary gameplay, alongside a diverse selection of titles designed to appeal to both long-time players and new audiences. The certifications represent another important step in CT Gaming ’s continued expansion across Latin America, providing operators in Peru and Panama with access to a versatile gaming solution designed to meet the evolving expectations of players and the requirements of regulated markets.",
+        "dateline": "2026-10-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The 40-game multigame arrives with a WAP-ready Diamond Tree Deluxe jackpot and two Buy Bonus titles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- CT Gaming continues to expand the international reach of its latest multigame solution, Diamond King 5, which has now been certified for the markets of Peru and Panama."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Diamond King 5 certified for Peru and Panama",
+            "item": "https://cryptocasinomedia.com/press-releases/diamond-king-5-certified-for-peru-and-panama-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40489067",
+    "slug": "diamond-king-5-certified-for-peru-and-panama-2026",
+    "title": "Diamond King 5 certified for Peru and Panama",
+    "publishedAt": "2026-10-12T14:42:39Z",
+    "modifiedAt": "2026-10-12T14:42:39Z",
+    "dateline": "2026-10-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/diamond-king-5-ct-gaming-peru-panama",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/DK5_cert_Panama_Peru_1200x800_2026_.jpg?v=3",
+    "excerpt": "The 40-game multigame arrives with a WAP-ready Diamond Tree Deluxe jackpot and two Buy Bonus titles.",
+    "lede": "The 40-game multigame arrives with a WAP-ready Diamond Tree Deluxe jackpot and two Buy Bonus titles.",
+    "body": [
+      "The 40-game multigame arrives with a WAP-ready Diamond Tree Deluxe jackpot and two Buy Bonus titles.",
+      "Press release.- CT Gaming continues to expand the international reach of its latest multigame solution, Diamond King 5, which has now been certified for the markets of Peru and Panama.",
+      "Representing the newest chapter in CT Gaming’s successful multigame series, Diamond King 5 combines innovation with the company’s proven gaming heritage. The multigame features 40 titles, including 20 games linked to the upgraded Diamond Tree Deluxe progressive jackpot, which also supports a WAP (Wide Area Progressive) configuration, allowing the jackpot to be connected across multiple gaming machines and locations. The package also includes two Buy Bonus games, adding further variety and excitement to the player experience.",
+      "Diamond King 5 also brings back the legendary Mega Jack trio , reimagined with refreshed mechanics and contemporary gameplay, alongside a diverse selection of titles designed to appeal to both long-time players and new audiences.",
+      "The certifications represent another important step in CT Gaming ’s continued expansion across Latin America, providing operators in Peru and Panama with access to a versatile gaming solution designed to meet the evolving expectations of players and the requirements of regulated markets."
+    ]
+  }
+}

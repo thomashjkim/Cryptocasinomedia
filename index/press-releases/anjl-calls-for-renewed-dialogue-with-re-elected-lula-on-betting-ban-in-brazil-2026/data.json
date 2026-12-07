@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/anjl-calls-for-renewed-dialogue-with-re-elected-lula-on-betting-ban-in-brazil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/anjl-calls-for-renewed-dialogue-with-re-elected-lula-on-betting-ban-in-brazil-2026/data.json",
+  "title": "ANJL calls for renewed dialogue with re-elected Lula on betting ban in Brazil — CryptoCasinoMedia",
+  "description": "The ANJL acknowledged the victory of the Workers’ Party candidate and said it was preparing to discuss the future of betting in Brazil.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/lula-brazil-betting.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/anjl-calls-for-renewed-dialogue-with-re-elected-lula-on-betting-ban-in-brazil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ANJL calls for renewed dialogue with re-elected Lula on betting ban in Brazil",
+        "description": "The ANJL acknowledged the victory of the Workers’ Party candidate and said it was preparing to discuss the future of betting in Brazil.",
+        "datePublished": "2026-10-27T10:59:20Z",
+        "dateModified": "2026-10-27T10:59:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/anjl-calls-for-renewed-dialogue-with-re-elected-lula-on-betting-ban-in-brazil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/lula-brazil-betting.jpg?v=3",
+          "caption": "ANJL calls for renewed dialogue with re-elected Lula on betting ban in Brazil",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "With Lula’s re-election, the betting sector will again begin mobilising for discussion with the Brazilian Executive to discuss the ban on betting. Provisional Measure 1,394 , announced by Lula last month, revoked all betting licences as of Sunday, and the first action will be to try to recover the authorisations. The National Association of Games and Lotteries (ANJL) issued a statement recognising the victory and making itself available to re-establish dialogue. Despite Lula’s criticism of the sector, the ANJL hopes for a democratic and transparent debate with the government. This could open the door to finding a solution that revives the market. The organisation believes that the discussions can lead to a positive outcome for the return of betting. For the ANJL, combatting illegal operators should be the appropriate course of action. The regulated market was surprised a month ago by the enactment of Provisional Measure 1,394, which banned betting in the country.",
+        "dateline": "2026-10-27 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With Lula’s re-election, the betting sector will again begin mobilising for discussion with the Brazilian Executive to discuss the ban on betting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Provisional Measure 1,394 , announced by Lula last month, revoked all betting licences as of Sunday, and the first action will be to try to recover the authorisations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ANJL calls for renewed dialogue with re-elected Lula on betting ban in Brazil",
+            "item": "https://cryptocasinomedia.com/press-releases/anjl-calls-for-renewed-dialogue-with-re-elected-lula-on-betting-ban-in-brazil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31335427",
+    "slug": "anjl-calls-for-renewed-dialogue-with-re-elected-lula-on-betting-ban-in-brazil-2026",
+    "title": "ANJL calls for renewed dialogue with re-elected Lula on betting ban in Brazil",
+    "publishedAt": "2026-10-27T10:59:20Z",
+    "modifiedAt": "2026-10-27T10:59:20Z",
+    "dateline": "2026-10-27 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/anjl-calls-for-renewed-dialogue-re-elected-lula-betting-ban-brazil/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/lula-brazil-betting.jpg?v=3",
+    "excerpt": "The ANJL acknowledged the victory of the Workers’ Party candidate and said it was preparing to discuss the future of betting in Brazil.",
+    "lede": "With Lula’s re-election, the betting sector will again begin mobilising for discussion with the Brazilian Executive to discuss the ban on betting.",
+    "body": [
+      "With Lula’s re-election, the betting sector will again begin mobilising for discussion with the Brazilian Executive to discuss the ban on betting.",
+      "Provisional Measure 1,394 , announced by Lula last month, revoked all betting licences as of Sunday, and the first action will be to try to recover the authorisations.",
+      "The National Association of Games and Lotteries (ANJL) issued a statement recognising the victory and making itself available to re-establish dialogue.",
+      "Despite Lula’s criticism of the sector, the ANJL hopes for a democratic and transparent debate with the government. This could open the door to finding a solution that revives the market.",
+      "The organisation believes that the discussions can lead to a positive outcome for the return of betting. For the ANJL, combatting illegal operators should be the appropriate course of action.",
+      "The regulated market was surprised a month ago by the enactment of Provisional Measure 1,394, which banned betting in the country."
+    ]
+  }
+}

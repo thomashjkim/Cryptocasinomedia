@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/digitains-new-cco-discusses-european-african-ambitions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/digitains-new-cco-discusses-european-african-ambitions-2026/data.json",
+  "title": "Digitain’s new CCO discusses European & African ambitions — CryptoCasinoMedia",
+  "description": "Dario Jurcic, Digitain‘s Chief Commercial Officer for Europe and Africa, chats with SBC News about the size of the opportunity on both continents for iGaming growth. Newly appointed to the role, Jurcic explains why Digitain is a go-to partner for European oper",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/DarioJurcic.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/digitains-new-cco-discusses-european-african-ambitions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Digitain’s new CCO discusses European & African ambitions",
+        "description": "Dario Jurcic, Digitain‘s Chief Commercial Officer for Europe and Africa, chats with SBC News about the size of the opportunity on both continents for iGaming growth. Newly appointed to the role, Jurcic explains why Digitain is a go-to partner for European oper",
+        "datePublished": "2026-07-14T09:00:00Z",
+        "dateModified": "2026-07-14T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/digitains-new-cco-discusses-european-african-ambitions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/DarioJurcic.jpg?v=3",
+          "caption": "Digitain’s new CCO discusses European & African ambitions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Dario Jurcic, Digitain ‘s Chief Commercial Officer for Europe and Africa, chats with SBC News about the size of the opportunity on both continents for iGaming growth. Newly appointed to the role, Jurcic explains why Digitain is a go-to partner for European operators feeling the regulatory and tax squeeze and for African operators looking to take advantages of new digital opportunities. Over the past two decades, Digitain has built a strong reputation for delivering high-quality technology and has established itself as a trusted partner for operators around the world. What really attracted me was the opportunity to help shape the next phase of growth across two regions with enormous potential. Equally important was the company’s culture. From my first conversations with the team, it was clear that Digitain values collaboration, innovation, and long-term partnerships, which aligned perfectly with my own professional approach. As Chief Commercial Officer for Europe and Africa, my focus is on advancing our commercial strategy, strengthening existing partnerships, and building new ones. Digitain already has a strong presence across Europe, and our ambition is not only to strengthen that position but to become the leading sportsbook and platform provider in Europe’s regulated markets. At the same time, we see enormous growth opportunities across Africa and are committed to supporting operators with localised solutions that help them succeed. I’ve been in the iGaming industry for more than 10 years, holding executive leadership roles across commercial leadership, business development, and strategic partnerships, including CEO of a leading B2B company and SVP of one of the industry’s leading data suppliers. During that time, I’ve collaborated with operators and suppliers in both regulated and emerging markets, led teams that have received multiple industry awards, and been recognised individually for my contributions. These experiences have given me a broad understanding of the industry’s opportunities, challenges, and what it takes to build long-term success.",
+        "dateline": "2026-07-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dario Jurcic, Digitain ‘s Chief Commercial Officer for Europe and Africa, chats with SBC News about the size of the opportunity on both continents for iGaming growth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Newly appointed to the role, Jurcic explains why Digitain is a go-to partner for European operators feeling the regulatory and tax squeeze and for African operators looking to take advantages of new digital opportunities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Digitain’s new CCO discusses European & African ambitions",
+            "item": "https://cryptocasinomedia.com/press-releases/digitains-new-cco-discusses-european-african-ambitions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87283576",
+    "slug": "digitains-new-cco-discusses-european-african-ambitions-2026",
+    "title": "Digitain’s new CCO discusses European & African ambitions",
+    "publishedAt": "2026-07-14T09:00:00Z",
+    "modifiedAt": "2026-07-14T09:00:00Z",
+    "dateline": "2026-07-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/07/14/digitain-new-cco-european-african-igaming/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/DarioJurcic.jpg?v=3",
+    "excerpt": "Dario Jurcic, Digitain‘s Chief Commercial Officer for Europe and Africa, chats with SBC News about the size of the opportunity on both continents for iGaming growth. Newly appointed to the role, Jurcic explains why Digitain is a go-to partner for European oper",
+    "lede": "Dario Jurcic, Digitain ‘s Chief Commercial Officer for Europe and Africa, chats with SBC News about the size of the opportunity on both continents for iGaming growth.",
+    "body": [
+      "Dario Jurcic, Digitain ‘s Chief Commercial Officer for Europe and Africa, chats with SBC News about the size of the opportunity on both continents for iGaming growth.",
+      "Newly appointed to the role, Jurcic explains why Digitain is a go-to partner for European operators feeling the regulatory and tax squeeze and for African operators looking to take advantages of new digital opportunities.",
+      "Over the past two decades, Digitain has built a strong reputation for delivering high-quality technology and has established itself as a trusted partner for operators around the world. What really attracted me was the opportunity to help shape the next phase of growth across two regions with enormous potential. Equally important was the company’s culture. From my first conversations with the team, it was clear that Digitain values collaboration, innovation, and long-term partnerships, which aligned perfectly with my own professional approach.",
+      "As Chief Commercial Officer for Europe and Africa, my focus is on advancing our commercial strategy, strengthening existing partnerships, and building new ones. Digitain already has a strong presence across Europe, and our ambition is not only to strengthen that position but to become the leading sportsbook and platform provider in Europe’s regulated markets. At the same time, we see enormous growth opportunities across Africa and are committed to supporting operators with localised solutions that help them succeed.",
+      "I’ve been in the iGaming industry for more than 10 years, holding executive leadership roles across commercial leadership, business development, and strategic partnerships, including CEO of a leading B2B company and SVP of one of the industry’s leading data suppliers.",
+      "During that time, I’ve collaborated with operators and suppliers in both regulated and emerging markets, led teams that have received multiple industry awards, and been recognised individually for my contributions. These experiences have given me a broad understanding of the industry’s opportunities, challenges, and what it takes to build long-term success."
+    ]
+  }
+}

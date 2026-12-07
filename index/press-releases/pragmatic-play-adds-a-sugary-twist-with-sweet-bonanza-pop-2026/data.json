@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pragmatic-play-adds-a-sugary-twist-with-sweet-bonanza-pop-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pragmatic-play-adds-a-sugary-twist-with-sweet-bonanza-pop-2026/data.json",
+  "title": "Pragmatic Play adds a sugary twist with Sweet Bonanza Pop — CryptoCasinoMedia",
+  "description": "The new release features Candy Bomb multipliers of up to 1,000x and a maximum win of 25,000x.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Pragmatic-Play-Sweet-Bonanza-Pop-EN.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pragmatic-play-adds-a-sugary-twist-with-sweet-bonanza-pop-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pragmatic Play adds a sugary twist with Sweet Bonanza Pop",
+        "description": "The new release features Candy Bomb multipliers of up to 1,000x and a maximum win of 25,000x.",
+        "datePublished": "2026-10-20T11:14:49Z",
+        "dateModified": "2026-10-20T11:14:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pragmatic-play-adds-a-sugary-twist-with-sweet-bonanza-pop-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Pragmatic-Play-Sweet-Bonanza-Pop-EN.jpg?v=3",
+          "caption": "Pragmatic Play adds a sugary twist with Sweet Bonanza Pop",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The new release features Candy Bomb multipliers of up to 1,000x and a maximum win of 25,000x. Press release.- Pragmatic Play has added Sweet Bonanza POP to its slot portfolio, bringing one of its established game franchises into the provider’s expanding POP universe with new bonus mechanics and instant prizes. The release retains the Sweet Bonanza identity while introducing Candy Bomb multipliers, additional free spins and a maximum win of 25,000x . Set across a 3×5 grid , Sweet Bonanza POP delivers fast-paced gameplay as players match 5-9+ symbols anywhere on the tumbling reels to win. Landing any combination of 3+ lollipop scatters or POP symbols triggers the bonus game with 10 free spins. 5-10 additional free spins can be won by landing 2-3 scatters during the feature. Triggering the bonus game with 1, 2, or 3 POP symbols also awards an instant prize of 50x, 500x, or the 25,000x max win, respectively. The bonus game introduces Candy Bomb multipliers, carrying values of up to 1,000x. At the end of each tumbling sequence, the values of any landed multipliers are added together and applied to the total win for that spin.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new release features Candy Bomb multipliers of up to 1,000x and a maximum win of 25,000x."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Pragmatic Play has added Sweet Bonanza POP to its slot portfolio, bringing one of its established game franchises into the provider’s expanding POP universe with new bonus mechanics and instant prizes. The release retains the Sweet Bonanza identity while introducing Candy Bomb multipliers, additional free spins and a maximum win of 25,000x ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pragmatic Play adds a sugary twist with Sweet Bonanza Pop",
+            "item": "https://cryptocasinomedia.com/press-releases/pragmatic-play-adds-a-sugary-twist-with-sweet-bonanza-pop-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-32608945",
+    "slug": "pragmatic-play-adds-a-sugary-twist-with-sweet-bonanza-pop-2026",
+    "title": "Pragmatic Play adds a sugary twist with Sweet Bonanza Pop",
+    "publishedAt": "2026-10-20T11:14:49Z",
+    "modifiedAt": "2026-10-20T11:14:49Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pragmatic-play-sweet-bonanza-pop",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Pragmatic-Play-Sweet-Bonanza-Pop-EN.jpg?v=3",
+    "excerpt": "The new release features Candy Bomb multipliers of up to 1,000x and a maximum win of 25,000x.",
+    "lede": "The new release features Candy Bomb multipliers of up to 1,000x and a maximum win of 25,000x.",
+    "body": [
+      "The new release features Candy Bomb multipliers of up to 1,000x and a maximum win of 25,000x.",
+      "Press release.- Pragmatic Play has added Sweet Bonanza POP to its slot portfolio, bringing one of its established game franchises into the provider’s expanding POP universe with new bonus mechanics and instant prizes. The release retains the Sweet Bonanza identity while introducing Candy Bomb multipliers, additional free spins and a maximum win of 25,000x .",
+      "Set across a 3×5 grid , Sweet Bonanza POP delivers fast-paced gameplay as players match 5-9+ symbols anywhere on the tumbling reels to win.",
+      "Landing any combination of 3+ lollipop scatters or POP symbols triggers the bonus game with 10 free spins. 5-10 additional free spins can be won by landing 2-3 scatters during the feature.",
+      "Triggering the bonus game with 1, 2, or 3 POP symbols also awards an instant prize of 50x, 500x, or the 25,000x max win, respectively.",
+      "The bonus game introduces Candy Bomb multipliers, carrying values of up to 1,000x. At the end of each tumbling sequence, the values of any landed multipliers are added together and applied to the total win for that spin."
+    ]
+  }
+}

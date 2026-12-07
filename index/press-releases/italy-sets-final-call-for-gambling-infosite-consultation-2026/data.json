@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-sets-final-call-for-gambling-infosite-consultation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-sets-final-call-for-gambling-infosite-consultation-2026/data.json",
+  "title": "Italy sets final call for gambling info.site consultation — CryptoCasinoMedia",
+  "description": "AGCOM, Italy’s Media and Communications Agency, requires urgent feedback from relevant stakeholders on its consultation on proposed changes to bring transparency to gambling advertising laws and guidelines. The Agency is consulting on “cumulative conditions un",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/07/shutterstock_2029289918.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-sets-final-call-for-gambling-infosite-consultation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy sets final call for gambling info.site consultation",
+        "description": "AGCOM, Italy’s Media and Communications Agency, requires urgent feedback from relevant stakeholders on its consultation on proposed changes to bring transparency to gambling advertising laws and guidelines. The Agency is consulting on “cumulative conditions un",
+        "datePublished": "2026-11-06T11:20:59Z",
+        "dateModified": "2026-11-06T11:20:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-sets-final-call-for-gambling-infosite-consultation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/07/shutterstock_2029289918.jpg?v=3",
+          "caption": "Italy sets final call for gambling info.site consultation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "AGCOM, Italy’s Media and Communications Agency, requires urgent feedback from relevant stakeholders on its consultation on proposed changes to bring transparency to gambling advertising laws and guidelines. The Agency is consulting on “cumulative conditions under which activities using brands linked to gambling licenses could fall outside Italy’s advertising ban.” A previously communicated, AGCOM is aware of discrepancies in current rules set by the Dignity Decree of 2018. The federal law sanctioned by the short-lived Lega-5Star government which imposed an outright ban on gambling advertising and sports sponsorships The consultation concerns paragraph seven of the guidelines adopted in 2019 to implement Article 9 of the Decree, which prohibits direct and indirect advertising of online gambling platforms, services and promotions. Resolution 234/26/CONS was published on 22 October , opening a 30-day period for submissions closing on 21 November The proposals seek to clarify the requirements for operators promoting separate editorial, sports and entertainment services through brands associated with their gambling businesses.",
+        "dateline": "2026-11-06 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AGCOM, Italy’s Media and Communications Agency, requires urgent feedback from relevant stakeholders on its consultation on proposed changes to bring transparency to gambling advertising laws and guidelines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Agency is consulting on “cumulative conditions under which activities using brands linked to gambling licenses could fall outside Italy’s advertising ban.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy sets final call for gambling info.site consultation",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-sets-final-call-for-gambling-infosite-consultation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29041599",
+    "slug": "italy-sets-final-call-for-gambling-infosite-consultation-2026",
+    "title": "Italy sets final call for gambling info.site consultation",
+    "publishedAt": "2026-11-06T11:20:59Z",
+    "modifiedAt": "2026-11-06T11:20:59Z",
+    "dateline": "2026-11-06 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/italy/2026/11/06/italy-agcom-call/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/07/shutterstock_2029289918.jpg?v=3",
+    "excerpt": "AGCOM, Italy’s Media and Communications Agency, requires urgent feedback from relevant stakeholders on its consultation on proposed changes to bring transparency to gambling advertising laws and guidelines. The Agency is consulting on “cumulative conditions un",
+    "lede": "AGCOM, Italy’s Media and Communications Agency, requires urgent feedback from relevant stakeholders on its consultation on proposed changes to bring transparency to gambling advertising laws and guidelines.",
+    "body": [
+      "AGCOM, Italy’s Media and Communications Agency, requires urgent feedback from relevant stakeholders on its consultation on proposed changes to bring transparency to gambling advertising laws and guidelines.",
+      "The Agency is consulting on “cumulative conditions under which activities using brands linked to gambling licenses could fall outside Italy’s advertising ban.”",
+      "A previously communicated, AGCOM is aware of discrepancies in current rules set by the Dignity Decree of 2018. The federal law sanctioned by the short-lived Lega-5Star government which imposed an outright ban on gambling advertising and sports sponsorships",
+      "The consultation concerns paragraph seven of the guidelines adopted in 2019 to implement Article 9 of the Decree, which prohibits direct and indirect advertising of online gambling platforms, services and promotions.",
+      "Resolution 234/26/CONS was published on 22 October , opening a 30-day period for submissions closing on 21 November",
+      "The proposals seek to clarify the requirements for operators promoting separate editorial, sports and entertainment services through brands associated with their gambling businesses."
+    ]
+  }
+}

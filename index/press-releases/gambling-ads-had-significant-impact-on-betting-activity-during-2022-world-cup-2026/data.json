@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-ads-had-significant-impact-on-betting-activity-during-2022-world-cup-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-ads-had-significant-impact-on-betting-activity-during-2022-world-cup-2026/data.json",
+  "title": "Gambling ads had ‘significant’ impact on betting activity during 2022 World Cup — CryptoCasinoMedia",
+  "description": "Television gambling advertising “significantly increased” betting activity during the 2022 FIFA World Cup, according to new research from the University of Sheffield. The study, published in the journal Addictive Behavior Reports, found that participants were ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/Football-on-Pitch-With-Player.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-ads-had-significant-impact-on-betting-activity-during-2022-world-cup-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling ads had ‘significant’ impact on betting activity during 2022 World Cup",
+        "description": "Television gambling advertising “significantly increased” betting activity during the 2022 FIFA World Cup, according to new research from the University of Sheffield. The study, published in the journal Addictive Behavior Reports, found that participants were ",
+        "datePublished": "2026-02-11T19:14:42Z",
+        "dateModified": "2026-02-11T19:14:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-ads-had-significant-impact-on-betting-activity-during-2022-world-cup-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/Football-on-Pitch-With-Player.jpg?v=3",
+          "caption": "Gambling ads had ‘significant’ impact on betting activity during 2022 World Cup",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Television gambling advertising “significantly increased” betting activity during the 2022 FIFA World Cup, according to new research from the University of Sheffield. The study , published in the journal Addictive Behavior Reports, found that participants were 22-33% more likely to bet and bet more often (16-24%) when viewing on a channel with gambling ads. Given these results, the authors suggest that the UK’s existing restrictions on gambling advertising may be inadequate. In an article published by Sheffield on Phys.org, lead author and research associate Ellen McGrane elaborated on the findings. “These television ads may be acting as powerful triggers during live games, encouraging betting even among people who had no prior intention to gamble.” Notably, gambling advertising in the UK is already subject to the “whistle-to-whistle” ban. The rule restricts betting ads to the pre- and post-game periods. From 5 minutes before kick-off until 5 minutes after the final whistle, the only gambling ads permitted are for lottery and bingo. That’s not the case in the US, where the states set advertising restrictions that are often more lenient. Particularly true, considering the recent popularity of sport-focused prediction markets, which typically operate (and advertise) outside the confines of state law.",
+        "dateline": "2026-02-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Television gambling advertising “significantly increased” betting activity during the 2022 FIFA World Cup, according to new research from the University of Sheffield."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The study , published in the journal Addictive Behavior Reports, found that participants were 22-33% more likely to bet and bet more often (16-24%) when viewing on a channel with gambling ads. Given these results, the authors suggest that the UK’s existing restrictions on gambling advertising may be inadequate."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling ads had ‘significant’ impact on betting activity during 2022 World Cup",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-ads-had-significant-impact-on-betting-activity-during-2022-world-cup-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5173771",
+    "slug": "gambling-ads-had-significant-impact-on-betting-activity-during-2022-world-cup-2026",
+    "title": "Gambling ads had ‘significant’ impact on betting activity during 2022 World Cup",
+    "publishedAt": "2026-02-11T19:14:42Z",
+    "modifiedAt": "2026-02-11T19:14:42Z",
+    "dateline": "2026-02-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110814/gambling-ads-had-significant-impact-on-betting-activity-during-2022-world-cup",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/Football-on-Pitch-With-Player.jpg?v=3",
+    "excerpt": "Television gambling advertising “significantly increased” betting activity during the 2022 FIFA World Cup, according to new research from the University of Sheffield. The study, published in the journal Addictive Behavior Reports, found that participants were ",
+    "lede": "Television gambling advertising “significantly increased” betting activity during the 2022 FIFA World Cup, according to new research from the University of Sheffield.",
+    "body": [
+      "Television gambling advertising “significantly increased” betting activity during the 2022 FIFA World Cup, according to new research from the University of Sheffield.",
+      "The study , published in the journal Addictive Behavior Reports, found that participants were 22-33% more likely to bet and bet more often (16-24%) when viewing on a channel with gambling ads. Given these results, the authors suggest that the UK’s existing restrictions on gambling advertising may be inadequate.",
+      "In an article published by Sheffield on Phys.org, lead author and research associate Ellen McGrane elaborated on the findings.",
+      "“These television ads may be acting as powerful triggers during live games, encouraging betting even among people who had no prior intention to gamble.”",
+      "Notably, gambling advertising in the UK is already subject to the “whistle-to-whistle” ban. The rule restricts betting ads to the pre- and post-game periods. From 5 minutes before kick-off until 5 minutes after the final whistle, the only gambling ads permitted are for lottery and bingo.",
+      "That’s not the case in the US, where the states set advertising restrictions that are often more lenient. Particularly true, considering the recent popularity of sport-focused prediction markets, which typically operate (and advertise) outside the confines of state law."
+    ]
+  }
+}

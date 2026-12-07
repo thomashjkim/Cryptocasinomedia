@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-pa-agrees-takeover-of-racing-and-sports-owner-ras-technology-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-pa-agrees-takeover-of-racing-and-sports-owner-ras-technology-2026/data.json",
+  "title": "The PA agrees takeover of Racing and Sports owner RAS Technology — CryptoCasinoMedia",
+  "description": "UK news group to combine the ASX-listed racing data supplier with its Podium betting data business, expanding into Australian wagering.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/merger.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-pa-agrees-takeover-of-racing-and-sports-owner-ras-technology-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The PA agrees takeover of Racing and Sports owner RAS Technology",
+        "description": "UK news group to combine the ASX-listed racing data supplier with its Podium betting data business, expanding into Australian wagering.",
+        "datePublished": "2026-10-19T08:56:38Z",
+        "dateModified": "2026-10-19T08:56:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-pa-agrees-takeover-of-racing-and-sports-owner-ras-technology-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/merger.jpg?v=3",
+          "caption": "The PA agrees takeover of Racing and Sports owner RAS Technology",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The PA, the group behind UK news agency the Press Association, announced on Monday that it has agreed to acquire RAS Technology Holdings, the ASX-listed owner of racing data and wagering technology supplier Racing and Sports. The PA chief executive Emily Shelley said the deal would give customers “a wider range of data, deep wagering knowledge and coverage across more markets”. “The PA and Racing and Sports share a commitment to trust and integrity. The businesses’ complementary strengths and global reach will offer customers more of what they value,” she noted. The deal is all cash and worth about AU$49.8 million (around £26 million). The Press Association is offering AU$1.04 per share, a 93% premium to RAS’ closing price of AU$0.54 on 16 October. Grafa reports that the offer is also an 80% premium to the stock’s 90-day volume-weighted average price of AU$0.576. RAS shares jumped about 85% to AU$1.00 after the announcement, Stockhead reported. The offer is still below the AU$1.50 per share at which RAS floated on the ASX in November 2021. The deal will be carried out through a scheme of arrangement under a binding Scheme Implementation Deed. The PA will acquire 100% of RAS’ issued shares. Completion is targeted for February 2027, subject to a shareholder vote and approval from Australia’s Federal Court.",
+        "dateline": "2026-10-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The PA, the group behind UK news agency the Press Association, announced on Monday that it has agreed to acquire RAS Technology Holdings, the ASX-listed owner of racing data and wagering technology supplier Racing and Sports."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The PA chief executive Emily Shelley said the deal would give customers “a wider range of data, deep wagering knowledge and coverage across more markets”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The PA agrees takeover of Racing and Sports owner RAS Technology",
+            "item": "https://cryptocasinomedia.com/press-releases/the-pa-agrees-takeover-of-racing-and-sports-owner-ras-technology-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33996329",
+    "slug": "the-pa-agrees-takeover-of-racing-and-sports-owner-ras-technology-2026",
+    "title": "The PA agrees takeover of Racing and Sports owner RAS Technology",
+    "publishedAt": "2026-10-19T08:56:38Z",
+    "modifiedAt": "2026-10-19T08:56:38Z",
+    "dateline": "2026-10-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/the-pa-agrees-takeover-of-racing-and-sports-owner-ras-technology/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/merger.jpg?v=3",
+    "excerpt": "UK news group to combine the ASX-listed racing data supplier with its Podium betting data business, expanding into Australian wagering.",
+    "lede": "The PA, the group behind UK news agency the Press Association, announced on Monday that it has agreed to acquire RAS Technology Holdings, the ASX-listed owner of racing data and wagering technology supplier Racing and Sports.",
+    "body": [
+      "The PA, the group behind UK news agency the Press Association, announced on Monday that it has agreed to acquire RAS Technology Holdings, the ASX-listed owner of racing data and wagering technology supplier Racing and Sports.",
+      "The PA chief executive Emily Shelley said the deal would give customers “a wider range of data, deep wagering knowledge and coverage across more markets”.",
+      "“The PA and Racing and Sports share a commitment to trust and integrity. The businesses’ complementary strengths and global reach will offer customers more of what they value,” she noted.",
+      "The deal is all cash and worth about AU$49.8 million (around £26 million). The Press Association is offering AU$1.04 per share, a 93% premium to RAS’ closing price of AU$0.54 on 16 October. Grafa reports that the offer is also an 80% premium to the stock’s 90-day volume-weighted average price of AU$0.576.",
+      "RAS shares jumped about 85% to AU$1.00 after the announcement, Stockhead reported. The offer is still below the AU$1.50 per share at which RAS floated on the ASX in November 2021.",
+      "The deal will be carried out through a scheme of arrangement under a binding Scheme Implementation Deed. The PA will acquire 100% of RAS’ issued shares. Completion is targeted for February 2027, subject to a shareholder vote and approval from Australia’s Federal Court."
+    ]
+  }
+}

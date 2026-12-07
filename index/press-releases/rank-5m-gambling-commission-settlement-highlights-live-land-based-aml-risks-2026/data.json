@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/rank-5m-gambling-commission-settlement-highlights-live-land-based-aml-risks-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/rank-5m-gambling-commission-settlement-highlights-live-land-based-aml-risks-2026/data.json",
+  "title": "Rank £5m Gambling Commission settlement highlights ‘live’ land-based AML risks — CryptoCasinoMedia",
+  "description": "Following a licence review, the group was discovered to have both anti-money laundering and safer-gambling failures.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/11/Rank-Group.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/rank-5m-gambling-commission-settlement-highlights-live-land-based-aml-risks-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Rank £5m Gambling Commission settlement highlights ‘live’ land-based AML risks",
+        "description": "Following a licence review, the group was discovered to have both anti-money laundering and safer-gambling failures.",
+        "datePublished": "2026-10-07T09:39:54Z",
+        "dateModified": "2026-10-07T09:39:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/rank-5m-gambling-commission-settlement-highlights-live-land-based-aml-risks-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/11/Rank-Group.png?v=3",
+          "caption": "Rank £5m Gambling Commission settlement highlights ‘live’ land-based AML risks",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Three major land-based casino operators owned by Rank Group PLC have agreed to pay a financial settlement exceeding £5 million ($6.6 million) after the Gambling Commission identified significant failings in anti-money laundering (AML) and safer-gambling controls. Wednesday’s settlement pertained to Grosvenor Casinos Limited, Grosvenor Casinos (GC) Limited and Gaming Group Limited – all Rank Group entities operating a total of 51 casinos across Great Britain. The companies will pay £5,012,261 to the government’s consolidated fund. Additionally, the group has consented to a third-party audit to assess the effective implementation of AML and social responsibility policies. The Gambling Commission initiated a licence review under Section 116 of the Gambling Act 2005 after receiving reports and intelligence concerning these operators. A targeted compliance assessment was conducted in June 2025. The regulator’s published report revealed systemic weaknesses across both AML and safer-gambling processes. In its investigation the regulator laid out several anti-money laundering shortcomings. The operators had failed to update their AML policies in line with changes to the UK Money Laundering Regulations introduced in 2020.",
+        "dateline": "2026-10-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three major land-based casino operators owned by Rank Group PLC have agreed to pay a financial settlement exceeding £5 million ($6.6 million) after the Gambling Commission identified significant failings in anti-money laundering (AML) and safer-gambling controls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wednesday’s settlement pertained to Grosvenor Casinos Limited, Grosvenor Casinos (GC) Limited and Gaming Group Limited – all Rank Group entities operating a total of 51 casinos across Great Britain. The companies will pay £5,012,261 to the government’s consolidated fund."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Rank £5m Gambling Commission settlement highlights ‘live’ land-based AML risks",
+            "item": "https://cryptocasinomedia.com/press-releases/rank-5m-gambling-commission-settlement-highlights-live-land-based-aml-risks-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83578672",
+    "slug": "rank-5m-gambling-commission-settlement-highlights-live-land-based-aml-risks-2026",
+    "title": "Rank £5m Gambling Commission settlement highlights ‘live’ land-based AML risks",
+    "publishedAt": "2026-10-07T09:39:54Z",
+    "modifiedAt": "2026-10-07T09:39:54Z",
+    "dateline": "2026-10-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/ranks-5m-settlement-equally-alive-land-based-aml-risks-says-gc/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/11/Rank-Group.png?v=3",
+    "excerpt": "Following a licence review, the group was discovered to have both anti-money laundering and safer-gambling failures.",
+    "lede": "Three major land-based casino operators owned by Rank Group PLC have agreed to pay a financial settlement exceeding £5 million ($6.6 million) after the Gambling Commission identified significant failings in anti-money laundering (AML) and safer-gambling controls.",
+    "body": [
+      "Three major land-based casino operators owned by Rank Group PLC have agreed to pay a financial settlement exceeding £5 million ($6.6 million) after the Gambling Commission identified significant failings in anti-money laundering (AML) and safer-gambling controls.",
+      "Wednesday’s settlement pertained to Grosvenor Casinos Limited, Grosvenor Casinos (GC) Limited and Gaming Group Limited – all Rank Group entities operating a total of 51 casinos across Great Britain. The companies will pay £5,012,261 to the government’s consolidated fund.",
+      "Additionally, the group has consented to a third-party audit to assess the effective implementation of AML and social responsibility policies.",
+      "The Gambling Commission initiated a licence review under Section 116 of the Gambling Act 2005 after receiving reports and intelligence concerning these operators.",
+      "A targeted compliance assessment was conducted in June 2025. The regulator’s published report revealed systemic weaknesses across both AML and safer-gambling processes.",
+      "In its investigation the regulator laid out several anti-money laundering shortcomings. The operators had failed to update their AML policies in line with changes to the UK Money Laundering Regulations introduced in 2020."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/data.json",
+  "title": "Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit — CryptoCasinoMedia",
+  "description": "The Ohio Casino Control Commission (OCCC) parted ways with the National Council on Problem Gambling (NCPG), joining state gaming regulators in Michigan and Nevada in opposing the organization’s $2 million partnership with Kalshi. OCCC Executive Director Androm",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/House-of-Card.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit",
+        "description": "The Ohio Casino Control Commission (OCCC) parted ways with the National Council on Problem Gambling (NCPG), joining state gaming regulators in Michigan and Nevada in opposing the organization’s $2 million partnership with Kalshi. OCCC Executive Director Androm",
+        "datePublished": "2026-09-17T16:23:01Z",
+        "dateModified": "2026-09-17T16:23:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/House-of-Card.jpg?v=3",
+          "caption": "Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Ohio Casino Control Commission (OCCC) parted ways with the National Council on Problem Gambling (NCPG), joining state gaming regulators in Michigan and Nevada in opposing the organization’s $2 million partnership with Kalshi. OCCC Executive Director Andromeda Morrison told Legal Sports Report that Ohio was actually the first state to sever ties with the NCPG in June. “I regret this action is necessary but trust you will understand the Commission’s need to ensure that it is not associated with organizations that are affiliated with companies engaged in illegal gambling in Ohio,” Morrison wrote. Let’s put aside the debate about whether Kalshi offers sports betting for a moment. The overarching concern is how the NCPG can complete its goal to “minimize the economic and social costs associated with gambling addiction” when it largely relies on industry operators to fund the mission. As far as recovering gambling addict Louis Ruggiero is concerned, it can’t. Ruggiero, host of the “Nothing’s Off the Table” podcast, has been outspoken in his criticism of the NCPG. “The NCPG keeps saying a donation isn’t an endorsement,” Ruggiero told Gambling Insider earlier today. “Come on. Kalshi didn’t write that check out of the goodness of their heart. They bought a seat at the table with the one organization whose name means something in problem gambling. Ohio saw it, Michigan saw it, Nevada saw it. Three regulators don’t all walk out the door for no reason. Ohio did what any regulator with a spine should do.”",
+        "dateline": "2026-09-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ohio Casino Control Commission (OCCC) parted ways with the National Council on Problem Gambling (NCPG), joining state gaming regulators in Michigan and Nevada in opposing the organization’s $2 million partnership with Kalshi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OCCC Executive Director Andromeda Morrison told Legal Sports Report that Ohio was actually the first state to sever ties with the NCPG in June."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit",
+            "item": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51196333",
+    "slug": "opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026",
+    "title": "Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit",
+    "publishedAt": "2026-09-17T16:23:01Z",
+    "modifiedAt": "2026-09-17T16:23:01Z",
+    "dateline": "2026-09-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195602/ncpg-needs-to-reassess-its-industry-funding-model-opinion",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/House-of-Card.jpg?v=3",
+    "excerpt": "The Ohio Casino Control Commission (OCCC) parted ways with the National Council on Problem Gambling (NCPG), joining state gaming regulators in Michigan and Nevada in opposing the organization’s $2 million partnership with Kalshi. OCCC Executive Director Androm",
+    "lede": "The Ohio Casino Control Commission (OCCC) parted ways with the National Council on Problem Gambling (NCPG), joining state gaming regulators in Michigan and Nevada in opposing the organization’s $2 million partnership with Kalshi.",
+    "body": [
+      "The Ohio Casino Control Commission (OCCC) parted ways with the National Council on Problem Gambling (NCPG), joining state gaming regulators in Michigan and Nevada in opposing the organization’s $2 million partnership with Kalshi.",
+      "OCCC Executive Director Andromeda Morrison told Legal Sports Report that Ohio was actually the first state to sever ties with the NCPG in June.",
+      "“I regret this action is necessary but trust you will understand the Commission’s need to ensure that it is not associated with organizations that are affiliated with companies engaged in illegal gambling in Ohio,” Morrison wrote.",
+      "Let’s put aside the debate about whether Kalshi offers sports betting for a moment. The overarching concern is how the NCPG can complete its goal to “minimize the economic and social costs associated with gambling addiction” when it largely relies on industry operators to fund the mission.",
+      "As far as recovering gambling addict Louis Ruggiero is concerned, it can’t. Ruggiero, host of the “Nothing’s Off the Table” podcast, has been outspoken in his criticism of the NCPG.",
+      "“The NCPG keeps saying a donation isn’t an endorsement,” Ruggiero told Gambling Insider earlier today. “Come on. Kalshi didn’t write that check out of the goodness of their heart. They bought a seat at the table with the one organization whose name means something in problem gambling. Ohio saw it, Michigan saw it, Nevada saw it. Three regulators don’t all walk out the door for no reason. Ohio did what any regulator with a spine should do.”"
+    ]
+  }
+}

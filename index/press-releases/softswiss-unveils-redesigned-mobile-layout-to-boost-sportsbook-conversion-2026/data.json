@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-unveils-redesigned-mobile-layout-to-boost-sportsbook-conversion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-unveils-redesigned-mobile-layout-to-boost-sportsbook-conversion-2026/data.json",
+  "title": "SOFTSWISS unveils redesigned mobile layout to boost sportsbook conversion — CryptoCasinoMedia",
+  "description": "The update reduces navigation friction and enables instant CMS management to maximise mobile turnover without extra dev effort.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/SOFTSWISS-Sportsbook.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-unveils-redesigned-mobile-layout-to-boost-sportsbook-conversion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SOFTSWISS unveils redesigned mobile layout to boost sportsbook conversion",
+        "description": "The update reduces navigation friction and enables instant CMS management to maximise mobile turnover without extra dev effort.",
+        "datePublished": "2026-09-24T15:00:04Z",
+        "dateModified": "2026-09-24T15:00:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-unveils-redesigned-mobile-layout-to-boost-sportsbook-conversion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/SOFTSWISS-Sportsbook.jpg?v=3",
+          "caption": "SOFTSWISS unveils redesigned mobile layout to boost sportsbook conversion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The update reduces navigation friction and enables instant CMS management to maximise mobile turnover without extra dev effort. Press release.- SOFTSWISS Sportsbook has released a redesigned mobile interface aimed at accelerating user navigation and bet construction across sports betting markets. With mobile channels generating nearly all operator revenue, the upgrade focuses on eliminating navigation friction while empowering brands to customise layouts via CMS without development overhead. The solution will be officially demonstrated during the upcoming SBC Summit Lisbon at stand C422 from September 29 to October 1. Mobile betting is expected to account for 58.3 per cent of the global online sports betting market in 2026, according to Coherent Market Insights. Across SOFTSWISS Sportsbook operators, mobile devices generate 94 per cent of GGR and 89 per cent of turnover, highlighting the commercial importance of the mobile channel. SOFTSWISS Sportsbook’s redesigned mobile layout addresses these friction points: Operators can manage the layout through the CMS without additional development resources. They can activate the new layout, configure sections and carousel content, and revert to the previous version at any time without integration downtime. Alexander Kamenetskyi , head of operations at SOFTSWISS Sportsbook, commented: “Mobile is where operators convert traffic into GGR, so reducing friction across the betting journey is an important commercial focus. This update makes it easier for players to discover content, filter events, and review markets, while giving operators greater control over the mobile experience without additional development effort.”",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The update reduces navigation friction and enables instant CMS management to maximise mobile turnover without extra dev effort."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- SOFTSWISS Sportsbook has released a redesigned mobile interface aimed at accelerating user navigation and bet construction across sports betting markets. With mobile channels generating nearly all operator revenue, the upgrade focuses on eliminating navigation friction while empowering brands to customise layouts via CMS without development overhead. The solution will be officially demonstrated during the upcoming SBC Summit Lisbon at stand C422 from September 29 to October 1."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SOFTSWISS unveils redesigned mobile layout to boost sportsbook conversion",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-unveils-redesigned-mobile-layout-to-boost-sportsbook-conversion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84505852",
+    "slug": "softswiss-unveils-redesigned-mobile-layout-to-boost-sportsbook-conversion-2026",
+    "title": "SOFTSWISS unveils redesigned mobile layout to boost sportsbook conversion",
+    "publishedAt": "2026-09-24T15:00:04Z",
+    "modifiedAt": "2026-09-24T15:00:04Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/softswiss-sportsbook-mobile-layout-conversion",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/SOFTSWISS-Sportsbook.jpg?v=3",
+    "excerpt": "The update reduces navigation friction and enables instant CMS management to maximise mobile turnover without extra dev effort.",
+    "lede": "The update reduces navigation friction and enables instant CMS management to maximise mobile turnover without extra dev effort.",
+    "body": [
+      "The update reduces navigation friction and enables instant CMS management to maximise mobile turnover without extra dev effort.",
+      "Press release.- SOFTSWISS Sportsbook has released a redesigned mobile interface aimed at accelerating user navigation and bet construction across sports betting markets. With mobile channels generating nearly all operator revenue, the upgrade focuses on eliminating navigation friction while empowering brands to customise layouts via CMS without development overhead. The solution will be officially demonstrated during the upcoming SBC Summit Lisbon at stand C422 from September 29 to October 1.",
+      "Mobile betting is expected to account for 58.3 per cent of the global online sports betting market in 2026, according to Coherent Market Insights. Across SOFTSWISS Sportsbook operators, mobile devices generate 94 per cent of GGR and 89 per cent of turnover, highlighting the commercial importance of the mobile channel.",
+      "SOFTSWISS Sportsbook’s redesigned mobile layout addresses these friction points:",
+      "Operators can manage the layout through the CMS without additional development resources. They can activate the new layout, configure sections and carousel content, and revert to the previous version at any time without integration downtime.",
+      "Alexander Kamenetskyi , head of operations at SOFTSWISS Sportsbook, commented: “Mobile is where operators convert traffic into GGR, so reducing friction across the betting journey is an important commercial focus. This update makes it easier for players to discover content, filter events, and review markets, while giving operators greater control over the mobile experience without additional development effort.”"
+    ]
+  }
+}

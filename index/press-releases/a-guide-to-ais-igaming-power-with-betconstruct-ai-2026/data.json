@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/data.json",
+  "title": "A guide to AI’s iGaming power with BetConstruct AI — CryptoCasinoMedia",
+  "description": "Artificial intelligence is changing the way that iGaming companies are run and the current revolution in technology will continue to reshape the industry in the months and years to come. Amid this technological change, BetConstruct AI’s Chief AI Officer Musheg",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/artificial-intelligence-graphic.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A guide to AI’s iGaming power with BetConstruct AI",
+        "description": "Artificial intelligence is changing the way that iGaming companies are run and the current revolution in technology will continue to reshape the industry in the months and years to come. Amid this technological change, BetConstruct AI’s Chief AI Officer Musheg",
+        "datePublished": "2026-10-27T10:30:00Z",
+        "dateModified": "2026-10-27T10:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/artificial-intelligence-graphic.jpg?v=3",
+          "caption": "A guide to AI’s iGaming power with BetConstruct AI",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Artificial intelligence is changing the way that iGaming companies are run and the current revolution in technology will continue to reshape the industry in the months and years to come. Amid this technological change, BetConstruct AI ’s Chief AI Officer Mushegh Khachatryan tells SBC News how the company is utilising AI and how it has the potential to help operators cut costs and generate revenue. How is BetConstruct AI using artificial intelligence to help operators create personalised experiences for their customers? Personalisation is much more than recommending games. We aim to understand each player: what they like and ignore, how and when they play, how price- or bonus-sensitive they are, and how their behaviour is changing. That intelligence can shape the entire customer journey: the casino lobby, game recommendations, promotions, messaging and even when not to communicate. Our goal is to move from one casino experience for one million players to one million tailored experiences.",
+        "dateline": "2026-10-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Artificial intelligence is changing the way that iGaming companies are run and the current revolution in technology will continue to reshape the industry in the months and years to come."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Amid this technological change, BetConstruct AI ’s Chief AI Officer Mushegh Khachatryan tells SBC News how the company is utilising AI and how it has the potential to help operators cut costs and generate revenue."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A guide to AI’s iGaming power with BetConstruct AI",
+            "item": "https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39866004",
+    "slug": "a-guide-to-ais-igaming-power-with-betconstruct-ai-2026",
+    "title": "A guide to AI’s iGaming power with BetConstruct AI",
+    "publishedAt": "2026-10-27T10:30:00Z",
+    "modifiedAt": "2026-10-27T10:30:00Z",
+    "dateline": "2026-10-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/10/27/betconstruct-ai-guide-igaming/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/artificial-intelligence-graphic.jpg?v=3",
+    "excerpt": "Artificial intelligence is changing the way that iGaming companies are run and the current revolution in technology will continue to reshape the industry in the months and years to come. Amid this technological change, BetConstruct AI’s Chief AI Officer Musheg",
+    "lede": "Artificial intelligence is changing the way that iGaming companies are run and the current revolution in technology will continue to reshape the industry in the months and years to come.",
+    "body": [
+      "Artificial intelligence is changing the way that iGaming companies are run and the current revolution in technology will continue to reshape the industry in the months and years to come.",
+      "Amid this technological change, BetConstruct AI ’s Chief AI Officer Mushegh Khachatryan tells SBC News how the company is utilising AI and how it has the potential to help operators cut costs and generate revenue.",
+      "How is BetConstruct AI using artificial intelligence to help operators create personalised experiences for their customers?",
+      "Personalisation is much more than recommending games. We aim to understand each player: what they like and ignore, how and when they play, how price- or bonus-sensitive they are, and how their behaviour is changing.",
+      "That intelligence can shape the entire customer journey: the casino lobby, game recommendations, promotions, messaging and even when not to communicate.",
+      "Our goal is to move from one casino experience for one million players to one million tailored experiences."
+    ]
+  }
+}

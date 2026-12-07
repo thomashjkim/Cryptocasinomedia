@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/data.json",
+  "title": "Tabcorp begins September test of One Pool to unify Australian racing — CryptoCasinoMedia",
+  "description": "Tabcorp will begin the test phase of its new ‘One Pool’ project, a leadership initiative to unify Australia’s three state-based tote pools into a single wagering system. Testing will begin on Thursday, 24 September, with meetings at Tamworth in New South Wales",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Shutterstock_Tabcorp.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tabcorp begins September test of One Pool to unify Australian racing",
+        "description": "Tabcorp will begin the test phase of its new ‘One Pool’ project, a leadership initiative to unify Australia’s three state-based tote pools into a single wagering system. Testing will begin on Thursday, 24 September, with meetings at Tamworth in New South Wales",
+        "datePublished": "2026-09-21T08:48:22Z",
+        "dateModified": "2026-09-21T08:48:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Shutterstock_Tabcorp.jpg?v=3",
+          "caption": "Tabcorp begins September test of One Pool to unify Australian racing",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tabcorp will begin the test phase of its new ‘One Pool’ project, a leadership initiative to unify Australia’s three state-based tote pools into a single wagering system. Testing will begin on Thursday, 24 September, with meetings at Tamworth in New South Wales and Warwick (Queensland) as the first racetracks to initiate trials. Tabcorp has yet to confirm which individual races will be priced and offered through the unified pool. One Pool has been spearheaded by Tabcorp Chief Executive Officer Gillon McLachlan and Chief Wagering Officer Michael Fitzsimons , who led negotiations with racing authorities across the NSW TAB, SuperTAB and UniTAB jurisdictions. The project forms part of Tabcorp’s wider overhaul of its TAB wagering platform and Sky Racing media services, with the eventual launch set to feature refreshed broadcast graphics displaying fixed odds alongside a single national tote dividend. Tabcorp is leading the unification as the only wagering operator with a foothold across all three wagering systems set to be folded into One Pool. Terms for the national tote were reached in July following nine months of negotiations between Tabcorp, its board and racing stakeholders across the three codes. The project will bring together NSW TAB, which serves New South Wales; SuperTAB, covering Victoria, Western Australia and the Australian Capital Territory; and UniTAB, spanning Queensland, South Australia, Tasmania and the Northern Territory.",
+        "dateline": "2026-09-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tabcorp will begin the test phase of its new ‘One Pool’ project, a leadership initiative to unify Australia’s three state-based tote pools into a single wagering system."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Testing will begin on Thursday, 24 September, with meetings at Tamworth in New South Wales and Warwick (Queensland) as the first racetracks to initiate trials. Tabcorp has yet to confirm which individual races will be priced and offered through the unified pool."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tabcorp begins September test of One Pool to unify Australian racing",
+            "item": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56225510",
+    "slug": "tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026",
+    "title": "Tabcorp begins September test of One Pool to unify Australian racing",
+    "publishedAt": "2026-09-21T08:48:22Z",
+    "modifiedAt": "2026-09-21T08:48:22Z",
+    "dateline": "2026-09-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/oceania/2026/09/21/tabcorp-aus-one-pool/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Shutterstock_Tabcorp.jpg?v=3",
+    "excerpt": "Tabcorp will begin the test phase of its new ‘One Pool’ project, a leadership initiative to unify Australia’s three state-based tote pools into a single wagering system. Testing will begin on Thursday, 24 September, with meetings at Tamworth in New South Wales",
+    "lede": "Tabcorp will begin the test phase of its new ‘One Pool’ project, a leadership initiative to unify Australia’s three state-based tote pools into a single wagering system.",
+    "body": [
+      "Tabcorp will begin the test phase of its new ‘One Pool’ project, a leadership initiative to unify Australia’s three state-based tote pools into a single wagering system.",
+      "Testing will begin on Thursday, 24 September, with meetings at Tamworth in New South Wales and Warwick (Queensland) as the first racetracks to initiate trials. Tabcorp has yet to confirm which individual races will be priced and offered through the unified pool.",
+      "One Pool has been spearheaded by Tabcorp Chief Executive Officer Gillon McLachlan and Chief Wagering Officer Michael Fitzsimons , who led negotiations with racing authorities across the NSW TAB, SuperTAB and UniTAB jurisdictions.",
+      "The project forms part of Tabcorp’s wider overhaul of its TAB wagering platform and Sky Racing media services, with the eventual launch set to feature refreshed broadcast graphics displaying fixed odds alongside a single national tote dividend.",
+      "Tabcorp is leading the unification as the only wagering operator with a foothold across all three wagering systems set to be folded into One Pool. Terms for the national tote were reached in July following nine months of negotiations between Tabcorp, its board and racing stakeholders across the three codes.",
+      "The project will bring together NSW TAB, which serves New South Wales; SuperTAB, covering Victoria, Western Australia and the Australian Capital Territory; and UniTAB, spanning Queensland, South Australia, Tasmania and the Northern Territory."
+    ]
+  }
+}

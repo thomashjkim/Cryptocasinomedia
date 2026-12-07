@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/data.json",
+  "title": "Altenar named Most Innovative Sportsbook Provider at SiGMA World Awards — CryptoCasinoMedia",
+  "description": "The recognition follows a year of product enhancements spanning Bet Builder, early payouts and the World Cup Lobby.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/AW_EN_261027_SiGMA_World_MOST_Innovative_1200x800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Altenar named Most Innovative Sportsbook Provider at SiGMA World Awards",
+        "description": "The recognition follows a year of product enhancements spanning Bet Builder, early payouts and the World Cup Lobby.",
+        "datePublished": "2026-11-03T10:54:26Z",
+        "dateModified": "2026-11-03T10:54:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/AW_EN_261027_SiGMA_World_MOST_Innovative_1200x800.jpg?v=3",
+          "caption": "Altenar named Most Innovative Sportsbook Provider at SiGMA World Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The recognition follows a year of product enhancements spanning Bet Builder, early payouts and the World Cup Lobby. Press release.- Altenar has been named Most Innovative Sportsbook Provider at the SiGMA World Awards , recognising the company’s ongoing investment in sportsbook development and its ability to deliver adaptable technology that meets the evolving needs of operators across regulated markets. The award reflects a year of product development focused on giving operators greater flexibility, new ways to engage players and more tools to respond to changing betting behaviours. Throughout 2026, Altenar introduced a range of sportsbook enhancements designed to improve the betting experience and expand commercial opportunities for its partners. These included the launch of the World Cup Lobby, bringing together match information, statistics, promotional content and outright markets in a dedicated football experience, alongside new Bet Builder capabilities and enhancements to player engagement features. Further developments included Super Early Payout, giving players the opportunity to receive early payouts on selected markets, and the introduction of Ice Hockey Early Payout for 1X2 markets. Altenar also continued to develop its Bet Boost and Bet Builder offerings, helping operators create more engaging betting experiences tailored to their audiences. These updates form part of Altenar’s broader approach to innovation: combining new features with the flexibility to adapt sportsbook functionality to different markets, operator strategies and player preferences.",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The recognition follows a year of product enhancements spanning Bet Builder, early payouts and the World Cup Lobby."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Altenar has been named Most Innovative Sportsbook Provider at the SiGMA World Awards , recognising the company’s ongoing investment in sportsbook development and its ability to deliver adaptable technology that meets the evolving needs of operators across regulated markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Altenar named Most Innovative Sportsbook Provider at SiGMA World Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55855052",
+    "slug": "altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026",
+    "title": "Altenar named Most Innovative Sportsbook Provider at SiGMA World Awards",
+    "publishedAt": "2026-11-03T10:54:26Z",
+    "modifiedAt": "2026-11-03T10:54:26Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/altenar-sportsbook-innovation-award",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/AW_EN_261027_SiGMA_World_MOST_Innovative_1200x800.jpg?v=3",
+    "excerpt": "The recognition follows a year of product enhancements spanning Bet Builder, early payouts and the World Cup Lobby.",
+    "lede": "The recognition follows a year of product enhancements spanning Bet Builder, early payouts and the World Cup Lobby.",
+    "body": [
+      "The recognition follows a year of product enhancements spanning Bet Builder, early payouts and the World Cup Lobby.",
+      "Press release.- Altenar has been named Most Innovative Sportsbook Provider at the SiGMA World Awards , recognising the company’s ongoing investment in sportsbook development and its ability to deliver adaptable technology that meets the evolving needs of operators across regulated markets.",
+      "The award reflects a year of product development focused on giving operators greater flexibility, new ways to engage players and more tools to respond to changing betting behaviours.",
+      "Throughout 2026, Altenar introduced a range of sportsbook enhancements designed to improve the betting experience and expand commercial opportunities for its partners. These included the launch of the World Cup Lobby, bringing together match information, statistics, promotional content and outright markets in a dedicated football experience, alongside new Bet Builder capabilities and enhancements to player engagement features.",
+      "Further developments included Super Early Payout, giving players the opportunity to receive early payouts on selected markets, and the introduction of Ice Hockey Early Payout for 1X2 markets. Altenar also continued to develop its Bet Boost and Bet Builder offerings, helping operators create more engaging betting experiences tailored to their audiences.",
+      "These updates form part of Altenar’s broader approach to innovation: combining new features with the flexibility to adapt sportsbook functionality to different markets, operator strategies and player preferences."
+    ]
+  }
+}

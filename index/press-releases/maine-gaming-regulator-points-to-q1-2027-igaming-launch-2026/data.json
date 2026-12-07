@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/data.json",
+  "title": "Maine Gaming Regulator Points to Q1 2027 iGaming Launch — CryptoCasinoMedia",
+  "description": "Maine still needs to complete a legal review, hire six staff members and launch a licensing portal. Maine’s online casino market is more likely to launch in the first quarter of 2027 than before the end of 2026, according to Gambling Control Unit Executive Dir",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/maine-igaming-launch-2027-portland-head-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Maine Gaming Regulator Points to Q1 2027 iGaming Launch",
+        "description": "Maine still needs to complete a legal review, hire six staff members and launch a licensing portal. Maine’s online casino market is more likely to launch in the first quarter of 2027 than before the end of 2026, according to Gambling Control Unit Executive Dir",
+        "datePublished": "2026-10-08T13:50:13Z",
+        "dateModified": "2026-10-08T13:50:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/maine-igaming-launch-2027-portland-head-.jpg?v=3",
+          "caption": "Maine Gaming Regulator Points to Q1 2027 iGaming Launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Maine still needs to complete a legal review, hire six staff members and launch a licensing portal. Maine’s online casino market is more likely to launch in the first quarter of 2027 than before the end of 2026, according to Gambling Control Unit Executive Director Milton Champion , as the state continues working through its rules and licensing preparations. Asked by Gambling Insider whether a launch before the end of 2026 was possible, Champion pointed to the legal review still required. Depends on the time taken with regard to the legality review. In my experience, the first quarter of 2027 is more practical.” Maine legalized online casinos in January , giving its four federally recognized Wabanaki Nations exclusive rights to offer the games through partnerships with commercial operators. No launch date has been confirmed. The state published its third set of proposed rules on Sept. 30. The package covers 15 chapters, including licensing, player accounts, gaming systems, advertising and responsible gambling. Comments on the latest revisions are due by 11:59 p.m. on Oct. 30, with no public hearing scheduled for this round.",
+        "dateline": "2026-10-08 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Maine still needs to complete a legal review, hire six staff members and launch a licensing portal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Maine’s online casino market is more likely to launch in the first quarter of 2027 than before the end of 2026, according to Gambling Control Unit Executive Director Milton Champion , as the state continues working through its rules and licensing preparations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Maine Gaming Regulator Points to Q1 2027 iGaming Launch",
+            "item": "https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34363740",
+    "slug": "maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026",
+    "title": "Maine Gaming Regulator Points to Q1 2027 iGaming Launch",
+    "publishedAt": "2026-10-08T13:50:13Z",
+    "modifiedAt": "2026-10-08T13:50:13Z",
+    "dateline": "2026-10-08 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196828/maine-igaming-launch-q1-2027",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/maine-igaming-launch-2027-portland-head-.jpg?v=3",
+    "excerpt": "Maine still needs to complete a legal review, hire six staff members and launch a licensing portal. Maine’s online casino market is more likely to launch in the first quarter of 2027 than before the end of 2026, according to Gambling Control Unit Executive Dir",
+    "lede": "Maine still needs to complete a legal review, hire six staff members and launch a licensing portal.",
+    "body": [
+      "Maine still needs to complete a legal review, hire six staff members and launch a licensing portal.",
+      "Maine’s online casino market is more likely to launch in the first quarter of 2027 than before the end of 2026, according to Gambling Control Unit Executive Director Milton Champion , as the state continues working through its rules and licensing preparations.",
+      "Asked by Gambling Insider whether a launch before the end of 2026 was possible, Champion pointed to the legal review still required.",
+      "Depends on the time taken with regard to the legality review. In my experience, the first quarter of 2027 is more practical.”",
+      "Maine legalized online casinos in January , giving its four federally recognized Wabanaki Nations exclusive rights to offer the games through partnerships with commercial operators.",
+      "No launch date has been confirmed. The state published its third set of proposed rules on Sept. 30. The package covers 15 chapters, including licensing, player accounts, gaming systems, advertising and responsible gambling. Comments on the latest revisions are due by 11:59 p.m. on Oct. 30, with no public hearing scheduled for this round."
+    ]
+  }
+}

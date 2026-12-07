@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/data.json",
+  "title": "Entain spearheads launch of racing programme in welcome boost for the sport — CryptoCasinoMedia",
+  "description": "Entain will spearhead a new initiative to bring together some of the biggest fixtures in the horse racing calendar, just as many other bookmakers tone down their involvement with the sport. The Ladbrokes Coral owner will launch The Festive Four alongside a ple",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/winter-horse-racing.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain spearheads launch of racing programme in welcome boost for the sport",
+        "description": "Entain will spearhead a new initiative to bring together some of the biggest fixtures in the horse racing calendar, just as many other bookmakers tone down their involvement with the sport. The Ladbrokes Coral owner will launch The Festive Four alongside a ple",
+        "datePublished": "2026-11-09T15:00:00Z",
+        "dateModified": "2026-11-09T15:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/winter-horse-racing.jpg?v=3",
+          "caption": "Entain spearheads launch of racing programme in welcome boost for the sport",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Entain will spearhead a new initiative to bring together some of the biggest fixtures in the horse racing calendar, just as many other bookmakers tone down their involvement with the sport. The Ladbrokes Coral owner will launch The Festive Four alongside a plethora of horse racing organisations – a four-day programme across the Christmas period at Kempton Park , Chepstow and Newbury . It will also crown its own leading jockey and leading trainer, with trophies on offer for the top performers across the festival. In an attempt to make The Festive Four more accessible to race going fans, a £64 ticket, which enables purchasers to attend every day of the event from 26 December-29 December, will go on sale. Other organisations involved with the launch of The Festive Four alongside Entain are The Jockey Club , Arena Racing Company (ARC), Newbury Racecourse , Racecourse Media Group (RMG), the British Horseracing Authority (BHA), ITV Racing and Great British Racing (GBR). “Racing over Christmas is already one of the most important periods of the jump racing season, with some of our greatest heritage races taking place at a time when racing and sports fans love attending the races or settling down to enjoy the action on ITV,” said Entain Director, Simon Clare .",
+        "dateline": "2026-11-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain will spearhead a new initiative to bring together some of the biggest fixtures in the horse racing calendar, just as many other bookmakers tone down their involvement with the sport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ladbrokes Coral owner will launch The Festive Four alongside a plethora of horse racing organisations – a four-day programme across the Christmas period at Kempton Park , Chepstow and Newbury ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain spearheads launch of racing programme in welcome boost for the sport",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77963222",
+    "slug": "entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026",
+    "title": "Entain spearheads launch of racing programme in welcome boost for the sport",
+    "publishedAt": "2026-11-09T15:00:00Z",
+    "modifiedAt": "2026-11-09T15:00:00Z",
+    "dateline": "2026-11-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/11/09/entain-sponsors-the-festive-four/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/winter-horse-racing.jpg?v=3",
+    "excerpt": "Entain will spearhead a new initiative to bring together some of the biggest fixtures in the horse racing calendar, just as many other bookmakers tone down their involvement with the sport. The Ladbrokes Coral owner will launch The Festive Four alongside a ple",
+    "lede": "Entain will spearhead a new initiative to bring together some of the biggest fixtures in the horse racing calendar, just as many other bookmakers tone down their involvement with the sport.",
+    "body": [
+      "Entain will spearhead a new initiative to bring together some of the biggest fixtures in the horse racing calendar, just as many other bookmakers tone down their involvement with the sport.",
+      "The Ladbrokes Coral owner will launch The Festive Four alongside a plethora of horse racing organisations – a four-day programme across the Christmas period at Kempton Park , Chepstow and Newbury .",
+      "It will also crown its own leading jockey and leading trainer, with trophies on offer for the top performers across the festival.",
+      "In an attempt to make The Festive Four more accessible to race going fans, a £64 ticket, which enables purchasers to attend every day of the event from 26 December-29 December, will go on sale.",
+      "Other organisations involved with the launch of The Festive Four alongside Entain are The Jockey Club , Arena Racing Company (ARC), Newbury Racecourse , Racecourse Media Group (RMG), the British Horseracing Authority (BHA), ITV Racing and Great British Racing (GBR).",
+      "“Racing over Christmas is already one of the most important periods of the jump racing season, with some of our greatest heritage races taking place at a time when racing and sports fans love attending the races or settling down to enjoy the action on ITV,” said Entain Director, Simon Clare ."
+    ]
+  }
+}

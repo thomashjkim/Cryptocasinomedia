@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/irish-researchers-call-for-tobacco-style-crackdown-on-scratchcards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/irish-researchers-call-for-tobacco-style-crackdown-on-scratchcards-2026/data.json",
+  "title": "Irish researchers call for tobacco-style crackdown on scratchcards — CryptoCasinoMedia",
+  "description": "The study argues that public health measures used for tobacco and alcohol could help reduce gambling-related harm.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/252d8bad-0d8f-4b20-87d7-6e7ad756259a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/irish-researchers-call-for-tobacco-style-crackdown-on-scratchcards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Irish researchers call for tobacco-style crackdown on scratchcards",
+        "description": "The study argues that public health measures used for tobacco and alcohol could help reduce gambling-related harm.",
+        "datePublished": "2026-11-07T13:02:08Z",
+        "dateModified": "2026-11-07T13:02:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/irish-researchers-call-for-tobacco-style-crackdown-on-scratchcards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/252d8bad-0d8f-4b20-87d7-6e7ad756259a.jpg?v=3",
+          "caption": "Irish researchers call for tobacco-style crackdown on scratchcards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The study argues that public health measures used for tobacco and alcohol could help reduce gambling-related harm. Researchers from four Irish universities have urged policymakers to adopt stronger gambling regulations modelled on tobacco and alcohol control policies, arguing that such measures could help reduce gambling-related harm among both children and adults. The study recommends restrictions on low-cost scratchcards alongside a range of public health interventions designed to discourage impulsive gambling and strengthen consumer protection. Ireland.- Researchers from four Irish universities have called for tighter restrictions on gambling products, including a ban on low-cost scratchcards and the introduction of minimum gambling spend requirements , arguing that such measures could help reduce gambling addiction among both children and adults. The study, published in the Irish Journal of Medical Science , draws parallels between gambling regulation and public health measures used to curb tobacco and alcohol consumption. The authors contend that lessons from those sectors could be applied to gambling policy, particularly in efforts to prevent young people from developing harmful gambling habits. Among the report’s key concerns is the widespread availability of low-cost scratchcards. The researchers noted that while Ireland has taken steps to limit access to cheap tobacco products, comparable restrictions have not been introduced for gambling products. “We have progressively restricted the availability of inexpensive tobacco products by banning single cigarettes and requiring a minimum pack size of 20 cigarettes. However, €1 and €2 scratchcards remain widely available,” researchers note.",
+        "dateline": "2026-11-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The study argues that public health measures used for tobacco and alcohol could help reduce gambling-related harm."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Researchers from four Irish universities have urged policymakers to adopt stronger gambling regulations modelled on tobacco and alcohol control policies, arguing that such measures could help reduce gambling-related harm among both children and adults. The study recommends restrictions on low-cost scratchcards alongside a range of public health interventions designed to discourage impulsive gambling and strengthen consumer protection."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Irish researchers call for tobacco-style crackdown on scratchcards",
+            "item": "https://cryptocasinomedia.com/press-releases/irish-researchers-call-for-tobacco-style-crackdown-on-scratchcards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44265495",
+    "slug": "irish-researchers-call-for-tobacco-style-crackdown-on-scratchcards-2026",
+    "title": "Irish researchers call for tobacco-style crackdown on scratchcards",
+    "publishedAt": "2026-11-07T13:02:08Z",
+    "modifiedAt": "2026-11-07T13:02:08Z",
+    "dateline": "2026-11-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ireland-scratchcard-gambling-restrictions",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/252d8bad-0d8f-4b20-87d7-6e7ad756259a.jpg?v=3",
+    "excerpt": "The study argues that public health measures used for tobacco and alcohol could help reduce gambling-related harm.",
+    "lede": "The study argues that public health measures used for tobacco and alcohol could help reduce gambling-related harm.",
+    "body": [
+      "The study argues that public health measures used for tobacco and alcohol could help reduce gambling-related harm.",
+      "Researchers from four Irish universities have urged policymakers to adopt stronger gambling regulations modelled on tobacco and alcohol control policies, arguing that such measures could help reduce gambling-related harm among both children and adults. The study recommends restrictions on low-cost scratchcards alongside a range of public health interventions designed to discourage impulsive gambling and strengthen consumer protection.",
+      "Ireland.- Researchers from four Irish universities have called for tighter restrictions on gambling products, including a ban on low-cost scratchcards and the introduction of minimum gambling spend requirements , arguing that such measures could help reduce gambling addiction among both children and adults.",
+      "The study, published in the Irish Journal of Medical Science , draws parallels between gambling regulation and public health measures used to curb tobacco and alcohol consumption. The authors contend that lessons from those sectors could be applied to gambling policy, particularly in efforts to prevent young people from developing harmful gambling habits.",
+      "Among the report’s key concerns is the widespread availability of low-cost scratchcards. The researchers noted that while Ireland has taken steps to limit access to cheap tobacco products, comparable restrictions have not been introduced for gambling products.",
+      "“We have progressively restricted the availability of inexpensive tobacco products by banning single cigarettes and requiring a minimum pack size of 20 cigarettes. However, €1 and €2 scratchcards remain widely available,” researchers note."
+    ]
+  }
+}

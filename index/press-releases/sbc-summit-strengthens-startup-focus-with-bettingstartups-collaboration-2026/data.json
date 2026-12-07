@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-strengthens-startup-focus-with-bettingstartups-collaboration-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-strengthens-startup-focus-with-bettingstartups-collaboration-2026/data.json",
+  "title": "SBC Summit strengthens startup focus with BettingStartups collaboration — CryptoCasinoMedia",
+  "description": "SBC Summit has partnered with BettingStartups to strengthen its support for early-stage betting and gaming companies, with the collaboration spanning both the Startup Hub and the SBC First Pitch competition. As part of the partnership, BettingStartups will ser",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-BettingStartups.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-strengthens-startup-focus-with-bettingstartups-collaboration-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit strengthens startup focus with BettingStartups collaboration",
+        "description": "SBC Summit has partnered with BettingStartups to strengthen its support for early-stage betting and gaming companies, with the collaboration spanning both the Startup Hub and the SBC First Pitch competition. As part of the partnership, BettingStartups will ser",
+        "datePublished": "2026-08-17T09:47:14Z",
+        "dateModified": "2026-08-17T09:47:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-strengthens-startup-focus-with-bettingstartups-collaboration-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-BettingStartups.jpg?v=3",
+          "caption": "SBC Summit strengthens startup focus with BettingStartups collaboration",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC Summit has partnered with BettingStartups to strengthen its support for early-stage betting and gaming companies, with the collaboration spanning both the Startup Hub and the SBC First Pitch competition. As part of the partnership, BettingStartups will serve as the official host of the Startup Hub at SBC Summit 2026, taking place from 29 September to 1 October at the Feira Internacional de Lisboa and MEO Arena. Located between Halls 1 and 2, the Startup Hub will feature a dedicated exhibition area and networking lounge, providing founders with a focused space to showcase their businesses and connect with investors, operators, commercial partners and media representatives. Known as a key player in the early-stage gaming ecosystem, BettingStartups has built a reputation for supporting founders through its media platform, podcast, newsletter, events, and investment arm. By tapping into this network, the partnership will bring a curated group of high-quality startups to the event, giving attendees the chance to discover and engage with the next wave of innovative companies shaping the industry. The collaboration will also extend to the Product Innovation Showcase Stage on Thursday, 1 October, dedicated to uncovering the next big startup in iGaming. The stage will be reserved exclusively for startups that day, giving founders the chance to present new products, technologies and business ideas to operators, investors, and other industry decision-makers, culminating in the SBC First Pitch competition . Hosted by Jesse Learmonth (Founder, BettingStartups), First Pitch will see five selected startups present their businesses live to a panel of experienced investors and industry executives.",
+        "dateline": "2026-08-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit has partnered with BettingStartups to strengthen its support for early-stage betting and gaming companies, with the collaboration spanning both the Startup Hub and the SBC First Pitch competition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As part of the partnership, BettingStartups will serve as the official host of the Startup Hub at SBC Summit 2026, taking place from 29 September to 1 October at the Feira Internacional de Lisboa and MEO Arena."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit strengthens startup focus with BettingStartups collaboration",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-strengthens-startup-focus-with-bettingstartups-collaboration-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-745831",
+    "slug": "sbc-summit-strengthens-startup-focus-with-bettingstartups-collaboration-2026",
+    "title": "SBC Summit strengthens startup focus with BettingStartups collaboration",
+    "publishedAt": "2026-08-17T09:47:14Z",
+    "modifiedAt": "2026-08-17T09:47:14Z",
+    "dateline": "2026-08-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/08/17/sbc-summit-bettingstartups/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-BettingStartups.jpg?v=3",
+    "excerpt": "SBC Summit has partnered with BettingStartups to strengthen its support for early-stage betting and gaming companies, with the collaboration spanning both the Startup Hub and the SBC First Pitch competition. As part of the partnership, BettingStartups will ser",
+    "lede": "SBC Summit has partnered with BettingStartups to strengthen its support for early-stage betting and gaming companies, with the collaboration spanning both the Startup Hub and the SBC First Pitch competition.",
+    "body": [
+      "SBC Summit has partnered with BettingStartups to strengthen its support for early-stage betting and gaming companies, with the collaboration spanning both the Startup Hub and the SBC First Pitch competition.",
+      "As part of the partnership, BettingStartups will serve as the official host of the Startup Hub at SBC Summit 2026, taking place from 29 September to 1 October at the Feira Internacional de Lisboa and MEO Arena.",
+      "Located between Halls 1 and 2, the Startup Hub will feature a dedicated exhibition area and networking lounge, providing founders with a focused space to showcase their businesses and connect with investors, operators, commercial partners and media representatives.",
+      "Known as a key player in the early-stage gaming ecosystem, BettingStartups has built a reputation for supporting founders through its media platform, podcast, newsletter, events, and investment arm. By tapping into this network, the partnership will bring a curated group of high-quality startups to the event, giving attendees the chance to discover and engage with the next wave of innovative companies shaping the industry.",
+      "The collaboration will also extend to the Product Innovation Showcase Stage on Thursday, 1 October, dedicated to uncovering the next big startup in iGaming. The stage will be reserved exclusively for startups that day, giving founders the chance to present new products, technologies and business ideas to operators, investors, and other industry decision-makers, culminating in the SBC First Pitch competition .",
+      "Hosted by Jesse Learmonth (Founder, BettingStartups), First Pitch will see five selected startups present their businesses live to a panel of experienced investors and industry executives."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/data.json",
+  "title": "Better Collective debuts Prediction Pro ahead of US midterms — CryptoCasinoMedia",
+  "description": "Better Collective A/S has unveiled ‘Prediction Pro’, its new subscription product designed to provide forecasting tools and analysis for prediction market audiences. The launch builds on the group’s expansion into prediction markets, announced in March 2026, a",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-20-at-09.01.16.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Better Collective debuts Prediction Pro ahead of US midterms",
+        "description": "Better Collective A/S has unveiled ‘Prediction Pro’, its new subscription product designed to provide forecasting tools and analysis for prediction market audiences. The launch builds on the group’s expansion into prediction markets, announced in March 2026, a",
+        "datePublished": "2026-10-20T08:02:51Z",
+        "dateModified": "2026-10-20T08:02:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-20-at-09.01.16.jpg?v=3",
+          "caption": "Better Collective debuts Prediction Pro ahead of US midterms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Better Collective A/S has unveiled ‘ Prediction Pro’ , its new subscription product designed to provide forecasting tools and analysis for prediction market audiences. The launch builds on the group’s expansion into prediction markets, announced in March 2026, as Better Collective seeks to deepen its presence in the category. The product launches ahead of November’s US midterm elections, when control of the House of Representatives and Senate will be contested, shaping the remainder of President Donald Trump’s term. The wider platform brings together market information and side-by-side pricing from Kalshi and Polymarket , with the subscription adding forecasting tools, expert commentary and analyst trade tracking. Prediction Pro will be available as a standalone subscription and as an add-on to Action Pro , Action Network’s existing paid service. Subscription pricing was not disclosed in the announcement. The launch follows Better Collective’s first reported revenue contribution from prediction markets within its US network during H1. Leadership views prediction markets as a vital category to help the commercial reset of Better Collective US media network.",
+        "dateline": "2026-10-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Better Collective A/S has unveiled ‘ Prediction Pro’ , its new subscription product designed to provide forecasting tools and analysis for prediction market audiences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The launch builds on the group’s expansion into prediction markets, announced in March 2026, as Better Collective seeks to deepen its presence in the category."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Better Collective debuts Prediction Pro ahead of US midterms",
+            "item": "https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88220861",
+    "slug": "better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026",
+    "title": "Better Collective debuts Prediction Pro ahead of US midterms",
+    "publishedAt": "2026-10-20T08:02:51Z",
+    "modifiedAt": "2026-10-20T08:02:51Z",
+    "dateline": "2026-10-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/10/20/better-collective-debuts-prediction-pro-ahead-of-us-midterms/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-20-at-09.01.16.jpg?v=3",
+    "excerpt": "Better Collective A/S has unveiled ‘Prediction Pro’, its new subscription product designed to provide forecasting tools and analysis for prediction market audiences. The launch builds on the group’s expansion into prediction markets, announced in March 2026, a",
+    "lede": "Better Collective A/S has unveiled ‘ Prediction Pro’ , its new subscription product designed to provide forecasting tools and analysis for prediction market audiences.",
+    "body": [
+      "Better Collective A/S has unveiled ‘ Prediction Pro’ , its new subscription product designed to provide forecasting tools and analysis for prediction market audiences.",
+      "The launch builds on the group’s expansion into prediction markets, announced in March 2026, as Better Collective seeks to deepen its presence in the category.",
+      "The product launches ahead of November’s US midterm elections, when control of the House of Representatives and Senate will be contested, shaping the remainder of President Donald Trump’s term.",
+      "The wider platform brings together market information and side-by-side pricing from Kalshi and Polymarket , with the subscription adding forecasting tools, expert commentary and analyst trade tracking.",
+      "Prediction Pro will be available as a standalone subscription and as an add-on to Action Pro , Action Network’s existing paid service. Subscription pricing was not disclosed in the announcement.",
+      "The launch follows Better Collective’s first reported revenue contribution from prediction markets within its US network during H1. Leadership views prediction markets as a vital category to help the commercial reset of Better Collective US media network."
+    ]
+  }
+}

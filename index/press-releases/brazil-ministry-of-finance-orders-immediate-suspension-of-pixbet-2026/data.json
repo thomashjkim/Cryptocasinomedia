@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-ministry-of-finance-orders-immediate-suspension-of-pixbet-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-ministry-of-finance-orders-immediate-suspension-of-pixbet-2026/data.json",
+  "title": "Brazil Ministry of Finance orders immediate suspension of Pixbet — CryptoCasinoMedia",
+  "description": "The precautionary measure stipulates a daily fine of BRL200,000 ($38,512) in case of non-compliance. The seizure of up to BRL1.1 billion from the company was also ordered.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/pixbet.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-ministry-of-finance-orders-immediate-suspension-of-pixbet-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil Ministry of Finance orders immediate suspension of Pixbet",
+        "description": "The precautionary measure stipulates a daily fine of BRL200,000 ($38,512) in case of non-compliance. The seizure of up to BRL1.1 billion from the company was also ordered.",
+        "datePublished": "2026-08-14T13:03:48Z",
+        "dateModified": "2026-08-14T13:03:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-ministry-of-finance-orders-immediate-suspension-of-pixbet-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/pixbet.jpg?v=3",
+          "caption": "Brazil Ministry of Finance orders immediate suspension of Pixbet",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Ministry of Finance has ordered the immediate suspension of operations at Pixbet, a sports betting company based in Paraíba. The precautionary measure also establishes the cancellation of ongoing bets and the return of wagered amounts to users. The decision is part of Operation Arena, launched on Thursday by the federal police, the Public Prosecutor’s office, the Ministry of Finance and the Federal Revenue Service. The action investigates the business group over suspected currency evasion and money laundering through sports betting. Ernildo Júnior, owner of Pixbet, was approached by federal police agents in Campina Grande on Thursday. The car he was in and his cell phone were seized during the execution of a search and seizure warrant. G1 contacted Pixbet’s defence team. The lawyers stated they did not have access to the order authorising the operation and that they were “caught by surprise”. The defence also stated that they will comment after having access to the decision. According to the precautionary measure issued by the Ministry of Finance, Pixbet allegedly failed to comply with the required standards for monitoring and supervising betting companies. It also lacks mechanisms for monitoring compulsive gamblers.",
+        "dateline": "2026-08-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ministry of Finance has ordered the immediate suspension of operations at Pixbet, a sports betting company based in Paraíba."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The precautionary measure also establishes the cancellation of ongoing bets and the return of wagered amounts to users."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil Ministry of Finance orders immediate suspension of Pixbet",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-ministry-of-finance-orders-immediate-suspension-of-pixbet-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56304864",
+    "slug": "brazil-ministry-of-finance-orders-immediate-suspension-of-pixbet-2026",
+    "title": "Brazil Ministry of Finance orders immediate suspension of Pixbet",
+    "publishedAt": "2026-08-14T13:03:48Z",
+    "modifiedAt": "2026-08-14T13:03:48Z",
+    "dateline": "2026-08-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/money-laundering/brazil-ministry-finance-orders-immediate-suspension-pixbet/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/pixbet.jpg?v=3",
+    "excerpt": "The precautionary measure stipulates a daily fine of BRL200,000 ($38,512) in case of non-compliance. The seizure of up to BRL1.1 billion from the company was also ordered.",
+    "lede": "The Ministry of Finance has ordered the immediate suspension of operations at Pixbet, a sports betting company based in Paraíba.",
+    "body": [
+      "The Ministry of Finance has ordered the immediate suspension of operations at Pixbet, a sports betting company based in Paraíba.",
+      "The precautionary measure also establishes the cancellation of ongoing bets and the return of wagered amounts to users.",
+      "The decision is part of Operation Arena, launched on Thursday by the federal police, the Public Prosecutor’s office, the Ministry of Finance and the Federal Revenue Service. The action investigates the business group over suspected currency evasion and money laundering through sports betting.",
+      "Ernildo Júnior, owner of Pixbet, was approached by federal police agents in Campina Grande on Thursday. The car he was in and his cell phone were seized during the execution of a search and seizure warrant.",
+      "G1 contacted Pixbet’s defence team. The lawyers stated they did not have access to the order authorising the operation and that they were “caught by surprise”. The defence also stated that they will comment after having access to the decision.",
+      "According to the precautionary measure issued by the Ministry of Finance, Pixbet allegedly failed to comply with the required standards for monitoring and supervising betting companies. It also lacks mechanisms for monitoring compulsive gamblers."
+    ]
+  }
+}

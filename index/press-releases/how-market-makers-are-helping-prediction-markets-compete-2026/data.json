@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-market-makers-are-helping-prediction-markets-compete-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-market-makers-are-helping-prediction-markets-compete-2026/data.json",
+  "title": "How market makers are helping prediction markets compete — CryptoCasinoMedia",
+  "description": "How is an event market priced and created for a prediction market operator, and how are they are competing with sportsbooks?",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/polymarket-prediction-markets-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-market-makers-are-helping-prediction-markets-compete-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How market makers are helping prediction markets compete",
+        "description": "How is an event market priced and created for a prediction market operator, and how are they are competing with sportsbooks?",
+        "datePublished": "2026-07-24T08:04:49Z",
+        "dateModified": "2026-07-24T08:04:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-market-makers-are-helping-prediction-markets-compete-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/polymarket-prediction-markets-scaled.jpg?v=3",
+          "caption": "How market makers are helping prediction markets compete",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Prior to this year’s Fifa World Cup only three players have ever scored ten goals at a single tournament, and none since 1970. Frenchman Kylian Mbappé became the fourth, finishing on ten and winning a second Golden Boot. The Argentinian, Lionel Messi, scored eight, while Spain ultimately lifted the trophy. The tournament expanded, but the familiar names dominated. In wagering, recreational money clusters around familiar names and favoured outcomes. When they all land together, the liability compounds. A favourite-friendly run of NFL results in late 2024 cost FanDuel’s parent, Flutter, an estimated $438 million in gross gaming revenue. Parlays magnify that concentration. As we covered in an earlier note , punters like multis because a small stake can become a payday. Bookmakers like them because bundling the legs into one price makes the margin difficult to observe. Parlays became the sportsbook’s best product by pairing recreational demand with exceptional economics. Across Illinois, New Jersey and Colorado, they accounted for around 27% of money wagered but 56% of sportsbook revenue, according to The Wall Street Journal. Operators carry licences, taxes, compliance, promotions, market-access payments and supplier revenue shares. That cost structure favours high-margin, price-insensitive bets. Parlays are exactly that bet. For years the product looked untouchable. Then, on 29 September 2025, Kalshi launched Combos . The next day DraftKings fell 12% and Flutter 10%, although the product had barely traded. The industry’s highest-margin product had entered a structure where independent market makers compete for every order and take the other side of customer positions.",
+        "dateline": "2026-07-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prior to this year’s Fifa World Cup only three players have ever scored ten goals at a single tournament, and none since 1970. Frenchman Kylian Mbappé became the fourth, finishing on ten and winning a second Golden Boot. The Argentinian, Lionel Messi, scored eight, while Spain ultimately lifted the trophy. The tournament expanded, but the familiar names dominated."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In wagering, recreational money clusters around familiar names and favoured outcomes. When they all land together, the liability compounds. A favourite-friendly run of NFL results in late 2024 cost FanDuel’s parent, Flutter, an estimated $438 million in gross gaming revenue."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How market makers are helping prediction markets compete",
+            "item": "https://cryptocasinomedia.com/press-releases/how-market-makers-are-helping-prediction-markets-compete-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84806604",
+    "slug": "how-market-makers-are-helping-prediction-markets-compete-2026",
+    "title": "How market makers are helping prediction markets compete",
+    "publishedAt": "2026-07-24T08:04:49Z",
+    "modifiedAt": "2026-07-24T08:04:49Z",
+    "dateline": "2026-07-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/the-role-of-market-makers-prediction-markets/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/polymarket-prediction-markets-scaled.jpg?v=3",
+    "excerpt": "How is an event market priced and created for a prediction market operator, and how are they are competing with sportsbooks?",
+    "lede": "Prior to this year’s Fifa World Cup only three players have ever scored ten goals at a single tournament, and none since 1970. Frenchman Kylian Mbappé became the fourth, finishing on ten and winning a second Golden Boot. The Argentinian, Lionel Messi, scored eight, while Spain ultimately lifted the trophy. The tournament expanded, but the familiar names dominated.",
+    "body": [
+      "Prior to this year’s Fifa World Cup only three players have ever scored ten goals at a single tournament, and none since 1970. Frenchman Kylian Mbappé became the fourth, finishing on ten and winning a second Golden Boot. The Argentinian, Lionel Messi, scored eight, while Spain ultimately lifted the trophy. The tournament expanded, but the familiar names dominated.",
+      "In wagering, recreational money clusters around familiar names and favoured outcomes. When they all land together, the liability compounds. A favourite-friendly run of NFL results in late 2024 cost FanDuel’s parent, Flutter, an estimated $438 million in gross gaming revenue.",
+      "Parlays magnify that concentration. As we covered in an earlier note , punters like multis because a small stake can become a payday. Bookmakers like them because bundling the legs into one price makes the margin difficult to observe.",
+      "Parlays became the sportsbook’s best product by pairing recreational demand with exceptional economics. Across Illinois, New Jersey and Colorado, they accounted for around 27% of money wagered but 56% of sportsbook revenue, according to The Wall Street Journal.",
+      "Operators carry licences, taxes, compliance, promotions, market-access payments and supplier revenue shares. That cost structure favours high-margin, price-insensitive bets. Parlays are exactly that bet.",
+      "For years the product looked untouchable. Then, on 29 September 2025, Kalshi launched Combos . The next day DraftKings fell 12% and Flutter 10%, although the product had barely traded. The industry’s highest-margin product had entered a structure where independent market makers compete for every order and take the other side of customer positions."
+    ]
+  }
+}

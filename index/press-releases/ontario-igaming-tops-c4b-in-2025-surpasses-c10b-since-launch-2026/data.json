@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ontario-igaming-tops-c4b-in-2025-surpasses-c10b-since-launch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ontario-igaming-tops-c4b-in-2025-surpasses-c10b-since-launch-2026/data.json",
+  "title": "Ontario iGaming Tops C$4B in 2025, Surpasses C$10B Since Launch — CryptoCasinoMedia",
+  "description": "Ontario’s regulated iGaming market (online casinos, sports betting, and poker) delivered its strongest year yet in 2025, generating C$4.04 billion ($2.98 billion) in annual revenue, up 34% year over year. The past year set new monthly records for wagering, rev",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/toronto-ontario-skyline-igaming-market-107711.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ontario-igaming-tops-c4b-in-2025-surpasses-c10b-since-launch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ontario iGaming Tops C$4B in 2025, Surpasses C$10B Since Launch",
+        "description": "Ontario’s regulated iGaming market (online casinos, sports betting, and poker) delivered its strongest year yet in 2025, generating C$4.04 billion ($2.98 billion) in annual revenue, up 34% year over year. The past year set new monthly records for wagering, rev",
+        "datePublished": "2026-01-30T12:20:17Z",
+        "dateModified": "2026-01-30T12:20:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ontario-igaming-tops-c4b-in-2025-surpasses-c10b-since-launch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/toronto-ontario-skyline-igaming-market-107711.jpg?v=3",
+          "caption": "Ontario iGaming Tops C$4B in 2025, Surpasses C$10B Since Launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ontario’s regulated iGaming market (online casinos, sports betting, and poker) delivered its strongest year yet in 2025, generating C$4.04 billion ($2.98 billion) in annual revenue, up 34% year over year. The past year set new monthly records for wagering, revenue, and player spending as the province’s competitive model continued to scale. Monthly handle reached an all-time high of C$9.5 billion in December. Meanwhile, the monthly non-adjusted gross gaming revenue (NAGGR) reached a record C$425.4 million ($314.3 million). The results capped a year in which nearly every core metric surpassed prior highs. Each vertical posted meaningful year-over-year growth. Casino remained the dominant engine of the market. Total revenue for 2025 was C$3.153 billion, up 40% from 2024. Online casinos accounted for roughly 75% of the total market revenue.",
+        "dateline": "2026-01-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ontario’s regulated iGaming market (online casinos, sports betting, and poker) delivered its strongest year yet in 2025, generating C$4.04 billion ($2.98 billion) in annual revenue, up 34% year over year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The past year set new monthly records for wagering, revenue, and player spending as the province’s competitive model continued to scale."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ontario iGaming Tops C$4B in 2025, Surpasses C$10B Since Launch",
+            "item": "https://cryptocasinomedia.com/press-releases/ontario-igaming-tops-c4b-in-2025-surpasses-c10b-since-launch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77631923",
+    "slug": "ontario-igaming-tops-c4b-in-2025-surpasses-c10b-since-launch-2026",
+    "title": "Ontario iGaming Tops C$4B in 2025, Surpasses C$10B Since Launch",
+    "publishedAt": "2026-01-30T12:20:17Z",
+    "modifiedAt": "2026-01-30T12:20:17Z",
+    "dateline": "2026-01-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/107709/ontario-igaming-revenue-2025-4-billion-record-growth",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/toronto-ontario-skyline-igaming-market-107711.jpg?v=3",
+    "excerpt": "Ontario’s regulated iGaming market (online casinos, sports betting, and poker) delivered its strongest year yet in 2025, generating C$4.04 billion ($2.98 billion) in annual revenue, up 34% year over year. The past year set new monthly records for wagering, rev",
+    "lede": "Ontario’s regulated iGaming market (online casinos, sports betting, and poker) delivered its strongest year yet in 2025, generating C$4.04 billion ($2.98 billion) in annual revenue, up 34% year over year.",
+    "body": [
+      "Ontario’s regulated iGaming market (online casinos, sports betting, and poker) delivered its strongest year yet in 2025, generating C$4.04 billion ($2.98 billion) in annual revenue, up 34% year over year.",
+      "The past year set new monthly records for wagering, revenue, and player spending as the province’s competitive model continued to scale.",
+      "Monthly handle reached an all-time high of C$9.5 billion in December. Meanwhile, the monthly non-adjusted gross gaming revenue (NAGGR) reached a record C$425.4 million ($314.3 million).",
+      "The results capped a year in which nearly every core metric surpassed prior highs.",
+      "Each vertical posted meaningful year-over-year growth.",
+      "Casino remained the dominant engine of the market. Total revenue for 2025 was C$3.153 billion, up 40% from 2024. Online casinos accounted for roughly 75% of the total market revenue."
+    ]
+  }
+}

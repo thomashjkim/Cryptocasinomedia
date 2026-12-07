@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blackrock-increases-entain-control-to-over-5-again-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-increases-entain-control-to-over-5-again-2026/data.json",
+  "title": "BlackRock increases Entain control to over 5% again — CryptoCasinoMedia",
+  "description": "BlackRock has re-upped its control in Entain, crossing the 5% threshold once again. The US investment giant acquired another 0.95% of voting rights in the UK-based, LSE-listed gaming multinational yesterday, increasing its control to 5.01%. It comes despite th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Entain.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blackrock-increases-entain-control-to-over-5-again-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BlackRock increases Entain control to over 5% again",
+        "description": "BlackRock has re-upped its control in Entain, crossing the 5% threshold once again. The US investment giant acquired another 0.95% of voting rights in the UK-based, LSE-listed gaming multinational yesterday, increasing its control to 5.01%. It comes despite th",
+        "datePublished": "2026-08-05T11:13:31Z",
+        "dateModified": "2026-08-05T11:13:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blackrock-increases-entain-control-to-over-5-again-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Entain.jpg?v=3",
+          "caption": "BlackRock increases Entain control to over 5% again",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "BlackRock has re-upped its control in Entain , crossing the 5% threshold once again. The US investment giant acquired another 0.95% of voting rights in the UK-based, LSE -listed gaming multinational yesterday, increasing its control to 5.01%. It comes despite the fact that it has been a troubling time for Entain, with tax increases in its home market and wider regulatory uncertainty across Europe contributing to growing losses and a reduction in its workforce and share price. The company has now become the largest gambling operator listed on the LSE, however, following Flutter Entertainment ’s delisting at the end of July. It is also the only gambling company on the FTSE 100 index. Flutter was also a FTSE 100 firm for many years, but exited the index when it made New York its primary listing in 2024. Entain’s market cap currently sits at £3.55bn, over £2bn higher than its nearest LSE-listed industry counterpart Playtech ’s value.",
+        "dateline": "2026-08-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BlackRock has re-upped its control in Entain , crossing the 5% threshold once again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The US investment giant acquired another 0.95% of voting rights in the UK-based, LSE -listed gaming multinational yesterday, increasing its control to 5.01%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BlackRock increases Entain control to over 5% again",
+            "item": "https://cryptocasinomedia.com/press-releases/blackrock-increases-entain-control-to-over-5-again-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52321284",
+    "slug": "blackrock-increases-entain-control-to-over-5-again-2026",
+    "title": "BlackRock increases Entain control to over 5% again",
+    "publishedAt": "2026-08-05T11:13:31Z",
+    "modifiedAt": "2026-08-05T11:13:31Z",
+    "dateline": "2026-08-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/05/blackrock-buys-entain-stock/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Entain.jpg?v=3",
+    "excerpt": "BlackRock has re-upped its control in Entain, crossing the 5% threshold once again. The US investment giant acquired another 0.95% of voting rights in the UK-based, LSE-listed gaming multinational yesterday, increasing its control to 5.01%. It comes despite th",
+    "lede": "BlackRock has re-upped its control in Entain , crossing the 5% threshold once again.",
+    "body": [
+      "BlackRock has re-upped its control in Entain , crossing the 5% threshold once again.",
+      "The US investment giant acquired another 0.95% of voting rights in the UK-based, LSE -listed gaming multinational yesterday, increasing its control to 5.01%.",
+      "It comes despite the fact that it has been a troubling time for Entain, with tax increases in its home market and wider regulatory uncertainty across Europe contributing to growing losses and a reduction in its workforce and share price.",
+      "The company has now become the largest gambling operator listed on the LSE, however, following Flutter Entertainment ’s delisting at the end of July.",
+      "It is also the only gambling company on the FTSE 100 index. Flutter was also a FTSE 100 firm for many years, but exited the index when it made New York its primary listing in 2024.",
+      "Entain’s market cap currently sits at £3.55bn, over £2bn higher than its nearest LSE-listed industry counterpart Playtech ’s value."
+    ]
+  }
+}

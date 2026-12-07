@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/rank-group-casinos-agrees-to-5m-fine-over-regulatory-breaches-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/rank-group-casinos-agrees-to-5m-fine-over-regulatory-breaches-2026/data.json",
+  "title": "Rank Group casinos agrees to £5m fine over regulatory breaches — CryptoCasinoMedia",
+  "description": "The British Gambling Commission has ordered Grosvenor Casinos to undergo a third-party audit after a series of AML and social responsibility failings.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/fbef3f1a-537b-4b36-9efb-29aa06bc5c0b.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/rank-group-casinos-agrees-to-5m-fine-over-regulatory-breaches-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Rank Group casinos agrees to £5m fine over regulatory breaches",
+        "description": "The British Gambling Commission has ordered Grosvenor Casinos to undergo a third-party audit after a series of AML and social responsibility failings.",
+        "datePublished": "2026-10-07T14:10:59Z",
+        "dateModified": "2026-10-07T14:10:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/rank-group-casinos-agrees-to-5m-fine-over-regulatory-breaches-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/fbef3f1a-537b-4b36-9efb-29aa06bc5c0b.jpg?v=3",
+          "caption": "Rank Group casinos agrees to £5m fine over regulatory breaches",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The British Gambling Commission has ordered Grosvenor Casinos to undergo a third-party audit after a series of AML and social responsibility failings. UK.- The Gambling Commission has announced a regulatory settlement under which Rank Group will pay £5m for a series of anti-money laundering and social responsibility failings. The regulator said that Grosvenor Casinos Limited , Grosvenor Casinos (GC) Limited and Gaming Group Limited will also undergo a third-party audit to ensure they are effectively implementing anti-money laundering and safer gambling policies, procedures and controls. The Rank-owned entities together run 51 land-based casinos across Great Britain. Anti-Money Laundering (AML) breaches included not updating AML policies to take account of changes to the Money Laundering Regulations in 2020 and implementing policies, procedures and controls which allowed inconsistent decisions to be applied to customers with elevated money laundering risk. The regulator also found that they had implemented unclear policies, procedures and controls, which resulted in inappropriate risk levels being ascribed to high-risk customers and high-risk sources of funds being used by customers without appropriate scrutiny. They also failed to conduct enhanced customer due diligence checks when its own policies required it. Social responsibility failings included not carrying out safer gambling interactions with a customer during a period in which they lost £50,000 and not having a record of any safer gambling interactions with a customer who won approximately £260,000 in a short period and then lost around £250,000 in 12 days. Another case cited involved a failure to carry out safer gambling interactions with a customer, who was returning after a period of self-exclusion, until they had lost £25,000. All £5m of the settlement will be directed to the UK government’s Consolidated Fund under the new procedure announced by the Gambling Commission in July.",
+        "dateline": "2026-10-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The British Gambling Commission has ordered Grosvenor Casinos to undergo a third-party audit after a series of AML and social responsibility failings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The Gambling Commission has announced a regulatory settlement under which Rank Group will pay £5m for a series of anti-money laundering and social responsibility failings. The regulator said that Grosvenor Casinos Limited , Grosvenor Casinos (GC) Limited and Gaming Group Limited will also undergo a third-party audit to ensure they are effectively implementing anti-money laundering and safer gambling policies, procedures and controls."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Rank Group casinos agrees to £5m fine over regulatory breaches",
+            "item": "https://cryptocasinomedia.com/press-releases/rank-group-casinos-agrees-to-5m-fine-over-regulatory-breaches-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78683262",
+    "slug": "rank-group-casinos-agrees-to-5m-fine-over-regulatory-breaches-2026",
+    "title": "Rank Group casinos agrees to £5m fine over regulatory breaches",
+    "publishedAt": "2026-10-07T14:10:59Z",
+    "modifiedAt": "2026-10-07T14:10:59Z",
+    "dateline": "2026-10-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/rank-group-casinos-agrees-to-5m-fine-over-regulatory-breaches",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/fbef3f1a-537b-4b36-9efb-29aa06bc5c0b.jpg?v=3",
+    "excerpt": "The British Gambling Commission has ordered Grosvenor Casinos to undergo a third-party audit after a series of AML and social responsibility failings.",
+    "lede": "The British Gambling Commission has ordered Grosvenor Casinos to undergo a third-party audit after a series of AML and social responsibility failings.",
+    "body": [
+      "The British Gambling Commission has ordered Grosvenor Casinos to undergo a third-party audit after a series of AML and social responsibility failings.",
+      "UK.- The Gambling Commission has announced a regulatory settlement under which Rank Group will pay £5m for a series of anti-money laundering and social responsibility failings. The regulator said that Grosvenor Casinos Limited , Grosvenor Casinos (GC) Limited and Gaming Group Limited will also undergo a third-party audit to ensure they are effectively implementing anti-money laundering and safer gambling policies, procedures and controls.",
+      "The Rank-owned entities together run 51 land-based casinos across Great Britain. Anti-Money Laundering (AML) breaches included not updating AML policies to take account of changes to the Money Laundering Regulations in 2020 and implementing policies, procedures and controls which allowed inconsistent decisions to be applied to customers with elevated money laundering risk.",
+      "The regulator also found that they had implemented unclear policies, procedures and controls, which resulted in inappropriate risk levels being ascribed to high-risk customers and high-risk sources of funds being used by customers without appropriate scrutiny. They also failed to conduct enhanced customer due diligence checks when its own policies required it.",
+      "Social responsibility failings included not carrying out safer gambling interactions with a customer during a period in which they lost £50,000 and not having a record of any safer gambling interactions with a customer who won approximately £260,000 in a short period and then lost around £250,000 in 12 days. Another case cited involved a failure to carry out safer gambling interactions with a customer, who was returning after a period of self-exclusion, until they had lost £25,000.",
+      "All £5m of the settlement will be directed to the UK government’s Consolidated Fund under the new procedure announced by the Gambling Commission in July."
+    ]
+  }
+}

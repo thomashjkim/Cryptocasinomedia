@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/vegas-casino-owner-derek-stevens-goes-all-in-on-canadians-with-at-par-dollar-d-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/vegas-casino-owner-derek-stevens-goes-all-in-on-canadians-with-at-par-dollar-d-2026/data.json",
+  "title": "Vegas Casino Owner Derek Stevens Goes All In on Canadians With At-Par Dollar Deal — CryptoCasinoMedia",
+  "description": "Las Vegas casino owner Derek Stevens isn’t afraid of innovating, launching a new campaign aimed at bringing Canadians back to the city. The move comes as Las Vegas grapples with a sharp decline in Canadian visitation amid broader weakness in international trav",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/golden-gate-casino-downtown-las-vegas-canadian-105303.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/vegas-casino-owner-derek-stevens-goes-all-in-on-canadians-with-at-par-dollar-d-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Vegas Casino Owner Derek Stevens Goes All In on Canadians With At-Par Dollar Deal",
+        "description": "Las Vegas casino owner Derek Stevens isn’t afraid of innovating, launching a new campaign aimed at bringing Canadians back to the city. The move comes as Las Vegas grapples with a sharp decline in Canadian visitation amid broader weakness in international trav",
+        "datePublished": "2026-01-22T13:51:12Z",
+        "dateModified": "2026-01-22T13:51:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/vegas-casino-owner-derek-stevens-goes-all-in-on-canadians-with-at-par-dollar-d-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/golden-gate-casino-downtown-las-vegas-canadian-105303.jpg?v=3",
+          "caption": "Vegas Casino Owner Derek Stevens Goes All In on Canadians With At-Par Dollar Deal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Las Vegas casino owner Derek Stevens isn’t afraid of innovating, launching a new campaign aimed at bringing Canadians back to the city. The move comes as Las Vegas grapples with a sharp decline in Canadian visitation amid broader weakness in international travel. Las Vegas saw an estimated 24% decline in Canadian visitors in the first 11 months of 2025 , according to figures cited by the Las Vegas Convention and Visitors Authority (LVCVA). Derek Stevens, who owns the Circa Las Vegas, D Las Vegas, and Golden Gate Vegas, now has a unique proposition to tempt these people back to Sin City. In a video he posted to social media on Wednesday, he announced that his three properties will accept Canadian dollars at par with U.S. dollars: O Canada 🇨🇦 True North Strong and Free Always Welcome in Las Vegas… 🇨🇦=🇺🇸 AT PAR Learn more at https://t.co/2FMCrtGQbP @CircaLasVegas @theDlasvegas @GoldenGateVegas pic.twitter.com/Z0kCHGBStQ Currently, CA$1 equals US$0.72 , so the policy effectively boosts their purchasing power by roughly 39% . Stevens said the idea was inspired by his younger days living in the Detroit metropolitan area near the Canadian border. Then, cross-border currency parity promotions were common. The businessman went on to reveal that the offer covers hotel rooms, select food and beverage outlets — one bar at each property — and up to CA$500 in gambling money . Stevens added that even if Canadians don’t choose any of his properties, Las Vegas hotels want them to come back just as much as he does.",
+        "dateline": "2026-01-22 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Las Vegas casino owner Derek Stevens isn’t afraid of innovating, launching a new campaign aimed at bringing Canadians back to the city. The move comes as Las Vegas grapples with a sharp decline in Canadian visitation amid broader weakness in international travel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Las Vegas saw an estimated 24% decline in Canadian visitors in the first 11 months of 2025 , according to figures cited by the Las Vegas Convention and Visitors Authority (LVCVA). Derek Stevens, who owns the Circa Las Vegas, D Las Vegas, and Golden Gate Vegas, now has a unique proposition to tempt these people back to Sin City."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Vegas Casino Owner Derek Stevens Goes All In on Canadians With At-Par Dollar Deal",
+            "item": "https://cryptocasinomedia.com/press-releases/vegas-casino-owner-derek-stevens-goes-all-in-on-canadians-with-at-par-dollar-d-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1172415",
+    "slug": "vegas-casino-owner-derek-stevens-goes-all-in-on-canadians-with-at-par-dollar-d-2026",
+    "title": "Vegas Casino Owner Derek Stevens Goes All In on Canadians With At-Par Dollar Deal",
+    "publishedAt": "2026-01-22T13:51:12Z",
+    "modifiedAt": "2026-01-22T13:51:12Z",
+    "dateline": "2026-01-22 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/105302/derek-stevens-canadian-dollar-las-vegas",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/golden-gate-casino-downtown-las-vegas-canadian-105303.jpg?v=3",
+    "excerpt": "Las Vegas casino owner Derek Stevens isn’t afraid of innovating, launching a new campaign aimed at bringing Canadians back to the city. The move comes as Las Vegas grapples with a sharp decline in Canadian visitation amid broader weakness in international trav",
+    "lede": "Las Vegas casino owner Derek Stevens isn’t afraid of innovating, launching a new campaign aimed at bringing Canadians back to the city. The move comes as Las Vegas grapples with a sharp decline in Canadian visitation amid broader weakness in international travel.",
+    "body": [
+      "Las Vegas casino owner Derek Stevens isn’t afraid of innovating, launching a new campaign aimed at bringing Canadians back to the city. The move comes as Las Vegas grapples with a sharp decline in Canadian visitation amid broader weakness in international travel.",
+      "Las Vegas saw an estimated 24% decline in Canadian visitors in the first 11 months of 2025 , according to figures cited by the Las Vegas Convention and Visitors Authority (LVCVA). Derek Stevens, who owns the Circa Las Vegas, D Las Vegas, and Golden Gate Vegas, now has a unique proposition to tempt these people back to Sin City.",
+      "In a video he posted to social media on Wednesday, he announced that his three properties will accept Canadian dollars at par with U.S. dollars:",
+      "O Canada 🇨🇦 True North Strong and Free Always Welcome in Las Vegas… 🇨🇦=🇺🇸 AT PAR Learn more at https://t.co/2FMCrtGQbP @CircaLasVegas @theDlasvegas @GoldenGateVegas pic.twitter.com/Z0kCHGBStQ",
+      "Currently, CA$1 equals US$0.72 , so the policy effectively boosts their purchasing power by roughly 39% . Stevens said the idea was inspired by his younger days living in the Detroit metropolitan area near the Canadian border. Then, cross-border currency parity promotions were common.",
+      "The businessman went on to reveal that the offer covers hotel rooms, select food and beverage outlets — one bar at each property — and up to CA$500 in gambling money . Stevens added that even if Canadians don’t choose any of his properties, Las Vegas hotels want them to come back just as much as he does."
+    ]
+  }
+}

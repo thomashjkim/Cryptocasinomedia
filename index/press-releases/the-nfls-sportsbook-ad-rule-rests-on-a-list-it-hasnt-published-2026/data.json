@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-nfls-sportsbook-ad-rule-rests-on-a-list-it-hasnt-published-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-nfls-sportsbook-ad-rule-rests-on-a-list-it-hasnt-published-2026/data.json",
+  "title": "The NFL’s Sportsbook Ad Rule Rests on a List It Hasn’t Published — CryptoCasinoMedia",
+  "description": "Sportsbook partners may advertise only an “approved product” during games, the league says — no general advertising, no prediction markets. The list of approved products has never been published, and the league has not said who decides what goes on it. The NFL",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/nfl-logo-on-smartphone.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-nfls-sportsbook-ad-rule-rests-on-a-list-it-hasnt-published-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The NFL’s Sportsbook Ad Rule Rests on a List It Hasn’t Published",
+        "description": "Sportsbook partners may advertise only an “approved product” during games, the league says — no general advertising, no prediction markets. The list of approved products has never been published, and the league has not said who decides what goes on it. The NFL",
+        "datePublished": "2026-09-17T16:55:55Z",
+        "dateModified": "2026-09-17T16:55:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-nfls-sportsbook-ad-rule-rests-on-a-list-it-hasnt-published-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/nfl-logo-on-smartphone.jpg?v=3",
+          "caption": "The NFL’s Sportsbook Ad Rule Rests on a List It Hasn’t Published",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sportsbook partners may advertise only an “approved product” during games, the league says — no general advertising, no prediction markets. The list of approved products has never been published, and the league has not said who decides what goes on it. The NFL’s rule for its sportsbook partners is no longer a matter of inference. Tim Schlittner, the league’s director of communications, told Gambling Insider this month that “all prediction market advertising during NFL games is prohibited,” and that the prohibition “extends to in-stadium signage, club sponsorships, and player endorsements.” He also set out what the sportsbooks licensed by the league may do. “During NFL games, sportsbook partners must advertise one of their approved products,” Schlittner said. “They cannot do general advertising. They cannot advertise prediction markets.” That goes further than a ban on prediction markets. A permitted company cannot advertise itself either — only a product the league has approved. It is enforced by contract, not the rulebook. Advertising in NFL games requires official league data, distributed exclusively by Genius Sports, and requires agreement to the league’s integrity terms. “To advertise in our game, you also have to have official data, because you have to agree to our integrity requirements,” Renie Anderson, the NFL’s executive vice president and chief revenue officer, told ESPN when the partnerships were announced.",
+        "dateline": "2026-09-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportsbook partners may advertise only an “approved product” during games, the league says — no general advertising, no prediction markets. The list of approved products has never been published, and the league has not said who decides what goes on it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NFL’s rule for its sportsbook partners is no longer a matter of inference. Tim Schlittner, the league’s director of communications, told Gambling Insider this month that “all prediction market advertising during NFL games is prohibited,” and that the prohibition “extends to in-stadium signage, club sponsorships, and player endorsements.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The NFL’s Sportsbook Ad Rule Rests on a List It Hasn’t Published",
+            "item": "https://cryptocasinomedia.com/press-releases/the-nfls-sportsbook-ad-rule-rests-on-a-list-it-hasnt-published-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26444308",
+    "slug": "the-nfls-sportsbook-ad-rule-rests-on-a-list-it-hasnt-published-2026",
+    "title": "The NFL’s Sportsbook Ad Rule Rests on a List It Hasn’t Published",
+    "publishedAt": "2026-09-17T16:55:55Z",
+    "modifiedAt": "2026-09-17T16:55:55Z",
+    "dateline": "2026-09-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195594/the-nfls-sportsbook-ad-rule-rests-on-a-list-it-hasnt-published",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/nfl-logo-on-smartphone.jpg?v=3",
+    "excerpt": "Sportsbook partners may advertise only an “approved product” during games, the league says — no general advertising, no prediction markets. The list of approved products has never been published, and the league has not said who decides what goes on it. The NFL",
+    "lede": "Sportsbook partners may advertise only an “approved product” during games, the league says — no general advertising, no prediction markets. The list of approved products has never been published, and the league has not said who decides what goes on it.",
+    "body": [
+      "Sportsbook partners may advertise only an “approved product” during games, the league says — no general advertising, no prediction markets. The list of approved products has never been published, and the league has not said who decides what goes on it.",
+      "The NFL’s rule for its sportsbook partners is no longer a matter of inference. Tim Schlittner, the league’s director of communications, told Gambling Insider this month that “all prediction market advertising during NFL games is prohibited,” and that the prohibition “extends to in-stadium signage, club sponsorships, and player endorsements.”",
+      "He also set out what the sportsbooks licensed by the league may do. “During NFL games, sportsbook partners must advertise one of their approved products,” Schlittner said. “They cannot do general advertising. They cannot advertise prediction markets.”",
+      "That goes further than a ban on prediction markets. A permitted company cannot advertise itself either — only a product the league has approved.",
+      "It is enforced by contract, not the rulebook. Advertising in NFL games requires official league data, distributed exclusively by Genius Sports, and requires agreement to the league’s integrity terms.",
+      "“To advertise in our game, you also have to have official data, because you have to agree to our integrity requirements,” Renie Anderson, the NFL’s executive vice president and chief revenue officer, told ESPN when the partnerships were announced."
+    ]
+  }
+}

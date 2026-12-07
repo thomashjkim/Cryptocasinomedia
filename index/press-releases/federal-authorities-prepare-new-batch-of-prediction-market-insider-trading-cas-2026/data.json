@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/federal-authorities-prepare-new-batch-of-prediction-market-insider-trading-cas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-authorities-prepare-new-batch-of-prediction-market-insider-trading-cas-2026/data.json",
+  "title": "Federal Authorities Prepare New Batch of Prediction Market Insider Trading Cases — CryptoCasinoMedia",
+  "description": "The reported cases would broaden a federal crackdown that has so far produced just two criminal Polymarket prosecutions. Federal authorities are expanding their scrutiny of prediction-market trading, with new investigations spanning military-event contracts an",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/prediction-market-insider-trading-federal-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/federal-authorities-prepare-new-batch-of-prediction-market-insider-trading-cas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Federal Authorities Prepare New Batch of Prediction Market Insider Trading Cases",
+        "description": "The reported cases would broaden a federal crackdown that has so far produced just two criminal Polymarket prosecutions. Federal authorities are expanding their scrutiny of prediction-market trading, with new investigations spanning military-event contracts an",
+        "datePublished": "2026-08-28T10:03:15Z",
+        "dateModified": "2026-08-28T10:03:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/federal-authorities-prepare-new-batch-of-prediction-market-insider-trading-cas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/prediction-market-insider-trading-federal-.jpg?v=3",
+          "caption": "Federal Authorities Prepare New Batch of Prediction Market Insider Trading Cases",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The reported cases would broaden a federal crackdown that has so far produced just two criminal Polymarket prosecutions. Federal authorities are expanding their scrutiny of prediction-market trading, with new investigations spanning military-event contracts and corporate earnings bets. According to The Wall Street Journal , federal prosecutors in Manhattan and Washington, along with the Commodity Futures Trading Commission (CFTC), have been involved in the investigations. Charges in two newly revealed cases could be filed this fall. However, authorities have not yet made final charging decisions, according to the Journal . The investigations follow two Polymarket criminal cases brought earlier this year, in which defendants are challenging the application of federal antifraud laws to prediction market trading. One of the new investigations involves a U.S. servicemember suspected of profiting over $1 million on Polymarket on contracts tied to military strikes in Iran and Venezuela. The servicemember has reportedly been under scrutiny since the spring. Authorities have also investigated other members of the armed forces who traded contracts tied to military operations. Contracts tied to military operations are unavailable on CFTC-registered platforms, but offered on Polymarket’s international platform, which is supposed to be unavailable in the U.S.",
+        "dateline": "2026-08-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The reported cases would broaden a federal crackdown that has so far produced just two criminal Polymarket prosecutions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Federal authorities are expanding their scrutiny of prediction-market trading, with new investigations spanning military-event contracts and corporate earnings bets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Federal Authorities Prepare New Batch of Prediction Market Insider Trading Cases",
+            "item": "https://cryptocasinomedia.com/press-releases/federal-authorities-prepare-new-batch-of-prediction-market-insider-trading-cas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62459728",
+    "slug": "federal-authorities-prepare-new-batch-of-prediction-market-insider-trading-cas-2026",
+    "title": "Federal Authorities Prepare New Batch of Prediction Market Insider Trading Cases",
+    "publishedAt": "2026-08-28T10:03:15Z",
+    "modifiedAt": "2026-08-28T10:03:15Z",
+    "dateline": "2026-08-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/193632/prediction-market-insider-trading-new-federal-cases",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/prediction-market-insider-trading-federal-.jpg?v=3",
+    "excerpt": "The reported cases would broaden a federal crackdown that has so far produced just two criminal Polymarket prosecutions. Federal authorities are expanding their scrutiny of prediction-market trading, with new investigations spanning military-event contracts an",
+    "lede": "The reported cases would broaden a federal crackdown that has so far produced just two criminal Polymarket prosecutions.",
+    "body": [
+      "The reported cases would broaden a federal crackdown that has so far produced just two criminal Polymarket prosecutions.",
+      "Federal authorities are expanding their scrutiny of prediction-market trading, with new investigations spanning military-event contracts and corporate earnings bets.",
+      "According to The Wall Street Journal , federal prosecutors in Manhattan and Washington, along with the Commodity Futures Trading Commission (CFTC), have been involved in the investigations. Charges in two newly revealed cases could be filed this fall. However, authorities have not yet made final charging decisions, according to the Journal .",
+      "The investigations follow two Polymarket criminal cases brought earlier this year, in which defendants are challenging the application of federal antifraud laws to prediction market trading.",
+      "One of the new investigations involves a U.S. servicemember suspected of profiting over $1 million on Polymarket on contracts tied to military strikes in Iran and Venezuela.",
+      "The servicemember has reportedly been under scrutiny since the spring. Authorities have also investigated other members of the armed forces who traded contracts tied to military operations. Contracts tied to military operations are unavailable on CFTC-registered platforms, but offered on Polymarket’s international platform, which is supposed to be unavailable in the U.S."
+    ]
+  }
+}

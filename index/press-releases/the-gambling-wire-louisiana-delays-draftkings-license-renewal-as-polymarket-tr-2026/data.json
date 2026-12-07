@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/data.json",
+  "title": "The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions — CryptoCasinoMedia",
+  "description": "Louisiana joins a growing number of regulators scrutinizing DraftKings’ use of AI, while a WIRED investigation raises questions about wash trading and activity farming on Polymarket. The fallout from DraftKings’ alleged use of AI to target losing bettors has s",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/draftkings-louisiana-polymarket-trading-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions",
+        "description": "Louisiana joins a growing number of regulators scrutinizing DraftKings’ use of AI, while a WIRED investigation raises questions about wash trading and activity farming on Polymarket. The fallout from DraftKings’ alleged use of AI to target losing bettors has s",
+        "datePublished": "2026-10-16T10:04:21Z",
+        "dateModified": "2026-10-16T10:04:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/draftkings-louisiana-polymarket-trading-.jpg?v=3",
+          "caption": "The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Louisiana joins a growing number of regulators scrutinizing DraftKings’ use of AI, while a WIRED investigation raises questions about wash trading and activity farming on Polymarket. The fallout from DraftKings’ alleged use of AI to target losing bettors has spread to Louisiana, where regulators have delayed a full license renewal to investigate the matter. Meanwhile, new scrutiny of Polymarket’s offshore platform has emerged amid more than $600 million in suspicious trading activity. Elsewhere, Taiwan has blocked access to Kalshi and Coinbase over suspected election wagering, Entain released a third-quarter update, and a central figure in the NCAA and NBA betting scandals has pleaded guilty. In what is usually a routine procedure, the Louisiana Gaming Control Board (LGCB) conditionally extended DraftKings’ license until Feb. 19, 2027, instead of granting it a full renewal. The regulator will hold a full renewal hearing on Feb. 18, giving state investigators additional time to examine allegations concerning DraftKings’ use of AI and unresolved shareholder suitability requirements. At Thursday’s hearing , board members questioned DraftKings co-founder and President of Operations Paul Liberman and Chief Responsible Gaming Officer Lori Kalani about The New York Times’ report alleging that the company uses AI to target losing bettors. Liberman denied the allegations.",
+        "dateline": "2026-10-16 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          },
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Louisiana joins a growing number of regulators scrutinizing DraftKings’ use of AI, while a WIRED investigation raises questions about wash trading and activity farming on Polymarket."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The fallout from DraftKings’ alleged use of AI to target losing bettors has spread to Louisiana, where regulators have delayed a full license renewal to investigate the matter. Meanwhile, new scrutiny of Polymarket’s offshore platform has emerged amid more than $600 million in suspicious trading activity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26553410",
+    "slug": "the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026",
+    "title": "The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions",
+    "publishedAt": "2026-10-16T10:04:21Z",
+    "modifiedAt": "2026-10-16T10:04:21Z",
+    "dateline": "2026-10-16 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197157/draftkings-louisiana-license-polymarket-suspicious-trading",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/draftkings-louisiana-polymarket-trading-.jpg?v=3",
+    "excerpt": "Louisiana joins a growing number of regulators scrutinizing DraftKings’ use of AI, while a WIRED investigation raises questions about wash trading and activity farming on Polymarket. The fallout from DraftKings’ alleged use of AI to target losing bettors has s",
+    "lede": "Louisiana joins a growing number of regulators scrutinizing DraftKings’ use of AI, while a WIRED investigation raises questions about wash trading and activity farming on Polymarket.",
+    "body": [
+      "Louisiana joins a growing number of regulators scrutinizing DraftKings’ use of AI, while a WIRED investigation raises questions about wash trading and activity farming on Polymarket.",
+      "The fallout from DraftKings’ alleged use of AI to target losing bettors has spread to Louisiana, where regulators have delayed a full license renewal to investigate the matter. Meanwhile, new scrutiny of Polymarket’s offshore platform has emerged amid more than $600 million in suspicious trading activity.",
+      "Elsewhere, Taiwan has blocked access to Kalshi and Coinbase over suspected election wagering, Entain released a third-quarter update, and a central figure in the NCAA and NBA betting scandals has pleaded guilty.",
+      "In what is usually a routine procedure, the Louisiana Gaming Control Board (LGCB) conditionally extended DraftKings’ license until Feb. 19, 2027, instead of granting it a full renewal.",
+      "The regulator will hold a full renewal hearing on Feb. 18, giving state investigators additional time to examine allegations concerning DraftKings’ use of AI and unresolved shareholder suitability requirements.",
+      "At Thursday’s hearing , board members questioned DraftKings co-founder and President of Operations Paul Liberman and Chief Responsible Gaming Officer Lori Kalani about The New York Times’ report alleging that the company uses AI to target losing bettors. Liberman denied the allegations."
+    ]
+  }
+}

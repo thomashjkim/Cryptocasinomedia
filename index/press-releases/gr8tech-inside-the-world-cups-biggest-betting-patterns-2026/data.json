@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gr8tech-inside-the-world-cups-biggest-betting-patterns-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-inside-the-world-cups-biggest-betting-patterns-2026/data.json",
+  "title": "GR8_TECH: Inside the World Cup’s biggest betting patterns — CryptoCasinoMedia",
+  "description": "Dinos Doxiadis, Head of Sportsbook Business at GR8_TECH, analyses the biggest betting data trends witnessed on the platform and explains what it means for operators moving forward. The World Cup drove more than 25 million bets across the GR8_TECH platform and ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Dinos-Doxiadis-Head-of-Sportsbook-Business-at-GR8_TECH-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gr8tech-inside-the-world-cups-biggest-betting-patterns-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GR8_TECH: Inside the World Cup’s biggest betting patterns",
+        "description": "Dinos Doxiadis, Head of Sportsbook Business at GR8_TECH, analyses the biggest betting data trends witnessed on the platform and explains what it means for operators moving forward. The World Cup drove more than 25 million bets across the GR8_TECH platform and ",
+        "datePublished": "2026-07-28T09:30:00Z",
+        "dateModified": "2026-07-28T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gr8tech-inside-the-world-cups-biggest-betting-patterns-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Dinos-Doxiadis-Head-of-Sportsbook-Business-at-GR8_TECH-1.jpg?v=3",
+          "caption": "GR8_TECH: Inside the World Cup’s biggest betting patterns",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Dinos Doxiadis, Head of Sportsbook Business at GR8_TECH , analyses the biggest betting data trends witnessed on the platform and explains what it means for operators moving forward. The World Cup drove more than 25 million bets across the GR8_TECH platform and produced an average sportsbook margin of over 12%. Matches involving Spain, Argentina, England or France generated 42% of the tournament’s total turnover . At the end of the final, GR8_TECH settled more than half a million bets in a single minute. The figures show what major tournaments demand from operators. They need strong margin control, an understanding of player behaviour, and systems that can handle a sudden surge when one result decides everything. Our data showed a difference between local loyalty and global star power. Teams with strong local support tended to attract larger stakes. Let’s take an example from an African geo. Matches featuring South Africa recorded the tournament’s highest average stake, at roughly 1.5 times the overall average. Group A, which included South Africa, drew the fewest bets of any group but still generated the highest turnover. The audience was smaller, but the value of each bet was higher. The opposite pattern also appeared. Matches featuring Haiti recorded an average stake 45% below the World Cup average, while Czechia was the least-bet-on team, accounting for just 1.71% of all bets. This shows why operators can’t judge a match’s value by bet count alone.",
+        "dateline": "2026-07-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dinos Doxiadis, Head of Sportsbook Business at GR8_TECH , analyses the biggest betting data trends witnessed on the platform and explains what it means for operators moving forward."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The World Cup drove more than 25 million bets across the GR8_TECH platform and produced an average sportsbook margin of over 12%. Matches involving Spain, Argentina, England or France generated 42% of the tournament’s total turnover . At the end of the final, GR8_TECH settled more than half a million bets in a single minute."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GR8_TECH: Inside the World Cup’s biggest betting patterns",
+            "item": "https://cryptocasinomedia.com/press-releases/gr8tech-inside-the-world-cups-biggest-betting-patterns-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69150099",
+    "slug": "gr8tech-inside-the-world-cups-biggest-betting-patterns-2026",
+    "title": "GR8_TECH: Inside the World Cup’s biggest betting patterns",
+    "publishedAt": "2026-07-28T09:30:00Z",
+    "modifiedAt": "2026-07-28T09:30:00Z",
+    "dateline": "2026-07-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/07/28/gr8-tech-world-cup-betting-patterns/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Dinos-Doxiadis-Head-of-Sportsbook-Business-at-GR8_TECH-1.jpg?v=3",
+    "excerpt": "Dinos Doxiadis, Head of Sportsbook Business at GR8_TECH, analyses the biggest betting data trends witnessed on the platform and explains what it means for operators moving forward. The World Cup drove more than 25 million bets across the GR8_TECH platform and ",
+    "lede": "Dinos Doxiadis, Head of Sportsbook Business at GR8_TECH , analyses the biggest betting data trends witnessed on the platform and explains what it means for operators moving forward.",
+    "body": [
+      "Dinos Doxiadis, Head of Sportsbook Business at GR8_TECH , analyses the biggest betting data trends witnessed on the platform and explains what it means for operators moving forward.",
+      "The World Cup drove more than 25 million bets across the GR8_TECH platform and produced an average sportsbook margin of over 12%. Matches involving Spain, Argentina, England or France generated 42% of the tournament’s total turnover . At the end of the final, GR8_TECH settled more than half a million bets in a single minute.",
+      "The figures show what major tournaments demand from operators. They need strong margin control, an understanding of player behaviour, and systems that can handle a sudden surge when one result decides everything.",
+      "Our data showed a difference between local loyalty and global star power. Teams with strong local support tended to attract larger stakes.",
+      "Let’s take an example from an African geo. Matches featuring South Africa recorded the tournament’s highest average stake, at roughly 1.5 times the overall average. Group A, which included South Africa, drew the fewest bets of any group but still generated the highest turnover. The audience was smaller, but the value of each bet was higher.",
+      "The opposite pattern also appeared. Matches featuring Haiti recorded an average stake 45% below the World Cup average, while Czechia was the least-bet-on team, accounting for just 1.71% of all bets. This shows why operators can’t judge a match’s value by bet count alone."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/rank-group-ceo-anti-gambling-campaigner-casts-clouds-over-uk-casino-sector-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/rank-group-ceo-anti-gambling-campaigner-casts-clouds-over-uk-casino-sector-2026/data.json",
+  "title": "Rank Group CEO: Anti-gambling campaigner ‘casts clouds’ over UK casino sector — CryptoCasinoMedia",
+  "description": "Strong digital growth helped Rank Group deliver higher underlying profits during its FY’26 period, despite mounting tax and regulatory pressures in the UK.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/02/Rank_Annual_Report_pg90_Glasgow_Merchant_City-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/rank-group-ceo-anti-gambling-campaigner-casts-clouds-over-uk-casino-sector-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Rank Group CEO: Anti-gambling campaigner ‘casts clouds’ over UK casino sector",
+        "description": "Strong digital growth helped Rank Group deliver higher underlying profits during its FY’26 period, despite mounting tax and regulatory pressures in the UK.",
+        "datePublished": "2026-08-13T10:42:55Z",
+        "dateModified": "2026-08-13T10:42:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/rank-group-ceo-anti-gambling-campaigner-casts-clouds-over-uk-casino-sector-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/02/Rank_Annual_Report_pg90_Glasgow_Merchant_City-scaled.jpg?v=3",
+          "caption": "Rank Group CEO: Anti-gambling campaigner ‘casts clouds’ over UK casino sector",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In an update on the operator’s FY2025/26 results published on Thursday, Rank Group CEO Richard Harris took aim at recent developments which have, and could continue to, impact the UK’s retail casino sector. Likely referencing a recent report by the Social Market Foundation , calling for increased duty on ‘higher-risk Category B electronic gaming machines’, Harris said anti-gambling campaigners had “cast clouds” over the UK’s regulated gambling sector. This year the sector has faced increased remote gaming duty, from 21% to 40%, and this week new Prime Minister Andy Burnham sought to provide councils with more powers to restrict Adult Gaming Centers. He went on to describe betting shops as “dodgy businesses” , comparing them to the growing number of vape shops on the UK high-street. Harris argued that higher taxes could ultimately prove counterproductive by undermining the viability of land-based gambling businesses. “Tax proposals from anti-gambling campaigners continue to cast clouds over a regulated industry that is proud to support jobs across the country, deliver great hospitality experiences to millions of customers and Rank paid over £225 million in taxes and duties last year,” he explained.",
+        "dateline": "2026-08-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an update on the operator’s FY2025/26 results published on Thursday, Rank Group CEO Richard Harris took aim at recent developments which have, and could continue to, impact the UK’s retail casino sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Likely referencing a recent report by the Social Market Foundation , calling for increased duty on ‘higher-risk Category B electronic gaming machines’, Harris said anti-gambling campaigners had “cast clouds” over the UK’s regulated gambling sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Rank Group CEO: Anti-gambling campaigner ‘casts clouds’ over UK casino sector",
+            "item": "https://cryptocasinomedia.com/press-releases/rank-group-ceo-anti-gambling-campaigner-casts-clouds-over-uk-casino-sector-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1558650",
+    "slug": "rank-group-ceo-anti-gambling-campaigner-casts-clouds-over-uk-casino-sector-2026",
+    "title": "Rank Group CEO: Anti-gambling campaigner ‘casts clouds’ over UK casino sector",
+    "publishedAt": "2026-08-13T10:42:55Z",
+    "modifiedAt": "2026-08-13T10:42:55Z",
+    "dateline": "2026-08-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/rank-group-ceo-anti-gambling-campaigners-cast-clouds-uk-casino-sector/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/02/Rank_Annual_Report_pg90_Glasgow_Merchant_City-scaled.jpg?v=3",
+    "excerpt": "Strong digital growth helped Rank Group deliver higher underlying profits during its FY’26 period, despite mounting tax and regulatory pressures in the UK.",
+    "lede": "In an update on the operator’s FY2025/26 results published on Thursday, Rank Group CEO Richard Harris took aim at recent developments which have, and could continue to, impact the UK’s retail casino sector.",
+    "body": [
+      "In an update on the operator’s FY2025/26 results published on Thursday, Rank Group CEO Richard Harris took aim at recent developments which have, and could continue to, impact the UK’s retail casino sector.",
+      "Likely referencing a recent report by the Social Market Foundation , calling for increased duty on ‘higher-risk Category B electronic gaming machines’, Harris said anti-gambling campaigners had “cast clouds” over the UK’s regulated gambling sector.",
+      "This year the sector has faced increased remote gaming duty, from 21% to 40%, and this week new Prime Minister Andy Burnham sought to provide councils with more powers to restrict Adult Gaming Centers.",
+      "He went on to describe betting shops as “dodgy businesses” , comparing them to the growing number of vape shops on the UK high-street.",
+      "Harris argued that higher taxes could ultimately prove counterproductive by undermining the viability of land-based gambling businesses.",
+      "“Tax proposals from anti-gambling campaigners continue to cast clouds over a regulated industry that is proud to support jobs across the country, deliver great hospitality experiences to millions of customers and Rank paid over £225 million in taxes and duties last year,” he explained."
+    ]
+  }
+}

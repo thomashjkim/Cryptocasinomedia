@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/jdigital-flags-black-market-risk-of-spains-joint-deposit-limits-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/jdigital-flags-black-market-risk-of-spains-joint-deposit-limits-2026/data.json",
+  "title": "Jdigital flags black market risk of Spain’s joint deposit limits — CryptoCasinoMedia",
+  "description": "After Spain approved a new system of deposit limits, the trade body Jdigital warned of black market leakage and technical strain.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/flag-mast-sky-spain-coat-of-arms.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/jdigital-flags-black-market-risk-of-spains-joint-deposit-limits-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Jdigital flags black market risk of Spain’s joint deposit limits",
+        "description": "After Spain approved a new system of deposit limits, the trade body Jdigital warned of black market leakage and technical strain.",
+        "datePublished": "2026-06-24T10:48:44Z",
+        "dateModified": "2026-06-24T10:48:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/jdigital-flags-black-market-risk-of-spains-joint-deposit-limits-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/flag-mast-sky-spain-coat-of-arms.jpg?v=3",
+          "caption": "Jdigital flags black market risk of Spain’s joint deposit limits",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Spain’s government has approved a royal decree that for the first time establishes joint deposit limits across all licensed online gambling operators. The measure, pushed by the Ministry of Social Rights, Consumer Affairs and the 2030 Agenda, was adopted at the Council of Ministers on 23 June 2026. However, the industry association Jdigital, which represents licensed online operators in Spain, said it viewed the move with “concern” . The change replaces the previous model, in which each operator set deposit limits separately. The new system caps player deposits over three matrices: Under the old system, a player’s total deposits could exceed any single operator’s limit simply by spreading their activity across multiple platforms. Jdigital acknowledged the reform aims to close this loophole. In a statement, Jdigital pointed to Directorate General for the Regulation of Gambling (DGOJ) data indicating roughly 80% of online players in Spain participate with only one operator. It argues the problem the measure seeks to address affects a small segment of the market. The trade body warned that the new joint limits risk concentrating player activity with the largest operators and could harm competitiveness by favouring market incumbents.",
+        "dateline": "2026-06-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spain’s government has approved a royal decree that for the first time establishes joint deposit limits across all licensed online gambling operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The measure, pushed by the Ministry of Social Rights, Consumer Affairs and the 2030 Agenda, was adopted at the Council of Ministers on 23 June 2026. However, the industry association Jdigital, which represents licensed online operators in Spain, said it viewed the move with “concern” ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Jdigital flags black market risk of Spain’s joint deposit limits",
+            "item": "https://cryptocasinomedia.com/press-releases/jdigital-flags-black-market-risk-of-spains-joint-deposit-limits-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35192624",
+    "slug": "jdigital-flags-black-market-risk-of-spains-joint-deposit-limits-2026",
+    "title": "Jdigital flags black market risk of Spain’s joint deposit limits",
+    "publishedAt": "2026-06-24T10:48:44Z",
+    "modifiedAt": "2026-06-24T10:48:44Z",
+    "dateline": "2026-06-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/jdigital-black-market-risk-spain-joint-deposit-limits/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/flag-mast-sky-spain-coat-of-arms.jpg?v=3",
+    "excerpt": "After Spain approved a new system of deposit limits, the trade body Jdigital warned of black market leakage and technical strain.",
+    "lede": "Spain’s government has approved a royal decree that for the first time establishes joint deposit limits across all licensed online gambling operators.",
+    "body": [
+      "Spain’s government has approved a royal decree that for the first time establishes joint deposit limits across all licensed online gambling operators.",
+      "The measure, pushed by the Ministry of Social Rights, Consumer Affairs and the 2030 Agenda, was adopted at the Council of Ministers on 23 June 2026. However, the industry association Jdigital, which represents licensed online operators in Spain, said it viewed the move with “concern” .",
+      "The change replaces the previous model, in which each operator set deposit limits separately. The new system caps player deposits over three matrices:",
+      "Under the old system, a player’s total deposits could exceed any single operator’s limit simply by spreading their activity across multiple platforms. Jdigital acknowledged the reform aims to close this loophole.",
+      "In a statement, Jdigital pointed to Directorate General for the Regulation of Gambling (DGOJ) data indicating roughly 80% of online players in Spain participate with only one operator. It argues the problem the measure seeks to address affects a small segment of the market.",
+      "The trade body warned that the new joint limits risk concentrating player activity with the largest operators and could harm competitiveness by favouring market incumbents."
+    ]
+  }
+}

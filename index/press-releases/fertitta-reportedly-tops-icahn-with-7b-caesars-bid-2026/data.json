@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fertitta-reportedly-tops-icahn-with-7b-caesars-bid-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fertitta-reportedly-tops-icahn-with-7b-caesars-bid-2026/data.json",
+  "title": "Fertitta Reportedly Tops Icahn With $7B Caesars Bid — CryptoCasinoMedia",
+  "description": "Tilman Fertitta has reportedly submitted a bid of roughly $7 billion to acquire Caesars Entertainment, topping Carl Icahn’s competing offer. Roughly two weeks after reports emerged that Caesars Entertainment could be exploring a sale, takeover speculation inte",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/caesars-palace-las-vegas-hotel-exterior-entrance-117262.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fertitta-reportedly-tops-icahn-with-7b-caesars-bid-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fertitta Reportedly Tops Icahn With $7B Caesars Bid",
+        "description": "Tilman Fertitta has reportedly submitted a bid of roughly $7 billion to acquire Caesars Entertainment, topping Carl Icahn’s competing offer. Roughly two weeks after reports emerged that Caesars Entertainment could be exploring a sale, takeover speculation inte",
+        "datePublished": "2026-03-12T09:24:29Z",
+        "dateModified": "2026-03-12T09:24:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fertitta-reportedly-tops-icahn-with-7b-caesars-bid-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/caesars-palace-las-vegas-hotel-exterior-entrance-117262.jpg?v=3",
+          "caption": "Fertitta Reportedly Tops Icahn With $7B Caesars Bid",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Tilman Fertitta has reportedly submitted a bid of roughly $7 billion to acquire Caesars Entertainment, topping Carl Icahn’s competing offer. Roughly two weeks after reports emerged that Caesars Entertainment could be exploring a sale, takeover speculation intensified after billionaire Tilman Fertitta reportedly submitted a higher offer than rival investor Carl Icahn, potentially setting up a bidding contest for one of the largest casino operators in the United States. According to a report by The Wall Street Journal, Fertitta’s company, Fertitta Entertainment, is in discussions to acquire Caesars for roughly $7 billion. The discussions reportedly involve a price of about $34 per share . The offer would exceed a competing bid from Icahn Enterprises, which reportedly proposed an all-cash offer of around $33 per share. However, the Journal noted that “an announcement between the two sides isn’t imminent, and it is possible the talks won’t result in any deal.” The report also notes that Caesars hasn’t officially rejected Icahn Enterprises’ offer. The report immediately boosted Caesars’ stock. Shares rose nearly 12% Wednesday to $29.07 following the publication of the Journal’s exclusive. That gives the company a market value of about $5 billion. Fertitta’s reported $34 offer represents a premium of more than 30% compared with Tuesday’s $26.01 closing price and roughly 17% above the $29.07 price after the Journal report.",
+        "dateline": "2026-03-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tilman Fertitta has reportedly submitted a bid of roughly $7 billion to acquire Caesars Entertainment, topping Carl Icahn’s competing offer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Roughly two weeks after reports emerged that Caesars Entertainment could be exploring a sale, takeover speculation intensified after billionaire Tilman Fertitta reportedly submitted a higher offer than rival investor Carl Icahn, potentially setting up a bidding contest for one of the largest casino operators in the United States."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fertitta Reportedly Tops Icahn With $7B Caesars Bid",
+            "item": "https://cryptocasinomedia.com/press-releases/fertitta-reportedly-tops-icahn-with-7b-caesars-bid-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89271631",
+    "slug": "fertitta-reportedly-tops-icahn-with-7b-caesars-bid-2026",
+    "title": "Fertitta Reportedly Tops Icahn With $7B Caesars Bid",
+    "publishedAt": "2026-03-12T09:24:29Z",
+    "modifiedAt": "2026-03-12T09:24:29Z",
+    "dateline": "2026-03-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/117261/fertitta-7bn-caesars-bid-tops-icahn-takeover-talks",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/caesars-palace-las-vegas-hotel-exterior-entrance-117262.jpg?v=3",
+    "excerpt": "Tilman Fertitta has reportedly submitted a bid of roughly $7 billion to acquire Caesars Entertainment, topping Carl Icahn’s competing offer. Roughly two weeks after reports emerged that Caesars Entertainment could be exploring a sale, takeover speculation inte",
+    "lede": "Tilman Fertitta has reportedly submitted a bid of roughly $7 billion to acquire Caesars Entertainment, topping Carl Icahn’s competing offer.",
+    "body": [
+      "Tilman Fertitta has reportedly submitted a bid of roughly $7 billion to acquire Caesars Entertainment, topping Carl Icahn’s competing offer.",
+      "Roughly two weeks after reports emerged that Caesars Entertainment could be exploring a sale, takeover speculation intensified after billionaire Tilman Fertitta reportedly submitted a higher offer than rival investor Carl Icahn, potentially setting up a bidding contest for one of the largest casino operators in the United States.",
+      "According to a report by The Wall Street Journal, Fertitta’s company, Fertitta Entertainment, is in discussions to acquire Caesars for roughly $7 billion. The discussions reportedly involve a price of about $34 per share . The offer would exceed a competing bid from Icahn Enterprises, which reportedly proposed an all-cash offer of around $33 per share.",
+      "However, the Journal noted that “an announcement between the two sides isn’t imminent, and it is possible the talks won’t result in any deal.” The report also notes that Caesars hasn’t officially rejected Icahn Enterprises’ offer.",
+      "The report immediately boosted Caesars’ stock. Shares rose nearly 12% Wednesday to $29.07 following the publication of the Journal’s exclusive. That gives the company a market value of about $5 billion.",
+      "Fertitta’s reported $34 offer represents a premium of more than 30% compared with Tuesday’s $26.01 closing price and roughly 17% above the $29.07 price after the Journal report."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026/data.json",
+  "title": "Tennessee Governor Signs Sweepstakes Casino Ban, Prediction Market Manipulation Bill — CryptoCasinoMedia",
+  "description": "Tennessee Gov. Bill Lee has signed legislation banning online sweepstakes casinos and creating a new criminal offense tied to prediction market manipulation. Tennessee Gov. Bill Lee has signed two gambling-related bills into law, including legislation banning ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/do-not-enter-sign-sweepstakes-casino-ban-162514.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tennessee Governor Signs Sweepstakes Casino Ban, Prediction Market Manipulation Bill",
+        "description": "Tennessee Gov. Bill Lee has signed legislation banning online sweepstakes casinos and creating a new criminal offense tied to prediction market manipulation. Tennessee Gov. Bill Lee has signed two gambling-related bills into law, including legislation banning ",
+        "datePublished": "2026-05-25T09:54:43Z",
+        "dateModified": "2026-05-25T09:54:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/do-not-enter-sign-sweepstakes-casino-ban-162514.jpg?v=3",
+          "caption": "Tennessee Governor Signs Sweepstakes Casino Ban, Prediction Market Manipulation Bill",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Tennessee Gov. Bill Lee has signed legislation banning online sweepstakes casinos and creating a new criminal offense tied to prediction market manipulation. Tennessee Gov. Bill Lee has signed two gambling-related bills into law, including legislation banning online sweepstakes casinos and another creating a new criminal offense tied to prediction market manipulation. Gov. Lee signed SB 2136 after it passed both chambers in April, following several amendments and conference committee negotiations . The law defines “online sweepstakes games” as internet-based platforms that use virtual or dual-currency systems that allow users to obtain digital currency through purchases, bonuses, or promotions and then exchange it for prizes or cash equivalents. The definition covers casino-style games, including slots, table games, bingo, lottery-style games, video poker, and unlicensed sports wagering. Violations are treated as breaches of the Tennessee Consumer Protection Act of 1977, which allows for civil enforcement in addition to existing gambling laws.",
+        "dateline": "2026-05-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tennessee Gov. Bill Lee has signed legislation banning online sweepstakes casinos and creating a new criminal offense tied to prediction market manipulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tennessee Gov. Bill Lee has signed two gambling-related bills into law, including legislation banning online sweepstakes casinos and another creating a new criminal offense tied to prediction market manipulation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tennessee Governor Signs Sweepstakes Casino Ban, Prediction Market Manipulation Bill",
+            "item": "https://cryptocasinomedia.com/press-releases/tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33016519",
+    "slug": "tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026",
+    "title": "Tennessee Governor Signs Sweepstakes Casino Ban, Prediction Market Manipulation Bill",
+    "publishedAt": "2026-05-25T09:54:43Z",
+    "modifiedAt": "2026-05-25T09:54:43Z",
+    "dateline": "2026-05-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/162512/tennessee-sweepstakes-casino-ban-prediction-market-bill-signed",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/do-not-enter-sign-sweepstakes-casino-ban-162514.jpg?v=3",
+    "excerpt": "Tennessee Gov. Bill Lee has signed legislation banning online sweepstakes casinos and creating a new criminal offense tied to prediction market manipulation. Tennessee Gov. Bill Lee has signed two gambling-related bills into law, including legislation banning ",
+    "lede": "Tennessee Gov. Bill Lee has signed legislation banning online sweepstakes casinos and creating a new criminal offense tied to prediction market manipulation.",
+    "body": [
+      "Tennessee Gov. Bill Lee has signed legislation banning online sweepstakes casinos and creating a new criminal offense tied to prediction market manipulation.",
+      "Tennessee Gov. Bill Lee has signed two gambling-related bills into law, including legislation banning online sweepstakes casinos and another creating a new criminal offense tied to prediction market manipulation.",
+      "Gov. Lee signed SB 2136 after it passed both chambers in April, following several amendments and conference committee negotiations .",
+      "The law defines “online sweepstakes games” as internet-based platforms that use virtual or dual-currency systems that allow users to obtain digital currency through purchases, bonuses, or promotions and then exchange it for prizes or cash equivalents.",
+      "The definition covers casino-style games, including slots, table games, bingo, lottery-style games, video poker, and unlicensed sports wagering.",
+      "Violations are treated as breaches of the Tennessee Consumer Protection Act of 1977, which allows for civil enforcement in addition to existing gambling laws."
+    ]
+  }
+}

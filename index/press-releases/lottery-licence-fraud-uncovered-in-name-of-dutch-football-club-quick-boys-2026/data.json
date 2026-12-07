@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lottery-licence-fraud-uncovered-in-name-of-dutch-football-club-quick-boys-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lottery-licence-fraud-uncovered-in-name-of-dutch-football-club-quick-boys-2026/data.json",
+  "title": "Lottery licence fraud uncovered in name of Dutch football club Quick Boys — CryptoCasinoMedia",
+  "description": "Following the discovery, the regulator has strengthened scrutiny of verifications and domains.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/emilio-garcia-awdcgddedh0-unsplash-1-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lottery-licence-fraud-uncovered-in-name-of-dutch-football-club-quick-boys-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lottery licence fraud uncovered in name of Dutch football club Quick Boys",
+        "description": "Following the discovery, the regulator has strengthened scrutiny of verifications and domains.",
+        "datePublished": "2026-10-02T10:43:06Z",
+        "dateModified": "2026-10-02T10:43:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lottery-licence-fraud-uncovered-in-name-of-dutch-football-club-quick-boys-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/emilio-garcia-awdcgddedh0-unsplash-1-scaled.jpg?v=3",
+          "caption": "Lottery licence fraud uncovered in name of Dutch football club Quick Boys",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Friday, the Dutch gaming authority (KSA) revoked a lottery licence that had been fraudulently obtained in the name of the amateur football club Quick Boys. According to the regulator, an unidentified individual impersonated the club’s chairman during the application process, thereby securing authorisation to operate a lottery. The licence was used to establish multiple websites offering lottery tickets. The regulator stressed that Quick Boys had no involvement in applying for the licence and is viewed as a victim of identity fraud. The regulator issued a firm warning to consumers not to submit personal or financial information on the websites. Those who had purchased tickets were urged to contact their bank, file a police report and notify both the national fraud helpdesk and the KSA to assist in assessing the extent of the fraud. The KSA confirmed it has filed its own police report and declined further comment while investigations continue. The regulator noted a rise in schemes where false information is used to obtain licences, leveraging their legitimacy to attract consumer funds illegitimately. In at least one separate instance, the KSA’s enhanced verification processes have successfully prevented similar fraud, but the regulator did not identify the operator involved.",
+        "dateline": "2026-10-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, the Dutch gaming authority (KSA) revoked a lottery licence that had been fraudulently obtained in the name of the amateur football club Quick Boys."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to the regulator, an unidentified individual impersonated the club’s chairman during the application process, thereby securing authorisation to operate a lottery. The licence was used to establish multiple websites offering lottery tickets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lottery licence fraud uncovered in name of Dutch football club Quick Boys",
+            "item": "https://cryptocasinomedia.com/press-releases/lottery-licence-fraud-uncovered-in-name-of-dutch-football-club-quick-boys-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97822831",
+    "slug": "lottery-licence-fraud-uncovered-in-name-of-dutch-football-club-quick-boys-2026",
+    "title": "Lottery licence fraud uncovered in name of Dutch football club Quick Boys",
+    "publishedAt": "2026-10-02T10:43:06Z",
+    "modifiedAt": "2026-10-02T10:43:06Z",
+    "dateline": "2026-10-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/lottery/lottery-licence-fraud-uncovered-in-name-of-dutch-football-club-quick-boys/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/emilio-garcia-awdcgddedh0-unsplash-1-scaled.jpg?v=3",
+    "excerpt": "Following the discovery, the regulator has strengthened scrutiny of verifications and domains.",
+    "lede": "On Friday, the Dutch gaming authority (KSA) revoked a lottery licence that had been fraudulently obtained in the name of the amateur football club Quick Boys.",
+    "body": [
+      "On Friday, the Dutch gaming authority (KSA) revoked a lottery licence that had been fraudulently obtained in the name of the amateur football club Quick Boys.",
+      "According to the regulator, an unidentified individual impersonated the club’s chairman during the application process, thereby securing authorisation to operate a lottery. The licence was used to establish multiple websites offering lottery tickets.",
+      "The regulator stressed that Quick Boys had no involvement in applying for the licence and is viewed as a victim of identity fraud.",
+      "The regulator issued a firm warning to consumers not to submit personal or financial information on the websites. Those who had purchased tickets were urged to contact their bank, file a police report and notify both the national fraud helpdesk and the KSA to assist in assessing the extent of the fraud.",
+      "The KSA confirmed it has filed its own police report and declined further comment while investigations continue.",
+      "The regulator noted a rise in schemes where false information is used to obtain licences, leveraging their legitimacy to attract consumer funds illegitimately. In at least one separate instance, the KSA’s enhanced verification processes have successfully prevented similar fraud, but the regulator did not identify the operator involved."
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-publishes-first-prediction-markets-rulemaking-proposal-as-legal-battles-c-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-publishes-first-prediction-markets-rulemaking-proposal-as-legal-battles-c-2026/data.json",
+  "title": "CFTC publishes first prediction markets rulemaking proposal as legal battles continue — CryptoCasinoMedia",
+  "description": "The CFTC has published its first proposed rulemaking for prediction markets, focused mainly on contract review processes.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-publishes-first-prediction-markets-rulemaking-proposal-as-legal-battles-c-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC publishes first prediction markets rulemaking proposal as legal battles continue",
+        "description": "The CFTC has published its first proposed rulemaking for prediction markets, focused mainly on contract review processes.",
+        "datePublished": "2026-06-11T01:36:08Z",
+        "dateModified": "2026-06-11T01:36:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-publishes-first-prediction-markets-rulemaking-proposal-as-legal-battles-c-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+          "caption": "CFTC publishes first prediction markets rulemaking proposal as legal battles continue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The US Commodity Futures Trading Commission released its first notice of proposed rulemaking regarding prediction markets on Wednesday, which represents a preliminary but significant step forward in the regulator’s relationship with the fast-growing and controversial derivative exchanges. Stakeholders and interested parties will have a 45-day public comment window to respond to the proposal, which is narrower in scope than a broader prediction market rulemaking notice that was announced in March. The comment window will begin once the proposal is published in the Federal Register , which hasn’t happened as of writing. In a statement announcing the release, the CFTC said this rulemaking pertains specifically to “amendments to CFTC Regulation 40.11 and the addition of Appendix F to part 40”. The proposal would “establish a structured framework for evaluating whether such contracts involve an activity enumerated in Section 5c(c)(5)(C) of the Commodity Exchange Act – activity that involves terrorism, assassination, war, gaming, or conduct that is unlawful under federal or state law – and, if so, whether that contract is contrary to the public interest”. While not all-encompassing, this particular aspect of prediction market regulation is of great interest to the gaming industry. Many of the lawsuits involving prediction markets centre around the existing language of the CEA and whether sports event contracts constitute “gaming”, which would preclude those contracts from being listed and traded. CFTC chairman Michael Selig has become a very public figure in recent months, as the financial regulator has defended its jurisdiction over prediction markets both in the media and in court. Selig said in the CFTC statement that the proposal “gives the Commission a durable, transparent framework to identify the contracts Congress directed us to scrutinise while letting legitimate markets move forward”. The 267-page proposal published on Wednesday features the word “gaming” a total of 222 times. Perhaps the most notable allusion comes on page 161, where the CFTC offers a new definition for the term:",
+        "dateline": "2026-06-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The US Commodity Futures Trading Commission released its first notice of proposed rulemaking regarding prediction markets on Wednesday, which represents a preliminary but significant step forward in the regulator’s relationship with the fast-growing and controversial derivative exchanges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stakeholders and interested parties will have a 45-day public comment window to respond to the proposal, which is narrower in scope than a broader prediction market rulemaking notice that was announced in March. The comment window will begin once the proposal is published in the Federal Register , which hasn’t happened as of writing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC publishes first prediction markets rulemaking proposal as legal battles continue",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-publishes-first-prediction-markets-rulemaking-proposal-as-legal-battles-c-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51785464",
+    "slug": "cftc-publishes-first-prediction-markets-rulemaking-proposal-as-legal-battles-c-2026",
+    "title": "CFTC publishes first prediction markets rulemaking proposal as legal battles continue",
+    "publishedAt": "2026-06-11T01:36:08Z",
+    "modifiedAt": "2026-06-11T01:36:08Z",
+    "dateline": "2026-06-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/cftc-prediction-market-rules/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+    "excerpt": "The CFTC has published its first proposed rulemaking for prediction markets, focused mainly on contract review processes.",
+    "lede": "The US Commodity Futures Trading Commission released its first notice of proposed rulemaking regarding prediction markets on Wednesday, which represents a preliminary but significant step forward in the regulator’s relationship with the fast-growing and controversial derivative exchanges.",
+    "body": [
+      "The US Commodity Futures Trading Commission released its first notice of proposed rulemaking regarding prediction markets on Wednesday, which represents a preliminary but significant step forward in the regulator’s relationship with the fast-growing and controversial derivative exchanges.",
+      "Stakeholders and interested parties will have a 45-day public comment window to respond to the proposal, which is narrower in scope than a broader prediction market rulemaking notice that was announced in March. The comment window will begin once the proposal is published in the Federal Register , which hasn’t happened as of writing.",
+      "In a statement announcing the release, the CFTC said this rulemaking pertains specifically to “amendments to CFTC Regulation 40.11 and the addition of Appendix F to part 40”. The proposal would “establish a structured framework for evaluating whether such contracts involve an activity enumerated in Section 5c(c)(5)(C) of the Commodity Exchange Act – activity that involves terrorism, assassination, war, gaming, or conduct that is unlawful under federal or state law – and, if so, whether that contract is contrary to the public interest”.",
+      "While not all-encompassing, this particular aspect of prediction market regulation is of great interest to the gaming industry. Many of the lawsuits involving prediction markets centre around the existing language of the CEA and whether sports event contracts constitute “gaming”, which would preclude those contracts from being listed and traded.",
+      "CFTC chairman Michael Selig has become a very public figure in recent months, as the financial regulator has defended its jurisdiction over prediction markets both in the media and in court. Selig said in the CFTC statement that the proposal “gives the Commission a durable, transparent framework to identify the contracts Congress directed us to scrutinise while letting legitimate markets move forward”.",
+      "The 267-page proposal published on Wednesday features the word “gaming” a total of 222 times. Perhaps the most notable allusion comes on page 161, where the CFTC offers a new definition for the term:"
+    ]
+  }
+}

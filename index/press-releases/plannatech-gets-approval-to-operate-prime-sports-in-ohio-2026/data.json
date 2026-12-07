@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/data.json",
+  "title": "Plannatech Gets Approval to Operate Prime Sports in Ohio — CryptoCasinoMedia",
+  "description": "Plannatech purchased online sportsbook that filed for Chapter 11 reorganization COLUMBUS, Ohio – Prime Sports will soon be back up and running in Ohio. That’s thanks to state regulators approving a mobile sports betting license for Prime’s new owner on Wednesd",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Ohio_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Plannatech Gets Approval to Operate Prime Sports in Ohio",
+        "description": "Plannatech purchased online sportsbook that filed for Chapter 11 reorganization COLUMBUS, Ohio – Prime Sports will soon be back up and running in Ohio. That’s thanks to state regulators approving a mobile sports betting license for Prime’s new owner on Wednesd",
+        "datePublished": "2026-07-15T21:49:00Z",
+        "dateModified": "2026-07-15T21:49:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Ohio_1200.jpg?v=3",
+          "caption": "Plannatech Gets Approval to Operate Prime Sports in Ohio",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Plannatech purchased online sportsbook that filed for Chapter 11 reorganization COLUMBUS, Ohio – Prime Sports will soon be back up and running in Ohio. That’s thanks to state regulators approving a mobile sports betting license for Prime’s new owner on Wednesday. Plannatech received its license during the Ohio Casino Control Commission meeting. The company served as the platform provider for Prime, which also operates in Kentucky and New Jersey. Regulators in those states have already approved the new buyer’s application. SEE ALSO: Americans’ Trading Jones is What’s Driving Prediction Markets, Adam Bjorn Says in Gambling Insider Q&A While Prime Sports continued operations in New Jersey and Kentucky, it was forced to pause taking bets in Ohio last month as the OCCC did its due diligence. Plannatech CEO Adam Bjorn told Gambling Insider after Wednesday’s meeting that only a few Ohio bettors pulled their funds.",
+        "dateline": "2026-07-15 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plannatech purchased online sportsbook that filed for Chapter 11 reorganization"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "COLUMBUS, Ohio – Prime Sports will soon be back up and running in Ohio. That’s thanks to state regulators approving a mobile sports betting license for Prime’s new owner on Wednesday."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Plannatech Gets Approval to Operate Prime Sports in Ohio",
+            "item": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11850530",
+    "slug": "plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026",
+    "title": "Plannatech Gets Approval to Operate Prime Sports in Ohio",
+    "publishedAt": "2026-07-15T21:49:00Z",
+    "modifiedAt": "2026-07-15T21:49:00Z",
+    "dateline": "2026-07-15 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/175158/plannatech-approval-ohio-prime-sports",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Ohio_1200.jpg?v=3",
+    "excerpt": "Plannatech purchased online sportsbook that filed for Chapter 11 reorganization COLUMBUS, Ohio – Prime Sports will soon be back up and running in Ohio. That’s thanks to state regulators approving a mobile sports betting license for Prime’s new owner on Wednesd",
+    "lede": "Plannatech purchased online sportsbook that filed for Chapter 11 reorganization",
+    "body": [
+      "Plannatech purchased online sportsbook that filed for Chapter 11 reorganization",
+      "COLUMBUS, Ohio – Prime Sports will soon be back up and running in Ohio. That’s thanks to state regulators approving a mobile sports betting license for Prime’s new owner on Wednesday.",
+      "Plannatech received its license during the Ohio Casino Control Commission meeting. The company served as the platform provider for Prime, which also operates in Kentucky and New Jersey. Regulators in those states have already approved the new buyer’s application.",
+      "SEE ALSO: Americans’ Trading Jones is What’s Driving Prediction Markets, Adam Bjorn Says in Gambling Insider Q&A",
+      "While Prime Sports continued operations in New Jersey and Kentucky, it was forced to pause taking bets in Ohio last month as the OCCC did its due diligence.",
+      "Plannatech CEO Adam Bjorn told Gambling Insider after Wednesday’s meeting that only a few Ohio bettors pulled their funds."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/luiz-felipe-maia-the-ban-on-betting-creates-distrust-towards-brazil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/luiz-felipe-maia-the-ban-on-betting-creates-distrust-towards-brazil-2026/data.json",
+  "title": "Luiz Felipe Maia: The ban on betting creates distrust towards Brazil — CryptoCasinoMedia",
+  "description": "Renowned lawyer Maia believes the ban on betting will not hold up in the Brazilian judiciary and Congress.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/luiz-felipe-maia-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/luiz-felipe-maia-the-ban-on-betting-creates-distrust-towards-brazil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Luiz Felipe Maia: The ban on betting creates distrust towards Brazil",
+        "description": "Renowned lawyer Maia believes the ban on betting will not hold up in the Brazilian judiciary and Congress.",
+        "datePublished": "2026-10-13T16:01:34Z",
+        "dateModified": "2026-10-13T16:01:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/luiz-felipe-maia-the-ban-on-betting-creates-distrust-towards-brazil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/luiz-felipe-maia-1.jpg?v=3",
+          "caption": "Luiz Felipe Maia: The ban on betting creates distrust towards Brazil",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In an interview with iGaming Business during SBC Lisbon, Luiz Felipe Maia of Maia Yoshiyasu Advogados has criticised the ban on betting in Brazil, announced by the nation’s president in late September. He classifies the measure as politically motivated, warning it interrupts the maturation of a legalised, regulated and supervised market. Felipe Maia highlights the quality of the rules implemented by the Secretariat of Prizes and Bets (SPA), including identification and compliance mechanisms, and warns the change could increase the perception of legal uncertainty in the country among investors. Felipe Maia believes the National Congress and the Judiciary could reverse the decision, citing risks of compensation claims against licensed companies, an estimated annual loss of BRL15 billion ($2.99 billion) in revenue and the migration of bettors to the illegal market. He also contests the action by the Attorney General’s Office, in seeking compensation and reimbursement to the SUS (Brazilian Public Health System), arguing the operators acted within the law and that the amounts presented do not demonstrate, in his assessment, a proven relationship between betting, indebtedness and damage to public health. Luiz Felipe Maia (LFM): It’s hard to believe we’re going through this right now, after all the effort made to have a market that is not only legalised, but regulated. We’re talking about a public service where companies paid BRL30 million for a licence. It was an act with a clearly electoral character, attempting to destroy an industry that had been consolidating and maturing.",
+        "dateline": "2026-10-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an interview with iGaming Business during SBC Lisbon, Luiz Felipe Maia of Maia Yoshiyasu Advogados has criticised the ban on betting in Brazil, announced by the nation’s president in late September."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "He classifies the measure as politically motivated, warning it interrupts the maturation of a legalised, regulated and supervised market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Luiz Felipe Maia: The ban on betting creates distrust towards Brazil",
+            "item": "https://cryptocasinomedia.com/press-releases/luiz-felipe-maia-the-ban-on-betting-creates-distrust-towards-brazil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45357298",
+    "slug": "luiz-felipe-maia-the-ban-on-betting-creates-distrust-towards-brazil-2026",
+    "title": "Luiz Felipe Maia: The ban on betting creates distrust towards Brazil",
+    "publishedAt": "2026-10-13T16:01:34Z",
+    "modifiedAt": "2026-10-13T16:01:34Z",
+    "dateline": "2026-10-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/luiz-felipe-maia-ban-betting-distrust-towards-brazil/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/luiz-felipe-maia-1.jpg?v=3",
+    "excerpt": "Renowned lawyer Maia believes the ban on betting will not hold up in the Brazilian judiciary and Congress.",
+    "lede": "In an interview with iGaming Business during SBC Lisbon, Luiz Felipe Maia of Maia Yoshiyasu Advogados has criticised the ban on betting in Brazil, announced by the nation’s president in late September.",
+    "body": [
+      "In an interview with iGaming Business during SBC Lisbon, Luiz Felipe Maia of Maia Yoshiyasu Advogados has criticised the ban on betting in Brazil, announced by the nation’s president in late September.",
+      "He classifies the measure as politically motivated, warning it interrupts the maturation of a legalised, regulated and supervised market.",
+      "Felipe Maia highlights the quality of the rules implemented by the Secretariat of Prizes and Bets (SPA), including identification and compliance mechanisms, and warns the change could increase the perception of legal uncertainty in the country among investors.",
+      "Felipe Maia believes the National Congress and the Judiciary could reverse the decision, citing risks of compensation claims against licensed companies, an estimated annual loss of BRL15 billion ($2.99 billion) in revenue and the migration of bettors to the illegal market.",
+      "He also contests the action by the Attorney General’s Office, in seeking compensation and reimbursement to the SUS (Brazilian Public Health System), arguing the operators acted within the law and that the amounts presented do not demonstrate, in his assessment, a proven relationship between betting, indebtedness and damage to public health.",
+      "Luiz Felipe Maia (LFM): It’s hard to believe we’re going through this right now, after all the effort made to have a market that is not only legalised, but regulated. We’re talking about a public service where companies paid BRL30 million for a licence. It was an act with a clearly electoral character, attempting to destroy an industry that had been consolidating and maturing."
+    ]
+  }
+}

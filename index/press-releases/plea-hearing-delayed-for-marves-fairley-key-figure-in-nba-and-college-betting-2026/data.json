@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/plea-hearing-delayed-for-marves-fairley-key-figure-in-nba-and-college-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/plea-hearing-delayed-for-marves-fairley-key-figure-in-nba-and-college-betting-2026/data.json",
+  "title": "Plea hearing delayed for Marves Fairley, key figure in NBA and college betting cases — CryptoCasinoMedia",
+  "description": "While several prominent defendants have pleaded guilty, there is added intrigue in Fairley’s case following Tuesday’s delay.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/11/courthouse-in-brooklyn.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/plea-hearing-delayed-for-marves-fairley-key-figure-in-nba-and-college-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Plea hearing delayed for Marves Fairley, key figure in NBA and college betting cases",
+        "description": "While several prominent defendants have pleaded guilty, there is added intrigue in Fairley’s case following Tuesday’s delay.",
+        "datePublished": "2026-05-13T22:06:24Z",
+        "dateModified": "2026-05-13T22:06:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/plea-hearing-delayed-for-marves-fairley-key-figure-in-nba-and-college-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/11/courthouse-in-brooklyn.jpg?v=3",
+          "caption": "Plea hearing delayed for Marves Fairley, key figure in NBA and college betting cases",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The weeks leading to the NBA Draft can be a tense period for the nation’s top collegiate prospects as they vie for 30 coveted spots in the opening round. The NBA Draft Combine this week in Chicago brings together the worlds of pro and college basketball, with scouts evaluating arguably the strongest collection of talent since the famed class of 1996. At the same time, two major betting scandals in college basketball and the NBA have converged after the transfer of a prominent Pennsylvania case to Brooklyn. But major questions still remain after a magistrate judge delayed the plea hearing of a key figure this week. Marves Fairley, a presumed ringleader in the college point shaving case, entered an agreement with prosecutors 1 May to plead guilty in the matter. Fairley, a Mississippi resident, was scheduled to appear for a change of plea hearing on Tuesday. However, less than 48 hours before the hearing, Magistrate Judge Joseph Marutollo adjourned the hearing. Based on the ruling, the judge adjourned the hearing “sine die”, meaning the court has not scheduled a new date. Reached by iGB on Monday, Fairley’s attorney Eric Siegle declined to comment.",
+        "dateline": "2026-05-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The weeks leading to the NBA Draft can be a tense period for the nation’s top collegiate prospects as they vie for 30 coveted spots in the opening round."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NBA Draft Combine this week in Chicago brings together the worlds of pro and college basketball, with scouts evaluating arguably the strongest collection of talent since the famed class of 1996."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Plea hearing delayed for Marves Fairley, key figure in NBA and college betting cases",
+            "item": "https://cryptocasinomedia.com/press-releases/plea-hearing-delayed-for-marves-fairley-key-figure-in-nba-and-college-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48878944",
+    "slug": "plea-hearing-delayed-for-marves-fairley-key-figure-in-nba-and-college-betting-2026",
+    "title": "Plea hearing delayed for Marves Fairley, key figure in NBA and college betting cases",
+    "publishedAt": "2026-05-13T22:06:24Z",
+    "modifiedAt": "2026-05-13T22:06:24Z",
+    "dateline": "2026-05-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/plea-hearing-delayed-for-marves-fairley-key-figure-in-nba-and-college-betting-cases/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/11/courthouse-in-brooklyn.jpg?v=3",
+    "excerpt": "While several prominent defendants have pleaded guilty, there is added intrigue in Fairley’s case following Tuesday’s delay.",
+    "lede": "The weeks leading to the NBA Draft can be a tense period for the nation’s top collegiate prospects as they vie for 30 coveted spots in the opening round.",
+    "body": [
+      "The weeks leading to the NBA Draft can be a tense period for the nation’s top collegiate prospects as they vie for 30 coveted spots in the opening round.",
+      "The NBA Draft Combine this week in Chicago brings together the worlds of pro and college basketball, with scouts evaluating arguably the strongest collection of talent since the famed class of 1996.",
+      "At the same time, two major betting scandals in college basketball and the NBA have converged after the transfer of a prominent Pennsylvania case to Brooklyn.",
+      "But major questions still remain after a magistrate judge delayed the plea hearing of a key figure this week.",
+      "Marves Fairley, a presumed ringleader in the college point shaving case, entered an agreement with prosecutors 1 May to plead guilty in the matter. Fairley, a Mississippi resident, was scheduled to appear for a change of plea hearing on Tuesday. However, less than 48 hours before the hearing, Magistrate Judge Joseph Marutollo adjourned the hearing.",
+      "Based on the ruling, the judge adjourned the hearing “sine die”, meaning the court has not scheduled a new date. Reached by iGB on Monday, Fairley’s attorney Eric Siegle declined to comment."
+    ]
+  }
+}

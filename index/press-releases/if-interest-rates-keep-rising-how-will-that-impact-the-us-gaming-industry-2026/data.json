@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/if-interest-rates-keep-rising-how-will-that-impact-the-us-gaming-industry-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/if-interest-rates-keep-rising-how-will-that-impact-the-us-gaming-industry-2026/data.json",
+  "title": "If interest rates keep rising, how will that impact the US gaming industry? — CryptoCasinoMedia",
+  "description": "The Fed typically raises rates multiple times, not just once, and gaming companies might have to battle worsening headwinds.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/fed.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/if-interest-rates-keep-rising-how-will-that-impact-the-us-gaming-industry-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "If interest rates keep rising, how will that impact the US gaming industry?",
+        "description": "The Fed typically raises rates multiple times, not just once, and gaming companies might have to battle worsening headwinds.",
+        "datePublished": "2026-09-16T22:01:40Z",
+        "dateModified": "2026-09-16T22:01:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/if-interest-rates-keep-rising-how-will-that-impact-the-us-gaming-industry-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/fed.jpg?v=3",
+          "caption": "If interest rates keep rising, how will that impact the US gaming industry?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The US Federal Reserve raised the effective federal funds rate by 0.25% to a range of 3.75%-4% on Wednesday, representing its first rate hike in three years as the economy grapples with sticky inflation, record-high energy prices and rising bond rates with no end in sight to the ongoing war with Iran that kicked off in February. Investors began 2026 expecting multiple rate cuts, which tend to juice capital markets and spur dealmaking activity. But on 28 February things changed quickly after joint US-Israeli attacks on Iran largely curtailed traffic through the Strait of Hormuz, the vital Middle East waterway where some 20% of the world’s oil transited before the conflict began. Several factors weighed heavily on the decision to raise rates. The average nationwide gas price now is $4.36 compared to $3.18 a year ago, per AAA , and the average diesel price of $6.31 is a record. Brent crude oil has crested over $100 per barrel compared to about $68 a year ago. Inflation was 3.4% in August , compared to 2.9% last year. And US 10-, 20- and 30-year Treasuries have reached their highest rates in decades . Federal Reserve Chair Kevin Warsh assumed the top role in May, and the central bank held rates steady for all of Warsh’s first three meetings. The decision to stand pat at the start of Warsh’s tenure came despite increasing calls for a hike as inflation remains solidly above the Fed’s 2% target. Those calls became too loud to ignore, prompting the first rate hike since August 2023. “The decision we made today was the right decision to deliver on the remit that Congress gave us to ensure stable prices… Some months ago I said we will deliver stable prices, today’s action is consistent with that,” Warsh said at the Fed press conference. For the gaming industry, the marked economic shift over the course of 2026 and a return to an elevated interest-rate environment after years of post-Covid easing could dissipate some of the optimism that prevailed at the onset of this year.",
+        "dateline": "2026-09-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The US Federal Reserve raised the effective federal funds rate by 0.25% to a range of 3.75%-4% on Wednesday, representing its first rate hike in three years as the economy grapples with sticky inflation, record-high energy prices and rising bond rates with no end in sight to the ongoing war with Iran that kicked off in February."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Investors began 2026 expecting multiple rate cuts, which tend to juice capital markets and spur dealmaking activity. But on 28 February things changed quickly after joint US-Israeli attacks on Iran largely curtailed traffic through the Strait of Hormuz, the vital Middle East waterway where some 20% of the world’s oil transited before the conflict began."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "If interest rates keep rising, how will that impact the US gaming industry?",
+            "item": "https://cryptocasinomedia.com/press-releases/if-interest-rates-keep-rising-how-will-that-impact-the-us-gaming-industry-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28542755",
+    "slug": "if-interest-rates-keep-rising-how-will-that-impact-the-us-gaming-industry-2026",
+    "title": "If interest rates keep rising, how will that impact the US gaming industry?",
+    "publishedAt": "2026-09-16T22:01:40Z",
+    "modifiedAt": "2026-09-16T22:01:40Z",
+    "dateline": "2026-09-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/fed-rates-outlook-sept-2026-rate-hike/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/fed.jpg?v=3",
+    "excerpt": "The Fed typically raises rates multiple times, not just once, and gaming companies might have to battle worsening headwinds.",
+    "lede": "The US Federal Reserve raised the effective federal funds rate by 0.25% to a range of 3.75%-4% on Wednesday, representing its first rate hike in three years as the economy grapples with sticky inflation, record-high energy prices and rising bond rates with no end in sight to the ongoing war with Iran that kicked off in February.",
+    "body": [
+      "The US Federal Reserve raised the effective federal funds rate by 0.25% to a range of 3.75%-4% on Wednesday, representing its first rate hike in three years as the economy grapples with sticky inflation, record-high energy prices and rising bond rates with no end in sight to the ongoing war with Iran that kicked off in February.",
+      "Investors began 2026 expecting multiple rate cuts, which tend to juice capital markets and spur dealmaking activity. But on 28 February things changed quickly after joint US-Israeli attacks on Iran largely curtailed traffic through the Strait of Hormuz, the vital Middle East waterway where some 20% of the world’s oil transited before the conflict began.",
+      "Several factors weighed heavily on the decision to raise rates. The average nationwide gas price now is $4.36 compared to $3.18 a year ago, per AAA , and the average diesel price of $6.31 is a record. Brent crude oil has crested over $100 per barrel compared to about $68 a year ago. Inflation was 3.4% in August , compared to 2.9% last year. And US 10-, 20- and 30-year Treasuries have reached their highest rates in decades .",
+      "Federal Reserve Chair Kevin Warsh assumed the top role in May, and the central bank held rates steady for all of Warsh’s first three meetings. The decision to stand pat at the start of Warsh’s tenure came despite increasing calls for a hike as inflation remains solidly above the Fed’s 2% target. Those calls became too loud to ignore, prompting the first rate hike since August 2023.",
+      "“The decision we made today was the right decision to deliver on the remit that Congress gave us to ensure stable prices… Some months ago I said we will deliver stable prices, today’s action is consistent with that,” Warsh said at the Fed press conference.",
+      "For the gaming industry, the marked economic shift over the course of 2026 and a return to an elevated interest-rate environment after years of post-Covid easing could dissipate some of the optimism that prevailed at the onset of this year."
+    ]
+  }
+}

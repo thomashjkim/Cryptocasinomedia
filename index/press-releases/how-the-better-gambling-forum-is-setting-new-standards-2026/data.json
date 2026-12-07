@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-the-better-gambling-forum-is-setting-new-standards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-the-better-gambling-forum-is-setting-new-standards-2026/data.json",
+  "title": "How the Better Gambling Forum is setting new standards — CryptoCasinoMedia",
+  "description": "After a year of the Better Gambling Forum’s public health approach to gambling, Intrepid Partners partner Wes Himes explains its mission.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/09/handshake-3629626_12808.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-the-better-gambling-forum-is-setting-new-standards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How the Better Gambling Forum is setting new standards",
+        "description": "After a year of the Better Gambling Forum’s public health approach to gambling, Intrepid Partners partner Wes Himes explains its mission.",
+        "datePublished": "2026-10-12T11:32:42Z",
+        "dateModified": "2026-10-12T11:32:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-the-better-gambling-forum-is-setting-new-standards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/09/handshake-3629626_12808.jpg?v=3",
+          "caption": "How the Better Gambling Forum is setting new standards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Better Gambling Forum (BGF) is a global initiative focused on strengthening player protection and reducing gambling-related harm through evidence-based policy and responsible gambling practices. Created as an initiative of the Brain Capital Alliance and developed in collaboration with international stakeholders including the G7/G20, United Nations and World Economic Forum, the forum aims to establish a common framework that regulators, operators, researchers, healthcare professionals and policymakers can use to improve player protection worldwide. At the heart of the forum’s work is the draft Responsible Gambling Practice and Policy Pillars (RG3P) Framework , which provides a proposed structured approach to preventing and mitigating gambling harm. The framework is intended to serve as a future global benchmark for responsible gambling policies, awareness initiatives, treatment services and regulatory standards. It is designed to help both emerging and mature gambling markets implement proven player protection measures and continuously improve their approaches over time. The BGF recently adopted its UN report which was the culmination of work started in the BGF Collaborative Event in New York City in September 2025. Following on from this event the draft report went through two stakeholder consultations including a webinar in May 2026. The final report has been published and will redefine the Pillars framework for regulators, health official and governments alike.",
+        "dateline": "2026-10-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Better Gambling Forum (BGF) is a global initiative focused on strengthening player protection and reducing gambling-related harm through evidence-based policy and responsible gambling practices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Created as an initiative of the Brain Capital Alliance and developed in collaboration with international stakeholders including the G7/G20, United Nations and World Economic Forum, the forum aims to establish a common framework that regulators, operators, researchers, healthcare professionals and policymakers can use to improve player protection worldwide."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How the Better Gambling Forum is setting new standards",
+            "item": "https://cryptocasinomedia.com/press-releases/how-the-better-gambling-forum-is-setting-new-standards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40395240",
+    "slug": "how-the-better-gambling-forum-is-setting-new-standards-2026",
+    "title": "How the Better Gambling Forum is setting new standards",
+    "publishedAt": "2026-10-12T11:32:42Z",
+    "modifiedAt": "2026-10-12T11:32:42Z",
+    "dateline": "2026-10-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/better-gambling-forum-setting-new-standards/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/09/handshake-3629626_12808.jpg?v=3",
+    "excerpt": "After a year of the Better Gambling Forum’s public health approach to gambling, Intrepid Partners partner Wes Himes explains its mission.",
+    "lede": "The Better Gambling Forum (BGF) is a global initiative focused on strengthening player protection and reducing gambling-related harm through evidence-based policy and responsible gambling practices.",
+    "body": [
+      "The Better Gambling Forum (BGF) is a global initiative focused on strengthening player protection and reducing gambling-related harm through evidence-based policy and responsible gambling practices.",
+      "Created as an initiative of the Brain Capital Alliance and developed in collaboration with international stakeholders including the G7/G20, United Nations and World Economic Forum, the forum aims to establish a common framework that regulators, operators, researchers, healthcare professionals and policymakers can use to improve player protection worldwide.",
+      "At the heart of the forum’s work is the draft Responsible Gambling Practice and Policy Pillars (RG3P) Framework , which provides a proposed structured approach to preventing and mitigating gambling harm. The framework is intended to serve as a future global benchmark for responsible gambling policies, awareness initiatives, treatment services and regulatory standards.",
+      "It is designed to help both emerging and mature gambling markets implement proven player protection measures and continuously improve their approaches over time.",
+      "The BGF recently adopted its UN report which was the culmination of work started in the BGF Collaborative Event in New York City in September 2025.",
+      "Following on from this event the draft report went through two stakeholder consultations including a webinar in May 2026. The final report has been published and will redefine the Pillars framework for regulators, health official and governments alike."
+    ]
+  }
+}

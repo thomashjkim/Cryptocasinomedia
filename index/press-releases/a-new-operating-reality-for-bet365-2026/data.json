@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/data.json",
+  "title": "A new operating reality for bet365 — CryptoCasinoMedia",
+  "description": "bet365 is facing down two very different operational realities. In Europe, the recent announcement of 340 job losses across its Stoke-on-Trent headquarters, Malta and Gibraltar bases, makes it the fifth and final of the UK’s big gambling firms to announce job ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/maxresdefault-6aa2cdc38a1f3-6ae0723acf3c5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A new operating reality for bet365",
+        "description": "bet365 is facing down two very different operational realities. In Europe, the recent announcement of 340 job losses across its Stoke-on-Trent headquarters, Malta and Gibraltar bases, makes it the fifth and final of the UK’s big gambling firms to announce job ",
+        "datePublished": "2026-09-10T15:35:03Z",
+        "dateModified": "2026-09-10T15:35:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/maxresdefault-6aa2cdc38a1f3-6ae0723acf3c5.jpg?v=3",
+          "caption": "A new operating reality for bet365",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "bet365 is facing down two very different operational realities. In Europe, the recent announcement of 340 job losses across its Stoke-on-Trent headquarters, Malta and Gibraltar bases, makes it the fifth and final of the UK’s big gambling firms to announce job cuts following April’s Remote Gaming Duty increase. But in North America, the UK firm has been expanding into new markets in the US and Canada. So is this a sign of retrenchment in Europe? Or simply bet365 capitalising on new opportunities. On iGaming Daily , Fernando Noodt sat down with Canadian Gaming Business editor and SBC Americas senior business journalist Tom Nightingale and SBC News journalist Patrick Killeen to explore bet365 ‘s strategic shift and what it reveals about the global betting industry’s direction amid mounting regulatory pressure and emerging market opportunities. Killeen begins by pointing to the numbers: “340 is a big number, but when you look at the size of bet365 and take into consideration that it’s following a trend, not standing alone as it were.”",
+        "dateline": "2026-09-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "bet365 is facing down two very different operational realities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Europe, the recent announcement of 340 job losses across its Stoke-on-Trent headquarters, Malta and Gibraltar bases, makes it the fifth and final of the UK’s big gambling firms to announce job cuts following April’s Remote Gaming Duty increase."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A new operating reality for bet365",
+            "item": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53285582",
+    "slug": "a-new-operating-reality-for-bet365-2026",
+    "title": "A new operating reality for bet365",
+    "publishedAt": "2026-09-10T15:35:03Z",
+    "modifiedAt": "2026-09-10T15:35:03Z",
+    "dateline": "2026-09-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/09/10/bet365-gambling-tax/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/maxresdefault-6aa2cdc38a1f3-6ae0723acf3c5.jpg?v=3",
+    "excerpt": "bet365 is facing down two very different operational realities. In Europe, the recent announcement of 340 job losses across its Stoke-on-Trent headquarters, Malta and Gibraltar bases, makes it the fifth and final of the UK’s big gambling firms to announce job ",
+    "lede": "bet365 is facing down two very different operational realities.",
+    "body": [
+      "bet365 is facing down two very different operational realities.",
+      "In Europe, the recent announcement of 340 job losses across its Stoke-on-Trent headquarters, Malta and Gibraltar bases, makes it the fifth and final of the UK’s big gambling firms to announce job cuts following April’s Remote Gaming Duty increase.",
+      "But in North America, the UK firm has been expanding into new markets in the US and Canada.",
+      "So is this a sign of retrenchment in Europe? Or simply bet365 capitalising on new opportunities.",
+      "On iGaming Daily , Fernando Noodt sat down with Canadian Gaming Business editor and SBC Americas senior business journalist Tom Nightingale and SBC News journalist Patrick Killeen to explore bet365 ‘s strategic shift and what it reveals about the global betting industry’s direction amid mounting regulatory pressure and emerging market opportunities.",
+      "Killeen begins by pointing to the numbers: “340 is a big number, but when you look at the size of bet365 and take into consideration that it’s following a trend, not standing alone as it were.”"
+    ]
+  }
+}

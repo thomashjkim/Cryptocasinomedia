@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-us555m-in-september-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-us555m-in-september-2026/data.json",
+  "title": "Pennsylvania Gaming Revenue hits US$555m in September 2026 — CryptoCasinoMedia",
+  "description": "Online casino games produced US$249.3m, almost half of the state’s total, while retail table games fell 18 per cent.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/730a7168-c346-4669-b05f-9cbccebd7f38.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-us555m-in-september-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pennsylvania Gaming Revenue hits US$555m in September 2026",
+        "description": "Online casino games produced US$249.3m, almost half of the state’s total, while retail table games fell 18 per cent.",
+        "datePublished": "2026-10-26T13:59:42Z",
+        "dateModified": "2026-10-26T13:59:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-us555m-in-september-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/730a7168-c346-4669-b05f-9cbccebd7f38.jpg?v=3",
+          "caption": "Pennsylvania Gaming Revenue hits US$555m in September 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Online casino games produced US$249.3m, almost half of the state’s total, while retail table games fell 18 per cent. US.- Pennsylvania’s gaming market generated US$555.04m in September 2026, up 4.07 per cent from US$533.33m in the same month last year, according to the Pennsylvania Gaming Control Board (PGCB). The combined total included revenue from all forms of gaming and fantasy contests, with tax contributions reaching US$242.63m . Online casino gaming was the largest revenue source, generating US$249.3m , an increase of 6.82 per cent year on year. Online slots rose 8.99 per cent to US$197.4m, while online table games slipped 0.63 per cent to US$49.7m. Online poker revenue fell 1.76 per cent to US$2.27m. The igaming segment contributed US$114.9m in taxes. Hollywood Casino at Penn National Race Course led the online casino market with US$99m in revenue. Valley Forge Casino Resort followed with US$69.8m, ahead of Rivers Casino Philadelphia at US$38.5m. The sports betting handle fell 6.09 per cent year on year to US$798.7m. Taxable sports wagering revenue climbed 50.45 per cent to US$44.7m, with US$40.3m from online betting and US$4.4m from retail operations. The segment generated US$16.1m in tax revenue. Valley Forge Casino Resort recorded the highest revenue at US$15.8m, followed by Hollywood Casino at the Meadows with US$12.6m. On casino floors, retail slot revenue increased 2.44 per cent to US$196.2m . The number of slots stood at 24,523, up from 24,331 a year earlier. Retail table game revenue fell 18.07 per cent to US$60.2m while video gaming terminals at 72 truck stops produced US$3.18m, down 4.90 per cent, and fantasy contest revenue decreased 23.75 per cent to US$1.49m.",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Online casino games produced US$249.3m, almost half of the state’s total, while retail table games fell 18 per cent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Pennsylvania’s gaming market generated US$555.04m in September 2026, up 4.07 per cent from US$533.33m in the same month last year, according to the Pennsylvania Gaming Control Board (PGCB). The combined total included revenue from all forms of gaming and fantasy contests, with tax contributions reaching US$242.63m ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pennsylvania Gaming Revenue hits US$555m in September 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-us555m-in-september-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92410266",
+    "slug": "pennsylvania-gaming-revenue-hits-us555m-in-september-2026",
+    "title": "Pennsylvania Gaming Revenue hits US$555m in September 2026",
+    "publishedAt": "2026-10-26T13:59:42Z",
+    "modifiedAt": "2026-10-26T13:59:42Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pennsylvania-gaming-revenue-september",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/730a7168-c346-4669-b05f-9cbccebd7f38.jpg?v=3",
+    "excerpt": "Online casino games produced US$249.3m, almost half of the state’s total, while retail table games fell 18 per cent.",
+    "lede": "Online casino games produced US$249.3m, almost half of the state’s total, while retail table games fell 18 per cent.",
+    "body": [
+      "Online casino games produced US$249.3m, almost half of the state’s total, while retail table games fell 18 per cent.",
+      "US.- Pennsylvania’s gaming market generated US$555.04m in September 2026, up 4.07 per cent from US$533.33m in the same month last year, according to the Pennsylvania Gaming Control Board (PGCB). The combined total included revenue from all forms of gaming and fantasy contests, with tax contributions reaching US$242.63m .",
+      "Online casino gaming was the largest revenue source, generating US$249.3m , an increase of 6.82 per cent year on year. Online slots rose 8.99 per cent to US$197.4m, while online table games slipped 0.63 per cent to US$49.7m. Online poker revenue fell 1.76 per cent to US$2.27m. The igaming segment contributed US$114.9m in taxes.",
+      "Hollywood Casino at Penn National Race Course led the online casino market with US$99m in revenue. Valley Forge Casino Resort followed with US$69.8m, ahead of Rivers Casino Philadelphia at US$38.5m.",
+      "The sports betting handle fell 6.09 per cent year on year to US$798.7m. Taxable sports wagering revenue climbed 50.45 per cent to US$44.7m, with US$40.3m from online betting and US$4.4m from retail operations. The segment generated US$16.1m in tax revenue. Valley Forge Casino Resort recorded the highest revenue at US$15.8m, followed by Hollywood Casino at the Meadows with US$12.6m.",
+      "On casino floors, retail slot revenue increased 2.44 per cent to US$196.2m . The number of slots stood at 24,523, up from 24,331 a year earlier. Retail table game revenue fell 18.07 per cent to US$60.2m while video gaming terminals at 72 truck stops produced US$3.18m, down 4.90 per cent, and fantasy contest revenue decreased 23.75 per cent to US$1.49m."
+    ]
+  }
+}

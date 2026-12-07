@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-expected-to-be-removed-from-ftse100-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-expected-to-be-removed-from-ftse100-2026/data.json",
+  "title": "Entain expected to be removed from FTSE100 — CryptoCasinoMedia",
+  "description": "Analysts see Entain as one of the two companies most likely to be knocked out of the main London Stock Exchange index in the next reshuffle.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/f5952063-0cef-4b53-bfc6-49c179703157.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-expected-to-be-removed-from-ftse100-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain expected to be removed from FTSE100",
+        "description": "Analysts see Entain as one of the two companies most likely to be knocked out of the main London Stock Exchange index in the next reshuffle.",
+        "datePublished": "2026-08-27T19:01:20Z",
+        "dateModified": "2026-08-27T19:01:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-expected-to-be-removed-from-ftse100-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/f5952063-0cef-4b53-bfc6-49c179703157.jpg?v=3",
+          "caption": "Entain expected to be removed from FTSE100",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Analysts see Entain as one of the two companies most likely to be knocked out of the main London Stock Exchange index in the next reshuffle. UK.- Entain, the UK gambling operator behind the brands Coral and Ladbrokes , looks likely to be removed from London’s FTSE 100 index . City analysts expect the group to be shifted to the broader FTSE 250 in the September quarterly reshuffle of FTSE Russell’s indices alongside volume housing developer Persimmon . Entain has been part of the FTSE 100 since June 2020 , following GVC’s £4bn acquisition of Ladbrokes Coral in 2018, a landmark deal that contributed to a wave of consolidation across the gambling industry. The expected downgrade comes after a prolonged fall in Entain’s share price . The stock was trading down 2.7% today at around 516p. That’s almost 42 per cent below where it stood 12 months ago and around 70 per cent below its September 2021 spike when the company received a takeover offer from DraftKings. In the end, the US operator didn’t make a firm offer, and Entain’s stock has been on the decline since, with brief partial recoveries in early 2023 and mid 2025. Since the start of 2026, its share price has dropped by a third after ending 2025 at around 767p. The decline reflects general investor unease towards UK and European gambling operators amid regulatory pressures and higher tax burdens, while shareholders demand tighter cost controls and stronger profitability. FTSE-listed Evoke has seen a sharp recovery this year but is still down by around 20 per cent compared to 12 months ago, while Rank Group is down by 22 per cent. Flutter , which has moved its listing from London to New York, is down by almost 70 per cent since August 2025. In Britain, Remote Gaming Duty rose from 21 per cent to 40 per cent in April, and General Betting Duty on online betting is set to climb from 15 per cent to 25 per cent next April. Similar fiscal and regulatory pressures have been felt in the Netherlands, France and Germany.",
+        "dateline": "2026-08-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Analysts see Entain as one of the two companies most likely to be knocked out of the main London Stock Exchange index in the next reshuffle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Entain, the UK gambling operator behind the brands Coral and Ladbrokes , looks likely to be removed from London’s FTSE 100 index . City analysts expect the group to be shifted to the broader FTSE 250 in the September quarterly reshuffle of FTSE Russell’s indices alongside volume housing developer Persimmon ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain expected to be removed from FTSE100",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-expected-to-be-removed-from-ftse100-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-476549",
+    "slug": "entain-expected-to-be-removed-from-ftse100-2026",
+    "title": "Entain expected to be removed from FTSE100",
+    "publishedAt": "2026-08-27T19:01:20Z",
+    "modifiedAt": "2026-08-27T19:01:20Z",
+    "dateline": "2026-08-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/entain-expected-to-be-removed-from-ftse100",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/f5952063-0cef-4b53-bfc6-49c179703157.jpg?v=3",
+    "excerpt": "Analysts see Entain as one of the two companies most likely to be knocked out of the main London Stock Exchange index in the next reshuffle.",
+    "lede": "Analysts see Entain as one of the two companies most likely to be knocked out of the main London Stock Exchange index in the next reshuffle.",
+    "body": [
+      "Analysts see Entain as one of the two companies most likely to be knocked out of the main London Stock Exchange index in the next reshuffle.",
+      "UK.- Entain, the UK gambling operator behind the brands Coral and Ladbrokes , looks likely to be removed from London’s FTSE 100 index . City analysts expect the group to be shifted to the broader FTSE 250 in the September quarterly reshuffle of FTSE Russell’s indices alongside volume housing developer Persimmon .",
+      "Entain has been part of the FTSE 100 since June 2020 , following GVC’s £4bn acquisition of Ladbrokes Coral in 2018, a landmark deal that contributed to a wave of consolidation across the gambling industry. The expected downgrade comes after a prolonged fall in Entain’s share price . The stock was trading down 2.7% today at around 516p. That’s almost 42 per cent below where it stood 12 months ago and around 70 per cent below its September 2021 spike when the company received a takeover offer from DraftKings.",
+      "In the end, the US operator didn’t make a firm offer, and Entain’s stock has been on the decline since, with brief partial recoveries in early 2023 and mid 2025. Since the start of 2026, its share price has dropped by a third after ending 2025 at around 767p.",
+      "The decline reflects general investor unease towards UK and European gambling operators amid regulatory pressures and higher tax burdens, while shareholders demand tighter cost controls and stronger profitability. FTSE-listed Evoke has seen a sharp recovery this year but is still down by around 20 per cent compared to 12 months ago, while Rank Group is down by 22 per cent. Flutter , which has moved its listing from London to New York, is down by almost 70 per cent since August 2025.",
+      "In Britain, Remote Gaming Duty rose from 21 per cent to 40 per cent in April, and General Betting Duty on online betting is set to climb from 15 per cent to 25 per cent next April. Similar fiscal and regulatory pressures have been felt in the Netherlands, France and Germany."
+    ]
+  }
+}

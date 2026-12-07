@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/baltimore-sues-kalshi-polymarket-after-sportsbook-sweepstakes-cases-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/baltimore-sues-kalshi-polymarket-after-sportsbook-sweepstakes-cases-2026/data.json",
+  "title": "Baltimore Sues Kalshi, Polymarket After Sportsbook, Sweepstakes Cases — CryptoCasinoMedia",
+  "description": "The city alleges prediction market platforms misled Baltimore residents in violation of its Consumer Protection Ordinance. Baltimore has expanded its increasingly aggressive approach to gambling enforcement to prediction markets. The city filed lawsuits agains",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/baltimore-prediction-markets-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/baltimore-sues-kalshi-polymarket-after-sportsbook-sweepstakes-cases-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Baltimore Sues Kalshi, Polymarket After Sportsbook, Sweepstakes Cases",
+        "description": "The city alleges prediction market platforms misled Baltimore residents in violation of its Consumer Protection Ordinance. Baltimore has expanded its increasingly aggressive approach to gambling enforcement to prediction markets. The city filed lawsuits agains",
+        "datePublished": "2026-08-14T13:20:41Z",
+        "dateModified": "2026-08-14T13:20:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/baltimore-sues-kalshi-polymarket-after-sportsbook-sweepstakes-cases-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/baltimore-prediction-markets-.jpg?v=3",
+          "caption": "Baltimore Sues Kalshi, Polymarket After Sportsbook, Sweepstakes Cases",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The city alleges prediction market platforms misled Baltimore residents in violation of its Consumer Protection Ordinance. Baltimore has expanded its increasingly aggressive approach to gambling enforcement to prediction markets. The city filed lawsuits against Kalshi and Polymarket after previously taking legal action against major sportsbooks and sweepstakes casino operators. Mayor Brandon Scott and the City of Baltimore filed separate actions in Baltimore City Circuit Court on Aug. 13, accusing the prediction market operators of offering illegal sports wagering without the proper Maryland licenses. The Kalshi lawsuit also names Robinhood , Webull and Coinbase , which offer Kalshi event contracts through their respective platforms. Baltimore becomes the first U.S. municipality to sue prediction market operators. Detroit previously filed an amicus brief supporting Michigan regulators in Coinbase’s federal lawsuit. Baltimore’s prediction market lawsuits are the latest development in the city’s campaign against online gambling businesses under its Consumer Protection Ordinance (CPO). The city first sued DraftKings and FanDuel in April 2025 over alleged predatory sportsbook practices. Then, in March, it targeted six sweepstakes casino operators.",
+        "dateline": "2026-08-14 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The city alleges prediction market platforms misled Baltimore residents in violation of its Consumer Protection Ordinance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Baltimore has expanded its increasingly aggressive approach to gambling enforcement to prediction markets. The city filed lawsuits against Kalshi and Polymarket after previously taking legal action against major sportsbooks and sweepstakes casino operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Baltimore Sues Kalshi, Polymarket After Sportsbook, Sweepstakes Cases",
+            "item": "https://cryptocasinomedia.com/press-releases/baltimore-sues-kalshi-polymarket-after-sportsbook-sweepstakes-cases-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88473172",
+    "slug": "baltimore-sues-kalshi-polymarket-after-sportsbook-sweepstakes-cases-2026",
+    "title": "Baltimore Sues Kalshi, Polymarket After Sportsbook, Sweepstakes Cases",
+    "publishedAt": "2026-08-14T13:20:41Z",
+    "modifiedAt": "2026-08-14T13:20:41Z",
+    "dateline": "2026-08-14 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/187303/baltimore-lawsuits-kalshi-polymarket",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/baltimore-prediction-markets-.jpg?v=3",
+    "excerpt": "The city alleges prediction market platforms misled Baltimore residents in violation of its Consumer Protection Ordinance. Baltimore has expanded its increasingly aggressive approach to gambling enforcement to prediction markets. The city filed lawsuits agains",
+    "lede": "The city alleges prediction market platforms misled Baltimore residents in violation of its Consumer Protection Ordinance.",
+    "body": [
+      "The city alleges prediction market platforms misled Baltimore residents in violation of its Consumer Protection Ordinance.",
+      "Baltimore has expanded its increasingly aggressive approach to gambling enforcement to prediction markets. The city filed lawsuits against Kalshi and Polymarket after previously taking legal action against major sportsbooks and sweepstakes casino operators.",
+      "Mayor Brandon Scott and the City of Baltimore filed separate actions in Baltimore City Circuit Court on Aug. 13, accusing the prediction market operators of offering illegal sports wagering without the proper Maryland licenses.",
+      "The Kalshi lawsuit also names Robinhood , Webull and Coinbase , which offer Kalshi event contracts through their respective platforms.",
+      "Baltimore becomes the first U.S. municipality to sue prediction market operators. Detroit previously filed an amicus brief supporting Michigan regulators in Coinbase’s federal lawsuit.",
+      "Baltimore’s prediction market lawsuits are the latest development in the city’s campaign against online gambling businesses under its Consumer Protection Ordinance (CPO). The city first sued DraftKings and FanDuel in April 2025 over alleged predatory sportsbook practices. Then, in March, it targeted six sweepstakes casino operators."
+    ]
+  }
+}

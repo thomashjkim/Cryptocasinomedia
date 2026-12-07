@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lead-defendant-in-brooklyn-sports-betting-case-to-plead-guilty-ahead-of-nba-se-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lead-defendant-in-brooklyn-sports-betting-case-to-plead-guilty-ahead-of-nba-se-2026/data.json",
+  "title": "Lead defendant in Brooklyn sports betting case to plead guilty ahead of NBA season tip — CryptoCasinoMedia",
+  "description": "Eric Earnest, a defendant accused of providing confidential information on alleged tanking to a betting syndicate, is expected to plead guilty later this month.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/part-2-brooklyn-courthouse.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lead-defendant-in-brooklyn-sports-betting-case-to-plead-guilty-ahead-of-nba-se-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lead defendant in Brooklyn sports betting case to plead guilty ahead of NBA season tip",
+        "description": "Eric Earnest, a defendant accused of providing confidential information on alleged tanking to a betting syndicate, is expected to plead guilty later this month.",
+        "datePublished": "2026-10-08T21:02:00Z",
+        "dateModified": "2026-10-08T21:02:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lead-defendant-in-brooklyn-sports-betting-case-to-plead-guilty-ahead-of-nba-se-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/part-2-brooklyn-courthouse.jpg?v=3",
+          "caption": "Lead defendant in Brooklyn sports betting case to plead guilty ahead of NBA season tip",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Weeks before the start of the NBA regular season, a domino in the complex Brooklyn federal sports betting case has fallen. On Tuesday, the US Attorney’s Office for the Eastern District of New York announced that Eric Earnest intends to plead guilty in a case that has rocked the sport over the last 12 months. The announcement comes on the verge of the one-year anniversary of a sweeping indictment against Mafia figures, professional athletes and illegal poker entrepreneurs. Nicknamed “Spook”, according to court filings, Earnest is the lead defendant in a brazen scheme where a group of conspirators attempted to defraud several commercial sportsbooks, with multiple NBA players allegedly manipulating props on their statistical performance. Earnest, 54, is facing charges on conspiracy to commit wire fraud and conspiracy to commit money laundering. The hearing has been referred to US Magistrate Judge Joseph A. Marutollo, a judge who presided over several change of plea hearings in the comprehensive case. The hearing on 22 October will be held two days after the start of the NBA regular season. As it relates to the wire fraud charge, the government submitted an elements sheet to advise the court on the elements of the count. Overall, prosecutors identified four unnamed sportsbook operators that were allegedly defrauded by the scheme. A handful of former NBA players, including, Terry Rozier, Jontay Porter and Damon Jones, have also been indicted on charges related to the manipulation of outcomes on various wagers. “The defendant knowingly and willfully participated in the scheme or artifice to defraud, with knowledge of its fraudulent nature and with specific intent to defraud,” wrote Joseph Nocella, US Attorney for the Eastern District of New York, in a letter to Marutollo.",
+        "dateline": "2026-10-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Weeks before the start of the NBA regular season, a domino in the complex Brooklyn federal sports betting case has fallen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Tuesday, the US Attorney’s Office for the Eastern District of New York announced that Eric Earnest intends to plead guilty in a case that has rocked the sport over the last 12 months. The announcement comes on the verge of the one-year anniversary of a sweeping indictment against Mafia figures, professional athletes and illegal poker entrepreneurs."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lead defendant in Brooklyn sports betting case to plead guilty ahead of NBA season tip",
+            "item": "https://cryptocasinomedia.com/press-releases/lead-defendant-in-brooklyn-sports-betting-case-to-plead-guilty-ahead-of-nba-se-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81579678",
+    "slug": "lead-defendant-in-brooklyn-sports-betting-case-to-plead-guilty-ahead-of-nba-se-2026",
+    "title": "Lead defendant in Brooklyn sports betting case to plead guilty ahead of NBA season tip",
+    "publishedAt": "2026-10-08T21:02:00Z",
+    "modifiedAt": "2026-10-08T21:02:00Z",
+    "dateline": "2026-10-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/brooklyn-sports-betting-lead-defendant-to-plead-guilty/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/part-2-brooklyn-courthouse.jpg?v=3",
+    "excerpt": "Eric Earnest, a defendant accused of providing confidential information on alleged tanking to a betting syndicate, is expected to plead guilty later this month.",
+    "lede": "Weeks before the start of the NBA regular season, a domino in the complex Brooklyn federal sports betting case has fallen.",
+    "body": [
+      "Weeks before the start of the NBA regular season, a domino in the complex Brooklyn federal sports betting case has fallen.",
+      "On Tuesday, the US Attorney’s Office for the Eastern District of New York announced that Eric Earnest intends to plead guilty in a case that has rocked the sport over the last 12 months. The announcement comes on the verge of the one-year anniversary of a sweeping indictment against Mafia figures, professional athletes and illegal poker entrepreneurs.",
+      "Nicknamed “Spook”, according to court filings, Earnest is the lead defendant in a brazen scheme where a group of conspirators attempted to defraud several commercial sportsbooks, with multiple NBA players allegedly manipulating props on their statistical performance. Earnest, 54, is facing charges on conspiracy to commit wire fraud and conspiracy to commit money laundering.",
+      "The hearing has been referred to US Magistrate Judge Joseph A. Marutollo, a judge who presided over several change of plea hearings in the comprehensive case. The hearing on 22 October will be held two days after the start of the NBA regular season.",
+      "As it relates to the wire fraud charge, the government submitted an elements sheet to advise the court on the elements of the count. Overall, prosecutors identified four unnamed sportsbook operators that were allegedly defrauded by the scheme. A handful of former NBA players, including, Terry Rozier, Jontay Porter and Damon Jones, have also been indicted on charges related to the manipulation of outcomes on various wagers.",
+      "“The defendant knowingly and willfully participated in the scheme or artifice to defraud, with knowledge of its fraudulent nature and with specific intent to defraud,” wrote Joseph Nocella, US Attorney for the Eastern District of New York, in a letter to Marutollo."
+    ]
+  }
+}

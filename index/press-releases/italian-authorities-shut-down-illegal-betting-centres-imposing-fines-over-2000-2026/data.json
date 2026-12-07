@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italian-authorities-shut-down-illegal-betting-centres-imposing-fines-over-2000-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italian-authorities-shut-down-illegal-betting-centres-imposing-fines-over-2000-2026/data.json",
+  "title": "Italian authorities shut down illegal betting centres, imposing fines over €20,000 — CryptoCasinoMedia",
+  "description": "The devices seized included computer terminals that evaded the single national gaming levy (PREU).",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/max-fleischmann-4wci3yqawpi-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italian-authorities-shut-down-illegal-betting-centres-imposing-fines-over-2000-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italian authorities shut down illegal betting centres, imposing fines over €20,000",
+        "description": "The devices seized included computer terminals that evaded the single national gaming levy (PREU).",
+        "datePublished": "2026-07-27T11:19:24Z",
+        "dateModified": "2026-07-27T11:19:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italian-authorities-shut-down-illegal-betting-centres-imposing-fines-over-2000-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/max-fleischmann-4wci3yqawpi-unsplash-scaled.jpg?v=3",
+          "caption": "Italian authorities shut down illegal betting centres, imposing fines over €20,000",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In a coordinated crackdown on illegal gambling activities, authorities in Agrigento have shut down two clandestine betting collection centres and levied administrative fines exceeding €20,000 ($22,796). The operation, announced on Friday , was conducted by the Italian customs and gambling regulator (ADM) in collaboration with the Guardia di Finanza (GdF). Inspectors from ADM’s Sicily 6 office in Porto Empedocle and provincial units of the Guardia di Finanza carried out checks at 14 betting shops and gaming halls across several towns. These included Agrigento, Favara, Raffadali, Palma di Montechiaro, Campobello di Licata, Ribera and the Pelagie Islands. The sweep uncovered two premises operating as unlicensed betting collection centres. At one location in Porto Empedocle, officers seized two computer terminals that were not connected to the national gaming collection network. They also lacked required identification codes. This disconnection allowed the terminals to bypass the counters that are mandated to record stakes and plays. This potentially enabled the evasion of the single national gaming levy (PREU) linked to recorded turnover on gaming devices. The seizure of these devices prompted criminal referrals. The business owner linked to the Empedocle premises has been reported to the public prosecutor in Agrigento on suspicion of illegal betting operations.",
+        "dateline": "2026-07-27 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a coordinated crackdown on illegal gambling activities, authorities in Agrigento have shut down two clandestine betting collection centres and levied administrative fines exceeding €20,000 ($22,796)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The operation, announced on Friday , was conducted by the Italian customs and gambling regulator (ADM) in collaboration with the Guardia di Finanza (GdF)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italian authorities shut down illegal betting centres, imposing fines over €20,000",
+            "item": "https://cryptocasinomedia.com/press-releases/italian-authorities-shut-down-illegal-betting-centres-imposing-fines-over-2000-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56326273",
+    "slug": "italian-authorities-shut-down-illegal-betting-centres-imposing-fines-over-2000-2026",
+    "title": "Italian authorities shut down illegal betting centres, imposing fines over €20,000",
+    "publishedAt": "2026-07-27T11:19:24Z",
+    "modifiedAt": "2026-07-27T11:19:24Z",
+    "dateline": "2026-07-27 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/italian-authorities-shut-down-illegal-betting-centres-fines-20000/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/max-fleischmann-4wci3yqawpi-unsplash-scaled.jpg?v=3",
+    "excerpt": "The devices seized included computer terminals that evaded the single national gaming levy (PREU).",
+    "lede": "In a coordinated crackdown on illegal gambling activities, authorities in Agrigento have shut down two clandestine betting collection centres and levied administrative fines exceeding €20,000 ($22,796).",
+    "body": [
+      "In a coordinated crackdown on illegal gambling activities, authorities in Agrigento have shut down two clandestine betting collection centres and levied administrative fines exceeding €20,000 ($22,796).",
+      "The operation, announced on Friday , was conducted by the Italian customs and gambling regulator (ADM) in collaboration with the Guardia di Finanza (GdF).",
+      "Inspectors from ADM’s Sicily 6 office in Porto Empedocle and provincial units of the Guardia di Finanza carried out checks at 14 betting shops and gaming halls across several towns. These included Agrigento, Favara, Raffadali, Palma di Montechiaro, Campobello di Licata, Ribera and the Pelagie Islands.",
+      "The sweep uncovered two premises operating as unlicensed betting collection centres. At one location in Porto Empedocle, officers seized two computer terminals that were not connected to the national gaming collection network. They also lacked required identification codes.",
+      "This disconnection allowed the terminals to bypass the counters that are mandated to record stakes and plays. This potentially enabled the evasion of the single national gaming levy (PREU) linked to recorded turnover on gaming devices.",
+      "The seizure of these devices prompted criminal referrals. The business owner linked to the Empedocle premises has been reported to the public prosecutor in Agrigento on suspicion of illegal betting operations."
+    ]
+  }
+}

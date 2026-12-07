@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/delulu-gaming-takes-four-new-titles-to-sigma-world-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/delulu-gaming-takes-four-new-titles-to-sigma-world-2026/data.json",
+  "title": "DELULU Gaming takes four new titles to SiGMA World 2026 — CryptoCasinoMedia",
+  "description": "Operators and aggregators can see two unreleased slots before their November launch and meet the studio’s C-level executives at Fiera Roma.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/DELULU-SiGMA-World-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/delulu-gaming-takes-four-new-titles-to-sigma-world-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DELULU Gaming takes four new titles to SiGMA World 2026",
+        "description": "Operators and aggregators can see two unreleased slots before their November launch and meet the studio’s C-level executives at Fiera Roma.",
+        "datePublished": "2026-10-26T13:46:28Z",
+        "dateModified": "2026-10-26T13:46:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/delulu-gaming-takes-four-new-titles-to-sigma-world-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/DELULU-SiGMA-World-2026.jpg?v=3",
+          "caption": "DELULU Gaming takes four new titles to SiGMA World 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Operators and aggregators can see two unreleased slots before their November launch and meet the studio’s C-level executives at Fiera Roma. Press release.- DELULU Gaming is heading to SiGMA World in Rome with an expanded portfolio, two October releases, and an exclusive first look at Glam Cam and Stranger Farms, two new slots arriving in November. Operators and aggregators will get a first look at the studio’s upcoming releases and meet the team behind its growing gaming universe. From November 2–5, DELULU will be at Fiera Roma, Stand H6-6055 , presenting its latest games and giving industry partners an early introduction to the upcoming releases, their characters, visual concepts, and gameplay mechanics. Since entering the market in July, DELULU has expanded its presence to more than 500 operators across Europe and the CIS , with its games approaching 300,000 unique players . The studio’s portfolio has also gained visibility among streamers, providing further insight into how audiences respond to different game formats, features, and characters. October has already brought two very different additions to the DELULU line-up. Sweet Takes follows a mischievous Red Panda on a diamond heist, combining 40 fixed paylines with an x2 Diamond Wild and Scatter wins of up to 500x. MLK Pump! takes the familiar MLK character into the instant-game category, where players choose between three athletes with different risk profiles, activate optional pre-round features, and watch a three-stage weightlifting challenge unfold with a maximum potential win of 5,000x. But the biggest previews at SiGMA World will be the two November releases, Glam Cam and Stranger Farms , both scheduled to launch shortly after the summit.",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operators and aggregators can see two unreleased slots before their November launch and meet the studio’s C-level executives at Fiera Roma."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DELULU Gaming is heading to SiGMA World in Rome with an expanded portfolio, two October releases, and an exclusive first look at Glam Cam and Stranger Farms, two new slots arriving in November. Operators and aggregators will get a first look at the studio’s upcoming releases and meet the team behind its growing gaming universe."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DELULU Gaming takes four new titles to SiGMA World 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/delulu-gaming-takes-four-new-titles-to-sigma-world-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87636086",
+    "slug": "delulu-gaming-takes-four-new-titles-to-sigma-world-2026",
+    "title": "DELULU Gaming takes four new titles to SiGMA World 2026",
+    "publishedAt": "2026-10-26T13:46:28Z",
+    "modifiedAt": "2026-10-26T13:46:28Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/delulu-sigma-rome-new-slots",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/DELULU-SiGMA-World-2026.jpg?v=3",
+    "excerpt": "Operators and aggregators can see two unreleased slots before their November launch and meet the studio’s C-level executives at Fiera Roma.",
+    "lede": "Operators and aggregators can see two unreleased slots before their November launch and meet the studio’s C-level executives at Fiera Roma.",
+    "body": [
+      "Operators and aggregators can see two unreleased slots before their November launch and meet the studio’s C-level executives at Fiera Roma.",
+      "Press release.- DELULU Gaming is heading to SiGMA World in Rome with an expanded portfolio, two October releases, and an exclusive first look at Glam Cam and Stranger Farms, two new slots arriving in November. Operators and aggregators will get a first look at the studio’s upcoming releases and meet the team behind its growing gaming universe.",
+      "From November 2–5, DELULU will be at Fiera Roma, Stand H6-6055 , presenting its latest games and giving industry partners an early introduction to the upcoming releases, their characters, visual concepts, and gameplay mechanics.",
+      "Since entering the market in July, DELULU has expanded its presence to more than 500 operators across Europe and the CIS , with its games approaching 300,000 unique players . The studio’s portfolio has also gained visibility among streamers, providing further insight into how audiences respond to different game formats, features, and characters.",
+      "October has already brought two very different additions to the DELULU line-up. Sweet Takes follows a mischievous Red Panda on a diamond heist, combining 40 fixed paylines with an x2 Diamond Wild and Scatter wins of up to 500x. MLK Pump! takes the familiar MLK character into the instant-game category, where players choose between three athletes with different risk profiles, activate optional pre-round features, and watch a three-stage weightlifting challenge unfold with a maximum potential win of 5,000x.",
+      "But the biggest previews at SiGMA World will be the two November releases, Glam Cam and Stranger Farms , both scheduled to launch shortly after the summit."
+    ]
+  }
+}

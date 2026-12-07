@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-orders-kalshi-to-keep-operating-as-new-york-seeks-shutdown-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-orders-kalshi-to-keep-operating-as-new-york-seeks-shutdown-2026/data.json",
+  "title": "CFTC Orders Kalshi to Keep Operating as New York Seeks Shutdown — CryptoCasinoMedia",
+  "description": "The regulator says New York’s attempt to stop Kalshi from offering event contracts threatens to disrupt derivatives markets nationwide. The Commodity Futures Trading Commission (CFTC) has issued an emergency order to require Kalshi to continue operating in New",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/cftc-kalshi-new-york-wall-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-orders-kalshi-to-keep-operating-as-new-york-seeks-shutdown-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC Orders Kalshi to Keep Operating as New York Seeks Shutdown",
+        "description": "The regulator says New York’s attempt to stop Kalshi from offering event contracts threatens to disrupt derivatives markets nationwide. The Commodity Futures Trading Commission (CFTC) has issued an emergency order to require Kalshi to continue operating in New",
+        "datePublished": "2026-08-12T13:21:09Z",
+        "dateModified": "2026-08-12T13:21:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-orders-kalshi-to-keep-operating-as-new-york-seeks-shutdown-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/cftc-kalshi-new-york-wall-.jpg?v=3",
+          "caption": "CFTC Orders Kalshi to Keep Operating as New York Seeks Shutdown",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The regulator says New York’s attempt to stop Kalshi from offering event contracts threatens to disrupt derivatives markets nationwide. The Commodity Futures Trading Commission (CFTC) has issued an emergency order to require Kalshi to continue operating in New York, even if a state court rules that the platform must shut down operations in the state. The agency exercised its emergency authority under the Commodity Exchange Act (CEA) after Kalshi notified the regulator that a temporary restraining order (TRO) sought by New York Attorney General Letitia James could effectively halt its designated contract market (DCM). In its Aug. 11 order, the CFTC found the threat of a “sudden, unpredictable shut down” of Kalshi posed an “existential threat” to the Commission’s registrants, marketplaces and regulatory jurisdiction. Put simply, New York’s lawsuit threatens to prevent a CFTC-registered DCM from offering event contracts to anyone in the world,” the Commission wrote. The CFTC ordered Kalshi to “continue to perform its functions as an exchange in accordance with the CEA’s Core Principles and its normal practices.”",
+        "dateline": "2026-08-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The regulator says New York’s attempt to stop Kalshi from offering event contracts threatens to disrupt derivatives markets nationwide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Commodity Futures Trading Commission (CFTC) has issued an emergency order to require Kalshi to continue operating in New York, even if a state court rules that the platform must shut down operations in the state."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC Orders Kalshi to Keep Operating as New York Seeks Shutdown",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-orders-kalshi-to-keep-operating-as-new-york-seeks-shutdown-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64476443",
+    "slug": "cftc-orders-kalshi-to-keep-operating-as-new-york-seeks-shutdown-2026",
+    "title": "CFTC Orders Kalshi to Keep Operating as New York Seeks Shutdown",
+    "publishedAt": "2026-08-12T13:21:09Z",
+    "modifiedAt": "2026-08-12T13:21:09Z",
+    "dateline": "2026-08-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/185571/cftc-kalshi-new-york-market-emergency-order",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/cftc-kalshi-new-york-wall-.jpg?v=3",
+    "excerpt": "The regulator says New York’s attempt to stop Kalshi from offering event contracts threatens to disrupt derivatives markets nationwide. The Commodity Futures Trading Commission (CFTC) has issued an emergency order to require Kalshi to continue operating in New",
+    "lede": "The regulator says New York’s attempt to stop Kalshi from offering event contracts threatens to disrupt derivatives markets nationwide.",
+    "body": [
+      "The regulator says New York’s attempt to stop Kalshi from offering event contracts threatens to disrupt derivatives markets nationwide.",
+      "The Commodity Futures Trading Commission (CFTC) has issued an emergency order to require Kalshi to continue operating in New York, even if a state court rules that the platform must shut down operations in the state.",
+      "The agency exercised its emergency authority under the Commodity Exchange Act (CEA) after Kalshi notified the regulator that a temporary restraining order (TRO) sought by New York Attorney General Letitia James could effectively halt its designated contract market (DCM).",
+      "In its Aug. 11 order, the CFTC found the threat of a “sudden, unpredictable shut down” of Kalshi posed an “existential threat” to the Commission’s registrants, marketplaces and regulatory jurisdiction.",
+      "Put simply, New York’s lawsuit threatens to prevent a CFTC-registered DCM from offering event contracts to anyone in the world,” the Commission wrote.",
+      "The CFTC ordered Kalshi to “continue to perform its functions as an exchange in accordance with the CEA’s Core Principles and its normal practices.”"
+    ]
+  }
+}

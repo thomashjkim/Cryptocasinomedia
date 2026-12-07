@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/data.json",
+  "title": "Alea returns to SBC Summit Lisbon with two award nominations and a new live activation — CryptoCasinoMedia",
+  "description": "The company returns to SBC Summit Lisbon from September 29 to October 1 with two major award nominations, C-level speaking slots on emerging markets, and a new live booth activation.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Alea-SBC-SUMMIT-LISBON-2026-BOOTH-B213.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alea returns to SBC Summit Lisbon with two award nominations and a new live activation",
+        "description": "The company returns to SBC Summit Lisbon from September 29 to October 1 with two major award nominations, C-level speaking slots on emerging markets, and a new live booth activation.",
+        "datePublished": "2026-09-22T11:09:06Z",
+        "dateModified": "2026-09-22T11:09:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Alea-SBC-SUMMIT-LISBON-2026-BOOTH-B213.jpg?v=3",
+          "caption": "Alea returns to SBC Summit Lisbon with two award nominations and a new live activation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The company returns to SBC Summit Lisbon from September 29 to October 1 with two major award nominations, C-level speaking slots on emerging markets, and a new live booth activation. Press release.- Alea will return to SBC Summit Lisbon from 29 September to 1 October, with representatives from across the company available at Booth B213 . Founder Alexandre Tomic, CEO Jordi Sendra, CFO Juan Carlos Rovira, Head of Payments Karolis Dula, and Head of PR & Communications Märit von Stedingk will attend, alongside teams from Account Management, Partnerships, Marketing, and Business Development. During the summit, the Alea team will meet with operators, studios, and industry partners to discuss its aggregation solution, including Alea Jackpot and Alea Pay . Alea arrives in Lisbon after being shortlisted for Aggregator of the Year and Employer of the Year (Supplier) at the SBC Awards. The nominations follow Alexandre Tomic’s Leader of the Year win at the SBC Awards in Malta earlier this year. Alea will also take part in several sessions throughout the summit, covering sweepstakes, branding, and the development of Brazil’s regulated market.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company returns to SBC Summit Lisbon from September 29 to October 1 with two major award nominations, C-level speaking slots on emerging markets, and a new live booth activation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Alea will return to SBC Summit Lisbon from 29 September to 1 October, with representatives from across the company available at Booth B213 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alea returns to SBC Summit Lisbon with two award nominations and a new live activation",
+            "item": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60169943",
+    "slug": "alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026",
+    "title": "Alea returns to SBC Summit Lisbon with two award nominations and a new live activation",
+    "publishedAt": "2026-09-22T11:09:06Z",
+    "modifiedAt": "2026-09-22T11:09:06Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-activation",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Alea-SBC-SUMMIT-LISBON-2026-BOOTH-B213.jpg?v=3",
+    "excerpt": "The company returns to SBC Summit Lisbon from September 29 to October 1 with two major award nominations, C-level speaking slots on emerging markets, and a new live booth activation.",
+    "lede": "The company returns to SBC Summit Lisbon from September 29 to October 1 with two major award nominations, C-level speaking slots on emerging markets, and a new live booth activation.",
+    "body": [
+      "The company returns to SBC Summit Lisbon from September 29 to October 1 with two major award nominations, C-level speaking slots on emerging markets, and a new live booth activation.",
+      "Press release.- Alea will return to SBC Summit Lisbon from 29 September to 1 October, with representatives from across the company available at Booth B213 .",
+      "Founder Alexandre Tomic, CEO Jordi Sendra, CFO Juan Carlos Rovira, Head of Payments Karolis Dula, and Head of PR & Communications Märit von Stedingk will attend, alongside teams from Account Management, Partnerships, Marketing, and Business Development.",
+      "During the summit, the Alea team will meet with operators, studios, and industry partners to discuss its aggregation solution, including Alea Jackpot and Alea Pay .",
+      "Alea arrives in Lisbon after being shortlisted for Aggregator of the Year and Employer of the Year (Supplier) at the SBC Awards. The nominations follow Alexandre Tomic’s Leader of the Year win at the SBC Awards in Malta earlier this year.",
+      "Alea will also take part in several sessions throughout the summit, covering sweepstakes, branding, and the development of Brazil’s regulated market."
+    ]
+  }
+}

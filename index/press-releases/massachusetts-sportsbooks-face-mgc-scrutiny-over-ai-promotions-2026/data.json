@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/data.json",
+  "title": "Massachusetts sportsbooks face MGC scrutiny over AI promotions — CryptoCasinoMedia",
+  "description": "The Massachusetts Gaming Commission is questioning seven sportsbooks about AI promotions, customer data and safeguards for harmful betting.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/massachusetts-sportsbooks-ai-promotions-scrutiny.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts sportsbooks face MGC scrutiny over AI promotions",
+        "description": "The Massachusetts Gaming Commission is questioning seven sportsbooks about AI promotions, customer data and safeguards for harmful betting.",
+        "datePublished": "2026-10-15T08:11:33Z",
+        "dateModified": "2026-10-15T08:11:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/massachusetts-sportsbooks-ai-promotions-scrutiny.webp?v=3",
+          "caption": "Massachusetts sportsbooks face MGC scrutiny over AI promotions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Massachusetts Gaming Commission (MGC) has given the state’s seven licensed mobile sportsbooks until November 3 to answer questions about their use of artificial intelligence and machine learning. The eight-category inquiry examines whether automated systems shape marketing and promotions, including for customers showing potentially harmful betting behaviour. Executive Director Dean Serpa sent the questionnaire, dated October 9 , to each of the seven operators. It asks whether they use AI, machine learning, algorithms, automated decision-making or similar technologies for marketing, promotions or customer engagement. Where such systems are used, operators are asked to identify each model, tool or algorithm, explain its purpose and say whether it was developed internally or supplied by a third party. The commission also wants to know whether the systems make decisions about individual customers, groups of customers or both. The questions extend to the data used by those systems and how they determine who receives marketing, which offer a customer gets, and when or how often communications are sent. The questionnaire also covers behavioural targeting and optimisation, responsible-gambling or potential-harm assessments, decision-making and human oversight. A central issue is whether a system can trigger an offer or marketing message based on a customer’s recent betting activity, losses, deposits or other account activity. Serpa also asks whether increased losses, more frequent wagering or other potentially harmful behaviour can make a customer more likely to receive a promotion. Operators answering no are asked to describe the controls that prevent those factors from influencing offers. The questionnaire puts into practice a review announced at the commission’s September 24 meeting. Chair Jordan Maynard said the MGC would examine each licensed sportsbook’s use of AI and its effect on customers in Massachusetts.",
+        "dateline": "2026-10-15 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Massachusetts Gaming Commission (MGC) has given the state’s seven licensed mobile sportsbooks until November 3 to answer questions about their use of artificial intelligence and machine learning. The eight-category inquiry examines whether automated systems shape marketing and promotions, including for customers showing potentially harmful betting behaviour."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Executive Director Dean Serpa sent the questionnaire, dated October 9 , to each of the seven operators. It asks whether they use AI, machine learning, algorithms, automated decision-making or similar technologies for marketing, promotions or customer engagement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts sportsbooks face MGC scrutiny over AI promotions",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92633240",
+    "slug": "massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026",
+    "title": "Massachusetts sportsbooks face MGC scrutiny over AI promotions",
+    "publishedAt": "2026-10-15T08:11:33Z",
+    "modifiedAt": "2026-10-15T08:11:33Z",
+    "dateline": "2026-10-15 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/15/ai-promotions-massachusetts/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/massachusetts-sportsbooks-ai-promotions-scrutiny.webp?v=3",
+    "excerpt": "The Massachusetts Gaming Commission is questioning seven sportsbooks about AI promotions, customer data and safeguards for harmful betting.",
+    "lede": "The Massachusetts Gaming Commission (MGC) has given the state’s seven licensed mobile sportsbooks until November 3 to answer questions about their use of artificial intelligence and machine learning. The eight-category inquiry examines whether automated systems shape marketing and promotions, including for customers showing potentially harmful betting behaviour.",
+    "body": [
+      "The Massachusetts Gaming Commission (MGC) has given the state’s seven licensed mobile sportsbooks until November 3 to answer questions about their use of artificial intelligence and machine learning. The eight-category inquiry examines whether automated systems shape marketing and promotions, including for customers showing potentially harmful betting behaviour.",
+      "Executive Director Dean Serpa sent the questionnaire, dated October 9 , to each of the seven operators. It asks whether they use AI, machine learning, algorithms, automated decision-making or similar technologies for marketing, promotions or customer engagement.",
+      "Where such systems are used, operators are asked to identify each model, tool or algorithm, explain its purpose and say whether it was developed internally or supplied by a third party. The commission also wants to know whether the systems make decisions about individual customers, groups of customers or both.",
+      "The questions extend to the data used by those systems and how they determine who receives marketing, which offer a customer gets, and when or how often communications are sent. The questionnaire also covers behavioural targeting and optimisation, responsible-gambling or potential-harm assessments, decision-making and human oversight.",
+      "A central issue is whether a system can trigger an offer or marketing message based on a customer’s recent betting activity, losses, deposits or other account activity. Serpa also asks whether increased losses, more frequent wagering or other potentially harmful behaviour can make a customer more likely to receive a promotion. Operators answering no are asked to describe the controls that prevent those factors from influencing offers.",
+      "The questionnaire puts into practice a review announced at the commission’s September 24 meeting. Chair Jordan Maynard said the MGC would examine each licensed sportsbook’s use of AI and its effect on customers in Massachusetts."
+    ]
+  }
+}

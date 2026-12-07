@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/international-recognition-1xbet-honored-with-an-award-at-the-sbc-awards-in-lis-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/international-recognition-1xbet-honored-with-an-award-at-the-sbc-awards-in-lis-2026/data.json",
+  "title": "International recognition: 1xBet honored with an award at the SBC Awards in Lisbon! — CryptoCasinoMedia",
+  "description": "Press release.- Lisbon hosted one of the year’s most important ceremonies for the global igaming industry – the 2026 SBC Awards. The awards traditionally recognise companies and projects that have significantly influenced market development and set benchmarks ",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/1xBet-SBC-SUMMIT-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/international-recognition-1xbet-honored-with-an-award-at-the-sbc-awards-in-lis-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "International recognition: 1xBet honored with an award at the SBC Awards in Lisbon!",
+        "description": "Press release.- Lisbon hosted one of the year’s most important ceremonies for the global igaming industry – the 2026 SBC Awards. The awards traditionally recognise companies and projects that have significantly influenced market development and set benchmarks ",
+        "datePublished": "2026-10-02T10:48:08Z",
+        "dateModified": "2026-10-02T10:48:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/international-recognition-1xbet-honored-with-an-award-at-the-sbc-awards-in-lis-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/1xBet-SBC-SUMMIT-2026.jpg?v=3",
+          "caption": "International recognition: 1xBet honored with an award at the SBC Awards in Lisbon!",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Press release.- Lisbon hosted one of the year’s most important ceremonies for the global igaming industry – the 2026 SBC Awards. The awards traditionally recognise companies and projects that have significantly influenced market development and set benchmarks in key areas of the industry over the season. In 2026, 1xBet once again took home an award: the brand won in the Marketing Campaign of the Year category. The company reaffirmed its status as a global player by receiving well-deserved recognition from the professional community. Winning this award demonstrates the brand’s highly effective creative strategy and its expertise in engaging a multi-million-strong audience worldwide. Large-scale promo campaigns, collaborations with professional sports stars, and partnerships with leading football clubs such as FC Barcelona, PSG, and others set a high standard for content in the media landscape. Behind large-scale campaigns is the hard work of the brand team: strategy, creative, regional marketing, partner collaboration, and an understanding of how to adapt a single idea for different markets. This ability to combine global scale with local nuances is becoming increasingly essential for major igaming companies. The SBC Awards recognition is a testament to how well-executed marketing translates into loyalty from millions of users and growth in business metrics for both 1xBet’s partners and the company itself. Winning an SBC Award is a remarkable achievement for 1xBet, as recognised at the ceremony in Lisbon. This success is the result of the coordinated efforts of a large team of professionals and the unwavering trust of millions of players and partners worldwide.",
+        "dateline": "2026-10-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Lisbon hosted one of the year’s most important ceremonies for the global igaming industry – the 2026 SBC Awards. The awards traditionally recognise companies and projects that have significantly influenced market development and set benchmarks in key areas of the industry over the season."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In 2026, 1xBet once again took home an award: the brand won in the Marketing Campaign of the Year category. The company reaffirmed its status as a global player by receiving well-deserved recognition from the professional community."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "International recognition: 1xBet honored with an award at the SBC Awards in Lisbon!",
+            "item": "https://cryptocasinomedia.com/press-releases/international-recognition-1xbet-honored-with-an-award-at-the-sbc-awards-in-lis-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-9567713",
+    "slug": "international-recognition-1xbet-honored-with-an-award-at-the-sbc-awards-in-lis-2026",
+    "title": "International recognition: 1xBet honored with an award at the SBC Awards in Lisbon!",
+    "publishedAt": "2026-10-02T10:48:08Z",
+    "modifiedAt": "2026-10-02T10:48:08Z",
+    "dateline": "2026-10-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/international-recognition-1xbet-honored-with-an-award-at-the-sbc-awards-in-lisbon",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/1xBet-SBC-SUMMIT-2026.jpg?v=3",
+    "excerpt": "Press release.- Lisbon hosted one of the year’s most important ceremonies for the global igaming industry – the 2026 SBC Awards. The awards traditionally recognise companies and projects that have significantly influenced market development and set benchmarks ",
+    "lede": "Press release.- Lisbon hosted one of the year’s most important ceremonies for the global igaming industry – the 2026 SBC Awards. The awards traditionally recognise companies and projects that have significantly influenced market development and set benchmarks in key areas of the industry over the season.",
+    "body": [
+      "Press release.- Lisbon hosted one of the year’s most important ceremonies for the global igaming industry – the 2026 SBC Awards. The awards traditionally recognise companies and projects that have significantly influenced market development and set benchmarks in key areas of the industry over the season.",
+      "In 2026, 1xBet once again took home an award: the brand won in the Marketing Campaign of the Year category. The company reaffirmed its status as a global player by receiving well-deserved recognition from the professional community.",
+      "Winning this award demonstrates the brand’s highly effective creative strategy and its expertise in engaging a multi-million-strong audience worldwide. Large-scale promo campaigns, collaborations with professional sports stars, and partnerships with leading football clubs such as FC Barcelona, PSG, and others set a high standard for content in the media landscape.",
+      "Behind large-scale campaigns is the hard work of the brand team: strategy, creative, regional marketing, partner collaboration, and an understanding of how to adapt a single idea for different markets. This ability to combine global scale with local nuances is becoming increasingly essential for major igaming companies.",
+      "The SBC Awards recognition is a testament to how well-executed marketing translates into loyalty from millions of users and growth in business metrics for both 1xBet’s partners and the company itself.",
+      "Winning an SBC Award is a remarkable achievement for 1xBet, as recognised at the ceremony in Lisbon. This success is the result of the coordinated efforts of a large team of professionals and the unwavering trust of millions of players and partners worldwide."
+    ]
+  }
+}

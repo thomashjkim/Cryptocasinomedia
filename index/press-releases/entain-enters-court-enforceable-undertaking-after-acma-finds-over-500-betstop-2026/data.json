@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-enters-court-enforceable-undertaking-after-acma-finds-over-500-betstop-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-enters-court-enforceable-undertaking-after-acma-finds-over-500-betstop-2026/data.json",
+  "title": "Entain enters court-enforceable undertaking after ACMA finds over 500 BetStop breaches — CryptoCasinoMedia",
+  "description": "The Australian Communications and Media Authority (ACMA) found that Entain opened accounts for, and provided wagering services to, individuals registered with the national self-exclusion register.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-sora-shimazaki-5668481-2-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-enters-court-enforceable-undertaking-after-acma-finds-over-500-betstop-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain enters court-enforceable undertaking after ACMA finds over 500 BetStop breaches",
+        "description": "The Australian Communications and Media Authority (ACMA) found that Entain opened accounts for, and provided wagering services to, individuals registered with the national self-exclusion register.",
+        "datePublished": "2026-05-06T09:51:50Z",
+        "dateModified": "2026-05-06T09:51:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-enters-court-enforceable-undertaking-after-acma-finds-over-500-betstop-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-sora-shimazaki-5668481-2-scaled.jpg?v=3",
+          "caption": "Entain enters court-enforceable undertaking after ACMA finds over 500 BetStop breaches",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Entain Group Pty Ltd, the parent company of Australian wagering brands Ladbrokes AU and Neds AU, has entered into an 18-month court-enforceable undertaking with the Australian Communications and Media Authority (ACMA). This follows an investigation that uncovered more than 500 breaches of national self-exclusion rules. The ACMA investigation was activated following seven consumer complaints and an internal review of 50 customers registered with BetStop. The ACMA found that Entain opened accounts for, and provided wagering services to, individuals registered with BetStop, the National Self-Exclusion Register (NSER). They also found the parent company had failed to close accounts for customers who had self-excluded. According to Australian regulations, wagering providers must close registrants’ accounts as soon as practicable once the person signs up to BetStop. In addition to account management, the investigation also found that Entain sent out 23 regulated electronic promotional messages lacking mandatory BetStop promotion content.",
+        "dateline": "2026-05-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain Group Pty Ltd, the parent company of Australian wagering brands Ladbrokes AU and Neds AU, has entered into an 18-month court-enforceable undertaking with the Australian Communications and Media Authority (ACMA)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This follows an investigation that uncovered more than 500 breaches of national self-exclusion rules."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain enters court-enforceable undertaking after ACMA finds over 500 BetStop breaches",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-enters-court-enforceable-undertaking-after-acma-finds-over-500-betstop-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-21418512",
+    "slug": "entain-enters-court-enforceable-undertaking-after-acma-finds-over-500-betstop-2026",
+    "title": "Entain enters court-enforceable undertaking after ACMA finds over 500 BetStop breaches",
+    "publishedAt": "2026-05-06T09:51:50Z",
+    "modifiedAt": "2026-05-06T09:51:50Z",
+    "dateline": "2026-05-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/entain-court-enforce-undertaking-over-betstop-breaches/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-sora-shimazaki-5668481-2-scaled.jpg?v=3",
+    "excerpt": "The Australian Communications and Media Authority (ACMA) found that Entain opened accounts for, and provided wagering services to, individuals registered with the national self-exclusion register.",
+    "lede": "Entain Group Pty Ltd, the parent company of Australian wagering brands Ladbrokes AU and Neds AU, has entered into an 18-month court-enforceable undertaking with the Australian Communications and Media Authority (ACMA).",
+    "body": [
+      "Entain Group Pty Ltd, the parent company of Australian wagering brands Ladbrokes AU and Neds AU, has entered into an 18-month court-enforceable undertaking with the Australian Communications and Media Authority (ACMA).",
+      "This follows an investigation that uncovered more than 500 breaches of national self-exclusion rules.",
+      "The ACMA investigation was activated following seven consumer complaints and an internal review of 50 customers registered with BetStop.",
+      "The ACMA found that Entain opened accounts for, and provided wagering services to, individuals registered with BetStop, the National Self-Exclusion Register (NSER). They also found the parent company had failed to close accounts for customers who had self-excluded.",
+      "According to Australian regulations, wagering providers must close registrants’ accounts as soon as practicable once the person signs up to BetStop.",
+      "In addition to account management, the investigation also found that Entain sent out 23 regulated electronic promotional messages lacking mandatory BetStop promotion content."
+    ]
+  }
+}

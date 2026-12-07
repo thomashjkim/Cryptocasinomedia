@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tennessee-and-oklahoma-senates-pass-bills-targeting-sweepstakes-casinos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tennessee-and-oklahoma-senates-pass-bills-targeting-sweepstakes-casinos-2026/data.json",
+  "title": "Tennessee and Oklahoma Senates Pass Bills Targeting Sweepstakes Casinos — CryptoCasinoMedia",
+  "description": "The Tennessee and Oklahoma Senates have passed bills targeting dual-currency sweepstakes casinos, accelerating a widening state-level crackdown on unregulated online gaming platforms. The Tennessee and Oklahoma Senates have passed bills targeting sweepstakes c",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/oklahoma-state-capitol-sweepstakes-casino-115521.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tennessee-and-oklahoma-senates-pass-bills-targeting-sweepstakes-casinos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tennessee and Oklahoma Senates Pass Bills Targeting Sweepstakes Casinos",
+        "description": "The Tennessee and Oklahoma Senates have passed bills targeting dual-currency sweepstakes casinos, accelerating a widening state-level crackdown on unregulated online gaming platforms. The Tennessee and Oklahoma Senates have passed bills targeting sweepstakes c",
+        "datePublished": "2026-03-03T08:02:33Z",
+        "dateModified": "2026-03-03T08:02:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tennessee-and-oklahoma-senates-pass-bills-targeting-sweepstakes-casinos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/oklahoma-state-capitol-sweepstakes-casino-115521.jpg?v=3",
+          "caption": "Tennessee and Oklahoma Senates Pass Bills Targeting Sweepstakes Casinos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The Tennessee and Oklahoma Senates have passed bills targeting dual-currency sweepstakes casinos, accelerating a widening state-level crackdown on unregulated online gaming platforms. The Tennessee and Oklahoma Senates have passed bills targeting sweepstakes casinos. The votes mark the latest escalation in a rapidly expanding state-level crackdown on unregulated dual-currency platforms. In Tennessee, Senate Bill 2136 takes a consumer protection approach. It adds new provisions within the Tennessee Consumer Protection Act. The bill defines an “online sweepstakes game” as gambling conducted online that: “Utilizes a virtual-currency system allowing a player to… Exchange the currency for a prize, award, cash, or cash equivalent, or the chance to win a prize, award, cash, or cash equivalent.” “Gambling; the operation or possession of gambling devices; and the operation, conducting, or commercial promoting of online sweepstakes games and other forms of online or app-based gambling are unlawful and are offenses against the public health, safety, and welfare of this state.” The bill classifies violations as unfair or deceptive acts under the Tennessee Consumer Protection Act. This structure empowers the attorney general with “the tools to properly investigate violations of law, including illegal gambling.”",
+        "dateline": "2026-03-03 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Oklahoma",
+            "sameAs": "https://en.wikipedia.org/wiki/Oklahoma"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Tennessee and Oklahoma Senates have passed bills targeting dual-currency sweepstakes casinos, accelerating a widening state-level crackdown on unregulated online gaming platforms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Tennessee and Oklahoma Senates have passed bills targeting sweepstakes casinos. The votes mark the latest escalation in a rapidly expanding state-level crackdown on unregulated dual-currency platforms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tennessee and Oklahoma Senates Pass Bills Targeting Sweepstakes Casinos",
+            "item": "https://cryptocasinomedia.com/press-releases/tennessee-and-oklahoma-senates-pass-bills-targeting-sweepstakes-casinos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7116000",
+    "slug": "tennessee-and-oklahoma-senates-pass-bills-targeting-sweepstakes-casinos-2026",
+    "title": "Tennessee and Oklahoma Senates Pass Bills Targeting Sweepstakes Casinos",
+    "publishedAt": "2026-03-03T08:02:33Z",
+    "modifiedAt": "2026-03-03T08:02:33Z",
+    "dateline": "2026-03-03 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/115520/tennessee-oklahoma-sweepstakes-casino-bills-senate",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/oklahoma-state-capitol-sweepstakes-casino-115521.jpg?v=3",
+    "excerpt": "The Tennessee and Oklahoma Senates have passed bills targeting dual-currency sweepstakes casinos, accelerating a widening state-level crackdown on unregulated online gaming platforms. The Tennessee and Oklahoma Senates have passed bills targeting sweepstakes c",
+    "lede": "The Tennessee and Oklahoma Senates have passed bills targeting dual-currency sweepstakes casinos, accelerating a widening state-level crackdown on unregulated online gaming platforms.",
+    "body": [
+      "The Tennessee and Oklahoma Senates have passed bills targeting dual-currency sweepstakes casinos, accelerating a widening state-level crackdown on unregulated online gaming platforms.",
+      "The Tennessee and Oklahoma Senates have passed bills targeting sweepstakes casinos. The votes mark the latest escalation in a rapidly expanding state-level crackdown on unregulated dual-currency platforms.",
+      "In Tennessee, Senate Bill 2136 takes a consumer protection approach. It adds new provisions within the Tennessee Consumer Protection Act. The bill defines an “online sweepstakes game” as gambling conducted online that:",
+      "“Utilizes a virtual-currency system allowing a player to… Exchange the currency for a prize, award, cash, or cash equivalent, or the chance to win a prize, award, cash, or cash equivalent.”",
+      "“Gambling; the operation or possession of gambling devices; and the operation, conducting, or commercial promoting of online sweepstakes games and other forms of online or app-based gambling are unlawful and are offenses against the public health, safety, and welfare of this state.”",
+      "The bill classifies violations as unfair or deceptive acts under the Tennessee Consumer Protection Act. This structure empowers the attorney general with “the tools to properly investigate violations of law, including illegal gambling.”"
+    ]
+  }
+}

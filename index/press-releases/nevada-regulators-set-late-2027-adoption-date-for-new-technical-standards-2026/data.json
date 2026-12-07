@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/data.json",
+  "title": "Nevada regulators set late 2027 adoption date for new technical standards — CryptoCasinoMedia",
+  "description": "Proposed changes to Nevada’s technical standards will likely take effect next October after a first hearing before regulators this week.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/technology-vehicle-airline-machine-cockpit-slot-machine-962358-pxhere.com2_.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada regulators set late 2027 adoption date for new technical standards",
+        "description": "Proposed changes to Nevada’s technical standards will likely take effect next October after a first hearing before regulators this week.",
+        "datePublished": "2026-10-08T00:22:14Z",
+        "dateModified": "2026-10-08T00:22:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/technology-vehicle-airline-machine-cockpit-slot-machine-962358-pxhere.com2_.jpg?v=3",
+          "caption": "Nevada regulators set late 2027 adoption date for new technical standards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sweeping updates to Nevada’s technical standards for gaming equipment and systems could take effect as soon as 1 October 2027, after the Nevada Gaming Control Board considered the extensive changes at its meeting Wednesday. A total of ten revised standards were presented by Jeremy Eberwein, chief of the board’s technology division. Three of the standards – Standards 3, 5 and 6 – were updated versions of existing language while Standards 7-13 were newly drafted for the first time. The documents lay out protocols for a range of products and systems, including slots, race and sportsbooks, bingo and more. The goal of the process is to clarify and compile technical information in one place. Currently, stakeholders consult Nevada’s Minimum Internal Control Standards (MICs), industry notices and other sources for technical guidance, which can be cumbersome and unclear at times. Eberwein and his team prioritised the front-end work of compiling the information in hopes of streamlining future matters for licencees and the board. “The goal of these standards was primarily to take technical requirements from the MICs and consolidate them with policies, industry notices and clarifications from the past 15 years into a more concise source,” Eberwein said during his presentation. First drafts of the standards were posted by the board earlier this year , and Eberwein noted changes to the drafts that licencees had requested. After hearing the new drafts with the anticipated tweaks, the board opted to repost the revised set for public comment by 15 November while keeping the proposed 1 October 2027 adoption date. Innovation and technology have been points of emphasis for the board since Chairman Mike Dreitzer assumed the role last year. With experience at suppliers like Gaming Arts and testing labs like BMM, Dreitzer is intimately familiar with gaming technology and told iGB in January that the “lack of regulatory consistency” was a chief concern with regard to approvals and new products.",
+        "dateline": "2026-10-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sweeping updates to Nevada’s technical standards for gaming equipment and systems could take effect as soon as 1 October 2027, after the Nevada Gaming Control Board considered the extensive changes at its meeting Wednesday."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A total of ten revised standards were presented by Jeremy Eberwein, chief of the board’s technology division. Three of the standards – Standards 3, 5 and 6 – were updated versions of existing language while Standards 7-13 were newly drafted for the first time. The documents lay out protocols for a range of products and systems, including slots, race and sportsbooks, bingo and more."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada regulators set late 2027 adoption date for new technical standards",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44637555",
+    "slug": "nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026",
+    "title": "Nevada regulators set late 2027 adoption date for new technical standards",
+    "publishedAt": "2026-10-08T00:22:14Z",
+    "modifiedAt": "2026-10-08T00:22:14Z",
+    "dateline": "2026-10-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/technical-standards-updates-ngcb-october-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/technology-vehicle-airline-machine-cockpit-slot-machine-962358-pxhere.com2_.jpg?v=3",
+    "excerpt": "Proposed changes to Nevada’s technical standards will likely take effect next October after a first hearing before regulators this week.",
+    "lede": "Sweeping updates to Nevada’s technical standards for gaming equipment and systems could take effect as soon as 1 October 2027, after the Nevada Gaming Control Board considered the extensive changes at its meeting Wednesday.",
+    "body": [
+      "Sweeping updates to Nevada’s technical standards for gaming equipment and systems could take effect as soon as 1 October 2027, after the Nevada Gaming Control Board considered the extensive changes at its meeting Wednesday.",
+      "A total of ten revised standards were presented by Jeremy Eberwein, chief of the board’s technology division. Three of the standards – Standards 3, 5 and 6 – were updated versions of existing language while Standards 7-13 were newly drafted for the first time. The documents lay out protocols for a range of products and systems, including slots, race and sportsbooks, bingo and more.",
+      "The goal of the process is to clarify and compile technical information in one place. Currently, stakeholders consult Nevada’s Minimum Internal Control Standards (MICs), industry notices and other sources for technical guidance, which can be cumbersome and unclear at times. Eberwein and his team prioritised the front-end work of compiling the information in hopes of streamlining future matters for licencees and the board.",
+      "“The goal of these standards was primarily to take technical requirements from the MICs and consolidate them with policies, industry notices and clarifications from the past 15 years into a more concise source,” Eberwein said during his presentation.",
+      "First drafts of the standards were posted by the board earlier this year , and Eberwein noted changes to the drafts that licencees had requested. After hearing the new drafts with the anticipated tweaks, the board opted to repost the revised set for public comment by 15 November while keeping the proposed 1 October 2027 adoption date.",
+      "Innovation and technology have been points of emphasis for the board since Chairman Mike Dreitzer assumed the role last year. With experience at suppliers like Gaming Arts and testing labs like BMM, Dreitzer is intimately familiar with gaming technology and told iGB in January that the “lack of regulatory consistency” was a chief concern with regard to approvals and new products."
+    ]
+  }
+}

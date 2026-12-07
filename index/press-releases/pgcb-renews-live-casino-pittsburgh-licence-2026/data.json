@@ -1,0 +1,169 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/data.json",
+  "title": "PGCB renews Live! Casino Pittsburgh licence — CryptoCasinoMedia",
+  "description": "The venue has contributed US$314.7m in tax revenue to Pennsylvania since opening in November 2020.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2024/08/contract-agreement.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PGCB renews Live! Casino Pittsburgh licence",
+        "description": "The venue has contributed US$314.7m in tax revenue to Pennsylvania since opening in November 2020.",
+        "datePublished": "2026-10-16T16:31:26Z",
+        "dateModified": "2026-10-16T16:31:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2024/08/contract-agreement.jpg?v=3",
+          "caption": "PGCB renews Live! Casino Pittsburgh licence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The venue has contributed US$314.7m in tax revenue to Pennsylvania since opening in November 2020. U.S.- The Pennsylvania Gaming Control Board (PGCB) has unanimously renewed the Category 4 casino licence held by Stadium Casino Westmoreland RE LLC, operator of Live! Casino Pittsburgh , for another five years. The board concluded that the company had met the obligations attached to its existing licence and qualified for renewal. The decision followed a review process that included input from the operator, members of the public and state and local authorities. The board also considered information from local government officials, community groups and Pennsylvania State Police, as well as reports from its own enforcement, investigation, casino compliance and responsible gambling departments as per standard procedure with an initial public hearing in the municipality and a later public hearing in Harrisburg. Since opening in November 2020, Live! Casino Pittsburgh has generated US$647m in gross revenue from its retail slot machines, table games and sports wagering. Over the same period, it has contributed US$314.7m in tax revenue to Pennsylvania, the PGCB said. The venue currently operates 748 slot machines and 40 table games, alongside a retail sportsbook, and it employs 569 people.",
+        "dateline": "2026-10-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The venue has contributed US$314.7m in tax revenue to Pennsylvania since opening in November 2020."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Pennsylvania Gaming Control Board (PGCB) has unanimously renewed the Category 4 casino licence held by Stadium Casino Westmoreland RE LLC, operator of Live! Casino Pittsburgh , for another five years. The board concluded that the company had met the obligations attached to its existing licence and qualified for renewal."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PGCB renews Live! Casino Pittsburgh licence",
+            "item": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68938471",
+    "slug": "pgcb-renews-live-casino-pittsburgh-licence-2026",
+    "title": "PGCB renews Live! Casino Pittsburgh licence",
+    "publishedAt": "2026-10-16T16:31:26Z",
+    "modifiedAt": "2026-10-16T16:31:26Z",
+    "dateline": "2026-10-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/live-casino-pittsburgh-licence-renewal-pgcb",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2024/08/contract-agreement.jpg?v=3",
+    "excerpt": "The venue has contributed US$314.7m in tax revenue to Pennsylvania since opening in November 2020.",
+    "lede": "The venue has contributed US$314.7m in tax revenue to Pennsylvania since opening in November 2020.",
+    "body": [
+      "The venue has contributed US$314.7m in tax revenue to Pennsylvania since opening in November 2020.",
+      "U.S.- The Pennsylvania Gaming Control Board (PGCB) has unanimously renewed the Category 4 casino licence held by Stadium Casino Westmoreland RE LLC, operator of Live! Casino Pittsburgh , for another five years. The board concluded that the company had met the obligations attached to its existing licence and qualified for renewal.",
+      "The decision followed a review process that included input from the operator, members of the public and state and local authorities. The board also considered information from local government officials, community groups and Pennsylvania State Police, as well as reports from its own enforcement, investigation, casino compliance and responsible gambling departments as per standard procedure with an initial public hearing in the municipality and a later public hearing in Harrisburg.",
+      "Since opening in November 2020, Live! Casino Pittsburgh has generated US$647m in gross revenue from its retail slot machines, table games and sports wagering. Over the same period, it has contributed US$314.7m in tax revenue to Pennsylvania, the PGCB said. The venue currently operates 748 slot machines and 40 table games, alongside a retail sportsbook, and it employs 569 people."
+    ]
+  }
+}

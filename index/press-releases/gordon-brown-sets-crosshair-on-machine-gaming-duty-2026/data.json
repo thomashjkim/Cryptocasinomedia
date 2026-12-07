@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gordon-brown-sets-crosshair-on-machine-gaming-duty-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gordon-brown-sets-crosshair-on-machine-gaming-duty-2026/data.json",
+  "title": "Gordon Brown sets crosshair on Machine Gaming Duty — CryptoCasinoMedia",
+  "description": "Former Prime Minister Gordon Brown has suggested an increase in Machine Gaming Duty (MGD) to help with the fuel crisis this winter. Speaking on BBC’s Today show on Wednesday, Brown was invited to discuss his new book that explores how social inequalities dicta",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Gordon-Brown.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gordon-brown-sets-crosshair-on-machine-gaming-duty-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gordon Brown sets crosshair on Machine Gaming Duty",
+        "description": "Former Prime Minister Gordon Brown has suggested an increase in Machine Gaming Duty (MGD) to help with the fuel crisis this winter. Speaking on BBC’s Today show on Wednesday, Brown was invited to discuss his new book that explores how social inequalities dicta",
+        "datePublished": "2026-08-27T11:00:00Z",
+        "dateModified": "2026-08-27T11:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gordon-brown-sets-crosshair-on-machine-gaming-duty-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Gordon-Brown.jpg?v=3",
+          "caption": "Gordon Brown sets crosshair on Machine Gaming Duty",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Former Prime Minister Gordon Brown has suggested an increase in Machine Gaming Duty (MGD) to help with the fuel crisis this winter. Speaking on BBC’s Today show on Wednesday , Brown was invited to discuss his new book that explores how social inequalities dictate political voting behaviour. One of the biggest topics of public discontent over the last year have been the rising costs of fuel prices in the UK, which has sparked continuous political debates as to how to solve the issue. Ultimately, it boils down to government funds, and Brown was quick to point at the gambling sector – specifically machine games – as a potential lever to put more money into the economy ahead of this winter. He said: “Our fiscal rules should never be so inflexible that we can’t do things that are urgent, necessary and fair within our fiscal rules. “I would support, for example, a machine gaming tax. Up to £500m can be raised without affecting bingo halls or pubs, but these Adult Entertainment Centres (AGCs), I would put a tax on that and I would use that money to pay for help in the crisis and a resilience fund for people who are facing difficulties with their fuel bills.”",
+        "dateline": "2026-08-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Former Prime Minister Gordon Brown has suggested an increase in Machine Gaming Duty (MGD) to help with the fuel crisis this winter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking on BBC’s Today show on Wednesday , Brown was invited to discuss his new book that explores how social inequalities dictate political voting behaviour."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gordon Brown sets crosshair on Machine Gaming Duty",
+            "item": "https://cryptocasinomedia.com/press-releases/gordon-brown-sets-crosshair-on-machine-gaming-duty-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-90891393",
+    "slug": "gordon-brown-sets-crosshair-on-machine-gaming-duty-2026",
+    "title": "Gordon Brown sets crosshair on Machine Gaming Duty",
+    "publishedAt": "2026-08-27T11:00:00Z",
+    "modifiedAt": "2026-08-27T11:00:00Z",
+    "dateline": "2026-08-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/08/27/uk-machine-gaming-duty/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Gordon-Brown.jpg?v=3",
+    "excerpt": "Former Prime Minister Gordon Brown has suggested an increase in Machine Gaming Duty (MGD) to help with the fuel crisis this winter. Speaking on BBC’s Today show on Wednesday, Brown was invited to discuss his new book that explores how social inequalities dicta",
+    "lede": "Former Prime Minister Gordon Brown has suggested an increase in Machine Gaming Duty (MGD) to help with the fuel crisis this winter.",
+    "body": [
+      "Former Prime Minister Gordon Brown has suggested an increase in Machine Gaming Duty (MGD) to help with the fuel crisis this winter.",
+      "Speaking on BBC’s Today show on Wednesday , Brown was invited to discuss his new book that explores how social inequalities dictate political voting behaviour.",
+      "One of the biggest topics of public discontent over the last year have been the rising costs of fuel prices in the UK, which has sparked continuous political debates as to how to solve the issue.",
+      "Ultimately, it boils down to government funds, and Brown was quick to point at the gambling sector – specifically machine games – as a potential lever to put more money into the economy ahead of this winter.",
+      "He said: “Our fiscal rules should never be so inflexible that we can’t do things that are urgent, necessary and fair within our fiscal rules.",
+      "“I would support, for example, a machine gaming tax. Up to £500m can be raised without affecting bingo halls or pubs, but these Adult Entertainment Centres (AGCs), I would put a tax on that and I would use that money to pay for help in the crisis and a resilience fund for people who are facing difficulties with their fuel bills.”"
+    ]
+  }
+}

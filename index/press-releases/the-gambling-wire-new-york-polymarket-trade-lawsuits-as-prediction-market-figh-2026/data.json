@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-new-york-polymarket-trade-lawsuits-as-prediction-market-figh-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-new-york-polymarket-trade-lawsuits-as-prediction-market-figh-2026/data.json",
+  "title": "The Gambling Wire: New York, Polymarket Trade Lawsuits as Prediction Market Fight Grows — CryptoCasinoMedia",
+  "description": "New York’s legal battle with prediction markets expanded to Polymarket. Meanwhile, Kalshi reportedly geofenced California Tribal lands and Massachusetts will examine DraftKings’ use of AI. New York has turned its attention to Polymarket, filing an illegal gamb",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/polymarket-new-york-lawsuit-mgm-people-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-new-york-polymarket-trade-lawsuits-as-prediction-market-figh-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: New York, Polymarket Trade Lawsuits as Prediction Market Fight Grows",
+        "description": "New York’s legal battle with prediction markets expanded to Polymarket. Meanwhile, Kalshi reportedly geofenced California Tribal lands and Massachusetts will examine DraftKings’ use of AI. New York has turned its attention to Polymarket, filing an illegal gamb",
+        "datePublished": "2026-09-25T12:03:57Z",
+        "dateModified": "2026-09-25T12:03:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-new-york-polymarket-trade-lawsuits-as-prediction-market-figh-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/polymarket-new-york-lawsuit-mgm-people-.jpg?v=3",
+          "caption": "The Gambling Wire: New York, Polymarket Trade Lawsuits as Prediction Market Fight Grows",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "New York’s legal battle with prediction markets expanded to Polymarket. Meanwhile, Kalshi reportedly geofenced California Tribal lands and Massachusetts will examine DraftKings’ use of AI. New York has turned its attention to Polymarket, filing an illegal gambling lawsuit months after launching a similar challenge against Kalshi. The prediction market operator responded with a lawsuit against the state. The developments lead a busy regulatory and legal news cycle that also includes California Tribal litigation, an NCAA setback in Indiana and an unusual potential M&A reversal involving MGM Resorts. New York has sued Polymarket over its event contracts, marking the latest development in the state’s fight with prediction markets. As in New York’s July lawsuit against Kalshi , the new complaint alleges Polymarket operates an illegal gambling business without a New York gaming license. New York is seeking an injunction, restitution, disgorgement and penalties, including $100,000 for each alleged unauthorized offer or attempted offer of sports wagering. The state also argues Polymarket permits users ages 18 to 20, while New York requires mobile sports bettors to be at least 21.",
+        "dateline": "2026-09-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York’s legal battle with prediction markets expanded to Polymarket. Meanwhile, Kalshi reportedly geofenced California Tribal lands and Massachusetts will examine DraftKings’ use of AI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York has turned its attention to Polymarket, filing an illegal gambling lawsuit months after launching a similar challenge against Kalshi. The prediction market operator responded with a lawsuit against the state."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: New York, Polymarket Trade Lawsuits as Prediction Market Fight Grows",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-new-york-polymarket-trade-lawsuits-as-prediction-market-figh-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45223579",
+    "slug": "the-gambling-wire-new-york-polymarket-trade-lawsuits-as-prediction-market-figh-2026",
+    "title": "The Gambling Wire: New York, Polymarket Trade Lawsuits as Prediction Market Fight Grows",
+    "publishedAt": "2026-09-25T12:03:57Z",
+    "modifiedAt": "2026-09-25T12:03:57Z",
+    "dateline": "2026-09-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196066/new-york-polymarket-lawsuit-mgm-people-inc",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/polymarket-new-york-lawsuit-mgm-people-.jpg?v=3",
+    "excerpt": "New York’s legal battle with prediction markets expanded to Polymarket. Meanwhile, Kalshi reportedly geofenced California Tribal lands and Massachusetts will examine DraftKings’ use of AI. New York has turned its attention to Polymarket, filing an illegal gamb",
+    "lede": "New York’s legal battle with prediction markets expanded to Polymarket. Meanwhile, Kalshi reportedly geofenced California Tribal lands and Massachusetts will examine DraftKings’ use of AI.",
+    "body": [
+      "New York’s legal battle with prediction markets expanded to Polymarket. Meanwhile, Kalshi reportedly geofenced California Tribal lands and Massachusetts will examine DraftKings’ use of AI.",
+      "New York has turned its attention to Polymarket, filing an illegal gambling lawsuit months after launching a similar challenge against Kalshi. The prediction market operator responded with a lawsuit against the state.",
+      "The developments lead a busy regulatory and legal news cycle that also includes California Tribal litigation, an NCAA setback in Indiana and an unusual potential M&A reversal involving MGM Resorts.",
+      "New York has sued Polymarket over its event contracts, marking the latest development in the state’s fight with prediction markets.",
+      "As in New York’s July lawsuit against Kalshi , the new complaint alleges Polymarket operates an illegal gambling business without a New York gaming license. New York is seeking an injunction, restitution, disgorgement and penalties, including $100,000 for each alleged unauthorized offer or attempted offer of sports wagering.",
+      "The state also argues Polymarket permits users ages 18 to 20, while New York requires mobile sports bettors to be at least 21."
+    ]
+  }
+}

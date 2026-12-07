@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/former-texas-tech-player-roy-alexander-sues-ncaa-over-sports-betting-suspensio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-texas-tech-player-roy-alexander-sues-ncaa-over-sports-betting-suspensio-2026/data.json",
+  "title": "Former Texas Tech Player Roy Alexander Sues NCAA Over Sports Betting Suspension — CryptoCasinoMedia",
+  "description": "Alexander’s challenge follows Brendan Sorsby’s successful bid for temporary court relief from a gambling sanction earlier this year. Another collegiate athlete is suing the NCAA over a gambling punishment, as former Texas Tech wide receiver Roy Alexander seeks",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/ncaa-college-football-sports-betting-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/former-texas-tech-player-roy-alexander-sues-ncaa-over-sports-betting-suspensio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Former Texas Tech Player Roy Alexander Sues NCAA Over Sports Betting Suspension",
+        "description": "Alexander’s challenge follows Brendan Sorsby’s successful bid for temporary court relief from a gambling sanction earlier this year. Another collegiate athlete is suing the NCAA over a gambling punishment, as former Texas Tech wide receiver Roy Alexander seeks",
+        "datePublished": "2026-09-02T14:57:13Z",
+        "dateModified": "2026-09-02T14:57:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/former-texas-tech-player-roy-alexander-sues-ncaa-over-sports-betting-suspensio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/ncaa-college-football-sports-betting-.jpg?v=3",
+          "caption": "Former Texas Tech Player Roy Alexander Sues NCAA Over Sports Betting Suspension",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Alexander’s challenge follows Brendan Sorsby’s successful bid for temporary court relief from a gambling sanction earlier this year. Another collegiate athlete is suing the NCAA over a gambling punishment, as former Texas Tech wide receiver Roy Alexander seeks to overturn a six-game suspension for betting on sports during his college career. Alexander filed the lawsuit Aug. 19 in Bexar County District Court in Texas, according to ESPN . The complaint alleges the NCAA breached its contract with Alexander and seeks an injunction allowing him to return to the field earlier in his final season of eligibility. The lawsuit acknowledges that Alexander violated NCAA rules by placing sports bets between January 2023 and April 2025 while playing at Albany and Incarnate Word. However, it argues that he never wagered on games involving his own teams and therefore did not compromise the integrity of competition. According to ESPN, most of Alexander’s bets were for less than $12, while his largest wager was $80. He stopped betting in April 2025 after reading an ESPN article about the risks of sports wagering among college athletes. “While Roy has taken accountability for his actions, ceasing to stop wagering on his own, the [NCAA] dealt him a six-game suspension which is wholly unreasonable in light of the conduct,” the lawsuit states.",
+        "dateline": "2026-09-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alexander’s challenge follows Brendan Sorsby’s successful bid for temporary court relief from a gambling sanction earlier this year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Another collegiate athlete is suing the NCAA over a gambling punishment, as former Texas Tech wide receiver Roy Alexander seeks to overturn a six-game suspension for betting on sports during his college career."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Former Texas Tech Player Roy Alexander Sues NCAA Over Sports Betting Suspension",
+            "item": "https://cryptocasinomedia.com/press-releases/former-texas-tech-player-roy-alexander-sues-ncaa-over-sports-betting-suspensio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53704663",
+    "slug": "former-texas-tech-player-roy-alexander-sues-ncaa-over-sports-betting-suspensio-2026",
+    "title": "Former Texas Tech Player Roy Alexander Sues NCAA Over Sports Betting Suspension",
+    "publishedAt": "2026-09-02T14:57:13Z",
+    "modifiedAt": "2026-09-02T14:57:13Z",
+    "dateline": "2026-09-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/194780/roy-alexander-ncaa-sports-betting-suspension-lawsuit",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/ncaa-college-football-sports-betting-.jpg?v=3",
+    "excerpt": "Alexander’s challenge follows Brendan Sorsby’s successful bid for temporary court relief from a gambling sanction earlier this year. Another collegiate athlete is suing the NCAA over a gambling punishment, as former Texas Tech wide receiver Roy Alexander seeks",
+    "lede": "Alexander’s challenge follows Brendan Sorsby’s successful bid for temporary court relief from a gambling sanction earlier this year.",
+    "body": [
+      "Alexander’s challenge follows Brendan Sorsby’s successful bid for temporary court relief from a gambling sanction earlier this year.",
+      "Another collegiate athlete is suing the NCAA over a gambling punishment, as former Texas Tech wide receiver Roy Alexander seeks to overturn a six-game suspension for betting on sports during his college career.",
+      "Alexander filed the lawsuit Aug. 19 in Bexar County District Court in Texas, according to ESPN . The complaint alleges the NCAA breached its contract with Alexander and seeks an injunction allowing him to return to the field earlier in his final season of eligibility.",
+      "The lawsuit acknowledges that Alexander violated NCAA rules by placing sports bets between January 2023 and April 2025 while playing at Albany and Incarnate Word. However, it argues that he never wagered on games involving his own teams and therefore did not compromise the integrity of competition.",
+      "According to ESPN, most of Alexander’s bets were for less than $12, while his largest wager was $80. He stopped betting in April 2025 after reading an ESPN article about the risks of sports wagering among college athletes.",
+      "“While Roy has taken accountability for his actions, ceasing to stop wagering on his own, the [NCAA] dealt him a six-game suspension which is wholly unreasonable in light of the conduct,” the lawsuit states."
+    ]
+  }
+}

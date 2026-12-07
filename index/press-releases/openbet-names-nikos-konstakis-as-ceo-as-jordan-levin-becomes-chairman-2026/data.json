@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/openbet-names-nikos-konstakis-as-ceo-as-jordan-levin-becomes-chairman-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/openbet-names-nikos-konstakis-as-ceo-as-jordan-levin-becomes-chairman-2026/data.json",
+  "title": "OpenBet names Nikos Konstakis as CEO, as Jordan Levin becomes chairman — CryptoCasinoMedia",
+  "description": "Jordan Levin led the company through its management buyout of Endeavor last year. He has led the business since 2021.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/nikos-pr3-igb.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/openbet-names-nikos-konstakis-as-ceo-as-jordan-levin-becomes-chairman-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "OpenBet names Nikos Konstakis as CEO, as Jordan Levin becomes chairman",
+        "description": "Jordan Levin led the company through its management buyout of Endeavor last year. He has led the business since 2021.",
+        "datePublished": "2026-09-22T09:23:01Z",
+        "dateModified": "2026-09-22T09:23:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/openbet-names-nikos-konstakis-as-ceo-as-jordan-levin-becomes-chairman-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/nikos-pr3-igb.png?v=3",
+          "caption": "OpenBet names Nikos Konstakis as CEO, as Jordan Levin becomes chairman",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "On Tuesday OpenBet announced that Nikos Konstakis, the company’s president, would be appointed chief executive officer, with current CEO Jordan Levin to step into the role of chairman. Konstakis brings more than eight years of senior operational and commercial experience within OpenBet. He will assume responsibility for the company’s strategy, product and technology priorities, as well as day-to-day operations. The firm highlighted Konstakis’ integral role in driving operational execution and shaping strategic priorities during his tenure. Levin will immediately assume his role as chairman, while Konstakis will officially take on the CEO position at the end of the year. Levin, who guided OpenBet through a management buyout earlier this year and secured private backing led by entertainment executive Ariel Emanuel, will remain actively engaged in shaping the firm’s long-term strategy as chairman. The $450 million deal saw Levin and other senior executives take control over the platform business from Endeavor.",
+        "dateline": "2026-09-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Tuesday OpenBet announced that Nikos Konstakis, the company’s president, would be appointed chief executive officer, with current CEO Jordan Levin to step into the role of chairman."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Konstakis brings more than eight years of senior operational and commercial experience within OpenBet. He will assume responsibility for the company’s strategy, product and technology priorities, as well as day-to-day operations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "OpenBet names Nikos Konstakis as CEO, as Jordan Levin becomes chairman",
+            "item": "https://cryptocasinomedia.com/press-releases/openbet-names-nikos-konstakis-as-ceo-as-jordan-levin-becomes-chairman-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7453326",
+    "slug": "openbet-names-nikos-konstakis-as-ceo-as-jordan-levin-becomes-chairman-2026",
+    "title": "OpenBet names Nikos Konstakis as CEO, as Jordan Levin becomes chairman",
+    "publishedAt": "2026-09-22T09:23:01Z",
+    "modifiedAt": "2026-09-22T09:23:01Z",
+    "dateline": "2026-09-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/openbet-names-nikos-konstakis-ceo-jordan-levin-chairman/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/nikos-pr3-igb.png?v=3",
+    "excerpt": "Jordan Levin led the company through its management buyout of Endeavor last year. He has led the business since 2021.",
+    "lede": "On Tuesday OpenBet announced that Nikos Konstakis, the company’s president, would be appointed chief executive officer, with current CEO Jordan Levin to step into the role of chairman.",
+    "body": [
+      "On Tuesday OpenBet announced that Nikos Konstakis, the company’s president, would be appointed chief executive officer, with current CEO Jordan Levin to step into the role of chairman.",
+      "Konstakis brings more than eight years of senior operational and commercial experience within OpenBet. He will assume responsibility for the company’s strategy, product and technology priorities, as well as day-to-day operations.",
+      "The firm highlighted Konstakis’ integral role in driving operational execution and shaping strategic priorities during his tenure.",
+      "Levin will immediately assume his role as chairman, while Konstakis will officially take on the CEO position at the end of the year.",
+      "Levin, who guided OpenBet through a management buyout earlier this year and secured private backing led by entertainment executive Ariel Emanuel, will remain actively engaged in shaping the firm’s long-term strategy as chairman.",
+      "The $450 million deal saw Levin and other senior executives take control over the platform business from Endeavor."
+    ]
+  }
+}

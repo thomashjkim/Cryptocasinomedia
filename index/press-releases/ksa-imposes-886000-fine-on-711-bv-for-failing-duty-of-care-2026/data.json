@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ksa-imposes-886000-fine-on-711-bv-for-failing-duty-of-care-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ksa-imposes-886000-fine-on-711-bv-for-failing-duty-of-care-2026/data.json",
+  "title": "KSA imposes €886,000 fine on 711 B.V. for failing duty of care — CryptoCasinoMedia",
+  "description": "The Dutch regulator also issued a warning to Nederlandse Loterij-owned TOTO online for violating the ban on using role models in gambling advertisements.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ksa-imposes-886000-fine-on-711-bv-for-failing-duty-of-care-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KSA imposes €886,000 fine on 711 B.V. for failing duty of care",
+        "description": "The Dutch regulator also issued a warning to Nederlandse Loterij-owned TOTO online for violating the ban on using role models in gambling advertisements.",
+        "datePublished": "2026-06-15T09:28:28Z",
+        "dateModified": "2026-06-15T09:28:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ksa-imposes-886000-fine-on-711-bv-for-failing-duty-of-care-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+          "caption": "KSA imposes €886,000 fine on 711 B.V. for failing duty of care",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Dutch gambling regulator, Kansspelautoriteit (KSA), has fined online gambling operator 711 B.V. €886,000 for breaches relating to its statutory duty of care towards players. The regulatory body announced the penalty on Thursday following a detailed investigation into 711’s handling of customers who show risky gambling behaviour. The KSA probe, running from February 2022 to June 2024, focused on how 711 managed player welfare, particularly when spotting and addressing harmful gambling patterns. The regulator reviewed ten customer files which were selected based on warning signs such as high financial losses, frequent wagering across multiple days and late-night gambling activity. In every instance, KSA identified regulatory infringements. The regulator concluded that 711 did not sufficiently analyse users’ gambling behaviours. In doing so, they failed to implement suitable intervention measures and enabled some customers’ gambling habits to “get out of hand”, which resulted in substantial financial losses. Michel Groothuizen, chair of KSA, contextualised the fine within the regulator’s broader enforcement strategy.",
+        "dateline": "2026-06-15 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Dutch gambling regulator, Kansspelautoriteit (KSA), has fined online gambling operator 711 B.V. €886,000 for breaches relating to its statutory duty of care towards players."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The regulatory body announced the penalty on Thursday following a detailed investigation into 711’s handling of customers who show risky gambling behaviour."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KSA imposes €886,000 fine on 711 B.V. for failing duty of care",
+            "item": "https://cryptocasinomedia.com/press-releases/ksa-imposes-886000-fine-on-711-bv-for-failing-duty-of-care-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-25934999",
+    "slug": "ksa-imposes-886000-fine-on-711-bv-for-failing-duty-of-care-2026",
+    "title": "KSA imposes €886,000 fine on 711 B.V. for failing duty of care",
+    "publishedAt": "2026-06-15T09:28:28Z",
+    "modifiedAt": "2026-06-15T09:28:28Z",
+    "dateline": "2026-06-15 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/ksa-imposes-886000-fine-711-b-v-failing-duty-care/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+    "excerpt": "The Dutch regulator also issued a warning to Nederlandse Loterij-owned TOTO online for violating the ban on using role models in gambling advertisements.",
+    "lede": "The Dutch gambling regulator, Kansspelautoriteit (KSA), has fined online gambling operator 711 B.V. €886,000 for breaches relating to its statutory duty of care towards players.",
+    "body": [
+      "The Dutch gambling regulator, Kansspelautoriteit (KSA), has fined online gambling operator 711 B.V. €886,000 for breaches relating to its statutory duty of care towards players.",
+      "The regulatory body announced the penalty on Thursday following a detailed investigation into 711’s handling of customers who show risky gambling behaviour.",
+      "The KSA probe, running from February 2022 to June 2024, focused on how 711 managed player welfare, particularly when spotting and addressing harmful gambling patterns.",
+      "The regulator reviewed ten customer files which were selected based on warning signs such as high financial losses, frequent wagering across multiple days and late-night gambling activity.",
+      "In every instance, KSA identified regulatory infringements. The regulator concluded that 711 did not sufficiently analyse users’ gambling behaviours. In doing so, they failed to implement suitable intervention measures and enabled some customers’ gambling habits to “get out of hand”, which resulted in substantial financial losses.",
+      "Michel Groothuizen, chair of KSA, contextualised the fine within the regulator’s broader enforcement strategy."
+    ]
+  }
+}

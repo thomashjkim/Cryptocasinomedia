@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/vicky-foxcroft-appointed-as-new-gambling-minister-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/vicky-foxcroft-appointed-as-new-gambling-minister-2026/data.json",
+  "title": "Vicky Foxcroft appointed as new gambling minister — CryptoCasinoMedia",
+  "description": "Foxcroft has previously voted in favour of reforming high-street gambling venues. She also supported the introduction of the statutory levy and called for the banning of gambling ads during live sports events.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/nizar-alkean-24s1abt6olc-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/vicky-foxcroft-appointed-as-new-gambling-minister-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Vicky Foxcroft appointed as new gambling minister",
+        "description": "Foxcroft has previously voted in favour of reforming high-street gambling venues. She also supported the introduction of the statutory levy and called for the banning of gambling ads during live sports events.",
+        "datePublished": "2026-08-12T11:48:25Z",
+        "dateModified": "2026-08-12T11:48:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/vicky-foxcroft-appointed-as-new-gambling-minister-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/nizar-alkean-24s1abt6olc-unsplash-scaled.jpg?v=3",
+          "caption": "Vicky Foxcroft appointed as new gambling minister",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Vicky Foxcroft MP has been appointed as the parliamentary under-secretary of state for Museums, Heritage, Gambling and Lords minister with oversight of the Department for Digital, Culture, Media and Sport (DCMS). Foxcroft replaces Baroness Twycross who took on the role in 2024. Foxcroft has been an MP since 2015. She acted as shadow minister overseeing DCMS in 2019 during which time she supported various strict gambling reform motions. The MP for Lewisham North notably supported an early day motion on “high street gambling reform” tabled in June 2025. The motion flagged concerns over the “lack of sufficient powers to regulate the spread of gambling premises due to the statutory aim to permit”. It also questioned restrictions on councils to be able to reject applications for new gambling venues in saturated communities, recognising gambling as a “public health issue”. Days before Foxcroft’s appointment, Prime Minister Andy Burnham announced a reversal of the “aim to permit” rule for councils, announcing new measures to target betting and vape shops.",
+        "dateline": "2026-08-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vicky Foxcroft MP has been appointed as the parliamentary under-secretary of state for Museums, Heritage, Gambling and Lords minister with oversight of the Department for Digital, Culture, Media and Sport (DCMS). Foxcroft replaces Baroness Twycross who took on the role in 2024."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Foxcroft has been an MP since 2015. She acted as shadow minister overseeing DCMS in 2019 during which time she supported various strict gambling reform motions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Vicky Foxcroft appointed as new gambling minister",
+            "item": "https://cryptocasinomedia.com/press-releases/vicky-foxcroft-appointed-as-new-gambling-minister-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23933494",
+    "slug": "vicky-foxcroft-appointed-as-new-gambling-minister-2026",
+    "title": "Vicky Foxcroft appointed as new gambling minister",
+    "publishedAt": "2026-08-12T11:48:25Z",
+    "modifiedAt": "2026-08-12T11:48:25Z",
+    "dateline": "2026-08-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/vicky-foxcroft-appointed-new-gambling-minister-aim-permit-support/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/nizar-alkean-24s1abt6olc-unsplash-scaled.jpg?v=3",
+    "excerpt": "Foxcroft has previously voted in favour of reforming high-street gambling venues. She also supported the introduction of the statutory levy and called for the banning of gambling ads during live sports events.",
+    "lede": "Vicky Foxcroft MP has been appointed as the parliamentary under-secretary of state for Museums, Heritage, Gambling and Lords minister with oversight of the Department for Digital, Culture, Media and Sport (DCMS). Foxcroft replaces Baroness Twycross who took on the role in 2024.",
+    "body": [
+      "Vicky Foxcroft MP has been appointed as the parliamentary under-secretary of state for Museums, Heritage, Gambling and Lords minister with oversight of the Department for Digital, Culture, Media and Sport (DCMS). Foxcroft replaces Baroness Twycross who took on the role in 2024.",
+      "Foxcroft has been an MP since 2015. She acted as shadow minister overseeing DCMS in 2019 during which time she supported various strict gambling reform motions.",
+      "The MP for Lewisham North notably supported an early day motion on “high street gambling reform” tabled in June 2025.",
+      "The motion flagged concerns over the “lack of sufficient powers to regulate the spread of gambling premises due to the statutory aim to permit”.",
+      "It also questioned restrictions on councils to be able to reject applications for new gambling venues in saturated communities, recognising gambling as a “public health issue”.",
+      "Days before Foxcroft’s appointment, Prime Minister Andy Burnham announced a reversal of the “aim to permit” rule for councils, announcing new measures to target betting and vape shops."
+    ]
+  }
+}

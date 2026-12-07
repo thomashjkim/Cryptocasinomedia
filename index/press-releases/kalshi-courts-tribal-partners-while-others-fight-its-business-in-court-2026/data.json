@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-courts-tribal-partners-while-others-fight-its-business-in-court-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-courts-tribal-partners-while-others-fight-its-business-in-court-2026/data.json",
+  "title": "Kalshi Courts Tribal Partners While Others Fight Its Business in Court — CryptoCasinoMedia",
+  "description": "In an exclusive exchange with Gambling Insider, Kalshi insists prediction markets and tribal gaming can thrive together. But questions about revenue sharing, legal risks and tribal sovereignty prove harder to answer. Kalshi says prediction markets and tribal g",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/Kalshi-Courts-Tribal-Partners-While-Others-Fight-Its-Business-in-Court.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-courts-tribal-partners-while-others-fight-its-business-in-court-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi Courts Tribal Partners While Others Fight Its Business in Court",
+        "description": "In an exclusive exchange with Gambling Insider, Kalshi insists prediction markets and tribal gaming can thrive together. But questions about revenue sharing, legal risks and tribal sovereignty prove harder to answer. Kalshi says prediction markets and tribal g",
+        "datePublished": "2026-10-12T12:14:11Z",
+        "dateModified": "2026-10-12T12:14:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-courts-tribal-partners-while-others-fight-its-business-in-court-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/Kalshi-Courts-Tribal-Partners-While-Others-Fight-Its-Business-in-Court.png?v=3",
+          "caption": "Kalshi Courts Tribal Partners While Others Fight Its Business in Court",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In an exclusive exchange with Gambling Insider, Kalshi insists prediction markets and tribal gaming can thrive together. But questions about revenue sharing, legal risks and tribal sovereignty prove harder to answer. Kalshi says prediction markets and tribal gaming can be friends. Whether the tribes currently fighting the company in court would agree is another matter. In exclusive responses to Gambling Insider, the prediction market operator defended its growing partnerships with Native American tribes , arguing that the arrangements create genuine economic opportunities rather than simply providing another way to distribute its products. But while Kalshi was happy to explain the benefits of tribal ownership, it was less forthcoming about the financial terms, legal risks and potential advantages the partnerships might offer in its ongoing regulatory battles. Now, one of its newest tribal partners, Alabama-Quassarte Tribal Town (AQTT), has provided further details about its commercial ambitions, confirming that it expects to earn a share of transaction revenue through its forthcoming PokkeTrades platform while acknowledging that the legal disputes surrounding sports event contracts remain unresolved. “We recognize that federal regulation does not, by itself, resolve every question about the application of state and tribal gaming laws.” – Alabama-Quassarte Tribal Town (AQTT) spokesperson The responses come as new research commissioned by the Indian Gaming Association (IGA) estimates that unrestricted prediction market expansion could cost tribal gaming operators between $1.5 billion and more than $7.8 billion annually, depending on how the industry develops. The projections are based on hypothetical regulatory scenarios, rather than losses already recorded.",
+        "dateline": "2026-10-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an exclusive exchange with Gambling Insider, Kalshi insists prediction markets and tribal gaming can thrive together. But questions about revenue sharing, legal risks and tribal sovereignty prove harder to answer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi says prediction markets and tribal gaming can be friends. Whether the tribes currently fighting the company in court would agree is another matter."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi Courts Tribal Partners While Others Fight Its Business in Court",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-courts-tribal-partners-while-others-fight-its-business-in-court-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89476450",
+    "slug": "kalshi-courts-tribal-partners-while-others-fight-its-business-in-court-2026",
+    "title": "Kalshi Courts Tribal Partners While Others Fight Its Business in Court",
+    "publishedAt": "2026-10-12T12:14:11Z",
+    "modifiedAt": "2026-10-12T12:14:11Z",
+    "dateline": "2026-10-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196909/kalshi-partnerships-tribes-lawsuits",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/Kalshi-Courts-Tribal-Partners-While-Others-Fight-Its-Business-in-Court.png?v=3",
+    "excerpt": "In an exclusive exchange with Gambling Insider, Kalshi insists prediction markets and tribal gaming can thrive together. But questions about revenue sharing, legal risks and tribal sovereignty prove harder to answer. Kalshi says prediction markets and tribal g",
+    "lede": "In an exclusive exchange with Gambling Insider, Kalshi insists prediction markets and tribal gaming can thrive together. But questions about revenue sharing, legal risks and tribal sovereignty prove harder to answer.",
+    "body": [
+      "In an exclusive exchange with Gambling Insider, Kalshi insists prediction markets and tribal gaming can thrive together. But questions about revenue sharing, legal risks and tribal sovereignty prove harder to answer.",
+      "Kalshi says prediction markets and tribal gaming can be friends. Whether the tribes currently fighting the company in court would agree is another matter.",
+      "In exclusive responses to Gambling Insider, the prediction market operator defended its growing partnerships with Native American tribes , arguing that the arrangements create genuine economic opportunities rather than simply providing another way to distribute its products. But while Kalshi was happy to explain the benefits of tribal ownership, it was less forthcoming about the financial terms, legal risks and potential advantages the partnerships might offer in its ongoing regulatory battles.",
+      "Now, one of its newest tribal partners, Alabama-Quassarte Tribal Town (AQTT), has provided further details about its commercial ambitions, confirming that it expects to earn a share of transaction revenue through its forthcoming PokkeTrades platform while acknowledging that the legal disputes surrounding sports event contracts remain unresolved.",
+      "“We recognize that federal regulation does not, by itself, resolve every question about the application of state and tribal gaming laws.” – Alabama-Quassarte Tribal Town (AQTT) spokesperson",
+      "The responses come as new research commissioned by the Indian Gaming Association (IGA) estimates that unrestricted prediction market expansion could cost tribal gaming operators between $1.5 billion and more than $7.8 billion annually, depending on how the industry develops. The projections are based on hypothetical regulatory scenarios, rather than losses already recorded."
+    ]
+  }
+}

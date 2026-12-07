@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/investors-bullish-on-uk-gambling-stocks-despite-healey-budgets-tax-blow-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/investors-bullish-on-uk-gambling-stocks-despite-healey-budgets-tax-blow-2026/data.json",
+  "title": "Investors bullish on UK gambling stocks despite Healey Budget’s tax blow — CryptoCasinoMedia",
+  "description": "The share prices of the biggest gambling companies on the London Stock Exchange (LSE) have jumped significantly, despite a tax hike being announced in the Autumn Budget. Entain, evoke and Rank Group have all seen their stocks suffer in the last 12 months as pr",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/stocks-rising.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/investors-bullish-on-uk-gambling-stocks-despite-healey-budgets-tax-blow-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Investors bullish on UK gambling stocks despite Healey Budget’s tax blow",
+        "description": "The share prices of the biggest gambling companies on the London Stock Exchange (LSE) have jumped significantly, despite a tax hike being announced in the Autumn Budget. Entain, evoke and Rank Group have all seen their stocks suffer in the last 12 months as pr",
+        "datePublished": "2026-10-28T15:16:46Z",
+        "dateModified": "2026-10-28T15:16:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/investors-bullish-on-uk-gambling-stocks-despite-healey-budgets-tax-blow-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/stocks-rising.jpg?v=3",
+          "caption": "Investors bullish on UK gambling stocks despite Healey Budget’s tax blow",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The share prices of the biggest gambling companies on the London Stock Exchange (LSE) have jumped significantly, despite a tax hike being announced in the Autumn Budget . Entain , evoke and Rank Group have all seen their stocks suffer in the last 12 months as pressure increases on the sector in the UK. That pressure was ramped up today as Chancellor of the Exchequer, John Healey , confirmed that the Labour government will increase Machine Games Duty (MGD) on Category B machines from 20-25%, effective 1 April 2027. It comes as the government under Prime Minister Andy Burnham continues on its quest of using the gambling industry as somewhat of a battering ram to raise funding for HM Treasury . Some in the industry who feared the worst, however, may be relieved that the tax hasn’t increased to 40% like some were lobbying for. It seems investors were braced for that scenario, as the announcement of the measure led to the stocks of Entain, evoke and Rank Group increasing.",
+        "dateline": "2026-10-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The share prices of the biggest gambling companies on the London Stock Exchange (LSE) have jumped significantly, despite a tax hike being announced in the Autumn Budget ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain , evoke and Rank Group have all seen their stocks suffer in the last 12 months as pressure increases on the sector in the UK."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Investors bullish on UK gambling stocks despite Healey Budget’s tax blow",
+            "item": "https://cryptocasinomedia.com/press-releases/investors-bullish-on-uk-gambling-stocks-despite-healey-budgets-tax-blow-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99421089",
+    "slug": "investors-bullish-on-uk-gambling-stocks-despite-healey-budgets-tax-blow-2026",
+    "title": "Investors bullish on UK gambling stocks despite Healey Budget’s tax blow",
+    "publishedAt": "2026-10-28T15:16:46Z",
+    "modifiedAt": "2026-10-28T15:16:46Z",
+    "dateline": "2026-10-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/10/28/entain-rank-group-evoke-stocks-up/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/stocks-rising.jpg?v=3",
+    "excerpt": "The share prices of the biggest gambling companies on the London Stock Exchange (LSE) have jumped significantly, despite a tax hike being announced in the Autumn Budget. Entain, evoke and Rank Group have all seen their stocks suffer in the last 12 months as pr",
+    "lede": "The share prices of the biggest gambling companies on the London Stock Exchange (LSE) have jumped significantly, despite a tax hike being announced in the Autumn Budget .",
+    "body": [
+      "The share prices of the biggest gambling companies on the London Stock Exchange (LSE) have jumped significantly, despite a tax hike being announced in the Autumn Budget .",
+      "Entain , evoke and Rank Group have all seen their stocks suffer in the last 12 months as pressure increases on the sector in the UK.",
+      "That pressure was ramped up today as Chancellor of the Exchequer, John Healey , confirmed that the Labour government will increase Machine Games Duty (MGD) on Category B machines from 20-25%, effective 1 April 2027.",
+      "It comes as the government under Prime Minister Andy Burnham continues on its quest of using the gambling industry as somewhat of a battering ram to raise funding for HM Treasury .",
+      "Some in the industry who feared the worst, however, may be relieved that the tax hasn’t increased to 40% like some were lobbying for.",
+      "It seems investors were braced for that scenario, as the announcement of the measure led to the stocks of Entain, evoke and Rank Group increasing."
+    ]
+  }
+}

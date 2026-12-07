@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ksa-sets-january-deadline-for-dutch-horse-racing-betting-monopoly-tender-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ksa-sets-january-deadline-for-dutch-horse-racing-betting-monopoly-tender-2026/data.json",
+  "title": "KSA sets January deadline for Dutch horse racing betting monopoly tender — CryptoCasinoMedia",
+  "description": "ZEbetting & Gaming has held the monopoly for many years, having its licence renewed in 2022.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2021/07/horse-racing-1577292_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ksa-sets-january-deadline-for-dutch-horse-racing-betting-monopoly-tender-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KSA sets January deadline for Dutch horse racing betting monopoly tender",
+        "description": "ZEbetting & Gaming has held the monopoly for many years, having its licence renewed in 2022.",
+        "datePublished": "2026-10-29T12:30:03Z",
+        "dateModified": "2026-10-29T12:30:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ksa-sets-january-deadline-for-dutch-horse-racing-betting-monopoly-tender-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2021/07/horse-racing-1577292_1280.jpg?v=3",
+          "caption": "KSA sets January deadline for Dutch horse racing betting monopoly tender",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Wednesday, the Dutch Gaming Authority (KSA) announced that it will open the application window in January 2027 for a single statutory totalisator licence. The licence will grant the exclusive right to offer land-based pool betting on horse racing events in the Netherlands for a five-year term. It will span from 1 July 2027 to 30 June 2032. Under Dutch law, the totalisator licence operates as a monopoly. KSA only legally permits one operator to provide pool betting services on horse and trotting race results at racetracks and physical betting outlets across the country. The licensing regime excludes online horse racing betting, which continues to be regulated separately under the remote gambling framework established by the 2021 Gambling Act. The current licence holder, ZEbetting & Gaming Nederland, holds the permit that will expire on 30 June 2027. KSA has confirmed that the application process for the new term will be transparent and competitive. The regulator is expected to make submission details and the application form available on the KSA website as early as December 2026. The application window will officially open on 4 January 2027 and close on 31 January 2027. Applicants will be required to pay a non-refundable processing fee of €40,900 ($45,567) upfront.",
+        "dateline": "2026-10-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Wednesday, the Dutch Gaming Authority (KSA) announced that it will open the application window in January 2027 for a single statutory totalisator licence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The licence will grant the exclusive right to offer land-based pool betting on horse racing events in the Netherlands for a five-year term. It will span from 1 July 2027 to 30 June 2032."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KSA sets January deadline for Dutch horse racing betting monopoly tender",
+            "item": "https://cryptocasinomedia.com/press-releases/ksa-sets-january-deadline-for-dutch-horse-racing-betting-monopoly-tender-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-90013083",
+    "slug": "ksa-sets-january-deadline-for-dutch-horse-racing-betting-monopoly-tender-2026",
+    "title": "KSA sets January deadline for Dutch horse racing betting monopoly tender",
+    "publishedAt": "2026-10-29T12:30:03Z",
+    "modifiedAt": "2026-10-29T12:30:03Z",
+    "dateline": "2026-10-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/ksa-january-deadline-dutch-horse-racing-betting-monopoly/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2021/07/horse-racing-1577292_1280.jpg?v=3",
+    "excerpt": "ZEbetting & Gaming has held the monopoly for many years, having its licence renewed in 2022.",
+    "lede": "On Wednesday, the Dutch Gaming Authority (KSA) announced that it will open the application window in January 2027 for a single statutory totalisator licence.",
+    "body": [
+      "On Wednesday, the Dutch Gaming Authority (KSA) announced that it will open the application window in January 2027 for a single statutory totalisator licence.",
+      "The licence will grant the exclusive right to offer land-based pool betting on horse racing events in the Netherlands for a five-year term. It will span from 1 July 2027 to 30 June 2032.",
+      "Under Dutch law, the totalisator licence operates as a monopoly. KSA only legally permits one operator to provide pool betting services on horse and trotting race results at racetracks and physical betting outlets across the country.",
+      "The licensing regime excludes online horse racing betting, which continues to be regulated separately under the remote gambling framework established by the 2021 Gambling Act.",
+      "The current licence holder, ZEbetting & Gaming Nederland, holds the permit that will expire on 30 June 2027. KSA has confirmed that the application process for the new term will be transparent and competitive. The regulator is expected to make submission details and the application form available on the KSA website as early as December 2026.",
+      "The application window will officially open on 4 January 2027 and close on 31 January 2027. Applicants will be required to pay a non-refundable processing fee of €40,900 ($45,567) upfront."
+    ]
+  }
+}

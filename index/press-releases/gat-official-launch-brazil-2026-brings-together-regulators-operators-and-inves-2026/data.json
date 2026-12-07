@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gat-official-launch-brazil-2026-brings-together-regulators-operators-and-inves-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gat-official-launch-brazil-2026-brings-together-regulators-operators-and-inves-2026/data.json",
+  "title": "GAT Official Launch Brazil 2026 brings together regulators, operators and investors in São Paulo — CryptoCasinoMedia",
+  "description": "An in-depth look at the new gaming landscape in Brazil: regulation, the World Cup, B2B licensing, Bill No. 2234, land-based casinos, prediction markets, and lotteries are the key topics of the gathering at the Jockey Club.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/gat-expo.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gat-official-launch-brazil-2026-brings-together-regulators-operators-and-inves-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GAT Official Launch Brazil 2026 brings together regulators, operators and investors in São Paulo",
+        "description": "An in-depth look at the new gaming landscape in Brazil: regulation, the World Cup, B2B licensing, Bill No. 2234, land-based casinos, prediction markets, and lotteries are the key topics of the gathering at the Jockey Club.",
+        "datePublished": "2026-07-17T10:16:15Z",
+        "dateModified": "2026-07-17T10:16:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gat-official-launch-brazil-2026-brings-together-regulators-operators-and-inves-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/gat-expo.jpg?v=3",
+          "caption": "GAT Official Launch Brazil 2026 brings together regulators, operators and investors in São Paulo",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Market regulation and enforcement, sports integrity, responsible gaming, B2B licensing, the bill on land-based casinos (PL 2234), the regulatory frontier of prediction markets, and the federal lottery issue will be the key themes at GAT Official Launch Brazil 2026. The event takes place on 29 and 30 July at the Jockey Club of São Paulo. The programme will feature GAT Brazil Ambassadors—prominent figures who accepted the invitation to support the arrival of the Gaming & Technology Expo in the country. Alex W. Pariente (Chair, GAT Official Launch Brasil 2026; Founder & Principal, Pariente Advisory), along with Neil Montgomery, Liliana Costa, Bárbara Teles, Ricardo Magri, Plínio Augusto Lemos Jorge, Bruno Omori, Amilton Noble, Sávio Prado, Iuri Castro, Georges Didier, and Hugo Leite, will play a pivotal role as moderators and panelists alongside government officials, business leaders, and industry experts. José Aníbal Aguirre, founder and CEO of GAT Events, a prominent industry trade show brand in Latin America for over 27 years, states: “I am thrilled with the work we are doing to expand into Brazil, a long-held dream. “The generous and wholehearted response from so many friends offering their support is truly motivating. As our friend Liliana Costa—a companion on so many journeys—puts it, ‘the giant has awakened and is no longer asleep.’ On the evening of 29 July, we will gather at the Vicky Barcelona restaurant—an invitation-only event—to toast to the future of GAT Expo Brazil 2027. On 30 July, the Jockey Club of São Paulo awaits us for an in-depth immersion into the present and future of this ecosystem—one that is as complex as it is promising—alongside the best ambassadors.” Alex W. Pariente, chair of the event and with three decades of experience opening and operating integrated resorts in Latin America and the Caribbean, summarises the spirit of the event: “Brazil is no longer debating whether it will have a regulated market; it’s debating how investable it will be. Legalisation is the event. Investability is the condition” (more analysis at parienteadvisory.com ). Liliana Costa, Latin America Director at World Gaming Business, highlights: “It is an honour for Clarion Gaming’s World Gaming Business to serve as a media partner for the official launch of GAT in Brazil. This market is at a pivotal moment for the consolidation of a regulated, responsible, and sustainable ecosystem. We are committed to contributing through specialised coverage, regional insight, and a platform with international reach to expand the conversations that will shape the future of the industry in Brazil and Latin America.”",
+        "dateline": "2026-07-17 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Market regulation and enforcement, sports integrity, responsible gaming, B2B licensing, the bill on land-based casinos (PL 2234), the regulatory frontier of prediction markets, and the federal lottery issue will be the key themes at GAT Official Launch Brazil 2026. The event takes place on 29 and 30 July at the Jockey Club of São Paulo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The programme will feature GAT Brazil Ambassadors—prominent figures who accepted the invitation to support the arrival of the Gaming & Technology Expo in the country. Alex W. Pariente (Chair, GAT Official Launch Brasil 2026; Founder & Principal, Pariente Advisory), along with Neil Montgomery, Liliana Costa, Bárbara Teles, Ricardo Magri, Plínio Augusto Lemos Jorge, Bruno Omori, Amilton Noble, Sávio Prado, Iuri Castro, Georges Didier, and Hugo Leite, will play a pivotal role as moderators and panelists alongside government officials, business leaders, and industry experts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GAT Official Launch Brazil 2026 brings together regulators, operators and investors in São Paulo",
+            "item": "https://cryptocasinomedia.com/press-releases/gat-official-launch-brazil-2026-brings-together-regulators-operators-and-inves-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42984421",
+    "slug": "gat-official-launch-brazil-2026-brings-together-regulators-operators-and-inves-2026",
+    "title": "GAT Official Launch Brazil 2026 brings together regulators, operators and investors in São Paulo",
+    "publishedAt": "2026-07-17T10:16:15Z",
+    "modifiedAt": "2026-07-17T10:16:15Z",
+    "dateline": "2026-07-17 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/casino-regulation/gat-official-launch-brazil-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/gat-expo.jpg?v=3",
+    "excerpt": "An in-depth look at the new gaming landscape in Brazil: regulation, the World Cup, B2B licensing, Bill No. 2234, land-based casinos, prediction markets, and lotteries are the key topics of the gathering at the Jockey Club.",
+    "lede": "Market regulation and enforcement, sports integrity, responsible gaming, B2B licensing, the bill on land-based casinos (PL 2234), the regulatory frontier of prediction markets, and the federal lottery issue will be the key themes at GAT Official Launch Brazil 2026. The event takes place on 29 and 30 July at the Jockey Club of São Paulo.",
+    "body": [
+      "Market regulation and enforcement, sports integrity, responsible gaming, B2B licensing, the bill on land-based casinos (PL 2234), the regulatory frontier of prediction markets, and the federal lottery issue will be the key themes at GAT Official Launch Brazil 2026. The event takes place on 29 and 30 July at the Jockey Club of São Paulo.",
+      "The programme will feature GAT Brazil Ambassadors—prominent figures who accepted the invitation to support the arrival of the Gaming & Technology Expo in the country. Alex W. Pariente (Chair, GAT Official Launch Brasil 2026; Founder & Principal, Pariente Advisory), along with Neil Montgomery, Liliana Costa, Bárbara Teles, Ricardo Magri, Plínio Augusto Lemos Jorge, Bruno Omori, Amilton Noble, Sávio Prado, Iuri Castro, Georges Didier, and Hugo Leite, will play a pivotal role as moderators and panelists alongside government officials, business leaders, and industry experts.",
+      "José Aníbal Aguirre, founder and CEO of GAT Events, a prominent industry trade show brand in Latin America for over 27 years, states: “I am thrilled with the work we are doing to expand into Brazil, a long-held dream.",
+      "“The generous and wholehearted response from so many friends offering their support is truly motivating. As our friend Liliana Costa—a companion on so many journeys—puts it, ‘the giant has awakened and is no longer asleep.’ On the evening of 29 July, we will gather at the Vicky Barcelona restaurant—an invitation-only event—to toast to the future of GAT Expo Brazil 2027. On 30 July, the Jockey Club of São Paulo awaits us for an in-depth immersion into the present and future of this ecosystem—one that is as complex as it is promising—alongside the best ambassadors.”",
+      "Alex W. Pariente, chair of the event and with three decades of experience opening and operating integrated resorts in Latin America and the Caribbean, summarises the spirit of the event: “Brazil is no longer debating whether it will have a regulated market; it’s debating how investable it will be. Legalisation is the event. Investability is the condition” (more analysis at parienteadvisory.com ).",
+      "Liliana Costa, Latin America Director at World Gaming Business, highlights: “It is an honour for Clarion Gaming’s World Gaming Business to serve as a media partner for the official launch of GAT in Brazil. This market is at a pivotal moment for the consolidation of a regulated, responsible, and sustainable ecosystem. We are committed to contributing through specialised coverage, regional insight, and a platform with international reach to expand the conversations that will shape the future of the industry in Brazil and Latin America.”"
+    ]
+  }
+}

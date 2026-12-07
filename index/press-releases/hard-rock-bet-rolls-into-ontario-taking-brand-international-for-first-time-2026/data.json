@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hard-rock-bet-rolls-into-ontario-taking-brand-international-for-first-time-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hard-rock-bet-rolls-into-ontario-taking-brand-international-for-first-time-2026/data.json",
+  "title": "Hard Rock Bet Rolls Into Ontario, Taking Brand International for First Time — CryptoCasinoMedia",
+  "description": "Hard Rock Bet has launched online casino and sports betting in Ontario, its first international gaming market. Hard Rock Bet (HRB) just took its business beyond US borders. Hard Rock Digital (HRD) launched its online casino and sportsbook, Hard Rock Bet, in On",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Hard-Rock-hotel-NYC-1200-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hard-rock-bet-rolls-into-ontario-taking-brand-international-for-first-time-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hard Rock Bet Rolls Into Ontario, Taking Brand International for First Time",
+        "description": "Hard Rock Bet has launched online casino and sports betting in Ontario, its first international gaming market. Hard Rock Bet (HRB) just took its business beyond US borders. Hard Rock Digital (HRD) launched its online casino and sportsbook, Hard Rock Bet, in On",
+        "datePublished": "2026-07-23T23:08:44Z",
+        "dateModified": "2026-07-23T23:08:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hard-rock-bet-rolls-into-ontario-taking-brand-international-for-first-time-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Hard-Rock-hotel-NYC-1200-.jpg?v=3",
+          "caption": "Hard Rock Bet Rolls Into Ontario, Taking Brand International for First Time",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Hard Rock Bet has launched online casino and sports betting in Ontario, its first international gaming market. Hard Rock Bet (HRB) just took its business beyond US borders. Hard Rock Digital (HRD) launched its online casino and sportsbook, Hard Rock Bet, in Ontario, Canada, on Thursday, July 22, marking the brand’s initial foray into international markets. Choosing Ontario as its first outside market makes sense; the company already operates the Hard Rock Hotel and Casino in Ottawa. With the launch, Ontario bettors can now download Hard Rock Bet for Apple and Android. Customers can also play via its desktop site. HRB offers Ontario players over 3,000 casino games and sports betting. In the release announcing the launch , HRD CEO and executive managing director Marlon Goldstein said this iteration of HRB is Ontario-specific: Expanding into Ontario with Hard Rock Bet marks the first time we’ve brought our platform to an audience outside the US. We’re excited to introduce Ontario players to a premium entertainment experience that reflects the energy and service synonymous with the Hard Rock brand. And by investing in local talent, local partnerships, and localized customer support, we’re creating an experience designed specifically for Ontario players.”",
+        "dateline": "2026-07-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hard Rock Bet has launched online casino and sports betting in Ontario, its first international gaming market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hard Rock Digital (HRD) launched its online casino and sportsbook, Hard Rock Bet, in Ontario, Canada, on Thursday, July 22, marking the brand’s initial foray into international markets. Choosing Ontario as its first outside market makes sense; the company already operates the Hard Rock Hotel and Casino in Ottawa."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hard Rock Bet Rolls Into Ontario, Taking Brand International for First Time",
+            "item": "https://cryptocasinomedia.com/press-releases/hard-rock-bet-rolls-into-ontario-taking-brand-international-for-first-time-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31179466",
+    "slug": "hard-rock-bet-rolls-into-ontario-taking-brand-international-for-first-time-2026",
+    "title": "Hard Rock Bet Rolls Into Ontario, Taking Brand International for First Time",
+    "publishedAt": "2026-07-23T23:08:44Z",
+    "modifiedAt": "2026-07-23T23:08:44Z",
+    "dateline": "2026-07-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/178401/hard-rock-bet-ontario",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Hard-Rock-hotel-NYC-1200-.jpg?v=3",
+    "excerpt": "Hard Rock Bet has launched online casino and sports betting in Ontario, its first international gaming market. Hard Rock Bet (HRB) just took its business beyond US borders. Hard Rock Digital (HRD) launched its online casino and sportsbook, Hard Rock Bet, in On",
+    "lede": "Hard Rock Bet has launched online casino and sports betting in Ontario, its first international gaming market.",
+    "body": [
+      "Hard Rock Bet has launched online casino and sports betting in Ontario, its first international gaming market.",
+      "Hard Rock Bet (HRB) just took its business beyond US borders.",
+      "Hard Rock Digital (HRD) launched its online casino and sportsbook, Hard Rock Bet, in Ontario, Canada, on Thursday, July 22, marking the brand’s initial foray into international markets. Choosing Ontario as its first outside market makes sense; the company already operates the Hard Rock Hotel and Casino in Ottawa.",
+      "With the launch, Ontario bettors can now download Hard Rock Bet for Apple and Android. Customers can also play via its desktop site. HRB offers Ontario players over 3,000 casino games and sports betting.",
+      "In the release announcing the launch , HRD CEO and executive managing director Marlon Goldstein said this iteration of HRB is Ontario-specific:",
+      "Expanding into Ontario with Hard Rock Bet marks the first time we’ve brought our platform to an audience outside the US. We’re excited to introduce Ontario players to a premium entertainment experience that reflects the energy and service synonymous with the Hard Rock brand. And by investing in local talent, local partnerships, and localized customer support, we’re creating an experience designed specifically for Ontario players.”"
+    ]
+  }
+}

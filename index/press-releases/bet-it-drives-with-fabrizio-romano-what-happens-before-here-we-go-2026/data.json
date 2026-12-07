@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bet-it-drives-with-fabrizio-romano-what-happens-before-here-we-go-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet-it-drives-with-fabrizio-romano-what-happens-before-here-we-go-2026/data.json",
+  "title": "Bet It Drives with Fabrizio Romano: What happens before “here we go” — CryptoCasinoMedia",
+  "description": "GR8_Tech’s Yevhen Krazhan takes football journalist Fabrizio Romano for a ride through Lisbon and shares the conversation.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/GR8_Tech-Bet-It-Drives-Show-Season-5-Premiere-with-Fabrizio-Romano.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bet-it-drives-with-fabrizio-romano-what-happens-before-here-we-go-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bet It Drives with Fabrizio Romano: What happens before “here we go”",
+        "description": "GR8_Tech’s Yevhen Krazhan takes football journalist Fabrizio Romano for a ride through Lisbon and shares the conversation.",
+        "datePublished": "2026-10-26T12:12:06Z",
+        "dateModified": "2026-10-26T12:12:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bet-it-drives-with-fabrizio-romano-what-happens-before-here-we-go-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/GR8_Tech-Bet-It-Drives-Show-Season-5-Premiere-with-Fabrizio-Romano.jpg?v=3",
+          "caption": "Bet It Drives with Fabrizio Romano: What happens before “here we go”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "GR8_Tech’s Yevhen Krazhan takes football journalist Fabrizio Romano for a ride through Lisbon and shares the conversation. Press release.- Fabrizio Romano built his reputation by breaking football’s biggest stories before almost anyone else. Bet It Drives is back for season 5, and episode 1 puts one of football’s most recognisable journalists in the passenger seat. Romano joins Yevhen Krazhan , CSO at GR8_TECH and host of Bet It Drives, for a ride through Lisbon that goes behind “Here we go” and into the sources, relationships, and instincts that drive his work. During the busiest transfer windows, that can mean more than 100 posts a day across multiple platforms. But despite the scale, one thing has stayed non-negotiable. “I want my information to be free,” Romano says, explaining why he has repeatedly rejected the idea of putting his transfer news behind a subscription. “The transfer market looks like a puzzle in my mind,” Romano says. “You need to put the pieces at the right time and the right position.”",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GR8_Tech’s Yevhen Krazhan takes football journalist Fabrizio Romano for a ride through Lisbon and shares the conversation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Fabrizio Romano built his reputation by breaking football’s biggest stories before almost anyone else. Bet It Drives is back for season 5, and episode 1 puts one of football’s most recognisable journalists in the passenger seat."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bet It Drives with Fabrizio Romano: What happens before “here we go”",
+            "item": "https://cryptocasinomedia.com/press-releases/bet-it-drives-with-fabrizio-romano-what-happens-before-here-we-go-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2711302",
+    "slug": "bet-it-drives-with-fabrizio-romano-what-happens-before-here-we-go-2026",
+    "title": "Bet It Drives with Fabrizio Romano: What happens before “here we go”",
+    "publishedAt": "2026-10-26T12:12:06Z",
+    "modifiedAt": "2026-10-26T12:12:06Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/fabrizio-romano-bet-it-drives-season-five",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/GR8_Tech-Bet-It-Drives-Show-Season-5-Premiere-with-Fabrizio-Romano.jpg?v=3",
+    "excerpt": "GR8_Tech’s Yevhen Krazhan takes football journalist Fabrizio Romano for a ride through Lisbon and shares the conversation.",
+    "lede": "GR8_Tech’s Yevhen Krazhan takes football journalist Fabrizio Romano for a ride through Lisbon and shares the conversation.",
+    "body": [
+      "GR8_Tech’s Yevhen Krazhan takes football journalist Fabrizio Romano for a ride through Lisbon and shares the conversation.",
+      "Press release.- Fabrizio Romano built his reputation by breaking football’s biggest stories before almost anyone else. Bet It Drives is back for season 5, and episode 1 puts one of football’s most recognisable journalists in the passenger seat.",
+      "Romano joins Yevhen Krazhan , CSO at GR8_TECH and host of Bet It Drives, for a ride through Lisbon that goes behind “Here we go” and into the sources, relationships, and instincts that drive his work.",
+      "During the busiest transfer windows, that can mean more than 100 posts a day across multiple platforms. But despite the scale, one thing has stayed non-negotiable.",
+      "“I want my information to be free,” Romano says, explaining why he has repeatedly rejected the idea of putting his transfer news behind a subscription.",
+      "“The transfer market looks like a puzzle in my mind,” Romano says. “You need to put the pieces at the right time and the right position.”"
+    ]
+  }
+}

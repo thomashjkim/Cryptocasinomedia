@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstgaming-calls-for-public-support-across-four-categories-at-european-igaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstgaming-calls-for-public-support-across-four-categories-at-european-igaming-2026/data.json",
+  "title": "DSTGAMING calls for public support across four categories at European iGaming Excellence Awards 2026 — CryptoCasinoMedia",
+  "description": "DSTGAMING is calling on the igaming community to vote for its nominations across four categories at the European iGaming Excellence Awards 2026.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/DSTGAMING-vote-us-poster-1200px-x-800px.jpg.jpeg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstgaming-calls-for-public-support-across-four-categories-at-european-igaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTGAMING calls for public support across four categories at European iGaming Excellence Awards 2026",
+        "description": "DSTGAMING is calling on the igaming community to vote for its nominations across four categories at the European iGaming Excellence Awards 2026.",
+        "datePublished": "2026-08-28T10:23:13Z",
+        "dateModified": "2026-08-28T10:23:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstgaming-calls-for-public-support-across-four-categories-at-european-igaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/DSTGAMING-vote-us-poster-1200px-x-800px.jpg.jpeg?v=3",
+          "caption": "DSTGAMING calls for public support across four categories at European iGaming Excellence Awards 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "DSTGAMING is calling on the igaming community to vote for its nominations across four categories at the European iGaming Excellence Awards 2026. Press release.- DSTGAMING is calling on industry professionals, partners, and supporters to cast their votes in the European iGaming Excellence (EiGE) Awards 2026 , where the company has been recognised across four categories. DSTGAMING is in contention for Innovator of the Year, iGaming Leader of the Year, Innovation in iGaming Technology, and Best iGaming Product , giving the company four opportunities to receive recognition through the EiGE Awards public voting process. The European iGaming Excellence Awards recognise achievements across the European gaming and technology ecosystem, with categories decided through community voting. According to HIPTHER, the 2026 public voting period runs from 19–31 August, giving industry participants an opportunity to have their say in determining this year’s winners. For DSTGAMING, the four nominations cover several areas that form an important part of the company’s ongoing development. From technology and product innovation to leadership and broader contributions to the igaming sector, the categories represent different aspects of the company’s work within the industry. The Innovation in iGaming Technology and Best iGaming Product categories highlight the technology and solutions developed to support operators in an increasingly competitive marketplace. Meanwhile, the Innovator of the Year and iGaming Leader of the Year categories recognise the people and ideas helping shape the direction of the business and its continued development.",
+        "dateline": "2026-08-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DSTGAMING is calling on the igaming community to vote for its nominations across four categories at the European iGaming Excellence Awards 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DSTGAMING is calling on industry professionals, partners, and supporters to cast their votes in the European iGaming Excellence (EiGE) Awards 2026 , where the company has been recognised across four categories."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTGAMING calls for public support across four categories at European iGaming Excellence Awards 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/dstgaming-calls-for-public-support-across-four-categories-at-european-igaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2968706",
+    "slug": "dstgaming-calls-for-public-support-across-four-categories-at-european-igaming-2026",
+    "title": "DSTGAMING calls for public support across four categories at European iGaming Excellence Awards 2026",
+    "publishedAt": "2026-08-28T10:23:13Z",
+    "modifiedAt": "2026-08-28T10:23:13Z",
+    "dateline": "2026-08-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstgaming-calls-for-public-support-across-four-categories-at-european-igaming-excellence-awards-2026",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/DSTGAMING-vote-us-poster-1200px-x-800px.jpg.jpeg?v=3",
+    "excerpt": "DSTGAMING is calling on the igaming community to vote for its nominations across four categories at the European iGaming Excellence Awards 2026.",
+    "lede": "DSTGAMING is calling on the igaming community to vote for its nominations across four categories at the European iGaming Excellence Awards 2026.",
+    "body": [
+      "DSTGAMING is calling on the igaming community to vote for its nominations across four categories at the European iGaming Excellence Awards 2026.",
+      "Press release.- DSTGAMING is calling on industry professionals, partners, and supporters to cast their votes in the European iGaming Excellence (EiGE) Awards 2026 , where the company has been recognised across four categories.",
+      "DSTGAMING is in contention for Innovator of the Year, iGaming Leader of the Year, Innovation in iGaming Technology, and Best iGaming Product , giving the company four opportunities to receive recognition through the EiGE Awards public voting process.",
+      "The European iGaming Excellence Awards recognise achievements across the European gaming and technology ecosystem, with categories decided through community voting. According to HIPTHER, the 2026 public voting period runs from 19–31 August, giving industry participants an opportunity to have their say in determining this year’s winners.",
+      "For DSTGAMING, the four nominations cover several areas that form an important part of the company’s ongoing development. From technology and product innovation to leadership and broader contributions to the igaming sector, the categories represent different aspects of the company’s work within the industry.",
+      "The Innovation in iGaming Technology and Best iGaming Product categories highlight the technology and solutions developed to support operators in an increasingly competitive marketplace. Meanwhile, the Innovator of the Year and iGaming Leader of the Year categories recognise the people and ideas helping shape the direction of the business and its continued development."
+    ]
+  }
+}

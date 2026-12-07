@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/episode-36-from-mexico-to-austria-with-a-57bn-caesars-deal-in-between-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/episode-36-from-mexico-to-austria-with-a-57bn-caesars-deal-in-between-2026/data.json",
+  "title": "Episode 36: From Mexico to Austria, with a $5.7bn Caesars deal in between — CryptoCasinoMedia",
+  "description": "From a shifting Mexican market to Austria’s monopoly shake-up, Ed and Robin have plenty to get their teeth into this week.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/right-to-the-source-episode-36-thumbnail.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/episode-36-from-mexico-to-austria-with-a-57bn-caesars-deal-in-between-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Episode 36: From Mexico to Austria, with a $5.7bn Caesars deal in between",
+        "description": "From a shifting Mexican market to Austria’s monopoly shake-up, Ed and Robin have plenty to get their teeth into this week.",
+        "datePublished": "2026-06-08T09:24:57Z",
+        "dateModified": "2026-06-08T09:24:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/episode-36-from-mexico-to-austria-with-a-57bn-caesars-deal-in-between-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/right-to-the-source-episode-36-thumbnail.png?v=3",
+          "caption": "Episode 36: From Mexico to Austria, with a $5.7bn Caesars deal in between",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ed Birkin and Robin Harrison are back with a round-the-world showcase in this episode, taking in three of the biggest stories in the industry: a market reshuffle in Mexico, Austria’s long-awaited monopoly shake-up and the implications of the Caesars acquisition. As the second biggest LatAm market after Brazil, Mexico has grown at a fast pace, and 80% of the market is onshore. However, a new 50% GGR tax rate and the licence revocation of Bet365 and Betano’s licensing partner may now disrupt that growth. H2 estimates Mexico’s World Cup co-hosting role could generate around $2.5 billion in extra sportsbook turnover. Whether that offsets the drag from the tax hike remains to be seen. Austria’s Ministry of Finance has leaked a draft bill to end Win2day’s decades-long online gambling monopoly and open the market to multiple operators for the first time. As Imogen Goodman reports , the Finance Ministry itself acknowledges the monopoly model has become increasingly difficult to enforce in the digital age. The reform could deliver a significant fiscal windfall, especially as Austria faces pressure to reduce its budget deficit. The pair welcome the direction of travel but raise serious concerns about what is on the table, for example, deposit limits of €250 per week for under-26s, a €2 maximum stake per spin and back taxes owed on outstanding Austrian court rulings. Ed’s early verdict is clear: with restrictions like these, the channelisation rate could end up closer to that of the Netherlands than anyone would like. As the Dutch channelisation slipped below 50% in the first half of 2025 due to strict deposit limits, Austria has been warned.",
+        "dateline": "2026-06-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ed Birkin and Robin Harrison are back with a round-the-world showcase in this episode, taking in three of the biggest stories in the industry: a market reshuffle in Mexico, Austria’s long-awaited monopoly shake-up and the implications of the Caesars acquisition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As the second biggest LatAm market after Brazil, Mexico has grown at a fast pace, and 80% of the market is onshore. However, a new 50% GGR tax rate and the licence revocation of Bet365 and Betano’s licensing partner may now disrupt that growth."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Episode 36: From Mexico to Austria, with a $5.7bn Caesars deal in between",
+            "item": "https://cryptocasinomedia.com/press-releases/episode-36-from-mexico-to-austria-with-a-57bn-caesars-deal-in-between-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26458600",
+    "slug": "episode-36-from-mexico-to-austria-with-a-57bn-caesars-deal-in-between-2026",
+    "title": "Episode 36: From Mexico to Austria, with a $5.7bn Caesars deal in between",
+    "publishedAt": "2026-06-08T09:24:57Z",
+    "modifiedAt": "2026-06-08T09:24:57Z",
+    "dateline": "2026-06-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/right-to-the-source-mexico-austria-igaming-caesars-deal/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/right-to-the-source-episode-36-thumbnail.png?v=3",
+    "excerpt": "From a shifting Mexican market to Austria’s monopoly shake-up, Ed and Robin have plenty to get their teeth into this week.",
+    "lede": "Ed Birkin and Robin Harrison are back with a round-the-world showcase in this episode, taking in three of the biggest stories in the industry: a market reshuffle in Mexico, Austria’s long-awaited monopoly shake-up and the implications of the Caesars acquisition.",
+    "body": [
+      "Ed Birkin and Robin Harrison are back with a round-the-world showcase in this episode, taking in three of the biggest stories in the industry: a market reshuffle in Mexico, Austria’s long-awaited monopoly shake-up and the implications of the Caesars acquisition.",
+      "As the second biggest LatAm market after Brazil, Mexico has grown at a fast pace, and 80% of the market is onshore. However, a new 50% GGR tax rate and the licence revocation of Bet365 and Betano’s licensing partner may now disrupt that growth.",
+      "H2 estimates Mexico’s World Cup co-hosting role could generate around $2.5 billion in extra sportsbook turnover. Whether that offsets the drag from the tax hike remains to be seen.",
+      "Austria’s Ministry of Finance has leaked a draft bill to end Win2day’s decades-long online gambling monopoly and open the market to multiple operators for the first time. As Imogen Goodman reports , the Finance Ministry itself acknowledges the monopoly model has become increasingly difficult to enforce in the digital age. The reform could deliver a significant fiscal windfall, especially as Austria faces pressure to reduce its budget deficit.",
+      "The pair welcome the direction of travel but raise serious concerns about what is on the table, for example, deposit limits of €250 per week for under-26s, a €2 maximum stake per spin and back taxes owed on outstanding Austrian court rulings.",
+      "Ed’s early verdict is clear: with restrictions like these, the channelisation rate could end up closer to that of the Netherlands than anyone would like. As the Dutch channelisation slipped below 50% in the first half of 2025 due to strict deposit limits, Austria has been warned."
+    ]
+  }
+}

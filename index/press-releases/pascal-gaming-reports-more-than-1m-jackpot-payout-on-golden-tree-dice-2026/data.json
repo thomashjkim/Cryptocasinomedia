@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/data.json",
+  "title": "Pascal Gaming reports more than $1m jackpot payout on Golden Tree Dice — CryptoCasinoMedia",
+  "description": "A $5.53 spin triggered the top tier of Pascal Gaming’s progressive network.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Pascal-Gaming.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pascal Gaming reports more than $1m jackpot payout on Golden Tree Dice",
+        "description": "A $5.53 spin triggered the top tier of Pascal Gaming’s progressive network.",
+        "datePublished": "2026-10-29T16:28:29Z",
+        "dateModified": "2026-10-29T16:28:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Pascal-Gaming.jpg?v=3",
+          "caption": "Pascal Gaming reports more than $1m jackpot payout on Golden Tree Dice",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "A $5.53 spin triggered the top tier of Pascal Gaming’s progressive network. Press release.- Pascal Gaming has awarded a $1,015,386.34 progressive jackpot on its slot title Golden Tree Dice . The win was triggered by a spin of approximately $5.53, triggering the Spade Jackpot, the highest tier in the game’s progressive system. Golden Tree Dice is a 5-reel slot featuring fruit-and-dice symbols, expanding wilds, and scatter pays. The title is linked to Pascal Gaming’s multi-level progressive jackpot system, where prize pools accumulate and trigger during standard play. Hmayak Baghramyan , CTO at Pascal Gaming , said: “Our progressive jackpot system is designed to provide clear, accessible win potential at various stake levels. Payouts like this demonstrate the engagement that jackpots can bring to our operator partners, and we congratulate the player on the win.” The company said: “Following the drop, the Spade Jackpot has reset to its base seed amount on the winning partner platform. Jackpots on all other participating platforms are still standing tall and ready to be won!”",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A $5.53 spin triggered the top tier of Pascal Gaming’s progressive network."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Pascal Gaming has awarded a $1,015,386.34 progressive jackpot on its slot title Golden Tree Dice . The win was triggered by a spin of approximately $5.53, triggering the Spade Jackpot, the highest tier in the game’s progressive system."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pascal Gaming reports more than $1m jackpot payout on Golden Tree Dice",
+            "item": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51679197",
+    "slug": "pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026",
+    "title": "Pascal Gaming reports more than $1m jackpot payout on Golden Tree Dice",
+    "publishedAt": "2026-10-29T16:28:29Z",
+    "modifiedAt": "2026-10-29T16:28:29Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pascal-gaming-golden-tree-dice-jackpot-payout",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Pascal-Gaming.jpg?v=3",
+    "excerpt": "A $5.53 spin triggered the top tier of Pascal Gaming’s progressive network.",
+    "lede": "A $5.53 spin triggered the top tier of Pascal Gaming’s progressive network.",
+    "body": [
+      "A $5.53 spin triggered the top tier of Pascal Gaming’s progressive network.",
+      "Press release.- Pascal Gaming has awarded a $1,015,386.34 progressive jackpot on its slot title Golden Tree Dice . The win was triggered by a spin of approximately $5.53, triggering the Spade Jackpot, the highest tier in the game’s progressive system.",
+      "Golden Tree Dice is a 5-reel slot featuring fruit-and-dice symbols, expanding wilds, and scatter pays. The title is linked to Pascal Gaming’s multi-level progressive jackpot system, where prize pools accumulate and trigger during standard play.",
+      "Hmayak Baghramyan , CTO at Pascal Gaming , said: “Our progressive jackpot system is designed to provide clear, accessible win potential at various stake levels. Payouts like this demonstrate the engagement that jackpots can bring to our operator partners, and we congratulate the player on the win.”",
+      "The company said: “Following the drop, the Spade Jackpot has reset to its base seed amount on the winning partner platform. Jackpots on all other participating platforms are still standing tall and ready to be won!”"
+    ]
+  }
+}

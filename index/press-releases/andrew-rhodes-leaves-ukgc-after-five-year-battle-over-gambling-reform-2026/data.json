@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-leaves-ukgc-after-five-year-battle-over-gambling-reform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-leaves-ukgc-after-five-year-battle-over-gambling-reform-2026/data.json",
+  "title": "Andrew Rhodes Leaves UKGC After Five-Year Battle Over Gambling Reform — CryptoCasinoMedia",
+  "description": "Andrew Rhodes leaves the U.K. Gambling Commission after driving some of the most consequential reforms in decades, amid fierce resistance. Andrew Rhodes spent nearly five years as one of the most influential figures in British gambling regulation, and he used ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/andrew-rhodes-ukgc-ceo-158155.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-leaves-ukgc-after-five-year-battle-over-gambling-reform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Andrew Rhodes Leaves UKGC After Five-Year Battle Over Gambling Reform",
+        "description": "Andrew Rhodes leaves the U.K. Gambling Commission after driving some of the most consequential reforms in decades, amid fierce resistance. Andrew Rhodes spent nearly five years as one of the most influential figures in British gambling regulation, and he used ",
+        "datePublished": "2026-05-05T11:13:42Z",
+        "dateModified": "2026-05-05T11:13:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-leaves-ukgc-after-five-year-battle-over-gambling-reform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/andrew-rhodes-ukgc-ceo-158155.jpg?v=3",
+          "caption": "Andrew Rhodes Leaves UKGC After Five-Year Battle Over Gambling Reform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Andrew Rhodes leaves the U.K. Gambling Commission after driving some of the most consequential reforms in decades, amid fierce resistance. Andrew Rhodes spent nearly five years as one of the most influential figures in British gambling regulation, and he used his final LinkedIn post on April 30 to announce that he could finally play the National Lottery again after abstaining as a condition of the job. He oversaw some of the most consequential reforms of the U.K. gambling industry, locking horns with bookmakers, racing bodies, MPs, and the press. He signed off with the tone of someone heading into a well-earned break. His ability to let criticism bounce off him as chief executive of the U.K. Gambling Commission (UKGC) frequently frustrated critics. When Rhodes arrived at the UKGC in June 2021, the regulator was under intense scrutiny. His predecessor, Neil McArthur, resigned under pressure following the collapse of Football Index. The licensed product functioned like a stock market for footballers before imploding, leaving customers with an estimated £100 million in funds they couldn’t access.",
+        "dateline": "2026-05-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Andrew Rhodes leaves the U.K. Gambling Commission after driving some of the most consequential reforms in decades, amid fierce resistance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Andrew Rhodes spent nearly five years as one of the most influential figures in British gambling regulation, and he used his final LinkedIn post on April 30 to announce that he could finally play the National Lottery again after abstaining as a condition of the job."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Andrew Rhodes Leaves UKGC After Five-Year Battle Over Gambling Reform",
+            "item": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-leaves-ukgc-after-five-year-battle-over-gambling-reform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38415639",
+    "slug": "andrew-rhodes-leaves-ukgc-after-five-year-battle-over-gambling-reform-2026",
+    "title": "Andrew Rhodes Leaves UKGC After Five-Year Battle Over Gambling Reform",
+    "publishedAt": "2026-05-05T11:13:42Z",
+    "modifiedAt": "2026-05-05T11:13:42Z",
+    "dateline": "2026-05-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/158150/andrew-rhodes-leaves-ukgc-gambling-reform",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/andrew-rhodes-ukgc-ceo-158155.jpg?v=3",
+    "excerpt": "Andrew Rhodes leaves the U.K. Gambling Commission after driving some of the most consequential reforms in decades, amid fierce resistance. Andrew Rhodes spent nearly five years as one of the most influential figures in British gambling regulation, and he used ",
+    "lede": "Andrew Rhodes leaves the U.K. Gambling Commission after driving some of the most consequential reforms in decades, amid fierce resistance.",
+    "body": [
+      "Andrew Rhodes leaves the U.K. Gambling Commission after driving some of the most consequential reforms in decades, amid fierce resistance.",
+      "Andrew Rhodes spent nearly five years as one of the most influential figures in British gambling regulation, and he used his final LinkedIn post on April 30 to announce that he could finally play the National Lottery again after abstaining as a condition of the job.",
+      "He oversaw some of the most consequential reforms of the U.K. gambling industry, locking horns with bookmakers, racing bodies, MPs, and the press.",
+      "He signed off with the tone of someone heading into a well-earned break. His ability to let criticism bounce off him as chief executive of the U.K. Gambling Commission (UKGC) frequently frustrated critics.",
+      "When Rhodes arrived at the UKGC in June 2021, the regulator was under intense scrutiny.",
+      "His predecessor, Neil McArthur, resigned under pressure following the collapse of Football Index. The licensed product functioned like a stock market for footballers before imploding, leaving customers with an estimated £100 million in funds they couldn’t access."
+    ]
+  }
+}

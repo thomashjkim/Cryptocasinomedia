@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/data.json",
+  "title": "Allwyn to bring sportsbook tech in-house, take full ownership of IWG — CryptoCasinoMedia",
+  "description": "The European operator group looks to improve flexibility and efficiency while taking full control of an instant win supplier.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/2hh1p0c-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn to bring sportsbook tech in-house, take full ownership of IWG",
+        "description": "The European operator group looks to improve flexibility and efficiency while taking full control of an instant win supplier.",
+        "datePublished": "2026-11-10T17:11:21Z",
+        "dateModified": "2026-11-10T17:11:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/2hh1p0c-scaled.jpg?v=3",
+          "caption": "Allwyn to bring sportsbook tech in-house, take full ownership of IWG",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Allwyn has agreed to acquire a perpetual licence to Kambi’s sportsbook source code for €50 million (~$56 million), as the multinational gaming group moves to take greater control of the technology behind its betting operations. The deal, which is expected to be paid over three years, will enable Allwyn to develop a common sportsbook platform that would benefit from economies of scale. Kambi will support the platform’s development and deployment during a transition period, before a dedicated team from the supplier is expected to join Allwyn. The €50 million consideration is expected to be capitalised, with about half forecast to be incurred in 2027. Allwyn also plans to recruit or develop central teams covering functions such as trading, odds-setting and betting risk management. These teams are expected to add a low tens of millions of euros to annual central costs from 2027. The company expects the move to generate operating-cost savings over time and potentially increase revenue, but has not forecast the exact financial impact. Kresimir Spajic, chief executive of Allwyn Digital, said the agreement would give the company “greater freedom to evolve our offering, tailor products to individual brands and markets and build a scalable foundation to accelerate future growth”.",
+        "dateline": "2026-11-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allwyn has agreed to acquire a perpetual licence to Kambi’s sportsbook source code for €50 million (~$56 million), as the multinational gaming group moves to take greater control of the technology behind its betting operations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal, which is expected to be paid over three years, will enable Allwyn to develop a common sportsbook platform that would benefit from economies of scale."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn to bring sportsbook tech in-house, take full ownership of IWG",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80297435",
+    "slug": "allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026",
+    "title": "Allwyn to bring sportsbook tech in-house, take full ownership of IWG",
+    "publishedAt": "2026-11-10T17:11:21Z",
+    "modifiedAt": "2026-11-10T17:11:21Z",
+    "dateline": "2026-11-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/allwyn-sportsbook-kambi-instant-win-gaming-acquisition/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/2hh1p0c-scaled.jpg?v=3",
+    "excerpt": "The European operator group looks to improve flexibility and efficiency while taking full control of an instant win supplier.",
+    "lede": "Allwyn has agreed to acquire a perpetual licence to Kambi’s sportsbook source code for €50 million (~$56 million), as the multinational gaming group moves to take greater control of the technology behind its betting operations.",
+    "body": [
+      "Allwyn has agreed to acquire a perpetual licence to Kambi’s sportsbook source code for €50 million (~$56 million), as the multinational gaming group moves to take greater control of the technology behind its betting operations.",
+      "The deal, which is expected to be paid over three years, will enable Allwyn to develop a common sportsbook platform that would benefit from economies of scale.",
+      "Kambi will support the platform’s development and deployment during a transition period, before a dedicated team from the supplier is expected to join Allwyn.",
+      "The €50 million consideration is expected to be capitalised, with about half forecast to be incurred in 2027. Allwyn also plans to recruit or develop central teams covering functions such as trading, odds-setting and betting risk management. These teams are expected to add a low tens of millions of euros to annual central costs from 2027.",
+      "The company expects the move to generate operating-cost savings over time and potentially increase revenue, but has not forecast the exact financial impact.",
+      "Kresimir Spajic, chief executive of Allwyn Digital, said the agreement would give the company “greater freedom to evolve our offering, tailor products to individual brands and markets and build a scalable foundation to accelerate future growth”."
+    ]
+  }
+}

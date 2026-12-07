@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-must-not-let-up-against-illegal-betting-anjl-president-says-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-must-not-let-up-against-illegal-betting-anjl-president-says-2026/data.json",
+  "title": "Brazil must not let up against illegal betting, ANJL president says — CryptoCasinoMedia",
+  "description": "ANJL President Plínio Lemos Jorge reflects on record revenue, new advertising rules and the industry’s overall post-regulation expansion.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/brazil-betting-anjl.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-must-not-let-up-against-illegal-betting-anjl-president-says-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil must not let up against illegal betting, ANJL president says",
+        "description": "ANJL President Plínio Lemos Jorge reflects on record revenue, new advertising rules and the industry’s overall post-regulation expansion.",
+        "datePublished": "2026-07-23T09:33:01Z",
+        "dateModified": "2026-07-23T09:33:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-must-not-let-up-against-illegal-betting-anjl-president-says-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/brazil-betting-anjl.jpg?v=3",
+          "caption": "Brazil must not let up against illegal betting, ANJL president says",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "During the conversation, ANJL President Plínio Lemos Jorge highlights the growth of the betting industry in Brazil and the significant increase in revenue collected during the first five months of the year. In his view, these results confirm the economic and social importance of the legalised market. “We went from BRL3.1 billion ($620 million) between January and May 2025 to BRL5.89 billion this year,” he says. “This leap reflects the progress of the regulated sector, with benefits flowing back to society through tax contributions.” According to Lemos Jorge, the World Cup likely boosted the figures for June, which have not yet been officially released. “It was the first World Cup played with the Brazilian market already regulated. Football brought consumers closer to responsible entertainment platforms,” he observes. He notes that authorised operators adhered to strict rules during the tournament. “The SPA reinforced requirements regarding integrity, advertising and communication prior to the competition.” For Lemos Jorge, this is crucial for the sector’s sustainability. The ANJL president highlighted in-person activations at bars and restaurants, as well as initiatives involving fans. “These initiatives helped digital brands create experiences beyond the screen.” Lemos Jorge views the new federal advertising regulations as an added safeguard for both bettors and operators. The push by the ANJL for clearer, more responsible and transparent advertising places the betting sector at a pivotal moment.",
+        "dateline": "2026-07-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During the conversation, ANJL President Plínio Lemos Jorge highlights the growth of the betting industry in Brazil and the significant increase in revenue collected during the first five months of the year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In his view, these results confirm the economic and social importance of the legalised market. “We went from BRL3.1 billion ($620 million) between January and May 2025 to BRL5.89 billion this year,” he says. “This leap reflects the progress of the regulated sector, with benefits flowing back to society through tax contributions.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil must not let up against illegal betting, ANJL president says",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-must-not-let-up-against-illegal-betting-anjl-president-says-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86433524",
+    "slug": "brazil-must-not-let-up-against-illegal-betting-anjl-president-says-2026",
+    "title": "Brazil must not let up against illegal betting, ANJL president says",
+    "publishedAt": "2026-07-23T09:33:01Z",
+    "modifiedAt": "2026-07-23T09:33:01Z",
+    "dateline": "2026-07-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/anjl-president-brazil-illegal-gambling/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/brazil-betting-anjl.jpg?v=3",
+    "excerpt": "ANJL President Plínio Lemos Jorge reflects on record revenue, new advertising rules and the industry’s overall post-regulation expansion.",
+    "lede": "During the conversation, ANJL President Plínio Lemos Jorge highlights the growth of the betting industry in Brazil and the significant increase in revenue collected during the first five months of the year.",
+    "body": [
+      "During the conversation, ANJL President Plínio Lemos Jorge highlights the growth of the betting industry in Brazil and the significant increase in revenue collected during the first five months of the year.",
+      "In his view, these results confirm the economic and social importance of the legalised market. “We went from BRL3.1 billion ($620 million) between January and May 2025 to BRL5.89 billion this year,” he says. “This leap reflects the progress of the regulated sector, with benefits flowing back to society through tax contributions.”",
+      "According to Lemos Jorge, the World Cup likely boosted the figures for June, which have not yet been officially released. “It was the first World Cup played with the Brazilian market already regulated. Football brought consumers closer to responsible entertainment platforms,” he observes.",
+      "He notes that authorised operators adhered to strict rules during the tournament. “The SPA reinforced requirements regarding integrity, advertising and communication prior to the competition.” For Lemos Jorge, this is crucial for the sector’s sustainability.",
+      "The ANJL president highlighted in-person activations at bars and restaurants, as well as initiatives involving fans. “These initiatives helped digital brands create experiences beyond the screen.”",
+      "Lemos Jorge views the new federal advertising regulations as an added safeguard for both bettors and operators. The push by the ANJL for clearer, more responsible and transparent advertising places the betting sector at a pivotal moment."
+    ]
+  }
+}

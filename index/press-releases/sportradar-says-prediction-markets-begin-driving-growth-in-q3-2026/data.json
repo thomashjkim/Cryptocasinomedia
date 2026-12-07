@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sportradar-says-prediction-markets-begin-driving-growth-in-q3-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportradar-says-prediction-markets-begin-driving-growth-in-q3-2026/data.json",
+  "title": "Sportradar Says Prediction Markets Begin Driving Growth in Q3 — CryptoCasinoMedia",
+  "description": "U.S. revenue growth accelerated to 47% in Q3, but Sportradar did not break out the category’s contribution. The CFO expects significant growth in 2027. Prediction markets made their first positive contribution to Sportradar’s third-quarter results, CEO Carsten",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/sportradar-q3-2026-earnings-financial-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sportradar-says-prediction-markets-begin-driving-growth-in-q3-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sportradar Says Prediction Markets Begin Driving Growth in Q3",
+        "description": "U.S. revenue growth accelerated to 47% in Q3, but Sportradar did not break out the category’s contribution. The CFO expects significant growth in 2027. Prediction markets made their first positive contribution to Sportradar’s third-quarter results, CEO Carsten",
+        "datePublished": "2026-11-03T16:41:40Z",
+        "dateModified": "2026-11-03T16:41:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sportradar-says-prediction-markets-begin-driving-growth-in-q3-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/sportradar-q3-2026-earnings-financial-.jpg?v=3",
+          "caption": "Sportradar Says Prediction Markets Begin Driving Growth in Q3",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "U.S. revenue growth accelerated to 47% in Q3, but Sportradar did not break out the category’s contribution. The CFO expects significant growth in 2027. Prediction markets made their first positive contribution to Sportradar’s third-quarter results, CEO Carsten Koerl said, as the company expanded its relationships with exchanges, brokers and market makers. Prediction markets have become a meaningful new revenue stream, demonstrating our ability to monetize our core capabilities in adjacent markets,” CFO Craig Felenstein added during the earnings call. The company did not disclose how much of its €98 million U.S. revenue was from prediction markets. The third quarter saw U.S. revenue rising 47%, accelerating from approximately 10% growth in the first half. Marketing & Media Services revenue increased 15%, compared with roughly 3% in the first half, according to calculations based on Sportradar’s reported results. According to Koerl, IMG Arena content meaningfully contributed to revenue growth, while Felenstein added that the World Cup generated about $2.5 billion in additional Managed Trading Services turnover.",
+        "dateline": "2026-11-03 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S. revenue growth accelerated to 47% in Q3, but Sportradar did not break out the category’s contribution. The CFO expects significant growth in 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets made their first positive contribution to Sportradar’s third-quarter results, CEO Carsten Koerl said, as the company expanded its relationships with exchanges, brokers and market makers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sportradar Says Prediction Markets Begin Driving Growth in Q3",
+            "item": "https://cryptocasinomedia.com/press-releases/sportradar-says-prediction-markets-begin-driving-growth-in-q3-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55577626",
+    "slug": "sportradar-says-prediction-markets-begin-driving-growth-in-q3-2026",
+    "title": "Sportradar Says Prediction Markets Begin Driving Growth in Q3",
+    "publishedAt": "2026-11-03T16:41:40Z",
+    "modifiedAt": "2026-11-03T16:41:40Z",
+    "dateline": "2026-11-03 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/201610/sportradar-q3-2026-prediction-markets-growth",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/sportradar-q3-2026-earnings-financial-.jpg?v=3",
+    "excerpt": "U.S. revenue growth accelerated to 47% in Q3, but Sportradar did not break out the category’s contribution. The CFO expects significant growth in 2027. Prediction markets made their first positive contribution to Sportradar’s third-quarter results, CEO Carsten",
+    "lede": "U.S. revenue growth accelerated to 47% in Q3, but Sportradar did not break out the category’s contribution. The CFO expects significant growth in 2027.",
+    "body": [
+      "U.S. revenue growth accelerated to 47% in Q3, but Sportradar did not break out the category’s contribution. The CFO expects significant growth in 2027.",
+      "Prediction markets made their first positive contribution to Sportradar’s third-quarter results, CEO Carsten Koerl said, as the company expanded its relationships with exchanges, brokers and market makers.",
+      "Prediction markets have become a meaningful new revenue stream, demonstrating our ability to monetize our core capabilities in adjacent markets,” CFO Craig Felenstein added during the earnings call.",
+      "The company did not disclose how much of its €98 million U.S. revenue was from prediction markets. The third quarter saw U.S. revenue rising 47%, accelerating from approximately 10% growth in the first half.",
+      "Marketing & Media Services revenue increased 15%, compared with roughly 3% in the first half, according to calculations based on Sportradar’s reported results.",
+      "According to Koerl, IMG Arena content meaningfully contributed to revenue growth, while Felenstein added that the World Cup generated about $2.5 billion in additional Managed Trading Services turnover."
+    ]
+  }
+}

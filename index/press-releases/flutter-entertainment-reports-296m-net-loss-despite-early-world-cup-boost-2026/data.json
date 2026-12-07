@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-reports-296m-net-loss-despite-early-world-cup-boost-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-reports-296m-net-loss-despite-early-world-cup-boost-2026/data.json",
+  "title": "Flutter Entertainment reports $296m net loss despite early World Cup boost — CryptoCasinoMedia",
+  "description": "Flutter Entertainment’s Q2 results may quell recent investor optimism in the group’s prospects as its profit swung to a heavy nine-figure loss. The results highlight a period of significant investment across the group, as revenue reached $4.326bn in the quarte",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/02/Blank-660-x-330-33.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-reports-296m-net-loss-despite-early-world-cup-boost-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter Entertainment reports $296m net loss despite early World Cup boost",
+        "description": "Flutter Entertainment’s Q2 results may quell recent investor optimism in the group’s prospects as its profit swung to a heavy nine-figure loss. The results highlight a period of significant investment across the group, as revenue reached $4.326bn in the quarte",
+        "datePublished": "2026-08-05T12:36:09Z",
+        "dateModified": "2026-08-05T12:36:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-reports-296m-net-loss-despite-early-world-cup-boost-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/02/Blank-660-x-330-33.jpg?v=3",
+          "caption": "Flutter Entertainment reports $296m net loss despite early World Cup boost",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Flutter Entertainment ’s Q2 results may quell recent investor optimism in the group’s prospects as its profit swung to a heavy nine-figure loss. The results highlight a period of significant investment across the group, as revenue reached $4.326bn in the quarter, up 3% year-on-year, but adjusted EBITDA fell 45% to $508m. Flutter reported a mammoth $296m net loss, compared with $37m in profit in Q2 2025. The NYSE -listed firm reported strong underlying growth across much of its international business and iGaming operations, but this was offset by weaker US sportsbook performance, higher costs and a number of significant one-off charges. The deterioration in reported profitability reflects a combination of factors, including $95m of legal contingencies relating to India’s Goods and Services Tax (GST) and US sales and use taxes. Higher interest and depreciation costs associated with recent M&A also contributed, as did continued investment in the US business and its FanDuel Predicts operations.",
+        "dateline": "2026-08-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Flutter Entertainment",
+            "sameAs": "https://www.flutter.com/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter Entertainment ’s Q2 results may quell recent investor optimism in the group’s prospects as its profit swung to a heavy nine-figure loss."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The results highlight a period of significant investment across the group, as revenue reached $4.326bn in the quarter, up 3% year-on-year, but adjusted EBITDA fell 45% to $508m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter Entertainment reports $296m net loss despite early World Cup boost",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-reports-296m-net-loss-despite-early-world-cup-boost-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99684644",
+    "slug": "flutter-entertainment-reports-296m-net-loss-despite-early-world-cup-boost-2026",
+    "title": "Flutter Entertainment reports $296m net loss despite early World Cup boost",
+    "publishedAt": "2026-08-05T12:36:09Z",
+    "modifiedAt": "2026-08-05T12:36:09Z",
+    "dateline": "2026-08-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/08/05/flutter-q2-results/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/02/Blank-660-x-330-33.jpg?v=3",
+    "excerpt": "Flutter Entertainment’s Q2 results may quell recent investor optimism in the group’s prospects as its profit swung to a heavy nine-figure loss. The results highlight a period of significant investment across the group, as revenue reached $4.326bn in the quarte",
+    "lede": "Flutter Entertainment ’s Q2 results may quell recent investor optimism in the group’s prospects as its profit swung to a heavy nine-figure loss.",
+    "body": [
+      "Flutter Entertainment ’s Q2 results may quell recent investor optimism in the group’s prospects as its profit swung to a heavy nine-figure loss.",
+      "The results highlight a period of significant investment across the group, as revenue reached $4.326bn in the quarter, up 3% year-on-year, but adjusted EBITDA fell 45% to $508m.",
+      "Flutter reported a mammoth $296m net loss, compared with $37m in profit in Q2 2025.",
+      "The NYSE -listed firm reported strong underlying growth across much of its international business and iGaming operations, but this was offset by weaker US sportsbook performance, higher costs and a number of significant one-off charges.",
+      "The deterioration in reported profitability reflects a combination of factors, including $95m of legal contingencies relating to India’s Goods and Services Tax (GST) and US sales and use taxes.",
+      "Higher interest and depreciation costs associated with recent M&A also contributed, as did continued investment in the US business and its FanDuel Predicts operations."
+    ]
+  }
+}

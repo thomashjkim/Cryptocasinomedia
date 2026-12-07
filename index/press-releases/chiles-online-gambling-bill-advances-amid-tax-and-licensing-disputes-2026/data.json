@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/chiles-online-gambling-bill-advances-amid-tax-and-licensing-disputes-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/chiles-online-gambling-bill-advances-amid-tax-and-licensing-disputes-2026/data.json",
+  "title": "Chile’s online gambling bill advances amid tax and licensing disputes — CryptoCasinoMedia",
+  "description": "Chile’s online betting bill is facing fresh scrutiny as proposed licensing fees and transitional rules fuel industry concerns over fair competition.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2021/09/chile-4141951_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/chiles-online-gambling-bill-advances-amid-tax-and-licensing-disputes-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chile’s online gambling bill advances amid tax and licensing disputes",
+        "description": "Chile’s online betting bill is facing fresh scrutiny as proposed licensing fees and transitional rules fuel industry concerns over fair competition.",
+        "datePublished": "2026-10-29T13:07:57Z",
+        "dateModified": "2026-10-29T13:07:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/chiles-online-gambling-bill-advances-amid-tax-and-licensing-disputes-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2021/09/chile-4141951_1280.jpg?v=3",
+          "caption": "Chile’s online gambling bill advances amid tax and licensing disputes",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Chile’s long-awaited online gambling bill appears to be progressing after President José Antonio Kast’s government sent amendments that would legalise private operators under a licensing and tax regime to the Senate. The bill was first introduced back in 2022 , but has suffered a series of delays . The wheels now seem to be in motion though, with a significant number of amendments presented by the Executive to the Senate’s Economic Committee on 26 October. The package would grant five-year licences, impose a 19% VAT on the margin between stakes and winnings and add a separate 3% levy. It would also ban advertising and promotional bonuses while setting default limits on deposits and playing time for players. However, key disputes remain unresolved, particularly regarding the treatment of operators who have been active outside the formal legal framework, advertising limits and the unequal tax burdens faced by online platforms versus licensed brick-and-mortar casinos.",
+        "dateline": "2026-10-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chile’s long-awaited online gambling bill appears to be progressing after President José Antonio Kast’s government sent amendments that would legalise private operators under a licensing and tax regime to the Senate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The bill was first introduced back in 2022 , but has suffered a series of delays ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chile’s online gambling bill advances amid tax and licensing disputes",
+            "item": "https://cryptocasinomedia.com/press-releases/chiles-online-gambling-bill-advances-amid-tax-and-licensing-disputes-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31258833",
+    "slug": "chiles-online-gambling-bill-advances-amid-tax-and-licensing-disputes-2026",
+    "title": "Chile’s online gambling bill advances amid tax and licensing disputes",
+    "publishedAt": "2026-10-29T13:07:57Z",
+    "modifiedAt": "2026-10-29T13:07:57Z",
+    "dateline": "2026-10-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/chiles-online-gambling-bill-advances-tax-licensing-disputes/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2021/09/chile-4141951_1280.jpg?v=3",
+    "excerpt": "Chile’s online betting bill is facing fresh scrutiny as proposed licensing fees and transitional rules fuel industry concerns over fair competition.",
+    "lede": "Chile’s long-awaited online gambling bill appears to be progressing after President José Antonio Kast’s government sent amendments that would legalise private operators under a licensing and tax regime to the Senate.",
+    "body": [
+      "Chile’s long-awaited online gambling bill appears to be progressing after President José Antonio Kast’s government sent amendments that would legalise private operators under a licensing and tax regime to the Senate.",
+      "The bill was first introduced back in 2022 , but has suffered a series of delays .",
+      "The wheels now seem to be in motion though, with a significant number of amendments presented by the Executive to the Senate’s Economic Committee on 26 October.",
+      "The package would grant five-year licences, impose a 19% VAT on the margin between stakes and winnings and add a separate 3% levy.",
+      "It would also ban advertising and promotional bonuses while setting default limits on deposits and playing time for players.",
+      "However, key disputes remain unresolved, particularly regarding the treatment of operators who have been active outside the formal legal framework, advertising limits and the unequal tax burdens faced by online platforms versus licensed brick-and-mortar casinos."
+    ]
+  }
+}

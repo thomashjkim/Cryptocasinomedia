@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/intrigue-over-white-house-ballroom-project-brings-hard-rock-adelson-donations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/intrigue-over-white-house-ballroom-project-brings-hard-rock-adelson-donations-2026/data.json",
+  "title": "Intrigue over White House ballroom project brings Hard Rock, Adelson donations back into question — CryptoCasinoMedia",
+  "description": "President Trump really wants his White House ballroom and two casino interests helped make that a reality, without disclosing why.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/billie-dollar-money-background-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/intrigue-over-white-house-ballroom-project-brings-hard-rock-adelson-donations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Intrigue over White House ballroom project brings Hard Rock, Adelson donations back into question",
+        "description": "President Trump really wants his White House ballroom and two casino interests helped make that a reality, without disclosing why.",
+        "datePublished": "2026-05-12T22:19:00Z",
+        "dateModified": "2026-05-12T22:19:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/intrigue-over-white-house-ballroom-project-brings-hard-rock-adelson-donations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/billie-dollar-money-background-scaled.jpg?v=3",
+          "caption": "Intrigue over White House ballroom project brings Hard Rock, Adelson donations back into question",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A new piece of federal funding legislation and a high-profile security incident involving US President Donald Trump have brought the White House ballroom project and its gaming-related donors squarely back into the spotlight, about six months after the property’s East Wing was demolished. On the legislative side, Republican senators are looking to push through a $72 billion federal funding package this week. That total includes $1 billion earmarked by the Secret Service for “security adjustments and upgrades” to the “East Wing Modernization Project”. The project encompasses the ballroom as well as other security and medical facilities. Security is top of mind in DC, about two weeks after a shooting incident at the Washington Hilton. On 25 April, Cole Allen, a 31-year-old teacher and engineer from California, attempted to storm the White House Correspondents’ Dinner armed with multiple guns and knives before being subdued by Secret Service agents. Federal prosecutors have charged Allen with the intent to assassinate Trump . He pleaded not guilty at an arraignment Monday. Trump stressed to the press afterward that a secure ballroom is needed to prevent such incidents. The money from the Senate package cannot be used for non-security related developments, but detractors have accused the administration of using the shooting to elicit public funds for the project. Trump has pledged that the $250 million ballroom will be financed through donations. Last October, the White House released a list of 37 donors to the project, two of which come from the gaming industry : Hard Rock International and the Adelson Family Foundation. Hard Rock declined to comment on the donation on Monday. The foundation did not respond to email requests from iGB and could also not be reached via telephone. On the White House website , the government says the ballroom “will be a much-needed and exquisite addition” to the property. The 90,000-square-foot addition will be an “ornately designed and carefully crafted space”, with construction said to be finished “long before the end of President Trump’s term” in early 2028.",
+        "dateline": "2026-05-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new piece of federal funding legislation and a high-profile security incident involving US President Donald Trump have brought the White House ballroom project and its gaming-related donors squarely back into the spotlight, about six months after the property’s East Wing was demolished."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the legislative side, Republican senators are looking to push through a $72 billion federal funding package this week. That total includes $1 billion earmarked by the Secret Service for “security adjustments and upgrades” to the “East Wing Modernization Project”. The project encompasses the ballroom as well as other security and medical facilities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Intrigue over White House ballroom project brings Hard Rock, Adelson donations back into question",
+            "item": "https://cryptocasinomedia.com/press-releases/intrigue-over-white-house-ballroom-project-brings-hard-rock-adelson-donations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58572863",
+    "slug": "intrigue-over-white-house-ballroom-project-brings-hard-rock-adelson-donations-2026",
+    "title": "Intrigue over White House ballroom project brings Hard Rock, Adelson donations back into question",
+    "publishedAt": "2026-05-12T22:19:00Z",
+    "modifiedAt": "2026-05-12T22:19:00Z",
+    "dateline": "2026-05-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/white-house-ballroom-donations-may-2026/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/billie-dollar-money-background-scaled.jpg?v=3",
+    "excerpt": "President Trump really wants his White House ballroom and two casino interests helped make that a reality, without disclosing why.",
+    "lede": "A new piece of federal funding legislation and a high-profile security incident involving US President Donald Trump have brought the White House ballroom project and its gaming-related donors squarely back into the spotlight, about six months after the property’s East Wing was demolished.",
+    "body": [
+      "A new piece of federal funding legislation and a high-profile security incident involving US President Donald Trump have brought the White House ballroom project and its gaming-related donors squarely back into the spotlight, about six months after the property’s East Wing was demolished.",
+      "On the legislative side, Republican senators are looking to push through a $72 billion federal funding package this week. That total includes $1 billion earmarked by the Secret Service for “security adjustments and upgrades” to the “East Wing Modernization Project”. The project encompasses the ballroom as well as other security and medical facilities.",
+      "Security is top of mind in DC, about two weeks after a shooting incident at the Washington Hilton. On 25 April, Cole Allen, a 31-year-old teacher and engineer from California, attempted to storm the White House Correspondents’ Dinner armed with multiple guns and knives before being subdued by Secret Service agents. Federal prosecutors have charged Allen with the intent to assassinate Trump . He pleaded not guilty at an arraignment Monday.",
+      "Trump stressed to the press afterward that a secure ballroom is needed to prevent such incidents. The money from the Senate package cannot be used for non-security related developments, but detractors have accused the administration of using the shooting to elicit public funds for the project. Trump has pledged that the $250 million ballroom will be financed through donations.",
+      "Last October, the White House released a list of 37 donors to the project, two of which come from the gaming industry : Hard Rock International and the Adelson Family Foundation. Hard Rock declined to comment on the donation on Monday. The foundation did not respond to email requests from iGB and could also not be reached via telephone.",
+      "On the White House website , the government says the ballroom “will be a much-needed and exquisite addition” to the property. The 90,000-square-foot addition will be an “ornately designed and carefully crafted space”, with construction said to be finished “long before the end of President Trump’s term” in early 2028."
+    ]
+  }
+}

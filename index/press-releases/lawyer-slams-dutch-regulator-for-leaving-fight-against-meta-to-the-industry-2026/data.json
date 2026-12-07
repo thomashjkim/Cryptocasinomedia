@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lawyer-slams-dutch-regulator-for-leaving-fight-against-meta-to-the-industry-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lawyer-slams-dutch-regulator-for-leaving-fight-against-meta-to-the-industry-2026/data.json",
+  "title": "Lawyer slams Dutch regulator for leaving fight against Meta to the industry — CryptoCasinoMedia",
+  "description": "Dutch lawyer Justin Franssen has accused the KSA of failing to use powers it already has, while VNLOK chairman Björn Fuchs explained what he expects from the association’s lawsuit against Meta.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/netherlands-1279637_19203.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lawyer-slams-dutch-regulator-for-leaving-fight-against-meta-to-the-industry-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lawyer slams Dutch regulator for leaving fight against Meta to the industry",
+        "description": "Dutch lawyer Justin Franssen has accused the KSA of failing to use powers it already has, while VNLOK chairman Björn Fuchs explained what he expects from the association’s lawsuit against Meta.",
+        "datePublished": "2026-10-02T09:29:06Z",
+        "dateModified": "2026-10-02T09:29:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lawyer-slams-dutch-regulator-for-leaving-fight-against-meta-to-the-industry-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/netherlands-1279637_19203.jpg?v=3",
+          "caption": "Lawyer slams Dutch regulator for leaving fight against Meta to the industry",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The Dutch gambling regulator has the legal tools to go after Meta and other platforms that carry illegal gambling ads, but chooses not to use them. That was the charge from Justin Franssen, partner at Franssen Tolboom Attorneys at Law, at the SBC Summit on Wednesday. “To me it’s absolutely incomprehensible that we have a regulator that is paid a serious amount of money by the operators and continues to complain that it doesn’t have enough enforcement capabilities,” Franssen said during the panel “The Dutch Dilemma: Deposit Caps, Ad Bans and the Black-Market Boom”. He pointed to a provision in Dutch gambling law. Originally, it only banned advertising prohibited gambling; it was later widened to cover facilitating it. “To me, what Meta and others are doing is pure facilitation,” he said. “Why are they not stepping up?” Franssen noted that the industry is now doing the enforcement itself. VNLOK, the Dutch online gambling trade association, has sued Meta . Nederlandse Loterij has taken civil action against the illegal sites Lalabet (March 2025) and Qbet (April 2026), and won its case against the former in June. He was equally scathing about a motion debated in the Dutch parliament on Tuesday. It proposed that the KSA should be able to act if Meta ignores requests to remove ads. “Well, it already can. It just isn’t doing so.” VNLOK chairman Björn Fuchs also had words for the regulator. “It was really astonishing to read the gambling authority state in a national newspaper that it would rather talk and cooperate with Meta because that would be more effective in the long term,” he commented. “We’ve seen the last five years; it doesn’t add up.”",
+        "dateline": "2026-10-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Dutch gambling regulator has the legal tools to go after Meta and other platforms that carry illegal gambling ads, but chooses not to use them. That was the charge from Justin Franssen, partner at Franssen Tolboom Attorneys at Law, at the SBC Summit on Wednesday."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“To me it’s absolutely incomprehensible that we have a regulator that is paid a serious amount of money by the operators and continues to complain that it doesn’t have enough enforcement capabilities,” Franssen said during the panel “The Dutch Dilemma: Deposit Caps, Ad Bans and the Black-Market Boom”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lawyer slams Dutch regulator for leaving fight against Meta to the industry",
+            "item": "https://cryptocasinomedia.com/press-releases/lawyer-slams-dutch-regulator-for-leaving-fight-against-meta-to-the-industry-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81810900",
+    "slug": "lawyer-slams-dutch-regulator-for-leaving-fight-against-meta-to-the-industry-2026",
+    "title": "Lawyer slams Dutch regulator for leaving fight against Meta to the industry",
+    "publishedAt": "2026-10-02T09:29:06Z",
+    "modifiedAt": "2026-10-02T09:29:06Z",
+    "dateline": "2026-10-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/lawyer-slams-dutch-regulator-leaving-fight-meta-to-industry/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/netherlands-1279637_19203.jpg?v=3",
+    "excerpt": "Dutch lawyer Justin Franssen has accused the KSA of failing to use powers it already has, while VNLOK chairman Björn Fuchs explained what he expects from the association’s lawsuit against Meta.",
+    "lede": "The Dutch gambling regulator has the legal tools to go after Meta and other platforms that carry illegal gambling ads, but chooses not to use them. That was the charge from Justin Franssen, partner at Franssen Tolboom Attorneys at Law, at the SBC Summit on Wednesday.",
+    "body": [
+      "The Dutch gambling regulator has the legal tools to go after Meta and other platforms that carry illegal gambling ads, but chooses not to use them. That was the charge from Justin Franssen, partner at Franssen Tolboom Attorneys at Law, at the SBC Summit on Wednesday.",
+      "“To me it’s absolutely incomprehensible that we have a regulator that is paid a serious amount of money by the operators and continues to complain that it doesn’t have enough enforcement capabilities,” Franssen said during the panel “The Dutch Dilemma: Deposit Caps, Ad Bans and the Black-Market Boom”.",
+      "He pointed to a provision in Dutch gambling law. Originally, it only banned advertising prohibited gambling; it was later widened to cover facilitating it. “To me, what Meta and others are doing is pure facilitation,” he said. “Why are they not stepping up?”",
+      "Franssen noted that the industry is now doing the enforcement itself. VNLOK, the Dutch online gambling trade association, has sued Meta . Nederlandse Loterij has taken civil action against the illegal sites Lalabet (March 2025) and Qbet (April 2026), and won its case against the former in June.",
+      "He was equally scathing about a motion debated in the Dutch parliament on Tuesday. It proposed that the KSA should be able to act if Meta ignores requests to remove ads. “Well, it already can. It just isn’t doing so.”",
+      "VNLOK chairman Björn Fuchs also had words for the regulator. “It was really astonishing to read the gambling authority state in a national newspaper that it would rather talk and cooperate with Meta because that would be more effective in the long term,” he commented. “We’ve seen the last five years; it doesn’t add up.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/netherlands-gambling-ad-ban-will-hand-the-entire-stage-to-illegal-operators-wa-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/netherlands-gambling-ad-ban-will-hand-the-entire-stage-to-illegal-operators-wa-2026/data.json",
+  "title": "Netherlands gambling ad ban will ‘hand the entire stage to illegal operators’ warn experts — CryptoCasinoMedia",
+  "description": "The Netherlands has a lot to learn from Denmark and Italy – two markets that are further down the same road of advertising prohibition. Observers warn that the black market, not lower gambling, will fill the gap.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/netherlands-flag-flat.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/netherlands-gambling-ad-ban-will-hand-the-entire-stage-to-illegal-operators-wa-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Netherlands gambling ad ban will ‘hand the entire stage to illegal operators’ warn experts",
+        "description": "The Netherlands has a lot to learn from Denmark and Italy – two markets that are further down the same road of advertising prohibition. Observers warn that the black market, not lower gambling, will fill the gap.",
+        "datePublished": "2026-07-28T10:19:31Z",
+        "dateModified": "2026-07-28T10:19:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/netherlands-gambling-ad-ban-will-hand-the-entire-stage-to-illegal-operators-wa-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/netherlands-flag-flat.jpg?v=3",
+          "caption": "Netherlands gambling ad ban will ‘hand the entire stage to illegal operators’ warn experts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Dutch state has decided that the best gambling advertisement is no gambling advertisement. In June, the cabinet proposed a near-total ban on online gambling advertising , with only narrow exceptions. The package assembled by Claudia van Bruggen, state secretary for legal protection, goes further still: an end to sign-up bonuses such as free bets, an overarching deposit limit spanning all operators, a strengthened CRUKS self-exclusion register and a promised clampdown on illegal activity. “I find it particularly concerning that more and more people, and especially young people, have started gambling online and are getting into trouble as a result,” Van Bruggen said announcing the measures in June. “It is high time to reverse this trend.” The proposal is less a new policy than the latest move in a gradual tightening. The Netherlands banned role models from gambling adverts, prohibited untargeted advertising from July 2023 and outlawed sports sponsorship from July 2025 . Each measure was meant to be sufficient; officials have now concluded that none cut public exposure enough. When a medicine fails, The Hague’s instinct is to increase the dose. Something more fundamental than the advertising rules has shifted. When the Dutch online market opened in 2021, the stated purpose of regulation was channelisation: steering players toward licensed, supervised operators. Ask Justin Franssen, partner at Amsterdam gaming law firm Franssen Tolboom, whether that objective has been quietly abandoned, and his answer is clear: “Yes, I think it has – and actually, not even that quietly,” he says, noting that the former state secretary, Teun Struycken, had already alluded to the change. “The new mantra is the prevention of gambling harm.” The objective is no longer to channel existing players into the regulated market, but to shield players and non-players alike from gambling-related harm. The timing of the retreat is telling, because by previous standards the policy is failing. The regulator, the KSA, has acknowledged that the legal market’s share of gross gaming revenue fell to roughly 49% in early 2025 ; trade bodies last year put the black market at around a quarter of all Dutch gambling activity. Licensed operators blame a gaming tax now at 37.8% of GGR – and the very advertising restrictions the government now wishes to complete.",
+        "dateline": "2026-07-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Dutch state has decided that the best gambling advertisement is no gambling advertisement. In June, the cabinet proposed a near-total ban on online gambling advertising , with only narrow exceptions. The package assembled by Claudia van Bruggen, state secretary for legal protection, goes further still: an end to sign-up bonuses such as free bets, an overarching deposit limit spanning all operators, a strengthened CRUKS self-exclusion register and a promised clampdown on illegal activity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“I find it particularly concerning that more and more people, and especially young people, have started gambling online and are getting into trouble as a result,” Van Bruggen said announcing the measures in June. “It is high time to reverse this trend.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Netherlands gambling ad ban will ‘hand the entire stage to illegal operators’ warn experts",
+            "item": "https://cryptocasinomedia.com/press-releases/netherlands-gambling-ad-ban-will-hand-the-entire-stage-to-illegal-operators-wa-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-10791309",
+    "slug": "netherlands-gambling-ad-ban-will-hand-the-entire-stage-to-illegal-operators-wa-2026",
+    "title": "Netherlands gambling ad ban will ‘hand the entire stage to illegal operators’ warn experts",
+    "publishedAt": "2026-07-28T10:19:31Z",
+    "modifiedAt": "2026-07-28T10:19:31Z",
+    "dateline": "2026-07-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/netherlands-gambling-ad-ban-hand-the-stage-to-illegal-operators/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/netherlands-flag-flat.jpg?v=3",
+    "excerpt": "The Netherlands has a lot to learn from Denmark and Italy – two markets that are further down the same road of advertising prohibition. Observers warn that the black market, not lower gambling, will fill the gap.",
+    "lede": "The Dutch state has decided that the best gambling advertisement is no gambling advertisement. In June, the cabinet proposed a near-total ban on online gambling advertising , with only narrow exceptions. The package assembled by Claudia van Bruggen, state secretary for legal protection, goes further still: an end to sign-up bonuses such as free bets, an overarching deposit limit spanning all operators, a strengthened CRUKS self-exclusion register and a promised clampdown on illegal activity.",
+    "body": [
+      "The Dutch state has decided that the best gambling advertisement is no gambling advertisement. In June, the cabinet proposed a near-total ban on online gambling advertising , with only narrow exceptions. The package assembled by Claudia van Bruggen, state secretary for legal protection, goes further still: an end to sign-up bonuses such as free bets, an overarching deposit limit spanning all operators, a strengthened CRUKS self-exclusion register and a promised clampdown on illegal activity.",
+      "“I find it particularly concerning that more and more people, and especially young people, have started gambling online and are getting into trouble as a result,” Van Bruggen said announcing the measures in June. “It is high time to reverse this trend.”",
+      "The proposal is less a new policy than the latest move in a gradual tightening. The Netherlands banned role models from gambling adverts, prohibited untargeted advertising from July 2023 and outlawed sports sponsorship from July 2025 . Each measure was meant to be sufficient; officials have now concluded that none cut public exposure enough. When a medicine fails, The Hague’s instinct is to increase the dose.",
+      "Something more fundamental than the advertising rules has shifted. When the Dutch online market opened in 2021, the stated purpose of regulation was channelisation: steering players toward licensed, supervised operators.",
+      "Ask Justin Franssen, partner at Amsterdam gaming law firm Franssen Tolboom, whether that objective has been quietly abandoned, and his answer is clear: “Yes, I think it has – and actually, not even that quietly,” he says, noting that the former state secretary, Teun Struycken, had already alluded to the change. “The new mantra is the prevention of gambling harm.” The objective is no longer to channel existing players into the regulated market, but to shield players and non-players alike from gambling-related harm.",
+      "The timing of the retreat is telling, because by previous standards the policy is failing. The regulator, the KSA, has acknowledged that the legal market’s share of gross gaming revenue fell to roughly 49% in early 2025 ; trade bodies last year put the black market at around a quarter of all Dutch gambling activity. Licensed operators blame a gaming tax now at 37.8% of GGR – and the very advertising restrictions the government now wishes to complete."
+    ]
+  }
+}

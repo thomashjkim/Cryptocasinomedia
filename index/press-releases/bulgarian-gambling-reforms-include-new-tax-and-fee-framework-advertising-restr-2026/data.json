@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bulgarian-gambling-reforms-include-new-tax-and-fee-framework-advertising-restr-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bulgarian-gambling-reforms-include-new-tax-and-fee-framework-advertising-restr-2026/data.json",
+  "title": "Bulgarian gambling reforms include new tax and fee framework, advertising restrictions and real-time monitoring — CryptoCasinoMedia",
+  "description": "The proposed Bulgarian gambling reforms have been published in full as a public consultation gets underway.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/389c0d5a-73e9-4280-af77-1ba3e8419099.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bulgarian-gambling-reforms-include-new-tax-and-fee-framework-advertising-restr-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bulgarian gambling reforms include new tax and fee framework, advertising restrictions and real-time monitoring",
+        "description": "The proposed Bulgarian gambling reforms have been published in full as a public consultation gets underway.",
+        "datePublished": "2026-09-24T22:00:42Z",
+        "dateModified": "2026-09-24T22:00:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bulgarian-gambling-reforms-include-new-tax-and-fee-framework-advertising-restr-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/389c0d5a-73e9-4280-af77-1ba3e8419099.jpg?v=3",
+          "caption": "Bulgarian gambling reforms include new tax and fee framework, advertising restrictions and real-time monitoring",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The proposed Bulgarian gambling reforms have been published in full as a public consultation gets underway. Bulgaria.- Full details have been published of major amendments proposed to Bulgaria’s Gambling Act as a public consultation begins. The reforms would introduce a new tax framework , mandatory real-time monitoring of gambling activity, a near total advertising ban and increased funding for education, healthcare and youth programmes as part of a broader overhaul of the sector. The proposals, presented by Prime Minister Rumen Radev and approved by the Council of Ministers will be subject to consultation until October 23 . According to the explanatory memorandum, the reforms are designed to improve transparency, boost state revenues, strengthen supervision of operators and encourage consolidation within the market. A key element of the package is the introduction of real-time monitoring for casinos and gaming halls . Under the proposed system, gambling operators would progressively transmit betting and payout data directly to the National Revenue Agency (NRA), reducing reliance on operator-submitted reports and giving regulators direct access to operational information. The measures come against a backdrop of rapid growth in Bulgaria’s online gambling sector . NRA figures show that the volume of online wagers increased from BGN44bn in 2023 to BGN55bn in 2024 and BGN66bn (€33.75bn) in 2025, representing growth of around 50 per cent over two years. The number of licensed online betting operators has risen from seven in 2019 to 26. The draft legislation would introduce a non-reducible monthly minimum contribution of €100,000 for the variable element of the state fee paid by every online gambling operator. The government said the measure would ensure each licensed operator makes a minimum fiscal contribution regardless of monthly financial performance.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposed Bulgarian gambling reforms have been published in full as a public consultation gets underway."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bulgaria.- Full details have been published of major amendments proposed to Bulgaria’s Gambling Act as a public consultation begins. The reforms would introduce a new tax framework , mandatory real-time monitoring of gambling activity, a near total advertising ban and increased funding for education, healthcare and youth programmes as part of a broader overhaul of the sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bulgarian gambling reforms include new tax and fee framework, advertising restrictions and real-time monitoring",
+            "item": "https://cryptocasinomedia.com/press-releases/bulgarian-gambling-reforms-include-new-tax-and-fee-framework-advertising-restr-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85125803",
+    "slug": "bulgarian-gambling-reforms-include-new-tax-and-fee-framework-advertising-restr-2026",
+    "title": "Bulgarian gambling reforms include new tax and fee framework, advertising restrictions and real-time monitoring",
+    "publishedAt": "2026-09-24T22:00:42Z",
+    "modifiedAt": "2026-09-24T22:00:42Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bulgarian-gambling-reforms-include-new-tax-and-fee-framework-advertising-restrictions-and-real-time-monitoring",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/389c0d5a-73e9-4280-af77-1ba3e8419099.jpg?v=3",
+    "excerpt": "The proposed Bulgarian gambling reforms have been published in full as a public consultation gets underway.",
+    "lede": "The proposed Bulgarian gambling reforms have been published in full as a public consultation gets underway.",
+    "body": [
+      "The proposed Bulgarian gambling reforms have been published in full as a public consultation gets underway.",
+      "Bulgaria.- Full details have been published of major amendments proposed to Bulgaria’s Gambling Act as a public consultation begins. The reforms would introduce a new tax framework , mandatory real-time monitoring of gambling activity, a near total advertising ban and increased funding for education, healthcare and youth programmes as part of a broader overhaul of the sector.",
+      "The proposals, presented by Prime Minister Rumen Radev and approved by the Council of Ministers will be subject to consultation until October 23 . According to the explanatory memorandum, the reforms are designed to improve transparency, boost state revenues, strengthen supervision of operators and encourage consolidation within the market.",
+      "A key element of the package is the introduction of real-time monitoring for casinos and gaming halls . Under the proposed system, gambling operators would progressively transmit betting and payout data directly to the National Revenue Agency (NRA), reducing reliance on operator-submitted reports and giving regulators direct access to operational information.",
+      "The measures come against a backdrop of rapid growth in Bulgaria’s online gambling sector . NRA figures show that the volume of online wagers increased from BGN44bn in 2023 to BGN55bn in 2024 and BGN66bn (€33.75bn) in 2025, representing growth of around 50 per cent over two years. The number of licensed online betting operators has risen from seven in 2019 to 26.",
+      "The draft legislation would introduce a non-reducible monthly minimum contribution of €100,000 for the variable element of the state fee paid by every online gambling operator. The government said the measure would ensure each licensed operator makes a minimum fiscal contribution regardless of monthly financial performance."
+    ]
+  }
+}

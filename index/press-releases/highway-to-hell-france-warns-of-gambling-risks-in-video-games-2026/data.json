@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/highway-to-hell-france-warns-of-gambling-risks-in-video-games-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/highway-to-hell-france-warns-of-gambling-risks-in-video-games-2026/data.json",
+  "title": "Highway to Hell? France warns of gambling risks in video games — CryptoCasinoMedia",
+  "description": "With 39% of respondents having played hybrid video/gaming products, ANJ, France’s gambling authority points to new research, raising the alarm at how games like Grand Theft Auto (GTA) act as a “gateway to real money gambling” Video games are increasingly creat",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-20-at-10.20.37.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/highway-to-hell-france-warns-of-gambling-risks-in-video-games-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Highway to Hell? France warns of gambling risks in video games",
+        "description": "With 39% of respondents having played hybrid video/gaming products, ANJ, France’s gambling authority points to new research, raising the alarm at how games like Grand Theft Auto (GTA) act as a “gateway to real money gambling” Video games are increasingly creat",
+        "datePublished": "2026-10-20T09:19:16Z",
+        "dateModified": "2026-10-20T09:19:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/highway-to-hell-france-warns-of-gambling-risks-in-video-games-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-20-at-10.20.37.jpg?v=3",
+          "caption": "Highway to Hell? France warns of gambling risks in video games",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "With 39% of respondents having played hybrid video/gaming products, ANJ, France’s gambling authority points to new research, raising the alarm at how games like Grand Theft Auto (GTA) act as a “gateway to real money gambling” Video games are increasingly creating behaviours that mirror excessive and problem gambling patterns among French adolescents as gamification mechanics resembling those of real money gambling products seep across video gaming formats, according to a new study by France’s Association fo Research and Prevention of Excessive Gambling (ARPEJ) that was published on Monday. ARPEJ carried out the study in partnership with France’s gambling regulator, the Autorité Nationale des Jeux, and interviewed 5,000 teenagers aged 15-17 about how they took part in “ hybrid digital games ” (jeux numériques hybrides, JNH) that utilise techniques and mechanisms linked to real money gaming products such as gamification/gamblification functions. The formats that fit the JNH description include social casino games that replicate slot machines, card or table games and use virtual currencies such as CrownCoins or McLuck, those that incorporate elements of gambling without this being the main gameplay format such as in the popular Grand Theft Auto (GTA) titles, where users can interact in casinos and play Concerns on the incorporation of gaming elements are detailed on titles featuring randomised reward purchases (loot boxes and game rewards) such as EA Sports FC Ultimate Team and Genshin Impact; and fantasy sports games such as Mon Petit Gazon and Fungiball. Grand Theft Auto VI is set to launch on 19 November 2026, with expectations of the biggest global video game launch ever, following the release of its predecessor, GTA V, in 2013.",
+        "dateline": "2026-10-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With 39% of respondents having played hybrid video/gaming products, ANJ, France’s gambling authority points to new research, raising the alarm at how games like Grand Theft Auto (GTA) act as a “gateway to real money gambling”"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Video games are increasingly creating behaviours that mirror excessive and problem gambling patterns among French adolescents as gamification mechanics resembling those of real money gambling products seep across video gaming formats, according to a new study by France’s Association fo Research and Prevention of Excessive Gambling (ARPEJ) that was published on Monday."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Highway to Hell? France warns of gambling risks in video games",
+            "item": "https://cryptocasinomedia.com/press-releases/highway-to-hell-france-warns-of-gambling-risks-in-video-games-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81543803",
+    "slug": "highway-to-hell-france-warns-of-gambling-risks-in-video-games-2026",
+    "title": "Highway to Hell? France warns of gambling risks in video games",
+    "publishedAt": "2026-10-20T09:19:16Z",
+    "modifiedAt": "2026-10-20T09:19:16Z",
+    "dateline": "2026-10-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/10/20/france-anj-video-games/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-20-at-10.20.37.jpg?v=3",
+    "excerpt": "With 39% of respondents having played hybrid video/gaming products, ANJ, France’s gambling authority points to new research, raising the alarm at how games like Grand Theft Auto (GTA) act as a “gateway to real money gambling” Video games are increasingly creat",
+    "lede": "With 39% of respondents having played hybrid video/gaming products, ANJ, France’s gambling authority points to new research, raising the alarm at how games like Grand Theft Auto (GTA) act as a “gateway to real money gambling”",
+    "body": [
+      "With 39% of respondents having played hybrid video/gaming products, ANJ, France’s gambling authority points to new research, raising the alarm at how games like Grand Theft Auto (GTA) act as a “gateway to real money gambling”",
+      "Video games are increasingly creating behaviours that mirror excessive and problem gambling patterns among French adolescents as gamification mechanics resembling those of real money gambling products seep across video gaming formats, according to a new study by France’s Association fo Research and Prevention of Excessive Gambling (ARPEJ) that was published on Monday.",
+      "ARPEJ carried out the study in partnership with France’s gambling regulator, the Autorité Nationale des Jeux, and interviewed 5,000 teenagers aged 15-17 about how they took part in “ hybrid digital games ” (jeux numériques hybrides, JNH) that utilise techniques and mechanisms linked to real money gaming products such as gamification/gamblification functions.",
+      "The formats that fit the JNH description include social casino games that replicate slot machines, card or table games and use virtual currencies such as CrownCoins or McLuck, those that incorporate elements of gambling without this being the main gameplay format such as in the popular Grand Theft Auto (GTA) titles, where users can interact in casinos and play",
+      "Concerns on the incorporation of gaming elements are detailed on titles featuring randomised reward purchases (loot boxes and game rewards) such as EA Sports FC Ultimate Team and Genshin Impact; and fantasy sports games such as Mon Petit Gazon and Fungiball.",
+      "Grand Theft Auto VI is set to launch on 19 November 2026, with expectations of the biggest global video game launch ever, following the release of its predecessor, GTA V, in 2013."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/austria-advances-draft-gambling-law-to-eu-review-in-next-step-for-open-licensi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/austria-advances-draft-gambling-law-to-eu-review-in-next-step-for-open-licensi-2026/data.json",
+  "title": "Austria advances draft gambling law to EU review in next step for open licensing — CryptoCasinoMedia",
+  "description": "The proposed gambling regulations would allow 13 casino licences as well as a self-exclusion register and new mandated deposit limits.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/akshit-jhanwar-cutsj8emnve-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/austria-advances-draft-gambling-law-to-eu-review-in-next-step-for-open-licensi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Austria advances draft gambling law to EU review in next step for open licensing",
+        "description": "The proposed gambling regulations would allow 13 casino licences as well as a self-exclusion register and new mandated deposit limits.",
+        "datePublished": "2026-08-04T10:55:56Z",
+        "dateModified": "2026-08-04T10:55:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/austria-advances-draft-gambling-law-to-eu-review-in-next-step-for-open-licensi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/akshit-jhanwar-cutsj8emnve-unsplash-scaled.jpg?v=3",
+          "caption": "Austria advances draft gambling law to EU review in next step for open licensing",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "On Tuesday, Austria’s Ministry of Finance formally submitted a comprehensive draft overhaul of its gambling regulations to the European Commission , initiating a mandatory three-month standstill period before the legislation can be officially enacted. The step triggered a review phase during which the Commission may raise concerns related to state aid or single market regulations. Austria’s parliamentary processes are allowed to continue in parallel. The proposed legislation represents one of the most significant shifts in Austria’s gambling framework in recent years. It would primarily address tighter controls on online gambling, enhanced player protection measures and a modernised system for licensing and supervision. Austria would introduce a national exclusion register to incorporate self-exclusions and operator-imposed bans across casino gaming, slot machines and online gambling platforms. The register would aim to prevent excluded players from switching among different gambling products or operators to circumvent restrictions. The draft also mandated deposit limits specifically for online gambling and slot machines, with stricter (lower) limits applied to young adults aged 18 to 26. This measure targeted increased protections for more vulnerable younger players. The legislation proposed lowering maximum stakes and slowing game speeds for slot machines. Furthermore, it mandated a cooling-off break after 90 continuous minutes of play to combat excessive gambling.",
+        "dateline": "2026-08-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Tuesday, Austria’s Ministry of Finance formally submitted a comprehensive draft overhaul of its gambling regulations to the European Commission , initiating a mandatory three-month standstill period before the legislation can be officially enacted."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The step triggered a review phase during which the Commission may raise concerns related to state aid or single market regulations. Austria’s parliamentary processes are allowed to continue in parallel."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Austria advances draft gambling law to EU review in next step for open licensing",
+            "item": "https://cryptocasinomedia.com/press-releases/austria-advances-draft-gambling-law-to-eu-review-in-next-step-for-open-licensi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-54573292",
+    "slug": "austria-advances-draft-gambling-law-to-eu-review-in-next-step-for-open-licensi-2026",
+    "title": "Austria advances draft gambling law to EU review in next step for open licensing",
+    "publishedAt": "2026-08-04T10:55:56Z",
+    "modifiedAt": "2026-08-04T10:55:56Z",
+    "dateline": "2026-08-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/austria-advances-draft-gambling-law-to-eu-review-next-step-open-licensing/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/akshit-jhanwar-cutsj8emnve-unsplash-scaled.jpg?v=3",
+    "excerpt": "The proposed gambling regulations would allow 13 casino licences as well as a self-exclusion register and new mandated deposit limits.",
+    "lede": "On Tuesday, Austria’s Ministry of Finance formally submitted a comprehensive draft overhaul of its gambling regulations to the European Commission , initiating a mandatory three-month standstill period before the legislation can be officially enacted.",
+    "body": [
+      "On Tuesday, Austria’s Ministry of Finance formally submitted a comprehensive draft overhaul of its gambling regulations to the European Commission , initiating a mandatory three-month standstill period before the legislation can be officially enacted.",
+      "The step triggered a review phase during which the Commission may raise concerns related to state aid or single market regulations. Austria’s parliamentary processes are allowed to continue in parallel.",
+      "The proposed legislation represents one of the most significant shifts in Austria’s gambling framework in recent years. It would primarily address tighter controls on online gambling, enhanced player protection measures and a modernised system for licensing and supervision.",
+      "Austria would introduce a national exclusion register to incorporate self-exclusions and operator-imposed bans across casino gaming, slot machines and online gambling platforms. The register would aim to prevent excluded players from switching among different gambling products or operators to circumvent restrictions.",
+      "The draft also mandated deposit limits specifically for online gambling and slot machines, with stricter (lower) limits applied to young adults aged 18 to 26. This measure targeted increased protections for more vulnerable younger players.",
+      "The legislation proposed lowering maximum stakes and slowing game speeds for slot machines. Furthermore, it mandated a cooling-off break after 90 continuous minutes of play to combat excessive gambling."
+    ]
+  }
+}

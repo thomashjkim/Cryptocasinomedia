@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mexican-soccer-federation-sues-kalshi-over-use-of-liga-mx-trademarks-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexican-soccer-federation-sues-kalshi-over-use-of-liga-mx-trademarks-2026/data.json",
+  "title": "Mexican Soccer Federation Sues Kalshi Over Use of Liga MX Trademarks — CryptoCasinoMedia",
+  "description": "A months-long dispute over Kalshi’s use of Liga MX trademarks and club names has landed in federal court. The Mexican Football Federation (FMF) has taken Kalshi to court. FMF, Mexican soccer’s national governing body, filed suit against the prediction market o",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/8385-mexico-362308_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mexican-soccer-federation-sues-kalshi-over-use-of-liga-mx-trademarks-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Mexican Soccer Federation Sues Kalshi Over Use of Liga MX Trademarks",
+        "description": "A months-long dispute over Kalshi’s use of Liga MX trademarks and club names has landed in federal court. The Mexican Football Federation (FMF) has taken Kalshi to court. FMF, Mexican soccer’s national governing body, filed suit against the prediction market o",
+        "datePublished": "2026-09-23T12:52:30Z",
+        "dateModified": "2026-09-23T12:52:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mexican-soccer-federation-sues-kalshi-over-use-of-liga-mx-trademarks-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/8385-mexico-362308_1280.jpg?v=3",
+          "caption": "Mexican Soccer Federation Sues Kalshi Over Use of Liga MX Trademarks",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A months-long dispute over Kalshi’s use of Liga MX trademarks and club names has landed in federal court. The Mexican Football Federation (FMF) has taken Kalshi to court. FMF, Mexican soccer’s national governing body, filed suit against the prediction market operator in the Southern District of New York on September 22. In the lawsuit, FMF asks the court for a temporary restraining order and preliminary and permanent injunctions to stop Kalshi from using the Liga MX trademark and club names. The federation is also seeking damages, including profits it says Kalshi earned from the alleged infringement. By using the Liga MX trademark, FMF argues that Kalshi could mislead its customers into believing the prediction market is officially affiliated with Liga MX or its clubs. Kalshi has spent the better part of the past year battling it out in court with regulators over whether state laws can apply to its federally regulated sports event contracts. The FMF lawsuit opens up a new legal front over Kalshi’s use of sports trademarks, asking how far the exchange can go in using trademarked league and club names to identify the markets it offers.",
+        "dateline": "2026-09-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A months-long dispute over Kalshi’s use of Liga MX trademarks and club names has landed in federal court."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Mexican Football Federation (FMF) has taken Kalshi to court. FMF, Mexican soccer’s national governing body, filed suit against the prediction market operator in the Southern District of New York on September 22."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Mexican Soccer Federation Sues Kalshi Over Use of Liga MX Trademarks",
+            "item": "https://cryptocasinomedia.com/press-releases/mexican-soccer-federation-sues-kalshi-over-use-of-liga-mx-trademarks-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65529989",
+    "slug": "mexican-soccer-federation-sues-kalshi-over-use-of-liga-mx-trademarks-2026",
+    "title": "Mexican Soccer Federation Sues Kalshi Over Use of Liga MX Trademarks",
+    "publishedAt": "2026-09-23T12:52:30Z",
+    "modifiedAt": "2026-09-23T12:52:30Z",
+    "dateline": "2026-09-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195895/mexican-soccer-federation-sues-kalshi-over-use-of-liga-mx-trademarks",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/8385-mexico-362308_1280.jpg?v=3",
+    "excerpt": "A months-long dispute over Kalshi’s use of Liga MX trademarks and club names has landed in federal court. The Mexican Football Federation (FMF) has taken Kalshi to court. FMF, Mexican soccer’s national governing body, filed suit against the prediction market o",
+    "lede": "A months-long dispute over Kalshi’s use of Liga MX trademarks and club names has landed in federal court.",
+    "body": [
+      "A months-long dispute over Kalshi’s use of Liga MX trademarks and club names has landed in federal court.",
+      "The Mexican Football Federation (FMF) has taken Kalshi to court. FMF, Mexican soccer’s national governing body, filed suit against the prediction market operator in the Southern District of New York on September 22.",
+      "In the lawsuit, FMF asks the court for a temporary restraining order and preliminary and permanent injunctions to stop Kalshi from using the Liga MX trademark and club names. The federation is also seeking damages, including profits it says Kalshi earned from the alleged infringement.",
+      "By using the Liga MX trademark, FMF argues that Kalshi could mislead its customers into believing the prediction market is officially affiliated with Liga MX or its clubs.",
+      "Kalshi has spent the better part of the past year battling it out in court with regulators over whether state laws can apply to its federally regulated sports event contracts.",
+      "The FMF lawsuit opens up a new legal front over Kalshi’s use of sports trademarks, asking how far the exchange can go in using trademarked league and club names to identify the markets it offers."
+    ]
+  }
+}

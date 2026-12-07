@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-moves-on-vision-of-data-driven-regulation-of-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-moves-on-vision-of-data-driven-regulation-of-gambling-2026/data.json",
+  "title": "PlayCity: Ukraine moves on vision of data-driven regulation of gambling — CryptoCasinoMedia",
+  "description": "In April 2025, Hennadii Novikov was appointed Head of PlayCity, Ukraine’s new state agency for gambling and lottery oversight. His election was undertaken to overhaul the governance of Ukraine’s stalled gambling sector, viewed as an economic and security threa",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Ukraine-flags-waved-by-football-fans.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-moves-on-vision-of-data-driven-regulation-of-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PlayCity: Ukraine moves on vision of data-driven regulation of gambling",
+        "description": "In April 2025, Hennadii Novikov was appointed Head of PlayCity, Ukraine’s new state agency for gambling and lottery oversight. His election was undertaken to overhaul the governance of Ukraine’s stalled gambling sector, viewed as an economic and security threa",
+        "datePublished": "2026-08-14T09:30:00Z",
+        "dateModified": "2026-08-14T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-moves-on-vision-of-data-driven-regulation-of-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Ukraine-flags-waved-by-football-fans.jpg?v=3",
+          "caption": "PlayCity: Ukraine moves on vision of data-driven regulation of gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In April 2025, Hennadii Novikov was appointed Head of PlayCity , Ukraine’s new state agency for gambling and lottery oversight. His election was undertaken to overhaul the governance of Ukraine’s stalled gambling sector, viewed as an economic and security threat by the Council of Ministers . Novikov’s tenure has been led by the development of the State Online Monitoring System (SOMS ), designed to give authorities continuous visibility of activity across Ukraine’s licensed gambling market. The system sees an under-conflict Ukraine move towards real-time, data-driven gambling regulation, replacing its reliance on traditional licensing and periodic reporting – a dynamic outpacing many European counterparts… Modern gambling regulation goes beyond market licensing, periodic reporting and retrospective inspections. The industry operates digitally, processes millions of transactions and changes almost instantly. Effective oversight must therefore operate at a comparable speed. This principle lies at the heart of Ukraine’s vision for gambling reform.",
+        "dateline": "2026-08-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In April 2025, Hennadii Novikov was appointed Head of PlayCity , Ukraine’s new state agency for gambling and lottery oversight."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "His election was undertaken to overhaul the governance of Ukraine’s stalled gambling sector, viewed as an economic and security threat by the Council of Ministers ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PlayCity: Ukraine moves on vision of data-driven regulation of gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-moves-on-vision-of-data-driven-regulation-of-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-30618941",
+    "slug": "playcity-ukraine-moves-on-vision-of-data-driven-regulation-of-gambling-2026",
+    "title": "PlayCity: Ukraine moves on vision of data-driven regulation of gambling",
+    "publishedAt": "2026-08-14T09:30:00Z",
+    "modifiedAt": "2026-08-14T09:30:00Z",
+    "dateline": "2026-08-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/08/14/playcity-ukraine-soms/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Ukraine-flags-waved-by-football-fans.jpg?v=3",
+    "excerpt": "In April 2025, Hennadii Novikov was appointed Head of PlayCity, Ukraine’s new state agency for gambling and lottery oversight. His election was undertaken to overhaul the governance of Ukraine’s stalled gambling sector, viewed as an economic and security threa",
+    "lede": "In April 2025, Hennadii Novikov was appointed Head of PlayCity , Ukraine’s new state agency for gambling and lottery oversight.",
+    "body": [
+      "In April 2025, Hennadii Novikov was appointed Head of PlayCity , Ukraine’s new state agency for gambling and lottery oversight.",
+      "His election was undertaken to overhaul the governance of Ukraine’s stalled gambling sector, viewed as an economic and security threat by the Council of Ministers .",
+      "Novikov’s tenure has been led by the development of the State Online Monitoring System (SOMS ), designed to give authorities continuous visibility of activity across Ukraine’s licensed gambling market.",
+      "The system sees an under-conflict Ukraine move towards real-time, data-driven gambling regulation, replacing its reliance on traditional licensing and periodic reporting – a dynamic outpacing many European counterparts…",
+      "Modern gambling regulation goes beyond market licensing, periodic reporting and retrospective inspections. The industry operates digitally, processes millions of transactions and changes almost instantly. Effective oversight must therefore operate at a comparable speed.",
+      "This principle lies at the heart of Ukraine’s vision for gambling reform."
+    ]
+  }
+}

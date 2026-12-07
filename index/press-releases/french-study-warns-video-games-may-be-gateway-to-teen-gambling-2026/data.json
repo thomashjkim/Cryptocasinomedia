@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/french-study-warns-video-games-may-be-gateway-to-teen-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/french-study-warns-video-games-may-be-gateway-to-teen-gambling-2026/data.json",
+  "title": "French study warns video games may be gateway to teen gambling — CryptoCasinoMedia",
+  "description": "New research suggests gambling-style game mechanics may be introducing young people to higher-risk betting behaviours before they reach legal gambling age.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/3ac5079d-b724-409e-9230-fb9ced22bbf1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/french-study-warns-video-games-may-be-gateway-to-teen-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "French study warns video games may be gateway to teen gambling",
+        "description": "New research suggests gambling-style game mechanics may be introducing young people to higher-risk betting behaviours before they reach legal gambling age.",
+        "datePublished": "2026-10-27T19:49:09Z",
+        "dateModified": "2026-10-27T19:49:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/french-study-warns-video-games-may-be-gateway-to-teen-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/3ac5079d-b724-409e-9230-fb9ced22bbf1.jpg?v=3",
+          "caption": "French study warns video games may be gateway to teen gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "New research suggests gambling-style game mechanics may be introducing young people to higher-risk betting behaviours before they reach legal gambling age. A new French study has intensified concerns about the growing overlap between video gaming and gambling, finding evidence that gambling-style mechanics embedded in popular games may be shaping how teenagers engage with risk-based activities. The research adds to a broader European regulatory debate around loot boxes, social casino games and in-game monetisation systems, as policymakers assess whether existing consumer protection rules are keeping pace with evolving digital entertainment products. With blockbuster titles such as Grand Theft Auto VI set to attract millions of young players, the findings are likely to increase scrutiny of gambling-adjacent features across the gaming sector. France.- France.- A new study from France’s Association for Research and Prevention of Excessive Gambling (ARPEJ) has raised concerns that video games are increasingly encouraging behaviours among French teenagers that resemble excessive or problematic gambling, as mechanics commonly associated with real-money wagering become more widespread across gaming formats. Published in partnership with France’s gambling regulator, the Autorité Nationale des Jeux (ANJ), the research surveyed 5,000 teenagers aged 15 to 17 on their participation in so-called “hybrid digital games” (jeux numériques hybrides, or JNH). These titles incorporate features that can be considered gambling adjacent, including gamification and gamblification mechanics. The category covers a broad range of games. It includes social casino products that imitate slot machines and table games while using virtual currencies such as CrownCoins or McLuck, as well as mainstream video games that contain gambling-like elements as a secondary activity. ARPEJ highlighted titles such as the Grand Theft Auto series, where players can visit in-game casinos, alongside games featuring randomised reward systems, including EA Sports FC Ultimate Team and Genshin Impact. Fantasy sports platforms such as Mon Petit Gazon and Fungiball were also included within the study’s scope. According to the survey, 39 per cent of respondents had played a hybrid digital game during the previous three months. Participation was higher among boys, at 42.4 per cent, compared with 35.4 per cent among girls. The study also found that 15.6 per cent of respondents had made a financial transaction linked to these games.",
+        "dateline": "2026-10-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New research suggests gambling-style game mechanics may be introducing young people to higher-risk betting behaviours before they reach legal gambling age."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new French study has intensified concerns about the growing overlap between video gaming and gambling, finding evidence that gambling-style mechanics embedded in popular games may be shaping how teenagers engage with risk-based activities. The research adds to a broader European regulatory debate around loot boxes, social casino games and in-game monetisation systems, as policymakers assess whether existing consumer protection rules are keeping pace with evolving digital entertainment products. With blockbuster titles such as Grand Theft Auto VI set to attract millions of young players, the findings are likely to increase scrutiny of gambling-adjacent features across the gaming sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "French study warns video games may be gateway to teen gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/french-study-warns-video-games-may-be-gateway-to-teen-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66978182",
+    "slug": "french-study-warns-video-games-may-be-gateway-to-teen-gambling-2026",
+    "title": "French study warns video games may be gateway to teen gambling",
+    "publishedAt": "2026-10-27T19:49:09Z",
+    "modifiedAt": "2026-10-27T19:49:09Z",
+    "dateline": "2026-10-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/video-games-teen-gambling-risk-france",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/3ac5079d-b724-409e-9230-fb9ced22bbf1.jpg?v=3",
+    "excerpt": "New research suggests gambling-style game mechanics may be introducing young people to higher-risk betting behaviours before they reach legal gambling age.",
+    "lede": "New research suggests gambling-style game mechanics may be introducing young people to higher-risk betting behaviours before they reach legal gambling age.",
+    "body": [
+      "New research suggests gambling-style game mechanics may be introducing young people to higher-risk betting behaviours before they reach legal gambling age.",
+      "A new French study has intensified concerns about the growing overlap between video gaming and gambling, finding evidence that gambling-style mechanics embedded in popular games may be shaping how teenagers engage with risk-based activities. The research adds to a broader European regulatory debate around loot boxes, social casino games and in-game monetisation systems, as policymakers assess whether existing consumer protection rules are keeping pace with evolving digital entertainment products. With blockbuster titles such as Grand Theft Auto VI set to attract millions of young players, the findings are likely to increase scrutiny of gambling-adjacent features across the gaming sector.",
+      "France.- France.- A new study from France’s Association for Research and Prevention of Excessive Gambling (ARPEJ) has raised concerns that video games are increasingly encouraging behaviours among French teenagers that resemble excessive or problematic gambling, as mechanics commonly associated with real-money wagering become more widespread across gaming formats.",
+      "Published in partnership with France’s gambling regulator, the Autorité Nationale des Jeux (ANJ), the research surveyed 5,000 teenagers aged 15 to 17 on their participation in so-called “hybrid digital games” (jeux numériques hybrides, or JNH). These titles incorporate features that can be considered gambling adjacent, including gamification and gamblification mechanics.",
+      "The category covers a broad range of games. It includes social casino products that imitate slot machines and table games while using virtual currencies such as CrownCoins or McLuck, as well as mainstream video games that contain gambling-like elements as a secondary activity. ARPEJ highlighted titles such as the Grand Theft Auto series, where players can visit in-game casinos, alongside games featuring randomised reward systems, including EA Sports FC Ultimate Team and Genshin Impact. Fantasy sports platforms such as Mon Petit Gazon and Fungiball were also included within the study’s scope.",
+      "According to the survey, 39 per cent of respondents had played a hybrid digital game during the previous three months. Participation was higher among boys, at 42.4 per cent, compared with 35.4 per cent among girls. The study also found that 15.6 per cent of respondents had made a financial transaction linked to these games."
+    ]
+  }
+}

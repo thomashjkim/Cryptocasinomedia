@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betmgm-more-than-doubles-adjusted-ebitda-as-actives-fall-3-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmgm-more-than-doubles-adjusted-ebitda-as-actives-fall-3-2026/data.json",
+  "title": "BetMGM more than doubles adjusted EBITDA as actives fall 3% — CryptoCasinoMedia",
+  "description": "BetMGM Q3 results show net revenue up 7% to $710m and adjusted EBITDA more than doubling to $86m as average monthly actives fell 3%.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/betmgm-ebitda-rises-as-actives-fall.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betmgm-more-than-doubles-adjusted-ebitda-as-actives-fall-3-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetMGM more than doubles adjusted EBITDA as actives fall 3%",
+        "description": "BetMGM Q3 results show net revenue up 7% to $710m and adjusted EBITDA more than doubling to $86m as average monthly actives fell 3%.",
+        "datePublished": "2026-10-14T19:00:00Z",
+        "dateModified": "2026-10-14T19:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betmgm-more-than-doubles-adjusted-ebitda-as-actives-fall-3-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/betmgm-ebitda-rises-as-actives-fall.webp?v=3",
+          "caption": "BetMGM more than doubles adjusted EBITDA as actives fall 3%",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "BetMGM lifted third-quarter net revenue 7% year on year to $710 million and more than doubled adjusted EBITDA to $86 million , while average monthly actives fell 3% to 878,000. The operator reiterated its 2026 guidance, targeting net revenue of $2.9 billion to $3.1 billion and adjusted EBITDA of $300 million to $350 million, according to its Q3 business update . The business, jointly owned by MGM Resorts International and Entain , recorded iGaming net revenue of $483 million , up 6%, and online sports net revenue of $216 million , up 7%. Sports betting handle reached $3.24 billion, a 3% increase, with gross gaming revenue (GGR) hold of 10.7% and net gaming revenue (NGR) hold of 6.7%. Contribution increased 32% to $175 million . BetMGM said average monthly actives declined to 878,000 as a result of refined player acquisition and management; meanwhile, it reported that NGR per active rose 4% year on year. The company returned $68 million in cash to its parent companies during the quarter: $18 million in parent fees and $50 million distributed to MGM Resorts and Entain. Expansion and product launches also featured in the update. BetMGM launched multiple products in Alberta, where per-player metrics were trending above those seen during its Ontario launch, and released new Game of Thrones titles across the US, Ontario and Alberta. The company described the franchise launch as its most successful to date. A refresh of the Borgata brand was followed by average daily actives 28% above prior levels. BetMGM also introduced a progressive SideBet jackpot in Michigan and West Virginia, and live-streamed slots in New Jersey and Pennsylvania. For its sportsbook, the operator added expanded cash-out and bet-tracking options, betting insights, more customizable bets and an updated rewards hub ahead of the NFL season. The product changes follow a previous quarter in which BetMGM’s sports-betting revenue and active-user trends drew attention.",
+        "dateline": "2026-10-14 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BetMGM",
+            "sameAs": "https://en.wikipedia.org/wiki/BetMGM"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetMGM lifted third-quarter net revenue 7% year on year to $710 million and more than doubled adjusted EBITDA to $86 million , while average monthly actives fell 3% to 878,000. The operator reiterated its 2026 guidance, targeting net revenue of $2.9 billion to $3.1 billion and adjusted EBITDA of $300 million to $350 million, according to its Q3 business update ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The business, jointly owned by MGM Resorts International and Entain , recorded iGaming net revenue of $483 million , up 6%, and online sports net revenue of $216 million , up 7%. Sports betting handle reached $3.24 billion, a 3% increase, with gross gaming revenue (GGR) hold of 10.7% and net gaming revenue (NGR) hold of 6.7%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetMGM more than doubles adjusted EBITDA as actives fall 3%",
+            "item": "https://cryptocasinomedia.com/press-releases/betmgm-more-than-doubles-adjusted-ebitda-as-actives-fall-3-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1657749",
+    "slug": "betmgm-more-than-doubles-adjusted-ebitda-as-actives-fall-3-2026",
+    "title": "BetMGM more than doubles adjusted EBITDA as actives fall 3%",
+    "publishedAt": "2026-10-14T19:00:00Z",
+    "modifiedAt": "2026-10-14T19:00:00Z",
+    "dateline": "2026-10-14 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/14/betmgm-q3-results/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/betmgm-ebitda-rises-as-actives-fall.webp?v=3",
+    "excerpt": "BetMGM Q3 results show net revenue up 7% to $710m and adjusted EBITDA more than doubling to $86m as average monthly actives fell 3%.",
+    "lede": "BetMGM lifted third-quarter net revenue 7% year on year to $710 million and more than doubled adjusted EBITDA to $86 million , while average monthly actives fell 3% to 878,000. The operator reiterated its 2026 guidance, targeting net revenue of $2.9 billion to $3.1 billion and adjusted EBITDA of $300 million to $350 million, according to its Q3 business update .",
+    "body": [
+      "BetMGM lifted third-quarter net revenue 7% year on year to $710 million and more than doubled adjusted EBITDA to $86 million , while average monthly actives fell 3% to 878,000. The operator reiterated its 2026 guidance, targeting net revenue of $2.9 billion to $3.1 billion and adjusted EBITDA of $300 million to $350 million, according to its Q3 business update .",
+      "The business, jointly owned by MGM Resorts International and Entain , recorded iGaming net revenue of $483 million , up 6%, and online sports net revenue of $216 million , up 7%. Sports betting handle reached $3.24 billion, a 3% increase, with gross gaming revenue (GGR) hold of 10.7% and net gaming revenue (NGR) hold of 6.7%.",
+      "Contribution increased 32% to $175 million . BetMGM said average monthly actives declined to 878,000 as a result of refined player acquisition and management; meanwhile, it reported that NGR per active rose 4% year on year. The company returned $68 million in cash to its parent companies during the quarter: $18 million in parent fees and $50 million distributed to MGM Resorts and Entain.",
+      "Expansion and product launches also featured in the update. BetMGM launched multiple products in Alberta, where per-player metrics were trending above those seen during its Ontario launch, and released new Game of Thrones titles across the US, Ontario and Alberta. The company described the franchise launch as its most successful to date.",
+      "A refresh of the Borgata brand was followed by average daily actives 28% above prior levels. BetMGM also introduced a progressive SideBet jackpot in Michigan and West Virginia, and live-streamed slots in New Jersey and Pennsylvania.",
+      "For its sportsbook, the operator added expanded cash-out and bet-tracking options, betting insights, more customizable bets and an updated rewards hub ahead of the NFL season. The product changes follow a previous quarter in which BetMGM’s sports-betting revenue and active-user trends drew attention."
+    ]
+  }
+}

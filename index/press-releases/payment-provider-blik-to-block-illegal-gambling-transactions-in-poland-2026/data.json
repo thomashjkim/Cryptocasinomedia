@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/payment-provider-blik-to-block-illegal-gambling-transactions-in-poland-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/payment-provider-blik-to-block-illegal-gambling-transactions-in-poland-2026/data.json",
+  "title": "Payment provider BLIK to block illegal gambling transactions in Poland — CryptoCasinoMedia",
+  "description": "The platform will block payments linked to operators on Poland’s register of illegal gambling sites.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/f4b7b54a-a489-4679-b210-eaa8ac64e221.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/payment-provider-blik-to-block-illegal-gambling-transactions-in-poland-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Payment provider BLIK to block illegal gambling transactions in Poland",
+        "description": "The platform will block payments linked to operators on Poland’s register of illegal gambling sites.",
+        "datePublished": "2026-09-03T23:26:58Z",
+        "dateModified": "2026-09-03T23:26:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/payment-provider-blik-to-block-illegal-gambling-transactions-in-poland-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/f4b7b54a-a489-4679-b210-eaa8ac64e221.jpg?v=3",
+          "caption": "Payment provider BLIK to block illegal gambling transactions in Poland",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The platform will block payments linked to operators on Poland’s register of illegal gambling sites. Poland. The Polish mobile payment provider BLIK has introduced a new measure to block transactions connected to illegal gambling websites, both within the country and abroad. Effective from September 1, the block is triggered when a payment is linked to a domain listed in the Ministry of Finance’s register of illegal gambling sites . BLIK is one of Poland’s most widely used payment systems, processing 2.9bn transactions worth PLN 441.5bn (€102bn) in 2025. Earlier this year, it joined a pan‑European initiative designed to connect national payment systems and enable cross‑border transfers. It diplomatically noted that some gaming platforms may be legal in the jurisdictions where they are registered but prohibited in Poland . This has allowed Polish users to make payments to operators not authorised to provide gambling services domestically, it said. “We decided to introduce an additional mechanism to block transactions conducted by entities that are illegal under Polish law,” Monika Król , Vice President of BLIK, told the Polish state news agency PAP. The company now automatically checks the domain linked to each transaction against the Finance Ministry’s register, and if the domain appears on the list, payment is declined. The register currently contains more than 55,000 domains , with around 700 new entries added each month.",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The platform will block payments linked to operators on Poland’s register of illegal gambling sites."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Poland. The Polish mobile payment provider BLIK has introduced a new measure to block transactions connected to illegal gambling websites, both within the country and abroad. Effective from September 1, the block is triggered when a payment is linked to a domain listed in the Ministry of Finance’s register of illegal gambling sites ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Payment provider BLIK to block illegal gambling transactions in Poland",
+            "item": "https://cryptocasinomedia.com/press-releases/payment-provider-blik-to-block-illegal-gambling-transactions-in-poland-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17355518",
+    "slug": "payment-provider-blik-to-block-illegal-gambling-transactions-in-poland-2026",
+    "title": "Payment provider BLIK to block illegal gambling transactions in Poland",
+    "publishedAt": "2026-09-03T23:26:58Z",
+    "modifiedAt": "2026-09-03T23:26:58Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/payment-provider-blik-to-block-illegal-gambling-transactions-in-poland",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/f4b7b54a-a489-4679-b210-eaa8ac64e221.jpg?v=3",
+    "excerpt": "The platform will block payments linked to operators on Poland’s register of illegal gambling sites.",
+    "lede": "The platform will block payments linked to operators on Poland’s register of illegal gambling sites.",
+    "body": [
+      "The platform will block payments linked to operators on Poland’s register of illegal gambling sites.",
+      "Poland. The Polish mobile payment provider BLIK has introduced a new measure to block transactions connected to illegal gambling websites, both within the country and abroad. Effective from September 1, the block is triggered when a payment is linked to a domain listed in the Ministry of Finance’s register of illegal gambling sites .",
+      "BLIK is one of Poland’s most widely used payment systems, processing 2.9bn transactions worth PLN 441.5bn (€102bn) in 2025. Earlier this year, it joined a pan‑European initiative designed to connect national payment systems and enable cross‑border transfers.",
+      "It diplomatically noted that some gaming platforms may be legal in the jurisdictions where they are registered but prohibited in Poland . This has allowed Polish users to make payments to operators not authorised to provide gambling services domestically, it said.",
+      "“We decided to introduce an additional mechanism to block transactions conducted by entities that are illegal under Polish law,” Monika Król , Vice President of BLIK, told the Polish state news agency PAP.",
+      "The company now automatically checks the domain linked to each transaction against the Finance Ministry’s register, and if the domain appears on the list, payment is declined. The register currently contains more than 55,000 domains , with around 700 new entries added each month."
+    ]
+  }
+}

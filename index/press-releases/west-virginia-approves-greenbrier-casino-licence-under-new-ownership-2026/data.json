@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/data.json",
+  "title": "West Virginia approves Greenbrier casino licence under new ownership — CryptoCasinoMedia",
+  "description": "Kennedy Lewis Investment Management now controls 51 per cent of the resort.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/3901799a-9571-4204-9eef-9c1bdb910b4e.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "West Virginia approves Greenbrier casino licence under new ownership",
+        "description": "Kennedy Lewis Investment Management now controls 51 per cent of the resort.",
+        "datePublished": "2026-08-27T14:47:25Z",
+        "dateModified": "2026-08-27T14:47:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/3901799a-9571-4204-9eef-9c1bdb910b4e.jpg?v=3",
+          "caption": "West Virginia approves Greenbrier casino licence under new ownership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Kennedy Lewis Investment Management now controls 51 per cent of the resort. U.S.- The West Virginia Lottery Commission has approved the casino licence of The Greenbrier after its ownership structure changed. Commissioners voted on Wednesday following New York-based financial firm Kennedy Lewis Investment Management ’s acquisition of 51 per cent control of the property. Kennedy Lewis also holds a majority of seats on The Greenbrier’s five-member governing board, while the Republican Party Senator Jim Justice and his family retain 49 per cent and two seats. The family has owned the resort since 2009. The Greenbrier is located in White Sulphur Springs and has 710 rooms, a private casino, four golf courses and a spa. Acting Lottery Director David Bradley described the resort as a globally recognised asset and said Lewis brought financial strength and stability. The three Kennedy Lewis representatives on the board are directors Brian Dubin and Doug Gerowski , alongside chairman Lloyd Charles Nathan . Jill Justice, the senator’s daughter, is the fourth member, while the fifth seat has not yet been filled. The transaction followed a legal dispute with an affiliate of Omni Hotels & Resorts , which had purchased millions of dollars in first-lien debt linked to The Greenbrier and sought the appointment of a federal receiver. About $2.6m in state taxes were paid at closing, alongside additional local property taxes and federal taxes.",
+        "dateline": "2026-08-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kennedy Lewis Investment Management now controls 51 per cent of the resort."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The West Virginia Lottery Commission has approved the casino licence of The Greenbrier after its ownership structure changed. Commissioners voted on Wednesday following New York-based financial firm Kennedy Lewis Investment Management ’s acquisition of 51 per cent control of the property."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "West Virginia approves Greenbrier casino licence under new ownership",
+            "item": "https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34406974",
+    "slug": "west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026",
+    "title": "West Virginia approves Greenbrier casino licence under new ownership",
+    "publishedAt": "2026-08-27T14:47:25Z",
+    "modifiedAt": "2026-08-27T14:47:25Z",
+    "dateline": "2026-08-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/west-virginia-approves-greenbrier-casino-licence-under-new-ownership",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/3901799a-9571-4204-9eef-9c1bdb910b4e.jpg?v=3",
+    "excerpt": "Kennedy Lewis Investment Management now controls 51 per cent of the resort.",
+    "lede": "Kennedy Lewis Investment Management now controls 51 per cent of the resort.",
+    "body": [
+      "Kennedy Lewis Investment Management now controls 51 per cent of the resort.",
+      "U.S.- The West Virginia Lottery Commission has approved the casino licence of The Greenbrier after its ownership structure changed. Commissioners voted on Wednesday following New York-based financial firm Kennedy Lewis Investment Management ’s acquisition of 51 per cent control of the property.",
+      "Kennedy Lewis also holds a majority of seats on The Greenbrier’s five-member governing board, while the Republican Party Senator Jim Justice and his family retain 49 per cent and two seats. The family has owned the resort since 2009.",
+      "The Greenbrier is located in White Sulphur Springs and has 710 rooms, a private casino, four golf courses and a spa. Acting Lottery Director David Bradley described the resort as a globally recognised asset and said Lewis brought financial strength and stability.",
+      "The three Kennedy Lewis representatives on the board are directors Brian Dubin and Doug Gerowski , alongside chairman Lloyd Charles Nathan . Jill Justice, the senator’s daughter, is the fourth member, while the fifth seat has not yet been filled.",
+      "The transaction followed a legal dispute with an affiliate of Omni Hotels & Resorts , which had purchased millions of dollars in first-lien debt linked to The Greenbrier and sought the appointment of a federal receiver. About $2.6m in state taxes were paid at closing, alongside additional local property taxes and federal taxes."
+    ]
+  }
+}

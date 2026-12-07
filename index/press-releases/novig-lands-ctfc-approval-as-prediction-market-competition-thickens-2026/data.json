@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/novig-lands-ctfc-approval-as-prediction-market-competition-thickens-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-lands-ctfc-approval-as-prediction-market-competition-thickens-2026/data.json",
+  "title": "Novig Lands CTFC Approval as Prediction Market Competition Thickens — CryptoCasinoMedia",
+  "description": "Novig sees prediction markets as its prime opportunity as a sports betting exchange. Novig’s pivot to a full-fledged prediction market appears to be complete, as the company announced today it has secured approval from the CFTC as a Designated Contract Market.",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cftc-Funtap-shutterstock-1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/novig-lands-ctfc-approval-as-prediction-market-competition-thickens-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Novig Lands CTFC Approval as Prediction Market Competition Thickens",
+        "description": "Novig sees prediction markets as its prime opportunity as a sports betting exchange. Novig’s pivot to a full-fledged prediction market appears to be complete, as the company announced today it has secured approval from the CFTC as a Designated Contract Market.",
+        "datePublished": "2026-06-16T18:11:19Z",
+        "dateModified": "2026-06-16T18:11:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/novig-lands-ctfc-approval-as-prediction-market-competition-thickens-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cftc-Funtap-shutterstock-1200.jpg?v=3",
+          "caption": "Novig Lands CTFC Approval as Prediction Market Competition Thickens",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Novig sees prediction markets as its prime opportunity as a sports betting exchange . Novig’s pivot to a full-fledged prediction market appears to be complete, as the company announced today it has secured approval from the CFTC as a Designated Contract Market. Entering the prediction markets space aligns with the founders’ vision when they launched the company in 2021 of creating a peer-to-peer sports betting exchange. Even the name “Novig” suggests bettors on the platform don’t have to pay “vigorish”, or juice, the fee traditional sportsbooks charge on losing wagers. Novig was also founded on the principle of not limiting winning customers, a common complaint about most sportsbooks and an advantage prediction markets afford sharp bettors. “Novig is the best place to trade sports. From day one, our vision has been to operate within a single national framework that raises the standard for the entire category,” Novig co-founder and CEO Jacob Fortinsky said in a press release . “Novig is the first sports prediction market built by sports traders for sports traders, and the momentum we’ve seen to date reinforces that there is real demand for a more efficient, and ultimately more profitable way for sports fans to participate in sports markets.”",
+        "dateline": "2026-06-16 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Novig sees prediction markets as its prime opportunity as a sports betting exchange ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Novig’s pivot to a full-fledged prediction market appears to be complete, as the company announced today it has secured approval from the CFTC as a Designated Contract Market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Novig Lands CTFC Approval as Prediction Market Competition Thickens",
+            "item": "https://cryptocasinomedia.com/press-releases/novig-lands-ctfc-approval-as-prediction-market-competition-thickens-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86934170",
+    "slug": "novig-lands-ctfc-approval-as-prediction-market-competition-thickens-2026",
+    "title": "Novig Lands CTFC Approval as Prediction Market Competition Thickens",
+    "publishedAt": "2026-06-16T18:11:19Z",
+    "modifiedAt": "2026-06-16T18:11:19Z",
+    "dateline": "2026-06-16 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/167223/novig-ctfc-approval-prediction-market-competition",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cftc-Funtap-shutterstock-1200.jpg?v=3",
+    "excerpt": "Novig sees prediction markets as its prime opportunity as a sports betting exchange. Novig’s pivot to a full-fledged prediction market appears to be complete, as the company announced today it has secured approval from the CFTC as a Designated Contract Market.",
+    "lede": "Novig sees prediction markets as its prime opportunity as a sports betting exchange .",
+    "body": [
+      "Novig sees prediction markets as its prime opportunity as a sports betting exchange .",
+      "Novig’s pivot to a full-fledged prediction market appears to be complete, as the company announced today it has secured approval from the CFTC as a Designated Contract Market.",
+      "Entering the prediction markets space aligns with the founders’ vision when they launched the company in 2021 of creating a peer-to-peer sports betting exchange. Even the name “Novig” suggests bettors on the platform don’t have to pay “vigorish”, or juice, the fee traditional sportsbooks charge on losing wagers.",
+      "Novig was also founded on the principle of not limiting winning customers, a common complaint about most sportsbooks and an advantage prediction markets afford sharp bettors.",
+      "“Novig is the best place to trade sports. From day one, our vision has been to operate within a single national framework that raises the standard for the entire category,” Novig co-founder and CEO Jacob Fortinsky said in a press release .",
+      "“Novig is the first sports prediction market built by sports traders for sports traders, and the momentum we’ve seen to date reinforces that there is real demand for a more efficient, and ultimately more profitable way for sports fans to participate in sports markets.”"
+    ]
+  }
+}

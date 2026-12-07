@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bulgaria-opens-up-affiliate-licensing-route-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bulgaria-opens-up-affiliate-licensing-route-2026/data.json",
+  "title": "Bulgaria opens up affiliate licensing route — CryptoCasinoMedia",
+  "description": "Bulgaria’s affiliate licensing framework is now in full force, with relevant companies expected to exercise full compliance and pursue a licence. Companies have been told to complete a declaration form, issued by the Gambling Office of the NRA. The form requir",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2383215335-e1787668684721.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bulgaria-opens-up-affiliate-licensing-route-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bulgaria opens up affiliate licensing route",
+        "description": "Bulgaria’s affiliate licensing framework is now in full force, with relevant companies expected to exercise full compliance and pursue a licence. Companies have been told to complete a declaration form, issued by the Gambling Office of the NRA. The form requir",
+        "datePublished": "2026-08-25T14:38:57Z",
+        "dateModified": "2026-08-25T14:38:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bulgaria-opens-up-affiliate-licensing-route-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2383215335-e1787668684721.jpg?v=3",
+          "caption": "Bulgaria opens up affiliate licensing route",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bulgaria’s affiliate licensing framework is now in full force, with relevant companies expected to exercise full compliance and pursue a licence. Companies have been told to complete a declaration form, issued by the Gambling Office of the NRA . The form requires a detailed description of the affiliate’s web pages, any mobile app offering services, all connected social media pages and related video and streaming platforms. Approvals can be given for either a one-off affiliation activity, affiliate operations for under five years, or a five-year affiliate licence. Changes to how affiliates operate in Bulgaria, which were previously not included in the Gambling Act, were adopted simultaneously with the approval of the 2026 National Budget. Leading up to that, Deputy Finance Minister Luydmila Petkova said that the Ministry of Finance is considering a number of measures to amend the Gambling Act so that “40% of the gambling industry can be moved out of the grey sector into the taxable economy”, which also included affiliates. Petkova further revealed that affiliates generate between BGN 450-500m (£219m) in commissions annually, which are not taxed.",
+        "dateline": "2026-08-25 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bulgaria’s affiliate licensing framework is now in full force, with relevant companies expected to exercise full compliance and pursue a licence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Companies have been told to complete a declaration form, issued by the Gambling Office of the NRA ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bulgaria opens up affiliate licensing route",
+            "item": "https://cryptocasinomedia.com/press-releases/bulgaria-opens-up-affiliate-licensing-route-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87772676",
+    "slug": "bulgaria-opens-up-affiliate-licensing-route-2026",
+    "title": "Bulgaria opens up affiliate licensing route",
+    "publishedAt": "2026-08-25T14:38:57Z",
+    "modifiedAt": "2026-08-25T14:38:57Z",
+    "dateline": "2026-08-25 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/08/25/bulgaria-affiliates/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2383215335-e1787668684721.jpg?v=3",
+    "excerpt": "Bulgaria’s affiliate licensing framework is now in full force, with relevant companies expected to exercise full compliance and pursue a licence. Companies have been told to complete a declaration form, issued by the Gambling Office of the NRA. The form requir",
+    "lede": "Bulgaria’s affiliate licensing framework is now in full force, with relevant companies expected to exercise full compliance and pursue a licence.",
+    "body": [
+      "Bulgaria’s affiliate licensing framework is now in full force, with relevant companies expected to exercise full compliance and pursue a licence.",
+      "Companies have been told to complete a declaration form, issued by the Gambling Office of the NRA .",
+      "The form requires a detailed description of the affiliate’s web pages, any mobile app offering services, all connected social media pages and related video and streaming platforms.",
+      "Approvals can be given for either a one-off affiliation activity, affiliate operations for under five years, or a five-year affiliate licence.",
+      "Changes to how affiliates operate in Bulgaria, which were previously not included in the Gambling Act, were adopted simultaneously with the approval of the 2026 National Budget.",
+      "Leading up to that, Deputy Finance Minister Luydmila Petkova said that the Ministry of Finance is considering a number of measures to amend the Gambling Act so that “40% of the gambling industry can be moved out of the grey sector into the taxable economy”, which also included affiliates. Petkova further revealed that affiliates generate between BGN 450-500m (£219m) in commissions annually, which are not taxed."
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/loyola-university-chicago-launches-course-on-sports-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/loyola-university-chicago-launches-course-on-sports-betting-2026/data.json",
+  "title": "Loyola University Chicago launches course on sports betting — CryptoCasinoMedia",
+  "description": "The Quinlan School of Business course covers gambling’s commercial growth alongside addiction risk and consumer protection.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/7d44bb67-3c89-4de7-a739-d2799bc41157.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/loyola-university-chicago-launches-course-on-sports-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Loyola University Chicago launches course on sports betting",
+        "description": "The Quinlan School of Business course covers gambling’s commercial growth alongside addiction risk and consumer protection.",
+        "datePublished": "2026-10-05T14:44:48Z",
+        "dateModified": "2026-10-05T14:44:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/loyola-university-chicago-launches-course-on-sports-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/7d44bb67-3c89-4de7-a739-d2799bc41157.jpg?v=3",
+          "caption": "Loyola University Chicago launches course on sports betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Quinlan School of Business course covers gambling’s commercial growth alongside addiction risk and consumer protection. US.- Loyola University Chicago has introduced an undergraduate course examining how sports betting and prediction markets are changing the US sports industry. Launched by the university’s Quinlan School of Business , the course addresses the commercial, regulatory and ethical issues surrounding gambling and is led by Noah Henderson . The course will examine developments alongside the broader commercial and ethical questions created by the growing relationship between gambling and the sports industry. The course also examines the potential harms linked to sports betting and prediction markets. Topic include gambling addiction, consumer protection and the ethical challenges of promoting betting, particularly among younger and economically vulnerable groups. The university’s School of Social Work, Cicero Family Services and the Illinois Department of Human Services host the annual Latine Problem Gambling Conference See also: DraftKings sued over AI-targeted gambling promotions",
+        "dateline": "2026-10-05 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Quinlan School of Business course covers gambling’s commercial growth alongside addiction risk and consumer protection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Loyola University Chicago has introduced an undergraduate course examining how sports betting and prediction markets are changing the US sports industry. Launched by the university’s Quinlan School of Business , the course addresses the commercial, regulatory and ethical issues surrounding gambling and is led by Noah Henderson ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Loyola University Chicago launches course on sports betting",
+            "item": "https://cryptocasinomedia.com/press-releases/loyola-university-chicago-launches-course-on-sports-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28119004",
+    "slug": "loyola-university-chicago-launches-course-on-sports-betting-2026",
+    "title": "Loyola University Chicago launches course on sports betting",
+    "publishedAt": "2026-10-05T14:44:48Z",
+    "modifiedAt": "2026-10-05T14:44:48Z",
+    "dateline": "2026-10-05 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/loyola-chicago-sports-betting-course",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/7d44bb67-3c89-4de7-a739-d2799bc41157.jpg?v=3",
+    "excerpt": "The Quinlan School of Business course covers gambling’s commercial growth alongside addiction risk and consumer protection.",
+    "lede": "The Quinlan School of Business course covers gambling’s commercial growth alongside addiction risk and consumer protection.",
+    "body": [
+      "The Quinlan School of Business course covers gambling’s commercial growth alongside addiction risk and consumer protection.",
+      "US.- Loyola University Chicago has introduced an undergraduate course examining how sports betting and prediction markets are changing the US sports industry. Launched by the university’s Quinlan School of Business , the course addresses the commercial, regulatory and ethical issues surrounding gambling and is led by Noah Henderson .",
+      "The course will examine developments alongside the broader commercial and ethical questions created by the growing relationship between gambling and the sports industry. The course also examines the potential harms linked to sports betting and prediction markets. Topic include gambling addiction, consumer protection and the ethical challenges of promoting betting, particularly among younger and economically vulnerable groups.",
+      "The university’s School of Social Work, Cicero Family Services and the Illinois Department of Human Services host the annual Latine Problem Gambling Conference",
+      "See also: DraftKings sued over AI-targeted gambling promotions"
+    ]
+  }
+}

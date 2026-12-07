@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mps-take-concerns-over-allwyn-uk-ceos-background-to-gambling-commission-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mps-take-concerns-over-allwyn-uk-ceos-background-to-gambling-commission-2026/data.json",
+  "title": "MPs take concerns over Allwyn UK CEO’s background to Gambling Commission — CryptoCasinoMedia",
+  "description": "British MPs heavily involved in campaigns for greater gambling reform are reportedly concerned about the appointment of new Allwyn UK Interim Chief Executive Officer, Phil Walker. It is the latest bone that MPs Iain Duncan Smith and Dawn Butler have to pick wi",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/03/National-Lottery.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mps-take-concerns-over-allwyn-uk-ceos-background-to-gambling-commission-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MPs take concerns over Allwyn UK CEO’s background to Gambling Commission",
+        "description": "British MPs heavily involved in campaigns for greater gambling reform are reportedly concerned about the appointment of new Allwyn UK Interim Chief Executive Officer, Phil Walker. It is the latest bone that MPs Iain Duncan Smith and Dawn Butler have to pick wi",
+        "datePublished": "2026-08-26T09:25:00Z",
+        "dateModified": "2026-08-26T09:25:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mps-take-concerns-over-allwyn-uk-ceos-background-to-gambling-commission-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/03/National-Lottery.jpg?v=3",
+          "caption": "MPs take concerns over Allwyn UK CEO’s background to Gambling Commission",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "British MPs heavily involved in campaigns for greater gambling reform are reportedly concerned about the appointment of new Allwyn UK Interim Chief Executive Officer, Phil Walker . It is the latest bone that MPs Iain Duncan Smith and Dawn Butler have to pick with the gambling industry, with both taking issue about Walker’s time at William Hill . In a letter written to the Gambling Commission , seen by national publication The Guardian , the duo describe feeling “deeply concerned” about the new Allwyn UK appointment. Allwyn UK has confirmed to SBC News that the Commission, as well as the Department for Digital, Culture, Media and Sport (DCMS) were informed of this appointment before it was announced. Walker held senior executive roles at William Hill for over four years, and was also Chief Commercial Officer at 888 Holdings (now evoke ) between 2023-2024, following the firm’s acquisition of William Hill in 2021. He was the group’s UK and Ireland Managing Director when it was ordered to pay a £19.2m settlement to the UK’s Gambling Commission in March 2023 for social responsibility and anti-money laundering failures.",
+        "dateline": "2026-08-26 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "British MPs heavily involved in campaigns for greater gambling reform are reportedly concerned about the appointment of new Allwyn UK Interim Chief Executive Officer, Phil Walker ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the latest bone that MPs Iain Duncan Smith and Dawn Butler have to pick with the gambling industry, with both taking issue about Walker’s time at William Hill ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MPs take concerns over Allwyn UK CEO’s background to Gambling Commission",
+            "item": "https://cryptocasinomedia.com/press-releases/mps-take-concerns-over-allwyn-uk-ceos-background-to-gambling-commission-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89127286",
+    "slug": "mps-take-concerns-over-allwyn-uk-ceos-background-to-gambling-commission-2026",
+    "title": "MPs take concerns over Allwyn UK CEO’s background to Gambling Commission",
+    "publishedAt": "2026-08-26T09:25:00Z",
+    "modifiedAt": "2026-08-26T09:25:00Z",
+    "dateline": "2026-08-26 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/08/26/mps-criticise-allwyn-uk-ceo/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/03/National-Lottery.jpg?v=3",
+    "excerpt": "British MPs heavily involved in campaigns for greater gambling reform are reportedly concerned about the appointment of new Allwyn UK Interim Chief Executive Officer, Phil Walker. It is the latest bone that MPs Iain Duncan Smith and Dawn Butler have to pick wi",
+    "lede": "British MPs heavily involved in campaigns for greater gambling reform are reportedly concerned about the appointment of new Allwyn UK Interim Chief Executive Officer, Phil Walker .",
+    "body": [
+      "British MPs heavily involved in campaigns for greater gambling reform are reportedly concerned about the appointment of new Allwyn UK Interim Chief Executive Officer, Phil Walker .",
+      "It is the latest bone that MPs Iain Duncan Smith and Dawn Butler have to pick with the gambling industry, with both taking issue about Walker’s time at William Hill .",
+      "In a letter written to the Gambling Commission , seen by national publication The Guardian , the duo describe feeling “deeply concerned” about the new Allwyn UK appointment.",
+      "Allwyn UK has confirmed to SBC News that the Commission, as well as the Department for Digital, Culture, Media and Sport (DCMS) were informed of this appointment before it was announced.",
+      "Walker held senior executive roles at William Hill for over four years, and was also Chief Commercial Officer at 888 Holdings (now evoke ) between 2023-2024, following the firm’s acquisition of William Hill in 2021.",
+      "He was the group’s UK and Ireland Managing Director when it was ordered to pay a £19.2m settlement to the UK’s Gambling Commission in March 2023 for social responsibility and anti-money laundering failures."
+    ]
+  }
+}

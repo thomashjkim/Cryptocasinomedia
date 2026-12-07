@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/taxing-times-across-europe-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/taxing-times-across-europe-2026/data.json",
+  "title": "Taxing times across Europe — CryptoCasinoMedia",
+  "description": "In this column, Scott Longley discusses how Europe’s listed gambling operators are cutting costs, protecting customer investment and pursuing consolidation as higher taxes reshape their operating plans and financial expectations.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/istock-1323080256-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/taxing-times-across-europe-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Taxing times across Europe",
+        "description": "In this column, Scott Longley discusses how Europe’s listed gambling operators are cutting costs, protecting customer investment and pursuing consolidation as higher taxes reshape their operating plans and financial expectations.",
+        "datePublished": "2026-11-10T08:46:00Z",
+        "dateModified": "2026-11-10T08:46:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/taxing-times-across-europe-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/istock-1323080256-1.jpg?v=3",
+          "caption": "Taxing times across Europe",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "With all eyes on developments elsewhere in the world of betting and gaming in recent months, from the headline-grabbing rise of prediction markets in the US to the local difficulties encountered in Brazil, the European market can be seen as being almost a backwater as a consequence. But its strategic importance to companies as diverse as Flutter Entertainment, Lottomatica, FDJ United and Entain is as central as ever. That remains the case even if, as was evident from the third quarter earnings, they are all confronting the reality of a rising tax burden and dealing with its effect on their businesses. The updates covered a quarter in which customer-friendly football results weighed on sportsbook revenue across Europe. Online gaming continued to grow for several operators, while the various management teams described different approaches to absorbing tax increases and financing further investment. New Flutter CEO Dan Taylor, taking his first earnings call in the role, said the company had chosen to protect customer spending while reducing fixed costs. Its UK&I restructuring included approximately 1,400 announced departures. “We really had two choices with the taxes going up. One was to cut marketing and to cut generosity,” Taylor told analysts. “The other was to leverage our scale to allow us to protect the investment in the customer, and we’ve picked the second.” Flutter’s UK&I revenue increased 4% to $889 million. iGaming revenue rose 12% to $540 million (£404 million, €484 million), supported by a 20% increase in average monthly players, cross-selling during the World Cup and new product releases. Sportsbook revenue fell 6% to $309 million despite handle growth of 5%, with the company reporting an adverse year-on-year swing in sports results of 210 basis points.",
+        "dateline": "2026-11-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With all eyes on developments elsewhere in the world of betting and gaming in recent months, from the headline-grabbing rise of prediction markets in the US to the local difficulties encountered in Brazil, the European market can be seen as being almost a backwater as a consequence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "But its strategic importance to companies as diverse as Flutter Entertainment, Lottomatica, FDJ United and Entain is as central as ever. That remains the case even if, as was evident from the third quarter earnings, they are all confronting the reality of a rising tax burden and dealing with its effect on their businesses."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Taxing times across Europe",
+            "item": "https://cryptocasinomedia.com/press-releases/taxing-times-across-europe-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52742845",
+    "slug": "taxing-times-across-europe-2026",
+    "title": "Taxing times across Europe",
+    "publishedAt": "2026-11-10T08:46:00Z",
+    "modifiedAt": "2026-11-10T08:46:00Z",
+    "dateline": "2026-11-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/taxing-times/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/istock-1323080256-1.jpg?v=3",
+    "excerpt": "In this column, Scott Longley discusses how Europe’s listed gambling operators are cutting costs, protecting customer investment and pursuing consolidation as higher taxes reshape their operating plans and financial expectations.",
+    "lede": "With all eyes on developments elsewhere in the world of betting and gaming in recent months, from the headline-grabbing rise of prediction markets in the US to the local difficulties encountered in Brazil, the European market can be seen as being almost a backwater as a consequence.",
+    "body": [
+      "With all eyes on developments elsewhere in the world of betting and gaming in recent months, from the headline-grabbing rise of prediction markets in the US to the local difficulties encountered in Brazil, the European market can be seen as being almost a backwater as a consequence.",
+      "But its strategic importance to companies as diverse as Flutter Entertainment, Lottomatica, FDJ United and Entain is as central as ever. That remains the case even if, as was evident from the third quarter earnings, they are all confronting the reality of a rising tax burden and dealing with its effect on their businesses.",
+      "The updates covered a quarter in which customer-friendly football results weighed on sportsbook revenue across Europe. Online gaming continued to grow for several operators, while the various management teams described different approaches to absorbing tax increases and financing further investment.",
+      "New Flutter CEO Dan Taylor, taking his first earnings call in the role, said the company had chosen to protect customer spending while reducing fixed costs. Its UK&I restructuring included approximately 1,400 announced departures.",
+      "“We really had two choices with the taxes going up. One was to cut marketing and to cut generosity,” Taylor told analysts. “The other was to leverage our scale to allow us to protect the investment in the customer, and we’ve picked the second.”",
+      "Flutter’s UK&I revenue increased 4% to $889 million. iGaming revenue rose 12% to $540 million (£404 million, €484 million), supported by a 20% increase in average monthly players, cross-selling during the World Cup and new product releases. Sportsbook revenue fell 6% to $309 million despite handle growth of 5%, with the company reporting an adverse year-on-year swing in sports results of 210 basis points."
+    ]
+  }
+}

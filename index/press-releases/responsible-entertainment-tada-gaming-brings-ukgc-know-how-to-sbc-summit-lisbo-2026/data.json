@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/data.json",
+  "title": "Responsible entertainment: TaDa Gaming brings UKGC know-how to SBC Summit Lisbon — CryptoCasinoMedia",
+  "description": "How to see increasing regulation as an opportunity, not a barrier.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/責任博弈_PR_1200x800-2.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Responsible entertainment: TaDa Gaming brings UKGC know-how to SBC Summit Lisbon",
+        "description": "How to see increasing regulation as an opportunity, not a barrier.",
+        "datePublished": "2026-08-27T10:04:09Z",
+        "dateModified": "2026-08-27T10:04:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/責任博弈_PR_1200x800-2.png?v=3",
+          "caption": "Responsible entertainment: TaDa Gaming brings UKGC know-how to SBC Summit Lisbon",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "How to see increasing regulation as an opportunity, not a barrier. Press release.- TaDa Gaming is heading to Stand B526, SBC Summit Lisbon , September 29 – October 1, 2026, with responsible gaming high on its agenda as it showcases the next stage of its European growth strategy. As more emerging igaming markets move towards regulation and established jurisdictions continue to raise expectations around player protection, TaDa Gaming is confident that for content providers and operators alike, responsible gaming can be a competitive advantage when building sustainable, future-proof businesses. TaDa Gaming has focused on responsible gaming as a core part of its approach to game development, with transparent rules, player-centric design and content that supports operators within regulated environments. The company believes that building responsibility into games from the outset can help operators adapt as markets mature and regulatory expectations evolve. Since receiving UKGC approval in 2025, TaDa Gaming has attracted interest from UK-facing operators and aggregators looking for differentiated content that can deliver engagement and retention while meeting the demands of a highly regulated market. Furthermore, TaDa Gaming’s multiple international licences mean the company both meets compliance today while developing content with evolving regulatory standards and player expectations in mind. For operators entering newly regulated markets, working with a supplier already experienced in stringent regulatory environments can provide an important layer of confidence.",
+        "dateline": "2026-08-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "How to see increasing regulation as an opportunity, not a barrier."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- TaDa Gaming is heading to Stand B526, SBC Summit Lisbon , September 29 – October 1, 2026, with responsible gaming high on its agenda as it showcases the next stage of its European growth strategy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Responsible entertainment: TaDa Gaming brings UKGC know-how to SBC Summit Lisbon",
+            "item": "https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17527385",
+    "slug": "responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026",
+    "title": "Responsible entertainment: TaDa Gaming brings UKGC know-how to SBC Summit Lisbon",
+    "publishedAt": "2026-08-27T10:04:09Z",
+    "modifiedAt": "2026-08-27T10:04:09Z",
+    "dateline": "2026-08-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbon",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/責任博弈_PR_1200x800-2.png?v=3",
+    "excerpt": "How to see increasing regulation as an opportunity, not a barrier.",
+    "lede": "How to see increasing regulation as an opportunity, not a barrier.",
+    "body": [
+      "How to see increasing regulation as an opportunity, not a barrier.",
+      "Press release.- TaDa Gaming is heading to Stand B526, SBC Summit Lisbon , September 29 – October 1, 2026, with responsible gaming high on its agenda as it showcases the next stage of its European growth strategy.",
+      "As more emerging igaming markets move towards regulation and established jurisdictions continue to raise expectations around player protection, TaDa Gaming is confident that for content providers and operators alike, responsible gaming can be a competitive advantage when building sustainable, future-proof businesses.",
+      "TaDa Gaming has focused on responsible gaming as a core part of its approach to game development, with transparent rules, player-centric design and content that supports operators within regulated environments. The company believes that building responsibility into games from the outset can help operators adapt as markets mature and regulatory expectations evolve.",
+      "Since receiving UKGC approval in 2025, TaDa Gaming has attracted interest from UK-facing operators and aggregators looking for differentiated content that can deliver engagement and retention while meeting the demands of a highly regulated market.",
+      "Furthermore, TaDa Gaming’s multiple international licences mean the company both meets compliance today while developing content with evolving regulatory standards and player expectations in mind. For operators entering newly regulated markets, working with a supplier already experienced in stringent regulatory environments can provide an important layer of confidence."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/data.json",
+  "title": "US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana — CryptoCasinoMedia",
+  "description": "The gambling industry will keep a close eye on measures in three states on Election Day, most notably in Nebraska where the legalisation of sports betting is on the ballot.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/ballot-black-and-white-black-and-white-1550337.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana",
+        "description": "The gambling industry will keep a close eye on measures in three states on Election Day, most notably in Nebraska where the legalisation of sports betting is on the ballot.",
+        "datePublished": "2026-11-03T19:35:23Z",
+        "dateModified": "2026-11-03T19:35:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/ballot-black-and-white-black-and-white-1550337.jpg?v=3",
+          "caption": "US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "As voting in the US midterm elections gets under way, gambling is not a single ballot question, but several races and measures will prove important for some pockets of the industry. In Nebraska, voters face a paired constitutional and statutory effort to bring online sports wagering to the state. Virginia, on the other hand, has two local votes that could clear the way for additional horse racing wagering venues. Meanwhile in Indiana, voters in three counties will decide which, if any, can pursue a licence for a new in-land casino. In Nebraska, voters will be asked to make a decision on Initiatives 440 and 441 , which are designed to work together. Measure 440 is a constitutional amendment that would permit the legislature to authorise online sports wagering for operators connected to a licenced racetrack that offers wagering. Measure 441 is an accompanying statutory initiative which would grant Nebraska’s Gaming Commission the ability to implement rules governing online sports betting and regulate the market. Both measures must pass for the proposed system to be approved. The proposed model would retain the state’s existing racetrack-centred structure. Licenced racetracks will be able to partner with online sports betting companies such as BetMGM or DraftKings to offer online betting. The measures would cap each operator at two skins each. Under the proposals, each measure sets a requirement that the servers hosting those platforms must be located in Nebraska. The proposals also direct the state gambling commission to adopt the rules pertaining to sports wagering by 1 June 2027.",
+        "dateline": "2026-11-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As voting in the US midterm elections gets under way, gambling is not a single ballot question, but several races and measures will prove important for some pockets of the industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Nebraska, voters face a paired constitutional and statutory effort to bring online sports wagering to the state. Virginia, on the other hand, has two local votes that could clear the way for additional horse racing wagering venues. Meanwhile in Indiana, voters in three counties will decide which, if any, can pursue a licence for a new in-land casino."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana",
+            "item": "https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99297853",
+    "slug": "us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026",
+    "title": "US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana",
+    "publishedAt": "2026-11-03T19:35:23Z",
+    "modifiedAt": "2026-11-03T19:35:23Z",
+    "dateline": "2026-11-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/ballot-black-and-white-black-and-white-1550337.jpg?v=3",
+    "excerpt": "The gambling industry will keep a close eye on measures in three states on Election Day, most notably in Nebraska where the legalisation of sports betting is on the ballot.",
+    "lede": "As voting in the US midterm elections gets under way, gambling is not a single ballot question, but several races and measures will prove important for some pockets of the industry.",
+    "body": [
+      "As voting in the US midterm elections gets under way, gambling is not a single ballot question, but several races and measures will prove important for some pockets of the industry.",
+      "In Nebraska, voters face a paired constitutional and statutory effort to bring online sports wagering to the state. Virginia, on the other hand, has two local votes that could clear the way for additional horse racing wagering venues. Meanwhile in Indiana, voters in three counties will decide which, if any, can pursue a licence for a new in-land casino.",
+      "In Nebraska, voters will be asked to make a decision on Initiatives 440 and 441 , which are designed to work together.",
+      "Measure 440 is a constitutional amendment that would permit the legislature to authorise online sports wagering for operators connected to a licenced racetrack that offers wagering. Measure 441 is an accompanying statutory initiative which would grant Nebraska’s Gaming Commission the ability to implement rules governing online sports betting and regulate the market. Both measures must pass for the proposed system to be approved.",
+      "The proposed model would retain the state’s existing racetrack-centred structure. Licenced racetracks will be able to partner with online sports betting companies such as BetMGM or DraftKings to offer online betting.",
+      "The measures would cap each operator at two skins each. Under the proposals, each measure sets a requirement that the servers hosting those platforms must be located in Nebraska. The proposals also direct the state gambling commission to adopt the rules pertaining to sports wagering by 1 June 2027."
+    ]
+  }
+}

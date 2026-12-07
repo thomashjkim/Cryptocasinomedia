@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betnacional-owner-nsx-group-targeted-in-tax-evasion-probe-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betnacional-owner-nsx-group-targeted-in-tax-evasion-probe-2026/data.json",
+  "title": "Betnacional owner NSX Group targeted in tax evasion probe — CryptoCasinoMedia",
+  "description": "Six search and seizure warrants have been executed in Pernambuco, Paraíba and São Paulo as part of the investigation.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/04/brazil-1581233_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betnacional-owner-nsx-group-targeted-in-tax-evasion-probe-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betnacional owner NSX Group targeted in tax evasion probe",
+        "description": "Six search and seizure warrants have been executed in Pernambuco, Paraíba and São Paulo as part of the investigation.",
+        "datePublished": "2026-09-01T10:45:50Z",
+        "dateModified": "2026-09-01T10:45:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betnacional-owner-nsx-group-targeted-in-tax-evasion-probe-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/04/brazil-1581233_1280.jpg?v=3",
+          "caption": "Betnacional owner NSX Group targeted in tax evasion probe",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Betnacional owner NSX Group is under investigation in Brazil for alleged tax evasion, currency evasion and money laundering. The Federal Revenue Service and the Federal Public Prosecutor’s Office (MPF), through the Special Action Group for Combatting Organised Crime, launched Operation Shadow Game on Friday, with the aim of investigating the Flutter-owned group. Under court orders, six search and seizure warrants were executed in João Pessoa, Recife and São Paulo. The operation involved 28 Federal Revenue Service officials, including tax auditors and tax analysts. The team was rounded out by 10 federal prosecutors, MPF police officers and experts from the Secretariat for Forensics, Research and Analysis. Operation Shadow Game is focusing on the NSX group and has discovered alleged tax and financial irregularities which occurred both before and after the regulation of the betting sector. The group operates betting services that reportedly handled over BRL5 billion ($964.2 million) in 2025 alone. Flutter completed its acquisition of a 56% stake in NSX last year. Based on the evidence gathered so far, the subjects of the investigation allegedly set up a shell company in Curaçao to create the appearance that the platform’s operations were based outside the country prior to the implementation of regulations. However, investigations have indicated that domestic companies linked to the group were responsible for running its operations in Brazil.",
+        "dateline": "2026-09-01 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betnacional owner NSX Group is under investigation in Brazil for alleged tax evasion, currency evasion and money laundering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Federal Revenue Service and the Federal Public Prosecutor’s Office (MPF), through the Special Action Group for Combatting Organised Crime, launched Operation Shadow Game on Friday, with the aim of investigating the Flutter-owned group."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betnacional owner NSX Group targeted in tax evasion probe",
+            "item": "https://cryptocasinomedia.com/press-releases/betnacional-owner-nsx-group-targeted-in-tax-evasion-probe-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78381225",
+    "slug": "betnacional-owner-nsx-group-targeted-in-tax-evasion-probe-2026",
+    "title": "Betnacional owner NSX Group targeted in tax evasion probe",
+    "publishedAt": "2026-09-01T10:45:50Z",
+    "modifiedAt": "2026-09-01T10:45:50Z",
+    "dateline": "2026-09-01 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/legal/nsx-group-brazil-betting-tax-evasion-probe/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/04/brazil-1581233_1280.jpg?v=3",
+    "excerpt": "Six search and seizure warrants have been executed in Pernambuco, Paraíba and São Paulo as part of the investigation.",
+    "lede": "Betnacional owner NSX Group is under investigation in Brazil for alleged tax evasion, currency evasion and money laundering.",
+    "body": [
+      "Betnacional owner NSX Group is under investigation in Brazil for alleged tax evasion, currency evasion and money laundering.",
+      "The Federal Revenue Service and the Federal Public Prosecutor’s Office (MPF), through the Special Action Group for Combatting Organised Crime, launched Operation Shadow Game on Friday, with the aim of investigating the Flutter-owned group.",
+      "Under court orders, six search and seizure warrants were executed in João Pessoa, Recife and São Paulo. The operation involved 28 Federal Revenue Service officials, including tax auditors and tax analysts. The team was rounded out by 10 federal prosecutors, MPF police officers and experts from the Secretariat for Forensics, Research and Analysis.",
+      "Operation Shadow Game is focusing on the NSX group and has discovered alleged tax and financial irregularities which occurred both before and after the regulation of the betting sector.",
+      "The group operates betting services that reportedly handled over BRL5 billion ($964.2 million) in 2025 alone. Flutter completed its acquisition of a 56% stake in NSX last year.",
+      "Based on the evidence gathered so far, the subjects of the investigation allegedly set up a shell company in Curaçao to create the appearance that the platform’s operations were based outside the country prior to the implementation of regulations. However, investigations have indicated that domestic companies linked to the group were responsible for running its operations in Brazil."
+    ]
+  }
+}

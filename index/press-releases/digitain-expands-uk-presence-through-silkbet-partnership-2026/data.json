@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/digitain-expands-uk-presence-through-silkbet-partnership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/digitain-expands-uk-presence-through-silkbet-partnership-2026/data.json",
+  "title": "Digitain expands UK presence through Silkbet partnership — CryptoCasinoMedia",
+  "description": "Technology provider Digitain has expanded its UK presence by partnering with Silkbet, bringing its technology, sportsbook and iGaming solutions to the challenger brand. It comes as Silkbet looks to make a name for itself in what has become a challenging market",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Digitain.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/digitain-expands-uk-presence-through-silkbet-partnership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Digitain expands UK presence through Silkbet partnership",
+        "description": "Technology provider Digitain has expanded its UK presence by partnering with Silkbet, bringing its technology, sportsbook and iGaming solutions to the challenger brand. It comes as Silkbet looks to make a name for itself in what has become a challenging market",
+        "datePublished": "2026-08-24T13:00:00Z",
+        "dateModified": "2026-08-24T13:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/digitain-expands-uk-presence-through-silkbet-partnership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Digitain.jpg?v=3",
+          "caption": "Digitain expands UK presence through Silkbet partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Technology provider Digitain has expanded its UK presence by partnering with Silkbet , bringing its technology, sportsbook and iGaming solutions to the challenger brand. It comes as Silkbet looks to make a name for itself in what has become a challenging market to navigate, after securing the relevant licenses in May this year . Armenia-headquartered Digitain will provide Silkbet with a full turnkey solution for its UK online operations, as the operator looks to combat challenges including new tax rises, stricter KYC restrictions and a burgeoning black market. Silkbet is looking to bring back the original feeling of excitement around UK betting, which its Chief Executive Officer Ed Kelly believes is “something valuable lost along the way”. “We are incredibly proud to partner with Digitain as we take this exciting step into the UK market. While the UK betting industry has evolved significantly over the past decade, we believe something valuable has been lost along the way,” said Kelly. “The early years of online betting were defined by excitement, personality and a genuine focus on the customer. Our ambition is not to recreate the past, but to bring those qualities into a modern betting experience built for today’s player.",
+        "dateline": "2026-08-24 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Technology provider Digitain has expanded its UK presence by partnering with Silkbet , bringing its technology, sportsbook and iGaming solutions to the challenger brand."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It comes as Silkbet looks to make a name for itself in what has become a challenging market to navigate, after securing the relevant licenses in May this year ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Digitain expands UK presence through Silkbet partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/digitain-expands-uk-presence-through-silkbet-partnership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89825862",
+    "slug": "digitain-expands-uk-presence-through-silkbet-partnership-2026",
+    "title": "Digitain expands UK presence through Silkbet partnership",
+    "publishedAt": "2026-08-24T13:00:00Z",
+    "modifiedAt": "2026-08-24T13:00:00Z",
+    "dateline": "2026-08-24 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/08/24/digitain-silkbet-deal/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Digitain.jpg?v=3",
+    "excerpt": "Technology provider Digitain has expanded its UK presence by partnering with Silkbet, bringing its technology, sportsbook and iGaming solutions to the challenger brand. It comes as Silkbet looks to make a name for itself in what has become a challenging market",
+    "lede": "Technology provider Digitain has expanded its UK presence by partnering with Silkbet , bringing its technology, sportsbook and iGaming solutions to the challenger brand.",
+    "body": [
+      "Technology provider Digitain has expanded its UK presence by partnering with Silkbet , bringing its technology, sportsbook and iGaming solutions to the challenger brand.",
+      "It comes as Silkbet looks to make a name for itself in what has become a challenging market to navigate, after securing the relevant licenses in May this year .",
+      "Armenia-headquartered Digitain will provide Silkbet with a full turnkey solution for its UK online operations, as the operator looks to combat challenges including new tax rises, stricter KYC restrictions and a burgeoning black market.",
+      "Silkbet is looking to bring back the original feeling of excitement around UK betting, which its Chief Executive Officer Ed Kelly believes is “something valuable lost along the way”.",
+      "“We are incredibly proud to partner with Digitain as we take this exciting step into the UK market. While the UK betting industry has evolved significantly over the past decade, we believe something valuable has been lost along the way,” said Kelly.",
+      "“The early years of online betting were defined by excitement, personality and a genuine focus on the customer. Our ambition is not to recreate the past, but to bring those qualities into a modern betting experience built for today’s player."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bgaming-invites-players-to-channel-the-strength-of-a-radiant-goddess-in-its-la-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgaming-invites-players-to-channel-the-strength-of-a-radiant-goddess-in-its-la-2026/data.json",
+  "title": "BGaming invites players to channel the strength of a radiant goddess in its latest release, Divine Queen: Power of Sun — CryptoCasinoMedia",
+  "description": "BGaming delivers an enchanting sequel to the popular Divine Queen slot.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Divine-Queen-Power-of-Sun.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bgaming-invites-players-to-channel-the-strength-of-a-radiant-goddess-in-its-la-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BGaming invites players to channel the strength of a radiant goddess in its latest release, Divine Queen: Power of Sun",
+        "description": "BGaming delivers an enchanting sequel to the popular Divine Queen slot.",
+        "datePublished": "2026-10-02T09:13:21Z",
+        "dateModified": "2026-10-02T09:13:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bgaming-invites-players-to-channel-the-strength-of-a-radiant-goddess-in-its-la-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Divine-Queen-Power-of-Sun.jpg?v=3",
+          "caption": "BGaming invites players to channel the strength of a radiant goddess in its latest release, Divine Queen: Power of Sun",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "BGaming delivers an enchanting sequel to the popular Divine Queen slot. Press release.- BGaming introduces players to a new goddess in its latest #Entertainment game, Divine Queen: Power of Sun . The title builds on the success of BGaming’s previous slot in the series, Divine Queen: Heart of Ice , a huge hit with the streaming community. In the desktop game, the titular heroine stands prominently to the right of the reels, wielding her golden staff and harnessing the sun’s power as she watches you spin. The action unfolds in an alternative future, where the Sun Goddess rules over an Egyptian-inspired desert land , with distant planets filling the sky. Divine Queen: Power of Sun uses a pay-anywhere mechanic , with 8+ matching symbols anywhere on the grid securing a win. The slot combines a cascading wins mechanic with cell multipliers to create huge winning opportunities. When winning symbols disappear from the grid, a multiplier will appear in their place. If a cell is part of a winning combination again, then the multiplier will double, reaching up to a maximum of ×128 .",
+        "dateline": "2026-10-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BGaming delivers an enchanting sequel to the popular Divine Queen slot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BGaming introduces players to a new goddess in its latest #Entertainment game, Divine Queen: Power of Sun ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BGaming invites players to channel the strength of a radiant goddess in its latest release, Divine Queen: Power of Sun",
+            "item": "https://cryptocasinomedia.com/press-releases/bgaming-invites-players-to-channel-the-strength-of-a-radiant-goddess-in-its-la-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80341519",
+    "slug": "bgaming-invites-players-to-channel-the-strength-of-a-radiant-goddess-in-its-la-2026",
+    "title": "BGaming invites players to channel the strength of a radiant goddess in its latest release, Divine Queen: Power of Sun",
+    "publishedAt": "2026-10-02T09:13:21Z",
+    "modifiedAt": "2026-10-02T09:13:21Z",
+    "dateline": "2026-10-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/divine-queen-power-of-sun-bgaming",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Divine-Queen-Power-of-Sun.jpg?v=3",
+    "excerpt": "BGaming delivers an enchanting sequel to the popular Divine Queen slot.",
+    "lede": "BGaming delivers an enchanting sequel to the popular Divine Queen slot.",
+    "body": [
+      "BGaming delivers an enchanting sequel to the popular Divine Queen slot.",
+      "Press release.- BGaming introduces players to a new goddess in its latest #Entertainment game, Divine Queen: Power of Sun .",
+      "The title builds on the success of BGaming’s previous slot in the series, Divine Queen: Heart of Ice , a huge hit with the streaming community.",
+      "In the desktop game, the titular heroine stands prominently to the right of the reels, wielding her golden staff and harnessing the sun’s power as she watches you spin. The action unfolds in an alternative future, where the Sun Goddess rules over an Egyptian-inspired desert land , with distant planets filling the sky.",
+      "Divine Queen: Power of Sun uses a pay-anywhere mechanic , with 8+ matching symbols anywhere on the grid securing a win.",
+      "The slot combines a cascading wins mechanic with cell multipliers to create huge winning opportunities. When winning symbols disappear from the grid, a multiplier will appear in their place. If a cell is part of a winning combination again, then the multiplier will double, reaching up to a maximum of ×128 ."
+    ]
+  }
+}

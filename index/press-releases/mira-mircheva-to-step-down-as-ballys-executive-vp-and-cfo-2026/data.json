@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mira-mircheva-to-step-down-as-ballys-executive-vp-and-cfo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mira-mircheva-to-step-down-as-ballys-executive-vp-and-cfo-2026/data.json",
+  "title": "Mira Mircheva to step down as Bally’s executive VP and CFO — CryptoCasinoMedia",
+  "description": "Bally’s is preparing for a CFO transition against a backdrop of rising revenue but there are growing concerns over its debt position.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Ballys-Atlantic-City_0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mira-mircheva-to-step-down-as-ballys-executive-vp-and-cfo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Mira Mircheva to step down as Bally’s executive VP and CFO",
+        "description": "Bally’s is preparing for a CFO transition against a backdrop of rising revenue but there are growing concerns over its debt position.",
+        "datePublished": "2026-09-04T12:50:40Z",
+        "dateModified": "2026-09-04T12:50:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mira-mircheva-to-step-down-as-ballys-executive-vp-and-cfo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Ballys-Atlantic-City_0.jpg?v=3",
+          "caption": "Mira Mircheva to step down as Bally’s executive VP and CFO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bally’s Corporation has announced Mira Mircheva is stepping down as the group’s executive vice president and CFO “for personal reasons”. Mircheva’s resignation will be effective from Friday, although she will remain with the company until the end of September to “ensure a seamless leadership transition”, with the search for her replacement already under way. George Papanier has taken on Mircheva’s role as CFO on an interim basis. Papanier will continue in his current roles as Bally’s president and a member of its board of directors. Papanier has over 40 years of experience in the gaming industry, previously serving as CEO between February 2011 and October 2021 having first joined the company as COO in 2004. Bally’s CEO Robeson Reeves thanked Mircheva for her contribution and expressed confidence in Papanier’s ability to ensure continuity during the transition. “Having spent more than two decades in key operating and financial leadership roles at Bally’s, George has been instrumental in developing our business model, asset portfolio and growth strategy,” Reeves said.",
+        "dateline": "2026-09-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s Corporation has announced Mira Mircheva is stepping down as the group’s executive vice president and CFO “for personal reasons”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mircheva’s resignation will be effective from Friday, although she will remain with the company until the end of September to “ensure a seamless leadership transition”, with the search for her replacement already under way."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Mira Mircheva to step down as Bally’s executive VP and CFO",
+            "item": "https://cryptocasinomedia.com/press-releases/mira-mircheva-to-step-down-as-ballys-executive-vp-and-cfo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7546597",
+    "slug": "mira-mircheva-to-step-down-as-ballys-executive-vp-and-cfo-2026",
+    "title": "Mira Mircheva to step down as Bally’s executive VP and CFO",
+    "publishedAt": "2026-09-04T12:50:40Z",
+    "modifiedAt": "2026-09-04T12:50:40Z",
+    "dateline": "2026-09-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/people-moves/mira-mircheva-ballys-executive-vp-cfo/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Ballys-Atlantic-City_0.jpg?v=3",
+    "excerpt": "Bally’s is preparing for a CFO transition against a backdrop of rising revenue but there are growing concerns over its debt position.",
+    "lede": "Bally’s Corporation has announced Mira Mircheva is stepping down as the group’s executive vice president and CFO “for personal reasons”.",
+    "body": [
+      "Bally’s Corporation has announced Mira Mircheva is stepping down as the group’s executive vice president and CFO “for personal reasons”.",
+      "Mircheva’s resignation will be effective from Friday, although she will remain with the company until the end of September to “ensure a seamless leadership transition”, with the search for her replacement already under way.",
+      "George Papanier has taken on Mircheva’s role as CFO on an interim basis. Papanier will continue in his current roles as Bally’s president and a member of its board of directors.",
+      "Papanier has over 40 years of experience in the gaming industry, previously serving as CEO between February 2011 and October 2021 having first joined the company as COO in 2004.",
+      "Bally’s CEO Robeson Reeves thanked Mircheva for her contribution and expressed confidence in Papanier’s ability to ensure continuity during the transition.",
+      "“Having spent more than two decades in key operating and financial leadership roles at Bally’s, George has been instrumental in developing our business model, asset portfolio and growth strategy,” Reeves said."
+    ]
+  }
+}

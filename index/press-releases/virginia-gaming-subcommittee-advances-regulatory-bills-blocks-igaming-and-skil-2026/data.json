@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026/data.json",
+  "title": "Virginia Gaming Subcommittee Advances Regulatory Bills, Blocks iGaming and Skill Games — CryptoCasinoMedia",
+  "description": "Virginia lawmakers advanced a series of gambling oversight, casino, and limited gaming bills while stopping broader expansion proposals during a meeting of the Senate Committee on General Laws and Technology’s Gaming Subcommittee. Bills That Passed: Gaming Com",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/virginia-state-capitol-105881.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Virginia Gaming Subcommittee Advances Regulatory Bills, Blocks iGaming and Skill Games",
+        "description": "Virginia lawmakers advanced a series of gambling oversight, casino, and limited gaming bills while stopping broader expansion proposals during a meeting of the Senate Committee on General Laws and Technology’s Gaming Subcommittee. Bills That Passed: Gaming Com",
+        "datePublished": "2026-01-26T11:47:37Z",
+        "dateModified": "2026-01-26T11:47:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/virginia-state-capitol-105881.jpg?v=3",
+          "caption": "Virginia Gaming Subcommittee Advances Regulatory Bills, Blocks iGaming and Skill Games",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Virginia lawmakers advanced a series of gambling oversight, casino, and limited gaming bills while stopping broader expansion proposals during a meeting of the Senate Committee on General Laws and Technology’s Gaming Subcommittee. Lawmakers have repeatedly emphasized that creating a centralized Virginia Gaming Commission to take over gambling oversight from the Virginia Lottery is a top priority. This session saw the introduction of multiple such bills, such as SB 195 and SB 558. SB 558, sponsored by Sen. Bryce Reeves , was folded into SB 195, with Reeves added as chief co-sponsor. The subcommittee passed SB 195 unanimously with an 8–0 vote. Sponsor Sen. Aaron Rouse emphasized that the bill is structural, not expansionary. “This bill does not authorize any new forms of gaming. It is a clean, direct Gaming Commission bill.” The subcommittee referred the bill to the Senate Finance Committee. SB 129 tightens Virginia’s fantasy sports framework by closing a loophole allowing certain operators to offer house-banked contests resembling sports betting. The bill establishes a $50,000 application fee and imposes a 10% tax on fantasy contest revenue .",
+        "dateline": "2026-01-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Virginia lawmakers advanced a series of gambling oversight, casino, and limited gaming bills while stopping broader expansion proposals during a meeting of the Senate Committee on General Laws and Technology’s Gaming Subcommittee."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers have repeatedly emphasized that creating a centralized Virginia Gaming Commission to take over gambling oversight from the Virginia Lottery is a top priority."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Virginia Gaming Subcommittee Advances Regulatory Bills, Blocks iGaming and Skill Games",
+            "item": "https://cryptocasinomedia.com/press-releases/virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88701591",
+    "slug": "virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026",
+    "title": "Virginia Gaming Subcommittee Advances Regulatory Bills, Blocks iGaming and Skill Games",
+    "publishedAt": "2026-01-26T11:47:37Z",
+    "modifiedAt": "2026-01-26T11:47:37Z",
+    "dateline": "2026-01-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/105879/virginia-gaming-subcommittee-blocks-igaming-skill-games",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/virginia-state-capitol-105881.jpg?v=3",
+    "excerpt": "Virginia lawmakers advanced a series of gambling oversight, casino, and limited gaming bills while stopping broader expansion proposals during a meeting of the Senate Committee on General Laws and Technology’s Gaming Subcommittee. Bills That Passed: Gaming Com",
+    "lede": "Virginia lawmakers advanced a series of gambling oversight, casino, and limited gaming bills while stopping broader expansion proposals during a meeting of the Senate Committee on General Laws and Technology’s Gaming Subcommittee.",
+    "body": [
+      "Virginia lawmakers advanced a series of gambling oversight, casino, and limited gaming bills while stopping broader expansion proposals during a meeting of the Senate Committee on General Laws and Technology’s Gaming Subcommittee.",
+      "Lawmakers have repeatedly emphasized that creating a centralized Virginia Gaming Commission to take over gambling oversight from the Virginia Lottery is a top priority.",
+      "This session saw the introduction of multiple such bills, such as SB 195 and SB 558. SB 558, sponsored by Sen. Bryce Reeves , was folded into SB 195, with Reeves added as chief co-sponsor. The subcommittee passed SB 195 unanimously with an 8–0 vote. Sponsor Sen. Aaron Rouse emphasized that the bill is structural, not expansionary.",
+      "“This bill does not authorize any new forms of gaming. It is a clean, direct Gaming Commission bill.”",
+      "The subcommittee referred the bill to the Senate Finance Committee.",
+      "SB 129 tightens Virginia’s fantasy sports framework by closing a loophole allowing certain operators to offer house-banked contests resembling sports betting. The bill establishes a $50,000 application fee and imposes a 10% tax on fantasy contest revenue ."
+    ]
+  }
+}

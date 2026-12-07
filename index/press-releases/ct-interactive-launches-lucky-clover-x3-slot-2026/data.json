@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ct-interactive-launches-lucky-clover-x3-slot-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-interactive-launches-lucky-clover-x3-slot-2026/data.json",
+  "title": "CT Interactive launches Lucky Clover x3 slot — CryptoCasinoMedia",
+  "description": "The new 5×3 slot combines Clover Wilds with up to 3x multipliers and two Scatter symbols.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/CT-Interactive-Lucky-Clover-x3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ct-interactive-launches-lucky-clover-x3-slot-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CT Interactive launches Lucky Clover x3 slot",
+        "description": "The new 5×3 slot combines Clover Wilds with up to 3x multipliers and two Scatter symbols.",
+        "datePublished": "2026-10-02T10:52:35Z",
+        "dateModified": "2026-10-02T10:52:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ct-interactive-launches-lucky-clover-x3-slot-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/CT-Interactive-Lucky-Clover-x3.jpg?v=3",
+          "caption": "CT Interactive launches Lucky Clover x3 slot",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The new 5×3 slot combines Clover Wilds with up to 3x multipliers and two Scatter symbols. Press release.- CT Interactive announces the launch of Lucky Clover x3 , a vibrant online slot that combines a classic 5×3 reel layout with straightforward gameplay and a selection of engaging features. With a volatility rating and a maximum potential win of up to 500x the total bet, Lucky Clover x3 enhances its familiar reel format with a wild with multiplier feature and two scatter symbols, adding variety and excitement to the gameplay. Lucky Clover x3 brings together a colourful mix of fruit, classic slot, and luck-inspired symbols, including Cherry, Plum, Peach, Apple, Bell, Coin, Horseshoe, and Seven . The reel set is further enhanced by the Clover Wild , Star scatter , and Banana scatter , adding distinctive elements to the overall experience. The Clover wild appears on the 2nd, 3rd, and 4th reels and substitutes for all other symbols in all positions on the reel, except the Star and Banana scatters .",
+        "dateline": "2026-10-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new 5×3 slot combines Clover Wilds with up to 3x multipliers and two Scatter symbols."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- CT Interactive announces the launch of Lucky Clover x3 , a vibrant online slot that combines a classic 5×3 reel layout with straightforward gameplay and a selection of engaging features."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CT Interactive launches Lucky Clover x3 slot",
+            "item": "https://cryptocasinomedia.com/press-releases/ct-interactive-launches-lucky-clover-x3-slot-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-54334662",
+    "slug": "ct-interactive-launches-lucky-clover-x3-slot-2026",
+    "title": "CT Interactive launches Lucky Clover x3 slot",
+    "publishedAt": "2026-10-02T10:52:35Z",
+    "modifiedAt": "2026-10-02T10:52:35Z",
+    "dateline": "2026-10-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ct-interactive-lucky-clover-x3",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/CT-Interactive-Lucky-Clover-x3.jpg?v=3",
+    "excerpt": "The new 5×3 slot combines Clover Wilds with up to 3x multipliers and two Scatter symbols.",
+    "lede": "The new 5×3 slot combines Clover Wilds with up to 3x multipliers and two Scatter symbols.",
+    "body": [
+      "The new 5×3 slot combines Clover Wilds with up to 3x multipliers and two Scatter symbols.",
+      "Press release.- CT Interactive announces the launch of Lucky Clover x3 , a vibrant online slot that combines a classic 5×3 reel layout with straightforward gameplay and a selection of engaging features.",
+      "With a volatility rating and a maximum potential win of up to 500x the total bet, Lucky Clover x3 enhances its familiar reel format with a wild with multiplier feature and two scatter symbols, adding variety and excitement to the gameplay.",
+      "Lucky Clover x3 brings together a colourful mix of fruit, classic slot, and luck-inspired symbols, including Cherry, Plum, Peach, Apple, Bell, Coin, Horseshoe, and Seven .",
+      "The reel set is further enhanced by the Clover Wild , Star scatter , and Banana scatter , adding distinctive elements to the overall experience.",
+      "The Clover wild appears on the 2nd, 3rd, and 4th reels and substitutes for all other symbols in all positions on the reel, except the Star and Banana scatters ."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/chukchansi-tribe-files-new-lawsuit-in-bid-to-block-north-fork-casino-opening-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/chukchansi-tribe-files-new-lawsuit-in-bid-to-block-north-fork-casino-opening-2026/data.json",
+  "title": "Chukchansi tribe files new lawsuit in bid to block North Fork casino opening — CryptoCasinoMedia",
+  "description": "The project is scheduled to open in October after more than two decades of planning and legal challenges.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/a2bffcab-645e-4391-98c2-d2bc4d22ba64.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/chukchansi-tribe-files-new-lawsuit-in-bid-to-block-north-fork-casino-opening-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chukchansi tribe files new lawsuit in bid to block North Fork casino opening",
+        "description": "The project is scheduled to open in October after more than two decades of planning and legal challenges.",
+        "datePublished": "2026-09-01T01:01:08Z",
+        "dateModified": "2026-09-01T01:01:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/chukchansi-tribe-files-new-lawsuit-in-bid-to-block-north-fork-casino-opening-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/a2bffcab-645e-4391-98c2-d2bc4d22ba64.jpg?v=3",
+          "caption": "Chukchansi tribe files new lawsuit in bid to block North Fork casino opening",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The project is scheduled to open in October after more than two decades of planning and legal challenges. US.- The Picayune Rancheria of the Chukchansi Indians has filed a new federal lawsuit seeking to prevent the North Fork Mono Casino & Resort from opening in Madera County , California. It’s the tribe’s third federal legal challenge against the neighbouring North Fork Rancheria of Mono Indians over the project. Located less than 40 miles from Chukchansi Gold Casino & Resort, the North Fork casino is nearing completion and scheduled to open in October. Picayune argues that the new property’s location near Highway 99 would provide it with an unfair competitive advantage over its casino , which is located in the foothills off Highway 41. The lawsuit maintains that the project cannot legally operate because, while it received federal approval, California courts have invalidated the state’s authorisation. According to Picayune, both federal and state approval are required for gaming to proceed on the site. The North Fork project has faced opposition for years, partly because it’s being developed more than 30 miles from the tribe’s original rancheria. The federal government determined in 2011 that the tribe had ancestral ties to the Highway 99 site and later placed the land into federal trust. Former Governor Jerry Brown subsequently supported the project and signed a tribal-state gaming compact. However, California voters rejected that compact in a 2014 ballot initiative, and state courts later ruled that the vote nullified the state’s authorisation. North Fork and casino operator Station Casinos have asked the court to dismiss the new lawsuit. The tribe argues that Picayune has already raised similar claims in previous litigation and that federal courts have repeatedly upheld its right to operate gaming on the land.",
+        "dateline": "2026-09-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The project is scheduled to open in October after more than two decades of planning and legal challenges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Picayune Rancheria of the Chukchansi Indians has filed a new federal lawsuit seeking to prevent the North Fork Mono Casino & Resort from opening in Madera County , California. It’s the tribe’s third federal legal challenge against the neighbouring North Fork Rancheria of Mono Indians over the project."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chukchansi tribe files new lawsuit in bid to block North Fork casino opening",
+            "item": "https://cryptocasinomedia.com/press-releases/chukchansi-tribe-files-new-lawsuit-in-bid-to-block-north-fork-casino-opening-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91159751",
+    "slug": "chukchansi-tribe-files-new-lawsuit-in-bid-to-block-north-fork-casino-opening-2026",
+    "title": "Chukchansi tribe files new lawsuit in bid to block North Fork casino opening",
+    "publishedAt": "2026-09-01T01:01:08Z",
+    "modifiedAt": "2026-09-01T01:01:08Z",
+    "dateline": "2026-09-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/chukchansi-tribe-files-new-lawsuit-to-block-north-fork-casino-opening",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/a2bffcab-645e-4391-98c2-d2bc4d22ba64.jpg?v=3",
+    "excerpt": "The project is scheduled to open in October after more than two decades of planning and legal challenges.",
+    "lede": "The project is scheduled to open in October after more than two decades of planning and legal challenges.",
+    "body": [
+      "The project is scheduled to open in October after more than two decades of planning and legal challenges.",
+      "US.- The Picayune Rancheria of the Chukchansi Indians has filed a new federal lawsuit seeking to prevent the North Fork Mono Casino & Resort from opening in Madera County , California. It’s the tribe’s third federal legal challenge against the neighbouring North Fork Rancheria of Mono Indians over the project.",
+      "Located less than 40 miles from Chukchansi Gold Casino & Resort, the North Fork casino is nearing completion and scheduled to open in October. Picayune argues that the new property’s location near Highway 99 would provide it with an unfair competitive advantage over its casino , which is located in the foothills off Highway 41.",
+      "The lawsuit maintains that the project cannot legally operate because, while it received federal approval, California courts have invalidated the state’s authorisation. According to Picayune, both federal and state approval are required for gaming to proceed on the site.",
+      "The North Fork project has faced opposition for years, partly because it’s being developed more than 30 miles from the tribe’s original rancheria. The federal government determined in 2011 that the tribe had ancestral ties to the Highway 99 site and later placed the land into federal trust. Former Governor Jerry Brown subsequently supported the project and signed a tribal-state gaming compact. However, California voters rejected that compact in a 2014 ballot initiative, and state courts later ruled that the vote nullified the state’s authorisation.",
+      "North Fork and casino operator Station Casinos have asked the court to dismiss the new lawsuit. The tribe argues that Picayune has already raised similar claims in previous litigation and that federal courts have repeatedly upheld its right to operate gaming on the land."
+    ]
+  }
+}

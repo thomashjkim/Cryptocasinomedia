@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/south-korea-gives-polymarket-right-to-respond-to-illegal-gambling-allegations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-korea-gives-polymarket-right-to-respond-to-illegal-gambling-allegations-2026/data.json",
+  "title": "South Korea gives Polymarket right to respond to illegal gambling allegations — CryptoCasinoMedia",
+  "description": "The Korea Communications Standards Commission (KCSC) has decided to wait for an official response from prediction market platform Polymarket before taking any action. South Korea has become the latest jurisdiction to enter into a dispute with the business over",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Polymarket.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/south-korea-gives-polymarket-right-to-respond-to-illegal-gambling-allegations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "South Korea gives Polymarket right to respond to illegal gambling allegations",
+        "description": "The Korea Communications Standards Commission (KCSC) has decided to wait for an official response from prediction market platform Polymarket before taking any action. South Korea has become the latest jurisdiction to enter into a dispute with the business over",
+        "datePublished": "2026-07-07T09:40:11Z",
+        "dateModified": "2026-07-07T09:40:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/south-korea-gives-polymarket-right-to-respond-to-illegal-gambling-allegations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Polymarket.jpg?v=3",
+          "caption": "South Korea gives Polymarket right to respond to illegal gambling allegations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Korea Communications Standards Commission (KCSC) has decided to wait for an official response from prediction market platform Polymarket before taking any action. South Korea has become the latest jurisdiction to enter into a dispute with the business over alleged illegal gambling . Yesterday, the KCSC’s Communications Review Subcommittee came to the conclusion that it would give the US operator the opportunity to state its position before making a decision on whether or not to demand corrective measures. It follows the news that came last month, when Gangwon Provincial Police launched the country’s first illegal gambling probe into local Polymarket users , with the request reportedly coming from South Korea’s National Police Agency . The KCSC stated: “We decided to provide an opportunity for the company to state its position to thoroughly verify the legality of Polymarket and its service operation methods. “We plan to make a final decision on whether to issue a corrective order after comprehensively reviewing the submitted opinions and related materials.”",
+        "dateline": "2026-07-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Korea Communications Standards Commission (KCSC) has decided to wait for an official response from prediction market platform Polymarket before taking any action."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "South Korea has become the latest jurisdiction to enter into a dispute with the business over alleged illegal gambling ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "South Korea gives Polymarket right to respond to illegal gambling allegations",
+            "item": "https://cryptocasinomedia.com/press-releases/south-korea-gives-polymarket-right-to-respond-to-illegal-gambling-allegations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48266994",
+    "slug": "south-korea-gives-polymarket-right-to-respond-to-illegal-gambling-allegations-2026",
+    "title": "South Korea gives Polymarket right to respond to illegal gambling allegations",
+    "publishedAt": "2026-07-07T09:40:11Z",
+    "modifiedAt": "2026-07-07T09:40:11Z",
+    "dateline": "2026-07-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/07/south-korea-polymarket-dispute/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Polymarket.jpg?v=3",
+    "excerpt": "The Korea Communications Standards Commission (KCSC) has decided to wait for an official response from prediction market platform Polymarket before taking any action. South Korea has become the latest jurisdiction to enter into a dispute with the business over",
+    "lede": "The Korea Communications Standards Commission (KCSC) has decided to wait for an official response from prediction market platform Polymarket before taking any action.",
+    "body": [
+      "The Korea Communications Standards Commission (KCSC) has decided to wait for an official response from prediction market platform Polymarket before taking any action.",
+      "South Korea has become the latest jurisdiction to enter into a dispute with the business over alleged illegal gambling .",
+      "Yesterday, the KCSC’s Communications Review Subcommittee came to the conclusion that it would give the US operator the opportunity to state its position before making a decision on whether or not to demand corrective measures.",
+      "It follows the news that came last month, when Gangwon Provincial Police launched the country’s first illegal gambling probe into local Polymarket users , with the request reportedly coming from South Korea’s National Police Agency .",
+      "The KCSC stated: “We decided to provide an opportunity for the company to state its position to thoroughly verify the legality of Polymarket and its service operation methods.",
+      "“We plan to make a final decision on whether to issue a corrective order after comprehensively reviewing the submitted opinions and related materials.”"
+    ]
+  }
+}

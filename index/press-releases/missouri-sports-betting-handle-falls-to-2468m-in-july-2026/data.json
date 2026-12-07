@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/missouri-sports-betting-handle-falls-to-2468m-in-july-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/missouri-sports-betting-handle-falls-to-2468m-in-july-2026/data.json",
+  "title": "Missouri sports betting handle falls to $246.8m in July — CryptoCasinoMedia",
+  "description": "Taxable revenue jumped 59.4 per cent to $21.8m as wagering volume hit its lowest level since the market launched.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/09/b70112bc-6da0-4d0d-803b-8c27c78645bc.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/missouri-sports-betting-handle-falls-to-2468m-in-july-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Missouri sports betting handle falls to $246.8m in July",
+        "description": "Taxable revenue jumped 59.4 per cent to $21.8m as wagering volume hit its lowest level since the market launched.",
+        "datePublished": "2026-09-07T08:28:34Z",
+        "dateModified": "2026-09-07T08:28:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/missouri-sports-betting-handle-falls-to-2468m-in-july-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/09/b70112bc-6da0-4d0d-803b-8c27c78645bc.jpg?v=3",
+          "caption": "Missouri sports betting handle falls to $246.8m in July",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Taxable revenue jumped 59.4 per cent to $21.8m as wagering volume hit its lowest level since the market launched. US.- The Missouri Gaming Commission has reported that the state’s sports betting was $246.8m in July . That’s 4.5 per cent less than in June and the lowest total since sports betting began in the state in December 2025. Sportsbooks handled 5.7 million bets. Mobile sportsbooks accounted for $243.5m, or 98.7 per cent of the handle and retail sportsbooks $3.3m. Taxable adjusted gross revenue reached $21.8m, a 59.4 per cent increase from June, with the hold percentage 8.83 per cent compared to 5.29 per cent in June. Sport betting tax proceeds reached $2.2m, up 59.5 per cent month-on-month. DraftKings led the market with a $108.8m handle, up 5.2 per cent sequentially. FanDuel followed with $66.8m, down 12.4 per. Bet365 generated of $21.3m, followed by Fanatics at $16.8m and BetMGM at $16.7m. Major League Baseball accounted for $135.2m of the betting handle. Multi-leg parlays contributed $79.6m and soccer $36.9m. See also: Missouri sports betting revenue falls 36% in June as World Cup cuts sportsbook hold",
+        "dateline": "2026-09-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taxable revenue jumped 59.4 per cent to $21.8m as wagering volume hit its lowest level since the market launched."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Missouri Gaming Commission has reported that the state’s sports betting was $246.8m in July . That’s 4.5 per cent less than in June and the lowest total since sports betting began in the state in December 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Missouri sports betting handle falls to $246.8m in July",
+            "item": "https://cryptocasinomedia.com/press-releases/missouri-sports-betting-handle-falls-to-2468m-in-july-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64115116",
+    "slug": "missouri-sports-betting-handle-falls-to-2468m-in-july-2026",
+    "title": "Missouri sports betting handle falls to $246.8m in July",
+    "publishedAt": "2026-09-07T08:28:34Z",
+    "modifiedAt": "2026-09-07T08:28:34Z",
+    "dateline": "2026-09-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/missouri-sports-betting-handle-falls-to-246-8m-in-july",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/09/b70112bc-6da0-4d0d-803b-8c27c78645bc.jpg?v=3",
+    "excerpt": "Taxable revenue jumped 59.4 per cent to $21.8m as wagering volume hit its lowest level since the market launched.",
+    "lede": "Taxable revenue jumped 59.4 per cent to $21.8m as wagering volume hit its lowest level since the market launched.",
+    "body": [
+      "Taxable revenue jumped 59.4 per cent to $21.8m as wagering volume hit its lowest level since the market launched.",
+      "US.- The Missouri Gaming Commission has reported that the state’s sports betting was $246.8m in July . That’s 4.5 per cent less than in June and the lowest total since sports betting began in the state in December 2025.",
+      "Sportsbooks handled 5.7 million bets. Mobile sportsbooks accounted for $243.5m, or 98.7 per cent of the handle and retail sportsbooks $3.3m. Taxable adjusted gross revenue reached $21.8m, a 59.4 per cent increase from June, with the hold percentage 8.83 per cent compared to 5.29 per cent in June. Sport betting tax proceeds reached $2.2m, up 59.5 per cent month-on-month.",
+      "DraftKings led the market with a $108.8m handle, up 5.2 per cent sequentially. FanDuel followed with $66.8m, down 12.4 per. Bet365 generated of $21.3m, followed by Fanatics at $16.8m and BetMGM at $16.7m.",
+      "Major League Baseball accounted for $135.2m of the betting handle. Multi-leg parlays contributed $79.6m and soccer $36.9m.",
+      "See also: Missouri sports betting revenue falls 36% in June as World Cup cuts sportsbook hold"
+    ]
+  }
+}

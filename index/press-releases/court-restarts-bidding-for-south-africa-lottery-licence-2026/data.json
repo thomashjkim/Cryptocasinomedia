@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/court-restarts-bidding-for-south-africa-lottery-licence-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/court-restarts-bidding-for-south-africa-lottery-licence-2026/data.json",
+  "title": "Court restarts bidding for South Africa lottery licence — CryptoCasinoMedia",
+  "description": "The High Court of South Africa has ruled against a decision to award the Fourth National Lottery to Sizekhaya Holdings. Sizekhaya, majority owned by Goldrush Holdings, was awarded the licence by Minister Parks Tau in 2025 following a bidding process. It took o",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/bidding.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/court-restarts-bidding-for-south-africa-lottery-licence-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Court restarts bidding for South Africa lottery licence",
+        "description": "The High Court of South Africa has ruled against a decision to award the Fourth National Lottery to Sizekhaya Holdings. Sizekhaya, majority owned by Goldrush Holdings, was awarded the licence by Minister Parks Tau in 2025 following a bidding process. It took o",
+        "datePublished": "2026-11-03T10:54:36Z",
+        "dateModified": "2026-11-03T10:54:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/court-restarts-bidding-for-south-africa-lottery-licence-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/bidding.jpg?v=3",
+          "caption": "Court restarts bidding for South Africa lottery licence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The High Court of South Africa has ruled against a decision to award the Fourth National Lottery to Sizekhaya Holdings . Sizekhaya, majority owned by Goldrush Holdings , was awarded the licence by Minister Parks Tau in 2025 following a bidding process. It took over the lottery’s operations from previous holder Ithuba in June 2026. However, Ithuba, together with Ringeta Consortium , another party in the bidding, challenged the decision legally, arguing that Minister Tau had breached the process rules by introducing an extra step that was not in the official guidelines. There were a total of eight bidders, with their applications being assessed by the National Lotteries Commission. This resulted in Sizekhaya being considered as a reserve bidder rather than the preferred choice. Minister Tau then created a separate Ministerial Committee to reassess the bids in a move that was not technically part of the official process. This is what led to Sizekhaya securing the licence. The court has now acknowledged the technical discrepancies, ruling against the decision.",
+        "dateline": "2026-11-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The High Court of South Africa has ruled against a decision to award the Fourth National Lottery to Sizekhaya Holdings ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sizekhaya, majority owned by Goldrush Holdings , was awarded the licence by Minister Parks Tau in 2025 following a bidding process. It took over the lottery’s operations from previous holder Ithuba in June 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Court restarts bidding for South Africa lottery licence",
+            "item": "https://cryptocasinomedia.com/press-releases/court-restarts-bidding-for-south-africa-lottery-licence-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66442701",
+    "slug": "court-restarts-bidding-for-south-africa-lottery-licence-2026",
+    "title": "Court restarts bidding for South Africa lottery licence",
+    "publishedAt": "2026-11-03T10:54:36Z",
+    "modifiedAt": "2026-11-03T10:54:36Z",
+    "dateline": "2026-11-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/11/03/south-africa-lottery/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/bidding.jpg?v=3",
+    "excerpt": "The High Court of South Africa has ruled against a decision to award the Fourth National Lottery to Sizekhaya Holdings. Sizekhaya, majority owned by Goldrush Holdings, was awarded the licence by Minister Parks Tau in 2025 following a bidding process. It took o",
+    "lede": "The High Court of South Africa has ruled against a decision to award the Fourth National Lottery to Sizekhaya Holdings .",
+    "body": [
+      "The High Court of South Africa has ruled against a decision to award the Fourth National Lottery to Sizekhaya Holdings .",
+      "Sizekhaya, majority owned by Goldrush Holdings , was awarded the licence by Minister Parks Tau in 2025 following a bidding process. It took over the lottery’s operations from previous holder Ithuba in June 2026.",
+      "However, Ithuba, together with Ringeta Consortium , another party in the bidding, challenged the decision legally, arguing that Minister Tau had breached the process rules by introducing an extra step that was not in the official guidelines.",
+      "There were a total of eight bidders, with their applications being assessed by the National Lotteries Commission. This resulted in Sizekhaya being considered as a reserve bidder rather than the preferred choice.",
+      "Minister Tau then created a separate Ministerial Committee to reassess the bids in a move that was not technically part of the official process. This is what led to Sizekhaya securing the licence.",
+      "The court has now acknowledged the technical discrepancies, ruling against the decision."
+    ]
+  }
+}

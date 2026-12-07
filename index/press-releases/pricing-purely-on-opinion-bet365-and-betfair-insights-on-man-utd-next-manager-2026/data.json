@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/data.json",
+  "title": "“Pricing purely on opinion” – bet365 and Betfair insights on Man Utd next manager markets — CryptoCasinoMedia",
+  "description": "Manchester United manager, Michael Carrick, is now odds on with some of the UK’s biggest bookmakers to become the first Premier League manager sacked in the 2026/27 season. Carrick has only picked up one win in the first eight games of the season with Man Utd,",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Michael-Carrick.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "“Pricing purely on opinion” – bet365 and Betfair insights on Man Utd next manager markets",
+        "description": "Manchester United manager, Michael Carrick, is now odds on with some of the UK’s biggest bookmakers to become the first Premier League manager sacked in the 2026/27 season. Carrick has only picked up one win in the first eight games of the season with Man Utd,",
+        "datePublished": "2026-10-28T10:25:52Z",
+        "dateModified": "2026-10-28T10:25:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Michael-Carrick.jpg?v=3",
+          "caption": "“Pricing purely on opinion” – bet365 and Betfair insights on Man Utd next manager markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Manchester United manager, Michael Carrick , is now odds on with some of the UK’s biggest bookmakers to become the first Premier League manager sacked in the 2026/27 season. Carrick has only picked up one win in the first eight games of the season with Man Utd , leading to him becoming a 4/6 favourite with Sky Bet , Paddy Power and Betfair , and 4/9 favourite with Ladbrokes and Coral , to be the first manager of the season on the chopping block. William Hill has suspended the market, while bet365 has priced it slightly differently, giving Carrick 8/11 to still be Man Utd manager on New Year’s Day 2027 . But how do UK bookies price this? With the international break coming up – a period in which clubs are notorious for sacking managers – and the biggest club in the country in Man Utd being the club where the manager is under the heaviest amount of pressure, the market will attract plenty of punters. There is also the question of integrity – how do bookmakers ensure that punters aren’t gaining unfair advantages on these markets? A breach of integrity rules occurred on a similar market in 2019, when operators had a market on which club Kieran Trippier would join next . Trippier told his friends to ‘lump on’ him transferring to Atlético Madrid . You can guess the rest.",
+        "dateline": "2026-10-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Manchester United manager, Michael Carrick , is now odds on with some of the UK’s biggest bookmakers to become the first Premier League manager sacked in the 2026/27 season."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Carrick has only picked up one win in the first eight games of the season with Man Utd , leading to him becoming a 4/6 favourite with Sky Bet , Paddy Power and Betfair , and 4/9 favourite with Ladbrokes and Coral , to be the first manager of the season on the chopping block."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "“Pricing purely on opinion” – bet365 and Betfair insights on Man Utd next manager markets",
+            "item": "https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85912728",
+    "slug": "pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026",
+    "title": "“Pricing purely on opinion” – bet365 and Betfair insights on Man Utd next manager markets",
+    "publishedAt": "2026-10-28T10:25:52Z",
+    "modifiedAt": "2026-10-28T10:25:52Z",
+    "dateline": "2026-10-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/10/28/man-utd-manager-sacked-odds/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Michael-Carrick.jpg?v=3",
+    "excerpt": "Manchester United manager, Michael Carrick, is now odds on with some of the UK’s biggest bookmakers to become the first Premier League manager sacked in the 2026/27 season. Carrick has only picked up one win in the first eight games of the season with Man Utd,",
+    "lede": "Manchester United manager, Michael Carrick , is now odds on with some of the UK’s biggest bookmakers to become the first Premier League manager sacked in the 2026/27 season.",
+    "body": [
+      "Manchester United manager, Michael Carrick , is now odds on with some of the UK’s biggest bookmakers to become the first Premier League manager sacked in the 2026/27 season.",
+      "Carrick has only picked up one win in the first eight games of the season with Man Utd , leading to him becoming a 4/6 favourite with Sky Bet , Paddy Power and Betfair , and 4/9 favourite with Ladbrokes and Coral , to be the first manager of the season on the chopping block.",
+      "William Hill has suspended the market, while bet365 has priced it slightly differently, giving Carrick 8/11 to still be Man Utd manager on New Year’s Day 2027 .",
+      "But how do UK bookies price this? With the international break coming up – a period in which clubs are notorious for sacking managers – and the biggest club in the country in Man Utd being the club where the manager is under the heaviest amount of pressure, the market will attract plenty of punters.",
+      "There is also the question of integrity – how do bookmakers ensure that punters aren’t gaining unfair advantages on these markets? A breach of integrity rules occurred on a similar market in 2019, when operators had a market on which club Kieran Trippier would join next .",
+      "Trippier told his friends to ‘lump on’ him transferring to Atlético Madrid . You can guess the rest."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/govt-moves-to-ban-betting-firms-from-offering-powerball-uk-bets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/govt-moves-to-ban-betting-firms-from-offering-powerball-uk-bets-2026/data.json",
+  "title": "Gov’t moves to ban betting firms from offering Powerball UK bets — CryptoCasinoMedia",
+  "description": "It looks highly likely that British betting firms will be banned from taking bets on the newly launched Powerball lottery format under new government proposals. The Department for Digital, Culture, Media and Sport (DCMS) has proposed the ban, seeking to line P",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Powerball-National-Lottery-e1790262087551.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/govt-moves-to-ban-betting-firms-from-offering-powerball-uk-bets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gov’t moves to ban betting firms from offering Powerball UK bets",
+        "description": "It looks highly likely that British betting firms will be banned from taking bets on the newly launched Powerball lottery format under new government proposals. The Department for Digital, Culture, Media and Sport (DCMS) has proposed the ban, seeking to line P",
+        "datePublished": "2026-09-24T15:03:43Z",
+        "dateModified": "2026-09-24T15:03:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/govt-moves-to-ban-betting-firms-from-offering-powerball-uk-bets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Powerball-National-Lottery-e1790262087551.jpg?v=3",
+          "caption": "Gov’t moves to ban betting firms from offering Powerball UK bets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "It looks highly likely that British betting firms will be banned from taking bets on the newly launched Powerball lottery format under new government proposals. The Department for Digital, Culture, Media and Sport (DCMS) has proposed the ban, seeking to line Powerball UK up with other National Lottery products. It has opened a consultation on the matter, which is open until midnight 4 November 2026. Powerball UK was launched by Allwyn UK , operator of the National Lottery, back in June. The format is hugely popular in the US, with jackpots sometimes numbering in the billions, with the record win of $2bn landed in November 2022. Under Section 95 of the 2005 Gambling Act, betting firms are permitted to accept wagers on the outcomes of overseas lotteries – like the original US version of the Powerball – but not National Lottery products. However, as the Powerball is a new product it is not covered by the current legislation, which only makes reference to the original suite of lottery products. DCMS suggests that this should be changed. Vicky Foxcroft , Undersecretary of State at the Department of Digital, Culture, Media and Sport (DCMS), stated that Section 95 “seeks to preserve the distinction between betting and the National Lottery”.",
+        "dateline": "2026-09-24 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It looks highly likely that British betting firms will be banned from taking bets on the newly launched Powerball lottery format under new government proposals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Department for Digital, Culture, Media and Sport (DCMS) has proposed the ban, seeking to line Powerball UK up with other National Lottery products. It has opened a consultation on the matter, which is open until midnight 4 November 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gov’t moves to ban betting firms from offering Powerball UK bets",
+            "item": "https://cryptocasinomedia.com/press-releases/govt-moves-to-ban-betting-firms-from-offering-powerball-uk-bets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29926767",
+    "slug": "govt-moves-to-ban-betting-firms-from-offering-powerball-uk-bets-2026",
+    "title": "Gov’t moves to ban betting firms from offering Powerball UK bets",
+    "publishedAt": "2026-09-24T15:03:43Z",
+    "modifiedAt": "2026-09-24T15:03:43Z",
+    "dateline": "2026-09-24 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/09/24/govt-national-lottery-powerball/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Powerball-National-Lottery-e1790262087551.jpg?v=3",
+    "excerpt": "It looks highly likely that British betting firms will be banned from taking bets on the newly launched Powerball lottery format under new government proposals. The Department for Digital, Culture, Media and Sport (DCMS) has proposed the ban, seeking to line P",
+    "lede": "It looks highly likely that British betting firms will be banned from taking bets on the newly launched Powerball lottery format under new government proposals.",
+    "body": [
+      "It looks highly likely that British betting firms will be banned from taking bets on the newly launched Powerball lottery format under new government proposals.",
+      "The Department for Digital, Culture, Media and Sport (DCMS) has proposed the ban, seeking to line Powerball UK up with other National Lottery products. It has opened a consultation on the matter, which is open until midnight 4 November 2026.",
+      "Powerball UK was launched by Allwyn UK , operator of the National Lottery, back in June. The format is hugely popular in the US, with jackpots sometimes numbering in the billions, with the record win of $2bn landed in November 2022.",
+      "Under Section 95 of the 2005 Gambling Act, betting firms are permitted to accept wagers on the outcomes of overseas lotteries – like the original US version of the Powerball – but not National Lottery products.",
+      "However, as the Powerball is a new product it is not covered by the current legislation, which only makes reference to the original suite of lottery products. DCMS suggests that this should be changed.",
+      "Vicky Foxcroft , Undersecretary of State at the Department of Digital, Culture, Media and Sport (DCMS), stated that Section 95 “seeks to preserve the distinction between betting and the National Lottery”."
+    ]
+  }
+}

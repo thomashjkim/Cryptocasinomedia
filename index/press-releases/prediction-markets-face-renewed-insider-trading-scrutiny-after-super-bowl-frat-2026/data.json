@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-face-renewed-insider-trading-scrutiny-after-super-bowl-frat-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-face-renewed-insider-trading-scrutiny-after-super-bowl-frat-2026/data.json",
+  "title": "Prediction Markets Face Renewed Insider Trading Scrutiny After Super Bowl Fraternity Rumors — CryptoCasinoMedia",
+  "description": "College betting rumors tied to Jeff Bezos and Mark Wahlberg have reignited concerns about insider trading on prediction market platforms such as Kalshi and Polymarket. Prediction markets are facing renewed scrutiny over possible insider trading after reports t",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/prediction-markets-trading-116438.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-face-renewed-insider-trading-scrutiny-after-super-bowl-frat-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Markets Face Renewed Insider Trading Scrutiny After Super Bowl Fraternity Rumors",
+        "description": "College betting rumors tied to Jeff Bezos and Mark Wahlberg have reignited concerns about insider trading on prediction market platforms such as Kalshi and Polymarket. Prediction markets are facing renewed scrutiny over possible insider trading after reports t",
+        "datePublished": "2026-03-06T12:30:13Z",
+        "dateModified": "2026-03-06T12:30:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-face-renewed-insider-trading-scrutiny-after-super-bowl-frat-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/prediction-markets-trading-116438.jpg?v=3",
+          "caption": "Prediction Markets Face Renewed Insider Trading Scrutiny After Super Bowl Fraternity Rumors",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "College betting rumors tied to Jeff Bezos and Mark Wahlberg have reignited concerns about insider trading on prediction market platforms such as Kalshi and Polymarket. Prediction markets are facing renewed scrutiny over possible insider trading after reports that college students may have used insider information and rumors to profit from Super Bowl wagers. A recent Wall Street Journal (WSJ) article described how students gathered information about celebrity attendance at the Super Bowl and placed trades on platforms like Kalshi, raising fresh questions about how privileged information can be exploited in prediction markets. One example involved bets on whether Amazon founder Jeff Bezos would attend the Super Bowl. According to the report, students at the University of Miami’s Sigma Alpha Epsilon fraternity , where Evan Whitesell — Bezos’ stepson — is a member, began betting that the Amazon founder would not attend. As the information spread through group chats and alumni networks, traders began buying contracts predicting that Bezos would not appear at the game. The probability of his attendance on Kalshi reportedly fell from around 70% to roughly 30%.",
+        "dateline": "2026-03-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "College betting rumors tied to Jeff Bezos and Mark Wahlberg have reignited concerns about insider trading on prediction market platforms such as Kalshi and Polymarket."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets are facing renewed scrutiny over possible insider trading after reports that college students may have used insider information and rumors to profit from Super Bowl wagers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Markets Face Renewed Insider Trading Scrutiny After Super Bowl Fraternity Rumors",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-face-renewed-insider-trading-scrutiny-after-super-bowl-frat-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86746432",
+    "slug": "prediction-markets-face-renewed-insider-trading-scrutiny-after-super-bowl-frat-2026",
+    "title": "Prediction Markets Face Renewed Insider Trading Scrutiny After Super Bowl Fraternity Rumors",
+    "publishedAt": "2026-03-06T12:30:13Z",
+    "modifiedAt": "2026-03-06T12:30:13Z",
+    "dateline": "2026-03-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/116436/prediction-markets-insider-trading-super-bowl-rumors",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/prediction-markets-trading-116438.jpg?v=3",
+    "excerpt": "College betting rumors tied to Jeff Bezos and Mark Wahlberg have reignited concerns about insider trading on prediction market platforms such as Kalshi and Polymarket. Prediction markets are facing renewed scrutiny over possible insider trading after reports t",
+    "lede": "College betting rumors tied to Jeff Bezos and Mark Wahlberg have reignited concerns about insider trading on prediction market platforms such as Kalshi and Polymarket.",
+    "body": [
+      "College betting rumors tied to Jeff Bezos and Mark Wahlberg have reignited concerns about insider trading on prediction market platforms such as Kalshi and Polymarket.",
+      "Prediction markets are facing renewed scrutiny over possible insider trading after reports that college students may have used insider information and rumors to profit from Super Bowl wagers.",
+      "A recent Wall Street Journal (WSJ) article described how students gathered information about celebrity attendance at the Super Bowl and placed trades on platforms like Kalshi, raising fresh questions about how privileged information can be exploited in prediction markets.",
+      "One example involved bets on whether Amazon founder Jeff Bezos would attend the Super Bowl.",
+      "According to the report, students at the University of Miami’s Sigma Alpha Epsilon fraternity , where Evan Whitesell — Bezos’ stepson — is a member, began betting that the Amazon founder would not attend.",
+      "As the information spread through group chats and alumni networks, traders began buying contracts predicting that Bezos would not appear at the game. The probability of his attendance on Kalshi reportedly fell from around 70% to roughly 30%."
+    ]
+  }
+}

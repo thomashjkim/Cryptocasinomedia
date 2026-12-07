@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/three-sentenced-over-2024-uk-general-election-betting-scandal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/three-sentenced-over-2024-uk-general-election-betting-scandal-2026/data.json",
+  "title": "Three sentenced over 2024 UK general election betting scandal — CryptoCasinoMedia",
+  "description": "Gambling Commission calls case ‘first of its kind’ as three figures receive sentences for election date betting fiasco that became a national scandal.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/2x81t5f-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/three-sentenced-over-2024-uk-general-election-betting-scandal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Three sentenced over 2024 UK general election betting scandal",
+        "description": "Gambling Commission calls case ‘first of its kind’ as three figures receive sentences for election date betting fiasco that became a national scandal.",
+        "datePublished": "2026-10-23T18:11:29Z",
+        "dateModified": "2026-10-23T18:11:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/three-sentenced-over-2024-uk-general-election-betting-scandal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/2x81t5f-scaled.jpg?v=3",
+          "caption": "Three sentenced over 2024 UK general election betting scandal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Three people linked to the Conservative party have been sentenced for committing offences under Section 42 of the Gambling Act 2005. The UK Conservative party’s then-director of campaigning Anthony Lee, his wife and Conservative party candidate Laura Lee (maiden name Laura Saunders), and former Conservative staffer Amy Hind, all received suspended sentences over an election betting scandal that made national headlines. Amid media speculation surrounding the date that year’s general election would take place, the three figures linked to Britain’s then-ruling party were found to have used inside information to place bets on the date before Rishi Sunak publicly announced it on 22 May 2024, according to the Gambling Commission. The scandal became a political embarrassment for the Conservative party in the leadup to the general election. The case also highlighted the growing importance and need for real-time monitoring and collaboration between regulators and industry, experts have since told iGB. The judge said during sentencing that Anthony and Laua Lee placed bets worth more than £2,000 which would have won them £23,000, according to coverage of the sentencing by Sky News. Amy Hind reportedly placed four bets and attempted to place three more which would have netted her £26,000. The sentences come after an investigation in which 15 people were charged for their involvement. Other figures charged with cheating offences under the Gambling Act will have trials take place in 2027 and 2028.",
+        "dateline": "2026-10-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three people linked to the Conservative party have been sentenced for committing offences under Section 42 of the Gambling Act 2005."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Conservative party’s then-director of campaigning Anthony Lee, his wife and Conservative party candidate Laura Lee (maiden name Laura Saunders), and former Conservative staffer Amy Hind, all received suspended sentences over an election betting scandal that made national headlines."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Three sentenced over 2024 UK general election betting scandal",
+            "item": "https://cryptocasinomedia.com/press-releases/three-sentenced-over-2024-uk-general-election-betting-scandal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45748272",
+    "slug": "three-sentenced-over-2024-uk-general-election-betting-scandal-2026",
+    "title": "Three sentenced over 2024 UK general election betting scandal",
+    "publishedAt": "2026-10-23T18:11:29Z",
+    "modifiedAt": "2026-10-23T18:11:29Z",
+    "dateline": "2026-10-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/three-sentenced-uk-election-2024-date-betting-scandal/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/2x81t5f-scaled.jpg?v=3",
+    "excerpt": "Gambling Commission calls case ‘first of its kind’ as three figures receive sentences for election date betting fiasco that became a national scandal.",
+    "lede": "Three people linked to the Conservative party have been sentenced for committing offences under Section 42 of the Gambling Act 2005.",
+    "body": [
+      "Three people linked to the Conservative party have been sentenced for committing offences under Section 42 of the Gambling Act 2005.",
+      "The UK Conservative party’s then-director of campaigning Anthony Lee, his wife and Conservative party candidate Laura Lee (maiden name Laura Saunders), and former Conservative staffer Amy Hind, all received suspended sentences over an election betting scandal that made national headlines.",
+      "Amid media speculation surrounding the date that year’s general election would take place, the three figures linked to Britain’s then-ruling party were found to have used inside information to place bets on the date before Rishi Sunak publicly announced it on 22 May 2024, according to the Gambling Commission.",
+      "The scandal became a political embarrassment for the Conservative party in the leadup to the general election. The case also highlighted the growing importance and need for real-time monitoring and collaboration between regulators and industry, experts have since told iGB.",
+      "The judge said during sentencing that Anthony and Laua Lee placed bets worth more than £2,000 which would have won them £23,000, according to coverage of the sentencing by Sky News. Amy Hind reportedly placed four bets and attempted to place three more which would have netted her £26,000.",
+      "The sentences come after an investigation in which 15 people were charged for their involvement. Other figures charged with cheating offences under the Gambling Act will have trials take place in 2027 and 2028."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-looking-into-mention-markets-horse-racing-controversy-vegas-dave-highligh-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-looking-into-mention-markets-horse-racing-controversy-vegas-dave-highligh-2026/data.json",
+  "title": "CFTC Looking Into Mention Markets, Horse Racing Controversy, Vegas Dave Highlight This Week’s Gambling Industry Bingos & Busts — CryptoCasinoMedia",
+  "description": "While the CFTC is showing signs that it’s willing to regulate prediction markets, one operator is taking its own steps toward responsible trading. Here’s a look back at some of the past week’s newsmakers. Prediction markets and states continue to trade blows i",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-looking-into-mention-markets-horse-racing-controversy-vegas-dave-highligh-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC Looking Into Mention Markets, Horse Racing Controversy, Vegas Dave Highlight This Week’s Gambling Industry Bingos & Busts",
+        "description": "While the CFTC is showing signs that it’s willing to regulate prediction markets, one operator is taking its own steps toward responsible trading. Here’s a look back at some of the past week’s newsmakers. Prediction markets and states continue to trade blows i",
+        "datePublished": "2026-08-14T16:03:42Z",
+        "dateModified": "2026-08-14T16:03:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-looking-into-mention-markets-horse-racing-controversy-vegas-dave-highligh-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+          "caption": "CFTC Looking Into Mention Markets, Horse Racing Controversy, Vegas Dave Highlight This Week’s Gambling Industry Bingos & Busts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "While the CFTC is showing signs that it’s willing to regulate prediction markets, one operator is taking its own steps toward responsible trading. Here’s a look back at some of the past week’s newsmakers. Prediction markets and states continue to trade blows in the courtroom , and while the CFTC is eager to join the fight, the agency is starting to put up guardrails for the exchanges to follow. Concerns persist, though, that not enough is being done to curtail insider trading, and recent developments at President Trump’s media company are doing nothing to quell them. Meanwhile, flags were immediately raised around horse racing due to a suspiciously timed turn of events that expanded from a pair of prominent northeast tracks all the way to the UK, and a figure particularly reviled among the gambling community appears to be running from the law. Here’s our end-of-the-week review of some of the top headlines around the industry: The Commodity Futures Trading Commission has been under fire for its laissez-faire approach to prediction markets, but the agency is showing signs of trying to get its arms around an industry that’s been growing, in some critics’ views, unchecked. The CFTC has launched an investigation into easy-to-manipulate mention markets, NPR reports , and Kalshi has responded by removing such contracts tied to sports (there are still plenty of ways to bet on what Trump or NASA or Walmart might say). The commission also issued an advisory warning operators that certain market maker incentive programs could encourage nefarious activity, such as “wash-trading, pre-arranged trading, or other fraudulent, manipulative, or disruptive trading practices.” The CFTC is backing prediction markets in the legal realm and protecting its own federal oversight of exchanges, as promised by Chair Mike Selig , but the agency is beginning to act like the regulatory body it’s supposed to be. The Intercept and Freedom of the Press Foundation filed a lawsuit against President Trump and several White House officials over Trump Social offering advanced access to government announcements for those willing to pay for it. More than 10 customers have signed up for Trump API since it launched on Aug 1, paying between $60,000-100,000 for the new service, interim CEO Kevin McGurn said, per The Block . With insider trading on prediction markets still a major concern , the optics of this pay-for-information plan are not good.",
+        "dateline": "2026-08-14 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While the CFTC is showing signs that it’s willing to regulate prediction markets, one operator is taking its own steps toward responsible trading. Here’s a look back at some of the past week’s newsmakers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets and states continue to trade blows in the courtroom , and while the CFTC is eager to join the fight, the agency is starting to put up guardrails for the exchanges to follow. Concerns persist, though, that not enough is being done to curtail insider trading, and recent developments at President Trump’s media company are doing nothing to quell them."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC Looking Into Mention Markets, Horse Racing Controversy, Vegas Dave Highlight This Week’s Gambling Industry Bingos & Busts",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-looking-into-mention-markets-horse-racing-controversy-vegas-dave-highligh-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46144777",
+    "slug": "cftc-looking-into-mention-markets-horse-racing-controversy-vegas-dave-highligh-2026",
+    "title": "CFTC Looking Into Mention Markets, Horse Racing Controversy, Vegas Dave Highlight This Week’s Gambling Industry Bingos & Busts",
+    "publishedAt": "2026-08-14T16:03:42Z",
+    "modifiedAt": "2026-08-14T16:03:42Z",
+    "dateline": "2026-08-14 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/187356/cftc-mention-markets-horse-racing-controversy-vegas-dave-gambling-industry-news",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+    "excerpt": "While the CFTC is showing signs that it’s willing to regulate prediction markets, one operator is taking its own steps toward responsible trading. Here’s a look back at some of the past week’s newsmakers. Prediction markets and states continue to trade blows i",
+    "lede": "While the CFTC is showing signs that it’s willing to regulate prediction markets, one operator is taking its own steps toward responsible trading. Here’s a look back at some of the past week’s newsmakers.",
+    "body": [
+      "While the CFTC is showing signs that it’s willing to regulate prediction markets, one operator is taking its own steps toward responsible trading. Here’s a look back at some of the past week’s newsmakers.",
+      "Prediction markets and states continue to trade blows in the courtroom , and while the CFTC is eager to join the fight, the agency is starting to put up guardrails for the exchanges to follow. Concerns persist, though, that not enough is being done to curtail insider trading, and recent developments at President Trump’s media company are doing nothing to quell them.",
+      "Meanwhile, flags were immediately raised around horse racing due to a suspiciously timed turn of events that expanded from a pair of prominent northeast tracks all the way to the UK, and a figure particularly reviled among the gambling community appears to be running from the law.",
+      "Here’s our end-of-the-week review of some of the top headlines around the industry:",
+      "The Commodity Futures Trading Commission has been under fire for its laissez-faire approach to prediction markets, but the agency is showing signs of trying to get its arms around an industry that’s been growing, in some critics’ views, unchecked. The CFTC has launched an investigation into easy-to-manipulate mention markets, NPR reports , and Kalshi has responded by removing such contracts tied to sports (there are still plenty of ways to bet on what Trump or NASA or Walmart might say). The commission also issued an advisory warning operators that certain market maker incentive programs could encourage nefarious activity, such as “wash-trading, pre-arranged trading, or other fraudulent, manipulative, or disruptive trading practices.” The CFTC is backing prediction markets in the legal realm and protecting its own federal oversight of exchanges, as promised by Chair Mike Selig , but the agency is beginning to act like the regulatory body it’s supposed to be.",
+      "The Intercept and Freedom of the Press Foundation filed a lawsuit against President Trump and several White House officials over Trump Social offering advanced access to government announcements for those willing to pay for it. More than 10 customers have signed up for Trump API since it launched on Aug 1, paying between $60,000-100,000 for the new service, interim CEO Kevin McGurn said, per The Block . With insider trading on prediction markets still a major concern , the optics of this pay-for-information plan are not good."
+    ]
+  }
+}

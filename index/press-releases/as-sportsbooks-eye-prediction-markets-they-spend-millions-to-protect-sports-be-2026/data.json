@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/as-sportsbooks-eye-prediction-markets-they-spend-millions-to-protect-sports-be-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/as-sportsbooks-eye-prediction-markets-they-spend-millions-to-protect-sports-be-2026/data.json",
+  "title": "As Sportsbooks Eye Prediction Markets, They Spend Millions to Protect Sports Betting — CryptoCasinoMedia",
+  "description": "Even as DraftKings and FanDuel chase prediction markets, they’re pouring tens of millions into state politics to protect the sports betting revenue that actually pays their bills. While DraftKings and FanDuel executives have indicated that prediction markets a",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/sportsbooks-political-spending-state-163810.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/as-sportsbooks-eye-prediction-markets-they-spend-millions-to-protect-sports-be-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "As Sportsbooks Eye Prediction Markets, They Spend Millions to Protect Sports Betting",
+        "description": "Even as DraftKings and FanDuel chase prediction markets, they’re pouring tens of millions into state politics to protect the sports betting revenue that actually pays their bills. While DraftKings and FanDuel executives have indicated that prediction markets a",
+        "datePublished": "2026-05-29T13:51:35Z",
+        "dateModified": "2026-05-29T13:51:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/as-sportsbooks-eye-prediction-markets-they-spend-millions-to-protect-sports-be-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/sportsbooks-political-spending-state-163810.jpg?v=3",
+          "caption": "As Sportsbooks Eye Prediction Markets, They Spend Millions to Protect Sports Betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Even as DraftKings and FanDuel chase prediction markets, they’re pouring tens of millions into state politics to protect the sports betting revenue that actually pays their bills. While DraftKings and FanDuel executives have indicated that prediction markets are key to growth, the industry’s largest operators are simultaneously investing heavily in another fight: protecting traditional sports betting. Through a network of super PACs and affiliated political organizations, DraftKings, FanDuel, and Fanatics have collectively contributed more than $40 million to state-level political efforts. The funds come amid lawmakers across the country debating sports betting tax increases, advertising restrictions, prop-bet bans, and, in some cases, broader rollbacks of online wagering. The spending surge comes at a pivotal moment for the industry. On recent earnings calls, executives from DraftKings and Flutter discussed prediction markets as a potential opportunity and are increasingly leaning towards the sector . Yet despite that interest, sports betting remains the industry’s primary revenue driver, and operators appear increasingly willing to spend politically to protect it. The industry’s growing interest in prediction markets has become one of the biggest gambling stories of 2026.",
+        "dateline": "2026-05-29 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Even as DraftKings and FanDuel chase prediction markets, they’re pouring tens of millions into state politics to protect the sports betting revenue that actually pays their bills."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While DraftKings and FanDuel executives have indicated that prediction markets are key to growth, the industry’s largest operators are simultaneously investing heavily in another fight: protecting traditional sports betting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "As Sportsbooks Eye Prediction Markets, They Spend Millions to Protect Sports Betting",
+            "item": "https://cryptocasinomedia.com/press-releases/as-sportsbooks-eye-prediction-markets-they-spend-millions-to-protect-sports-be-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2254395",
+    "slug": "as-sportsbooks-eye-prediction-markets-they-spend-millions-to-protect-sports-be-2026",
+    "title": "As Sportsbooks Eye Prediction Markets, They Spend Millions to Protect Sports Betting",
+    "publishedAt": "2026-05-29T13:51:35Z",
+    "modifiedAt": "2026-05-29T13:51:35Z",
+    "dateline": "2026-05-29 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/163798/sportsbooks-prediction-markets-political-spending-sports-betting",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/sportsbooks-political-spending-state-163810.jpg?v=3",
+    "excerpt": "Even as DraftKings and FanDuel chase prediction markets, they’re pouring tens of millions into state politics to protect the sports betting revenue that actually pays their bills. While DraftKings and FanDuel executives have indicated that prediction markets a",
+    "lede": "Even as DraftKings and FanDuel chase prediction markets, they’re pouring tens of millions into state politics to protect the sports betting revenue that actually pays their bills.",
+    "body": [
+      "Even as DraftKings and FanDuel chase prediction markets, they’re pouring tens of millions into state politics to protect the sports betting revenue that actually pays their bills.",
+      "While DraftKings and FanDuel executives have indicated that prediction markets are key to growth, the industry’s largest operators are simultaneously investing heavily in another fight: protecting traditional sports betting.",
+      "Through a network of super PACs and affiliated political organizations, DraftKings, FanDuel, and Fanatics have collectively contributed more than $40 million to state-level political efforts. The funds come amid lawmakers across the country debating sports betting tax increases, advertising restrictions, prop-bet bans, and, in some cases, broader rollbacks of online wagering.",
+      "The spending surge comes at a pivotal moment for the industry. On recent earnings calls, executives from DraftKings and Flutter discussed prediction markets as a potential opportunity and are increasingly leaning towards the sector .",
+      "Yet despite that interest, sports betting remains the industry’s primary revenue driver, and operators appear increasingly willing to spend politically to protect it.",
+      "The industry’s growing interest in prediction markets has become one of the biggest gambling stories of 2026."
+    ]
+  }
+}

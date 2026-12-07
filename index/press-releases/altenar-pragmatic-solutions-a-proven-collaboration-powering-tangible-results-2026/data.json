@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/altenar-pragmatic-solutions-a-proven-collaboration-powering-tangible-results-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-pragmatic-solutions-a-proven-collaboration-powering-tangible-results-2026/data.json",
+  "title": "Altenar + Pragmatic Solutions: A proven collaboration powering tangible results — CryptoCasinoMedia",
+  "description": "They provide operators with a scalable solution designed to support performance, localisation and growth across regulated markets.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Altenar-Pragmatic-Solutions.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/altenar-pragmatic-solutions-a-proven-collaboration-powering-tangible-results-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Altenar + Pragmatic Solutions: A proven collaboration powering tangible results",
+        "description": "They provide operators with a scalable solution designed to support performance, localisation and growth across regulated markets.",
+        "datePublished": "2026-09-21T14:38:26Z",
+        "dateModified": "2026-09-21T14:38:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/altenar-pragmatic-solutions-a-proven-collaboration-powering-tangible-results-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Altenar-Pragmatic-Solutions.jpg?v=3",
+          "caption": "Altenar + Pragmatic Solutions: A proven collaboration powering tangible results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "They provide operators with a scalable solution designed to support performance, localisation and growth across regulated markets. Press release.- Altenar’s integration with Pragmatic Solutions is a sportsbook and igaming platform collaboration built for performance – and already successful across major regulated markets. As industry news is filled with more sportsbook providers announcing new integrations and partnerships, Altenar has a different story to tell. Altenar has been working with Pragmatic Solutions since 2023 , when it was the first sportsbook platform integrated into their Player Account Management (PAM) system. Since then, it has helped operators go live on the combined stack across Brazil, Canada, and several European countries. The company stated that this long-standing cooperation brings together two best-of-breed technologies. “Together, they provide operators with a complete, scalable solution designed to support performance, localisation and growth across regulated markets. And importantly, this isn’t a collaboration based on potential. It is already delivering results,” it said. The strength of Altenar’s collaboration with Pragmatic Solutions can be seen through major operators already benefiting from the combined solution.",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They provide operators with a scalable solution designed to support performance, localisation and growth across regulated markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Altenar’s integration with Pragmatic Solutions is a sportsbook and igaming platform collaboration built for performance – and already successful across major regulated markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Altenar + Pragmatic Solutions: A proven collaboration powering tangible results",
+            "item": "https://cryptocasinomedia.com/press-releases/altenar-pragmatic-solutions-a-proven-collaboration-powering-tangible-results-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45706746",
+    "slug": "altenar-pragmatic-solutions-a-proven-collaboration-powering-tangible-results-2026",
+    "title": "Altenar + Pragmatic Solutions: A proven collaboration powering tangible results",
+    "publishedAt": "2026-09-21T14:38:26Z",
+    "modifiedAt": "2026-09-21T14:38:26Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/altenar-pragmatic-solutions-a-proven-collaboration-powering-tangible-results",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Altenar-Pragmatic-Solutions.jpg?v=3",
+    "excerpt": "They provide operators with a scalable solution designed to support performance, localisation and growth across regulated markets.",
+    "lede": "They provide operators with a scalable solution designed to support performance, localisation and growth across regulated markets.",
+    "body": [
+      "They provide operators with a scalable solution designed to support performance, localisation and growth across regulated markets.",
+      "Press release.- Altenar’s integration with Pragmatic Solutions is a sportsbook and igaming platform collaboration built for performance – and already successful across major regulated markets.",
+      "As industry news is filled with more sportsbook providers announcing new integrations and partnerships, Altenar has a different story to tell.",
+      "Altenar has been working with Pragmatic Solutions since 2023 , when it was the first sportsbook platform integrated into their Player Account Management (PAM) system. Since then, it has helped operators go live on the combined stack across Brazil, Canada, and several European countries.",
+      "The company stated that this long-standing cooperation brings together two best-of-breed technologies. “Together, they provide operators with a complete, scalable solution designed to support performance, localisation and growth across regulated markets. And importantly, this isn’t a collaboration based on potential. It is already delivering results,” it said.",
+      "The strength of Altenar’s collaboration with Pragmatic Solutions can be seen through major operators already benefiting from the combined solution."
+    ]
+  }
+}

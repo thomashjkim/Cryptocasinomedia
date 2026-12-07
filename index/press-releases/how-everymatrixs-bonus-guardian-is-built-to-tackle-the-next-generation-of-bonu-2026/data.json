@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-everymatrixs-bonus-guardian-is-built-to-tackle-the-next-generation-of-bonu-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-everymatrixs-bonus-guardian-is-built-to-tackle-the-next-generation-of-bonu-2026/data.json",
+  "title": "How EveryMatrix’s Bonus Guardian is built to tackle the next generation of bonus abuse — CryptoCasinoMedia",
+  "description": "Tetiana Dychenko, chief technical officer for casino at EveryMatrix, explains to iGamingBusiness why Bonus Guardian’s AI-driven product features are built for the evolving fraud landscape of 2026 and beyond.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/drmedyourrasenn-mobile-phone-5922635-1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-everymatrixs-bonus-guardian-is-built-to-tackle-the-next-generation-of-bonu-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How EveryMatrix’s Bonus Guardian is built to tackle the next generation of bonus abuse",
+        "description": "Tetiana Dychenko, chief technical officer for casino at EveryMatrix, explains to iGamingBusiness why Bonus Guardian’s AI-driven product features are built for the evolving fraud landscape of 2026 and beyond.",
+        "datePublished": "2026-08-18T14:25:33Z",
+        "dateModified": "2026-08-18T14:25:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-everymatrixs-bonus-guardian-is-built-to-tackle-the-next-generation-of-bonu-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/drmedyourrasenn-mobile-phone-5922635-1280.jpg?v=3",
+          "caption": "How EveryMatrix’s Bonus Guardian is built to tackle the next generation of bonus abuse",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The dangers posed by fraudsters to online betting and gaming businesses have evolved considerably this decade. The explosion of new AI models in 2022 and 2023 transferred more power than ever before into the hands of fraudsters – and it did not take long for iGaming operators to face the consequences. Between 2022 and 2024, fraud in the online gaming sector increased by an average of 64% year-over-year , according to Sumsub. Within this increase, bonus abuse emerged as a major concern, with fraudsters increasingly using AI, automation and synthetic identities to exploit promotional offers. Against this backdrop, EveryMatrix launched Bonus Guardian in late 2025 , bringing AI-powered technology to the increasingly complex battle against AI-driven fraud. “Bonus Guardian was developed in response to a clear industry challenge,” says Tetiana Dychenko, chief technical officer, casino at EveryMatrix. “Bonus abuse has evolved far beyond what manual reviews and static rule-based systems can effectively address. As organised fraud groups began using AI, automation and sophisticated behavioural tactics to exploit promotions, EveryMatrix recognised that operators needed a purpose-built solution focused specifically on bonus abuse rather than generic fraud detection.”",
+        "dateline": "2026-08-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The dangers posed by fraudsters to online betting and gaming businesses have evolved considerably this decade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The explosion of new AI models in 2022 and 2023 transferred more power than ever before into the hands of fraudsters – and it did not take long for iGaming operators to face the consequences."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How EveryMatrix’s Bonus Guardian is built to tackle the next generation of bonus abuse",
+            "item": "https://cryptocasinomedia.com/press-releases/how-everymatrixs-bonus-guardian-is-built-to-tackle-the-next-generation-of-bonu-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4159380",
+    "slug": "how-everymatrixs-bonus-guardian-is-built-to-tackle-the-next-generation-of-bonu-2026",
+    "title": "How EveryMatrix’s Bonus Guardian is built to tackle the next generation of bonus abuse",
+    "publishedAt": "2026-08-18T14:25:33Z",
+    "modifiedAt": "2026-08-18T14:25:33Z",
+    "dateline": "2026-08-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/cyberfraud/everymatrix-bonus-guardian-tackle-bonus-abuse/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/drmedyourrasenn-mobile-phone-5922635-1280.jpg?v=3",
+    "excerpt": "Tetiana Dychenko, chief technical officer for casino at EveryMatrix, explains to iGamingBusiness why Bonus Guardian’s AI-driven product features are built for the evolving fraud landscape of 2026 and beyond.",
+    "lede": "The dangers posed by fraudsters to online betting and gaming businesses have evolved considerably this decade.",
+    "body": [
+      "The dangers posed by fraudsters to online betting and gaming businesses have evolved considerably this decade.",
+      "The explosion of new AI models in 2022 and 2023 transferred more power than ever before into the hands of fraudsters – and it did not take long for iGaming operators to face the consequences.",
+      "Between 2022 and 2024, fraud in the online gaming sector increased by an average of 64% year-over-year , according to Sumsub. Within this increase, bonus abuse emerged as a major concern, with fraudsters increasingly using AI, automation and synthetic identities to exploit promotional offers.",
+      "Against this backdrop, EveryMatrix launched Bonus Guardian in late 2025 , bringing AI-powered technology to the increasingly complex battle against AI-driven fraud.",
+      "“Bonus Guardian was developed in response to a clear industry challenge,” says Tetiana Dychenko, chief technical officer, casino at EveryMatrix.",
+      "“Bonus abuse has evolved far beyond what manual reviews and static rule-based systems can effectively address. As organised fraud groups began using AI, automation and sophisticated behavioural tactics to exploit promotions, EveryMatrix recognised that operators needed a purpose-built solution focused specifically on bonus abuse rather than generic fraud detection.”"
+    ]
+  }
+}

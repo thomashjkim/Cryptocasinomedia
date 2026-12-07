@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/four-native-american-tribes-to-launch-prediction-market-apps-with-kalshi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/four-native-american-tribes-to-launch-prediction-market-apps-with-kalshi-2026/data.json",
+  "title": "Four Native American tribes to launch prediction market apps with Kalshi — CryptoCasinoMedia",
+  "description": "Kalshi says the model could open prediction markets to smaller, remote communities.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/a84a691a-758a-4a25-80af-e29984645b01.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/four-native-american-tribes-to-launch-prediction-market-apps-with-kalshi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Four Native American tribes to launch prediction market apps with Kalshi",
+        "description": "Kalshi says the model could open prediction markets to smaller, remote communities.",
+        "datePublished": "2026-10-08T15:16:13Z",
+        "dateModified": "2026-10-08T15:16:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/four-native-american-tribes-to-launch-prediction-market-apps-with-kalshi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/a84a691a-758a-4a25-80af-e29984645b01.jpg?v=3",
+          "caption": "Four Native American tribes to launch prediction market apps with Kalshi",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Kalshi says the model could open prediction markets to smaller, remote communities. U.S.- Four Native American tribes have agreed to launch tribal-branded prediction market apps with Kalshi . The partnerships involve three tribes in California and one in Oklahoma, with each retaining ownership of its platform while Kalshi operates the underlying exchange and handles trade clearing. The four tribes are Alabama-Quassarte Tribal Town in Oklahoma and Greenville Rancheria, Alturas Indian Rancheria and Kletsel Dehe Wintun Nation in California. Of the four, only Alturas currently operates a casino. Alabama-Quassarte Tribal Town Chief Wilson Yargee said the model could help smaller and geographically isolated tribes participate in a growing market and generate additional revenue. Last month, the Tunica-Biloxi Tribe of Louisiana became the first Native American tribe to partner with the prediction market operator. Under the new arrangements, the tribes will control the customer-facing side of their respective apps, while Kalshi will provide the exchange infrastructure. The company said its executives travelled to California to meet with tribal leaders before reaching the agreements. The deals have drawn criticism from established tribal gaming organisations that are pursuing legal action against Kalshi. The Indian Gaming Association (IGA) has opposed Kalshi’s expansion into tribal markets. The body has also opposed the latest Senate draft of the Digital Asset Market Clarity Act , arguing that the legislation does not adequately protect tribal gaming authority from CFTC regulation. The association is seeking explicit language stating that federal commodities law cannot preempt state or tribal gaming statutes, including the Indian Gaming Regulatory Act (IGRA) as well as restrictions on designated contract markets listing contracts based on sports betting or casino games. In Blue Lake Rancheria v. Kalshi , the Ninth Circuit ruled in September that Blue Lake Rancheria and Chicken Ranch Rancheria of Me-Wuk Indians were likely to succeed with claims that Kalshi’s sports contracts amounted to Class III gaming on tribal lands . The court found that a contract entered into by a user from tribal territory could be considered located on Indian lands and that Kalshi’s products were not authorised under the tribes’ gaming procedures.",
+        "dateline": "2026-10-08 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi says the model could open prediction markets to smaller, remote communities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Four Native American tribes have agreed to launch tribal-branded prediction market apps with Kalshi . The partnerships involve three tribes in California and one in Oklahoma, with each retaining ownership of its platform while Kalshi operates the underlying exchange and handles trade clearing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Four Native American tribes to launch prediction market apps with Kalshi",
+            "item": "https://cryptocasinomedia.com/press-releases/four-native-american-tribes-to-launch-prediction-market-apps-with-kalshi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70394315",
+    "slug": "four-native-american-tribes-to-launch-prediction-market-apps-with-kalshi-2026",
+    "title": "Four Native American tribes to launch prediction market apps with Kalshi",
+    "publishedAt": "2026-10-08T15:16:13Z",
+    "modifiedAt": "2026-10-08T15:16:13Z",
+    "dateline": "2026-10-08 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/kalshi-tribal-prediction-market-apps",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/a84a691a-758a-4a25-80af-e29984645b01.jpg?v=3",
+    "excerpt": "Kalshi says the model could open prediction markets to smaller, remote communities.",
+    "lede": "Kalshi says the model could open prediction markets to smaller, remote communities.",
+    "body": [
+      "Kalshi says the model could open prediction markets to smaller, remote communities.",
+      "U.S.- Four Native American tribes have agreed to launch tribal-branded prediction market apps with Kalshi . The partnerships involve three tribes in California and one in Oklahoma, with each retaining ownership of its platform while Kalshi operates the underlying exchange and handles trade clearing.",
+      "The four tribes are Alabama-Quassarte Tribal Town in Oklahoma and Greenville Rancheria, Alturas Indian Rancheria and Kletsel Dehe Wintun Nation in California. Of the four, only Alturas currently operates a casino. Alabama-Quassarte Tribal Town Chief Wilson Yargee said the model could help smaller and geographically isolated tribes participate in a growing market and generate additional revenue.",
+      "Last month, the Tunica-Biloxi Tribe of Louisiana became the first Native American tribe to partner with the prediction market operator. Under the new arrangements, the tribes will control the customer-facing side of their respective apps, while Kalshi will provide the exchange infrastructure. The company said its executives travelled to California to meet with tribal leaders before reaching the agreements.",
+      "The deals have drawn criticism from established tribal gaming organisations that are pursuing legal action against Kalshi. The Indian Gaming Association (IGA) has opposed Kalshi’s expansion into tribal markets. The body has also opposed the latest Senate draft of the Digital Asset Market Clarity Act , arguing that the legislation does not adequately protect tribal gaming authority from CFTC regulation. The association is seeking explicit language stating that federal commodities law cannot preempt state or tribal gaming statutes, including the Indian Gaming Regulatory Act (IGRA) as well as restrictions on designated contract markets listing contracts based on sports betting or casino games.",
+      "In Blue Lake Rancheria v. Kalshi , the Ninth Circuit ruled in September that Blue Lake Rancheria and Chicken Ranch Rancheria of Me-Wuk Indians were likely to succeed with claims that Kalshi’s sports contracts amounted to Class III gaming on tribal lands . The court found that a contract entered into by a user from tribal territory could be considered located on Indian lands and that Kalshi’s products were not authorised under the tribes’ gaming procedures."
+    ]
+  }
+}

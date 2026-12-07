@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/andy-burnham-deals-final-blow-to-aim-to-permit-uk-retail-betting-rule-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/andy-burnham-deals-final-blow-to-aim-to-permit-uk-retail-betting-rule-2026/data.json",
+  "title": "Andy Burnham deals final blow to ‘Aim to Permit’ UK retail betting rule — CryptoCasinoMedia",
+  "description": "British Prime Minister Andy Burnham has dealt a big blow to high street betting shops with a pledge to revoke the Aim to Permit rule around gambling licensing. A large number of UK local governments have been calling for the Aim to Permit rule to be scrapped f",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Andy-Burnham-UK-Prime-Minister.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/andy-burnham-deals-final-blow-to-aim-to-permit-uk-retail-betting-rule-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Andy Burnham deals final blow to ‘Aim to Permit’ UK retail betting rule",
+        "description": "British Prime Minister Andy Burnham has dealt a big blow to high street betting shops with a pledge to revoke the Aim to Permit rule around gambling licensing. A large number of UK local governments have been calling for the Aim to Permit rule to be scrapped f",
+        "datePublished": "2026-08-11T08:15:44Z",
+        "dateModified": "2026-08-11T08:15:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/andy-burnham-deals-final-blow-to-aim-to-permit-uk-retail-betting-rule-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Andy-Burnham-UK-Prime-Minister.jpg?v=3",
+          "caption": "Andy Burnham deals final blow to ‘Aim to Permit’ UK retail betting rule",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "British Prime Minister Andy Burnham has dealt a big blow to high street betting shops with a pledge to revoke the Aim to Permit rule around gambling licensing. A large number of UK l ocal governments have been calling for the Aim to Permit rule to be scrapped for some time , and Burnham has been sympathetic to these calls. As reported by the BBC , the PM said that “the rise of vape shops, betting shops and rogue operators have replaced the shops, services, and community spaces that people are crying out for”. The government will scrap the Aim to Permit rule, a licensing standard under the 2005 Gambling Act which requires councils to lean more towards approving a gambling venue’s licensing application rather than opposing it. Aim to Permit will be scrapped throughout the whole of Great Britain (England, Scotland and Wales). Northern Ireland has its own gambling legislation dating back to the 1980s, and the 2005 Gambling Act and Aim to Permit rule does not apply there. Downing Street will also establish new rules for adult gaming centres (AGCs) – 24 hour venues operating slot machines. AGCs will be subject to new planning permission requirements, though this will only be in England.",
+        "dateline": "2026-08-11 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "British Prime Minister Andy Burnham has dealt a big blow to high street betting shops with a pledge to revoke the Aim to Permit rule around gambling licensing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A large number of UK l ocal governments have been calling for the Aim to Permit rule to be scrapped for some time , and Burnham has been sympathetic to these calls."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Andy Burnham deals final blow to ‘Aim to Permit’ UK retail betting rule",
+            "item": "https://cryptocasinomedia.com/press-releases/andy-burnham-deals-final-blow-to-aim-to-permit-uk-retail-betting-rule-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-98476107",
+    "slug": "andy-burnham-deals-final-blow-to-aim-to-permit-uk-retail-betting-rule-2026",
+    "title": "Andy Burnham deals final blow to ‘Aim to Permit’ UK retail betting rule",
+    "publishedAt": "2026-08-11T08:15:44Z",
+    "modifiedAt": "2026-08-11T08:15:44Z",
+    "dateline": "2026-08-11 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/08/11/andy-burnham-high-street-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Andy-Burnham-UK-Prime-Minister.jpg?v=3",
+    "excerpt": "British Prime Minister Andy Burnham has dealt a big blow to high street betting shops with a pledge to revoke the Aim to Permit rule around gambling licensing. A large number of UK local governments have been calling for the Aim to Permit rule to be scrapped f",
+    "lede": "British Prime Minister Andy Burnham has dealt a big blow to high street betting shops with a pledge to revoke the Aim to Permit rule around gambling licensing.",
+    "body": [
+      "British Prime Minister Andy Burnham has dealt a big blow to high street betting shops with a pledge to revoke the Aim to Permit rule around gambling licensing.",
+      "A large number of UK l ocal governments have been calling for the Aim to Permit rule to be scrapped for some time , and Burnham has been sympathetic to these calls.",
+      "As reported by the BBC , the PM said that “the rise of vape shops, betting shops and rogue operators have replaced the shops, services, and community spaces that people are crying out for”.",
+      "The government will scrap the Aim to Permit rule, a licensing standard under the 2005 Gambling Act which requires councils to lean more towards approving a gambling venue’s licensing application rather than opposing it.",
+      "Aim to Permit will be scrapped throughout the whole of Great Britain (England, Scotland and Wales). Northern Ireland has its own gambling legislation dating back to the 1980s, and the 2005 Gambling Act and Aim to Permit rule does not apply there.",
+      "Downing Street will also establish new rules for adult gaming centres (AGCs) – 24 hour venues operating slot machines. AGCs will be subject to new planning permission requirements, though this will only be in England."
+    ]
+  }
+}

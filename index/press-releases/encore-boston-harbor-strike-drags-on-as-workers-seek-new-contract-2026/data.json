@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-strike-drags-on-as-workers-seek-new-contract-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-strike-drags-on-as-workers-seek-new-contract-2026/data.json",
+  "title": "Encore Boston Harbor strike drags on as workers seek new contract — CryptoCasinoMedia",
+  "description": "More than 1,000 unionised employees at the Massachusetts casino are seeking higher wages and guarantees on healthcare and pension benefits.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/5a04b71c-a6ba-4902-b426-842437cc8319.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-strike-drags-on-as-workers-seek-new-contract-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Encore Boston Harbor strike drags on as workers seek new contract",
+        "description": "More than 1,000 unionised employees at the Massachusetts casino are seeking higher wages and guarantees on healthcare and pension benefits.",
+        "datePublished": "2026-09-24T13:25:21Z",
+        "dateModified": "2026-09-24T13:25:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-strike-drags-on-as-workers-seek-new-contract-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/5a04b71c-a6ba-4902-b426-842437cc8319.jpg?v=3",
+          "caption": "Encore Boston Harbor strike drags on as workers seek new contract",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "More than 1,000 unionised employees at the Massachusetts casino are seeking higher wages and guarantees on healthcare and pension benefits. U.S.- The strike by unionised workers at Encore Boston Harbor has entered its third week, with employees continuing to picket the Massachusetts casino over stalled contract negotiations. More than 1,000 workers represented by Unite Here Local 26 and Teamsters Local 25 are taking part in the action, which began on September 4 . The unions represent employees in positions including drivers, valets, cashiers, attendants and cooks. Their contracts expired on August 31, leaving the workers without a new agreement after negotiations with casino management failed to resolve their demands. Among their requests are hourly wage increases totalling $10 over four years , a starting base wage of $25 per hour, and guarantees covering healthcare and pension benefits. As the action entered a third week, Teamsters Boston shared footage on Facebook showing hundreds of people demonstrating and said the striking workers had received significant support from local organisations. UFCW Local 1445 has also backed the employees, calling on management to reach an agreement. Encore Boston Harbor is operated by Wynn Resorts , which previously said it remains committed to supporting its employees while casting doubt on whether all of the unions’ demands can be accommodated. The company said workers’ requests need to be “ grounded in financial reality ” to avoid creating conditions that could lead to layoffs. See also: Encore Boston Harbor workers set Friday strike deadline",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "More than 1,000 unionised employees at the Massachusetts casino are seeking higher wages and guarantees on healthcare and pension benefits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The strike by unionised workers at Encore Boston Harbor has entered its third week, with employees continuing to picket the Massachusetts casino over stalled contract negotiations. More than 1,000 workers represented by Unite Here Local 26 and Teamsters Local 25 are taking part in the action, which began on September 4 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Encore Boston Harbor strike drags on as workers seek new contract",
+            "item": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-strike-drags-on-as-workers-seek-new-contract-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52063666",
+    "slug": "encore-boston-harbor-strike-drags-on-as-workers-seek-new-contract-2026",
+    "title": "Encore Boston Harbor strike drags on as workers seek new contract",
+    "publishedAt": "2026-09-24T13:25:21Z",
+    "modifiedAt": "2026-09-24T13:25:21Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/encore-boston-harbor-strike-enters-20th-day-as-workers-seek-new-contract",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/5a04b71c-a6ba-4902-b426-842437cc8319.jpg?v=3",
+    "excerpt": "More than 1,000 unionised employees at the Massachusetts casino are seeking higher wages and guarantees on healthcare and pension benefits.",
+    "lede": "More than 1,000 unionised employees at the Massachusetts casino are seeking higher wages and guarantees on healthcare and pension benefits.",
+    "body": [
+      "More than 1,000 unionised employees at the Massachusetts casino are seeking higher wages and guarantees on healthcare and pension benefits.",
+      "U.S.- The strike by unionised workers at Encore Boston Harbor has entered its third week, with employees continuing to picket the Massachusetts casino over stalled contract negotiations. More than 1,000 workers represented by Unite Here Local 26 and Teamsters Local 25 are taking part in the action, which began on September 4 .",
+      "The unions represent employees in positions including drivers, valets, cashiers, attendants and cooks. Their contracts expired on August 31, leaving the workers without a new agreement after negotiations with casino management failed to resolve their demands. Among their requests are hourly wage increases totalling $10 over four years , a starting base wage of $25 per hour, and guarantees covering healthcare and pension benefits.",
+      "As the action entered a third week, Teamsters Boston shared footage on Facebook showing hundreds of people demonstrating and said the striking workers had received significant support from local organisations. UFCW Local 1445 has also backed the employees, calling on management to reach an agreement.",
+      "Encore Boston Harbor is operated by Wynn Resorts , which previously said it remains committed to supporting its employees while casting doubt on whether all of the unions’ demands can be accommodated. The company said workers’ requests need to be “ grounded in financial reality ” to avoid creating conditions that could lead to layoffs.",
+      "See also: Encore Boston Harbor workers set Friday strike deadline"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gr8techs-platform-is-now-the-fastest-in-igaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8techs-platform-is-now-the-fastest-in-igaming-2026/data.json",
+  "title": "GR8_TECH’s platform is now the fastest in igaming — CryptoCasinoMedia",
+  "description": "GR8_TECH has rebuilt its frontend architecture, achieving load times of 1.72 seconds and average Lighthouse scores of 90-95 to provide operators with a faster user experience.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/The-Fastest-Frontend-on-the-Market-3x2-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gr8techs-platform-is-now-the-fastest-in-igaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GR8_TECH’s platform is now the fastest in igaming",
+        "description": "GR8_TECH has rebuilt its frontend architecture, achieving load times of 1.72 seconds and average Lighthouse scores of 90-95 to provide operators with a faster user experience.",
+        "datePublished": "2026-09-24T11:49:06Z",
+        "dateModified": "2026-09-24T11:49:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gr8techs-platform-is-now-the-fastest-in-igaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/The-Fastest-Frontend-on-the-Market-3x2-1.jpg?v=3",
+          "caption": "GR8_TECH’s platform is now the fastest in igaming",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "GR8_TECH has rebuilt its frontend architecture, achieving load times of 1.72 seconds and average Lighthouse scores of 90-95 to provide operators with a faster user experience. Press release.- GR8_TECH has rebuilt its platform’s frontend architecture, achieving an average Lighthouse score of 90-95 points —making Platform for Champions effectively the fastest one in the industry, where the top outliers don’t exceed 75 points. Edward Smyshliayev , GR8_TECH CTO, said: “Essentially, this means GR8_TECH’s platform loads faster than competitors’, giving end users a smoother experience they legitimately want to return to. For operators, this means higher player loyalty, time spent in sessions, retention rate, and, ultimately, higher revenue. Simply because of better tech.” Full customisation was preserved across every core surface—from the GREAT_SPORTSBOOK betting interface to the casino lobby, cashier, registration, and promo pages. To test the update’s effectiveness, GR8_TECH benchmarked more than 15 leading igaming B2C sites, ranging from traditional sportsbooks and casinos to modern crypto-native casinos and online prediction markets. The performance testing focused on mobile, since it accounts for the overwhelming majority of igaming traffic. Only a third of them showed good enough frontend load time (Speed Index) in the green zone below 3.4 seconds; at the same time, over 40 per cent fell behind in the red zone with load times over 5.8 seconds. After updates, GR8_TECH’s platform consistently loads in just 1.72 seconds.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GR8_TECH has rebuilt its frontend architecture, achieving load times of 1.72 seconds and average Lighthouse scores of 90-95 to provide operators with a faster user experience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- GR8_TECH has rebuilt its platform’s frontend architecture, achieving an average Lighthouse score of 90-95 points —making Platform for Champions effectively the fastest one in the industry, where the top outliers don’t exceed 75 points."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GR8_TECH’s platform is now the fastest in igaming",
+            "item": "https://cryptocasinomedia.com/press-releases/gr8techs-platform-is-now-the-fastest-in-igaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42739003",
+    "slug": "gr8techs-platform-is-now-the-fastest-in-igaming-2026",
+    "title": "GR8_TECH’s platform is now the fastest in igaming",
+    "publishedAt": "2026-09-24T11:49:06Z",
+    "modifiedAt": "2026-09-24T11:49:06Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/gr8_techs-platform-is-now-the-fastest-in-igaming",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/The-Fastest-Frontend-on-the-Market-3x2-1.jpg?v=3",
+    "excerpt": "GR8_TECH has rebuilt its frontend architecture, achieving load times of 1.72 seconds and average Lighthouse scores of 90-95 to provide operators with a faster user experience.",
+    "lede": "GR8_TECH has rebuilt its frontend architecture, achieving load times of 1.72 seconds and average Lighthouse scores of 90-95 to provide operators with a faster user experience.",
+    "body": [
+      "GR8_TECH has rebuilt its frontend architecture, achieving load times of 1.72 seconds and average Lighthouse scores of 90-95 to provide operators with a faster user experience.",
+      "Press release.- GR8_TECH has rebuilt its platform’s frontend architecture, achieving an average Lighthouse score of 90-95 points —making Platform for Champions effectively the fastest one in the industry, where the top outliers don’t exceed 75 points.",
+      "Edward Smyshliayev , GR8_TECH CTO, said: “Essentially, this means GR8_TECH’s platform loads faster than competitors’, giving end users a smoother experience they legitimately want to return to. For operators, this means higher player loyalty, time spent in sessions, retention rate, and, ultimately, higher revenue. Simply because of better tech.”",
+      "Full customisation was preserved across every core surface—from the GREAT_SPORTSBOOK betting interface to the casino lobby, cashier, registration, and promo pages.",
+      "To test the update’s effectiveness, GR8_TECH benchmarked more than 15 leading igaming B2C sites, ranging from traditional sportsbooks and casinos to modern crypto-native casinos and online prediction markets. The performance testing focused on mobile, since it accounts for the overwhelming majority of igaming traffic.",
+      "Only a third of them showed good enough frontend load time (Speed Index) in the green zone below 3.4 seconds; at the same time, over 40 per cent fell behind in the red zone with load times over 5.8 seconds. After updates, GR8_TECH’s platform consistently loads in just 1.72 seconds."
+    ]
+  }
+}

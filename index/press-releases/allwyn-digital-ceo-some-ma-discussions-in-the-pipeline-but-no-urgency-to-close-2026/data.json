@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-digital-ceo-some-ma-discussions-in-the-pipeline-but-no-urgency-to-close-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-digital-ceo-some-ma-discussions-in-the-pipeline-but-no-urgency-to-close-2026/data.json",
+  "title": "Allwyn digital CEO: Some M&A discussions in the pipeline, but no urgency to close a deal — CryptoCasinoMedia",
+  "description": "Kresimir Spajic unpacks Allwyn’s bullish M&A strategy, and why its discussions to acquire Novibet ultimately fell through.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/allwyn-10-12-25-0264-copy-e1785840192734.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-digital-ceo-some-ma-discussions-in-the-pipeline-but-no-urgency-to-close-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn digital CEO: Some M&A discussions in the pipeline, but no urgency to close a deal",
+        "description": "Kresimir Spajic unpacks Allwyn’s bullish M&A strategy, and why its discussions to acquire Novibet ultimately fell through.",
+        "datePublished": "2026-08-04T10:54:25Z",
+        "dateModified": "2026-08-04T10:54:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-digital-ceo-some-ma-discussions-in-the-pipeline-but-no-urgency-to-close-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/allwyn-10-12-25-0264-copy-e1785840192734.jpg?v=3",
+          "caption": "Allwyn digital CEO: Some M&A discussions in the pipeline, but no urgency to close a deal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Allwyn is deep into a huge operational transformation, as the lottery group diversifies its reach to become one of the sector’s largest multi-channel gaming groups globally. At the helm of that transformation is industry veteran Kresimir Spajic, the company’s digital CEO. Spajic joined Allwyn in September last year, and has openly said during his time at the company that working with billionaire founder Karel Komárek has been a transformative experience in itself. “The main reason why I’m here is Karel, because he sold me his vision and his story. He sees Allwyn as a digitally led entertainment company. [And] he doesn’t look only through the realm of gaming, but he wants to expand our industry, and especially our company outside of this,” Spajic tells iGB, sitting poolside at a Marbella hotel. Allwyn has spent the last year vastly growing its reach through some seismic M&A deals, including its merger with Greek lottery giant OPAP , through which is it now listed on the Athens Stock Exchange. Then there was the $1.6 billion PrizePicks acquisition , to expand its North American reach and enter the DFS fray, with potential to move into other verticals. As Allwyn works to integrate these businesses, Spajic says additional M&A is absolutely on the horizon. He says a number of discussions are under way, but when asked what the timeline for these potential opportunities looks like, there is no urgency to close a deal.",
+        "dateline": "2026-08-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allwyn is deep into a huge operational transformation, as the lottery group diversifies its reach to become one of the sector’s largest multi-channel gaming groups globally."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At the helm of that transformation is industry veteran Kresimir Spajic, the company’s digital CEO. Spajic joined Allwyn in September last year, and has openly said during his time at the company that working with billionaire founder Karel Komárek has been a transformative experience in itself."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn digital CEO: Some M&A discussions in the pipeline, but no urgency to close a deal",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-digital-ceo-some-ma-discussions-in-the-pipeline-but-no-urgency-to-close-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-13024900",
+    "slug": "allwyn-digital-ceo-some-ma-discussions-in-the-pipeline-but-no-urgency-to-close-2026",
+    "title": "Allwyn digital CEO: Some M&A discussions in the pipeline, but no urgency to close a deal",
+    "publishedAt": "2026-08-04T10:54:25Z",
+    "modifiedAt": "2026-08-04T10:54:25Z",
+    "dateline": "2026-08-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/allwyn-digital-ceo-kresimir-spajic-ma-discussions-pipeline/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/allwyn-10-12-25-0264-copy-e1785840192734.jpg?v=3",
+    "excerpt": "Kresimir Spajic unpacks Allwyn’s bullish M&A strategy, and why its discussions to acquire Novibet ultimately fell through.",
+    "lede": "Allwyn is deep into a huge operational transformation, as the lottery group diversifies its reach to become one of the sector’s largest multi-channel gaming groups globally.",
+    "body": [
+      "Allwyn is deep into a huge operational transformation, as the lottery group diversifies its reach to become one of the sector’s largest multi-channel gaming groups globally.",
+      "At the helm of that transformation is industry veteran Kresimir Spajic, the company’s digital CEO. Spajic joined Allwyn in September last year, and has openly said during his time at the company that working with billionaire founder Karel Komárek has been a transformative experience in itself.",
+      "“The main reason why I’m here is Karel, because he sold me his vision and his story. He sees Allwyn as a digitally led entertainment company. [And] he doesn’t look only through the realm of gaming, but he wants to expand our industry, and especially our company outside of this,” Spajic tells iGB, sitting poolside at a Marbella hotel.",
+      "Allwyn has spent the last year vastly growing its reach through some seismic M&A deals, including its merger with Greek lottery giant OPAP , through which is it now listed on the Athens Stock Exchange.",
+      "Then there was the $1.6 billion PrizePicks acquisition , to expand its North American reach and enter the DFS fray, with potential to move into other verticals.",
+      "As Allwyn works to integrate these businesses, Spajic says additional M&A is absolutely on the horizon. He says a number of discussions are under way, but when asked what the timeline for these potential opportunities looks like, there is no urgency to close a deal."
+    ]
+  }
+}

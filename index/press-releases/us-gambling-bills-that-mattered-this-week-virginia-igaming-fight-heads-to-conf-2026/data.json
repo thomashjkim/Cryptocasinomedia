@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/data.json",
+  "title": "US Gambling Bills That Mattered This Week: Virginia iGaming Fight Heads to Conference as Mississippi Bills Die Again — CryptoCasinoMedia",
+  "description": "Virginia sent iGaming bills to conference negotiations, Mississippi’s gambling efforts died again, while the Tennessee and Oklahoma Senates advanced sweepstakes casino bans during a busy legislative week. Lawmakers across the U.S. debated several major gamblin",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/minnesota-state-capitol-st-paul-116394.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US Gambling Bills That Mattered This Week: Virginia iGaming Fight Heads to Conference as Mississippi Bills Die Again",
+        "description": "Virginia sent iGaming bills to conference negotiations, Mississippi’s gambling efforts died again, while the Tennessee and Oklahoma Senates advanced sweepstakes casino bans during a busy legislative week. Lawmakers across the U.S. debated several major gamblin",
+        "datePublished": "2026-03-06T10:32:55Z",
+        "dateModified": "2026-03-06T10:32:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/minnesota-state-capitol-st-paul-116394.jpg?v=3",
+          "caption": "US Gambling Bills That Mattered This Week: Virginia iGaming Fight Heads to Conference as Mississippi Bills Die Again",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Virginia sent iGaming bills to conference negotiations, Mississippi’s gambling efforts died again, while the Tennessee and Oklahoma Senates advanced sweepstakes casino bans during a busy legislative week. Lawmakers across the U.S. debated several major gambling bills last week, as key measures advanced in some states while others stalled. Virginia sent iGaming proposals to a conference, Tennessee and Oklahoma advanced sweepstakes bans, while Mississippi’s expansion effort collapsed again. Here are the most important bill updates from last week. The Virginia House and Senate passed several gambling-related bills originating in the opposite chamber. However, when the bills crossed chambers, lawmakers amended them, then rejected the other chamber’s changes. The differences have now sent the measures, including those on legalizing online casinos, to conference committee negotiations. The conference committee consists of three members from each the House and the Senate. The group will attempt to negotiate a single version that both chambers can approve.",
+        "dateline": "2026-03-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Virginia sent iGaming bills to conference negotiations, Mississippi’s gambling efforts died again, while the Tennessee and Oklahoma Senates advanced sweepstakes casino bans during a busy legislative week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers across the U.S. debated several major gambling bills last week, as key measures advanced in some states while others stalled. Virginia sent iGaming proposals to a conference, Tennessee and Oklahoma advanced sweepstakes bans, while Mississippi’s expansion effort collapsed again."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US Gambling Bills That Mattered This Week: Virginia iGaming Fight Heads to Conference as Mississippi Bills Die Again",
+            "item": "https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15985211",
+    "slug": "us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026",
+    "title": "US Gambling Bills That Mattered This Week: Virginia iGaming Fight Heads to Conference as Mississippi Bills Die Again",
+    "publishedAt": "2026-03-06T10:32:55Z",
+    "modifiedAt": "2026-03-06T10:32:55Z",
+    "dateline": "2026-03-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/116383/virginia-igaming-conference-mississippi-gambling-bills-die",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/minnesota-state-capitol-st-paul-116394.jpg?v=3",
+    "excerpt": "Virginia sent iGaming bills to conference negotiations, Mississippi’s gambling efforts died again, while the Tennessee and Oklahoma Senates advanced sweepstakes casino bans during a busy legislative week. Lawmakers across the U.S. debated several major gamblin",
+    "lede": "Virginia sent iGaming bills to conference negotiations, Mississippi’s gambling efforts died again, while the Tennessee and Oklahoma Senates advanced sweepstakes casino bans during a busy legislative week.",
+    "body": [
+      "Virginia sent iGaming bills to conference negotiations, Mississippi’s gambling efforts died again, while the Tennessee and Oklahoma Senates advanced sweepstakes casino bans during a busy legislative week.",
+      "Lawmakers across the U.S. debated several major gambling bills last week, as key measures advanced in some states while others stalled. Virginia sent iGaming proposals to a conference, Tennessee and Oklahoma advanced sweepstakes bans, while Mississippi’s expansion effort collapsed again.",
+      "Here are the most important bill updates from last week.",
+      "The Virginia House and Senate passed several gambling-related bills originating in the opposite chamber. However, when the bills crossed chambers, lawmakers amended them, then rejected the other chamber’s changes.",
+      "The differences have now sent the measures, including those on legalizing online casinos, to conference committee negotiations.",
+      "The conference committee consists of three members from each the House and the Senate. The group will attempt to negotiate a single version that both chambers can approve."
+    ]
+  }
+}

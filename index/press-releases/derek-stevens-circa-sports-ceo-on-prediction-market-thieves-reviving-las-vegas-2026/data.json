@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/data.json",
+  "title": "Derek Stevens, Circa Sports CEO, on Prediction Market ‘Thieves’ & Reviving Las Vegas — CryptoCasinoMedia",
+  "description": "Derek Stevens, owner of three Las Vegas casinos including Circa Sports, has been described as the last casino mogul in town, taking a big gamble on remaking Downtown Vegas. He is also betting against prediction markets, which he describes as “thieves.” CasinoB",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/DerekStevens.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Derek Stevens, Circa Sports CEO, on Prediction Market ‘Thieves’ & Reviving Las Vegas",
+        "description": "Derek Stevens, owner of three Las Vegas casinos including Circa Sports, has been described as the last casino mogul in town, taking a big gamble on remaking Downtown Vegas. He is also betting against prediction markets, which he describes as “thieves.” CasinoB",
+        "datePublished": "2026-08-28T21:52:11Z",
+        "dateModified": "2026-08-28T21:52:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/DerekStevens.jpg?v=3",
+          "caption": "Derek Stevens, Circa Sports CEO, on Prediction Market ‘Thieves’ & Reviving Las Vegas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Derek Stevens , owner of three Las Vegas casinos including Circa Sports , has been described as the last casino mogul in town, taking a big gamble on remaking Downtown Vegas. He is also betting against prediction markets, which he describes as “thieves.” CasinoBeats spoke to Stevens over the phone on the eve of Circa’s opening of two new floors in its impressive hotel and casino resort on Fremont Street. The 60-story complex features the Circa Sportsbook , the world’s largest sportsbook, spanning three floors with enormous screens that can display 19 games at a time, along with live odds. Forbes estimates that the resort makes more in gambling revenue than Boyd’s three properties on Fremont combined. Amid dwindling visitor numbers in Vegas, it is a venue that is bucking the trend. “I think we’ve got a very nice product,” Stevens says. “I think we’ve got a great property and I think people like the fact that there’s great hospitality here.” Outside the building, you will find Stadium Swim , the largest pool in Las Vegas, complete with a 143-foot-tall TV screen.",
+        "dateline": "2026-08-28 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Derek Stevens , owner of three Las Vegas casinos including Circa Sports , has been described as the last casino mogul in town, taking a big gamble on remaking Downtown Vegas. He is also betting against prediction markets, which he describes as “thieves.”"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CasinoBeats spoke to Stevens over the phone on the eve of Circa’s opening of two new floors in its impressive hotel and casino resort on Fremont Street."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Derek Stevens, Circa Sports CEO, on Prediction Market ‘Thieves’ & Reviving Las Vegas",
+            "item": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53391371",
+    "slug": "derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026",
+    "title": "Derek Stevens, Circa Sports CEO, on Prediction Market ‘Thieves’ & Reviving Las Vegas",
+    "publishedAt": "2026-08-28T21:52:11Z",
+    "modifiedAt": "2026-08-28T21:52:11Z",
+    "dateline": "2026-08-28 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/28/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/DerekStevens.jpg?v=3",
+    "excerpt": "Derek Stevens, owner of three Las Vegas casinos including Circa Sports, has been described as the last casino mogul in town, taking a big gamble on remaking Downtown Vegas. He is also betting against prediction markets, which he describes as “thieves.” CasinoB",
+    "lede": "Derek Stevens , owner of three Las Vegas casinos including Circa Sports , has been described as the last casino mogul in town, taking a big gamble on remaking Downtown Vegas. He is also betting against prediction markets, which he describes as “thieves.”",
+    "body": [
+      "Derek Stevens , owner of three Las Vegas casinos including Circa Sports , has been described as the last casino mogul in town, taking a big gamble on remaking Downtown Vegas. He is also betting against prediction markets, which he describes as “thieves.”",
+      "CasinoBeats spoke to Stevens over the phone on the eve of Circa’s opening of two new floors in its impressive hotel and casino resort on Fremont Street.",
+      "The 60-story complex features the Circa Sportsbook , the world’s largest sportsbook, spanning three floors with enormous screens that can display 19 games at a time, along with live odds.",
+      "Forbes estimates that the resort makes more in gambling revenue than Boyd’s three properties on Fremont combined. Amid dwindling visitor numbers in Vegas, it is a venue that is bucking the trend.",
+      "“I think we’ve got a very nice product,” Stevens says. “I think we’ve got a great property and I think people like the fact that there’s great hospitality here.”",
+      "Outside the building, you will find Stadium Swim , the largest pool in Las Vegas, complete with a 143-foot-tall TV screen."
+    ]
+  }
+}

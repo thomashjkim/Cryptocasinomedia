@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-licensing-home-opens-up-for-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-licensing-home-opens-up-for-prediction-markets-2026/data.json",
+  "title": "New licensing home opens up for prediction markets — CryptoCasinoMedia",
+  "description": "Nevis, a federal state part of the Caribbean nation of Saint Kitts and Nevis, has launched its own prediction markets licensing regime. The news was announced by the Nevis Online Gaming Authority (NOGA), which controls the domestic gambling landscape through s",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/open-door.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-licensing-home-opens-up-for-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New licensing home opens up for prediction markets",
+        "description": "Nevis, a federal state part of the Caribbean nation of Saint Kitts and Nevis, has launched its own prediction markets licensing regime. The news was announced by the Nevis Online Gaming Authority (NOGA), which controls the domestic gambling landscape through s",
+        "datePublished": "2026-11-02T09:30:00Z",
+        "dateModified": "2026-11-02T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-licensing-home-opens-up-for-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/open-door.jpg?v=3",
+          "caption": "New licensing home opens up for prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Nevis, a federal state part of the Caribbean nation of Saint Kitts and Nevis, has launched its own prediction markets licensing regime. The news was announced by the Nevis Online Gaming Authority (NOGA), which controls the domestic gambling landscape through strict regulations that bar locals from participating in iGaming but allow the issuing of B2B and B2C licences for international operations. NOGA will now also offer the Nevis Prediction Market License as part of its services, joining a myriad of other regulators worldwide that have introduced their own prediction regulatory frameworks – the most notable being that of Gibraltar, which became the first in the world earlier in 2026. The Nevis prediction licence will cover both B2C operators and B2B tech and service providers looking to expand into the lucrative market through a dedicated licence. Prediction markets recognised by NOGA’s licence include binary and multi-outcome options on events across sports, financial and economic indicators, political and electoral events, entertainment, weather and climate, crypto movements and digital assets. What was also promised by NOGA is that the Nevis Prediction Market License will incorporate the gambling regulator’s standards on corporate due diligence, customer safety and AML compliance to safeguard the integrity of prediction markets and prevent market manipulation.",
+        "dateline": "2026-11-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nevis, a federal state part of the Caribbean nation of Saint Kitts and Nevis, has launched its own prediction markets licensing regime."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The news was announced by the Nevis Online Gaming Authority (NOGA), which controls the domestic gambling landscape through strict regulations that bar locals from participating in iGaming but allow the issuing of B2B and B2C licences for international operations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New licensing home opens up for prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/new-licensing-home-opens-up-for-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77337450",
+    "slug": "new-licensing-home-opens-up-for-prediction-markets-2026",
+    "title": "New licensing home opens up for prediction markets",
+    "publishedAt": "2026-11-02T09:30:00Z",
+    "modifiedAt": "2026-11-02T09:30:00Z",
+    "dateline": "2026-11-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/northamerica/2026/11/02/nevis-prediction-markets/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/open-door.jpg?v=3",
+    "excerpt": "Nevis, a federal state part of the Caribbean nation of Saint Kitts and Nevis, has launched its own prediction markets licensing regime. The news was announced by the Nevis Online Gaming Authority (NOGA), which controls the domestic gambling landscape through s",
+    "lede": "Nevis, a federal state part of the Caribbean nation of Saint Kitts and Nevis, has launched its own prediction markets licensing regime.",
+    "body": [
+      "Nevis, a federal state part of the Caribbean nation of Saint Kitts and Nevis, has launched its own prediction markets licensing regime.",
+      "The news was announced by the Nevis Online Gaming Authority (NOGA), which controls the domestic gambling landscape through strict regulations that bar locals from participating in iGaming but allow the issuing of B2B and B2C licences for international operations.",
+      "NOGA will now also offer the Nevis Prediction Market License as part of its services, joining a myriad of other regulators worldwide that have introduced their own prediction regulatory frameworks – the most notable being that of Gibraltar, which became the first in the world earlier in 2026.",
+      "The Nevis prediction licence will cover both B2C operators and B2B tech and service providers looking to expand into the lucrative market through a dedicated licence.",
+      "Prediction markets recognised by NOGA’s licence include binary and multi-outcome options on events across sports, financial and economic indicators, political and electoral events, entertainment, weather and climate, crypto movements and digital assets.",
+      "What was also promised by NOGA is that the Nevis Prediction Market License will incorporate the gambling regulator’s standards on corporate due diligence, customer safety and AML compliance to safeguard the integrity of prediction markets and prevent market manipulation."
+    ]
+  }
+}

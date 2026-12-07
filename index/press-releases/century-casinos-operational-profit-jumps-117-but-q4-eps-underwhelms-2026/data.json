@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/century-casinos-operational-profit-jumps-117-but-q4-eps-underwhelms-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/century-casinos-operational-profit-jumps-117-but-q4-eps-underwhelms-2026/data.json",
+  "title": "Century Casinos Operational Profit Jumps 117% But Q4 EPS Underwhelms — CryptoCasinoMedia",
+  "description": "Century Casino reported a net loss per share of $0.61 in a big miss on analyst estimates, but it is making improvements on operations, plus offloading its Polish business will help it meet deleveraging goals Land-based casino operator Century Casinos (CNTY) re",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/century-casino-q4-2025-earnings.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/century-casinos-operational-profit-jumps-117-but-q4-eps-underwhelms-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Century Casinos Operational Profit Jumps 117% But Q4 EPS Underwhelms",
+        "description": "Century Casino reported a net loss per share of $0.61 in a big miss on analyst estimates, but it is making improvements on operations, plus offloading its Polish business will help it meet deleveraging goals Land-based casino operator Century Casinos (CNTY) re",
+        "datePublished": "2026-03-13T15:01:50Z",
+        "dateModified": "2026-03-13T15:01:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/century-casinos-operational-profit-jumps-117-but-q4-eps-underwhelms-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/century-casino-q4-2025-earnings.jpg?v=3",
+          "caption": "Century Casinos Operational Profit Jumps 117% But Q4 EPS Underwhelms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Century Casino reported a net loss per share of $0.61 in a big miss on analyst estimates, but it is making improvements on operations, plus offloading its Polish business will help it meet deleveraging goals Land-based casino operator Century Casinos (CNTY) released Q4 FY 2025 results showing operational profitability swinging back toward the positive. But its bottom line remains deeply scarred by the massive non-cash impairment charges taken in 2024 and ongoing high leverage. Even though operations improved, CNTY missed the Q4 2025 consensus EPS estimate by $0.15 ($0.61 loss vs $0.46 expected). These persistent misses make analysts wary of catching a falling knife, even though year-over-year EPS was up 79.25%. Still, earnings from operations increased an impressive 117% to $10.4 million. US operations provided the primary tailwind – namely from Caruthersville, Missouri, where the new land-based casino (opened late 2024) drove a 26% revenue increase in that specific market. Additionally, the December 1, 2025, launch of the BetMGM sportsbook (with whom it announced a partnership in May 2025) in Missouri provided a late-quarter boost to the East/Midwest segments.",
+        "dateline": "2026-03-13 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Century Casino reported a net loss per share of $0.61 in a big miss on analyst estimates, but it is making improvements on operations, plus offloading its Polish business will help it meet deleveraging goals"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Land-based casino operator Century Casinos (CNTY) released Q4 FY 2025 results showing operational profitability swinging back toward the positive. But its bottom line remains deeply scarred by the massive non-cash impairment charges taken in 2024 and ongoing high leverage."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Century Casinos Operational Profit Jumps 117% But Q4 EPS Underwhelms",
+            "item": "https://cryptocasinomedia.com/press-releases/century-casinos-operational-profit-jumps-117-but-q4-eps-underwhelms-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42579233",
+    "slug": "century-casinos-operational-profit-jumps-117-but-q4-eps-underwhelms-2026",
+    "title": "Century Casinos Operational Profit Jumps 117% But Q4 EPS Underwhelms",
+    "publishedAt": "2026-03-13T15:01:50Z",
+    "modifiedAt": "2026-03-13T15:01:50Z",
+    "dateline": "2026-03-13 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/117585/century-casinos-operational-profit-jumps-117-but-q4-eps-underwhelms",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/century-casino-q4-2025-earnings.jpg?v=3",
+    "excerpt": "Century Casino reported a net loss per share of $0.61 in a big miss on analyst estimates, but it is making improvements on operations, plus offloading its Polish business will help it meet deleveraging goals Land-based casino operator Century Casinos (CNTY) re",
+    "lede": "Century Casino reported a net loss per share of $0.61 in a big miss on analyst estimates, but it is making improvements on operations, plus offloading its Polish business will help it meet deleveraging goals",
+    "body": [
+      "Century Casino reported a net loss per share of $0.61 in a big miss on analyst estimates, but it is making improvements on operations, plus offloading its Polish business will help it meet deleveraging goals",
+      "Land-based casino operator Century Casinos (CNTY) released Q4 FY 2025 results showing operational profitability swinging back toward the positive. But its bottom line remains deeply scarred by the massive non-cash impairment charges taken in 2024 and ongoing high leverage.",
+      "Even though operations improved, CNTY missed the Q4 2025 consensus EPS estimate by $0.15 ($0.61 loss vs $0.46 expected). These persistent misses make analysts wary of catching a falling knife, even though year-over-year EPS was up 79.25%.",
+      "Still, earnings from operations increased an impressive 117% to $10.4 million.",
+      "US operations provided the primary tailwind – namely from Caruthersville, Missouri, where the new land-based casino (opened late 2024) drove a 26% revenue increase in that specific market.",
+      "Additionally, the December 1, 2025, launch of the BetMGM sportsbook (with whom it announced a partnership in May 2025) in Missouri provided a late-quarter boost to the East/Midwest segments."
+    ]
+  }
+}

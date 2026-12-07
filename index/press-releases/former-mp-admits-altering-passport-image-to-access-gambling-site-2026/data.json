@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/former-mp-admits-altering-passport-image-to-access-gambling-site-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-mp-admits-altering-passport-image-to-access-gambling-site-2026/data.json",
+  "title": "Former MP admits altering passport image to access gambling site — CryptoCasinoMedia",
+  "description": "The offence was linked to an attempt to bypass gambling restrictions during a period of psychological distress.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/f00b483f-95d1-4ad7-a5c0-d7187b20bff6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/former-mp-admits-altering-passport-image-to-access-gambling-site-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Former MP admits altering passport image to access gambling site",
+        "description": "The offence was linked to an attempt to bypass gambling restrictions during a period of psychological distress.",
+        "datePublished": "2026-11-05T11:23:52Z",
+        "dateModified": "2026-11-05T11:23:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/former-mp-admits-altering-passport-image-to-access-gambling-site-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/f00b483f-95d1-4ad7-a5c0-d7187b20bff6.jpg?v=3",
+          "caption": "Former MP admits altering passport image to access gambling site",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The offence was linked to an attempt to bypass gambling restrictions during a period of psychological distress. Former Conservative MP Katie Wallis has admitted digitally altering an image of her passport in order to gain access to an online gambling platform after previously self-excluding through Gamstop. Cardiff Crown Court heard the offence took place during a period of acute psychological distress, with prosecutors describing it as an isolated incident that caused no financial loss to third parties. UK.- Another gambling incident involving a former Conservative MP has caught the attention of media in the UK. Katie Wallis has admitted altering an image of her passport in order to gain access to an online gambling website, after reaching an agreement with prosecutors that led to more serious passport-related charges being dropped. Wallis, who uses female pronouns and was previously known as Jamie Wallis, had been scheduled to stand trial on two counts relating to possession of a false passport and possession of a false passport with improper intent. However, Cardiff Crown Court formally recorded not guilty verdicts on those charges after Wallis pleaded guilty to a newly introduced offence under the Computer Misuse Act . The former Bridgend MP , who served from 2019 to 2024, was handed a nine-month conditional discharge. Prosecutor Richard Posner told the court that Wallis had a “recognised gambling problem” and had previously sought to address it by registering with the Gamstop self-exclusion system. The court heard that in April 2022, while experiencing what was described as “acute psychiatric distress”, Wallis digitally altered the date on an image of her own passport using her personal computer in order to open access to an online gambling platform. It was stated that Wallis possessed a legitimate physical passport that had “not been altered or tampered with” and had not “attempted to use an image of anyone else”.",
+        "dateline": "2026-11-05 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The offence was linked to an attempt to bypass gambling restrictions during a period of psychological distress."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Former Conservative MP Katie Wallis has admitted digitally altering an image of her passport in order to gain access to an online gambling platform after previously self-excluding through Gamstop. Cardiff Crown Court heard the offence took place during a period of acute psychological distress, with prosecutors describing it as an isolated incident that caused no financial loss to third parties."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Former MP admits altering passport image to access gambling site",
+            "item": "https://cryptocasinomedia.com/press-releases/former-mp-admits-altering-passport-image-to-access-gambling-site-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8966032",
+    "slug": "former-mp-admits-altering-passport-image-to-access-gambling-site-2026",
+    "title": "Former MP admits altering passport image to access gambling site",
+    "publishedAt": "2026-11-05T11:23:52Z",
+    "modifiedAt": "2026-11-05T11:23:52Z",
+    "dateline": "2026-11-05 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/katie-wallis-gambling-passport-image",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/f00b483f-95d1-4ad7-a5c0-d7187b20bff6.jpg?v=3",
+    "excerpt": "The offence was linked to an attempt to bypass gambling restrictions during a period of psychological distress.",
+    "lede": "The offence was linked to an attempt to bypass gambling restrictions during a period of psychological distress.",
+    "body": [
+      "The offence was linked to an attempt to bypass gambling restrictions during a period of psychological distress.",
+      "Former Conservative MP Katie Wallis has admitted digitally altering an image of her passport in order to gain access to an online gambling platform after previously self-excluding through Gamstop. Cardiff Crown Court heard the offence took place during a period of acute psychological distress, with prosecutors describing it as an isolated incident that caused no financial loss to third parties.",
+      "UK.- Another gambling incident involving a former Conservative MP has caught the attention of media in the UK. Katie Wallis has admitted altering an image of her passport in order to gain access to an online gambling website, after reaching an agreement with prosecutors that led to more serious passport-related charges being dropped.",
+      "Wallis, who uses female pronouns and was previously known as Jamie Wallis, had been scheduled to stand trial on two counts relating to possession of a false passport and possession of a false passport with improper intent. However, Cardiff Crown Court formally recorded not guilty verdicts on those charges after Wallis pleaded guilty to a newly introduced offence under the Computer Misuse Act .",
+      "The former Bridgend MP , who served from 2019 to 2024, was handed a nine-month conditional discharge. Prosecutor Richard Posner told the court that Wallis had a “recognised gambling problem” and had previously sought to address it by registering with the Gamstop self-exclusion system.",
+      "The court heard that in April 2022, while experiencing what was described as “acute psychiatric distress”, Wallis digitally altered the date on an image of her own passport using her personal computer in order to open access to an online gambling platform. It was stated that Wallis possessed a legitimate physical passport that had “not been altered or tampered with” and had not “attempted to use an image of anyone else”."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sigma-world-2027-returns-to-rome-in-may-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sigma-world-2027-returns-to-rome-in-may-2026/data.json",
+  "title": "SiGMA World 2027 returns to Rome in May — CryptoCasinoMedia",
+  "description": "SiGMA expects 35,000 delegates at its third Rome edition, with expanded outdoor space, multi-vertical crossover opportunities and early-bird ticket savings.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/SiGMA-World-2026-SiGMA-South-Asia-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sigma-world-2027-returns-to-rome-in-may-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SiGMA World 2027 returns to Rome in May",
+        "description": "SiGMA expects 35,000 delegates at its third Rome edition, with expanded outdoor space, multi-vertical crossover opportunities and early-bird ticket savings.",
+        "datePublished": "2026-11-10T11:03:04Z",
+        "dateModified": "2026-11-10T11:03:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sigma-world-2027-returns-to-rome-in-may-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/SiGMA-World-2026-SiGMA-South-Asia-2026.jpg?v=3",
+          "caption": "SiGMA World 2027 returns to Rome in May",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "SiGMA expects 35,000 delegates at its third Rome edition, with expanded outdoor space, multi-vertical crossover opportunities and early-bird ticket savings. Press release.- SiGMA has confirmed its return to Rome for a third edition in 2027, marking another notch in its global events calendar. SiGMA World 2027 is set to take place in May, with the Summit hosted once again at the Fiera Roma exhibition centre. The SiGMA World Summit concluded its second edition in Rome last week, bringing together 31,000 delegates from across the globe for a four-day festival packed with high-level networking, debate, and workshops across five expert-led conference stages, plus an exhibition spanning eight halls. 2027 is expected to match this year’s hype, bringing both scale and substance to a significantly expanded footprint. 35,000 delegates can expect to tap into multi-vertical opportunities, with sister brands AIBC, AGS, and Fx.world bringing invaluable crossover opportunities in frontier tech, affiliate marketing, and fintech for businesses looking to explore new areas of interest. This will be especially relevant as tech such as AI continues to grow in importance. Meanwhile, crypto is becoming more prevalent in gaming, with crypto casinos on the rise.",
+        "dateline": "2026-11-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SiGMA expects 35,000 delegates at its third Rome edition, with expanded outdoor space, multi-vertical crossover opportunities and early-bird ticket savings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- SiGMA has confirmed its return to Rome for a third edition in 2027, marking another notch in its global events calendar. SiGMA World 2027 is set to take place in May, with the Summit hosted once again at the Fiera Roma exhibition centre."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SiGMA World 2027 returns to Rome in May",
+            "item": "https://cryptocasinomedia.com/press-releases/sigma-world-2027-returns-to-rome-in-may-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88376138",
+    "slug": "sigma-world-2027-returns-to-rome-in-may-2026",
+    "title": "SiGMA World 2027 returns to Rome in May",
+    "publishedAt": "2026-11-10T11:03:04Z",
+    "modifiedAt": "2026-11-10T11:03:04Z",
+    "dateline": "2026-11-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sigma-world-2027-rome-may",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/SiGMA-World-2026-SiGMA-South-Asia-2026.jpg?v=3",
+    "excerpt": "SiGMA expects 35,000 delegates at its third Rome edition, with expanded outdoor space, multi-vertical crossover opportunities and early-bird ticket savings.",
+    "lede": "SiGMA expects 35,000 delegates at its third Rome edition, with expanded outdoor space, multi-vertical crossover opportunities and early-bird ticket savings.",
+    "body": [
+      "SiGMA expects 35,000 delegates at its third Rome edition, with expanded outdoor space, multi-vertical crossover opportunities and early-bird ticket savings.",
+      "Press release.- SiGMA has confirmed its return to Rome for a third edition in 2027, marking another notch in its global events calendar. SiGMA World 2027 is set to take place in May, with the Summit hosted once again at the Fiera Roma exhibition centre.",
+      "The SiGMA World Summit concluded its second edition in Rome last week, bringing together 31,000 delegates from across the globe for a four-day festival packed with high-level networking, debate, and workshops across five expert-led conference stages, plus an exhibition spanning eight halls.",
+      "2027 is expected to match this year’s hype, bringing both scale and substance to a significantly expanded footprint.",
+      "35,000 delegates can expect to tap into multi-vertical opportunities, with sister brands AIBC, AGS, and Fx.world bringing invaluable crossover opportunities in frontier tech, affiliate marketing, and fintech for businesses looking to explore new areas of interest.",
+      "This will be especially relevant as tech such as AI continues to grow in importance. Meanwhile, crypto is becoming more prevalent in gaming, with crypto casinos on the rise."
+    ]
+  }
+}

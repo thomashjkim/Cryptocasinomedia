@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/andy-cunningham-joins-the-twelve-member-judging-panel-for-the-2027-rtg-global-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/andy-cunningham-joins-the-twelve-member-judging-panel-for-the-2027-rtg-global-2026/data.json",
+  "title": "Andy Cunningham joins the twelve-member judging panel for the 2027 RTG Global Awards — CryptoCasinoMedia",
+  "description": "The 2027 awards double their categories to 12, adding recognition for sports integrity, black market disruption and gambling harm prevention.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Regulating-the-Game-Sydney-27-900x600-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/andy-cunningham-joins-the-twelve-member-judging-panel-for-the-2027-rtg-global-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Andy Cunningham joins the twelve-member judging panel for the 2027 RTG Global Awards",
+        "description": "The 2027 awards double their categories to 12, adding recognition for sports integrity, black market disruption and gambling harm prevention.",
+        "datePublished": "2026-10-20T11:07:00Z",
+        "dateModified": "2026-10-20T11:07:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/andy-cunningham-joins-the-twelve-member-judging-panel-for-the-2027-rtg-global-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Regulating-the-Game-Sydney-27-900x600-1.jpg?v=3",
+          "caption": "Andy Cunningham joins the twelve-member judging panel for the 2027 RTG Global Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The 2027 awards double their categories to 12, adding recognition for sports integrity, black market disruption and gambling harm prevention. Press release.- Regulating the Game has appointed sports integrity specialist Andy Cunningham to the judging panel for the 2027 RTG Global Awards, strengthening the expertise assessing work across gambling regulation, compliance and market integrity. The expanded programme introduces six new categories, reflecting industry priorities including gambling harm prevention, illegal market disruption and the protection of sports and wagering integrity. Nominations close on December 21, 2026. Finalists will be announced on February 1, 2027 and winners recognised at the RTG Global Awards Gala Dinner on the evening of March 9, 2027, the second night of the conference. Andy Cunningham has more than 20 years’ experience in sports integrity and has supported sporting bodies, law enforcement agencies, betting regulators and wagering operators around the world in the prevention, detection and investigation of integrity issues and match-fixing. He is principal at Praxis Integrity, assisting the sports and wagering industries to protect their stakeholders from integrity threats and gambling harm. He previously led Sportradar’s Integrity Services Partnerships Team for over a decade, working closely with sporting bodies and government agencies globally, including the US major leagues and college sports organisations, Australia’s largest sporting codes, international federations and leading esports publishers. Before Sportradar, he spent ten years heading up Betfair’s integrity team, overseeing the systems and processes used to monitor wagering patterns, identify suspicious activity and report findings to regulators and sports. He has acted as an expert witness in match-fixing disciplinary proceedings and criminal court cases , and has testified in US state legislative hearings on sports betting regulation and integrity best practice. He has served on International Olympic Committee, United Nations and Australian government expert working groups on countering corruption in sport.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The 2027 awards double their categories to 12, adding recognition for sports integrity, black market disruption and gambling harm prevention."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Regulating the Game has appointed sports integrity specialist Andy Cunningham to the judging panel for the 2027 RTG Global Awards, strengthening the expertise assessing work across gambling regulation, compliance and market integrity. The expanded programme introduces six new categories, reflecting industry priorities including gambling harm prevention, illegal market disruption and the protection of sports and wagering integrity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Andy Cunningham joins the twelve-member judging panel for the 2027 RTG Global Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/andy-cunningham-joins-the-twelve-member-judging-panel-for-the-2027-rtg-global-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94894917",
+    "slug": "andy-cunningham-joins-the-twelve-member-judging-panel-for-the-2027-rtg-global-2026",
+    "title": "Andy Cunningham joins the twelve-member judging panel for the 2027 RTG Global Awards",
+    "publishedAt": "2026-10-20T11:07:00Z",
+    "modifiedAt": "2026-10-20T11:07:00Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/rtg-global-awards-judging-panel",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Regulating-the-Game-Sydney-27-900x600-1.jpg?v=3",
+    "excerpt": "The 2027 awards double their categories to 12, adding recognition for sports integrity, black market disruption and gambling harm prevention.",
+    "lede": "The 2027 awards double their categories to 12, adding recognition for sports integrity, black market disruption and gambling harm prevention.",
+    "body": [
+      "The 2027 awards double their categories to 12, adding recognition for sports integrity, black market disruption and gambling harm prevention.",
+      "Press release.- Regulating the Game has appointed sports integrity specialist Andy Cunningham to the judging panel for the 2027 RTG Global Awards, strengthening the expertise assessing work across gambling regulation, compliance and market integrity. The expanded programme introduces six new categories, reflecting industry priorities including gambling harm prevention, illegal market disruption and the protection of sports and wagering integrity.",
+      "Nominations close on December 21, 2026. Finalists will be announced on February 1, 2027 and winners recognised at the RTG Global Awards Gala Dinner on the evening of March 9, 2027, the second night of the conference.",
+      "Andy Cunningham has more than 20 years’ experience in sports integrity and has supported sporting bodies, law enforcement agencies, betting regulators and wagering operators around the world in the prevention, detection and investigation of integrity issues and match-fixing.",
+      "He is principal at Praxis Integrity, assisting the sports and wagering industries to protect their stakeholders from integrity threats and gambling harm. He previously led Sportradar’s Integrity Services Partnerships Team for over a decade, working closely with sporting bodies and government agencies globally, including the US major leagues and college sports organisations, Australia’s largest sporting codes, international federations and leading esports publishers. Before Sportradar, he spent ten years heading up Betfair’s integrity team, overseeing the systems and processes used to monitor wagering patterns, identify suspicious activity and report findings to regulators and sports.",
+      "He has acted as an expert witness in match-fixing disciplinary proceedings and criminal court cases , and has testified in US state legislative hearings on sports betting regulation and integrity best practice. He has served on International Olympic Committee, United Nations and Australian government expert working groups on countering corruption in sport."
+    ]
+  }
+}

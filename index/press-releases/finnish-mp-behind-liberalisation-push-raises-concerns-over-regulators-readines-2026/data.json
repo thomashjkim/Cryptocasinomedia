@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/finnish-mp-behind-liberalisation-push-raises-concerns-over-regulators-readines-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnish-mp-behind-liberalisation-push-raises-concerns-over-regulators-readines-2026/data.json",
+  "title": "Finnish MP behind liberalisation push raises concerns over regulator’s readiness — CryptoCasinoMedia",
+  "description": "Finnish MP Sinuhe Wallinheimo has expressed uncertainty about regulator readiness but reaffirmed his confidence in market liberalisation as the right thing to do for players and for tax revenue.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/finnish-mp-sinuhe-wallinheimo.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/finnish-mp-behind-liberalisation-push-raises-concerns-over-regulators-readines-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Finnish MP behind liberalisation push raises concerns over regulator’s readiness",
+        "description": "Finnish MP Sinuhe Wallinheimo has expressed uncertainty about regulator readiness but reaffirmed his confidence in market liberalisation as the right thing to do for players and for tax revenue.",
+        "datePublished": "2026-11-06T11:17:13Z",
+        "dateModified": "2026-11-06T11:17:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/finnish-mp-behind-liberalisation-push-raises-concerns-over-regulators-readines-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/finnish-mp-sinuhe-wallinheimo.png?v=3",
+          "caption": "Finnish MP behind liberalisation push raises concerns over regulator’s readiness",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Finnish Member of Parliament Sinuhe Wallinheimo of the ruling National Coalition Party has expressed concern to iGB about regulator readiness as the market draws nearer to opening. Speaking to iGB on the sidelines of SiGMA Rome, Wallinheimo noted that the authority is still in the process of being established despite the market opening on 1 July 2027 . “We don’t have the authority set up yet,” Wallinheimo warned. He was one of the driving forces pushing for the new regulatory structure even before the latest elections. “Market launch is in less than a year’s time. If you are only starting it now, what will be the end result? I don’t know.” The day the market opens, responsibility for regulating gambling will pass from the National Police Board, which is currently processing licence applications , to a new unit within the Finnish Supervisory Agency. This unit is currently being set up and hiring is ongoing, Wallinheimo said. The new authority will not just take on supervision of the newly liberalised online market and all other forms of gambling but will also take over processing licence applications. B2C licence applications will remain open while a B2B supplier licensing window will open on 1 July 2027. The market launch has already been pushed back to 1 July 2027 from an earlier date, with reports suggesting this was due to a shortage of staff in the supervisory agency. Wallinheimo is not alone in showing concern. In a recent op-ed , Finnish compliance lawyer and market expert Antti Koivula also argued that despite thorough preparations, the brand-new regulator may not be fully prepared for the scale of the task ahead.",
+        "dateline": "2026-11-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Finnish Member of Parliament Sinuhe Wallinheimo of the ruling National Coalition Party has expressed concern to iGB about regulator readiness as the market draws nearer to opening."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking to iGB on the sidelines of SiGMA Rome, Wallinheimo noted that the authority is still in the process of being established despite the market opening on 1 July 2027 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Finnish MP behind liberalisation push raises concerns over regulator’s readiness",
+            "item": "https://cryptocasinomedia.com/press-releases/finnish-mp-behind-liberalisation-push-raises-concerns-over-regulators-readines-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-27226252",
+    "slug": "finnish-mp-behind-liberalisation-push-raises-concerns-over-regulators-readines-2026",
+    "title": "Finnish MP behind liberalisation push raises concerns over regulator’s readiness",
+    "publishedAt": "2026-11-06T11:17:13Z",
+    "modifiedAt": "2026-11-06T11:17:13Z",
+    "dateline": "2026-11-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/regulator-ready-finland-gambling-reform-interview-sinuhe-wallinheimo/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/finnish-mp-sinuhe-wallinheimo.png?v=3",
+    "excerpt": "Finnish MP Sinuhe Wallinheimo has expressed uncertainty about regulator readiness but reaffirmed his confidence in market liberalisation as the right thing to do for players and for tax revenue.",
+    "lede": "Finnish Member of Parliament Sinuhe Wallinheimo of the ruling National Coalition Party has expressed concern to iGB about regulator readiness as the market draws nearer to opening.",
+    "body": [
+      "Finnish Member of Parliament Sinuhe Wallinheimo of the ruling National Coalition Party has expressed concern to iGB about regulator readiness as the market draws nearer to opening.",
+      "Speaking to iGB on the sidelines of SiGMA Rome, Wallinheimo noted that the authority is still in the process of being established despite the market opening on 1 July 2027 .",
+      "“We don’t have the authority set up yet,” Wallinheimo warned. He was one of the driving forces pushing for the new regulatory structure even before the latest elections. “Market launch is in less than a year’s time. If you are only starting it now, what will be the end result? I don’t know.”",
+      "The day the market opens, responsibility for regulating gambling will pass from the National Police Board, which is currently processing licence applications , to a new unit within the Finnish Supervisory Agency. This unit is currently being set up and hiring is ongoing, Wallinheimo said.",
+      "The new authority will not just take on supervision of the newly liberalised online market and all other forms of gambling but will also take over processing licence applications. B2C licence applications will remain open while a B2B supplier licensing window will open on 1 July 2027.",
+      "The market launch has already been pushed back to 1 July 2027 from an earlier date, with reports suggesting this was due to a shortage of staff in the supervisory agency. Wallinheimo is not alone in showing concern. In a recent op-ed , Finnish compliance lawyer and market expert Antti Koivula also argued that despite thorough preparations, the brand-new regulator may not be fully prepared for the scale of the task ahead."
+    ]
+  }
+}

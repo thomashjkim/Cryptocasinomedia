@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-las-vegas-project-as-financing-pressure-mounts-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-las-vegas-project-as-financing-pressure-mounts-2026/data.json",
+  "title": "Bally’s Could Sell Las Vegas Project as Financing Pressure Mounts — CryptoCasinoMedia",
+  "description": "An unidentified buyer has reportedly expressed interest in Bally’s project adjacent to the A’s ballpark. A deal must be struck before Thursday. Bally’s Corporation could sell its planned Las Vegas development surrounding the Athletics’ new ballpark, potentiall",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/ballys-las-vegas-project-potential-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-las-vegas-project-as-financing-pressure-mounts-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Could Sell Las Vegas Project as Financing Pressure Mounts",
+        "description": "An unidentified buyer has reportedly expressed interest in Bally’s project adjacent to the A’s ballpark. A deal must be struck before Thursday. Bally’s Corporation could sell its planned Las Vegas development surrounding the Athletics’ new ballpark, potentiall",
+        "datePublished": "2026-08-19T12:34:55Z",
+        "dateModified": "2026-08-19T12:34:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-las-vegas-project-as-financing-pressure-mounts-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/ballys-las-vegas-project-potential-.jpg?v=3",
+          "caption": "Bally’s Could Sell Las Vegas Project as Financing Pressure Mounts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "An unidentified buyer has reportedly expressed interest in Bally’s project adjacent to the A’s ballpark. A deal must be struck before Thursday. Bally’s Corporation could sell its planned Las Vegas development surrounding the Athletics’ new ballpark, potentially providing the casino operator with another source of capital as it faces growing financing requirements across its major projects. An unidentified buyer has expressed interest in acquiring Bally’s 26-acre mixed-use development at the site of the former Tropicana Las Vegas, according to the Las Vegas Review-Journal . There was no imminent deal at the time of the Review-Journal report. The parties must reach one before Thursday’s Las Vegas Stadium Authority meeting to keep the first phase on schedule for a 2028 opening alongside the A’s ballpark. During the meeting, Bally’s, the A’s, and the landlord, Gaming and Leisure Properties (GLPI), must provide an update on developments. If no agreement is reached before the meeting, Bally’s is prepared to proceed with the development itself, a source told the Review-Journal. Phase 1 plans include a multilevel podium on the northwest portion of the site, with three levels of parking topped by a plaza featuring retail, entertainment and dining options. The development would also feature the main entrance to the stadium.",
+        "dateline": "2026-08-19 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An unidentified buyer has reportedly expressed interest in Bally’s project adjacent to the A’s ballpark. A deal must be struck before Thursday."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s Corporation could sell its planned Las Vegas development surrounding the Athletics’ new ballpark, potentially providing the casino operator with another source of capital as it faces growing financing requirements across its major projects."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Could Sell Las Vegas Project as Financing Pressure Mounts",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-las-vegas-project-as-financing-pressure-mounts-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36875588",
+    "slug": "ballys-could-sell-las-vegas-project-as-financing-pressure-mounts-2026",
+    "title": "Bally’s Could Sell Las Vegas Project as Financing Pressure Mounts",
+    "publishedAt": "2026-08-19T12:34:55Z",
+    "modifiedAt": "2026-08-19T12:34:55Z",
+    "dateline": "2026-08-19 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/188057/ballys-las-vegas-project-sale-financing-pressure",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/ballys-las-vegas-project-potential-.jpg?v=3",
+    "excerpt": "An unidentified buyer has reportedly expressed interest in Bally’s project adjacent to the A’s ballpark. A deal must be struck before Thursday. Bally’s Corporation could sell its planned Las Vegas development surrounding the Athletics’ new ballpark, potentiall",
+    "lede": "An unidentified buyer has reportedly expressed interest in Bally’s project adjacent to the A’s ballpark. A deal must be struck before Thursday.",
+    "body": [
+      "An unidentified buyer has reportedly expressed interest in Bally’s project adjacent to the A’s ballpark. A deal must be struck before Thursday.",
+      "Bally’s Corporation could sell its planned Las Vegas development surrounding the Athletics’ new ballpark, potentially providing the casino operator with another source of capital as it faces growing financing requirements across its major projects.",
+      "An unidentified buyer has expressed interest in acquiring Bally’s 26-acre mixed-use development at the site of the former Tropicana Las Vegas, according to the Las Vegas Review-Journal .",
+      "There was no imminent deal at the time of the Review-Journal report. The parties must reach one before Thursday’s Las Vegas Stadium Authority meeting to keep the first phase on schedule for a 2028 opening alongside the A’s ballpark. During the meeting, Bally’s, the A’s, and the landlord, Gaming and Leisure Properties (GLPI), must provide an update on developments.",
+      "If no agreement is reached before the meeting, Bally’s is prepared to proceed with the development itself, a source told the Review-Journal.",
+      "Phase 1 plans include a multilevel podium on the northwest portion of the site, with three levels of parking topped by a plaza featuring retail, entertainment and dining options. The development would also feature the main entrance to the stadium."
+    ]
+  }
+}

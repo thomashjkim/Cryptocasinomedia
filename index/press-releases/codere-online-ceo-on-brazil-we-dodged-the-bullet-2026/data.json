@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-on-brazil-we-dodged-the-bullet-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-on-brazil-we-dodged-the-bullet-2026/data.json",
+  "title": "Codere Online CEO on Brazil: ‘We dodged the bullet’ — CryptoCasinoMedia",
+  "description": "Brazil’s betting ban has vindicated Codere Online’s cautious approach, but the company still sees opportunities across Latin America.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/profile-photo-of-aviv-sher-e1778843276344.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-on-brazil-we-dodged-the-bullet-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Codere Online CEO on Brazil: ‘We dodged the bullet’",
+        "description": "Brazil’s betting ban has vindicated Codere Online’s cautious approach, but the company still sees opportunities across Latin America.",
+        "datePublished": "2026-10-20T07:06:10Z",
+        "dateModified": "2026-10-20T07:06:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-on-brazil-we-dodged-the-bullet-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/profile-photo-of-aviv-sher-e1778843276344.jpg?v=3",
+          "caption": "Codere Online CEO on Brazil: ‘We dodged the bullet’",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Aviv Sher – CEO for Nasdaq-listed operator Codere Online – has long preached a cautious approach to expansion into new markets. With Brazil’s licensed sector now shut down, he tells iGB how that measured strategy has helped the company to avoid a costly misstep. The launch of Brazil’s regulated market at the start of 2025 was seen as a seismic moment, as a sports-loving nation of over 200 million people opened its doors to licensed online gambling. International companies looked to get in on the act. Flutter, Entain and Betano all had a licensed presence, with the former doing so by acquiring a 56% stake in the Betnacional owner NSX Group in a deal worth upwards of $350 million. However, while other global operators flocked to Brazil, Sher and Codere Online remained steadfast in stating that while the opportunity interested them, the financial outlay and potential for regulatory instability meant they were keeping the market at arm’s length. That decision looks to have paid off for Codere Online. In late September, Brazil’s President Luiz Inácio Lula da Silva banned the licensed sector, closing a market that was projected to contribute up to BRL16 billion ($3.18 billion) in tax to government coffers by the end of 2026. Sher believes Codere Online was right to stay out of Brazil, citing regulatory instability and uncertainty over taxes. He argues that changes affecting the market threaten operators that invested heavily in anticipation of a more predictable regulatory environment.",
+        "dateline": "2026-10-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aviv Sher – CEO for Nasdaq-listed operator Codere Online – has long preached a cautious approach to expansion into new markets. With Brazil’s licensed sector now shut down, he tells iGB how that measured strategy has helped the company to avoid a costly misstep."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The launch of Brazil’s regulated market at the start of 2025 was seen as a seismic moment, as a sports-loving nation of over 200 million people opened its doors to licensed online gambling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Codere Online CEO on Brazil: ‘We dodged the bullet’",
+            "item": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-on-brazil-we-dodged-the-bullet-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81435066",
+    "slug": "codere-online-ceo-on-brazil-we-dodged-the-bullet-2026",
+    "title": "Codere Online CEO on Brazil: ‘We dodged the bullet’",
+    "publishedAt": "2026-10-20T07:06:10Z",
+    "modifiedAt": "2026-10-20T07:06:10Z",
+    "dateline": "2026-10-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/aviv-sher-codere-online-dodged-bullet-brazil/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/profile-photo-of-aviv-sher-e1778843276344.jpg?v=3",
+    "excerpt": "Brazil’s betting ban has vindicated Codere Online’s cautious approach, but the company still sees opportunities across Latin America.",
+    "lede": "Aviv Sher – CEO for Nasdaq-listed operator Codere Online – has long preached a cautious approach to expansion into new markets. With Brazil’s licensed sector now shut down, he tells iGB how that measured strategy has helped the company to avoid a costly misstep.",
+    "body": [
+      "Aviv Sher – CEO for Nasdaq-listed operator Codere Online – has long preached a cautious approach to expansion into new markets. With Brazil’s licensed sector now shut down, he tells iGB how that measured strategy has helped the company to avoid a costly misstep.",
+      "The launch of Brazil’s regulated market at the start of 2025 was seen as a seismic moment, as a sports-loving nation of over 200 million people opened its doors to licensed online gambling.",
+      "International companies looked to get in on the act. Flutter, Entain and Betano all had a licensed presence, with the former doing so by acquiring a 56% stake in the Betnacional owner NSX Group in a deal worth upwards of $350 million.",
+      "However, while other global operators flocked to Brazil, Sher and Codere Online remained steadfast in stating that while the opportunity interested them, the financial outlay and potential for regulatory instability meant they were keeping the market at arm’s length.",
+      "That decision looks to have paid off for Codere Online. In late September, Brazil’s President Luiz Inácio Lula da Silva banned the licensed sector, closing a market that was projected to contribute up to BRL16 billion ($3.18 billion) in tax to government coffers by the end of 2026.",
+      "Sher believes Codere Online was right to stay out of Brazil, citing regulatory instability and uncertainty over taxes. He argues that changes affecting the market threaten operators that invested heavily in anticipation of a more predictable regulatory environment."
+    ]
+  }
+}

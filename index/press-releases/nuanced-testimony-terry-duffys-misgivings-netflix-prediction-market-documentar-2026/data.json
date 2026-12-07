@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nuanced-testimony-terry-duffys-misgivings-netflix-prediction-market-documentar-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuanced-testimony-terry-duffys-misgivings-netflix-prediction-market-documentar-2026/data.json",
+  "title": "Nuanced Testimony, Terry Duffy’s Misgivings, Netflix Prediction Market Documentary Highlight This Week’s Gambling Industry Bingos & Busts — CryptoCasinoMedia",
+  "description": "Testimony before a House subcommittee ends up on either side of our weekly ledger, as we recap top headlines from the gambling industry this week. With the World Cup in our rearview mirror and football season still a few weeks away, sports bettors and bookmake",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nuanced-testimony-terry-duffys-misgivings-netflix-prediction-market-documentar-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nuanced Testimony, Terry Duffy’s Misgivings, Netflix Prediction Market Documentary Highlight This Week’s Gambling Industry Bingos & Busts",
+        "description": "Testimony before a House subcommittee ends up on either side of our weekly ledger, as we recap top headlines from the gambling industry this week. With the World Cup in our rearview mirror and football season still a few weeks away, sports bettors and bookmake",
+        "datePublished": "2026-07-24T17:53:03Z",
+        "dateModified": "2026-07-24T17:53:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nuanced-testimony-terry-duffys-misgivings-netflix-prediction-market-documentar-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+          "caption": "Nuanced Testimony, Terry Duffy’s Misgivings, Netflix Prediction Market Documentary Highlight This Week’s Gambling Industry Bingos & Busts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Testimony before a House subcommittee ends up on either side of our weekly ledger, as we recap top headlines from the gambling industry this week. With the World Cup in our rearview mirror and football season still a few weeks away, sports bettors and bookmakers are able to take a bit of a summer breather. The gambling industry, though, knows no such breaks these days, particularly as it pertains to prediction markets. States keep trying to defend their turf, and the competitive landscape continues to take shape. Yes, the global soccer tournament has dominated this space for the last month-and-a-half, but with all the chips counted, we’ll try to put a bow on just how big the event was from a betting perspective. Elsewhere, Kalshi suffers its latest loss in court, the CME/FanDuel partnership goes sideways, and Netflix is set to debut a documentary about prediction markets . Let’s start our review of the week, though, with a few observations from Tuesday’s congressional hearing: While there is too much to unpack here from testimony before the US House Agriculture Subcommittee on Commodity Markets, Digital Assets, and Rural Development, we applaud Robert Schwartz for his measured point of view about prediction markets. The former CFTC General Counsel, now a partner in the Commodities & Derivatives Practice at Morgan, Lewis & Bockius, acknowledged that financial exchanges offering sports contracts is a new concept but stressed debate over certain asset classes has occurred throughout history. Futures and options, he noted, have often been characterized as gambling. He didn’t necessarily love the CFTC’s “extraordinary flex” in directing Kalshi to defy a Michigan state court order , but, “In a more fundamental sense,” Schwartz said, “we have been here before,many times, literally over the course of centuries.”",
+        "dateline": "2026-07-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Testimony before a House subcommittee ends up on either side of our weekly ledger, as we recap top headlines from the gambling industry this week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With the World Cup in our rearview mirror and football season still a few weeks away, sports bettors and bookmakers are able to take a bit of a summer breather. The gambling industry, though, knows no such breaks these days, particularly as it pertains to prediction markets. States keep trying to defend their turf, and the competitive landscape continues to take shape."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nuanced Testimony, Terry Duffy’s Misgivings, Netflix Prediction Market Documentary Highlight This Week’s Gambling Industry Bingos & Busts",
+            "item": "https://cryptocasinomedia.com/press-releases/nuanced-testimony-terry-duffys-misgivings-netflix-prediction-market-documentar-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-473031",
+    "slug": "nuanced-testimony-terry-duffys-misgivings-netflix-prediction-market-documentar-2026",
+    "title": "Nuanced Testimony, Terry Duffy’s Misgivings, Netflix Prediction Market Documentary Highlight This Week’s Gambling Industry Bingos & Busts",
+    "publishedAt": "2026-07-24T17:53:03Z",
+    "modifiedAt": "2026-07-24T17:53:03Z",
+    "dateline": "2026-07-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/178719/congressional-testimony-terry-duffy-netflix-prediction-market-documentary",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+    "excerpt": "Testimony before a House subcommittee ends up on either side of our weekly ledger, as we recap top headlines from the gambling industry this week. With the World Cup in our rearview mirror and football season still a few weeks away, sports bettors and bookmake",
+    "lede": "Testimony before a House subcommittee ends up on either side of our weekly ledger, as we recap top headlines from the gambling industry this week.",
+    "body": [
+      "Testimony before a House subcommittee ends up on either side of our weekly ledger, as we recap top headlines from the gambling industry this week.",
+      "With the World Cup in our rearview mirror and football season still a few weeks away, sports bettors and bookmakers are able to take a bit of a summer breather. The gambling industry, though, knows no such breaks these days, particularly as it pertains to prediction markets. States keep trying to defend their turf, and the competitive landscape continues to take shape.",
+      "Yes, the global soccer tournament has dominated this space for the last month-and-a-half, but with all the chips counted, we’ll try to put a bow on just how big the event was from a betting perspective.",
+      "Elsewhere, Kalshi suffers its latest loss in court, the CME/FanDuel partnership goes sideways, and Netflix is set to debut a documentary about prediction markets .",
+      "Let’s start our review of the week, though, with a few observations from Tuesday’s congressional hearing:",
+      "While there is too much to unpack here from testimony before the US House Agriculture Subcommittee on Commodity Markets, Digital Assets, and Rural Development, we applaud Robert Schwartz for his measured point of view about prediction markets. The former CFTC General Counsel, now a partner in the Commodities & Derivatives Practice at Morgan, Lewis & Bockius, acknowledged that financial exchanges offering sports contracts is a new concept but stressed debate over certain asset classes has occurred throughout history. Futures and options, he noted, have often been characterized as gambling. He didn’t necessarily love the CFTC’s “extraordinary flex” in directing Kalshi to defy a Michigan state court order , but, “In a more fundamental sense,” Schwartz said, “we have been here before,many times, literally over the course of centuries.”"
+    ]
+  }
+}

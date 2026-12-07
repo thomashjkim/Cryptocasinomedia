@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/data.json",
+  "title": "Entain asserts free-to-play app will “become part of football fans’ weekly routine” — CryptoCasinoMedia",
+  "description": "Ladbrokes Coral and bwin parent company Entain is testing its skills in the free-to-play games space with the launch of a new app, Seven, in the UK. The FTSE 100 group’s new product is football-focused, with the firm aiming to keep momentum running from the FI",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Bruno-Fernandez-playing-for-Manchester-united.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain asserts free-to-play app will “become part of football fans’ weekly routine”",
+        "description": "Ladbrokes Coral and bwin parent company Entain is testing its skills in the free-to-play games space with the launch of a new app, Seven, in the UK. The FTSE 100 group’s new product is football-focused, with the firm aiming to keep momentum running from the FI",
+        "datePublished": "2026-08-11T11:05:00Z",
+        "dateModified": "2026-08-11T11:05:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Bruno-Fernandez-playing-for-Manchester-united.jpg?v=3",
+          "caption": "Entain asserts free-to-play app will “become part of football fans’ weekly routine”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ladbrokes Coral and bwin parent company Entain is testing its skills in the free-to-play games space with the launch of a new app, Seven , in the UK. The FTSE 100 group’s new product is football-focused, with the firm aiming to keep momentum running from the FIFA World Cup while also noting changing betting behaviour during the tournament. Seven’s launch comes ahead of the return of Premier League football on 21 August and EFL football on 14 August. Entain seems confident that betting trends seen in the World Cup will continue into the domestic season. A particularly notable trend was a customer preference towards individual player markets. The group noted that anytime goalscorer betting volume across its brands quadrupled during the 2026 World Cup when compared to the 2022 tournament. It has also developed the brand with a specific age bracket in mind, the 25-35 category. This “digitally native” demographic has shown a preference towards player-led fandom, according to Entain’s research, and may be more inclined to fantasy-style games. “Seven is a great example of how Entain can innovate at pace,” said Bejay Patel , Entain’s UK Managing Director.",
+        "dateline": "2026-08-11 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ladbrokes Coral and bwin parent company Entain is testing its skills in the free-to-play games space with the launch of a new app, Seven , in the UK."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The FTSE 100 group’s new product is football-focused, with the firm aiming to keep momentum running from the FIFA World Cup while also noting changing betting behaviour during the tournament."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain asserts free-to-play app will “become part of football fans’ weekly routine”",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42269020",
+    "slug": "entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026",
+    "title": "Entain asserts free-to-play app will “become part of football fans’ weekly routine”",
+    "publishedAt": "2026-08-11T11:05:00Z",
+    "modifiedAt": "2026-08-11T11:05:00Z",
+    "dateline": "2026-08-11 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/11/entain-fantasy-football/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Bruno-Fernandez-playing-for-Manchester-united.jpg?v=3",
+    "excerpt": "Ladbrokes Coral and bwin parent company Entain is testing its skills in the free-to-play games space with the launch of a new app, Seven, in the UK. The FTSE 100 group’s new product is football-focused, with the firm aiming to keep momentum running from the FI",
+    "lede": "Ladbrokes Coral and bwin parent company Entain is testing its skills in the free-to-play games space with the launch of a new app, Seven , in the UK.",
+    "body": [
+      "Ladbrokes Coral and bwin parent company Entain is testing its skills in the free-to-play games space with the launch of a new app, Seven , in the UK.",
+      "The FTSE 100 group’s new product is football-focused, with the firm aiming to keep momentum running from the FIFA World Cup while also noting changing betting behaviour during the tournament.",
+      "Seven’s launch comes ahead of the return of Premier League football on 21 August and EFL football on 14 August. Entain seems confident that betting trends seen in the World Cup will continue into the domestic season.",
+      "A particularly notable trend was a customer preference towards individual player markets. The group noted that anytime goalscorer betting volume across its brands quadrupled during the 2026 World Cup when compared to the 2022 tournament.",
+      "It has also developed the brand with a specific age bracket in mind, the 25-35 category. This “digitally native” demographic has shown a preference towards player-led fandom, according to Entain’s research, and may be more inclined to fantasy-style games.",
+      "“Seven is a great example of how Entain can innovate at pace,” said Bejay Patel , Entain’s UK Managing Director."
+    ]
+  }
+}

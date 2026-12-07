@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-commission-research-challenges-black-market-assumptions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-commission-research-challenges-black-market-assumptions-2026/data.json",
+  "title": "Gambling Commission research challenges black market assumptions — CryptoCasinoMedia",
+  "description": "Research from the Gambling Commission suggests that punters who repeatedly use unlicensed operators in the UK also continued to use licensed ones, challenging assumptions held by both the regulator and large portions of the industry. On this episode of iGaming",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/maxresdefault-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-commission-research-challenges-black-market-assumptions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Commission research challenges black market assumptions",
+        "description": "Research from the Gambling Commission suggests that punters who repeatedly use unlicensed operators in the UK also continued to use licensed ones, challenging assumptions held by both the regulator and large portions of the industry. On this episode of iGaming",
+        "datePublished": "2026-11-03T17:08:19Z",
+        "dateModified": "2026-11-03T17:08:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-commission-research-challenges-black-market-assumptions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/maxresdefault-1.jpg?v=3",
+          "caption": "Gambling Commission research challenges black market assumptions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Research from the Gambling Commission suggests that punters who repeatedly use unlicensed operators in the UK also continued to use licensed ones, challenging assumptions held by both the regulator and large portions of the industry. On this episode of iGaming Daily, host Charlie Horner is joined by SBC Media Editor Ted Menmuir and SBC News Editor Ted Orme-Claye to unpack the findings and what they mean for player protection. The Commission analysed bank transactions from a sample of UK consumers, tracking 3,426 transactions across 179 individuals. Menmuir said the headline was the overlap, with 91% of those with repeat detected unlicensed transactions also gambling with licensed operators. That, he argued, undermines the idea that using the black market means abandoning the regulated one, something operators have warned about for years. Orme-Claye agreed, though he said the data does not fully discredit the industry argument that consumers are drawn to unlicensed sites. Orme-Claye also pointed to the risk profile. He said 45% of those scoring eight or more on the Problem Gambling Severity Index (PGSI) were transacting with the illegal market, suggesting problem gamblers are a core customer base for offshore firms. Some, he added, may be self-excluded players targeted by “non-GamStop” brands.",
+        "dateline": "2026-11-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Research from the Gambling Commission suggests that punters who repeatedly use unlicensed operators in the UK also continued to use licensed ones, challenging assumptions held by both the regulator and large portions of the industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On this episode of iGaming Daily, host Charlie Horner is joined by SBC Media Editor Ted Menmuir and SBC News Editor Ted Orme-Claye to unpack the findings and what they mean for player protection."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Commission research challenges black market assumptions",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-commission-research-challenges-black-market-assumptions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44770908",
+    "slug": "gambling-commission-research-challenges-black-market-assumptions-2026",
+    "title": "Gambling Commission research challenges black market assumptions",
+    "publishedAt": "2026-11-03T17:08:19Z",
+    "modifiedAt": "2026-11-03T17:08:19Z",
+    "dateline": "2026-11-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/11/03/black-market-ukgc-research/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/maxresdefault-1.jpg?v=3",
+    "excerpt": "Research from the Gambling Commission suggests that punters who repeatedly use unlicensed operators in the UK also continued to use licensed ones, challenging assumptions held by both the regulator and large portions of the industry. On this episode of iGaming",
+    "lede": "Research from the Gambling Commission suggests that punters who repeatedly use unlicensed operators in the UK also continued to use licensed ones, challenging assumptions held by both the regulator and large portions of the industry.",
+    "body": [
+      "Research from the Gambling Commission suggests that punters who repeatedly use unlicensed operators in the UK also continued to use licensed ones, challenging assumptions held by both the regulator and large portions of the industry.",
+      "On this episode of iGaming Daily, host Charlie Horner is joined by SBC Media Editor Ted Menmuir and SBC News Editor Ted Orme-Claye to unpack the findings and what they mean for player protection.",
+      "The Commission analysed bank transactions from a sample of UK consumers, tracking 3,426 transactions across 179 individuals. Menmuir said the headline was the overlap, with 91% of those with repeat detected unlicensed transactions also gambling with licensed operators.",
+      "That, he argued, undermines the idea that using the black market means abandoning the regulated one, something operators have warned about for years. Orme-Claye agreed, though he said the data does not fully discredit the industry argument that consumers are drawn to unlicensed sites.",
+      "Orme-Claye also pointed to the risk profile. He said 45% of those scoring eight or more on the Problem Gambling Severity Index (PGSI) were transacting with the illegal market, suggesting problem gamblers are a core customer base for offshore firms.",
+      "Some, he added, may be self-excluded players targeted by “non-GamStop” brands."
+    ]
+  }
+}

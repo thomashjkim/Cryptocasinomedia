@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/study-shows-stark-differences-in-bookies-presence-during-premier-league-and-wo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/study-shows-stark-differences-in-bookies-presence-during-premier-league-and-wo-2026/data.json",
+  "title": "Study shows stark differences in bookies’ presence during Premier League and World Cup — CryptoCasinoMedia",
+  "description": "A study from the University of Nottingham has highlighted the key differences in gambling sponsorship during the 2026 World Cup and 2025/26 Premier League season. The research shows that gambling brands were visible for 32.6% of YouTube highlights of Premier L",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/World-Cup-ball.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/study-shows-stark-differences-in-bookies-presence-during-premier-league-and-wo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Study shows stark differences in bookies’ presence during Premier League and World Cup",
+        "description": "A study from the University of Nottingham has highlighted the key differences in gambling sponsorship during the 2026 World Cup and 2025/26 Premier League season. The research shows that gambling brands were visible for 32.6% of YouTube highlights of Premier L",
+        "datePublished": "2026-08-27T07:00:00Z",
+        "dateModified": "2026-08-27T07:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/study-shows-stark-differences-in-bookies-presence-during-premier-league-and-wo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/World-Cup-ball.jpg?v=3",
+          "caption": "Study shows stark differences in bookies’ presence during Premier League and World Cup",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A study from the University of Nottingham has highlighted the key differences in gambling sponsorship during the 2026 World Cup and 2025/26 Premier League season. The research shows that gambling brands were visible for 32.6% of YouTube highlights of Premier League games, compared to 1.5% in the World Cup. A key factor for this will be the free-for-all-like style of gambling advertising within the Premier League, whereas the World Cup saw FIFA partner with just one traditional bookmaker in Betano . ADI Predictstreet became the official prediction market partner of the tournament but, true to the form of the predictions sector’s outlook, the study separated predictions from gambling. During the World Cup highlights assessed during the research, the “trading, crypto and predictions” category accounted for 3.7%. In the Premier League, it was 4.4% as the prevalence of trading and crypto platforms continues. The University of Nottingham study made clear that 81% of 3-17-year-olds regularly watch YouTube, making the prevalence of gambling brands particularly risky.",
+        "dateline": "2026-08-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A study from the University of Nottingham has highlighted the key differences in gambling sponsorship during the 2026 World Cup and 2025/26 Premier League season."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The research shows that gambling brands were visible for 32.6% of YouTube highlights of Premier League games, compared to 1.5% in the World Cup."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Study shows stark differences in bookies’ presence during Premier League and World Cup",
+            "item": "https://cryptocasinomedia.com/press-releases/study-shows-stark-differences-in-bookies-presence-during-premier-league-and-wo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2697952",
+    "slug": "study-shows-stark-differences-in-bookies-presence-during-premier-league-and-wo-2026",
+    "title": "Study shows stark differences in bookies’ presence during Premier League and World Cup",
+    "publishedAt": "2026-08-27T07:00:00Z",
+    "modifiedAt": "2026-08-27T07:00:00Z",
+    "dateline": "2026-08-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/27/premier-league-world-cup-gambling-ads/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/World-Cup-ball.jpg?v=3",
+    "excerpt": "A study from the University of Nottingham has highlighted the key differences in gambling sponsorship during the 2026 World Cup and 2025/26 Premier League season. The research shows that gambling brands were visible for 32.6% of YouTube highlights of Premier L",
+    "lede": "A study from the University of Nottingham has highlighted the key differences in gambling sponsorship during the 2026 World Cup and 2025/26 Premier League season.",
+    "body": [
+      "A study from the University of Nottingham has highlighted the key differences in gambling sponsorship during the 2026 World Cup and 2025/26 Premier League season.",
+      "The research shows that gambling brands were visible for 32.6% of YouTube highlights of Premier League games, compared to 1.5% in the World Cup.",
+      "A key factor for this will be the free-for-all-like style of gambling advertising within the Premier League, whereas the World Cup saw FIFA partner with just one traditional bookmaker in Betano .",
+      "ADI Predictstreet became the official prediction market partner of the tournament but, true to the form of the predictions sector’s outlook, the study separated predictions from gambling.",
+      "During the World Cup highlights assessed during the research, the “trading, crypto and predictions” category accounted for 3.7%. In the Premier League, it was 4.4% as the prevalence of trading and crypto platforms continues.",
+      "The University of Nottingham study made clear that 81% of 3-17-year-olds regularly watch YouTube, making the prevalence of gambling brands particularly risky."
+    ]
+  }
+}

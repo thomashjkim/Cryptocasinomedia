@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch-2026/data.json",
+  "title": "Wildz reports Finnish gambling licence ahead of 2027 launch — CryptoCasinoMedia",
+  "description": "Wildz reports a Finnish gambling licence ahead of Finland’s 1 July 2027 online market launch, though the regulator has not confirmed it.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wildz reports Finnish gambling licence ahead of 2027 launch",
+        "description": "Wildz reports a Finnish gambling licence ahead of Finland’s 1 July 2027 online market launch, though the regulator has not confirmed it.",
+        "datePublished": "2026-10-18T08:10:57Z",
+        "dateModified": "2026-10-18T08:10:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch.webp?v=3",
+          "caption": "Wildz reports Finnish gambling licence ahead of 2027 launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Wildz Group says it has received approval for a Finnish gambling licence, making it the first operator to announce authorisation ahead of the market’s 2027 opening. The company says the five-year licence will allow it to offer gambling products when Finland’s regulated online market launches on 1 July 2027. The Malta-based group said the Finnish National Police Board (NPB) had granted the authorisation. However, the NPB has not publicly confirmed the reported approval, according to LCB, so Wildz’s announcement remains the basis for the claim that it is first. The company operates Wildz alongside Blingi, Caxino, Chipz, Spinz, Tuplaus and Wheelz, and also offers the Wildz Sports sportsbook. Its stated five-year term would cover operations in the new market once the licence regime takes effect; the approval does not mean Finland’s licensed market is already open. Wildz chief executive Sam Brown welcomed the development in comments reported by GamblingNews. He said the company’s brands aim to offer Finnish players a safe and engaging product, and noted that the group was looking ahead to the July 2027 launch. Finland is moving from a state-controlled gambling model to a licensing system for parts of the online market. The change is scheduled for 1 July 2027, with applications accepted from March 2026. Veikkaus’ existing exclusive position will not disappear across every gambling product: the opening applies to specified online activities, while some products remain outside the competitive framework. Interest in the new regime has been substantial. GamblingNews reported that about 75 companies had applied, while other figures cited by Finnish media have put the total close to 80. Operators including LeoVegas and Betsson have also expressed interest in entering the market. Each application carries a €29,000 fee, according to the reporting.",
+        "dateline": "2026-10-18 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wildz Group says it has received approval for a Finnish gambling licence, making it the first operator to announce authorisation ahead of the market’s 2027 opening. The company says the five-year licence will allow it to offer gambling products when Finland’s regulated online market launches on 1 July 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Malta-based group said the Finnish National Police Board (NPB) had granted the authorisation. However, the NPB has not publicly confirmed the reported approval, according to LCB, so Wildz’s announcement remains the basis for the claim that it is first."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wildz reports Finnish gambling licence ahead of 2027 launch",
+            "item": "https://cryptocasinomedia.com/press-releases/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39827178",
+    "slug": "wildz-reports-finnish-gambling-licence-ahead-of-2027-launch-2026",
+    "title": "Wildz reports Finnish gambling licence ahead of 2027 launch",
+    "publishedAt": "2026-10-18T08:10:57Z",
+    "modifiedAt": "2026-10-18T08:10:57Z",
+    "dateline": "2026-10-18 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/18/finnish-gambling-licence-wildz/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/wildz-reports-finnish-gambling-licence-ahead-of-2027-launch.webp?v=3",
+    "excerpt": "Wildz reports a Finnish gambling licence ahead of Finland’s 1 July 2027 online market launch, though the regulator has not confirmed it.",
+    "lede": "Wildz Group says it has received approval for a Finnish gambling licence, making it the first operator to announce authorisation ahead of the market’s 2027 opening. The company says the five-year licence will allow it to offer gambling products when Finland’s regulated online market launches on 1 July 2027.",
+    "body": [
+      "Wildz Group says it has received approval for a Finnish gambling licence, making it the first operator to announce authorisation ahead of the market’s 2027 opening. The company says the five-year licence will allow it to offer gambling products when Finland’s regulated online market launches on 1 July 2027.",
+      "The Malta-based group said the Finnish National Police Board (NPB) had granted the authorisation. However, the NPB has not publicly confirmed the reported approval, according to LCB, so Wildz’s announcement remains the basis for the claim that it is first.",
+      "The company operates Wildz alongside Blingi, Caxino, Chipz, Spinz, Tuplaus and Wheelz, and also offers the Wildz Sports sportsbook. Its stated five-year term would cover operations in the new market once the licence regime takes effect; the approval does not mean Finland’s licensed market is already open.",
+      "Wildz chief executive Sam Brown welcomed the development in comments reported by GamblingNews. He said the company’s brands aim to offer Finnish players a safe and engaging product, and noted that the group was looking ahead to the July 2027 launch.",
+      "Finland is moving from a state-controlled gambling model to a licensing system for parts of the online market. The change is scheduled for 1 July 2027, with applications accepted from March 2026. Veikkaus’ existing exclusive position will not disappear across every gambling product: the opening applies to specified online activities, while some products remain outside the competitive framework.",
+      "Interest in the new regime has been substantial. GamblingNews reported that about 75 companies had applied, while other figures cited by Finnish media have put the total close to 80. Operators including LeoVegas and Betsson have also expressed interest in entering the market. Each application carries a €29,000 fee, according to the reporting."
+    ]
+  }
+}

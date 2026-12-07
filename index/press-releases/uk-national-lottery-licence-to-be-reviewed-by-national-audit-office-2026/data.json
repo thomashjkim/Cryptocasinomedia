@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-licence-to-be-reviewed-by-national-audit-office-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-licence-to-be-reviewed-by-national-audit-office-2026/data.json",
+  "title": "UK National Lottery licence to be reviewed by National Audit Office — CryptoCasinoMedia",
+  "description": "The public spending watchdog will review the Gambling Commission’s oversight of the new National Lottery licence.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/c3caacc4-7bc3-4a0f-a2e5-7939ae6d32e2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-licence-to-be-reviewed-by-national-audit-office-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK National Lottery licence to be reviewed by National Audit Office",
+        "description": "The public spending watchdog will review the Gambling Commission’s oversight of the new National Lottery licence.",
+        "datePublished": "2026-10-19T21:32:04Z",
+        "dateModified": "2026-10-19T21:32:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-licence-to-be-reviewed-by-national-audit-office-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/c3caacc4-7bc3-4a0f-a2e5-7939ae6d32e2.jpg?v=3",
+          "caption": "UK National Lottery licence to be reviewed by National Audit Office",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The public spending watchdog will review the Gambling Commission’s oversight of the new National Lottery licence. UK.- The UK’s National Audit Office (NAO) has begun a review of the current National Lottery licence. It intends to examine whether the Gambling Commission’s oversight is delivering the best possible returns for good causes after Allwyn UK took over operation of the lottery in February 2024. The 10-year licence is the fourth since the lottery’s inception in 1994 and the first not to have been won by Camelot. Allwyn won the Gambling Commission’s tender, seeing off competition from Sisal and Northern & Shell/The New Lottery Company (TNLC). It later bought Camelot. In April, the High Court dismissed a legal challenge brought by TNLC against the Gambling Commission’s decision and its handling of the tender. The Court of Appeal later dismissed the operator’s request for an appeal , ending its chances of claiming compensation. As part of its successful bid, Allwyn pledged to increase funding for good causes from £30m to £60m each week , equivalent to roughly £3.2bn annually over the course of the licence. That target has yet to be achieved, with contributions during 2025, the first full year of Allwyn’s stewardship, reaching approximately £1.7bn . Gambling Commission statistics showed that £377.2m was raised for Good Causes between April and June 2026, representing a decline compared with the same period in previous years.",
+        "dateline": "2026-10-19 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The public spending watchdog will review the Gambling Commission’s oversight of the new National Lottery licence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The UK’s National Audit Office (NAO) has begun a review of the current National Lottery licence. It intends to examine whether the Gambling Commission’s oversight is delivering the best possible returns for good causes after Allwyn UK took over operation of the lottery in February 2024."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK National Lottery licence to be reviewed by National Audit Office",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-licence-to-be-reviewed-by-national-audit-office-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82930576",
+    "slug": "uk-national-lottery-licence-to-be-reviewed-by-national-audit-office-2026",
+    "title": "UK National Lottery licence to be reviewed by National Audit Office",
+    "publishedAt": "2026-10-19T21:32:04Z",
+    "modifiedAt": "2026-10-19T21:32:04Z",
+    "dateline": "2026-10-19 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/uk-national-lottery-licence-to-be-reviewed-by-national-audit-office",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/c3caacc4-7bc3-4a0f-a2e5-7939ae6d32e2.jpg?v=3",
+    "excerpt": "The public spending watchdog will review the Gambling Commission’s oversight of the new National Lottery licence.",
+    "lede": "The public spending watchdog will review the Gambling Commission’s oversight of the new National Lottery licence.",
+    "body": [
+      "The public spending watchdog will review the Gambling Commission’s oversight of the new National Lottery licence.",
+      "UK.- The UK’s National Audit Office (NAO) has begun a review of the current National Lottery licence. It intends to examine whether the Gambling Commission’s oversight is delivering the best possible returns for good causes after Allwyn UK took over operation of the lottery in February 2024.",
+      "The 10-year licence is the fourth since the lottery’s inception in 1994 and the first not to have been won by Camelot. Allwyn won the Gambling Commission’s tender, seeing off competition from Sisal and Northern & Shell/The New Lottery Company (TNLC). It later bought Camelot.",
+      "In April, the High Court dismissed a legal challenge brought by TNLC against the Gambling Commission’s decision and its handling of the tender. The Court of Appeal later dismissed the operator’s request for an appeal , ending its chances of claiming compensation.",
+      "As part of its successful bid, Allwyn pledged to increase funding for good causes from £30m to £60m each week , equivalent to roughly £3.2bn annually over the course of the licence. That target has yet to be achieved, with contributions during 2025, the first full year of Allwyn’s stewardship, reaching approximately £1.7bn .",
+      "Gambling Commission statistics showed that £377.2m was raised for Good Causes between April and June 2026, representing a decline compared with the same period in previous years."
+    ]
+  }
+}

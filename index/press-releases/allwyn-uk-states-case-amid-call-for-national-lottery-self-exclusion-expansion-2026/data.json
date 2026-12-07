@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/data.json",
+  "title": "Allwyn UK states case amid call for National Lottery self-exclusion expansion — CryptoCasinoMedia",
+  "description": "Allwyn UK has confirmed to SBC News that it is working closely with the Gambling Commission on responsible gaming and player monitoring amid calls for National Lottery draws to be included under Gamstop. A British coroner has written to the Commission to sugge",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/shutterstock_2415562069-e1791814669501.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn UK states case amid call for National Lottery self-exclusion expansion",
+        "description": "Allwyn UK has confirmed to SBC News that it is working closely with the Gambling Commission on responsible gaming and player monitoring amid calls for National Lottery draws to be included under Gamstop. A British coroner has written to the Commission to sugge",
+        "datePublished": "2026-10-12T14:00:00Z",
+        "dateModified": "2026-10-12T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/shutterstock_2415562069-e1791814669501.jpg?v=3",
+          "caption": "Allwyn UK states case amid call for National Lottery self-exclusion expansion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Allwyn UK has confirmed to SBC News that it is working closely with the Gambling Commission on responsible gaming and player monitoring amid calls for National Lottery draws to be included under Gamstop . A British coroner has written to the Commission to suggest that National Lottery draw games should form part of the Gamstop national gambling self-exclusion scheme, reports The Times . Online sports betting and casino operators are required to join the scheme as part of their licence conditions, but while National Lottery instant win games fall within the scope of the Gamstop regime, there is an exemption for draw games. Emma Whitting , Senior Coroner for Bedfordshire and Luton, made the recommendation in a prevention of future deaths report sent to the Gambling Commission concerning the death of Steve Goff , a father-of-two who tragically took his own life after a long-running battle with gambling addiction. The coroner noted that one of the last things Goff did before taking his own life was spend some of his final remaining money on a National Lottery draw game. Goff had attempted to take his own life twice previously, and at the time of his death was facing homelessness. Goff had also gambled with both licensed and unlicensed gambling websites, the latter of which are not covered by Gamstop due to their offshore nature, but often falsely present themselves as regulated platforms by including the logos of the Gambling Commission and other organisations.",
+        "dateline": "2026-10-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allwyn UK has confirmed to SBC News that it is working closely with the Gambling Commission on responsible gaming and player monitoring amid calls for National Lottery draws to be included under Gamstop ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A British coroner has written to the Commission to suggest that National Lottery draw games should form part of the Gamstop national gambling self-exclusion scheme, reports The Times ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn UK states case amid call for National Lottery self-exclusion expansion",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11555854",
+    "slug": "allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026",
+    "title": "Allwyn UK states case amid call for National Lottery self-exclusion expansion",
+    "publishedAt": "2026-10-12T14:00:00Z",
+    "modifiedAt": "2026-10-12T14:00:00Z",
+    "dateline": "2026-10-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/10/12/allwyn-uk-national-lottery-harm/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/shutterstock_2415562069-e1791814669501.jpg?v=3",
+    "excerpt": "Allwyn UK has confirmed to SBC News that it is working closely with the Gambling Commission on responsible gaming and player monitoring amid calls for National Lottery draws to be included under Gamstop. A British coroner has written to the Commission to sugge",
+    "lede": "Allwyn UK has confirmed to SBC News that it is working closely with the Gambling Commission on responsible gaming and player monitoring amid calls for National Lottery draws to be included under Gamstop .",
+    "body": [
+      "Allwyn UK has confirmed to SBC News that it is working closely with the Gambling Commission on responsible gaming and player monitoring amid calls for National Lottery draws to be included under Gamstop .",
+      "A British coroner has written to the Commission to suggest that National Lottery draw games should form part of the Gamstop national gambling self-exclusion scheme, reports The Times .",
+      "Online sports betting and casino operators are required to join the scheme as part of their licence conditions, but while National Lottery instant win games fall within the scope of the Gamstop regime, there is an exemption for draw games.",
+      "Emma Whitting , Senior Coroner for Bedfordshire and Luton, made the recommendation in a prevention of future deaths report sent to the Gambling Commission concerning the death of Steve Goff , a father-of-two who tragically took his own life after a long-running battle with gambling addiction.",
+      "The coroner noted that one of the last things Goff did before taking his own life was spend some of his final remaining money on a National Lottery draw game. Goff had attempted to take his own life twice previously, and at the time of his death was facing homelessness.",
+      "Goff had also gambled with both licensed and unlicensed gambling websites, the latter of which are not covered by Gamstop due to their offshore nature, but often falsely present themselves as regulated platforms by including the logos of the Gambling Commission and other organisations."
+    ]
+  }
+}

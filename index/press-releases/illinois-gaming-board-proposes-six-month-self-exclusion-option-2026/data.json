@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illinois-gaming-board-proposes-six-month-self-exclusion-option-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-gaming-board-proposes-six-month-self-exclusion-option-2026/data.json",
+  "title": "Illinois Gaming Board proposes six-month self-exclusion option — CryptoCasinoMedia",
+  "description": "The current five-year minimum would be cut if JCAR clears the package after public comment.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/ab251a35-f14d-40a2-9fc9-bc8955dcf889.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illinois-gaming-board-proposes-six-month-self-exclusion-option-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illinois Gaming Board proposes six-month self-exclusion option",
+        "description": "The current five-year minimum would be cut if JCAR clears the package after public comment.",
+        "datePublished": "2026-09-07T17:52:52Z",
+        "dateModified": "2026-09-07T17:52:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illinois-gaming-board-proposes-six-month-self-exclusion-option-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/ab251a35-f14d-40a2-9fc9-bc8955dcf889.jpg?v=3",
+          "caption": "Illinois Gaming Board proposes six-month self-exclusion option",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The current five-year minimum would be cut if JCAR clears the package after public comment. US.- The Illinois Gaming Board has voted unanimously to advance rules that would let people exclude themselves from gambling for as little as six months instead of the current minimum term of five years. Under the draft, six-month, one-year and three-year options would sit alongside the existing five-year and indefinite terms. The shorter bans would renew automatically, though a person could leave the programme at any time. Removal from a five-year or indefinite ban would still require an affidavit or letter from a certified gambling addiction counsellor confirming the person is no longer a problem gambler. While sign-up is currently only possible via an in-person appointment at one of 32 enrolment sites (half of which are casinos), the proposed rules would add notarised mail, an online portal and referrals through treatment providers. The board has also approved a proposal that would stop operators targeting people with marketing for at least 12 months after they come off the list. Another rule would include fantasy contests in the programme, which currently covers casinos and sports betting. The proposals must be reviewed by the General Assembly’s Joint Committee on Administrative Rules. That process usually runs six months to a year. Nearly 16,000 people are currently on the self-exclusion list. See also: Illinois bill proposes repeal of prediction markets tax",
+        "dateline": "2026-09-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The current five-year minimum would be cut if JCAR clears the package after public comment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Illinois Gaming Board has voted unanimously to advance rules that would let people exclude themselves from gambling for as little as six months instead of the current minimum term of five years. Under the draft, six-month, one-year and three-year options would sit alongside the existing five-year and indefinite terms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illinois Gaming Board proposes six-month self-exclusion option",
+            "item": "https://cryptocasinomedia.com/press-releases/illinois-gaming-board-proposes-six-month-self-exclusion-option-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62470834",
+    "slug": "illinois-gaming-board-proposes-six-month-self-exclusion-option-2026",
+    "title": "Illinois Gaming Board proposes six-month self-exclusion option",
+    "publishedAt": "2026-09-07T17:52:52Z",
+    "modifiedAt": "2026-09-07T17:52:52Z",
+    "dateline": "2026-09-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/illinois-gaming-board-proposes-six-month-self-exclusion-option",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/ab251a35-f14d-40a2-9fc9-bc8955dcf889.jpg?v=3",
+    "excerpt": "The current five-year minimum would be cut if JCAR clears the package after public comment.",
+    "lede": "The current five-year minimum would be cut if JCAR clears the package after public comment.",
+    "body": [
+      "The current five-year minimum would be cut if JCAR clears the package after public comment.",
+      "US.- The Illinois Gaming Board has voted unanimously to advance rules that would let people exclude themselves from gambling for as little as six months instead of the current minimum term of five years. Under the draft, six-month, one-year and three-year options would sit alongside the existing five-year and indefinite terms.",
+      "The shorter bans would renew automatically, though a person could leave the programme at any time. Removal from a five-year or indefinite ban would still require an affidavit or letter from a certified gambling addiction counsellor confirming the person is no longer a problem gambler.",
+      "While sign-up is currently only possible via an in-person appointment at one of 32 enrolment sites (half of which are casinos), the proposed rules would add notarised mail, an online portal and referrals through treatment providers. The board has also approved a proposal that would stop operators targeting people with marketing for at least 12 months after they come off the list. Another rule would include fantasy contests in the programme, which currently covers casinos and sports betting.",
+      "The proposals must be reviewed by the General Assembly’s Joint Committee on Administrative Rules. That process usually runs six months to a year. Nearly 16,000 people are currently on the self-exclusion list.",
+      "See also: Illinois bill proposes repeal of prediction markets tax"
+    ]
+  }
+}

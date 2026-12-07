@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-warns-prime-minister-against-raising-machine-games-duty-as-hike-could-a-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-warns-prime-minister-against-raising-machine-games-duty-as-hike-could-a-2026/data.json",
+  "title": "Entain warns prime minister against raising Machine Games Duty as hike could add £100m in annual costs — CryptoCasinoMedia",
+  "description": "The company has also announced 400 customer care roles may be cut from its UK team as its internal consultation and operational restructuring continues.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/04/Stella-David-1-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-warns-prime-minister-against-raising-machine-games-duty-as-hike-could-a-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain warns prime minister against raising Machine Games Duty as hike could add £100m in annual costs",
+        "description": "The company has also announced 400 customer care roles may be cut from its UK team as its internal consultation and operational restructuring continues.",
+        "datePublished": "2026-09-16T10:11:50Z",
+        "dateModified": "2026-09-16T10:11:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-warns-prime-minister-against-raising-machine-games-duty-as-hike-could-a-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/04/Stella-David-1-2.jpg?v=3",
+          "caption": "Entain warns prime minister against raising Machine Games Duty as hike could add £100m in annual costs",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Entain has issued a stark warning in a letter addressed to Prime Minister Andy Burnham about the potential impact of a proposed increase to the Machine Games Duty (MGD). Ahead of the government’s Autumn Budget in October, Entain CEO Stella David cautioned that doubling the current MGD rate to 40% could result in widespread closures of betting shops and significant job losses, while potentially reducing tax revenues for the government. A potential MGD rise was first reported in the The Financial Times , as Chancellor John Healey is allegedly looking to raise the tax, on the recommendation of the Social Market Foundation, which proposed the increase in a recent report. Prime Minister Andy Burnham had already announced the government’s intention to scrap “aim to permit” for betting shops as well as insisting that AGCs will now need planning permission to function. In her letter David warned another tax increase, on top of April’s RGD increase to 40% of GGR , could increase its operational expenses for retail by £100 million annually. This could precipitate as many as 1,470 shop closures and the loss of up to 15,900 jobs, according to figures commissioned via the Betting and Gaming Council and consultancy firm EY.",
+        "dateline": "2026-09-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain has issued a stark warning in a letter addressed to Prime Minister Andy Burnham about the potential impact of a proposed increase to the Machine Games Duty (MGD)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ahead of the government’s Autumn Budget in October, Entain CEO Stella David cautioned that doubling the current MGD rate to 40% could result in widespread closures of betting shops and significant job losses, while potentially reducing tax revenues for the government."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain warns prime minister against raising Machine Games Duty as hike could add £100m in annual costs",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-warns-prime-minister-against-raising-machine-games-duty-as-hike-could-a-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42029644",
+    "slug": "entain-warns-prime-minister-against-raising-machine-games-duty-as-hike-could-a-2026",
+    "title": "Entain warns prime minister against raising Machine Games Duty as hike could add £100m in annual costs",
+    "publishedAt": "2026-09-16T10:11:50Z",
+    "modifiedAt": "2026-09-16T10:11:50Z",
+    "dateline": "2026-09-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/entain-mgd-hike-prime-minister-warning/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/04/Stella-David-1-2.jpg?v=3",
+    "excerpt": "The company has also announced 400 customer care roles may be cut from its UK team as its internal consultation and operational restructuring continues.",
+    "lede": "Entain has issued a stark warning in a letter addressed to Prime Minister Andy Burnham about the potential impact of a proposed increase to the Machine Games Duty (MGD).",
+    "body": [
+      "Entain has issued a stark warning in a letter addressed to Prime Minister Andy Burnham about the potential impact of a proposed increase to the Machine Games Duty (MGD).",
+      "Ahead of the government’s Autumn Budget in October, Entain CEO Stella David cautioned that doubling the current MGD rate to 40% could result in widespread closures of betting shops and significant job losses, while potentially reducing tax revenues for the government.",
+      "A potential MGD rise was first reported in the The Financial Times , as Chancellor John Healey is allegedly looking to raise the tax, on the recommendation of the Social Market Foundation, which proposed the increase in a recent report.",
+      "Prime Minister Andy Burnham had already announced the government’s intention to scrap “aim to permit” for betting shops as well as insisting that AGCs will now need planning permission to function.",
+      "In her letter David warned another tax increase, on top of April’s RGD increase to 40% of GGR , could increase its operational expenses for retail by £100 million annually.",
+      "This could precipitate as many as 1,470 shop closures and the loss of up to 15,900 jobs, according to figures commissioned via the Betting and Gaming Council and consultancy firm EY."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/data.json",
+  "title": "Polymarket confirms layoffs in company restructuring — CryptoCasinoMedia",
+  "description": "Polymarket has confirmed layoffs as part of a restructuring, after contractors received termination notices, but denied reports of a 30 per cent cut.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/photo-1516321318423-f06f85e504b3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket confirms layoffs in company restructuring",
+        "description": "Polymarket has confirmed layoffs as part of a restructuring, after contractors received termination notices, but denied reports of a 30 per cent cut.",
+        "datePublished": "2026-11-12T16:36:12Z",
+        "dateModified": "2026-11-12T16:36:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/photo-1516321318423-f06f85e504b3.jpg?v=3",
+          "caption": "Polymarket confirms layoffs in company restructuring",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Polymarket has confirmed layoffs as part of a restructuring, after contractors received termination notices, but denied reports of a 30 per cent cut. US.- Prediction market operator Polymarket has confirmed a round of layoffs as part of an organisational restructuring. The company acknowledged the workforce reduction after reports emerged that contractors had received termination notices effective November 4. It has denied suggestions that the cuts would affect around 30 per cent of its employees. Reports indicated that the reductions affected employees across marketing, customer experience and engineering . The news initially circulated on X, where contractors shared an email informing them that their contracts were being terminated as part of a “company-wide reduction in force”. A Polymarket spokesperson stated that the move reflected the company’s evolving business and the need to reorganise its workforce to support future expansion. It said the restructuring involved both departures and new hires/ Polymarket is not the only company in the gaming and prediction markets sectors to announce workforce reductions. Sports betting and igaming operator DraftKings has also carried out another round of layoffs, without disclosing the number of employees affected. See also: Polymarket US to halt Michigan sports contracts by November 25",
+        "dateline": "2026-11-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Polymarket has confirmed layoffs as part of a restructuring, after contractors received termination notices, but denied reports of a 30 per cent cut."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Prediction market operator Polymarket has confirmed a round of layoffs as part of an organisational restructuring. The company acknowledged the workforce reduction after reports emerged that contractors had received termination notices effective November 4. It has denied suggestions that the cuts would affect around 30 per cent of its employees."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket confirms layoffs in company restructuring",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62182315",
+    "slug": "polymarket-confirms-layoffs-in-company-restructuring-2026",
+    "title": "Polymarket confirms layoffs in company restructuring",
+    "publishedAt": "2026-11-12T16:36:12Z",
+    "modifiedAt": "2026-11-12T16:36:12Z",
+    "dateline": "2026-11-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/polymarket-layoffs-restructuring",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/photo-1516321318423-f06f85e504b3.jpg?v=3",
+    "excerpt": "Polymarket has confirmed layoffs as part of a restructuring, after contractors received termination notices, but denied reports of a 30 per cent cut.",
+    "lede": "Polymarket has confirmed layoffs as part of a restructuring, after contractors received termination notices, but denied reports of a 30 per cent cut.",
+    "body": [
+      "Polymarket has confirmed layoffs as part of a restructuring, after contractors received termination notices, but denied reports of a 30 per cent cut.",
+      "US.- Prediction market operator Polymarket has confirmed a round of layoffs as part of an organisational restructuring. The company acknowledged the workforce reduction after reports emerged that contractors had received termination notices effective November 4. It has denied suggestions that the cuts would affect around 30 per cent of its employees.",
+      "Reports indicated that the reductions affected employees across marketing, customer experience and engineering . The news initially circulated on X, where contractors shared an email informing them that their contracts were being terminated as part of a “company-wide reduction in force”.",
+      "A Polymarket spokesperson stated that the move reflected the company’s evolving business and the need to reorganise its workforce to support future expansion. It said the restructuring involved both departures and new hires/",
+      "Polymarket is not the only company in the gaming and prediction markets sectors to announce workforce reductions. Sports betting and igaming operator DraftKings has also carried out another round of layoffs, without disclosing the number of employees affected.",
+      "See also: Polymarket US to halt Michigan sports contracts by November 25"
+    ]
+  }
+}

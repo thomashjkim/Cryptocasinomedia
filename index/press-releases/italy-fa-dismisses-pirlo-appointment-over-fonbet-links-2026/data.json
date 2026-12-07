@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-fa-dismisses-pirlo-appointment-over-fonbet-links-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-fa-dismisses-pirlo-appointment-over-fonbet-links-2026/data.json",
+  "title": "Italy FA dismisses Pirlo appointment over Fonbet links — CryptoCasinoMedia",
+  "description": "It appears that Andrea Pirlo‘s prospects of becoming the next manager of Italy’s national football team have been thrown into doubt over his commercial relationship with a Russian sportsbook operator. Over the weekend, La Gazzetta dello Sport first reported th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/ShutterStock_Pirlo_manager.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-fa-dismisses-pirlo-appointment-over-fonbet-links-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy FA dismisses Pirlo appointment over Fonbet links",
+        "description": "It appears that Andrea Pirlo‘s prospects of becoming the next manager of Italy’s national football team have been thrown into doubt over his commercial relationship with a Russian sportsbook operator. Over the weekend, La Gazzetta dello Sport first reported th",
+        "datePublished": "2026-07-27T12:20:58Z",
+        "dateModified": "2026-07-27T12:20:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-fa-dismisses-pirlo-appointment-over-fonbet-links-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/ShutterStock_Pirlo_manager.jpg?v=3",
+          "caption": "Italy FA dismisses Pirlo appointment over Fonbet links",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "It appears that Andrea Pirlo ‘s prospects of becoming the next manager of Italy’s national football team have been thrown into doubt over his commercial relationship with a Russian sportsbook operator. Over the weekend, La Gazzetta dello Sport first reported that Giovanni Malagò , the newly elected President of the Italian Football Federation (FIGC), had “put the brakes on” Pirlo’s appointment as head coach of the Azzurri. Further details published by Corriere della Sera state that the appointment had been championed by FIGC Technical Director Paolo Maldini and former sporting director Leonardo after Pep Guardiola rejected the opportunity to manage Italy. According to the newspaper, Malagò suspended the formal appointment process after seeking legal clarification regarding Pirlo’s ambassadorial contract with Russian sportsbook operator Fonbet. Italian reports have not alleged any direct connection between Fonbet and the Kremlin or Russian state officials. Fonbet is recognised as one of Russia’s oldest sportsbook operators, having been established in 1995 by former chess player Anatoly Machulsky.",
+        "dateline": "2026-07-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It appears that Andrea Pirlo ‘s prospects of becoming the next manager of Italy’s national football team have been thrown into doubt over his commercial relationship with a Russian sportsbook operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Over the weekend, La Gazzetta dello Sport first reported that Giovanni Malagò , the newly elected President of the Italian Football Federation (FIGC), had “put the brakes on” Pirlo’s appointment as head coach of the Azzurri."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy FA dismisses Pirlo appointment over Fonbet links",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-fa-dismisses-pirlo-appointment-over-fonbet-links-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5824286",
+    "slug": "italy-fa-dismisses-pirlo-appointment-over-fonbet-links-2026",
+    "title": "Italy FA dismisses Pirlo appointment over Fonbet links",
+    "publishedAt": "2026-07-27T12:20:58Z",
+    "modifiedAt": "2026-07-27T12:20:58Z",
+    "dateline": "2026-07-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sport-business/football/2026/07/27/italy-fa-pirlo/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/ShutterStock_Pirlo_manager.jpg?v=3",
+    "excerpt": "It appears that Andrea Pirlo‘s prospects of becoming the next manager of Italy’s national football team have been thrown into doubt over his commercial relationship with a Russian sportsbook operator. Over the weekend, La Gazzetta dello Sport first reported th",
+    "lede": "It appears that Andrea Pirlo ‘s prospects of becoming the next manager of Italy’s national football team have been thrown into doubt over his commercial relationship with a Russian sportsbook operator.",
+    "body": [
+      "It appears that Andrea Pirlo ‘s prospects of becoming the next manager of Italy’s national football team have been thrown into doubt over his commercial relationship with a Russian sportsbook operator.",
+      "Over the weekend, La Gazzetta dello Sport first reported that Giovanni Malagò , the newly elected President of the Italian Football Federation (FIGC), had “put the brakes on” Pirlo’s appointment as head coach of the Azzurri.",
+      "Further details published by Corriere della Sera state that the appointment had been championed by FIGC Technical Director Paolo Maldini and former sporting director Leonardo after Pep Guardiola rejected the opportunity to manage Italy.",
+      "According to the newspaper, Malagò suspended the formal appointment process after seeking legal clarification regarding Pirlo’s ambassadorial contract with Russian sportsbook operator Fonbet.",
+      "Italian reports have not alleged any direct connection between Fonbet and the Kremlin or Russian state officials.",
+      "Fonbet is recognised as one of Russia’s oldest sportsbook operators, having been established in 1995 by former chess player Anatoly Machulsky."
+    ]
+  }
+}

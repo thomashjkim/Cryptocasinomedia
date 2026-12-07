@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tupac-shakur-murder-trial-begins-with-casino-fight-alleged-to-have-sparked-kil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tupac-shakur-murder-trial-begins-with-casino-fight-alleged-to-have-sparked-kil-2026/data.json",
+  "title": "Tupac Shakur Murder Trial Begins With Casino Fight Alleged to Have Sparked Killing — CryptoCasinoMedia",
+  "description": "Just hours before he was murdered, Tupac Shakur and his Death Row entourage allegedly beat up Orlando “Baby Lane” Anderson at the MGM Grand in Las Vegas. Anderson’s uncle, Duane “Keffe D” Davis, appeared in court on Monday to face murder charges, 30 years afte",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/pexels-14766052.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tupac-shakur-murder-trial-begins-with-casino-fight-alleged-to-have-sparked-kil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tupac Shakur Murder Trial Begins With Casino Fight Alleged to Have Sparked Killing",
+        "description": "Just hours before he was murdered, Tupac Shakur and his Death Row entourage allegedly beat up Orlando “Baby Lane” Anderson at the MGM Grand in Las Vegas. Anderson’s uncle, Duane “Keffe D” Davis, appeared in court on Monday to face murder charges, 30 years afte",
+        "datePublished": "2026-08-11T13:19:03Z",
+        "dateModified": "2026-08-11T13:19:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tupac-shakur-murder-trial-begins-with-casino-fight-alleged-to-have-sparked-kil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/pexels-14766052.jpg?v=3",
+          "caption": "Tupac Shakur Murder Trial Begins With Casino Fight Alleged to Have Sparked Killing",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Just hours before he was murdered, Tupac Shakur and his Death Row entourage allegedly beat up Orlando “Baby Lane” Anderson at the MGM Grand in Las Vegas. Anderson’s uncle, Duane “Keffe D” Davis , appeared in court on Monday to face murder charges, 30 years after the killing. Davis allegedly orchestrated the murder as revenge for his nephew. The killing has sparked countless conspiracy theories over the years, with the subsequent murder of Christopher Wallace, aka The Notorious BIG , also implicated. Prosecutors say they may never have been able to bring charges after multiple investigations yielded no definitive evidence. However, Davis implicated himself in the crime when publishing his memoir in 2019. Davis co-authored the book, which says that Tupac and his entourage “crossed the line” when they beat up Anderson. “We couldn’t let no record company studio gangsters do us like that,” the book says. Davis was in the passenger seat of the white Cadillac that pulled up alongside the black BMW carrying Tupac and Suge Knight . In the book, it says that Davis passed a gun to the back seat of the car. When they encountered Tupac and Knight, Davis claimed to see Tupac reach for a weapon and wrote that “one of my guys from the back seat grabbed the Glock and started bustin’ back.”",
+        "dateline": "2026-08-11 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Just hours before he was murdered, Tupac Shakur and his Death Row entourage allegedly beat up Orlando “Baby Lane” Anderson at the MGM Grand in Las Vegas. Anderson’s uncle, Duane “Keffe D” Davis , appeared in court on Monday to face murder charges, 30 years after the killing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Davis allegedly orchestrated the murder as revenge for his nephew. The killing has sparked countless conspiracy theories over the years, with the subsequent murder of Christopher Wallace, aka The Notorious BIG , also implicated."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tupac Shakur Murder Trial Begins With Casino Fight Alleged to Have Sparked Killing",
+            "item": "https://cryptocasinomedia.com/press-releases/tupac-shakur-murder-trial-begins-with-casino-fight-alleged-to-have-sparked-kil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11040012",
+    "slug": "tupac-shakur-murder-trial-begins-with-casino-fight-alleged-to-have-sparked-kil-2026",
+    "title": "Tupac Shakur Murder Trial Begins With Casino Fight Alleged to Have Sparked Killing",
+    "publishedAt": "2026-08-11T13:19:03Z",
+    "modifiedAt": "2026-08-11T13:19:03Z",
+    "dateline": "2026-08-11 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/11/tupac-shakur-murder-trial-begins-with-casino-fight-alleged-to-have-sparked-killing/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/pexels-14766052.jpg?v=3",
+    "excerpt": "Just hours before he was murdered, Tupac Shakur and his Death Row entourage allegedly beat up Orlando “Baby Lane” Anderson at the MGM Grand in Las Vegas. Anderson’s uncle, Duane “Keffe D” Davis, appeared in court on Monday to face murder charges, 30 years afte",
+    "lede": "Just hours before he was murdered, Tupac Shakur and his Death Row entourage allegedly beat up Orlando “Baby Lane” Anderson at the MGM Grand in Las Vegas. Anderson’s uncle, Duane “Keffe D” Davis , appeared in court on Monday to face murder charges, 30 years after the killing.",
+    "body": [
+      "Just hours before he was murdered, Tupac Shakur and his Death Row entourage allegedly beat up Orlando “Baby Lane” Anderson at the MGM Grand in Las Vegas. Anderson’s uncle, Duane “Keffe D” Davis , appeared in court on Monday to face murder charges, 30 years after the killing.",
+      "Davis allegedly orchestrated the murder as revenge for his nephew. The killing has sparked countless conspiracy theories over the years, with the subsequent murder of Christopher Wallace, aka The Notorious BIG , also implicated.",
+      "Prosecutors say they may never have been able to bring charges after multiple investigations yielded no definitive evidence. However, Davis implicated himself in the crime when publishing his memoir in 2019.",
+      "Davis co-authored the book, which says that Tupac and his entourage “crossed the line” when they beat up Anderson.",
+      "“We couldn’t let no record company studio gangsters do us like that,” the book says. Davis was in the passenger seat of the white Cadillac that pulled up alongside the black BMW carrying Tupac and Suge Knight .",
+      "In the book, it says that Davis passed a gun to the back seat of the car. When they encountered Tupac and Knight, Davis claimed to see Tupac reach for a weapon and wrote that “one of my guys from the back seat grabbed the Glock and started bustin’ back.”"
+    ]
+  }
+}

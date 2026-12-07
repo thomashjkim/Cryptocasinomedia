@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-sued-over-strategy-bitcoin-market-resolution-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-sued-over-strategy-bitcoin-market-resolution-2026/data.json",
+  "title": "Polymarket Sued Over Strategy Bitcoin Market Resolution — CryptoCasinoMedia",
+  "description": "Plaintiffs allege the prediction market platform improperly changed its interpretation of a Strategy Bitcoin contract after the outcome had already occurred, denying payouts on winning “Yes” positions. Two Polymarket users have sued the company in New York, al",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/polymarket-strategy-bitcoin-market-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-sued-over-strategy-bitcoin-market-resolution-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket Sued Over Strategy Bitcoin Market Resolution",
+        "description": "Plaintiffs allege the prediction market platform improperly changed its interpretation of a Strategy Bitcoin contract after the outcome had already occurred, denying payouts on winning “Yes” positions. Two Polymarket users have sued the company in New York, al",
+        "datePublished": "2026-07-07T09:36:32Z",
+        "dateModified": "2026-07-07T09:36:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-sued-over-strategy-bitcoin-market-resolution-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/polymarket-strategy-bitcoin-market-.jpg?v=3",
+          "caption": "Polymarket Sued Over Strategy Bitcoin Market Resolution",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Plaintiffs allege the prediction market platform improperly changed its interpretation of a Strategy Bitcoin contract after the outcome had already occurred, denying payouts on winning “Yes” positions. Two Polymarket users have sued the company in New York, alleging Polymarket improperly changed the interpretation of a Strategy Bitcoin market after the event had already occurred, resulting in the denial of their payouts. The complaint names Adventure One QSS Inc. d/b/a Polymarket.com, Blockratize Inc. d/b/a Polymarket, CEO Shayne Coplan, CMO Matthew Modabber and unnamed defendants. The opening of the complaint, filed July 3 in the Supreme Court of the State of New York, says, “A prediction market has one purpose: to reward people for being right about the world.” The plaintiffs allege Polymarket failed to uphold that principle in resolving the disputed market. Plaintiffs William Wood and Thomas Bush contend they correctly predicted that Strategy Inc. (formerly MicroStrategy) would sell Bitcoin by May 31, 2026. Polymarket resolved the market “No.” 1 month ago, Polymarket scammed me for $500K, with 1,868 traders losing a total of $6.5M. Now we're taking Polymarket to court. https://t.co/RPlwQ6ARwI The lawsuit centers on a Polymarket contract asking whether Strategy would “sell any of its Bitcoin by May 31, 2026.”",
+        "dateline": "2026-07-07 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Bitcoin",
+            "sameAs": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plaintiffs allege the prediction market platform improperly changed its interpretation of a Strategy Bitcoin contract after the outcome had already occurred, denying payouts on winning “Yes” positions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two Polymarket users have sued the company in New York, alleging Polymarket improperly changed the interpretation of a Strategy Bitcoin market after the event had already occurred, resulting in the denial of their payouts. The complaint names Adventure One QSS Inc. d/b/a Polymarket.com, Blockratize Inc. d/b/a Polymarket, CEO Shayne Coplan, CMO Matthew Modabber and unnamed defendants."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket Sued Over Strategy Bitcoin Market Resolution",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-sued-over-strategy-bitcoin-market-resolution-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79476759",
+    "slug": "polymarket-sued-over-strategy-bitcoin-market-resolution-2026",
+    "title": "Polymarket Sued Over Strategy Bitcoin Market Resolution",
+    "publishedAt": "2026-07-07T09:36:32Z",
+    "modifiedAt": "2026-07-07T09:36:32Z",
+    "dateline": "2026-07-07 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/171092/polymarket-lawsuit-strategy-bitcoin-market-resolution",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/polymarket-strategy-bitcoin-market-.jpg?v=3",
+    "excerpt": "Plaintiffs allege the prediction market platform improperly changed its interpretation of a Strategy Bitcoin contract after the outcome had already occurred, denying payouts on winning “Yes” positions. Two Polymarket users have sued the company in New York, al",
+    "lede": "Plaintiffs allege the prediction market platform improperly changed its interpretation of a Strategy Bitcoin contract after the outcome had already occurred, denying payouts on winning “Yes” positions.",
+    "body": [
+      "Plaintiffs allege the prediction market platform improperly changed its interpretation of a Strategy Bitcoin contract after the outcome had already occurred, denying payouts on winning “Yes” positions.",
+      "Two Polymarket users have sued the company in New York, alleging Polymarket improperly changed the interpretation of a Strategy Bitcoin market after the event had already occurred, resulting in the denial of their payouts. The complaint names Adventure One QSS Inc. d/b/a Polymarket.com, Blockratize Inc. d/b/a Polymarket, CEO Shayne Coplan, CMO Matthew Modabber and unnamed defendants.",
+      "The opening of the complaint, filed July 3 in the Supreme Court of the State of New York, says, “A prediction market has one purpose: to reward people for being right about the world.” The plaintiffs allege Polymarket failed to uphold that principle in resolving the disputed market.",
+      "Plaintiffs William Wood and Thomas Bush contend they correctly predicted that Strategy Inc. (formerly MicroStrategy) would sell Bitcoin by May 31, 2026. Polymarket resolved the market “No.”",
+      "1 month ago, Polymarket scammed me for $500K, with 1,868 traders losing a total of $6.5M. Now we're taking Polymarket to court. https://t.co/RPlwQ6ARwI",
+      "The lawsuit centers on a Polymarket contract asking whether Strategy would “sell any of its Bitcoin by May 31, 2026.”"
+    ]
+  }
+}

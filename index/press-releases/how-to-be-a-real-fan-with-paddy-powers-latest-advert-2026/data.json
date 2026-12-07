@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/data.json",
+  "title": "How To Be A Real Fan With Paddy Power’s Latest Advert — CryptoCasinoMedia",
+  "description": "Every four years, the FIFA World Cup brings people from all over the world together for just over a month of footballing magic. But while most of the attention remains on what happens on the pitch, it’s often what happens off the field that really sticks out. ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a47c8488e3d0-6ae0736c3cc94.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How To Be A Real Fan With Paddy Power’s Latest Advert",
+        "description": "Every four years, the FIFA World Cup brings people from all over the world together for just over a month of footballing magic. But while most of the attention remains on what happens on the pitch, it’s often what happens off the field that really sticks out. ",
+        "datePublished": "2026-07-03T14:35:13Z",
+        "dateModified": "2026-07-03T14:35:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a47c8488e3d0-6ae0736c3cc94.jpg?v=3",
+          "caption": "How To Be A Real Fan With Paddy Power’s Latest Advert",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Every four years, the FIFA World Cup brings people from all over the world together for just over a month of footballing magic. But while most of the attention remains on what happens on the pitch, it’s often what happens off the field that really sticks out. English and Scottish fans in particular descended on American cities like Boston and introduced their Atlantic cousins to one of the more unique aspects of the beautiful game: chants. In this latest advert by Paddy Power , the gambling giant pokes fun at the cultural differences in UK and US footballing chants and attempts to educate the host nation on what it really means to create an iconic football chant. An English football fan has landed in America for the World Cup. He sets out to teach American fans how to do proper football chants, after saying, “Americans are known for having terrible football chants”. The England fans’ assertion is confirmed when he asks “Danny Zuko” (not that one) to give him an example of an American chant. The result is a bucket filled with vomit. The England fan reveals that chants aren’t about encouraging your team, “the point is to insult and threaten the opposition”, he finished.",
+        "dateline": "2026-07-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every four years, the FIFA World Cup brings people from all over the world together for just over a month of footballing magic. But while most of the attention remains on what happens on the pitch, it’s often what happens off the field that really sticks out."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "English and Scottish fans in particular descended on American cities like Boston and introduced their Atlantic cousins to one of the more unique aspects of the beautiful game: chants."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How To Be A Real Fan With Paddy Power’s Latest Advert",
+            "item": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35398136",
+    "slug": "how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026",
+    "title": "How To Be A Real Fan With Paddy Power’s Latest Advert",
+    "publishedAt": "2026-07-03T14:35:13Z",
+    "modifiedAt": "2026-07-03T14:35:13Z",
+    "dateline": "2026-07-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/07/03/world-cup-chanting-paddypower/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a47c8488e3d0-6ae0736c3cc94.jpg?v=3",
+    "excerpt": "Every four years, the FIFA World Cup brings people from all over the world together for just over a month of footballing magic. But while most of the attention remains on what happens on the pitch, it’s often what happens off the field that really sticks out. ",
+    "lede": "Every four years, the FIFA World Cup brings people from all over the world together for just over a month of footballing magic. But while most of the attention remains on what happens on the pitch, it’s often what happens off the field that really sticks out.",
+    "body": [
+      "Every four years, the FIFA World Cup brings people from all over the world together for just over a month of footballing magic. But while most of the attention remains on what happens on the pitch, it’s often what happens off the field that really sticks out.",
+      "English and Scottish fans in particular descended on American cities like Boston and introduced their Atlantic cousins to one of the more unique aspects of the beautiful game: chants.",
+      "In this latest advert by Paddy Power , the gambling giant pokes fun at the cultural differences in UK and US footballing chants and attempts to educate the host nation on what it really means to create an iconic football chant.",
+      "An English football fan has landed in America for the World Cup. He sets out to teach American fans how to do proper football chants, after saying, “Americans are known for having terrible football chants”.",
+      "The England fans’ assertion is confirmed when he asks “Danny Zuko” (not that one) to give him an example of an American chant. The result is a bucket filled with vomit.",
+      "The England fan reveals that chants aren’t about encouraging your team, “the point is to insult and threaten the opposition”, he finished."
+    ]
+  }
+}

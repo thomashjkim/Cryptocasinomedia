@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/data.json",
+  "title": "Bally’s Intralot one step closer to evoke buyout — CryptoCasinoMedia",
+  "description": "The majority of eligible shareholders in William Hill, 888 and Mr Green owner evoke have agreed to a buyout by Bally’s Intralot. Both firms confirmed to be in talks of a potential acquisition back in April, with the total bid price of £243.1m subsequently unve",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shareholder-vote-e1786980346429.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Intralot one step closer to evoke buyout",
+        "description": "The majority of eligible shareholders in William Hill, 888 and Mr Green owner evoke have agreed to a buyout by Bally’s Intralot. Both firms confirmed to be in talks of a potential acquisition back in April, with the total bid price of £243.1m subsequently unve",
+        "datePublished": "2026-08-17T15:25:57Z",
+        "dateModified": "2026-08-17T15:25:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shareholder-vote-e1786980346429.jpg?v=3",
+          "caption": "Bally’s Intralot one step closer to evoke buyout",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The majority of eligible shareholders in William Hill , 888 and Mr Green owner evoke have agreed to a buyout by Bally’s Intralot . Both firms confirmed to be in talks of a potential acquisition back in April , with the total bid price of £243.1m subsequently unveiled in June – alongside the terms and conditions of a recommended all-share acquisition by Intralot being agreed upon. Today, 17 August, evoke announced the results of its General Meeting, where 99.63% of evoke shares voted in favour of the acquisition. The Court Meeting was also held today, with 30 of the Scheme Shareholders voting for, and only one voting against Intralot’s full takeover of evoke. Looking at the timeline ahead, both firms reported that a number of antitrust and regulatory approvals have now also been satisfied, and that they expect the Court hearing to sanction the acquisition to take place in either Q4 2026 or the first quarter of 2027. The announcement from evoke comes on the same day of Bally’s reporting improved quarterly revenue year-over-year, going up from $658m to $792m (£584m) – a 20.5% increase.",
+        "dateline": "2026-08-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The majority of eligible shareholders in William Hill , 888 and Mr Green owner evoke have agreed to a buyout by Bally’s Intralot ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both firms confirmed to be in talks of a potential acquisition back in April , with the total bid price of £243.1m subsequently unveiled in June – alongside the terms and conditions of a recommended all-share acquisition by Intralot being agreed upon."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Intralot one step closer to evoke buyout",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56294549",
+    "slug": "ballys-intralot-one-step-closer-to-evoke-buyout-2026",
+    "title": "Bally’s Intralot one step closer to evoke buyout",
+    "publishedAt": "2026-08-17T15:25:57Z",
+    "modifiedAt": "2026-08-17T15:25:57Z",
+    "dateline": "2026-08-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/17/evoke-ballys-deal/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shareholder-vote-e1786980346429.jpg?v=3",
+    "excerpt": "The majority of eligible shareholders in William Hill, 888 and Mr Green owner evoke have agreed to a buyout by Bally’s Intralot. Both firms confirmed to be in talks of a potential acquisition back in April, with the total bid price of £243.1m subsequently unve",
+    "lede": "The majority of eligible shareholders in William Hill , 888 and Mr Green owner evoke have agreed to a buyout by Bally’s Intralot .",
+    "body": [
+      "The majority of eligible shareholders in William Hill , 888 and Mr Green owner evoke have agreed to a buyout by Bally’s Intralot .",
+      "Both firms confirmed to be in talks of a potential acquisition back in April , with the total bid price of £243.1m subsequently unveiled in June – alongside the terms and conditions of a recommended all-share acquisition by Intralot being agreed upon.",
+      "Today, 17 August, evoke announced the results of its General Meeting, where 99.63% of evoke shares voted in favour of the acquisition.",
+      "The Court Meeting was also held today, with 30 of the Scheme Shareholders voting for, and only one voting against Intralot’s full takeover of evoke.",
+      "Looking at the timeline ahead, both firms reported that a number of antitrust and regulatory approvals have now also been satisfied, and that they expect the Court hearing to sanction the acquisition to take place in either Q4 2026 or the first quarter of 2027.",
+      "The announcement from evoke comes on the same day of Bally’s reporting improved quarterly revenue year-over-year, going up from $658m to $792m (£584m) – a 20.5% increase."
+    ]
+  }
+}

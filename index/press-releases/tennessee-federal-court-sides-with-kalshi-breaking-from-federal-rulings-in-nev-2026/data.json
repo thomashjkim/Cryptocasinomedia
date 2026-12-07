@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/data.json",
+  "title": "Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland — CryptoCasinoMedia",
+  "description": "A Tennessee federal judge ruled that Kalshi is likely to succeed in arguing that its sports-event contracts qualify as swaps under the CEA, deepening a split with other courts over federal preemption. A federal judge in Tennessee has granted Kalshi a prelimina",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/tennessee-federal-court-kalshi-cea-113635.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland",
+        "description": "A Tennessee federal judge ruled that Kalshi is likely to succeed in arguing that its sports-event contracts qualify as swaps under the CEA, deepening a split with other courts over federal preemption. A federal judge in Tennessee has granted Kalshi a prelimina",
+        "datePublished": "2026-02-20T15:13:50Z",
+        "dateModified": "2026-02-20T15:13:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/tennessee-federal-court-kalshi-cea-113635.jpg?v=3",
+          "caption": "Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A Tennessee federal judge ruled that Kalshi is likely to succeed in arguing that its sports-event contracts qualify as swaps under the CEA, deepening a split with other courts over federal preemption. A federal judge in Tennessee has granted Kalshi a preliminary injunction, holding that the prediction market operator is likely to succeed on its claim that its sports event contracts qualify as “swaps” under the Commodity Exchange Act (CEA) and that federal law likely preempts Tennessee’s sports wagering regulatory scheme. In a Feb. 19 order, Judge Aleta A. Trauger of the U.S. District Court for the Middle District of Tennessee held: “Plaintiff KalshiEX LLC’s Motion for Preliminary Injunction (Doc. No. 6) is GRANTED as to the state-official defendants and DENIED as to the Tennessee Sports Wagering Council, which is DISMISSED from this case.” The court required Kalshi to post a $500,000 bond. The ruling follows an earlier temporary restraining order (TRO) issued by Judge Trauger, which blocked Tennessee regulators from enforcing their cease-and-desist order against Kalshi while the case is ongoing.",
+        "dateline": "2026-02-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Tennessee federal judge ruled that Kalshi is likely to succeed in arguing that its sports-event contracts qualify as swaps under the CEA, deepening a split with other courts over federal preemption."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge in Tennessee has granted Kalshi a preliminary injunction, holding that the prediction market operator is likely to succeed on its claim that its sports event contracts qualify as “swaps” under the Commodity Exchange Act (CEA) and that federal law likely preempts Tennessee’s sports wagering regulatory scheme."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland",
+            "item": "https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78433088",
+    "slug": "tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026",
+    "title": "Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland",
+    "publishedAt": "2026-02-20T15:13:50Z",
+    "modifiedAt": "2026-02-20T15:13:50Z",
+    "dateline": "2026-02-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/113624/kalshi-tennessee-swap-preemption-ruling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/tennessee-federal-court-kalshi-cea-113635.jpg?v=3",
+    "excerpt": "A Tennessee federal judge ruled that Kalshi is likely to succeed in arguing that its sports-event contracts qualify as swaps under the CEA, deepening a split with other courts over federal preemption. A federal judge in Tennessee has granted Kalshi a prelimina",
+    "lede": "A Tennessee federal judge ruled that Kalshi is likely to succeed in arguing that its sports-event contracts qualify as swaps under the CEA, deepening a split with other courts over federal preemption.",
+    "body": [
+      "A Tennessee federal judge ruled that Kalshi is likely to succeed in arguing that its sports-event contracts qualify as swaps under the CEA, deepening a split with other courts over federal preemption.",
+      "A federal judge in Tennessee has granted Kalshi a preliminary injunction, holding that the prediction market operator is likely to succeed on its claim that its sports event contracts qualify as “swaps” under the Commodity Exchange Act (CEA) and that federal law likely preempts Tennessee’s sports wagering regulatory scheme.",
+      "In a Feb. 19 order, Judge Aleta A. Trauger of the U.S. District Court for the Middle District of Tennessee held:",
+      "“Plaintiff KalshiEX LLC’s Motion for Preliminary Injunction (Doc. No. 6) is GRANTED as to the state-official defendants and DENIED as to the Tennessee Sports Wagering Council, which is DISMISSED from this case.”",
+      "The court required Kalshi to post a $500,000 bond.",
+      "The ruling follows an earlier temporary restraining order (TRO) issued by Judge Trauger, which blocked Tennessee regulators from enforcing their cease-and-desist order against Kalshi while the case is ongoing."
+    ]
+  }
+}

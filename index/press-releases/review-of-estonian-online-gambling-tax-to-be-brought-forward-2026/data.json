@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/review-of-estonian-online-gambling-tax-to-be-brought-forward-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/review-of-estonian-online-gambling-tax-to-be-brought-forward-2026/data.json",
+  "title": "Review of Estonian online gambling tax to be brought forward — CryptoCasinoMedia",
+  "description": "Estonia’s prime minister has called for an early evaluation of the phased reduction in igaming tax amid budget shortfalls.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/884f6f00-8732-4c39-ba64-7f517cd8df4f.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/review-of-estonian-online-gambling-tax-to-be-brought-forward-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Review of Estonian online gambling tax to be brought forward",
+        "description": "Estonia’s prime minister has called for an early evaluation of the phased reduction in igaming tax amid budget shortfalls.",
+        "datePublished": "2026-08-28T19:12:53Z",
+        "dateModified": "2026-08-28T19:12:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/review-of-estonian-online-gambling-tax-to-be-brought-forward-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/884f6f00-8732-4c39-ba64-7f517cd8df4f.jpg?v=3",
+          "caption": "Review of Estonian online gambling tax to be brought forward",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Estonia’s prime minister has called for an early evaluation of the phased reduction in igaming tax amid budget shortfalls. Estonia.- Prime Minister Kristen Michal has instructed parliament to bring forward a review of the reduction in online gambling tax in Estonia . He cited concerns over fiscal shortfalls and the difficulty of finalising the 2027 Budget. A phased reduction in the tax rate on licensed online casino revenue from 6 per cent last year to 4 per cent from 2029 was introduced in December under the Reform–Eesti 200 budget. The measure had been scheduled for assessment in 2028 , but Michal has demanded an earlier evaluation. “Certainly, this debate will happen,” he told state broadcaster ERR. “The first clear principle I stated is that culture must not lose out. We have already compensated for the missing funds caused by the legislative mistake, and we must find the rest as well so that culture does not suffer.” The legislative mistake he referred to was a drafting error that temporarily removed tax obligations for online casino gambling completely. The intention was to cut the tax rate by half a percentage point each year, with the rate from April 2026 falling to 5.5 per cent. However, mention of “games of chance” was inadvertently left out of the wording of this year’s provisions. Parliament corrected the law in February, and operators agreed to make voluntary payments to cover the unintended gap. However, the policy so far appears not to have achieved its intended effect of attracting more investment – Estonia has yet to show signs of becoming a new Malta. The Finance Ministry confirmed in June that no new online casinos had entered the Estonian market since the policy was enacted, although two licence applications remain under review.",
+        "dateline": "2026-08-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Estonia’s prime minister has called for an early evaluation of the phased reduction in igaming tax amid budget shortfalls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Estonia.- Prime Minister Kristen Michal has instructed parliament to bring forward a review of the reduction in online gambling tax in Estonia . He cited concerns over fiscal shortfalls and the difficulty of finalising the 2027 Budget."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Review of Estonian online gambling tax to be brought forward",
+            "item": "https://cryptocasinomedia.com/press-releases/review-of-estonian-online-gambling-tax-to-be-brought-forward-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96599155",
+    "slug": "review-of-estonian-online-gambling-tax-to-be-brought-forward-2026",
+    "title": "Review of Estonian online gambling tax to be brought forward",
+    "publishedAt": "2026-08-28T19:12:53Z",
+    "modifiedAt": "2026-08-28T19:12:53Z",
+    "dateline": "2026-08-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/review-of-estonian-online-gambling-tax-to-be-brought-forward",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/884f6f00-8732-4c39-ba64-7f517cd8df4f.jpg?v=3",
+    "excerpt": "Estonia’s prime minister has called for an early evaluation of the phased reduction in igaming tax amid budget shortfalls.",
+    "lede": "Estonia’s prime minister has called for an early evaluation of the phased reduction in igaming tax amid budget shortfalls.",
+    "body": [
+      "Estonia’s prime minister has called for an early evaluation of the phased reduction in igaming tax amid budget shortfalls.",
+      "Estonia.- Prime Minister Kristen Michal has instructed parliament to bring forward a review of the reduction in online gambling tax in Estonia . He cited concerns over fiscal shortfalls and the difficulty of finalising the 2027 Budget.",
+      "A phased reduction in the tax rate on licensed online casino revenue from 6 per cent last year to 4 per cent from 2029 was introduced in December under the Reform–Eesti 200 budget. The measure had been scheduled for assessment in 2028 , but Michal has demanded an earlier evaluation.",
+      "“Certainly, this debate will happen,” he told state broadcaster ERR. “The first clear principle I stated is that culture must not lose out. We have already compensated for the missing funds caused by the legislative mistake, and we must find the rest as well so that culture does not suffer.”",
+      "The legislative mistake he referred to was a drafting error that temporarily removed tax obligations for online casino gambling completely. The intention was to cut the tax rate by half a percentage point each year, with the rate from April 2026 falling to 5.5 per cent. However, mention of “games of chance” was inadvertently left out of the wording of this year’s provisions. Parliament corrected the law in February, and operators agreed to make voluntary payments to cover the unintended gap.",
+      "However, the policy so far appears not to have achieved its intended effect of attracting more investment – Estonia has yet to show signs of becoming a new Malta. The Finance Ministry confirmed in June that no new online casinos had entered the Estonian market since the policy was enacted, although two licence applications remain under review."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/action-promised-after-new-online-video-platform-finds-casinos-accepting-exclud-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/action-promised-after-new-online-video-platform-finds-casinos-accepting-exclud-2026/data.json",
+  "title": "Action promised after new online video platform finds casinos accepting excluded players in the Netherlands — CryptoCasinoMedia",
+  "description": "The KSA says the programme’s findings are a “serious signal” about the risk of fraud in land-based casino admissions.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/0d4da8e6-b729-4aec-9127-63ff9322cc79.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/action-promised-after-new-online-video-platform-finds-casinos-accepting-exclud-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Action promised after new online video platform finds casinos accepting excluded players in the Netherlands",
+        "description": "The KSA says the programme’s findings are a “serious signal” about the risk of fraud in land-based casino admissions.",
+        "datePublished": "2026-09-08T23:27:13Z",
+        "dateModified": "2026-09-08T23:27:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/action-promised-after-new-online-video-platform-finds-casinos-accepting-exclud-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/0d4da8e6-b729-4aec-9127-63ff9322cc79.jpg?v=3",
+          "caption": "Action promised after new online video platform finds casinos accepting excluded players in the Netherlands",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The KSA says the programme’s findings are a “serious signal” about the risk of fraud in land-based casino admissions. The Netherlands.- The Dutch gambling regulator Kansspelautoriteit (KSA) has announced that it is taking action against several casinos and arcades following a media investigation. PowCrime , a new online true-crime video platform launched by the public broadcasting association PowNed , showed land-based venues accepting players who had self-excluded from gambling via the Netherlands’ Cruks platform. All operators, both land-based and online, are required to connect to Cruks and block access to players registered for exclusion. However, the PowCrime segment showed players gaining access by using other people’s identity documents . The KSA said it had “taken note of the investigation by PowNed, which shows that people registered in Cruks can still gain entry to gaming halls and casinos through fraud”, adding that the investigation was a “serious signal.” It added: “The segment demonstrates that access control at land-based casinos is a manual process, and that fraud cannot always be ruled out. “It should not have happened that someone registered in Cruks enters an arcade using another person’s identification. Arcades and casinos are required to carry out thorough checks , and the KSA monitors this. The KSA is taking action against the arcades and casinos mentioned in the broadcast .",
+        "dateline": "2026-09-08 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The KSA says the programme’s findings are a “serious signal” about the risk of fraud in land-based casino admissions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Netherlands.- The Dutch gambling regulator Kansspelautoriteit (KSA) has announced that it is taking action against several casinos and arcades following a media investigation. PowCrime , a new online true-crime video platform launched by the public broadcasting association PowNed , showed land-based venues accepting players who had self-excluded from gambling via the Netherlands’ Cruks platform."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Action promised after new online video platform finds casinos accepting excluded players in the Netherlands",
+            "item": "https://cryptocasinomedia.com/press-releases/action-promised-after-new-online-video-platform-finds-casinos-accepting-exclud-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64629515",
+    "slug": "action-promised-after-new-online-video-platform-finds-casinos-accepting-exclud-2026",
+    "title": "Action promised after new online video platform finds casinos accepting excluded players in the Netherlands",
+    "publishedAt": "2026-09-08T23:27:13Z",
+    "modifiedAt": "2026-09-08T23:27:13Z",
+    "dateline": "2026-09-08 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/action-promised-after-new-online-video-platform-finds-casinos-accepting-excluded-players-in-the-netherlands",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/0d4da8e6-b729-4aec-9127-63ff9322cc79.jpg?v=3",
+    "excerpt": "The KSA says the programme’s findings are a “serious signal” about the risk of fraud in land-based casino admissions.",
+    "lede": "The KSA says the programme’s findings are a “serious signal” about the risk of fraud in land-based casino admissions.",
+    "body": [
+      "The KSA says the programme’s findings are a “serious signal” about the risk of fraud in land-based casino admissions.",
+      "The Netherlands.- The Dutch gambling regulator Kansspelautoriteit (KSA) has announced that it is taking action against several casinos and arcades following a media investigation. PowCrime , a new online true-crime video platform launched by the public broadcasting association PowNed , showed land-based venues accepting players who had self-excluded from gambling via the Netherlands’ Cruks platform.",
+      "All operators, both land-based and online, are required to connect to Cruks and block access to players registered for exclusion. However, the PowCrime segment showed players gaining access by using other people’s identity documents .",
+      "The KSA said it had “taken note of the investigation by PowNed, which shows that people registered in Cruks can still gain entry to gaming halls and casinos through fraud”, adding that the investigation was a “serious signal.”",
+      "It added: “The segment demonstrates that access control at land-based casinos is a manual process, and that fraud cannot always be ruled out.",
+      "“It should not have happened that someone registered in Cruks enters an arcade using another person’s identification. Arcades and casinos are required to carry out thorough checks , and the KSA monitors this. The KSA is taking action against the arcades and casinos mentioned in the broadcast ."
+    ]
+  }
+}

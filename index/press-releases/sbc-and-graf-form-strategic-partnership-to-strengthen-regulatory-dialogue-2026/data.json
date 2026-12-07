@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-and-graf-form-strategic-partnership-to-strengthen-regulatory-dialogue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-and-graf-form-strategic-partnership-to-strengthen-regulatory-dialogue-2026/data.json",
+  "title": "SBC and GRAF form strategic partnership to strengthen regulatory dialogue — CryptoCasinoMedia",
+  "description": "SBC and the Gaming Regulators Africa Forum have formed a strategic partnership to enhance regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/imagen_1200x800-2.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-and-graf-form-strategic-partnership-to-strengthen-regulatory-dialogue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC and GRAF form strategic partnership to strengthen regulatory dialogue",
+        "description": "SBC and the Gaming Regulators Africa Forum have formed a strategic partnership to enhance regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets.",
+        "datePublished": "2026-09-01T13:53:39Z",
+        "dateModified": "2026-09-01T13:53:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-and-graf-form-strategic-partnership-to-strengthen-regulatory-dialogue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/imagen_1200x800-2.png?v=3",
+          "caption": "SBC and GRAF form strategic partnership to strengthen regulatory dialogue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "SBC and the Gaming Regulators Africa Forum have formed a strategic partnership to enhance regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets. Press release.- SBC and the Gaming Regulators Africa Forum (GRAF) have formed a new strategic partnership designed to strengthen regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets. Under the partnership, SBC will support the GRAF 2026 Conference , taking place from 14-17 September 2026 at the Joaquim Chissano International Conference Centre in Maputo, Mozambique, while GRAF will become an Event Partner of the African Gaming Forum, held during SBC Summit 2026 in Lisbon. As part of its involvement in Lisbon, GRAF will play a central role in the African Gaming Forum’s regulatory programme, hosting a dedicated GRAF: African Gaming under the microscope regulatory panel featuring senior representatives from gaming authorities across the continent. Taking place from 11:30 to 19:00 on Wednesday, September 30 at the Myriad Hotel, the invite-only African Gaming Forum will bring together regulators, operators and other senior industry stakeholders for a focused day of discussion around the opportunities, challenges and regulatory developments shaping gaming across Africa. The partnership brings together two organisations with a shared interest in creating stronger connections between the continent’s regulatory authorities and the wider international gaming industry.",
+        "dateline": "2026-09-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC and the Gaming Regulators Africa Forum have formed a strategic partnership to enhance regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- SBC and the Gaming Regulators Africa Forum (GRAF) have formed a new strategic partnership designed to strengthen regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC and GRAF form strategic partnership to strengthen regulatory dialogue",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-and-graf-form-strategic-partnership-to-strengthen-regulatory-dialogue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67982118",
+    "slug": "sbc-and-graf-form-strategic-partnership-to-strengthen-regulatory-dialogue-2026",
+    "title": "SBC and GRAF form strategic partnership to strengthen regulatory dialogue",
+    "publishedAt": "2026-09-01T13:53:39Z",
+    "modifiedAt": "2026-09-01T13:53:39Z",
+    "dateline": "2026-09-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sbc-and-graf-form-strategic-partnership-to-strengthen-regulatory-dialogue",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/imagen_1200x800-2.png?v=3",
+    "excerpt": "SBC and the Gaming Regulators Africa Forum have formed a strategic partnership to enhance regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets.",
+    "lede": "SBC and the Gaming Regulators Africa Forum have formed a strategic partnership to enhance regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets.",
+    "body": [
+      "SBC and the Gaming Regulators Africa Forum have formed a strategic partnership to enhance regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets.",
+      "Press release.- SBC and the Gaming Regulators Africa Forum (GRAF) have formed a new strategic partnership designed to strengthen regulatory dialogue, knowledge exchange and collaboration across Africa’s rapidly evolving gaming markets.",
+      "Under the partnership, SBC will support the GRAF 2026 Conference , taking place from 14-17 September 2026 at the Joaquim Chissano International Conference Centre in Maputo, Mozambique, while GRAF will become an Event Partner of the African Gaming Forum, held during SBC Summit 2026 in Lisbon.",
+      "As part of its involvement in Lisbon, GRAF will play a central role in the African Gaming Forum’s regulatory programme, hosting a dedicated GRAF: African Gaming under the microscope regulatory panel featuring senior representatives from gaming authorities across the continent.",
+      "Taking place from 11:30 to 19:00 on Wednesday, September 30 at the Myriad Hotel, the invite-only African Gaming Forum will bring together regulators, operators and other senior industry stakeholders for a focused day of discussion around the opportunities, challenges and regulatory developments shaping gaming across Africa.",
+      "The partnership brings together two organisations with a shared interest in creating stronger connections between the continent’s regulatory authorities and the wider international gaming industry."
+    ]
+  }
+}

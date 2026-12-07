@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hanoi-police-launches-criminal-proceeding-against-agency-supporting-black-mark-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hanoi-police-launches-criminal-proceeding-against-agency-supporting-black-mark-2026/data.json",
+  "title": "Hanoi police launches criminal proceeding against agency supporting black-market gambling — CryptoCasinoMedia",
+  "description": "While the media agency presented itself as a legitimate SEO and traffic-boosting firm, its operations predominantly facilitated unlicensed gambling websites.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/minh-luu-minhluu-com-aa-photography-xzhk8gr1xh4-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hanoi-police-launches-criminal-proceeding-against-agency-supporting-black-mark-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hanoi police launches criminal proceeding against agency supporting black-market gambling",
+        "description": "While the media agency presented itself as a legitimate SEO and traffic-boosting firm, its operations predominantly facilitated unlicensed gambling websites.",
+        "datePublished": "2026-06-03T08:48:16Z",
+        "dateModified": "2026-06-03T08:48:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hanoi-police-launches-criminal-proceeding-against-agency-supporting-black-mark-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/minh-luu-minhluu-com-aa-photography-xzhk8gr1xh4-unsplash-scaled.jpg?v=3",
+          "caption": "Hanoi police launches criminal proceeding against agency supporting black-market gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Police in Hanoi have initiated criminal proceedings against numerous staff members of SEO media agency Super Thi Seo Media Services Co Ltd for providing illegal information to black market operators, through online networks. The company’s young CEO, Pham Ngoc Manh, alongside 17 managers and employees of the agency, was detained in the investigation. Investigators asserted that while the company outwardly presented itself as a legitimate SEO and traffic-boosting firm, its operations predominantly facilitated unlicensed gambling websites. According to a police statement reported by Vietnamnet , Super Thi Seo operated as a structured enterprise comprising distinct teams for marketing, search optimisation, information technology, customer service and back-linking. Police contend the firm’s core purpose was to elevate illegal gambling platforms in search rankings and drive traffic towards these sites, rather than supporting ordinary commercial clients. Authorities revealed that Pham Ngoc Manh managed 41 electronic wallets for receiving payments in USDT cryptocurrency. Furthermore, the company paid its employee salaries mainly in cash. Police said this tactic was designed to obscure financial trails and complicate enforcement efforts.",
+        "dateline": "2026-06-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Police in Hanoi have initiated criminal proceedings against numerous staff members of SEO media agency Super Thi Seo Media Services Co Ltd for providing illegal information to black market operators, through online networks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company’s young CEO, Pham Ngoc Manh, alongside 17 managers and employees of the agency, was detained in the investigation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hanoi police launches criminal proceeding against agency supporting black-market gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/hanoi-police-launches-criminal-proceeding-against-agency-supporting-black-mark-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94666320",
+    "slug": "hanoi-police-launches-criminal-proceeding-against-agency-supporting-black-mark-2026",
+    "title": "Hanoi police launches criminal proceeding against agency supporting black-market gambling",
+    "publishedAt": "2026-06-03T08:48:16Z",
+    "modifiedAt": "2026-06-03T08:48:16Z",
+    "dateline": "2026-06-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/hanoi-police-launch-criminal-proceedings-seo-gambling-case/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/minh-luu-minhluu-com-aa-photography-xzhk8gr1xh4-unsplash-scaled.jpg?v=3",
+    "excerpt": "While the media agency presented itself as a legitimate SEO and traffic-boosting firm, its operations predominantly facilitated unlicensed gambling websites.",
+    "lede": "Police in Hanoi have initiated criminal proceedings against numerous staff members of SEO media agency Super Thi Seo Media Services Co Ltd for providing illegal information to black market operators, through online networks.",
+    "body": [
+      "Police in Hanoi have initiated criminal proceedings against numerous staff members of SEO media agency Super Thi Seo Media Services Co Ltd for providing illegal information to black market operators, through online networks.",
+      "The company’s young CEO, Pham Ngoc Manh, alongside 17 managers and employees of the agency, was detained in the investigation.",
+      "Investigators asserted that while the company outwardly presented itself as a legitimate SEO and traffic-boosting firm, its operations predominantly facilitated unlicensed gambling websites.",
+      "According to a police statement reported by Vietnamnet , Super Thi Seo operated as a structured enterprise comprising distinct teams for marketing, search optimisation, information technology, customer service and back-linking.",
+      "Police contend the firm’s core purpose was to elevate illegal gambling platforms in search rankings and drive traffic towards these sites, rather than supporting ordinary commercial clients.",
+      "Authorities revealed that Pham Ngoc Manh managed 41 electronic wallets for receiving payments in USDT cryptocurrency. Furthermore, the company paid its employee salaries mainly in cash. Police said this tactic was designed to obscure financial trails and complicate enforcement efforts."
+    ]
+  }
+}

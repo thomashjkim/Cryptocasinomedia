@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/eu-court-says-youtube-cant-rely-on-liability-shield-for-partnered-gambling-cha-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/eu-court-says-youtube-cant-rely-on-liability-shield-for-partnered-gambling-cha-2026/data.json",
+  "title": "EU Court Says YouTube Can’t Rely on Liability Shield for Partnered Gambling Channels — CryptoCasinoMedia",
+  "description": "The ruling stems from Italy’s gambling advertising ban and could have wider implications for YouTube gambling channels, affiliates and influencer partnerships across Europe. Europe’s highest court ruled that Google may not be able to rely on EU liability prote",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/youtube-eu-court-gambling-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/eu-court-says-youtube-cant-rely-on-liability-shield-for-partnered-gambling-cha-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EU Court Says YouTube Can’t Rely on Liability Shield for Partnered Gambling Channels",
+        "description": "The ruling stems from Italy’s gambling advertising ban and could have wider implications for YouTube gambling channels, affiliates and influencer partnerships across Europe. Europe’s highest court ruled that Google may not be able to rely on EU liability prote",
+        "datePublished": "2026-07-17T13:06:30Z",
+        "dateModified": "2026-07-17T13:06:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/eu-court-says-youtube-cant-rely-on-liability-shield-for-partnered-gambling-cha-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/youtube-eu-court-gambling-.jpg?v=3",
+          "caption": "EU Court Says YouTube Can’t Rely on Liability Shield for Partnered Gambling Channels",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The ruling stems from Italy’s gambling advertising ban and could have wider implications for YouTube gambling channels, affiliates and influencer partnerships across Europe. Europe’s highest court ruled that Google may not be able to rely on EU liability protections for gambling videos uploaded by YouTube creators participating in its revenue-sharing program. The decision could have broader implications for online platforms and gambling content. The Court of Justice of the European Union (CJEU) said platforms can lose their liability exemption when they gain specific knowledge of user content through commercial partnerships. That includes reviewing creators’ channels and videos. The case stems from a €750,000 ($857,000) fine imposed by Italy’s communications regulator, AGCOM, over gambling-related videos posted on YouTube. Google challenged the penalty, arguing the EU’s hosting liability exemption protected it because third parties had uploaded the videos. However, the CJEU said that protection may not apply if the platform goes beyond acting as a neutral host. Where the activity of the operator of an online platform results in it knowing the essential content uploaded by a user to that platform, it cannot rely on the exemption from liability laid down in Article 14 of Directive 2000/31.”",
+        "dateline": "2026-07-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ruling stems from Italy’s gambling advertising ban and could have wider implications for YouTube gambling channels, affiliates and influencer partnerships across Europe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Europe’s highest court ruled that Google may not be able to rely on EU liability protections for gambling videos uploaded by YouTube creators participating in its revenue-sharing program. The decision could have broader implications for online platforms and gambling content."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EU Court Says YouTube Can’t Rely on Liability Shield for Partnered Gambling Channels",
+            "item": "https://cryptocasinomedia.com/press-releases/eu-court-says-youtube-cant-rely-on-liability-shield-for-partnered-gambling-cha-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-93783643",
+    "slug": "eu-court-says-youtube-cant-rely-on-liability-shield-for-partnered-gambling-cha-2026",
+    "title": "EU Court Says YouTube Can’t Rely on Liability Shield for Partnered Gambling Channels",
+    "publishedAt": "2026-07-17T13:06:30Z",
+    "modifiedAt": "2026-07-17T13:06:30Z",
+    "dateline": "2026-07-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/175512/eu-court-youtube-liability-shield",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/youtube-eu-court-gambling-.jpg?v=3",
+    "excerpt": "The ruling stems from Italy’s gambling advertising ban and could have wider implications for YouTube gambling channels, affiliates and influencer partnerships across Europe. Europe’s highest court ruled that Google may not be able to rely on EU liability prote",
+    "lede": "The ruling stems from Italy’s gambling advertising ban and could have wider implications for YouTube gambling channels, affiliates and influencer partnerships across Europe.",
+    "body": [
+      "The ruling stems from Italy’s gambling advertising ban and could have wider implications for YouTube gambling channels, affiliates and influencer partnerships across Europe.",
+      "Europe’s highest court ruled that Google may not be able to rely on EU liability protections for gambling videos uploaded by YouTube creators participating in its revenue-sharing program. The decision could have broader implications for online platforms and gambling content.",
+      "The Court of Justice of the European Union (CJEU) said platforms can lose their liability exemption when they gain specific knowledge of user content through commercial partnerships. That includes reviewing creators’ channels and videos.",
+      "The case stems from a €750,000 ($857,000) fine imposed by Italy’s communications regulator, AGCOM, over gambling-related videos posted on YouTube.",
+      "Google challenged the penalty, arguing the EU’s hosting liability exemption protected it because third parties had uploaded the videos. However, the CJEU said that protection may not apply if the platform goes beyond acting as a neutral host.",
+      "Where the activity of the operator of an online platform results in it knowing the essential content uploaded by a user to that platform, it cannot rely on the exemption from liability laid down in Article 14 of Directive 2000/31.”"
+    ]
+  }
+}

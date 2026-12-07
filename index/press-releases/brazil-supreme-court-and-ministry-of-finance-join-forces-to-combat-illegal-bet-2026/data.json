@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-and-ministry-of-finance-join-forces-to-combat-illegal-bet-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-and-ministry-of-finance-join-forces-to-combat-illegal-bet-2026/data.json",
+  "title": "Brazil Supreme Court and Ministry of Finance join forces to combat illegal betting — CryptoCasinoMedia",
+  "description": "Edson Fachin signalled to Dario Durigan that trials on the subject would resume in the second half of 2026 and highlighted injunctions aimed at adopting measures to protect bettors.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/fachin-e-dario.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-and-ministry-of-finance-join-forces-to-combat-illegal-bet-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil Supreme Court and Ministry of Finance join forces to combat illegal betting",
+        "description": "Edson Fachin signalled to Dario Durigan that trials on the subject would resume in the second half of 2026 and highlighted injunctions aimed at adopting measures to protect bettors.",
+        "datePublished": "2026-07-16T09:19:01Z",
+        "dateModified": "2026-07-16T09:19:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-and-ministry-of-finance-join-forces-to-combat-illegal-bet-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/fachin-e-dario.jpg?v=3",
+          "caption": "Brazil Supreme Court and Ministry of Finance join forces to combat illegal betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Justice Edson Fachin, president of the Supreme Federal Court (STF), met with Dario Durigan, Brazil’s minister of finance, on 15 July. The meeting focused on the operations of betting companies in Brazil. Discussions covered combatting illegal platforms, improving sector regulation, and the cases currently under review by the Court. During the meeting, Durigan asked Fachin to uphold decisions preventing municipalities from granting authorisations for betting operations and states from issuing national licenses to betting companies. Fachin stated that the Court is expected to move forward in the second half of the year with the trial of lawsuits related to betting operations. “When examining these matters, the Supreme Court will certainly take into account everything already gathered in the case records and during public hearings, as well as the entire debate that will take place in the Plenary,” he said. According to Fachin, these cases will allow the STF to address an issue of great importance to society and Brazilian families, particularly given the impact of betting on vulnerable individuals. “This engagement manifests not only in the review of the Ministry of Finance’s regulatory measures but also in the responses the Court has already begun to provide by granting preliminary injunctions aimed at implementing urgent protective measures,” he stated. “Now, we will examine the merits of these claims.” Dario Durigan presented data on government actions in the sector. The government has already blocked 56,000 illegal betting sites, apps, and platforms. He stated that the regulated market comprises 85 authorised operators. The minister noted nearly 1 million self-exclusion registrations. He highlighted joint operations with the Federal Police and measures to prevent social programme beneficiaries from accessing the platforms.",
+        "dateline": "2026-07-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Justice Edson Fachin, president of the Supreme Federal Court (STF), met with Dario Durigan, Brazil’s minister of finance, on 15 July."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The meeting focused on the operations of betting companies in Brazil. Discussions covered combatting illegal platforms, improving sector regulation, and the cases currently under review by the Court. During the meeting, Durigan asked Fachin to uphold decisions preventing municipalities from granting authorisations for betting operations and states from issuing national licenses to betting companies."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil Supreme Court and Ministry of Finance join forces to combat illegal betting",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-and-ministry-of-finance-join-forces-to-combat-illegal-bet-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22647232",
+    "slug": "brazil-supreme-court-and-ministry-of-finance-join-forces-to-combat-illegal-bet-2026",
+    "title": "Brazil Supreme Court and Ministry of Finance join forces to combat illegal betting",
+    "publishedAt": "2026-07-16T09:19:01Z",
+    "modifiedAt": "2026-07-16T09:19:01Z",
+    "dateline": "2026-07-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/brazil-supreme-court-ministry-finance-illegal-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/fachin-e-dario.jpg?v=3",
+    "excerpt": "Edson Fachin signalled to Dario Durigan that trials on the subject would resume in the second half of 2026 and highlighted injunctions aimed at adopting measures to protect bettors.",
+    "lede": "Justice Edson Fachin, president of the Supreme Federal Court (STF), met with Dario Durigan, Brazil’s minister of finance, on 15 July.",
+    "body": [
+      "Justice Edson Fachin, president of the Supreme Federal Court (STF), met with Dario Durigan, Brazil’s minister of finance, on 15 July.",
+      "The meeting focused on the operations of betting companies in Brazil. Discussions covered combatting illegal platforms, improving sector regulation, and the cases currently under review by the Court. During the meeting, Durigan asked Fachin to uphold decisions preventing municipalities from granting authorisations for betting operations and states from issuing national licenses to betting companies.",
+      "Fachin stated that the Court is expected to move forward in the second half of the year with the trial of lawsuits related to betting operations. “When examining these matters, the Supreme Court will certainly take into account everything already gathered in the case records and during public hearings, as well as the entire debate that will take place in the Plenary,” he said.",
+      "According to Fachin, these cases will allow the STF to address an issue of great importance to society and Brazilian families, particularly given the impact of betting on vulnerable individuals.",
+      "“This engagement manifests not only in the review of the Ministry of Finance’s regulatory measures but also in the responses the Court has already begun to provide by granting preliminary injunctions aimed at implementing urgent protective measures,” he stated. “Now, we will examine the merits of these claims.”",
+      "Dario Durigan presented data on government actions in the sector. The government has already blocked 56,000 illegal betting sites, apps, and platforms. He stated that the regulated market comprises 85 authorised operators. The minister noted nearly 1 million self-exclusion registrations. He highlighted joint operations with the Federal Police and measures to prevent social programme beneficiaries from accessing the platforms."
+    ]
+  }
+}

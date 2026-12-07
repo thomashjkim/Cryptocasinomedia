@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/top-of-the-stocks-why-gambling-shares-have-lost-their-shine-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-of-the-stocks-why-gambling-shares-have-lost-their-shine-2026/data.json",
+  "title": "Top of the stocks: Why gambling shares have lost their shine — CryptoCasinoMedia",
+  "description": "As growth slows, taxes rise and prediction markets reshape US betting, gambling companies are being judged less on what they might earn and more on what they can prove.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/adam-smigielski-k5mptonmphm-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/top-of-the-stocks-why-gambling-shares-have-lost-their-shine-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Top of the stocks: Why gambling shares have lost their shine",
+        "description": "As growth slows, taxes rise and prediction markets reshape US betting, gambling companies are being judged less on what they might earn and more on what they can prove.",
+        "datePublished": "2026-09-21T09:43:28Z",
+        "dateModified": "2026-09-21T09:43:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/top-of-the-stocks-why-gambling-shares-have-lost-their-shine-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/adam-smigielski-k5mptonmphm-unsplash-scaled.jpg?v=3",
+          "caption": "Top of the stocks: Why gambling shares have lost their shine",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "For years, the gambling industry’s investment story was built on a simple promise: more betting would mean more growth. That story is now becoming harder to sell. Entain’s removal from the FTSE 100 is a telling sign of what has happened to gambling stocks across both Europe and the US in recent years. The company’s shares have fallen sharply over the past year, even as its first-half results showed continued growth in several important markets. In the six months to June, Entain’s online net gaming revenue rose 7% in constant currency. Revenue in Britain and Ireland increased 13%, while the company maintained its full-year guidance for online net gaming revenue growth of 5% to 7%. So why is its stock price still so under pressure? One answer is that the industry is no longer being valued primarily on the promise of endless growth. The market instead wants to see profit, cash generation and manageable regulation maintained across all facets of a listed business. Ed Birkin, managing director of H2 Gambling Capital, says the longer-term decline in gambling stocks runs much deeper than just changes to earnings forecasts. “The industry share price declines have been much more severe than the cut to earnings projections which means that, while there may be some weakening in some companies’ fundamental growth drivers, the valuations that investors are putting on them have been the main driver of share price declines – although weaker fundamentals lead to lower valuations, so the reality is that they’re completely intertwined.” Entain’s demotion comes after another – and arguably more significant – symbolic move by Flutter Entertainment. Flutter began trading on the New York Stock Exchange in January 2024 and later moved its primary listing from London to New York.",
+        "dateline": "2026-09-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For years, the gambling industry’s investment story was built on a simple promise: more betting would mean more growth. That story is now becoming harder to sell."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain’s removal from the FTSE 100 is a telling sign of what has happened to gambling stocks across both Europe and the US in recent years. The company’s shares have fallen sharply over the past year, even as its first-half results showed continued growth in several important markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Top of the stocks: Why gambling shares have lost their shine",
+            "item": "https://cryptocasinomedia.com/press-releases/top-of-the-stocks-why-gambling-shares-have-lost-their-shine-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31304431",
+    "slug": "top-of-the-stocks-why-gambling-shares-have-lost-their-shine-2026",
+    "title": "Top of the stocks: Why gambling shares have lost their shine",
+    "publishedAt": "2026-09-21T09:43:28Z",
+    "modifiedAt": "2026-09-21T09:43:28Z",
+    "dateline": "2026-09-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/funding/top-of-the-stocks-gambling-shares-have-lost-their-shine/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/adam-smigielski-k5mptonmphm-unsplash-scaled.jpg?v=3",
+    "excerpt": "As growth slows, taxes rise and prediction markets reshape US betting, gambling companies are being judged less on what they might earn and more on what they can prove.",
+    "lede": "For years, the gambling industry’s investment story was built on a simple promise: more betting would mean more growth. That story is now becoming harder to sell.",
+    "body": [
+      "For years, the gambling industry’s investment story was built on a simple promise: more betting would mean more growth. That story is now becoming harder to sell.",
+      "Entain’s removal from the FTSE 100 is a telling sign of what has happened to gambling stocks across both Europe and the US in recent years. The company’s shares have fallen sharply over the past year, even as its first-half results showed continued growth in several important markets.",
+      "In the six months to June, Entain’s online net gaming revenue rose 7% in constant currency. Revenue in Britain and Ireland increased 13%, while the company maintained its full-year guidance for online net gaming revenue growth of 5% to 7%. So why is its stock price still so under pressure?",
+      "One answer is that the industry is no longer being valued primarily on the promise of endless growth. The market instead wants to see profit, cash generation and manageable regulation maintained across all facets of a listed business. Ed Birkin, managing director of H2 Gambling Capital, says the longer-term decline in gambling stocks runs much deeper than just changes to earnings forecasts.",
+      "“The industry share price declines have been much more severe than the cut to earnings projections which means that, while there may be some weakening in some companies’ fundamental growth drivers, the valuations that investors are putting on them have been the main driver of share price declines – although weaker fundamentals lead to lower valuations, so the reality is that they’re completely intertwined.”",
+      "Entain’s demotion comes after another – and arguably more significant – symbolic move by Flutter Entertainment. Flutter began trading on the New York Stock Exchange in January 2024 and later moved its primary listing from London to New York."
+    ]
+  }
+}

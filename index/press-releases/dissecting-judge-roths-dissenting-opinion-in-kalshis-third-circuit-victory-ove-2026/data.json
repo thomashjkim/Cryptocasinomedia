@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dissecting-judge-roths-dissenting-opinion-in-kalshis-third-circuit-victory-ove-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dissecting-judge-roths-dissenting-opinion-in-kalshis-third-circuit-victory-ove-2026/data.json",
+  "title": "Dissecting Judge Roth’s Dissenting Opinion in Kalshi’s Third Circuit Victory Over New Jersey — CryptoCasinoMedia",
+  "description": "Roth’s dissent raises questions about the congressional intent behind the Dodd-Frank reforms and a potential challenge to state-regulated gambling. The US Third Circuit Court of Appeals handed Kalshi a significant victory by ruling 2-1 to uphold a preliminary ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/surgeons-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dissecting-judge-roths-dissenting-opinion-in-kalshis-third-circuit-victory-ove-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dissecting Judge Roth’s Dissenting Opinion in Kalshi’s Third Circuit Victory Over New Jersey",
+        "description": "Roth’s dissent raises questions about the congressional intent behind the Dodd-Frank reforms and a potential challenge to state-regulated gambling. The US Third Circuit Court of Appeals handed Kalshi a significant victory by ruling 2-1 to uphold a preliminary ",
+        "datePublished": "2026-04-08T16:52:38Z",
+        "dateModified": "2026-04-08T16:52:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dissecting-judge-roths-dissenting-opinion-in-kalshis-third-circuit-victory-ove-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/surgeons-.jpg?v=3",
+          "caption": "Dissecting Judge Roth’s Dissenting Opinion in Kalshi’s Third Circuit Victory Over New Jersey",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Roth’s dissent raises questions about the congressional intent behind the Dodd-Frank reforms and a potential challenge to state-regulated gambling. The US Third Circuit Court of Appeals handed Kalshi a significant victory by ruling 2-1 to uphold a preliminary injunction barring New Jersey from enforcing its state gambling laws against the company. The win is the most significant to date in the battle over whether federal regulations governing prediction markets supersede state gambling laws. In her dissent, Judge Jane Richards Roth argued Congress never intended for the Commodity Futures Trading Commission (CFTC) to infringe on state’s rights to regulate gambling when it amendended the Commodity Exchange Act (CEA) in 2010. When Congress gave the CFTC jurisdiction over swaps, there was no ‘clear and manifest purpose’ for federal law to supersede states’ ‘historic police powers’ over gambling regulation. After all, the CFTC has no expertise in the sports gaming industry. If Congress wanted the CFTC to serve as a kind of national sports gaming commission, it would not have stated its intention ‘in so cryptic a fashion.'” Roth cited an exchange in the congressional record between Sen. Dianne Feinstein and Sen. Blanche Lincoln regarding the CEA’s Dodd-Frank amendments. During the exchange, Lincoln said Congress charged the CFTC with using the CEA’s Special Rule to prevent contracts “contrary to the public interest.” Through that amendment, Congress granted the CFTC authority and seeming expectation to block contracts concerning gaming, terrorism, assassination, and war. Indeed, it’s the only statutory provision that references gaming in the CEA.",
+        "dateline": "2026-04-08 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Roth’s dissent raises questions about the congressional intent behind the Dodd-Frank reforms and a potential challenge to state-regulated gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The US Third Circuit Court of Appeals handed Kalshi a significant victory by ruling 2-1 to uphold a preliminary injunction barring New Jersey from enforcing its state gambling laws against the company. The win is the most significant to date in the battle over whether federal regulations governing prediction markets supersede state gambling laws."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dissecting Judge Roth’s Dissenting Opinion in Kalshi’s Third Circuit Victory Over New Jersey",
+            "item": "https://cryptocasinomedia.com/press-releases/dissecting-judge-roths-dissenting-opinion-in-kalshis-third-circuit-victory-ove-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74792015",
+    "slug": "dissecting-judge-roths-dissenting-opinion-in-kalshis-third-circuit-victory-ove-2026",
+    "title": "Dissecting Judge Roth’s Dissenting Opinion in Kalshi’s Third Circuit Victory Over New Jersey",
+    "publishedAt": "2026-04-08T16:52:38Z",
+    "modifiedAt": "2026-04-08T16:52:38Z",
+    "dateline": "2026-04-08 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/152986/dissecting-dissent-in-kalshi-third-circuit-victory-over-new-jersey",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/surgeons-.jpg?v=3",
+    "excerpt": "Roth’s dissent raises questions about the congressional intent behind the Dodd-Frank reforms and a potential challenge to state-regulated gambling. The US Third Circuit Court of Appeals handed Kalshi a significant victory by ruling 2-1 to uphold a preliminary ",
+    "lede": "Roth’s dissent raises questions about the congressional intent behind the Dodd-Frank reforms and a potential challenge to state-regulated gambling.",
+    "body": [
+      "Roth’s dissent raises questions about the congressional intent behind the Dodd-Frank reforms and a potential challenge to state-regulated gambling.",
+      "The US Third Circuit Court of Appeals handed Kalshi a significant victory by ruling 2-1 to uphold a preliminary injunction barring New Jersey from enforcing its state gambling laws against the company. The win is the most significant to date in the battle over whether federal regulations governing prediction markets supersede state gambling laws.",
+      "In her dissent, Judge Jane Richards Roth argued Congress never intended for the Commodity Futures Trading Commission (CFTC) to infringe on state’s rights to regulate gambling when it amendended the Commodity Exchange Act (CEA) in 2010.",
+      "When Congress gave the CFTC jurisdiction over swaps, there was no ‘clear and manifest purpose’ for federal law to supersede states’ ‘historic police powers’ over gambling regulation. After all, the CFTC has no expertise in the sports gaming industry. If Congress wanted the CFTC to serve as a kind of national sports gaming commission, it would not have stated its intention ‘in so cryptic a fashion.'”",
+      "Roth cited an exchange in the congressional record between Sen. Dianne Feinstein and Sen. Blanche Lincoln regarding the CEA’s Dodd-Frank amendments.",
+      "During the exchange, Lincoln said Congress charged the CFTC with using the CEA’s Special Rule to prevent contracts “contrary to the public interest.” Through that amendment, Congress granted the CFTC authority and seeming expectation to block contracts concerning gaming, terrorism, assassination, and war. Indeed, it’s the only statutory provision that references gaming in the CEA."
+    ]
+  }
+}

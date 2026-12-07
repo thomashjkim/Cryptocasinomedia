@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/victor-arias-to-lead-firstbets-latam-expansion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/victor-arias-to-lead-firstbets-latam-expansion-2026/data.json",
+  "title": "Victor Arias to lead FIRST.bet’s LatAm expansion — CryptoCasinoMedia",
+  "description": "FIRST.bet has appointed Victor Arias, a seasoned LatAm veteran, to head its commercial strategy across the region. Arias joins the sportsbook tech provider as Vice President of LatAm and Regional Head of Commercial, in which role he will leverage his previous ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_2477373211.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/victor-arias-to-lead-firstbets-latam-expansion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Victor Arias to lead FIRST.bet’s LatAm expansion",
+        "description": "FIRST.bet has appointed Victor Arias, a seasoned LatAm veteran, to head its commercial strategy across the region. Arias joins the sportsbook tech provider as Vice President of LatAm and Regional Head of Commercial, in which role he will leverage his previous ",
+        "datePublished": "2026-09-14T10:58:42Z",
+        "dateModified": "2026-09-14T10:58:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/victor-arias-to-lead-firstbets-latam-expansion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_2477373211.jpg?v=3",
+          "caption": "Victor Arias to lead FIRST.bet’s LatAm expansion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "FIRST.bet has appointed Victor Arias , a seasoned LatAm veteran, to head its commercial strategy across the region. Arias joins the sportsbook tech provider as Vice President of LatAm and Regional Head of Commercial, in which role he will leverage his previous experience with Pragmatic Play , where he built his former employer’s domestic business strategy from its early market entry days into the market leading position it finds itself in now. He first joined Pragmatic in 2020 to open the company’s hub in Latin America. What followed was years of strong regional adaptation with a carefully selected localised team to turn Pragmatic Play into one of the leading iGaming companies on the domestic market. Arias’ Latin America expertise doesn’t stop there, however, with him having previously also worked for Salsa Technology and focusing on its Latin America growth as well. In total, Arias brings almost two decades of experience across B2C and B2B iGaming roles. He brings an in-depth knowledge of some of the biggest South American markets, including Brazil, Argentina, Colombia, Mexico, and Peru, being versed in each of their pace, regulations and player profiles – while also holding close ties to the operators whose work shaped the local dynamics. Tom Light , Founder and CEO of FIRST.bet, welcomed Arias to the team by praising his regional expertise: “LATAM has to be serviced by LATAM. That is how we are building the business, and Victor has run that playbook at the highest level already.",
+        "dateline": "2026-09-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FIRST.bet has appointed Victor Arias , a seasoned LatAm veteran, to head its commercial strategy across the region."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Arias joins the sportsbook tech provider as Vice President of LatAm and Regional Head of Commercial, in which role he will leverage his previous experience with Pragmatic Play , where he built his former employer’s domestic business strategy from its early market entry days into the market leading position it finds itself in now."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Victor Arias to lead FIRST.bet’s LatAm expansion",
+            "item": "https://cryptocasinomedia.com/press-releases/victor-arias-to-lead-firstbets-latam-expansion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75444893",
+    "slug": "victor-arias-to-lead-firstbets-latam-expansion-2026",
+    "title": "Victor Arias to lead FIRST.bet’s LatAm expansion",
+    "publishedAt": "2026-09-14T10:58:42Z",
+    "modifiedAt": "2026-09-14T10:58:42Z",
+    "dateline": "2026-09-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/09/14/first-bet-latam/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_2477373211.jpg?v=3",
+    "excerpt": "FIRST.bet has appointed Victor Arias, a seasoned LatAm veteran, to head its commercial strategy across the region. Arias joins the sportsbook tech provider as Vice President of LatAm and Regional Head of Commercial, in which role he will leverage his previous ",
+    "lede": "FIRST.bet has appointed Victor Arias , a seasoned LatAm veteran, to head its commercial strategy across the region.",
+    "body": [
+      "FIRST.bet has appointed Victor Arias , a seasoned LatAm veteran, to head its commercial strategy across the region.",
+      "Arias joins the sportsbook tech provider as Vice President of LatAm and Regional Head of Commercial, in which role he will leverage his previous experience with Pragmatic Play , where he built his former employer’s domestic business strategy from its early market entry days into the market leading position it finds itself in now.",
+      "He first joined Pragmatic in 2020 to open the company’s hub in Latin America. What followed was years of strong regional adaptation with a carefully selected localised team to turn Pragmatic Play into one of the leading iGaming companies on the domestic market.",
+      "Arias’ Latin America expertise doesn’t stop there, however, with him having previously also worked for Salsa Technology and focusing on its Latin America growth as well. In total, Arias brings almost two decades of experience across B2C and B2B iGaming roles.",
+      "He brings an in-depth knowledge of some of the biggest South American markets, including Brazil, Argentina, Colombia, Mexico, and Peru, being versed in each of their pace, regulations and player profiles – while also holding close ties to the operators whose work shaped the local dynamics.",
+      "Tom Light , Founder and CEO of FIRST.bet, welcomed Arias to the team by praising his regional expertise: “LATAM has to be serviced by LATAM. That is how we are building the business, and Victor has run that playbook at the highest level already."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/virginia-gov-spanberger-vetoes-bills-legalizing-skill-games-approving-fairfax-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/virginia-gov-spanberger-vetoes-bills-legalizing-skill-games-approving-fairfax-2026/data.json",
+  "title": "Virginia Gov. Spanberger Vetoes Bills Legalizing Skill Games, Approving Fairfax County Casino — CryptoCasinoMedia",
+  "description": "Governor reiterates call for ‘centralized regulatory authority’ to oversee all Virginia gambling Virginia Gov. Abigail Spanberger vetoed a bill Friday to legalize skill games in the Old Dominion, her second such action in as many days against a controversial g",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Spanberger_signing_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/virginia-gov-spanberger-vetoes-bills-legalizing-skill-games-approving-fairfax-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Virginia Gov. Spanberger Vetoes Bills Legalizing Skill Games, Approving Fairfax County Casino",
+        "description": "Governor reiterates call for ‘centralized regulatory authority’ to oversee all Virginia gambling Virginia Gov. Abigail Spanberger vetoed a bill Friday to legalize skill games in the Old Dominion, her second such action in as many days against a controversial g",
+        "datePublished": "2026-04-11T02:29:58Z",
+        "dateModified": "2026-04-11T02:29:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/virginia-gov-spanberger-vetoes-bills-legalizing-skill-games-approving-fairfax-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Spanberger_signing_1200.jpg?v=3",
+          "caption": "Virginia Gov. Spanberger Vetoes Bills Legalizing Skill Games, Approving Fairfax County Casino",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Governor reiterates call for ‘centralized regulatory authority’ to oversee all Virginia gambling Virginia Gov. Abigail Spanberger vetoed a bill Friday to legalize skill games in the Old Dominion, her second such action in as many days against a controversial gambling measure. In rejecting Senate Bill 661 (the skill games measure) Friday and Senate Bill 756 (a bill establishing a casino in Fairfax County) Thursday, the Democratic governor, who took office less than three months ago, called for the creation of a single entity to oversee all aspects of gambling in Virginia. The absence of a centralized regulatory authority for gaming creates gaps in oversight that threaten the Commonwealth of Virginia’s ability to provide consistent enforcement, prevent illicit activity, and protect all consumers,” she said in a statement. “Right now, legalizing skill gaming and introducing more of these machines into our communities would strain an already fragmented system.” Currently, Virginia allows a state lottery, sports betting, casino gaming, horse racing, and historical horse racing. Virginia’s history with skill games, also known as gray machines, is rather complex. The state initially allowed the games for a short time to generate revenue during the COVID-19 pandemic. Lawmakers voted in 2021 to ban the slot-like machines that appeared in bars, convenience stores, and other businesses across the commonwealth.",
+        "dateline": "2026-04-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Governor reiterates call for ‘centralized regulatory authority’ to oversee all Virginia gambling"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Virginia Gov. Abigail Spanberger vetoed a bill Friday to legalize skill games in the Old Dominion, her second such action in as many days against a controversial gambling measure."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Virginia Gov. Spanberger Vetoes Bills Legalizing Skill Games, Approving Fairfax County Casino",
+            "item": "https://cryptocasinomedia.com/press-releases/virginia-gov-spanberger-vetoes-bills-legalizing-skill-games-approving-fairfax-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75087216",
+    "slug": "virginia-gov-spanberger-vetoes-bills-legalizing-skill-games-approving-fairfax-2026",
+    "title": "Virginia Gov. Spanberger Vetoes Bills Legalizing Skill Games, Approving Fairfax County Casino",
+    "publishedAt": "2026-04-11T02:29:58Z",
+    "modifiedAt": "2026-04-11T02:29:58Z",
+    "dateline": "2026-04-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/153535/virginia-gov-spanberger-vetoes-bills-legalizing-skill-games-approving-fairfax-county-casino",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Spanberger_signing_1200.jpg?v=3",
+    "excerpt": "Governor reiterates call for ‘centralized regulatory authority’ to oversee all Virginia gambling Virginia Gov. Abigail Spanberger vetoed a bill Friday to legalize skill games in the Old Dominion, her second such action in as many days against a controversial g",
+    "lede": "Governor reiterates call for ‘centralized regulatory authority’ to oversee all Virginia gambling",
+    "body": [
+      "Governor reiterates call for ‘centralized regulatory authority’ to oversee all Virginia gambling",
+      "Virginia Gov. Abigail Spanberger vetoed a bill Friday to legalize skill games in the Old Dominion, her second such action in as many days against a controversial gambling measure.",
+      "In rejecting Senate Bill 661 (the skill games measure) Friday and Senate Bill 756 (a bill establishing a casino in Fairfax County) Thursday, the Democratic governor, who took office less than three months ago, called for the creation of a single entity to oversee all aspects of gambling in Virginia.",
+      "The absence of a centralized regulatory authority for gaming creates gaps in oversight that threaten the Commonwealth of Virginia’s ability to provide consistent enforcement, prevent illicit activity, and protect all consumers,” she said in a statement. “Right now, legalizing skill gaming and introducing more of these machines into our communities would strain an already fragmented system.”",
+      "Currently, Virginia allows a state lottery, sports betting, casino gaming, horse racing, and historical horse racing.",
+      "Virginia’s history with skill games, also known as gray machines, is rather complex. The state initially allowed the games for a short time to generate revenue during the COVID-19 pandemic. Lawmakers voted in 2021 to ban the slot-like machines that appeared in bars, convenience stores, and other businesses across the commonwealth."
+    ]
+  }
+}

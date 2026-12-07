@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/georgias-setanta-bet-integrates-gr8tech-sportsbook-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/georgias-setanta-bet-integrates-gr8tech-sportsbook-2026/data.json",
+  "title": "Georgia’s Setanta Bet integrates GR8_TECH sportsbook — CryptoCasinoMedia",
+  "description": "Cyprus gaming technology firm GR8_TECH has added another company to its partner portfolio. The international B2B tech provider has partnered with Georgian company Setanta Bet, the betting arm of sports broadcaster Setanta Sports. Setanta Sports has joined GR8_",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Georgia-Europe-landscape.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/georgias-setanta-bet-integrates-gr8tech-sportsbook-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Georgia’s Setanta Bet integrates GR8_TECH sportsbook",
+        "description": "Cyprus gaming technology firm GR8_TECH has added another company to its partner portfolio. The international B2B tech provider has partnered with Georgian company Setanta Bet, the betting arm of sports broadcaster Setanta Sports. Setanta Sports has joined GR8_",
+        "datePublished": "2026-07-14T15:16:10Z",
+        "dateModified": "2026-07-14T15:16:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/georgias-setanta-bet-integrates-gr8tech-sportsbook-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Georgia-Europe-landscape.jpg?v=3",
+          "caption": "Georgia’s Setanta Bet integrates GR8_TECH sportsbook",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Cyprus gaming technology firm GR8_TECH has added another company to its partner portfolio. The international B2B tech provider has partnered with Georgian company Setanta Bet , the betting arm of sports broadcaster Setanta Sports . Setanta Sports has joined GR8_TECH’s Champions Club , a network of operator partners utilising the firm’s technology, namely its sportsbook solution to accelerate growth, enhance player engagement, and maximise operational efficiency. The company has integrated the company’s Great_Sportsbook iFrame solution. “We are delighted to welcome Setanta Bet as a partner of GR8_TECH and a proud addition to our Champions Club,” said Vardan Hakobyan , Head of Sales at GR8_TECH. “The brand has successfully created a strong connection between sports content, player engagement, and entertainment.",
+        "dateline": "2026-07-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cyprus gaming technology firm GR8_TECH has added another company to its partner portfolio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The international B2B tech provider has partnered with Georgian company Setanta Bet , the betting arm of sports broadcaster Setanta Sports ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Georgia’s Setanta Bet integrates GR8_TECH sportsbook",
+            "item": "https://cryptocasinomedia.com/press-releases/georgias-setanta-bet-integrates-gr8tech-sportsbook-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41073064",
+    "slug": "georgias-setanta-bet-integrates-gr8tech-sportsbook-2026",
+    "title": "Georgia’s Setanta Bet integrates GR8_TECH sportsbook",
+    "publishedAt": "2026-07-14T15:16:10Z",
+    "modifiedAt": "2026-07-14T15:16:10Z",
+    "dateline": "2026-07-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/14/setana-bet-gr8-tech/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Georgia-Europe-landscape.jpg?v=3",
+    "excerpt": "Cyprus gaming technology firm GR8_TECH has added another company to its partner portfolio. The international B2B tech provider has partnered with Georgian company Setanta Bet, the betting arm of sports broadcaster Setanta Sports. Setanta Sports has joined GR8_",
+    "lede": "Cyprus gaming technology firm GR8_TECH has added another company to its partner portfolio.",
+    "body": [
+      "Cyprus gaming technology firm GR8_TECH has added another company to its partner portfolio.",
+      "The international B2B tech provider has partnered with Georgian company Setanta Bet , the betting arm of sports broadcaster Setanta Sports .",
+      "Setanta Sports has joined GR8_TECH’s Champions Club , a network of operator partners utilising the firm’s technology, namely its sportsbook solution to accelerate growth, enhance player engagement, and maximise operational efficiency.",
+      "The company has integrated the company’s Great_Sportsbook iFrame solution.",
+      "“We are delighted to welcome Setanta Bet as a partner of GR8_TECH and a proud addition to our Champions Club,” said Vardan Hakobyan , Head of Sales at GR8_TECH.",
+      "“The brand has successfully created a strong connection between sports content, player engagement, and entertainment."
+    ]
+  }
+}

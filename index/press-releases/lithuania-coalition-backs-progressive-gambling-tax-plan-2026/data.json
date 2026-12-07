@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lithuania-coalition-backs-progressive-gambling-tax-plan-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lithuania-coalition-backs-progressive-gambling-tax-plan-2026/data.json",
+  "title": "Lithuania coalition backs progressive gambling tax plan — CryptoCasinoMedia",
+  "description": "The proposal could generate up to €36m in additional annual revenue, although rates and tax bands remain undecided.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/05/photo-1454165804606-c3d57bc86b40.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lithuania-coalition-backs-progressive-gambling-tax-plan-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lithuania coalition backs progressive gambling tax plan",
+        "description": "The proposal could generate up to €36m in additional annual revenue, although rates and tax bands remain undecided.",
+        "datePublished": "2026-11-09T22:09:45Z",
+        "dateModified": "2026-11-09T22:09:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lithuania-coalition-backs-progressive-gambling-tax-plan-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/05/photo-1454165804606-c3d57bc86b40.jpg?v=3",
+          "caption": "Lithuania coalition backs progressive gambling tax plan",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The proposal could generate up to €36m in additional annual revenue, although rates and tax bands remain undecided. Lithuania’s new coalition government has agreed in principle to introduce progressive taxation for gambling licences as part of its broader fiscal agenda. The proposal, supported by coalition partners in the Seimas, is expected to contribute additional revenue to the state budget, although the specific rates and thresholds have yet to be determined. The discussions come as the country continues implementing wider gambling reforms covering advertising, compliance and player protection. Lithuania.- Parties forming Lithuania’s new coalition government have agreed in principle to introduce a progressive gambling tax system , with the stated objective of increasing revenue for public spending priorities. The proposal emerged as Mindaugas Sinkevičius of the Social Democratic Party (LSDP), who has been prime minister since July, renegotiated the terms of the governing “For Lithuania” coalition with the Democratic Union. The coalition subsequently secured a parliamentary majority in the Seimas with support from the political bloc representing the Farmers Party, Greens and Christian Families. The Democratic Union, led by Virginijus Sinkevičius (unrelated to Mindaugas), includes minister Tomas Tomilinas, one of the leading advocates of the progressive gambling tax proposal. According to Lithuanian news agency BNS, Tomilinas said the revenue package could generate an additional €36m for the state budget. However, the possible tax bands and rates have not been announced. “Finally, we have decided specifically on progressive taxation, specifically for gambling,” Tomilinas said after the meeting, according to BNS. The coalition will also oversee the continued rollout of Lithuania’s wider gambling reform programme, which includes stricter compliance obligations, enhanced player protection measures and tighter advertising restrictions in a new regulatory framework scheduled to take full effect in 2028. A complete nationwide advertising ban is due to take effect on January 1. Under transitional arrangements, gambling promotions on broadcast media have been curtailed, while pop-up advertisements and direct links to betting websites have been prohibited.",
+        "dateline": "2026-11-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposal could generate up to €36m in additional annual revenue, although rates and tax bands remain undecided."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lithuania’s new coalition government has agreed in principle to introduce progressive taxation for gambling licences as part of its broader fiscal agenda. The proposal, supported by coalition partners in the Seimas, is expected to contribute additional revenue to the state budget, although the specific rates and thresholds have yet to be determined. The discussions come as the country continues implementing wider gambling reforms covering advertising, compliance and player protection."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lithuania coalition backs progressive gambling tax plan",
+            "item": "https://cryptocasinomedia.com/press-releases/lithuania-coalition-backs-progressive-gambling-tax-plan-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1440763",
+    "slug": "lithuania-coalition-backs-progressive-gambling-tax-plan-2026",
+    "title": "Lithuania coalition backs progressive gambling tax plan",
+    "publishedAt": "2026-11-09T22:09:45Z",
+    "modifiedAt": "2026-11-09T22:09:45Z",
+    "dateline": "2026-11-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/lithuania-progressive-gambling-tax",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/05/photo-1454165804606-c3d57bc86b40.jpg?v=3",
+    "excerpt": "The proposal could generate up to €36m in additional annual revenue, although rates and tax bands remain undecided.",
+    "lede": "The proposal could generate up to €36m in additional annual revenue, although rates and tax bands remain undecided.",
+    "body": [
+      "The proposal could generate up to €36m in additional annual revenue, although rates and tax bands remain undecided.",
+      "Lithuania’s new coalition government has agreed in principle to introduce progressive taxation for gambling licences as part of its broader fiscal agenda. The proposal, supported by coalition partners in the Seimas, is expected to contribute additional revenue to the state budget, although the specific rates and thresholds have yet to be determined. The discussions come as the country continues implementing wider gambling reforms covering advertising, compliance and player protection.",
+      "Lithuania.- Parties forming Lithuania’s new coalition government have agreed in principle to introduce a progressive gambling tax system , with the stated objective of increasing revenue for public spending priorities. The proposal emerged as Mindaugas Sinkevičius of the Social Democratic Party (LSDP), who has been prime minister since July, renegotiated the terms of the governing “For Lithuania” coalition with the Democratic Union.",
+      "The coalition subsequently secured a parliamentary majority in the Seimas with support from the political bloc representing the Farmers Party, Greens and Christian Families. The Democratic Union, led by Virginijus Sinkevičius (unrelated to Mindaugas), includes minister Tomas Tomilinas, one of the leading advocates of the progressive gambling tax proposal.",
+      "According to Lithuanian news agency BNS, Tomilinas said the revenue package could generate an additional €36m for the state budget. However, the possible tax bands and rates have not been announced. “Finally, we have decided specifically on progressive taxation, specifically for gambling,” Tomilinas said after the meeting, according to BNS.",
+      "The coalition will also oversee the continued rollout of Lithuania’s wider gambling reform programme, which includes stricter compliance obligations, enhanced player protection measures and tighter advertising restrictions in a new regulatory framework scheduled to take full effect in 2028. A complete nationwide advertising ban is due to take effect on January 1. Under transitional arrangements, gambling promotions on broadcast media have been curtailed, while pop-up advertisements and direct links to betting websites have been prohibited."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/first-licence-renewals-confirmed-ahead-of-dutch-gambling-markets-fifth-anniver-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/first-licence-renewals-confirmed-ahead-of-dutch-gambling-markets-fifth-anniver-2026/data.json",
+  "title": "First licence renewals confirmed ahead of Dutch gambling market’s fifth anniversary — CryptoCasinoMedia",
+  "description": "The KSA is conducting its first five-year licence review since the Netherlands’ regulated online gambling market launched.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/6fe63491-72ad-4760-ae23-890376704eaa.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/first-licence-renewals-confirmed-ahead-of-dutch-gambling-markets-fifth-anniver-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "First licence renewals confirmed ahead of Dutch gambling market’s fifth anniversary",
+        "description": "The KSA is conducting its first five-year licence review since the Netherlands’ regulated online gambling market launched.",
+        "datePublished": "2026-09-22T19:43:20Z",
+        "dateModified": "2026-09-22T19:43:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/first-licence-renewals-confirmed-ahead-of-dutch-gambling-markets-fifth-anniver-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/6fe63491-72ad-4760-ae23-890376704eaa.jpg?v=3",
+          "caption": "First licence renewals confirmed ahead of Dutch gambling market’s fifth anniversary",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The KSA is conducting its first five-year licence review since the Netherlands’ regulated online gambling market launched. The Dutch gambling regulator Kansspelautoriteit (KSA) has renewed eight online gambling licences as part of the first five-year licence review since the Netherlands’ regulated online gambling market launched in October 2021 .The regulator confirmed that the licences will allow the operators concerned to continue offering legal online gambling services in the Netherlands from October 1 2026 until September 30 2031 . The Operators awarded renewed licences so far are TOTO Online BV, which operates the TOTO and Winnitt brands, Holland Casino NV’s Holland Casino Online platform, Play North Limited’s Kansino brand, FPO Nederland BV’s FairPlay Casino, Bingoal Nederland BV, Hillside (New Media Malta) Plc, which runs Bet365, NSUS Malta Limited, operator of GG Poker, and Betent BV, which owns Betcity. Bingoal and TOTO Online had already announced last month that they had received renewals. The KSA previously confirmed that it had renewed state-controlled Lotto BV’s lottery and sports betting monopoly licences for five years. That’s despite a pending appeal before the Administrative Jurisdiction Division of the Council of State regarding the lawfulness of the continuation of the monopoly system for these verticals. The KSA said that it would have preferred to await the ruling of the Council of State before granting new monopoly licences but ultimately decided that it needed to make a decision given the approaching expiration of the current licences at the end of this year. The KSA noted that some applicants were granted licences subject to “additional points for attention” . While these operators met the necessary legal standards, the regulator indicated that it expects continued improvements in compliance and governance practices. TOTO Online was criticised by the regulator in June after being found to have breached a ban on the use of role models in gambling advertising. The renewed licence holders comprise a combination of domestic and international businesses that were already active in the Dutch market. So far, no new operators have been granted approval as part of the renewal process. The list also reflects changes that have taken place since regulation was first introduced. LiveScore and Tombola , both among the original 10 operators licensed in 2021, withdrew from the Netherlands in 2024.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The KSA is conducting its first five-year licence review since the Netherlands’ regulated online gambling market launched."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Dutch gambling regulator Kansspelautoriteit (KSA) has renewed eight online gambling licences as part of the first five-year licence review since the Netherlands’ regulated online gambling market launched in October 2021 .The regulator confirmed that the licences will allow the operators concerned to continue offering legal online gambling services in the Netherlands from October 1 2026 until September 30 2031 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "First licence renewals confirmed ahead of Dutch gambling market’s fifth anniversary",
+            "item": "https://cryptocasinomedia.com/press-releases/first-licence-renewals-confirmed-ahead-of-dutch-gambling-markets-fifth-anniver-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-27755375",
+    "slug": "first-licence-renewals-confirmed-ahead-of-dutch-gambling-markets-fifth-anniver-2026",
+    "title": "First licence renewals confirmed ahead of Dutch gambling market’s fifth anniversary",
+    "publishedAt": "2026-09-22T19:43:20Z",
+    "modifiedAt": "2026-09-22T19:43:20Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/first-licence-renewals-confirmed-dutch-gambling-markets-fifth-anniversary",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/6fe63491-72ad-4760-ae23-890376704eaa.jpg?v=3",
+    "excerpt": "The KSA is conducting its first five-year licence review since the Netherlands’ regulated online gambling market launched.",
+    "lede": "The KSA is conducting its first five-year licence review since the Netherlands’ regulated online gambling market launched.",
+    "body": [
+      "The KSA is conducting its first five-year licence review since the Netherlands’ regulated online gambling market launched.",
+      "The Dutch gambling regulator Kansspelautoriteit (KSA) has renewed eight online gambling licences as part of the first five-year licence review since the Netherlands’ regulated online gambling market launched in October 2021 .The regulator confirmed that the licences will allow the operators concerned to continue offering legal online gambling services in the Netherlands from October 1 2026 until September 30 2031 .",
+      "The Operators awarded renewed licences so far are TOTO Online BV, which operates the TOTO and Winnitt brands, Holland Casino NV’s Holland Casino Online platform, Play North Limited’s Kansino brand, FPO Nederland BV’s FairPlay Casino, Bingoal Nederland BV, Hillside (New Media Malta) Plc, which runs Bet365, NSUS Malta Limited, operator of GG Poker, and Betent BV, which owns Betcity. Bingoal and TOTO Online had already announced last month that they had received renewals.",
+      "The KSA previously confirmed that it had renewed state-controlled Lotto BV’s lottery and sports betting monopoly licences for five years. That’s despite a pending appeal before the Administrative Jurisdiction Division of the Council of State regarding the lawfulness of the continuation of the monopoly system for these verticals. The KSA said that it would have preferred to await the ruling of the Council of State before granting new monopoly licences but ultimately decided that it needed to make a decision given the approaching expiration of the current licences at the end of this year.",
+      "The KSA noted that some applicants were granted licences subject to “additional points for attention” . While these operators met the necessary legal standards, the regulator indicated that it expects continued improvements in compliance and governance practices. TOTO Online was criticised by the regulator in June after being found to have breached a ban on the use of role models in gambling advertising.",
+      "The renewed licence holders comprise a combination of domestic and international businesses that were already active in the Dutch market. So far, no new operators have been granted approval as part of the renewal process. The list also reflects changes that have taken place since regulation was first introduced. LiveScore and Tombola , both among the original 10 operators licensed in 2021, withdrew from the Netherlands in 2024."
+    ]
+  }
+}

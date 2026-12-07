@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bcgame-names-global-creator-eva-elfie-as-brand-ambassador-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bcgame-names-global-creator-eva-elfie-as-brand-ambassador-2026/data.json",
+  "title": "BC.GAME names global creator Eva Elfie as brand ambassador — CryptoCasinoMedia",
+  "description": "The esports personality will work with BC.GAME on digital content, promotional campaigns and appearances at sports and esports events.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/BC.GAME-Eva-Elfie-brand-ambassador.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bcgame-names-global-creator-eva-elfie-as-brand-ambassador-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BC.GAME names global creator Eva Elfie as brand ambassador",
+        "description": "The esports personality will work with BC.GAME on digital content, promotional campaigns and appearances at sports and esports events.",
+        "datePublished": "2026-11-03T14:18:31Z",
+        "dateModified": "2026-11-03T14:18:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bcgame-names-global-creator-eva-elfie-as-brand-ambassador-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/BC.GAME-Eva-Elfie-brand-ambassador.jpg?v=3",
+          "caption": "BC.GAME names global creator Eva Elfie as brand ambassador",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The esports personality will work with BC.GAME on digital content, promotional campaigns and appearances at sports and esports events. Press release.- BC.GAME has today (November 03) announced the signing of international content creator and personality Eva Elfie as an official brand ambassador. Known for her massive international following, charismatic online presence, and passionate involvement in competitive gaming communities such as Dota 2 and Counter-Strike , Elfie brings established digital reach to BC.GAME. The partnership will see Elfie collaborate with BC.GAME on digital content, promotional campaigns, and appearances at sports and esports events. The announcement marks an important step in BC.GAME’s strategy to engage digital-native audiences, with chief executive officer Ali “Ako” Muhanned pointing to Elfie’s strong connection to gaming culture and audience engagement. “Eva has built an incredible relationship with the gaming and esports community through genuine passion and consistent content creation,” said Ako. “At BC.GAME, we want to work with creators who understand how to entertain, connect with audiences in real time, and bring positive energy to our players. Her live streams are dynamic and engaging, making her a natural fit as we expand our footprint across esports and interactive entertainment.”",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BC.GAME",
+            "sameAs": "https://bc.game/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The esports personality will work with BC.GAME on digital content, promotional campaigns and appearances at sports and esports events."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BC.GAME has today (November 03) announced the signing of international content creator and personality Eva Elfie as an official brand ambassador."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BC.GAME names global creator Eva Elfie as brand ambassador",
+            "item": "https://cryptocasinomedia.com/press-releases/bcgame-names-global-creator-eva-elfie-as-brand-ambassador-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7984552",
+    "slug": "bcgame-names-global-creator-eva-elfie-as-brand-ambassador-2026",
+    "title": "BC.GAME names global creator Eva Elfie as brand ambassador",
+    "publishedAt": "2026-11-03T14:18:31Z",
+    "modifiedAt": "2026-11-03T14:18:31Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bc-game-eva-elfie-brand-ambassador",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/BC.GAME-Eva-Elfie-brand-ambassador.jpg?v=3",
+    "excerpt": "The esports personality will work with BC.GAME on digital content, promotional campaigns and appearances at sports and esports events.",
+    "lede": "The esports personality will work with BC.GAME on digital content, promotional campaigns and appearances at sports and esports events.",
+    "body": [
+      "The esports personality will work with BC.GAME on digital content, promotional campaigns and appearances at sports and esports events.",
+      "Press release.- BC.GAME has today (November 03) announced the signing of international content creator and personality Eva Elfie as an official brand ambassador.",
+      "Known for her massive international following, charismatic online presence, and passionate involvement in competitive gaming communities such as Dota 2 and Counter-Strike , Elfie brings established digital reach to BC.GAME. The partnership will see Elfie collaborate with BC.GAME on digital content, promotional campaigns, and appearances at sports and esports events.",
+      "The announcement marks an important step in BC.GAME’s strategy to engage digital-native audiences, with chief executive officer Ali “Ako” Muhanned pointing to Elfie’s strong connection to gaming culture and audience engagement.",
+      "“Eva has built an incredible relationship with the gaming and esports community through genuine passion and consistent content creation,” said Ako.",
+      "“At BC.GAME, we want to work with creators who understand how to entertain, connect with audiences in real time, and bring positive energy to our players. Her live streams are dynamic and engaging, making her a natural fit as we expand our footprint across esports and interactive entertainment.”"
+    ]
+  }
+}

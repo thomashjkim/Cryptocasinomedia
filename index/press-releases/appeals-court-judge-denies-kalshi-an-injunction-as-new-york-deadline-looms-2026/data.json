@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/appeals-court-judge-denies-kalshi-an-injunction-as-new-york-deadline-looms-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/appeals-court-judge-denies-kalshi-an-injunction-as-new-york-deadline-looms-2026/data.json",
+  "title": "Appeals Court Judge Denies Kalshi an Injunction as New York Deadline Looms — CryptoCasinoMedia",
+  "description": "New York officials could take action on or after Thursday A federal appeals court judge on Wednesday evening denied Kalshi’s motion for an injunction that would prevent New York state officials from taking action against the prediction market as it sues the st",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Kalshi_MSG_1200_750.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/appeals-court-judge-denies-kalshi-an-injunction-as-new-york-deadline-looms-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Appeals Court Judge Denies Kalshi an Injunction as New York Deadline Looms",
+        "description": "New York officials could take action on or after Thursday A federal appeals court judge on Wednesday evening denied Kalshi’s motion for an injunction that would prevent New York state officials from taking action against the prediction market as it sues the st",
+        "datePublished": "2026-07-30T05:51:38Z",
+        "dateModified": "2026-07-30T05:51:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/appeals-court-judge-denies-kalshi-an-injunction-as-new-york-deadline-looms-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Kalshi_MSG_1200_750.jpg?v=3",
+          "caption": "Appeals Court Judge Denies Kalshi an Injunction as New York Deadline Looms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "New York officials could take action on or after Thursday A federal appeals court judge on Wednesday evening denied Kalshi’s motion for an injunction that would prevent New York state officials from taking action against the prediction market as it sues the state over an order to stop offering derivative contracts on sporting events to residents. The decision by U.S. Circuit Judge Myrna Perez with the U.S. Second Circuit Court of Appeals comes just two days after a federal district judge in Manhattan rejected Kalshi for a second time this month . Wednesday’s action also comes one day before a negotiated moratorium on New York seeking penalties from the federally regulated entity ends. Perez’s ruling is not necessarily the last checkpoint. While she denied temporary administrative relief pending a review by a three-judge panel from the circuit, she still referred the matter to a three-judge panel. How quickly those judges may act remains to be seen. Just a couple of hours earlier, Kalshi submitted its rebuttal to the state’s submission opposing an injunction from the appellate level. In the 20-page filing, Kalshi’s lawyers argued that buying and selling contracts from an exchange regulated by the U.S. Commodity Futures Trading Commission tied to the outcome of a sporting event differs from placing a bet on the same event through a sportsbook.",
+        "dateline": "2026-07-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York officials could take action on or after Thursday"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal appeals court judge on Wednesday evening denied Kalshi’s motion for an injunction that would prevent New York state officials from taking action against the prediction market as it sues the state over an order to stop offering derivative contracts on sporting events to residents."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Appeals Court Judge Denies Kalshi an Injunction as New York Deadline Looms",
+            "item": "https://cryptocasinomedia.com/press-releases/appeals-court-judge-denies-kalshi-an-injunction-as-new-york-deadline-looms-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99591059",
+    "slug": "appeals-court-judge-denies-kalshi-an-injunction-as-new-york-deadline-looms-2026",
+    "title": "Appeals Court Judge Denies Kalshi an Injunction as New York Deadline Looms",
+    "publishedAt": "2026-07-30T05:51:38Z",
+    "modifiedAt": "2026-07-30T05:51:38Z",
+    "dateline": "2026-07-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/179203/appeals-court-judge-denies-kalshi-injunction-new-york",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Kalshi_MSG_1200_750.jpg?v=3",
+    "excerpt": "New York officials could take action on or after Thursday A federal appeals court judge on Wednesday evening denied Kalshi’s motion for an injunction that would prevent New York state officials from taking action against the prediction market as it sues the st",
+    "lede": "New York officials could take action on or after Thursday",
+    "body": [
+      "New York officials could take action on or after Thursday",
+      "A federal appeals court judge on Wednesday evening denied Kalshi’s motion for an injunction that would prevent New York state officials from taking action against the prediction market as it sues the state over an order to stop offering derivative contracts on sporting events to residents.",
+      "The decision by U.S. Circuit Judge Myrna Perez with the U.S. Second Circuit Court of Appeals comes just two days after a federal district judge in Manhattan rejected Kalshi for a second time this month . Wednesday’s action also comes one day before a negotiated moratorium on New York seeking penalties from the federally regulated entity ends.",
+      "Perez’s ruling is not necessarily the last checkpoint. While she denied temporary administrative relief pending a review by a three-judge panel from the circuit, she still referred the matter to a three-judge panel. How quickly those judges may act remains to be seen.",
+      "Just a couple of hours earlier, Kalshi submitted its rebuttal to the state’s submission opposing an injunction from the appellate level.",
+      "In the 20-page filing, Kalshi’s lawyers argued that buying and selling contracts from an exchange regulated by the U.S. Commodity Futures Trading Commission tied to the outcome of a sporting event differs from placing a bet on the same event through a sportsbook."
+    ]
+  }
+}

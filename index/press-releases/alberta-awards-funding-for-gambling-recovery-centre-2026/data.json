@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alberta-awards-funding-for-gambling-recovery-centre-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alberta-awards-funding-for-gambling-recovery-centre-2026/data.json",
+  "title": "Alberta awards funding for gambling recovery centre — CryptoCasinoMedia",
+  "description": "Minister Dale Nally says the one per cent revenue commitment isn’t fixed and could rise if treatment needs demand it.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/46415c52-8164-48ee-b405-ed6117d90ea6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alberta-awards-funding-for-gambling-recovery-centre-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alberta awards funding for gambling recovery centre",
+        "description": "Minister Dale Nally says the one per cent revenue commitment isn’t fixed and could rise if treatment needs demand it.",
+        "datePublished": "2026-09-28T16:08:15Z",
+        "dateModified": "2026-09-28T16:08:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alberta-awards-funding-for-gambling-recovery-centre-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/46415c52-8164-48ee-b405-ed6117d90ea6.jpg?v=3",
+          "caption": "Alberta awards funding for gambling recovery centre",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Minister Dale Nally says the one per cent revenue commitment isn’t fixed and could rise if treatment needs demand it. Canada.- Alberta’s government has committed CA$2.4 m to Brick House Recovery Centre to expand gambling addiction treatment in Edmonton, Calgary and online. It will pay the grant before the province starts collecting operators’ contributions from the new regulated igaming market in order to allow services to get underway. The province has a pledge to direct one per cent of regulated igaming revenues to treatment. Minister Dale Nally said the contribution should be enough to cover the intensive outpatient treatment required by people experiencing problematic gambling behaviour, but stressed that the percentage is not fixed. “If we have to raise the one per cent, we’re prepared to do that,” he said. Dr. Lovneet Hayer , co-founder of Brick House Recovery Centre, said the organisation aims to provide recovery-focused support to people affected by gambling addiction. “Our goal is to offer hope, practical support and a path towards lasting recovery,” Hayer said. Alberta followed Ontario to become the second Canadian province with a regulated online gambling market. The market launched in July , allowing private operators to offer sports betting and casino products under a provincial licensing system. Some 50 operators have registered with Alberta Gaming, Liquor & Cannabis, including DraftKings, BetMGM, FanDuel, bet365 and BetRivers, while the Alberta igaming Corporation oversees the regulated market. The model is largely based on Ontario’s regulated framework, which launched in 2022. Authorities estimate that around 70 per cent of gambling activity had been conducted through foreign-licensed operators up until now. They forecast around CA$ 1bn in gambling revenue during the first year.",
+        "dateline": "2026-09-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Minister Dale Nally says the one per cent revenue commitment isn’t fixed and could rise if treatment needs demand it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- Alberta’s government has committed CA$2.4 m to Brick House Recovery Centre to expand gambling addiction treatment in Edmonton, Calgary and online. It will pay the grant before the province starts collecting operators’ contributions from the new regulated igaming market in order to allow services to get underway."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alberta awards funding for gambling recovery centre",
+            "item": "https://cryptocasinomedia.com/press-releases/alberta-awards-funding-for-gambling-recovery-centre-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89360738",
+    "slug": "alberta-awards-funding-for-gambling-recovery-centre-2026",
+    "title": "Alberta awards funding for gambling recovery centre",
+    "publishedAt": "2026-09-28T16:08:15Z",
+    "modifiedAt": "2026-09-28T16:08:15Z",
+    "dateline": "2026-09-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/alberta-problem-gambling-treatment-funding",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/46415c52-8164-48ee-b405-ed6117d90ea6.jpg?v=3",
+    "excerpt": "Minister Dale Nally says the one per cent revenue commitment isn’t fixed and could rise if treatment needs demand it.",
+    "lede": "Minister Dale Nally says the one per cent revenue commitment isn’t fixed and could rise if treatment needs demand it.",
+    "body": [
+      "Minister Dale Nally says the one per cent revenue commitment isn’t fixed and could rise if treatment needs demand it.",
+      "Canada.- Alberta’s government has committed CA$2.4 m to Brick House Recovery Centre to expand gambling addiction treatment in Edmonton, Calgary and online. It will pay the grant before the province starts collecting operators’ contributions from the new regulated igaming market in order to allow services to get underway.",
+      "The province has a pledge to direct one per cent of regulated igaming revenues to treatment. Minister Dale Nally said the contribution should be enough to cover the intensive outpatient treatment required by people experiencing problematic gambling behaviour, but stressed that the percentage is not fixed. “If we have to raise the one per cent, we’re prepared to do that,” he said.",
+      "Dr. Lovneet Hayer , co-founder of Brick House Recovery Centre, said the organisation aims to provide recovery-focused support to people affected by gambling addiction. “Our goal is to offer hope, practical support and a path towards lasting recovery,” Hayer said.",
+      "Alberta followed Ontario to become the second Canadian province with a regulated online gambling market. The market launched in July , allowing private operators to offer sports betting and casino products under a provincial licensing system. Some 50 operators have registered with Alberta Gaming, Liquor & Cannabis, including DraftKings, BetMGM, FanDuel, bet365 and BetRivers, while the Alberta igaming Corporation oversees the regulated market.",
+      "The model is largely based on Ontario’s regulated framework, which launched in 2022. Authorities estimate that around 70 per cent of gambling activity had been conducted through foreign-licensed operators up until now. They forecast around CA$ 1bn in gambling revenue during the first year."
+    ]
+  }
+}

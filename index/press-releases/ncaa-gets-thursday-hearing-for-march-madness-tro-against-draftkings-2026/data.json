@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ncaa-gets-thursday-hearing-for-march-madness-tro-against-draftkings-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ncaa-gets-thursday-hearing-for-march-madness-tro-against-draftkings-2026/data.json",
+  "title": "NCAA Gets Thursday Hearing for March Madness TRO Against DraftKings — CryptoCasinoMedia",
+  "description": "NCAA says March Madness and other trademarked terms serve as a primary revenue source Seven hours before Purdue and Texas tip off to start the NCAA Men’s Sweet 16, lawyers for the governing body of major college athletics will face off with attorneys from Draf",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Yum_Center_NCAA_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ncaa-gets-thursday-hearing-for-march-madness-tro-against-draftkings-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NCAA Gets Thursday Hearing for March Madness TRO Against DraftKings",
+        "description": "NCAA says March Madness and other trademarked terms serve as a primary revenue source Seven hours before Purdue and Texas tip off to start the NCAA Men’s Sweet 16, lawyers for the governing body of major college athletics will face off with attorneys from Draf",
+        "datePublished": "2026-03-24T21:38:13Z",
+        "dateModified": "2026-03-24T21:38:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ncaa-gets-thursday-hearing-for-march-madness-tro-against-draftkings-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Yum_Center_NCAA_1200.jpg?v=3",
+          "caption": "NCAA Gets Thursday Hearing for March Madness TRO Against DraftKings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "NCAA says March Madness and other trademarked terms serve as a primary revenue source Seven hours before Purdue and Texas tip off to start the NCAA Men’s Sweet 16 , lawyers for the governing body of major college athletics will face off with attorneys from DraftKings in an Indiana federal court in hopes of getting a restraining order temporarily preventing the Boston-based gaming company from using the association’s trademarked content on its sports betting app. U.S. District Judge Tanya Walton Pratt on Tuesday scheduled a hearing on the TRO for Thursday at noon ET in the federal courthouse in Indianapolis. Both parties will get an hour each to argue their case, and the court expects no witnesses to testify. It’s uncertain if the decision on the TRO would happen immediately after the two-hour hearing or later. The NCAA filed its lawsuit against DraftKings on Friday, the second day of the men’s first-round games and the first day for the women’s round of 64. The Indianapolis-based organization claims the sports betting giant used such trademark-protected terms as March Madness, Sweet Sixteen, Elite Eight and Final Four on its wagering app without approval. Further, the NCAA alleged DraftKings also used verbiage it claims would “falsely suggest an association” between the two entities, such as March Mania.",
+        "dateline": "2026-03-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "NCAA says March Madness and other trademarked terms serve as a primary revenue source"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seven hours before Purdue and Texas tip off to start the NCAA Men’s Sweet 16 , lawyers for the governing body of major college athletics will face off with attorneys from DraftKings in an Indiana federal court in hopes of getting a restraining order temporarily preventing the Boston-based gaming company from using the association’s trademarked content on its sports betting app."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NCAA Gets Thursday Hearing for March Madness TRO Against DraftKings",
+            "item": "https://cryptocasinomedia.com/press-releases/ncaa-gets-thursday-hearing-for-march-madness-tro-against-draftkings-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60007206",
+    "slug": "ncaa-gets-thursday-hearing-for-march-madness-tro-against-draftkings-2026",
+    "title": "NCAA Gets Thursday Hearing for March Madness TRO Against DraftKings",
+    "publishedAt": "2026-03-24T21:38:13Z",
+    "modifiedAt": "2026-03-24T21:38:13Z",
+    "dateline": "2026-03-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/150388/ncaa-gets-thursday-hearing-for-march-madness-tro-against-draftkings",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Yum_Center_NCAA_1200.jpg?v=3",
+    "excerpt": "NCAA says March Madness and other trademarked terms serve as a primary revenue source Seven hours before Purdue and Texas tip off to start the NCAA Men’s Sweet 16, lawyers for the governing body of major college athletics will face off with attorneys from Draf",
+    "lede": "NCAA says March Madness and other trademarked terms serve as a primary revenue source",
+    "body": [
+      "NCAA says March Madness and other trademarked terms serve as a primary revenue source",
+      "Seven hours before Purdue and Texas tip off to start the NCAA Men’s Sweet 16 , lawyers for the governing body of major college athletics will face off with attorneys from DraftKings in an Indiana federal court in hopes of getting a restraining order temporarily preventing the Boston-based gaming company from using the association’s trademarked content on its sports betting app.",
+      "U.S. District Judge Tanya Walton Pratt on Tuesday scheduled a hearing on the TRO for Thursday at noon ET in the federal courthouse in Indianapolis. Both parties will get an hour each to argue their case, and the court expects no witnesses to testify.",
+      "It’s uncertain if the decision on the TRO would happen immediately after the two-hour hearing or later.",
+      "The NCAA filed its lawsuit against DraftKings on Friday, the second day of the men’s first-round games and the first day for the women’s round of 64. The Indianapolis-based organization claims the sports betting giant used such trademark-protected terms as March Madness, Sweet Sixteen, Elite Eight and Final Four on its wagering app without approval.",
+      "Further, the NCAA alleged DraftKings also used verbiage it claims would “falsely suggest an association” between the two entities, such as March Mania."
+    ]
+  }
+}

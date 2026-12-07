@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/data.json",
+  "title": "EGT Digital earns double recognition at SiGMA World Awards — CryptoCasinoMedia",
+  "description": "The company received Special Recognition for Global Expansion and won Fastest Growing Sportsbook Provider.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/EGTD-SiGMARome2026-Awards-FGN-1200x800-1.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGT Digital earns double recognition at SiGMA World Awards",
+        "description": "The company received Special Recognition for Global Expansion and won Fastest Growing Sportsbook Provider.",
+        "datePublished": "2026-11-03T10:44:01Z",
+        "dateModified": "2026-11-03T10:44:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/EGTD-SiGMARome2026-Awards-FGN-1200x800-1.png?v=3",
+          "caption": "EGT Digital earns double recognition at SiGMA World Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The company received Special Recognition for Global Expansion and won Fastest Growing Sportsbook Provider. Press release.- EGT Digital has received two honours at the SiGMA World Awards 2026 – Special Recognition for Global Expansion and Fastest Growing Sportsbook Provider . Presented on the eve of the exhibition in Rome, the awards highlight the company’s growing international presence and product development. The Special Recognition for Global Expansion celebrates EGT Digital’s international growth through entry into new markets, strategic partnerships and the opening of offices worldwide. It acknowledges the ambition, vision and commitment behind the company’s expansion strategy and its efforts to build a stronger presence across the global gaming industry. The Fastest Growing Sportsbook Provider award recognises the continued evolution of EGT Digital’s Sportsbook, which combines flexible operator tools with an expanding range of betting and promotional features. Player Markets and Bet Builder allow players to personalise their bets, while the Early Payout Suite, Odds Booster and Acca Insurance bring further variety to the experience. Progressive Jackpot Sport adds a jackpot dimension to sports betting, creating additional opportunities for engagement. EGT Digital’s membership in the International Betting Integrity Association (IBIA) also reflects its commitment to protecting betting integrity. The accolade follows the Sportsbook Player Experience Innovation award received at the SiGMA Asia Awards earlier this year.",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company received Special Recognition for Global Expansion and won Fastest Growing Sportsbook Provider."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- EGT Digital has received two honours at the SiGMA World Awards 2026 – Special Recognition for Global Expansion and Fastest Growing Sportsbook Provider . Presented on the eve of the exhibition in Rome, the awards highlight the company’s growing international presence and product development."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGT Digital earns double recognition at SiGMA World Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87060596",
+    "slug": "egt-digital-earns-double-recognition-at-sigma-world-awards-2026",
+    "title": "EGT Digital earns double recognition at SiGMA World Awards",
+    "publishedAt": "2026-11-03T10:44:01Z",
+    "modifiedAt": "2026-11-03T10:44:01Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/egt-digital-sigma-awards",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/EGTD-SiGMARome2026-Awards-FGN-1200x800-1.png?v=3",
+    "excerpt": "The company received Special Recognition for Global Expansion and won Fastest Growing Sportsbook Provider.",
+    "lede": "The company received Special Recognition for Global Expansion and won Fastest Growing Sportsbook Provider.",
+    "body": [
+      "The company received Special Recognition for Global Expansion and won Fastest Growing Sportsbook Provider.",
+      "Press release.- EGT Digital has received two honours at the SiGMA World Awards 2026 – Special Recognition for Global Expansion and Fastest Growing Sportsbook Provider . Presented on the eve of the exhibition in Rome, the awards highlight the company’s growing international presence and product development.",
+      "The Special Recognition for Global Expansion celebrates EGT Digital’s international growth through entry into new markets, strategic partnerships and the opening of offices worldwide. It acknowledges the ambition, vision and commitment behind the company’s expansion strategy and its efforts to build a stronger presence across the global gaming industry.",
+      "The Fastest Growing Sportsbook Provider award recognises the continued evolution of EGT Digital’s Sportsbook, which combines flexible operator tools with an expanding range of betting and promotional features.",
+      "Player Markets and Bet Builder allow players to personalise their bets, while the Early Payout Suite, Odds Booster and Acca Insurance bring further variety to the experience. Progressive Jackpot Sport adds a jackpot dimension to sports betting, creating additional opportunities for engagement. EGT Digital’s membership in the International Betting Integrity Association (IBIA) also reflects its commitment to protecting betting integrity.",
+      "The accolade follows the Sportsbook Player Experience Innovation award received at the SiGMA Asia Awards earlier this year."
+    ]
+  }
+}

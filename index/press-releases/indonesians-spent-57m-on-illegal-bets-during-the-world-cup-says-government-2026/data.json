@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/indonesians-spent-57m-on-illegal-bets-during-the-world-cup-says-government-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/indonesians-spent-57m-on-illegal-bets-during-the-world-cup-says-government-2026/data.json",
+  "title": "Indonesians Spent $57M on Illegal Bets During the World Cup, Says Government — CryptoCasinoMedia",
+  "description": "Indonesians placed over 6 million bets worth around $57 million during the World Cup despite a nationwide crackdown, say government officials. The claims come from the Financial Transaction Reports and Analysis Center (PPATK), which claimed online gambling net",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/Indonesians-Spent-57M-on-Illegal-Bets-During-the-World-Cup-Says-Government.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/indonesians-spent-57m-on-illegal-bets-during-the-world-cup-says-government-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Indonesians Spent $57M on Illegal Bets During the World Cup, Says Government",
+        "description": "Indonesians placed over 6 million bets worth around $57 million during the World Cup despite a nationwide crackdown, say government officials. The claims come from the Financial Transaction Reports and Analysis Center (PPATK), which claimed online gambling net",
+        "datePublished": "2026-08-06T16:11:08Z",
+        "dateModified": "2026-08-06T16:11:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/indonesians-spent-57m-on-illegal-bets-during-the-world-cup-says-government-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/Indonesians-Spent-57M-on-Illegal-Bets-During-the-World-Cup-Says-Government.jpg?v=3",
+          "caption": "Indonesians Spent $57M on Illegal Bets During the World Cup, Says Government",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Indonesians placed over 6 million bets worth around $57 million during the World Cup despite a nationwide crackdown, say government officials. The claims come from the Financial Transaction Reports and Analysis Center (PPATK), which claimed online gambling networks had “exploited excitement” surrounding the soccer tournament to drive up sports betting. At the start of the tournament, the PPATK warned it had detected a sharp uptick in soccer betting . Per the PPATK, from mid-June to July 2026, the value of online gambling deposits related to the World Cup reached IDR 1.02 trillion, the Indonesian media outlet Republika reported . The PPATK’s Chairman, Ivan Yustiavandana , said his agency also temporarily suspended World Cup gambling-related transactions from 2,815 accounts. The accounts hold assets worth IDR 325.43 billion, worth $18.2 million.",
+        "dateline": "2026-08-06 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Indonesians placed over 6 million bets worth around $57 million during the World Cup despite a nationwide crackdown, say government officials."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The claims come from the Financial Transaction Reports and Analysis Center (PPATK), which claimed online gambling networks had “exploited excitement” surrounding the soccer tournament to drive up sports betting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Indonesians Spent $57M on Illegal Bets During the World Cup, Says Government",
+            "item": "https://cryptocasinomedia.com/press-releases/indonesians-spent-57m-on-illegal-bets-during-the-world-cup-says-government-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84542086",
+    "slug": "indonesians-spent-57m-on-illegal-bets-during-the-world-cup-says-government-2026",
+    "title": "Indonesians Spent $57M on Illegal Bets During the World Cup, Says Government",
+    "publishedAt": "2026-08-06T16:11:08Z",
+    "modifiedAt": "2026-08-06T16:11:08Z",
+    "dateline": "2026-08-06 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/06/indonesians-spent-57m-on-illegal-bets-during-the-world-cup-says-government/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/Indonesians-Spent-57M-on-Illegal-Bets-During-the-World-Cup-Says-Government.jpg?v=3",
+    "excerpt": "Indonesians placed over 6 million bets worth around $57 million during the World Cup despite a nationwide crackdown, say government officials. The claims come from the Financial Transaction Reports and Analysis Center (PPATK), which claimed online gambling net",
+    "lede": "Indonesians placed over 6 million bets worth around $57 million during the World Cup despite a nationwide crackdown, say government officials.",
+    "body": [
+      "Indonesians placed over 6 million bets worth around $57 million during the World Cup despite a nationwide crackdown, say government officials.",
+      "The claims come from the Financial Transaction Reports and Analysis Center (PPATK), which claimed online gambling networks had “exploited excitement” surrounding the soccer tournament to drive up sports betting.",
+      "At the start of the tournament, the PPATK warned it had detected a sharp uptick in soccer betting .",
+      "Per the PPATK, from mid-June to July 2026, the value of online gambling deposits related to the World Cup reached IDR 1.02 trillion, the Indonesian media outlet Republika reported .",
+      "The PPATK’s Chairman, Ivan Yustiavandana , said his agency also temporarily suspended World Cup gambling-related transactions from 2,815 accounts.",
+      "The accounts hold assets worth IDR 325.43 billion, worth $18.2 million."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/data.json",
+  "title": "BETBY maintains growth momentum in Q3 amid major sporting events — CryptoCasinoMedia",
+  "description": "Active players rose by 82.7 per cent across the sportsbook and by 123.3 per cent on BETBY Games, as the supplier expanded its portfolio and entered Poland.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/BETBY-Q3-Performance.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BETBY maintains growth momentum in Q3 amid major sporting events",
+        "description": "Active players rose by 82.7 per cent across the sportsbook and by 123.3 per cent on BETBY Games, as the supplier expanded its portfolio and entered Poland.",
+        "datePublished": "2026-10-29T14:31:23Z",
+        "dateModified": "2026-10-29T14:31:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/BETBY-Q3-Performance.jpg?v=3",
+          "caption": "BETBY maintains growth momentum in Q3 amid major sporting events",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Active players rose by 82.7 per cent across the sportsbook and by 123.3 per cent on BETBY Games, as the supplier expanded its portfolio and entered Poland. Press release.- BETBY has reported strong year-on-year growth in Q3 2026 , building on its positive performance throughout the year. The results reflect continued momentum across its sportsbook and proprietary esports feed, BETBY Games, amid major sporting events, ongoing product innovation, strong activity across its growing operator network, and expansion into new regulated markets. During the third quarter of 2026, BETBY’s sportsbook gross gaming revenue (GGR) increased by 33.4 per cent compared to the same period last year. The total number of bets placed grew by 31.9 per cent, while active players surged by 82.7 per cent, highlighting strong growth in betting activity across the supplier’s partner network. This positive performance was partly driven by major international events, including the Esports World Cup and the concluding stages of the FIFA World Cup , alongside strong activity across BETBY’s operator network. During the quarter, BETBY expanded its product portfolio with the launch of SlotBets, while introducing new engagement features such as Watch & Bet and User Chat to further enhance the sportsbook experience. The supplier also expanded its partner network, including its entry into the regulated Polish market through partnerships with Lebull and Betters. While these developments had a limited impact on Q3 results due to their timing, they laid the groundwork for further growth in the coming quarters. BETBY’s proprietary esports feed, BETBY Games , also delivered impressive results in Q3, recording a 32.2 per cent year-on-year increase in Gross Gaming Revenue. The total number of bets placed rose by 45.4 per cent, while active players grew by 123.3 per cent, more than doubling compared to Q3 2025 and reinforcing its growing importance within BETBY’s broader product portfolio. Leonid Pertsovskiy , chief executive officer at BETBY, commented: “We’re very pleased with our Q3 performance, particularly the significant increase in active players across both our sportsbook and BETBY Games. It’s encouraging to see the work we’re putting into our products translating into consistent results, and it gives us confidence that we’re moving in the right direction.",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Active players rose by 82.7 per cent across the sportsbook and by 123.3 per cent on BETBY Games, as the supplier expanded its portfolio and entered Poland."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BETBY has reported strong year-on-year growth in Q3 2026 , building on its positive performance throughout the year. The results reflect continued momentum across its sportsbook and proprietary esports feed, BETBY Games, amid major sporting events, ongoing product innovation, strong activity across its growing operator network, and expansion into new regulated markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BETBY maintains growth momentum in Q3 amid major sporting events",
+            "item": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65988972",
+    "slug": "betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026",
+    "title": "BETBY maintains growth momentum in Q3 amid major sporting events",
+    "publishedAt": "2026-10-29T14:31:23Z",
+    "modifiedAt": "2026-10-29T14:31:23Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/betby-q3-2026-growth-results",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/BETBY-Q3-Performance.jpg?v=3",
+    "excerpt": "Active players rose by 82.7 per cent across the sportsbook and by 123.3 per cent on BETBY Games, as the supplier expanded its portfolio and entered Poland.",
+    "lede": "Active players rose by 82.7 per cent across the sportsbook and by 123.3 per cent on BETBY Games, as the supplier expanded its portfolio and entered Poland.",
+    "body": [
+      "Active players rose by 82.7 per cent across the sportsbook and by 123.3 per cent on BETBY Games, as the supplier expanded its portfolio and entered Poland.",
+      "Press release.- BETBY has reported strong year-on-year growth in Q3 2026 , building on its positive performance throughout the year. The results reflect continued momentum across its sportsbook and proprietary esports feed, BETBY Games, amid major sporting events, ongoing product innovation, strong activity across its growing operator network, and expansion into new regulated markets.",
+      "During the third quarter of 2026, BETBY’s sportsbook gross gaming revenue (GGR) increased by 33.4 per cent compared to the same period last year. The total number of bets placed grew by 31.9 per cent, while active players surged by 82.7 per cent, highlighting strong growth in betting activity across the supplier’s partner network.",
+      "This positive performance was partly driven by major international events, including the Esports World Cup and the concluding stages of the FIFA World Cup , alongside strong activity across BETBY’s operator network. During the quarter, BETBY expanded its product portfolio with the launch of SlotBets, while introducing new engagement features such as Watch & Bet and User Chat to further enhance the sportsbook experience. The supplier also expanded its partner network, including its entry into the regulated Polish market through partnerships with Lebull and Betters. While these developments had a limited impact on Q3 results due to their timing, they laid the groundwork for further growth in the coming quarters.",
+      "BETBY’s proprietary esports feed, BETBY Games , also delivered impressive results in Q3, recording a 32.2 per cent year-on-year increase in Gross Gaming Revenue. The total number of bets placed rose by 45.4 per cent, while active players grew by 123.3 per cent, more than doubling compared to Q3 2025 and reinforcing its growing importance within BETBY’s broader product portfolio.",
+      "Leonid Pertsovskiy , chief executive officer at BETBY, commented: “We’re very pleased with our Q3 performance, particularly the significant increase in active players across both our sportsbook and BETBY Games. It’s encouraging to see the work we’re putting into our products translating into consistent results, and it gives us confidence that we’re moving in the right direction."
+    ]
+  }
+}

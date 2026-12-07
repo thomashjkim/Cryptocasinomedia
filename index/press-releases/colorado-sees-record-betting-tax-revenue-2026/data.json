@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/data.json",
+  "title": "Colorado sees record betting tax revenue — CryptoCasinoMedia",
+  "description": "Colorado’s regulated sports betting market generated record tax revenue during the 2025-26 fiscal year.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/8099253e-c213-45d1-b318-ef2171abee51.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Colorado sees record betting tax revenue",
+        "description": "Colorado’s regulated sports betting market generated record tax revenue during the 2025-26 fiscal year.",
+        "datePublished": "2026-09-29T12:56:05Z",
+        "dateModified": "2026-09-29T12:56:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/8099253e-c213-45d1-b318-ef2171abee51.jpg?v=3",
+          "caption": "Colorado sees record betting tax revenue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Colorado’s regulated sports betting market generated record tax revenue during the 2025-26 fiscal year. US.- The Colorado Division of Gaming has reported a record US$ 47 m in sports betting tax revenue for the 2025-26 fiscal year. The state recorded US$ 3.5 bn in wagers through July 2026. Meanwhile, the Problem Gambling Coalition of Colorado has warned that support services are struggling to keep pace. Executive director Jamie Glick said: “The treatment space can’t keep up, research can’t keep up, and people are being affected every single day,” Glick said. “And so that’s part of the reason why I call it a public health issue.” On August 12, a new sports betting law became effective in the state via Senate Bill 26-131 . The legislation introduced limits on deposits, limiting bettors to six deposits within 24 hours, and banned the use of credit cards for funding accounts. It also prohibited marketing directed at people under 21 and banned operators from sending promotional push notifications or text messages encouraging customers to place bets or make deposits. The law also requires sports betting operators to report transactional data and metrics to the Gaming Division within the Department of Revenue annually, starting February 1, 2028. The Gaming Division will publish a public report on the data every three years, starting from January 1, 2029. The legislation gives the Colorado Gaming Control Commission authority to impose a maximum penalty of US$ 25,000 per offence. See also: Sportsbooks to retain majority of NFL betting as prediction markets gain ground",
+        "dateline": "2026-09-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Colorado’s regulated sports betting market generated record tax revenue during the 2025-26 fiscal year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Colorado Division of Gaming has reported a record US$ 47 m in sports betting tax revenue for the 2025-26 fiscal year. The state recorded US$ 3.5 bn in wagers through July 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Colorado sees record betting tax revenue",
+            "item": "https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45220994",
+    "slug": "colorado-sees-record-betting-tax-revenue-2026",
+    "title": "Colorado sees record betting tax revenue",
+    "publishedAt": "2026-09-29T12:56:05Z",
+    "modifiedAt": "2026-09-29T12:56:05Z",
+    "dateline": "2026-09-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/colorado-sports-betting-record-revenue",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/8099253e-c213-45d1-b318-ef2171abee51.jpg?v=3",
+    "excerpt": "Colorado’s regulated sports betting market generated record tax revenue during the 2025-26 fiscal year.",
+    "lede": "Colorado’s regulated sports betting market generated record tax revenue during the 2025-26 fiscal year.",
+    "body": [
+      "Colorado’s regulated sports betting market generated record tax revenue during the 2025-26 fiscal year.",
+      "US.- The Colorado Division of Gaming has reported a record US$ 47 m in sports betting tax revenue for the 2025-26 fiscal year. The state recorded US$ 3.5 bn in wagers through July 2026.",
+      "Meanwhile, the Problem Gambling Coalition of Colorado has warned that support services are struggling to keep pace. Executive director Jamie Glick said: “The treatment space can’t keep up, research can’t keep up, and people are being affected every single day,” Glick said. “And so that’s part of the reason why I call it a public health issue.”",
+      "On August 12, a new sports betting law became effective in the state via Senate Bill 26-131 . The legislation introduced limits on deposits, limiting bettors to six deposits within 24 hours, and banned the use of credit cards for funding accounts. It also prohibited marketing directed at people under 21 and banned operators from sending promotional push notifications or text messages encouraging customers to place bets or make deposits.",
+      "The law also requires sports betting operators to report transactional data and metrics to the Gaming Division within the Department of Revenue annually, starting February 1, 2028. The Gaming Division will publish a public report on the data every three years, starting from January 1, 2029. The legislation gives the Colorado Gaming Control Commission authority to impose a maximum penalty of US$ 25,000 per offence.",
+      "See also: Sportsbooks to retain majority of NFL betting as prediction markets gain ground"
+    ]
+  }
+}

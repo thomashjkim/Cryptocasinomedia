@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/swedish-gambling-revenue-continues-to-rise-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-revenue-continues-to-rise-2026/data.json",
+  "title": "Swedish gambling revenue continues to rise — CryptoCasinoMedia",
+  "description": "Online gaming and sports betting drove a 5.1 per cent rise in gambling revenue in the second quarter of 2026.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/38df4abc-ffd2-4ee7-8655-f8e519a0bee6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/swedish-gambling-revenue-continues-to-rise-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Swedish gambling revenue continues to rise",
+        "description": "Online gaming and sports betting drove a 5.1 per cent rise in gambling revenue in the second quarter of 2026.",
+        "datePublished": "2026-08-31T18:04:50Z",
+        "dateModified": "2026-08-31T18:04:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/swedish-gambling-revenue-continues-to-rise-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/38df4abc-ffd2-4ee7-8655-f8e519a0bee6.jpg?v=3",
+          "caption": "Swedish gambling revenue continues to rise",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Online gaming and sports betting drove a 5.1 per cent rise in gambling revenue in the second quarter of 2026. Sweden.- Licensed gambling operators in Sweden generated a combined turnover of SEK7.4bn (€669m) in the second quarter of 2026, according to figures published by regulator Spelinspektionen. The total, defined as stakes minus winnings paid out, represented a 5.1 per cent increase compared with the same period in 2025. Online gaming and sports betting accounted for the bulk of revenue, generating SEK4.96bn, which was slightly more than 7 per cent higher year on year. State-run lotteries and slot machine games contributed SEK1.43bn, showing little change from Q2 2025. Games operated for public benefit, including lotteries and bingo, produced SEK863m in turnover, with bingo steady at around SEK51m. Land-based commercial gambling , primarily gaming machines in restaurants, generated SEK73m, a rise of nearly 13 per cent compared with SEK64m in the same quarter last year. Following the closure of Svenska Spel’s final Casino Cosmopol venue in April 2025, there was negligible turnover in the land-based casino segment. The regulator reported that participation in Sweden’s national self-exclusion register, Spelpaus , fell slightly by 0.7 per cent compared with the previous quarter, leaving just under 138,000 individuals registered by the end of June. In April, Spelinspektionen introduced new technical requirements for operators connecting to Spelpaus, including unique IDs and stricter verification protocols. The system, launched in 2019, came under scrutiny last year after a documentary alleged a data breach. As for the unlicensed sector, Spelinspektionen reported that 2,186 gambling websites without Swedish licences were active as of April 30. The regulator said that influencers continue to play a significant role in promoting unlicensed online gambling to Swedish consumers. Previous reports had already flagged affiliate networks and link farms redirecting traffic to unlicensed casinos as a major concern, particularly given their reliance on influencer marketing.",
+        "dateline": "2026-08-31 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Online gaming and sports betting drove a 5.1 per cent rise in gambling revenue in the second quarter of 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sweden.- Licensed gambling operators in Sweden generated a combined turnover of SEK7.4bn (€669m) in the second quarter of 2026, according to figures published by regulator Spelinspektionen. The total, defined as stakes minus winnings paid out, represented a 5.1 per cent increase compared with the same period in 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Swedish gambling revenue continues to rise",
+            "item": "https://cryptocasinomedia.com/press-releases/swedish-gambling-revenue-continues-to-rise-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51761648",
+    "slug": "swedish-gambling-revenue-continues-to-rise-2026",
+    "title": "Swedish gambling revenue continues to rise",
+    "publishedAt": "2026-08-31T18:04:50Z",
+    "modifiedAt": "2026-08-31T18:04:50Z",
+    "dateline": "2026-08-31 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/swedish-gambling-revenue-continues-to-rise",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/38df4abc-ffd2-4ee7-8655-f8e519a0bee6.jpg?v=3",
+    "excerpt": "Online gaming and sports betting drove a 5.1 per cent rise in gambling revenue in the second quarter of 2026.",
+    "lede": "Online gaming and sports betting drove a 5.1 per cent rise in gambling revenue in the second quarter of 2026.",
+    "body": [
+      "Online gaming and sports betting drove a 5.1 per cent rise in gambling revenue in the second quarter of 2026.",
+      "Sweden.- Licensed gambling operators in Sweden generated a combined turnover of SEK7.4bn (€669m) in the second quarter of 2026, according to figures published by regulator Spelinspektionen. The total, defined as stakes minus winnings paid out, represented a 5.1 per cent increase compared with the same period in 2025.",
+      "Online gaming and sports betting accounted for the bulk of revenue, generating SEK4.96bn, which was slightly more than 7 per cent higher year on year. State-run lotteries and slot machine games contributed SEK1.43bn, showing little change from Q2 2025. Games operated for public benefit, including lotteries and bingo, produced SEK863m in turnover, with bingo steady at around SEK51m.",
+      "Land-based commercial gambling , primarily gaming machines in restaurants, generated SEK73m, a rise of nearly 13 per cent compared with SEK64m in the same quarter last year. Following the closure of Svenska Spel’s final Casino Cosmopol venue in April 2025, there was negligible turnover in the land-based casino segment.",
+      "The regulator reported that participation in Sweden’s national self-exclusion register, Spelpaus , fell slightly by 0.7 per cent compared with the previous quarter, leaving just under 138,000 individuals registered by the end of June. In April, Spelinspektionen introduced new technical requirements for operators connecting to Spelpaus, including unique IDs and stricter verification protocols. The system, launched in 2019, came under scrutiny last year after a documentary alleged a data breach.",
+      "As for the unlicensed sector, Spelinspektionen reported that 2,186 gambling websites without Swedish licences were active as of April 30. The regulator said that influencers continue to play a significant role in promoting unlicensed online gambling to Swedish consumers. Previous reports had already flagged affiliate networks and link farms redirecting traffic to unlicensed casinos as a major concern, particularly given their reliance on influencer marketing."
+    ]
+  }
+}

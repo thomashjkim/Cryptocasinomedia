@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/data.json",
+  "title": "Märit von Stedingk, Alea: “For 2027, we want to keep growing at the steady pace that has served us so well” — CryptoCasinoMedia",
+  "description": "Märit von Stedingk, Head of PR & Comms at Alea, shares how the company is evolving its ecosystem and how it will connect with partners at SiGMA World.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Marit-von-Stedingk-Alea.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Märit von Stedingk, Alea: “For 2027, we want to keep growing at the steady pace that has served us so well”",
+        "description": "Märit von Stedingk, Head of PR & Comms at Alea, shares how the company is evolving its ecosystem and how it will connect with partners at SiGMA World.",
+        "datePublished": "2026-10-21T05:05:35Z",
+        "dateModified": "2026-10-21T05:05:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Marit-von-Stedingk-Alea.jpg?v=3",
+          "caption": "Märit von Stedingk, Alea: “For 2027, we want to keep growing at the steady pace that has served us so well”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Märit von Stedingk, Head of PR & Comms at Alea, shares how the company is evolving its ecosystem and how it will connect with partners at SiGMA World. Exclusive interview.- In an exclusive interview with Focus Gaming News ahead of SiGMA World in Rome, Märit von Stedingk , head of PR & Comms at Alea , reflects on a transformative year marked by strategic expansion beyond game aggregation. By introducing new offerings like Alea Jackpot and the FIRST.bet sportsbook, the company is providing partners with comprehensive tools tailored to their business needs. She also shared how the company is preparing for the event, the objectives for the final months of the year, and the roadmap for 2027. Alea will be attending SiGMA World following a year in which it expanded its offering beyond game aggregation. How do you assess this transformation? 2026 has been a really interesting year for Alea. We’ve broadened what we offer, but also the way we think about supporting our partners. When I take the time to reflect on how things have come together, it’s a lot. In a good way, I should add. There’s for sure feelings of pride, accomplishment, but also a sense that we are doing things at a pace that’s right for both us and the people we choose to collaborate with. Game aggregation has always been the heart of Alea, and it still is. But over the years, through those important conversations with our partners, we’ve come to understand that there are so many other ways we can make their lives easier. And that’s how the Alea’s growth has taken shape, quite naturally, really. Things happen when the timing is right, and when we’ve listened and responded in a way that feels right to us.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Märit von Stedingk, Head of PR & Comms at Alea, shares how the company is evolving its ecosystem and how it will connect with partners at SiGMA World."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Exclusive interview.- In an exclusive interview with Focus Gaming News ahead of SiGMA World in Rome, Märit von Stedingk , head of PR & Comms at Alea , reflects on a transformative year marked by strategic expansion beyond game aggregation. By introducing new offerings like Alea Jackpot and the FIRST.bet sportsbook, the company is providing partners with comprehensive tools tailored to their business needs."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Märit von Stedingk, Alea: “For 2027, we want to keep growing at the steady pace that has served us so well”",
+            "item": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77238488",
+    "slug": "mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026",
+    "title": "Märit von Stedingk, Alea: “For 2027, we want to keep growing at the steady pace that has served us so well”",
+    "publishedAt": "2026-10-21T05:05:35Z",
+    "modifiedAt": "2026-10-21T05:05:35Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sigma-world-marit-von-stedingk-alea",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Marit-von-Stedingk-Alea.jpg?v=3",
+    "excerpt": "Märit von Stedingk, Head of PR & Comms at Alea, shares how the company is evolving its ecosystem and how it will connect with partners at SiGMA World.",
+    "lede": "Märit von Stedingk, Head of PR & Comms at Alea, shares how the company is evolving its ecosystem and how it will connect with partners at SiGMA World.",
+    "body": [
+      "Märit von Stedingk, Head of PR & Comms at Alea, shares how the company is evolving its ecosystem and how it will connect with partners at SiGMA World.",
+      "Exclusive interview.- In an exclusive interview with Focus Gaming News ahead of SiGMA World in Rome, Märit von Stedingk , head of PR & Comms at Alea , reflects on a transformative year marked by strategic expansion beyond game aggregation. By introducing new offerings like Alea Jackpot and the FIRST.bet sportsbook, the company is providing partners with comprehensive tools tailored to their business needs.",
+      "She also shared how the company is preparing for the event, the objectives for the final months of the year, and the roadmap for 2027.",
+      "Alea will be attending SiGMA World following a year in which it expanded its offering beyond game aggregation. How do you assess this transformation?",
+      "2026 has been a really interesting year for Alea. We’ve broadened what we offer, but also the way we think about supporting our partners. When I take the time to reflect on how things have come together, it’s a lot. In a good way, I should add. There’s for sure feelings of pride, accomplishment, but also a sense that we are doing things at a pace that’s right for both us and the people we choose to collaborate with.",
+      "Game aggregation has always been the heart of Alea, and it still is. But over the years, through those important conversations with our partners, we’ve come to understand that there are so many other ways we can make their lives easier. And that’s how the Alea’s growth has taken shape, quite naturally, really. Things happen when the timing is right, and when we’ve listened and responded in a way that feels right to us."
+    ]
+  }
+}

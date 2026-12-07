@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lgbtqia-people-experience-increased-gambling-harms-service-barriers-study-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lgbtqia-people-experience-increased-gambling-harms-service-barriers-study-2026/data.json",
+  "title": "LGBTQIA+ People Experience Increased Gambling Harms, Service Barriers: Study — CryptoCasinoMedia",
+  "description": "LGBTQIA+ communities may experience disproportionately high levels of gambling-related harms and distinct barriers to support, according to a recent UK study. Queer community members who gamble may risk increased harm and distinct support barriers, according t",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/inclusive-pride-flag-waving-against-clear-blue-sky.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lgbtqia-people-experience-increased-gambling-harms-service-barriers-study-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "LGBTQIA+ People Experience Increased Gambling Harms, Service Barriers: Study",
+        "description": "LGBTQIA+ communities may experience disproportionately high levels of gambling-related harms and distinct barriers to support, according to a recent UK study. Queer community members who gamble may risk increased harm and distinct support barriers, according t",
+        "datePublished": "2026-03-06T14:50:24Z",
+        "dateModified": "2026-03-06T14:50:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lgbtqia-people-experience-increased-gambling-harms-service-barriers-study-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/inclusive-pride-flag-waving-against-clear-blue-sky.jpg?v=3",
+          "caption": "LGBTQIA+ People Experience Increased Gambling Harms, Service Barriers: Study",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "LGBTQIA+ communities may experience disproportionately high levels of gambling-related harms and distinct barriers to support, according to a recent UK study . Queer community members who gamble may risk increased harm and distinct support barriers, according to the results of a recent UK study. Undertaken by Bournemouth University, researchers identified a trio of interconnecting themes affecting participants’ lived experiences: Dr. Reece Bush-Evans , a senior psychology lecturer at BU, led the study, which appeared online in the Journal of Psychology and Sexuality in late 2025. In an article about the study published by BU, Bush-Evans spoke to the findings : Participants described using gambling to manage distress linked to the psychological burden of marginalisation. What stood out was the persistence of barriers to gambling support services related to sexuality and gender minority status, including fears of bias, limited representation, and a lack of support that reflects specific sexuality-and gender-related needs.”",
+        "dateline": "2026-03-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LGBTQIA+ communities may experience disproportionately high levels of gambling-related harms and distinct barriers to support, according to a recent UK study ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Queer community members who gamble may risk increased harm and distinct support barriers, according to the results of a recent UK study."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "LGBTQIA+ People Experience Increased Gambling Harms, Service Barriers: Study",
+            "item": "https://cryptocasinomedia.com/press-releases/lgbtqia-people-experience-increased-gambling-harms-service-barriers-study-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4253077",
+    "slug": "lgbtqia-people-experience-increased-gambling-harms-service-barriers-study-2026",
+    "title": "LGBTQIA+ People Experience Increased Gambling Harms, Service Barriers: Study",
+    "publishedAt": "2026-03-06T14:50:24Z",
+    "modifiedAt": "2026-03-06T14:50:24Z",
+    "dateline": "2026-03-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/116281/lgbt-people-higher-risk-gambling-harm-service-barriers",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/inclusive-pride-flag-waving-against-clear-blue-sky.jpg?v=3",
+    "excerpt": "LGBTQIA+ communities may experience disproportionately high levels of gambling-related harms and distinct barriers to support, according to a recent UK study. Queer community members who gamble may risk increased harm and distinct support barriers, according t",
+    "lede": "LGBTQIA+ communities may experience disproportionately high levels of gambling-related harms and distinct barriers to support, according to a recent UK study .",
+    "body": [
+      "LGBTQIA+ communities may experience disproportionately high levels of gambling-related harms and distinct barriers to support, according to a recent UK study .",
+      "Queer community members who gamble may risk increased harm and distinct support barriers, according to the results of a recent UK study.",
+      "Undertaken by Bournemouth University, researchers identified a trio of interconnecting themes affecting participants’ lived experiences:",
+      "Dr. Reece Bush-Evans , a senior psychology lecturer at BU, led the study, which appeared online in the Journal of Psychology and Sexuality in late 2025.",
+      "In an article about the study published by BU, Bush-Evans spoke to the findings :",
+      "Participants described using gambling to manage distress linked to the psychological burden of marginalisation. What stood out was the persistence of barriers to gambling support services related to sexuality and gender minority status, including fears of bias, limited representation, and a lack of support that reflects specific sexuality-and gender-related needs.”"
+    ]
+  }
+}

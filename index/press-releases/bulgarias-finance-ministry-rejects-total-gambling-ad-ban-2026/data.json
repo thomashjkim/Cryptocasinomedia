@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bulgarias-finance-ministry-rejects-total-gambling-ad-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bulgarias-finance-ministry-rejects-total-gambling-ad-ban-2026/data.json",
+  "title": "Bulgaria’s Finance Ministry rejects total gambling ad ban — CryptoCasinoMedia",
+  "description": "Bulgaria’s Deputy Financial Minister has shot down opposition calls to restrict gambling advertising and introduce further tax hikes. ‘Democratic Bulgaria’ and ‘We Continue the Change’ were former coalition partners prior to this April’s elections, but subsequ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2383215335-e1787668684721.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bulgarias-finance-ministry-rejects-total-gambling-ad-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bulgaria’s Finance Ministry rejects total gambling ad ban",
+        "description": "Bulgaria’s Deputy Financial Minister has shot down opposition calls to restrict gambling advertising and introduce further tax hikes. ‘Democratic Bulgaria’ and ‘We Continue the Change’ were former coalition partners prior to this April’s elections, but subsequ",
+        "datePublished": "2026-07-22T15:41:18Z",
+        "dateModified": "2026-07-22T15:41:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bulgarias-finance-ministry-rejects-total-gambling-ad-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2383215335-e1787668684721.jpg?v=3",
+          "caption": "Bulgaria’s Finance Ministry rejects total gambling ad ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bulgaria’s Deputy Financial Minister has shot down opposition calls to restrict gambling advertising and introduce further tax hikes. ‘ Democratic Bulgaria ’ and ‘ We Continue the Change ’ were former coalition partners prior to this April’s elections, but subsequently split due to mismatch in political vision, although both parties have remained in favour of gambling reforms. The latter has been campaigning for an almost complete ban of gambling marketing in densely populated areas, on top of the current restrictions for high foot traffic areas and educational facilities. DB on the other hand has more than once urged the government to increase the GGR tax base from 20% to 30% and introduce higher fees for obtaining a licence. During a special commission to discuss the second reading of Bulgaria’s 2026 budget, Lyudmila Petkova , Deputy Financial Minister, noted that such changes are unlikely to be adopted individually. The Ministry believes that a more holistic look at the entirety of the gambling framework is needed to avoid an unintentional proliferation of the black market.",
+        "dateline": "2026-07-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bulgaria’s Deputy Financial Minister has shot down opposition calls to restrict gambling advertising and introduce further tax hikes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "‘ Democratic Bulgaria ’ and ‘ We Continue the Change ’ were former coalition partners prior to this April’s elections, but subsequently split due to mismatch in political vision, although both parties have remained in favour of gambling reforms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bulgaria’s Finance Ministry rejects total gambling ad ban",
+            "item": "https://cryptocasinomedia.com/press-releases/bulgarias-finance-ministry-rejects-total-gambling-ad-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62591312",
+    "slug": "bulgarias-finance-ministry-rejects-total-gambling-ad-ban-2026",
+    "title": "Bulgaria’s Finance Ministry rejects total gambling ad ban",
+    "publishedAt": "2026-07-22T15:41:18Z",
+    "modifiedAt": "2026-07-22T15:41:18Z",
+    "dateline": "2026-07-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/07/22/bulgaria-gambling-3/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2383215335-e1787668684721.jpg?v=3",
+    "excerpt": "Bulgaria’s Deputy Financial Minister has shot down opposition calls to restrict gambling advertising and introduce further tax hikes. ‘Democratic Bulgaria’ and ‘We Continue the Change’ were former coalition partners prior to this April’s elections, but subsequ",
+    "lede": "Bulgaria’s Deputy Financial Minister has shot down opposition calls to restrict gambling advertising and introduce further tax hikes.",
+    "body": [
+      "Bulgaria’s Deputy Financial Minister has shot down opposition calls to restrict gambling advertising and introduce further tax hikes.",
+      "‘ Democratic Bulgaria ’ and ‘ We Continue the Change ’ were former coalition partners prior to this April’s elections, but subsequently split due to mismatch in political vision, although both parties have remained in favour of gambling reforms.",
+      "The latter has been campaigning for an almost complete ban of gambling marketing in densely populated areas, on top of the current restrictions for high foot traffic areas and educational facilities.",
+      "DB on the other hand has more than once urged the government to increase the GGR tax base from 20% to 30% and introduce higher fees for obtaining a licence.",
+      "During a special commission to discuss the second reading of Bulgaria’s 2026 budget, Lyudmila Petkova , Deputy Financial Minister, noted that such changes are unlikely to be adopted individually.",
+      "The Ministry believes that a more holistic look at the entirety of the gambling framework is needed to avoid an unintentional proliferation of the black market."
+    ]
+  }
+}

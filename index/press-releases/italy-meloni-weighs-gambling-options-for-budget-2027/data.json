@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-meloni-weighs-gambling-options-for-budget-2027/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-meloni-weighs-gambling-options-for-budget-2027/data.json",
+  "title": "Italy: Meloni weighs ‘gambling options’ for Budget 2027 — CryptoCasinoMedia",
+  "description": "As Italy prepares its 2027 budget, PM Giorgi Meloni’s government is considering specific measures to raise additional revenue from gambling licences. The Ministry of Economy and Finance (MEF) is examining provisional measures that could generate between €400m-",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/01/ShutterStock_Meloni.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-meloni-weighs-gambling-options-for-budget-2027/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy: Meloni weighs ‘gambling options’ for Budget 2027",
+        "description": "As Italy prepares its 2027 budget, PM Giorgi Meloni’s government is considering specific measures to raise additional revenue from gambling licences. The Ministry of Economy and Finance (MEF) is examining provisional measures that could generate between €400m-",
+        "datePublished": "2026-09-21T12:10:59Z",
+        "dateModified": "2026-09-21T12:10:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-meloni-weighs-gambling-options-for-budget-2027/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/01/ShutterStock_Meloni.jpg?v=3",
+          "caption": "Italy: Meloni weighs ‘gambling options’ for Budget 2027",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "As Italy prepares its 2027 budget, PM Giorgi Meloni’s government is considering specific measures to raise additional revenue from gambling licences. The Ministry of Economy and Finance (MEF) is examining provisional measures that could generate between €400m-€500m (£343m-£428m) from Italy’s regulated gambling sector. The proposals have not yet been included in the draft Budget Law and remain subject to change. Most of the contribution would come from a three-year extension of Italy’s retail gambling concessions, which are due to expire at the end of 2026. MEF is considering temporarily extending land-based concessions until the end of 2029. This would allow the government to continue collecting licensing fees while working towards the long-delayed reorganisation of Italy’s retail gambling network. In August, Meloni instructed MEF to end negotiations with the Conference of Regions and Autonomous Provinces over the final terms of the retail gambling reorganisation. The decision ended almost three years of negotiations and removed the reform from the government’s 2027 legislative agenda. According to reports, the failure to proceed with the planned tenders will cost the state an estimated €1.5bn in anticipated proceeds.",
+        "dateline": "2026-09-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As Italy prepares its 2027 budget, PM Giorgi Meloni’s government is considering specific measures to raise additional revenue from gambling licences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ministry of Economy and Finance (MEF) is examining provisional measures that could generate between €400m-€500m (£343m-£428m) from Italy’s regulated gambling sector. The proposals have not yet been included in the draft Budget Law and remain subject to change."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy: Meloni weighs ‘gambling options’ for Budget 2027",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-meloni-weighs-gambling-options-for-budget-2027/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84368350",
+    "slug": "italy-meloni-weighs-gambling-options-for-budget-2027",
+    "title": "Italy: Meloni weighs ‘gambling options’ for Budget 2027",
+    "publishedAt": "2026-09-21T12:10:59Z",
+    "modifiedAt": "2026-09-21T12:10:59Z",
+    "dateline": "2026-09-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/21/italy-budget-2027/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/01/ShutterStock_Meloni.jpg?v=3",
+    "excerpt": "As Italy prepares its 2027 budget, PM Giorgi Meloni’s government is considering specific measures to raise additional revenue from gambling licences. The Ministry of Economy and Finance (MEF) is examining provisional measures that could generate between €400m-",
+    "lede": "As Italy prepares its 2027 budget, PM Giorgi Meloni’s government is considering specific measures to raise additional revenue from gambling licences.",
+    "body": [
+      "As Italy prepares its 2027 budget, PM Giorgi Meloni’s government is considering specific measures to raise additional revenue from gambling licences.",
+      "The Ministry of Economy and Finance (MEF) is examining provisional measures that could generate between €400m-€500m (£343m-£428m) from Italy’s regulated gambling sector. The proposals have not yet been included in the draft Budget Law and remain subject to change.",
+      "Most of the contribution would come from a three-year extension of Italy’s retail gambling concessions, which are due to expire at the end of 2026.",
+      "MEF is considering temporarily extending land-based concessions until the end of 2029. This would allow the government to continue collecting licensing fees while working towards the long-delayed reorganisation of Italy’s retail gambling network.",
+      "In August, Meloni instructed MEF to end negotiations with the Conference of Regions and Autonomous Provinces over the final terms of the retail gambling reorganisation.",
+      "The decision ended almost three years of negotiations and removed the reform from the government’s 2027 legislative agenda. According to reports, the failure to proceed with the planned tenders will cost the state an estimated €1.5bn in anticipated proceeds."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lumbee-tribe-rejects-casino-amendment-stalling-north-carolina-gaming-plans-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lumbee-tribe-rejects-casino-amendment-stalling-north-carolina-gaming-plans-2026/data.json",
+  "title": "Lumbee Tribe Rejects Casino Amendment, Stalling North Carolina Gaming Plans — CryptoCasinoMedia",
+  "description": "The vote halts a proposed casino development along Interstate 95 less than a year after the tribe secured federal recognition. Members of the Lumbee Tribe of North Carolina voted Tuesday to reject a constitutional amendment viewed as a key step toward developi",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/lumbee-dark-water-resort-casino-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lumbee-tribe-rejects-casino-amendment-stalling-north-carolina-gaming-plans-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lumbee Tribe Rejects Casino Amendment, Stalling North Carolina Gaming Plans",
+        "description": "The vote halts a proposed casino development along Interstate 95 less than a year after the tribe secured federal recognition. Members of the Lumbee Tribe of North Carolina voted Tuesday to reject a constitutional amendment viewed as a key step toward developi",
+        "datePublished": "2026-06-24T10:43:06Z",
+        "dateModified": "2026-06-24T10:43:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lumbee-tribe-rejects-casino-amendment-stalling-north-carolina-gaming-plans-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/lumbee-dark-water-resort-casino-.jpg?v=3",
+          "caption": "Lumbee Tribe Rejects Casino Amendment, Stalling North Carolina Gaming Plans",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The vote halts a proposed casino development along Interstate 95 less than a year after the tribe secured federal recognition. Members of the Lumbee Tribe of North Carolina voted Tuesday to reject a constitutional amendment viewed as a key step toward developing a tribal casino resort, dealing a setback to tribal leaders’ gaming plans. According to unofficial results, approximately 62% of voters opposed the amendment. More than 9,000 tribal members participated in the election. The vote came less than a year after the Lumbee Tribe became the nation’s 575th federally recognized tribe in December 2025. In May, tribal leadership voted 17-2 to amend its governing constitution . The tribe had already purchased 241 acres near Interstate 95 in southern Robeson County and unveiled plans for a casino resort development on the site. In a Facebook statement following the vote, Tribal Chairman John Lowery expressed disappointment with the outcome.",
+        "dateline": "2026-06-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The vote halts a proposed casino development along Interstate 95 less than a year after the tribe secured federal recognition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Members of the Lumbee Tribe of North Carolina voted Tuesday to reject a constitutional amendment viewed as a key step toward developing a tribal casino resort, dealing a setback to tribal leaders’ gaming plans."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lumbee Tribe Rejects Casino Amendment, Stalling North Carolina Gaming Plans",
+            "item": "https://cryptocasinomedia.com/press-releases/lumbee-tribe-rejects-casino-amendment-stalling-north-carolina-gaming-plans-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69170553",
+    "slug": "lumbee-tribe-rejects-casino-amendment-stalling-north-carolina-gaming-plans-2026",
+    "title": "Lumbee Tribe Rejects Casino Amendment, Stalling North Carolina Gaming Plans",
+    "publishedAt": "2026-06-24T10:43:06Z",
+    "modifiedAt": "2026-06-24T10:43:06Z",
+    "dateline": "2026-06-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168365/lumbee-tribe-rejects-casino-amendment-north-carolina",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/lumbee-dark-water-resort-casino-.jpg?v=3",
+    "excerpt": "The vote halts a proposed casino development along Interstate 95 less than a year after the tribe secured federal recognition. Members of the Lumbee Tribe of North Carolina voted Tuesday to reject a constitutional amendment viewed as a key step toward developi",
+    "lede": "The vote halts a proposed casino development along Interstate 95 less than a year after the tribe secured federal recognition.",
+    "body": [
+      "The vote halts a proposed casino development along Interstate 95 less than a year after the tribe secured federal recognition.",
+      "Members of the Lumbee Tribe of North Carolina voted Tuesday to reject a constitutional amendment viewed as a key step toward developing a tribal casino resort, dealing a setback to tribal leaders’ gaming plans.",
+      "According to unofficial results, approximately 62% of voters opposed the amendment. More than 9,000 tribal members participated in the election.",
+      "The vote came less than a year after the Lumbee Tribe became the nation’s 575th federally recognized tribe in December 2025.",
+      "In May, tribal leadership voted 17-2 to amend its governing constitution . The tribe had already purchased 241 acres near Interstate 95 in southern Robeson County and unveiled plans for a casino resort development on the site.",
+      "In a Facebook statement following the vote, Tribal Chairman John Lowery expressed disappointment with the outcome."
+    ]
+  }
+}

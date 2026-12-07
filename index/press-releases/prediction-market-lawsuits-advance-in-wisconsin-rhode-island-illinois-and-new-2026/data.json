@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/data.json",
+  "title": "Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico — CryptoCasinoMedia",
+  "description": "The latest filings include requests for preliminary injunctions, a motion to stay proceedings, and a motion to change venue. Prediction market litigation advanced in four states this week as Wisconsin sought a preliminary injunction, Illinois moved to stay the",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-market-litigation-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico",
+        "description": "The latest filings include requests for preliminary injunctions, a motion to stay proceedings, and a motion to change venue. Prediction market litigation advanced in four states this week as Wisconsin sought a preliminary injunction, Illinois moved to stay the",
+        "datePublished": "2026-06-11T09:07:24Z",
+        "dateModified": "2026-06-11T09:07:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-market-litigation-.jpg?v=3",
+          "caption": "Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The latest filings include requests for preliminary injunctions, a motion to stay proceedings, and a motion to change venue. Prediction market litigation advanced in four states this week as Wisconsin sought a preliminary injunction, Illinois moved to stay the CFTC’s federal challenge, Polymarket filed a motion for a preliminary injunction in Rhode Island, and Kalshi removed New Mexico’s lawsuit to federal court. The developments come as courts across the country continue to weigh on whether the Commodity Exchange Act (CEA) preempts state gambling laws in relation to event contracts offered by prediction markets. Wisconsin filed a motion for a preliminary injunction seeking to block Kalshi, Robinhood, Coinbase, and related entities from offering sports event contracts in the state. The state argues that the companies are facilitating illegal sports betting and violating state gambling laws. The filing challenges the industry’s preemption arguments, contending that the CEA does not preempt Wisconsin’s gambling laws. It also argues that sports event contracts do not qualify as swaps under federal law. Wisconsin notes that it seeks the injunction only if the court denies its pending motion to remand the case back to state court. If granted, the injunction would prohibit the companies from offering sports event contracts in Wisconsin while litigation proceeds.",
+        "dateline": "2026-06-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The latest filings include requests for preliminary injunctions, a motion to stay proceedings, and a motion to change venue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction market litigation advanced in four states this week as Wisconsin sought a preliminary injunction, Illinois moved to stay the CFTC’s federal challenge, Polymarket filed a motion for a preliminary injunction in Rhode Island, and Kalshi removed New Mexico’s lawsuit to federal court."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47586789",
+    "slug": "prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026",
+    "title": "Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico",
+    "publishedAt": "2026-06-11T09:07:24Z",
+    "modifiedAt": "2026-06-11T09:07:24Z",
+    "dateline": "2026-06-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/166391/prediction-market-lawsuits-wisconsin-rhode-island-illinois-new-mexico",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-market-litigation-.jpg?v=3",
+    "excerpt": "The latest filings include requests for preliminary injunctions, a motion to stay proceedings, and a motion to change venue. Prediction market litigation advanced in four states this week as Wisconsin sought a preliminary injunction, Illinois moved to stay the",
+    "lede": "The latest filings include requests for preliminary injunctions, a motion to stay proceedings, and a motion to change venue.",
+    "body": [
+      "The latest filings include requests for preliminary injunctions, a motion to stay proceedings, and a motion to change venue.",
+      "Prediction market litigation advanced in four states this week as Wisconsin sought a preliminary injunction, Illinois moved to stay the CFTC’s federal challenge, Polymarket filed a motion for a preliminary injunction in Rhode Island, and Kalshi removed New Mexico’s lawsuit to federal court.",
+      "The developments come as courts across the country continue to weigh on whether the Commodity Exchange Act (CEA) preempts state gambling laws in relation to event contracts offered by prediction markets.",
+      "Wisconsin filed a motion for a preliminary injunction seeking to block Kalshi, Robinhood, Coinbase, and related entities from offering sports event contracts in the state.",
+      "The state argues that the companies are facilitating illegal sports betting and violating state gambling laws. The filing challenges the industry’s preemption arguments, contending that the CEA does not preempt Wisconsin’s gambling laws. It also argues that sports event contracts do not qualify as swaps under federal law.",
+      "Wisconsin notes that it seeks the injunction only if the court denies its pending motion to remand the case back to state court. If granted, the injunction would prohibit the companies from offering sports event contracts in Wisconsin while litigation proceeds."
+    ]
+  }
+}

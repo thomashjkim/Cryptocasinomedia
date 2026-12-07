@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/anj-flags-niche-betting-activity-among-high-risk-players-in-2025/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/anj-flags-niche-betting-activity-among-high-risk-players-in-2025/data.json",
+  "title": "ANJ flags niche betting activity among high-risk players in 2025 — CryptoCasinoMedia",
+  "description": "The regulator argued in its report that the findings likely reflected a lack of casual bettors within more niche sports games.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/03/pourya-gohari-6MgdEnw6gHA-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/anj-flags-niche-betting-activity-among-high-risk-players-in-2025/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ANJ flags niche betting activity among high-risk players in 2025",
+        "description": "The regulator argued in its report that the findings likely reflected a lack of casual bettors within more niche sports games.",
+        "datePublished": "2026-10-12T10:27:49Z",
+        "dateModified": "2026-10-12T10:27:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/anj-flags-niche-betting-activity-among-high-risk-players-in-2025/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/03/pourya-gohari-6MgdEnw6gHA-unsplash-scaled.jpg?v=3",
+          "caption": "ANJ flags niche betting activity among high-risk players in 2025",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Online sports betting in France experienced robust growth in 2025, with a notable increase in stakes and gross gaming revenue (GGR) despite a sporting calendar described by the French gambling regulator as lacking major events. This uptrend was primarily driven by a broader football schedule and popularity in niche games, l’Autorité Nationale des Jeux (ANJ) reported on Monday . The licensed market expanded in 2025, while the number of active accounts rose 7.9% to 5.27 million and unique players increased 8.6% to 3.65 million. The average annual stake per bettor grew to €3,159 ($3,533), a 25% uptick since 2020. Operators paid €180 million in financial incentives, primarily retention bonuses, to bettors throughout the year. ANJ’s analysis of betting patterns raised concerns over player protection, particularly relating to betting behaviour classified by risk levels. Using its classification algorithm, which divides players into four risk categories – recreational, moderate risk, excessive and manifestly excessive – ANJ found that excessive bettors disproportionately concentrated their stakes on niche competitions and live markets.",
+        "dateline": "2026-10-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Online sports betting in France experienced robust growth in 2025, with a notable increase in stakes and gross gaming revenue (GGR) despite a sporting calendar described by the French gambling regulator as lacking major events."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This uptrend was primarily driven by a broader football schedule and popularity in niche games, l’Autorité Nationale des Jeux (ANJ) reported on Monday ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ANJ flags niche betting activity among high-risk players in 2025",
+            "item": "https://cryptocasinomedia.com/press-releases/anj-flags-niche-betting-activity-among-high-risk-players-in-2025/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58109966",
+    "slug": "anj-flags-niche-betting-activity-among-high-risk-players-in-2025",
+    "title": "ANJ flags niche betting activity among high-risk players in 2025",
+    "publishedAt": "2026-10-12T10:27:49Z",
+    "modifiedAt": "2026-10-12T10:27:49Z",
+    "dateline": "2026-10-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/anj-flags-niche-sports-betting-among-high-risk-players-2025/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/03/pourya-gohari-6MgdEnw6gHA-unsplash-scaled.jpg?v=3",
+    "excerpt": "The regulator argued in its report that the findings likely reflected a lack of casual bettors within more niche sports games.",
+    "lede": "Online sports betting in France experienced robust growth in 2025, with a notable increase in stakes and gross gaming revenue (GGR) despite a sporting calendar described by the French gambling regulator as lacking major events.",
+    "body": [
+      "Online sports betting in France experienced robust growth in 2025, with a notable increase in stakes and gross gaming revenue (GGR) despite a sporting calendar described by the French gambling regulator as lacking major events.",
+      "This uptrend was primarily driven by a broader football schedule and popularity in niche games, l’Autorité Nationale des Jeux (ANJ) reported on Monday .",
+      "The licensed market expanded in 2025, while the number of active accounts rose 7.9% to 5.27 million and unique players increased 8.6% to 3.65 million. The average annual stake per bettor grew to €3,159 ($3,533), a 25% uptick since 2020.",
+      "Operators paid €180 million in financial incentives, primarily retention bonuses, to bettors throughout the year.",
+      "ANJ’s analysis of betting patterns raised concerns over player protection, particularly relating to betting behaviour classified by risk levels.",
+      "Using its classification algorithm, which divides players into four risk categories – recreational, moderate risk, excessive and manifestly excessive – ANJ found that excessive bettors disproportionately concentrated their stakes on niche competitions and live markets."
+    ]
+  }
+}

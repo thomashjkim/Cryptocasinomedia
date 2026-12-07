@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/winners-taxes-struggle-to-stick-across-africa-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/winners-taxes-struggle-to-stick-across-africa-2026/data.json",
+  "title": "Winners’ taxes struggle to stick across Africa — CryptoCasinoMedia",
+  "description": "A handful of markets across Africa have implemented taxes on winnings, but the policy is facing enforcement challenges. iGB considers how these levies are evolving across the continent and which markets are rolling them back.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/www.maxpixel.net-Algeria-Continents-Niger-Earth-Africa-Globe-Mali-1029213.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/winners-taxes-struggle-to-stick-across-africa-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Winners’ taxes struggle to stick across Africa",
+        "description": "A handful of markets across Africa have implemented taxes on winnings, but the policy is facing enforcement challenges. iGB considers how these levies are evolving across the continent and which markets are rolling them back.",
+        "datePublished": "2026-07-16T09:25:38Z",
+        "dateModified": "2026-07-16T09:25:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/winners-taxes-struggle-to-stick-across-africa-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/www.maxpixel.net-Algeria-Continents-Niger-Earth-Africa-Globe-Mali-1029213.jpg?v=3",
+          "caption": "Winners’ taxes struggle to stick across Africa",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Across Africa, taxes on gambling winnings are following a familiar cycle. Introduced as revenue-raising and harm-reduction measures, they have frequently encountered enforcement challenges, industry opposition and concerns that higher rates encourage migration towards untaxed or offshore gambling channels. In response, several governments have repealed, narrowed or restructured winners’ taxes once those pressures outweighed the expected fiscal gains. Ghana has delivered the clearest reversal so far. The Income Tax (Amendment) Act 2023 introduced a 10% withholding tax on betting and lottery winnings alongside a 20% GGR tax on operators, extending the tax net to both sides of the market. Less than two years later, parliament repealed the 10% tax under a certificate of urgency, with President John Dramani Mahama assenting on 2 April 2025 and formalising the change as Act 1129. Finance minister‑designate Cassiel Ato Forson told his appointments committee in January 2025 that the betting tax “must be abolished” because it had failed, and repeated the pledge in his first budget speech . Ghana Revenue Authority estimates put expected collections from the betting tax package at around GH¢268.75 million ($23.3 million), compared with reported receipts of roughly GH¢80 million before repeal – a gap of close to 70%. Government spokesperson Felix Kwakye Ofosu framed the levy as a hit to low‑income bettors , arguing that taxing modest wins in a downturn compounded hardship. “We find that there were many youth who were driven into that activity because of hardship and the need for them to find something to do to make ends meet. “Do you create difficulty for them by going to tax their meagre winnings when you have not been able to give them employment and they are struggling to find their feet?” he said. “We believe that it is important to remove that particular tax on winnings.”",
+        "dateline": "2026-07-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Across Africa, taxes on gambling winnings are following a familiar cycle. Introduced as revenue-raising and harm-reduction measures, they have frequently encountered enforcement challenges, industry opposition and concerns that higher rates encourage migration towards untaxed or offshore gambling channels. In response, several governments have repealed, narrowed or restructured winners’ taxes once those pressures outweighed the expected fiscal gains."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ghana has delivered the clearest reversal so far. The Income Tax (Amendment) Act 2023 introduced a 10% withholding tax on betting and lottery winnings alongside a 20% GGR tax on operators, extending the tax net to both sides of the market. Less than two years later, parliament repealed the 10% tax under a certificate of urgency, with President John Dramani Mahama assenting on 2 April 2025 and formalising the change as Act 1129."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Winners’ taxes struggle to stick across Africa",
+            "item": "https://cryptocasinomedia.com/press-releases/winners-taxes-struggle-to-stick-across-africa-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15364911",
+    "slug": "winners-taxes-struggle-to-stick-across-africa-2026",
+    "title": "Winners’ taxes struggle to stick across Africa",
+    "publishedAt": "2026-07-16T09:25:38Z",
+    "modifiedAt": "2026-07-16T09:25:38Z",
+    "dateline": "2026-07-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/winners-taxes-struggle-to-stick-across-africa/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/www.maxpixel.net-Algeria-Continents-Niger-Earth-Africa-Globe-Mali-1029213.jpg?v=3",
+    "excerpt": "A handful of markets across Africa have implemented taxes on winnings, but the policy is facing enforcement challenges. iGB considers how these levies are evolving across the continent and which markets are rolling them back.",
+    "lede": "Across Africa, taxes on gambling winnings are following a familiar cycle. Introduced as revenue-raising and harm-reduction measures, they have frequently encountered enforcement challenges, industry opposition and concerns that higher rates encourage migration towards untaxed or offshore gambling channels. In response, several governments have repealed, narrowed or restructured winners’ taxes once those pressures outweighed the expected fiscal gains.",
+    "body": [
+      "Across Africa, taxes on gambling winnings are following a familiar cycle. Introduced as revenue-raising and harm-reduction measures, they have frequently encountered enforcement challenges, industry opposition and concerns that higher rates encourage migration towards untaxed or offshore gambling channels. In response, several governments have repealed, narrowed or restructured winners’ taxes once those pressures outweighed the expected fiscal gains.",
+      "Ghana has delivered the clearest reversal so far. The Income Tax (Amendment) Act 2023 introduced a 10% withholding tax on betting and lottery winnings alongside a 20% GGR tax on operators, extending the tax net to both sides of the market. Less than two years later, parliament repealed the 10% tax under a certificate of urgency, with President John Dramani Mahama assenting on 2 April 2025 and formalising the change as Act 1129.",
+      "Finance minister‑designate Cassiel Ato Forson told his appointments committee in January 2025 that the betting tax “must be abolished” because it had failed, and repeated the pledge in his first budget speech .",
+      "Ghana Revenue Authority estimates put expected collections from the betting tax package at around GH¢268.75 million ($23.3 million), compared with reported receipts of roughly GH¢80 million before repeal – a gap of close to 70%.",
+      "Government spokesperson Felix Kwakye Ofosu framed the levy as a hit to low‑income bettors , arguing that taxing modest wins in a downturn compounded hardship. “We find that there were many youth who were driven into that activity because of hardship and the need for them to find something to do to make ends meet.",
+      "“Do you create difficulty for them by going to tax their meagre winnings when you have not been able to give them employment and they are struggling to find their feet?” he said. “We believe that it is important to remove that particular tax on winnings.”"
+    ]
+  }
+}

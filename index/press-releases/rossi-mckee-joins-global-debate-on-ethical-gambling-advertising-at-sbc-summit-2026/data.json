@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/rossi-mckee-joins-global-debate-on-ethical-gambling-advertising-at-sbc-summit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/rossi-mckee-joins-global-debate-on-ethical-gambling-advertising-at-sbc-summit-2026/data.json",
+  "title": "Rossi McKee joins global debate on ethical gambling advertising at SBC Summit Lisbon 2026 — CryptoCasinoMedia",
+  "description": "The co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive will discuss how the industry can balance effective marketing, consumer protection and the sustainability of regulated markets.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Rossi-McKee-CT-Interactive.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/rossi-mckee-joins-global-debate-on-ethical-gambling-advertising-at-sbc-summit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Rossi McKee joins global debate on ethical gambling advertising at SBC Summit Lisbon 2026",
+        "description": "The co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive will discuss how the industry can balance effective marketing, consumer protection and the sustainability of regulated markets.",
+        "datePublished": "2026-09-24T06:41:50Z",
+        "dateModified": "2026-09-24T06:41:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/rossi-mckee-joins-global-debate-on-ethical-gambling-advertising-at-sbc-summit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Rossi-McKee-CT-Interactive.jpg?v=3",
+          "caption": "Rossi McKee joins global debate on ethical gambling advertising at SBC Summit Lisbon 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive will discuss how the industry can balance effective marketing, consumer protection and the sustainability of regulated markets. Press release.- Rossi McKee , co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive , will join a distinguished group of international industry leaders at SBC Summit Lisbon 2026 , one of the world’s leading events for the global gaming sector. On September 30, McKee will participate in the panel “The Ethical Dilemmas of Gambling Advertising” , which will address one of the industry’s most pressing questions: where should the line be drawn between persuasive marketing and responsible communication? The discussion will explore how gaming companies can develop effective marketing strategies while meeting increasingly demanding standards for consumer protection, responsible advertising and safer gambling. The subject has become particularly relevant across Europe as policymakers and regulators consider tighter restrictions on gambling advertising. Alongside the need to protect minors, vulnerable individuals and consumers displaying signs of risky behaviour, the debate must also consider the unintended consequences of disproportionate or difficult-to-enforce measures, including the potential migration of players towards unlicensed operators. McKee’s participation reflects her long-standing engagement with marketing, responsible gaming and the sustainable development of the regulated gaming industry. With more than two decades of experience as an entrepreneur and executive in the sector, she has consistently advocated for a balanced approach that brings together innovation, effective communication and meaningful consumer protection.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive will discuss how the industry can balance effective marketing, consumer protection and the sustainability of regulated markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Rossi McKee , co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive , will join a distinguished group of international industry leaders at SBC Summit Lisbon 2026 , one of the world’s leading events for the global gaming sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Rossi McKee joins global debate on ethical gambling advertising at SBC Summit Lisbon 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/rossi-mckee-joins-global-debate-on-ethical-gambling-advertising-at-sbc-summit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65021782",
+    "slug": "rossi-mckee-joins-global-debate-on-ethical-gambling-advertising-at-sbc-summit-2026",
+    "title": "Rossi McKee joins global debate on ethical gambling advertising at SBC Summit Lisbon 2026",
+    "publishedAt": "2026-09-24T06:41:50Z",
+    "modifiedAt": "2026-09-24T06:41:50Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/rossi-mckee-joins-global-debate-on-ethical-gambling-advertising-at-sbc-summit-lisbon-2026",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Rossi-McKee-CT-Interactive.jpg?v=3",
+    "excerpt": "The co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive will discuss how the industry can balance effective marketing, consumer protection and the sustainability of regulated markets.",
+    "lede": "The co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive will discuss how the industry can balance effective marketing, consumer protection and the sustainability of regulated markets.",
+    "body": [
+      "The co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive will discuss how the industry can balance effective marketing, consumer protection and the sustainability of regulated markets.",
+      "Press release.- Rossi McKee , co-founder and vice president of Telematic Interactive Bulgaria and CT Interactive , will join a distinguished group of international industry leaders at SBC Summit Lisbon 2026 , one of the world’s leading events for the global gaming sector.",
+      "On September 30, McKee will participate in the panel “The Ethical Dilemmas of Gambling Advertising” , which will address one of the industry’s most pressing questions: where should the line be drawn between persuasive marketing and responsible communication?",
+      "The discussion will explore how gaming companies can develop effective marketing strategies while meeting increasingly demanding standards for consumer protection, responsible advertising and safer gambling.",
+      "The subject has become particularly relevant across Europe as policymakers and regulators consider tighter restrictions on gambling advertising. Alongside the need to protect minors, vulnerable individuals and consumers displaying signs of risky behaviour, the debate must also consider the unintended consequences of disproportionate or difficult-to-enforce measures, including the potential migration of players towards unlicensed operators.",
+      "McKee’s participation reflects her long-standing engagement with marketing, responsible gaming and the sustainable development of the regulated gaming industry. With more than two decades of experience as an entrepreneur and executive in the sector, she has consistently advocated for a balanced approach that brings together innovation, effective communication and meaningful consumer protection."
+    ]
+  }
+}

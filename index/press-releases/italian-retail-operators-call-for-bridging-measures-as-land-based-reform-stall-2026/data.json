@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italian-retail-operators-call-for-bridging-measures-as-land-based-reform-stall-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italian-retail-operators-call-for-bridging-measures-as-land-based-reform-stall-2026/data.json",
+  "title": "Italian retail operators call for bridging measures as land-based reform stalls — CryptoCasinoMedia",
+  "description": "With retail concessions due to expire in ten weeks and the reorganisation decree shelved, AGSI says gaming machines, horse racing and sports betting cannot wait for new tenders.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/02/italy-gc32b38032_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italian-retail-operators-call-for-bridging-measures-as-land-based-reform-stall-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italian retail operators call for bridging measures as land-based reform stalls",
+        "description": "With retail concessions due to expire in ten weeks and the reorganisation decree shelved, AGSI says gaming machines, horse racing and sports betting cannot wait for new tenders.",
+        "datePublished": "2026-10-20T09:48:37Z",
+        "dateModified": "2026-10-20T09:48:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italian-retail-operators-call-for-bridging-measures-as-land-based-reform-stall-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/02/italy-gc32b38032_1280.jpg?v=3",
+          "caption": "Italian retail operators call for bridging measures as land-based reform stalls",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "With retail concessions due to expire in ten weeks and the reorganisation decree shelved, AGSI says gaming machines, horse racing and sports betting cannot wait for new tenders. Italy’s retail gambling sector is heading towards the end of its concessions with no reform in sight, and operators are now asking for immediate help to keep shops open in the meantime. Concessions for betting, bingo, AWPs and VLTs expire on 31 December 2026. The decree meant to reorganise the land-based market, and set the terms for new tenders, was shelved in August and missed the government’s 29 August deadline. Another extension is widely expected, which would leave the network in the same holding pattern it has been in for years. Against that backdrop, AGSI (Associazione Gestori Scommesse Italia), which represents betting shop managers, is calling for bridging measures to support gaming machines, horse racing and sports betting until new tenders are held. “Gaming machines, horse racing and betting cannot wait three years,” AGSI president Pasquale Chiacchio told Italian trade outlet Jamma. The gap between Italy’s online and retail channels is widening. The online market is already running under its new concession framework, with further rules taking effect on 13 November. Retail still makes up roughly three-quarters of a market worth more than €21 billion, yet its reform has not started.",
+        "dateline": "2026-10-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With retail concessions due to expire in ten weeks and the reorganisation decree shelved, AGSI says gaming machines, horse racing and sports betting cannot wait for new tenders."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy’s retail gambling sector is heading towards the end of its concessions with no reform in sight, and operators are now asking for immediate help to keep shops open in the meantime."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italian retail operators call for bridging measures as land-based reform stalls",
+            "item": "https://cryptocasinomedia.com/press-releases/italian-retail-operators-call-for-bridging-measures-as-land-based-reform-stall-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69436311",
+    "slug": "italian-retail-operators-call-for-bridging-measures-as-land-based-reform-stall-2026",
+    "title": "Italian retail operators call for bridging measures as land-based reform stalls",
+    "publishedAt": "2026-10-20T09:48:37Z",
+    "modifiedAt": "2026-10-20T09:48:37Z",
+    "dateline": "2026-10-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/italian-retail-operators-call-for-bridging-measures-as-land-based-reform-stalls/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/02/italy-gc32b38032_1280.jpg?v=3",
+    "excerpt": "With retail concessions due to expire in ten weeks and the reorganisation decree shelved, AGSI says gaming machines, horse racing and sports betting cannot wait for new tenders.",
+    "lede": "With retail concessions due to expire in ten weeks and the reorganisation decree shelved, AGSI says gaming machines, horse racing and sports betting cannot wait for new tenders.",
+    "body": [
+      "With retail concessions due to expire in ten weeks and the reorganisation decree shelved, AGSI says gaming machines, horse racing and sports betting cannot wait for new tenders.",
+      "Italy’s retail gambling sector is heading towards the end of its concessions with no reform in sight, and operators are now asking for immediate help to keep shops open in the meantime.",
+      "Concessions for betting, bingo, AWPs and VLTs expire on 31 December 2026. The decree meant to reorganise the land-based market, and set the terms for new tenders, was shelved in August and missed the government’s 29 August deadline. Another extension is widely expected, which would leave the network in the same holding pattern it has been in for years.",
+      "Against that backdrop, AGSI (Associazione Gestori Scommesse Italia), which represents betting shop managers, is calling for bridging measures to support gaming machines, horse racing and sports betting until new tenders are held.",
+      "“Gaming machines, horse racing and betting cannot wait three years,” AGSI president Pasquale Chiacchio told Italian trade outlet Jamma.",
+      "The gap between Italy’s online and retail channels is widening. The online market is already running under its new concession framework, with further rules taking effect on 13 November. Retail still makes up roughly three-quarters of a market worth more than €21 billion, yet its reform has not started."
+    ]
+  }
+}

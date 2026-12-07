@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sigma-world-brings-star-power-to-rome-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sigma-world-brings-star-power-to-rome-2026/data.json",
+  "title": "SiGMA World brings star power to Rome — CryptoCasinoMedia",
+  "description": "Football icons, combat sports champions and technology entrepreneurs will join the Rome summit, alongside affiliate marketing and digital media professionals.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/stars-sigma.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sigma-world-brings-star-power-to-rome-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SiGMA World brings star power to Rome",
+        "description": "Football icons, combat sports champions and technology entrepreneurs will join the Rome summit, alongside affiliate marketing and digital media professionals.",
+        "datePublished": "2026-10-30T11:05:42Z",
+        "dateModified": "2026-10-30T11:05:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sigma-world-brings-star-power-to-rome-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/stars-sigma.jpg?v=3",
+          "caption": "SiGMA World brings star power to Rome",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Football icons, combat sports champions and technology entrepreneurs will join the Rome summit, alongside affiliate marketing and digital media professionals. Press release.- From sporting legends and world-renowned entrepreneurs to entertainment personalities, SiGMA World 2026 is set to bring an internationally recognised line-up of names to Fiera Roma from November 2-5. As part of the wider summit, Affiliate Grand Slam (AGS) will connect affiliate marketing professionals with prominent figures from sport, business and technology, adding a wider public profile to its programme of industry discussions and networking. The Rome edition of SiGMA World will bring together gaming, affiliate marketing, financial markets and frontier technology, creating opportunities for delegates to connect with established industry leaders, explore new partnerships and hear from people whose careers span multiple sectors. The presence of sport at SiGMA World 2026 is about to be felt, as world champions, international football stars and distinguished figures in the sport are expected to attend the event at Fiera Roma. Marco Materazzi , a former Italian national team player and 2006 FIFA World Cup winner, is one of the football personalities invited to this summit. He used to play for Inter Milan and contributed to the national team’s World Cup win, the name of which is familiar to everybody. Another notable personality is Javier Zanetti , the captain of Inter Milan and a member of the Argentine national football team, who is famous for his long-lasting career at the peak of world football.",
+        "dateline": "2026-10-30 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Football icons, combat sports champions and technology entrepreneurs will join the Rome summit, alongside affiliate marketing and digital media professionals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- From sporting legends and world-renowned entrepreneurs to entertainment personalities, SiGMA World 2026 is set to bring an internationally recognised line-up of names to Fiera Roma from November 2-5. As part of the wider summit, Affiliate Grand Slam (AGS) will connect affiliate marketing professionals with prominent figures from sport, business and technology, adding a wider public profile to its programme of industry discussions and networking."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SiGMA World brings star power to Rome",
+            "item": "https://cryptocasinomedia.com/press-releases/sigma-world-brings-star-power-to-rome-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33224045",
+    "slug": "sigma-world-brings-star-power-to-rome-2026",
+    "title": "SiGMA World brings star power to Rome",
+    "publishedAt": "2026-10-30T11:05:42Z",
+    "modifiedAt": "2026-10-30T11:05:42Z",
+    "dateline": "2026-10-30 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sigma-world-2026-speakers",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/stars-sigma.jpg?v=3",
+    "excerpt": "Football icons, combat sports champions and technology entrepreneurs will join the Rome summit, alongside affiliate marketing and digital media professionals.",
+    "lede": "Football icons, combat sports champions and technology entrepreneurs will join the Rome summit, alongside affiliate marketing and digital media professionals.",
+    "body": [
+      "Football icons, combat sports champions and technology entrepreneurs will join the Rome summit, alongside affiliate marketing and digital media professionals.",
+      "Press release.- From sporting legends and world-renowned entrepreneurs to entertainment personalities, SiGMA World 2026 is set to bring an internationally recognised line-up of names to Fiera Roma from November 2-5. As part of the wider summit, Affiliate Grand Slam (AGS) will connect affiliate marketing professionals with prominent figures from sport, business and technology, adding a wider public profile to its programme of industry discussions and networking.",
+      "The Rome edition of SiGMA World will bring together gaming, affiliate marketing, financial markets and frontier technology, creating opportunities for delegates to connect with established industry leaders, explore new partnerships and hear from people whose careers span multiple sectors.",
+      "The presence of sport at SiGMA World 2026 is about to be felt, as world champions, international football stars and distinguished figures in the sport are expected to attend the event at Fiera Roma.",
+      "Marco Materazzi , a former Italian national team player and 2006 FIFA World Cup winner, is one of the football personalities invited to this summit. He used to play for Inter Milan and contributed to the national team’s World Cup win, the name of which is familiar to everybody.",
+      "Another notable personality is Javier Zanetti , the captain of Inter Milan and a member of the Argentine national football team, who is famous for his long-lasting career at the peak of world football."
+    ]
+  }
+}

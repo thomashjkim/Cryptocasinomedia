@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/national-lottery-to-join-1bn-powerball-on-21-july-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/national-lottery-to-join-1bn-powerball-on-21-july-2026/data.json",
+  "title": "National Lottery to join +$1bn Powerball on 21 July — CryptoCasinoMedia",
+  "description": "The Powerball Jackpot is set to make its UK debut on 21 July, marking the first time that the iconic lottery draw is made available outside of the United States. Subject to final regulatory approval, National Lottery steward Allwyn UK will begin selling £4 Pow",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Screenshot-2026-07-07-at-11.02.12.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/national-lottery-to-join-1bn-powerball-on-21-july-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "National Lottery to join +$1bn Powerball on 21 July",
+        "description": "The Powerball Jackpot is set to make its UK debut on 21 July, marking the first time that the iconic lottery draw is made available outside of the United States. Subject to final regulatory approval, National Lottery steward Allwyn UK will begin selling £4 Pow",
+        "datePublished": "2026-07-07T10:05:13Z",
+        "dateModified": "2026-07-07T10:05:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/national-lottery-to-join-1bn-powerball-on-21-july-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Screenshot-2026-07-07-at-11.02.12.jpg?v=3",
+          "caption": "National Lottery to join +$1bn Powerball on 21 July",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Powerball Jackpot is set to make its UK debut on 21 July, marking the first time that the iconic lottery draw is made available outside of the United States. Subject to final regulatory approval, National Lottery steward Allwyn UK will begin selling £4 Powerball tickets through the National Lottery’s retail network, website and app, with UK players eligible to enter the first draw on 23 July. Powerball has become synonymous with generating world record-breaking jackpots, producing seven prizes worth more than $1bn since its inception in 1988, including the world’s largest lottery jackpot of $2.04bn won in California in 2022. The launch represents the latest milestone in Allwyn’s modernisation of The National Lottery for the benefit of good causes and the general public, and follows a year of major operational upgrades to its sales and ticket purchasing system. Throughout 2025, the operator completed the nationwide replacement of The National Lottery’s retail sales terminals while expanding point-of-sale distribution through innovation-led partnerships with Aldi , GoPuff and mobile technology partner Vodafone , as part of a wider strategy to modernise and extend the lottery’s retail network. Powerball will be introduced to UK players via a partnership with the Multi-State Lottery Association (MUSL) , enabling audiences to participate in the same jackpot as players across 48 participating US lotteries.",
+        "dateline": "2026-07-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Powerball Jackpot is set to make its UK debut on 21 July, marking the first time that the iconic lottery draw is made available outside of the United States."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subject to final regulatory approval, National Lottery steward Allwyn UK will begin selling £4 Powerball tickets through the National Lottery’s retail network, website and app, with UK players eligible to enter the first draw on 23 July."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "National Lottery to join +$1bn Powerball on 21 July",
+            "item": "https://cryptocasinomedia.com/press-releases/national-lottery-to-join-1bn-powerball-on-21-july-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63323197",
+    "slug": "national-lottery-to-join-1bn-powerball-on-21-july-2026",
+    "title": "National Lottery to join +$1bn Powerball on 21 July",
+    "publishedAt": "2026-07-07T10:05:13Z",
+    "modifiedAt": "2026-07-07T10:05:13Z",
+    "dateline": "2026-07-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/07/07/national-lottery-powerball-july/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Screenshot-2026-07-07-at-11.02.12.jpg?v=3",
+    "excerpt": "The Powerball Jackpot is set to make its UK debut on 21 July, marking the first time that the iconic lottery draw is made available outside of the United States. Subject to final regulatory approval, National Lottery steward Allwyn UK will begin selling £4 Pow",
+    "lede": "The Powerball Jackpot is set to make its UK debut on 21 July, marking the first time that the iconic lottery draw is made available outside of the United States.",
+    "body": [
+      "The Powerball Jackpot is set to make its UK debut on 21 July, marking the first time that the iconic lottery draw is made available outside of the United States.",
+      "Subject to final regulatory approval, National Lottery steward Allwyn UK will begin selling £4 Powerball tickets through the National Lottery’s retail network, website and app, with UK players eligible to enter the first draw on 23 July.",
+      "Powerball has become synonymous with generating world record-breaking jackpots, producing seven prizes worth more than $1bn since its inception in 1988, including the world’s largest lottery jackpot of $2.04bn won in California in 2022.",
+      "The launch represents the latest milestone in Allwyn’s modernisation of The National Lottery for the benefit of good causes and the general public, and follows a year of major operational upgrades to its sales and ticket purchasing system.",
+      "Throughout 2025, the operator completed the nationwide replacement of The National Lottery’s retail sales terminals while expanding point-of-sale distribution through innovation-led partnerships with Aldi , GoPuff and mobile technology partner Vodafone , as part of a wider strategy to modernise and extend the lottery’s retail network.",
+      "Powerball will be introduced to UK players via a partnership with the Multi-State Lottery Association (MUSL) , enabling audiences to participate in the same jackpot as players across 48 participating US lotteries."
+    ]
+  }
+}

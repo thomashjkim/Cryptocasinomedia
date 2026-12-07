@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/will-the-secs-push-for-semi-annual-reporting-impact-gaming-stocks-and-jump-sta-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/will-the-secs-push-for-semi-annual-reporting-impact-gaming-stocks-and-jump-sta-2026/data.json",
+  "title": "Will the SEC’s push for semi-annual reporting impact gaming stocks and jump start IPOs? — CryptoCasinoMedia",
+  "description": "US regulators are pushing for semi-annual reporting over quarterly for public companies, which could be a boost to gaming stocks.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2021/04/NASDAQ_stock_market_display.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/will-the-secs-push-for-semi-annual-reporting-impact-gaming-stocks-and-jump-sta-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Will the SEC’s push for semi-annual reporting impact gaming stocks and jump start IPOs?",
+        "description": "US regulators are pushing for semi-annual reporting over quarterly for public companies, which could be a boost to gaming stocks.",
+        "datePublished": "2026-06-20T00:31:43Z",
+        "dateModified": "2026-06-20T00:31:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/will-the-secs-push-for-semi-annual-reporting-impact-gaming-stocks-and-jump-sta-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2021/04/NASDAQ_stock_market_display.jpg?v=3",
+          "caption": "Will the SEC’s push for semi-annual reporting impact gaming stocks and jump start IPOs?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In early May, the US Securities and Exchange Commission proposed new rule changes that would eliminate the quarterly reporting requirement for publicly traded companies and instead offer the option of semi-annual reporting, a small but potentially significant change to the US investment landscape. As a consumer discretionary industry, gaming stocks are often seen as a volatile relative to other industries, including non-gaming hospitality. The seasonality of many of the industry’s sectors also tends to impact share prices during quarterly periods, which can create a kind of volatility feedback loop. The question is whether looser reporting rules would help those issues in a meaningful way. If approved, the proposal would eliminate the current requirement of three quarterly reports through Form 10-Q and instead allow for one semi-annual report through a new form, Form 10-S. The filing deadline for the half-year reports would be either 40 or 45 days from the end of the semi-annual period of the fiscal year, depending on filer status. Additionally, the rule changes would amend the SEC’s Regulation S-X, which governs the form and content of financial filings, to reflect the new reporting schedule and “simplify the existing financial statement requirements”, the agency said. A public comment period regarding the proposal runs through 6 July. The changes are part of an overall push by the agency to incentivise companies to go and stay public. “Public companies have an obligation under the federal securities laws to provide information that is material to investors,” SEC Chair Paul Atkins said in a statement . “Yet, the rigidity of the SEC’s rules has prevented companies and their investors from determining for themselves the interim reporting frequency that best serves their business needs and investors. Today’s proposed amendments, if ultimately adopted, would provide companies with increased regulatory flexibility in this regard.” Public US companies have been regulated by the SEC since 1934. From then until 1955, there was no formal reporting schedule, but that year a semi-annual schedule was implemented. Then in 1970, the SEC switched to the quarterly system that has been in place since.",
+        "dateline": "2026-06-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In early May, the US Securities and Exchange Commission proposed new rule changes that would eliminate the quarterly reporting requirement for publicly traded companies and instead offer the option of semi-annual reporting, a small but potentially significant change to the US investment landscape."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As a consumer discretionary industry, gaming stocks are often seen as a volatile relative to other industries, including non-gaming hospitality. The seasonality of many of the industry’s sectors also tends to impact share prices during quarterly periods, which can create a kind of volatility feedback loop. The question is whether looser reporting rules would help those issues in a meaningful way."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Will the SEC’s push for semi-annual reporting impact gaming stocks and jump start IPOs?",
+            "item": "https://cryptocasinomedia.com/press-releases/will-the-secs-push-for-semi-annual-reporting-impact-gaming-stocks-and-jump-sta-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33509159",
+    "slug": "will-the-secs-push-for-semi-annual-reporting-impact-gaming-stocks-and-jump-sta-2026",
+    "title": "Will the SEC’s push for semi-annual reporting impact gaming stocks and jump start IPOs?",
+    "publishedAt": "2026-06-20T00:31:43Z",
+    "modifiedAt": "2026-06-20T00:31:43Z",
+    "dateline": "2026-06-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/sec-semiannual-reporting-schedule/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2021/04/NASDAQ_stock_market_display.jpg?v=3",
+    "excerpt": "US regulators are pushing for semi-annual reporting over quarterly for public companies, which could be a boost to gaming stocks.",
+    "lede": "In early May, the US Securities and Exchange Commission proposed new rule changes that would eliminate the quarterly reporting requirement for publicly traded companies and instead offer the option of semi-annual reporting, a small but potentially significant change to the US investment landscape.",
+    "body": [
+      "In early May, the US Securities and Exchange Commission proposed new rule changes that would eliminate the quarterly reporting requirement for publicly traded companies and instead offer the option of semi-annual reporting, a small but potentially significant change to the US investment landscape.",
+      "As a consumer discretionary industry, gaming stocks are often seen as a volatile relative to other industries, including non-gaming hospitality. The seasonality of many of the industry’s sectors also tends to impact share prices during quarterly periods, which can create a kind of volatility feedback loop. The question is whether looser reporting rules would help those issues in a meaningful way.",
+      "If approved, the proposal would eliminate the current requirement of three quarterly reports through Form 10-Q and instead allow for one semi-annual report through a new form, Form 10-S. The filing deadline for the half-year reports would be either 40 or 45 days from the end of the semi-annual period of the fiscal year, depending on filer status.",
+      "Additionally, the rule changes would amend the SEC’s Regulation S-X, which governs the form and content of financial filings, to reflect the new reporting schedule and “simplify the existing financial statement requirements”, the agency said. A public comment period regarding the proposal runs through 6 July. The changes are part of an overall push by the agency to incentivise companies to go and stay public.",
+      "“Public companies have an obligation under the federal securities laws to provide information that is material to investors,” SEC Chair Paul Atkins said in a statement . “Yet, the rigidity of the SEC’s rules has prevented companies and their investors from determining for themselves the interim reporting frequency that best serves their business needs and investors. Today’s proposed amendments, if ultimately adopted, would provide companies with increased regulatory flexibility in this regard.”",
+      "Public US companies have been regulated by the SEC since 1934. From then until 1955, there was no formal reporting schedule, but that year a semi-annual schedule was implemented. Then in 1970, the SEC switched to the quarterly system that has been in place since."
+    ]
+  }
+}

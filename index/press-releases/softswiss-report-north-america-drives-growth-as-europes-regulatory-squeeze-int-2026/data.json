@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/data.json",
+  "title": "SOFTSWISS report: North America drives growth as Europe’s regulatory squeeze intensifies — CryptoCasinoMedia",
+  "description": "Europe’s GGR is expected to grow 6% anually, while North America faces the largest CAGR of 15%.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/1300x680-4.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SOFTSWISS report: North America drives growth as Europe’s regulatory squeeze intensifies",
+        "description": "Europe’s GGR is expected to grow 6% anually, while North America faces the largest CAGR of 15%.",
+        "datePublished": "2026-09-30T08:53:50Z",
+        "dateModified": "2026-09-30T08:53:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/1300x680-4.png?v=3",
+          "caption": "SOFTSWISS report: North America drives growth as Europe’s regulatory squeeze intensifies",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In its iGaming Trends 2027 report SOFTSWISS noted further online gambling growth globally, but with notable diversity in the way regions are operating and regulating the sector, particuarly through evolving taxation policies. The report, released this week, drew from H2 Gambling Capital data and insights from WorldGaming, as well as major tech players like AWS. SOFTSWISS projects global online gambling gross gaming revenue (GGR) will increase from $349 billion in 2026 to $415.5 billion by 2028. This corresponds to a compound annual growth rate (CAGR) of approximately 9% over the two-year period. Notably, mobile platforms are identified as the primary catalyst, with mobile’s share of onshore GGR expected to climb from 45% in 2026 to 78% in 2028. According to the report’s regional breakdown, Europe remains the largest regulated online gambling market and continues to grow. GGR is forecast to rise from $85.3 billion in 2026 to $95.2 billion in 2028, reflecting a CAGR of 6%. Despite this growth, the region faces increasing regulatory scrutiny, including more intrusive taxation and product restrictions.",
+        "dateline": "2026-09-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In its iGaming Trends 2027 report SOFTSWISS noted further online gambling growth globally, but with notable diversity in the way regions are operating and regulating the sector, particuarly through evolving taxation policies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The report, released this week, drew from H2 Gambling Capital data and insights from WorldGaming, as well as major tech players like AWS."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SOFTSWISS report: North America drives growth as Europe’s regulatory squeeze intensifies",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35540201",
+    "slug": "softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026",
+    "title": "SOFTSWISS report: North America drives growth as Europe’s regulatory squeeze intensifies",
+    "publishedAt": "2026-09-30T08:53:50Z",
+    "modifiedAt": "2026-09-30T08:53:50Z",
+    "dateline": "2026-09-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/igaming/north-america-drives-growth-europes-regulatory-squeeze-intensifies-finds-softswiss-report/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/1300x680-4.png?v=3",
+    "excerpt": "Europe’s GGR is expected to grow 6% anually, while North America faces the largest CAGR of 15%.",
+    "lede": "In its iGaming Trends 2027 report SOFTSWISS noted further online gambling growth globally, but with notable diversity in the way regions are operating and regulating the sector, particuarly through evolving taxation policies.",
+    "body": [
+      "In its iGaming Trends 2027 report SOFTSWISS noted further online gambling growth globally, but with notable diversity in the way regions are operating and regulating the sector, particuarly through evolving taxation policies.",
+      "The report, released this week, drew from H2 Gambling Capital data and insights from WorldGaming, as well as major tech players like AWS.",
+      "SOFTSWISS projects global online gambling gross gaming revenue (GGR) will increase from $349 billion in 2026 to $415.5 billion by 2028. This corresponds to a compound annual growth rate (CAGR) of approximately 9% over the two-year period.",
+      "Notably, mobile platforms are identified as the primary catalyst, with mobile’s share of onshore GGR expected to climb from 45% in 2026 to 78% in 2028.",
+      "According to the report’s regional breakdown, Europe remains the largest regulated online gambling market and continues to grow. GGR is forecast to rise from $85.3 billion in 2026 to $95.2 billion in 2028, reflecting a CAGR of 6%.",
+      "Despite this growth, the region faces increasing regulatory scrutiny, including more intrusive taxation and product restrictions."
+    ]
+  }
+}

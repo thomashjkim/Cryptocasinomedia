@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/data.json",
+  "title": "EGT Digital expands its African presence through new partnership with SportPesa — CryptoCasinoMedia",
+  "description": "The collaboration brings EGT Digital’s in-house-developed gaming content to one of Africa’s most recognised betting brands.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Partnership-Sportpesa-1200x800-FGN.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGT Digital expands its African presence through new partnership with SportPesa",
+        "description": "The collaboration brings EGT Digital’s in-house-developed gaming content to one of Africa’s most recognised betting brands.",
+        "datePublished": "2026-10-19T10:34:44Z",
+        "dateModified": "2026-10-19T10:34:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Partnership-Sportpesa-1200x800-FGN.jpg?v=3",
+          "caption": "EGT Digital expands its African presence through new partnership with SportPesa",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The collaboration brings EGT Digital’s in-house-developed gaming content to one of Africa’s most recognised betting brands. Press release.- EGT Digital has strengthened its presence in Africa through a new partnership with SportPesa , one of the continent’s most established betting and gaming brands. As part of the collaboration, EGT Digital’s in-house-developed casino games have been integrated into the SportPesa platform, expanding the range of gaming content available to its customers. The partnership brings together EGT Digital’s growing casino portfolio and SportPesa’s extensive experience across African markets. Founded in Nairobi in 2014, SportPesa has built a strong presence in the region and currently operates in Kenya, Tanzania and South Africa. Through the integration, SportPesa customers gain access to EGT Digital’s gaming content, developed to combine engaging gameplay, distinctive mechanics and a diverse range of experiences for different player preferences. The collaboration represents another important step in EGT Digital’s strategy to grow its footprint across regulated African markets and establish long-term relationships with leading local and regional operators. Zsuzsanna Zeibig , general manager of EGT for Africa, commented: “SportPesa is a highly recognised name in African gaming, with deep knowledge of its markets and customers. This makes the partnership particularly important for us as we continue to expand EGT Digital’s presence across the continent. We are delighted to bring our gaming content to SportPesa’s players and see strong potential to develop this collaboration further.” Adam Beighton , director of commercial operations at SportPesa, said: “Our partnership with EGT Digital will offer SportPesa customers even greater choice and a richer gaming experience. As a business founded on digital innovation, this collaboration takes us back to our roots while helping us build for the future. EGT Digital’s high-quality, cutting-edge games are an excellent fit for our platform, and we look forward to working together as SportPesa continues to take Africa’s gaming experience to the next level.”",
+        "dateline": "2026-10-19 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The collaboration brings EGT Digital’s in-house-developed gaming content to one of Africa’s most recognised betting brands."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- EGT Digital has strengthened its presence in Africa through a new partnership with SportPesa , one of the continent’s most established betting and gaming brands. As part of the collaboration, EGT Digital’s in-house-developed casino games have been integrated into the SportPesa platform, expanding the range of gaming content available to its customers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGT Digital expands its African presence through new partnership with SportPesa",
+            "item": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79632959",
+    "slug": "egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026",
+    "title": "EGT Digital expands its African presence through new partnership with SportPesa",
+    "publishedAt": "2026-10-19T10:34:44Z",
+    "modifiedAt": "2026-10-19T10:34:44Z",
+    "dateline": "2026-10-19 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/egt-digital-sportpesa-africa-partnership",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Partnership-Sportpesa-1200x800-FGN.jpg?v=3",
+    "excerpt": "The collaboration brings EGT Digital’s in-house-developed gaming content to one of Africa’s most recognised betting brands.",
+    "lede": "The collaboration brings EGT Digital’s in-house-developed gaming content to one of Africa’s most recognised betting brands.",
+    "body": [
+      "The collaboration brings EGT Digital’s in-house-developed gaming content to one of Africa’s most recognised betting brands.",
+      "Press release.- EGT Digital has strengthened its presence in Africa through a new partnership with SportPesa , one of the continent’s most established betting and gaming brands. As part of the collaboration, EGT Digital’s in-house-developed casino games have been integrated into the SportPesa platform, expanding the range of gaming content available to its customers.",
+      "The partnership brings together EGT Digital’s growing casino portfolio and SportPesa’s extensive experience across African markets. Founded in Nairobi in 2014, SportPesa has built a strong presence in the region and currently operates in Kenya, Tanzania and South Africa.",
+      "Through the integration, SportPesa customers gain access to EGT Digital’s gaming content, developed to combine engaging gameplay, distinctive mechanics and a diverse range of experiences for different player preferences. The collaboration represents another important step in EGT Digital’s strategy to grow its footprint across regulated African markets and establish long-term relationships with leading local and regional operators.",
+      "Zsuzsanna Zeibig , general manager of EGT for Africa, commented: “SportPesa is a highly recognised name in African gaming, with deep knowledge of its markets and customers. This makes the partnership particularly important for us as we continue to expand EGT Digital’s presence across the continent. We are delighted to bring our gaming content to SportPesa’s players and see strong potential to develop this collaboration further.”",
+      "Adam Beighton , director of commercial operations at SportPesa, said: “Our partnership with EGT Digital will offer SportPesa customers even greater choice and a richer gaming experience. As a business founded on digital innovation, this collaboration takes us back to our roots while helping us build for the future. EGT Digital’s high-quality, cutting-edge games are an excellent fit for our platform, and we look forward to working together as SportPesa continues to take Africa’s gaming experience to the next level.”"
+    ]
+  }
+}

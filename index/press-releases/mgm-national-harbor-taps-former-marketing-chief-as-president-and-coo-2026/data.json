@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mgm-national-harbor-taps-former-marketing-chief-as-president-and-coo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgm-national-harbor-taps-former-marketing-chief-as-president-and-coo-2026/data.json",
+  "title": "MGM National Harbor taps former marketing chief as president and COO — CryptoCasinoMedia",
+  "description": "Chris Guimela was the resort’s vice president of marketing from 2017 to 2020.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/2mwx38r-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mgm-national-harbor-taps-former-marketing-chief-as-president-and-coo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MGM National Harbor taps former marketing chief as president and COO",
+        "description": "Chris Guimela was the resort’s vice president of marketing from 2017 to 2020.",
+        "datePublished": "2026-11-10T16:51:26Z",
+        "dateModified": "2026-11-10T16:51:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgm-national-harbor-taps-former-marketing-chief-as-president-and-coo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/2mwx38r-scaled.jpg?v=3",
+          "caption": "MGM National Harbor taps former marketing chief as president and COO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "MGM National Harbor has appointed Chris Gumiela as president and chief operating officer, returning him to the Maryland resort after several years overseeing digital operations for MGM Resorts. On Monday, it was announced that Gumiela would succeed Melonie Johnson, who has retired. He will lead the resort’s day-to-day operations and set its strategic direction, with employee engagement and community relations identified by the company as priorities. “I’m thrilled to be back in the DMV and look forward to expanding the ways MGM National Harbor serves as an entertainment capital for our region and a pillar in community engagement for Prince George’s County,” Gumiela said. Gumiela previously served as the resort’s vice president of marketing from August 2017 to July 2020, shortly after it opened. MGM said he helped establish the property’s brand and develop civic and community partnerships. The company also credited his tenure with contributing to nearly $1 billion in property-wide revenue. Since 2021, Gumiela has been senior vice president of interactive operations at MGM Resorts, working to coordinate the company’s digital BetMGM business with its land-based resorts.",
+        "dateline": "2026-11-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MGM National Harbor has appointed Chris Gumiela as president and chief operating officer, returning him to the Maryland resort after several years overseeing digital operations for MGM Resorts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Monday, it was announced that Gumiela would succeed Melonie Johnson, who has retired. He will lead the resort’s day-to-day operations and set its strategic direction, with employee engagement and community relations identified by the company as priorities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MGM National Harbor taps former marketing chief as president and COO",
+            "item": "https://cryptocasinomedia.com/press-releases/mgm-national-harbor-taps-former-marketing-chief-as-president-and-coo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28447600",
+    "slug": "mgm-national-harbor-taps-former-marketing-chief-as-president-and-coo-2026",
+    "title": "MGM National Harbor taps former marketing chief as president and COO",
+    "publishedAt": "2026-11-10T16:51:26Z",
+    "modifiedAt": "2026-11-10T16:51:26Z",
+    "dateline": "2026-11-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/mgm-national-harbor-taps-former-marketing-chief-as-president-and-coo/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/2mwx38r-scaled.jpg?v=3",
+    "excerpt": "Chris Guimela was the resort’s vice president of marketing from 2017 to 2020.",
+    "lede": "MGM National Harbor has appointed Chris Gumiela as president and chief operating officer, returning him to the Maryland resort after several years overseeing digital operations for MGM Resorts.",
+    "body": [
+      "MGM National Harbor has appointed Chris Gumiela as president and chief operating officer, returning him to the Maryland resort after several years overseeing digital operations for MGM Resorts.",
+      "On Monday, it was announced that Gumiela would succeed Melonie Johnson, who has retired. He will lead the resort’s day-to-day operations and set its strategic direction, with employee engagement and community relations identified by the company as priorities.",
+      "“I’m thrilled to be back in the DMV and look forward to expanding the ways MGM National Harbor serves as an entertainment capital for our region and a pillar in community engagement for Prince George’s County,” Gumiela said.",
+      "Gumiela previously served as the resort’s vice president of marketing from August 2017 to July 2020, shortly after it opened. MGM said he helped establish the property’s brand and develop civic and community partnerships.",
+      "The company also credited his tenure with contributing to nearly $1 billion in property-wide revenue.",
+      "Since 2021, Gumiela has been senior vice president of interactive operations at MGM Resorts, working to coordinate the company’s digital BetMGM business with its land-based resorts."
+    ]
+  }
+}

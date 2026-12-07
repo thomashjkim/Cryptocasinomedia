@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-the-name-of-the-game-football-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-the-name-of-the-game-football-2026/data.json",
+  "title": "Sponsor Spotlight: The name of the game? Football! — CryptoCasinoMedia",
+  "description": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some major deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight is all about football (mostly), ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/08/sports.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-the-name-of-the-game-football-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sponsor Spotlight: The name of the game? Football!",
+        "description": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some major deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight is all about football (mostly), ",
+        "datePublished": "2026-07-10T16:05:50Z",
+        "dateModified": "2026-07-10T16:05:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-the-name-of-the-game-football-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/08/sports.jpg?v=3",
+          "caption": "Sponsor Spotlight: The name of the game? Football!",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some major deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight is all about football (mostly), and will look at VERSUSbet helping one of the biggest European football grands to gain leverage in Brazil, an England football legend tackling prediction markets, Midnite adding another high-profile football sponsorship to its portfolio, and Betway dusting off a long-forgotten racecourse. With two years of a successful European partnership behind their backs, Latin American operator VERSUSbet is now ready to help the Spanish football giant’s expansion deep into Latin America, helping the club get closer to what is already a significant fanbase in Brazil. Being the first operator to represent Real Madrid in the country of football, over the next five years VERSUSbet will ensure that Brazilian fans of Los Blancos do not get left out of exclusive activations and unique ways to deepen their engagement with the European giants, even from some 5,000 miles away. The above is exactly what operator WE88 and its brand ambassador Gerrard have picked as a slogan for their latest marketing campaign to promote the launch of WePredict , a free-to-play prediction game with a total prize pool of US$50,000. Something like prediction markets but still not quite, the premise is simple – see what the former England captain thinks the result of the next World Cup game will be, and try to beat him in his own game.",
+        "dateline": "2026-07-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some major deals, which will be seen by millions of sports fans around the world."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This edition of Sponsor Spotlight is all about football (mostly), and will look at VERSUSbet helping one of the biggest European football grands to gain leverage in Brazil, an England football legend tackling prediction markets, Midnite adding another high-profile football sponsorship to its portfolio, and Betway dusting off a long-forgotten racecourse."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sponsor Spotlight: The name of the game? Football!",
+            "item": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-the-name-of-the-game-football-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26877547",
+    "slug": "sponsor-spotlight-the-name-of-the-game-football-2026",
+    "title": "Sponsor Spotlight: The name of the game? Football!",
+    "publishedAt": "2026-07-10T16:05:50Z",
+    "modifiedAt": "2026-07-10T16:05:50Z",
+    "dateline": "2026-07-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/07/10/sponsor-spotlight-football/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/08/sports.jpg?v=3",
+    "excerpt": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some major deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight is all about football (mostly), ",
+    "lede": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some major deals, which will be seen by millions of sports fans around the world.",
+    "body": [
+      "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some major deals, which will be seen by millions of sports fans around the world.",
+      "This edition of Sponsor Spotlight is all about football (mostly), and will look at VERSUSbet helping one of the biggest European football grands to gain leverage in Brazil, an England football legend tackling prediction markets, Midnite adding another high-profile football sponsorship to its portfolio, and Betway dusting off a long-forgotten racecourse.",
+      "With two years of a successful European partnership behind their backs, Latin American operator VERSUSbet is now ready to help the Spanish football giant’s expansion deep into Latin America, helping the club get closer to what is already a significant fanbase in Brazil.",
+      "Being the first operator to represent Real Madrid in the country of football, over the next five years VERSUSbet will ensure that Brazilian fans of Los Blancos do not get left out of exclusive activations and unique ways to deepen their engagement with the European giants, even from some 5,000 miles away.",
+      "The above is exactly what operator WE88 and its brand ambassador Gerrard have picked as a slogan for their latest marketing campaign to promote the launch of WePredict , a free-to-play prediction game with a total prize pool of US$50,000.",
+      "Something like prediction markets but still not quite, the premise is simple – see what the former England captain thinks the result of the next World Cup game will be, and try to beat him in his own game."
+    ]
+  }
+}

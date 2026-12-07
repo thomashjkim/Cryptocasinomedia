@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-boom-raises-investors-fears-of-impending-bubble-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-boom-raises-investors-fears-of-impending-bubble-2026/data.json",
+  "title": "Prediction Market Boom Raises Investors’ Fears of Impending Bubble — CryptoCasinoMedia",
+  "description": "Amid a prediction markets gold rush are investors wary of legal risk and a glut of market participants. Kalshi and Polymarket are pitching investors on $20 billion valuations. The biggest players in sports betting and DFS are pivoting to prediction markets. As",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/bubble-bursting.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-boom-raises-investors-fears-of-impending-bubble-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Market Boom Raises Investors’ Fears of Impending Bubble",
+        "description": "Amid a prediction markets gold rush are investors wary of legal risk and a glut of market participants. Kalshi and Polymarket are pitching investors on $20 billion valuations. The biggest players in sports betting and DFS are pivoting to prediction markets. As",
+        "datePublished": "2026-03-12T12:00:00Z",
+        "dateModified": "2026-03-12T12:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-boom-raises-investors-fears-of-impending-bubble-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/bubble-bursting.jpg?v=3",
+          "caption": "Prediction Market Boom Raises Investors’ Fears of Impending Bubble",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Amid a prediction markets gold rush are investors wary of legal risk and a glut of market participants . Kalshi and Polymarket are pitching investors on $20 billion valuations . The biggest players in sports betting and DFS are pivoting to prediction markets. Aspiring exchanges are applying in droves for CFTC approval. Prediction markets insist their value goes deeper than point spreads and props, but these massive investments are largely predicated on the companies’ ability to offer sports event contracts. While bulls are running into the space, the reliance on sports makes some potential investors nervous. The legality of sports event contracts seems destined for the Supreme Court, and momentum in courtrooms isn’t on the prediction markets’ side . Meanwhile, Donald Trump’ s second term is up two-and-a-half years, and the next administration may not be nearly as friendly to the at-the-moment rising asset class. There’s also movement afoot on Capitol Hill to strip sports (plus markets related to war, terrorism, etc.) from the platforms. “It gives me concerns about investing directly into the space, into a sports-heavy prediction market,” Davis Catlin , managing partner of Discerning Capital, said of the legal uncertainty. “I think there is very good legal standing for prediction markets as a financial product and marketplace. There’s a lot of ways to use that to do really innovative stuff, but the question really comes down to the sports side.”",
+        "dateline": "2026-03-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Amid a prediction markets gold rush are investors wary of legal risk and a glut of market participants ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi and Polymarket are pitching investors on $20 billion valuations . The biggest players in sports betting and DFS are pivoting to prediction markets. Aspiring exchanges are applying in droves for CFTC approval."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Market Boom Raises Investors’ Fears of Impending Bubble",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-boom-raises-investors-fears-of-impending-bubble-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77899153",
+    "slug": "prediction-market-boom-raises-investors-fears-of-impending-bubble-2026",
+    "title": "Prediction Market Boom Raises Investors’ Fears of Impending Bubble",
+    "publishedAt": "2026-03-12T12:00:00Z",
+    "modifiedAt": "2026-03-12T12:00:00Z",
+    "dateline": "2026-03-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/117236/prediction-market-boom-raises-investors-fears-impending-bubble",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/bubble-bursting.jpg?v=3",
+    "excerpt": "Amid a prediction markets gold rush are investors wary of legal risk and a glut of market participants. Kalshi and Polymarket are pitching investors on $20 billion valuations. The biggest players in sports betting and DFS are pivoting to prediction markets. As",
+    "lede": "Amid a prediction markets gold rush are investors wary of legal risk and a glut of market participants .",
+    "body": [
+      "Amid a prediction markets gold rush are investors wary of legal risk and a glut of market participants .",
+      "Kalshi and Polymarket are pitching investors on $20 billion valuations . The biggest players in sports betting and DFS are pivoting to prediction markets. Aspiring exchanges are applying in droves for CFTC approval.",
+      "Prediction markets insist their value goes deeper than point spreads and props, but these massive investments are largely predicated on the companies’ ability to offer sports event contracts.",
+      "While bulls are running into the space, the reliance on sports makes some potential investors nervous.",
+      "The legality of sports event contracts seems destined for the Supreme Court, and momentum in courtrooms isn’t on the prediction markets’ side . Meanwhile, Donald Trump’ s second term is up two-and-a-half years, and the next administration may not be nearly as friendly to the at-the-moment rising asset class. There’s also movement afoot on Capitol Hill to strip sports (plus markets related to war, terrorism, etc.) from the platforms.",
+      "“It gives me concerns about investing directly into the space, into a sports-heavy prediction market,” Davis Catlin , managing partner of Discerning Capital, said of the legal uncertainty. “I think there is very good legal standing for prediction markets as a financial product and marketplace. There’s a lot of ways to use that to do really innovative stuff, but the question really comes down to the sports side.”"
+    ]
+  }
+}

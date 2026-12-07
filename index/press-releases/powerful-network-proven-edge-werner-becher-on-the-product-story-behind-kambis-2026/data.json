@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/powerful-network-proven-edge-werner-becher-on-the-product-story-behind-kambis-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/powerful-network-proven-edge-werner-becher-on-the-product-story-behind-kambis-2026/data.json",
+  "title": "Powerful Network. Proven Edge: Werner Becher on the product story behind Kambi’s brand refresh — CryptoCasinoMedia",
+  "description": "As Kambi unveils a refreshed logo, visual identity and website under its new “Powerful Network. Proven Edge.” tagline, Chief Executive Officer Werner Becher tells SBC News how the brand evolution stays true to the company’s roots while reflecting the product d",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Kambi-rebrand.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/powerful-network-proven-edge-werner-becher-on-the-product-story-behind-kambis-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Powerful Network. Proven Edge: Werner Becher on the product story behind Kambi’s brand refresh",
+        "description": "As Kambi unveils a refreshed logo, visual identity and website under its new “Powerful Network. Proven Edge.” tagline, Chief Executive Officer Werner Becher tells SBC News how the brand evolution stays true to the company’s roots while reflecting the product d",
+        "datePublished": "2026-09-03T09:00:02Z",
+        "dateModified": "2026-09-03T09:00:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/powerful-network-proven-edge-werner-becher-on-the-product-story-behind-kambis-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Kambi-rebrand.webp?v=3",
+          "caption": "Powerful Network. Proven Edge: Werner Becher on the product story behind Kambi’s brand refresh",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "As Kambi unveils a refreshed logo, visual identity and website under its new “Powerful Network. Proven Edge.” tagline, Chief Executive Officer Werner Becher tells SBC News how the brand evolution stays true to the company’s roots while reflecting the product direction shaping its next phase. SBC News: Let’s start with the obvious one. Kambi has a new look and a new tagline. What’s actually changing? Werner Becher: The most obvious change is how Kambi presents itself: a new logo, refreshed visual identity across all touchpoints and an updated website that all work together to express the direction the business has been moving in for some time. In that sense, this refresh is less a sudden change than the culmination of a journey we have been on for a while. Much of the evolution it reflects has already taken place across the business, from how we organise our product portfolio to how we talk about the value of the Kambi network; we are now ready to bring that story forward more clearly and confidently. It also marks an important simplification of our brand architecture, with Kambi unifying its sub-brands under one single Kambi brand. We wanted to stay true to Kambi’s established and widely recognised brand roots, because there is real equity in that, but update the identity so it better reflects both the company we have become and the opportunities ahead. ‘Powerful Network. Proven Edge.’ captures that well. This is not just a campaign line but a description of what makes Kambi unique and how we work. Every partner on our network makes the whole network smarter, but the real difference is the capability we have built to convert that intelligence into a tangible, measurable edge for operators. That is also why the product journey is so exciting – the brand now gives us a clearer platform to define where the sportsbook product of the future is heading next, and how Kambi can continue turning the power of the network into proven value for partners. Does this mean Kambi will offer fewer products to partners? No. The change is about clarity, not narrowing what partners can access. We will continue to offer the capabilities operators need, including front end, esports and other specialist product areas, but they now sit more clearly within two core propositions: Turnkey Sportsbook and Odds Feed+. That gives partners a simpler way to understand how they can work with Kambi, while keeping the breadth and flexibility of the underlying product offer.",
+        "dateline": "2026-09-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As Kambi unveils a refreshed logo, visual identity and website under its new “Powerful Network. Proven Edge.” tagline, Chief Executive Officer Werner Becher tells SBC News how the brand evolution stays true to the company’s roots while reflecting the product direction shaping its next phase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC News: Let’s start with the obvious one. Kambi has a new look and a new tagline. What’s actually changing?"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Powerful Network. Proven Edge: Werner Becher on the product story behind Kambi’s brand refresh",
+            "item": "https://cryptocasinomedia.com/press-releases/powerful-network-proven-edge-werner-becher-on-the-product-story-behind-kambis-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68083327",
+    "slug": "powerful-network-proven-edge-werner-becher-on-the-product-story-behind-kambis-2026",
+    "title": "Powerful Network. Proven Edge: Werner Becher on the product story behind Kambi’s brand refresh",
+    "publishedAt": "2026-09-03T09:00:02Z",
+    "modifiedAt": "2026-09-03T09:00:02Z",
+    "dateline": "2026-09-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/03/powerful-network-kambi/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Kambi-rebrand.webp?v=3",
+    "excerpt": "As Kambi unveils a refreshed logo, visual identity and website under its new “Powerful Network. Proven Edge.” tagline, Chief Executive Officer Werner Becher tells SBC News how the brand evolution stays true to the company’s roots while reflecting the product d",
+    "lede": "As Kambi unveils a refreshed logo, visual identity and website under its new “Powerful Network. Proven Edge.” tagline, Chief Executive Officer Werner Becher tells SBC News how the brand evolution stays true to the company’s roots while reflecting the product direction shaping its next phase.",
+    "body": [
+      "As Kambi unveils a refreshed logo, visual identity and website under its new “Powerful Network. Proven Edge.” tagline, Chief Executive Officer Werner Becher tells SBC News how the brand evolution stays true to the company’s roots while reflecting the product direction shaping its next phase.",
+      "SBC News: Let’s start with the obvious one. Kambi has a new look and a new tagline. What’s actually changing?",
+      "Werner Becher: The most obvious change is how Kambi presents itself: a new logo, refreshed visual identity across all touchpoints and an updated website that all work together to express the direction the business has been moving in for some time. In that sense, this refresh is less a sudden change than the culmination of a journey we have been on for a while. Much of the evolution it reflects has already taken place across the business, from how we organise our product portfolio to how we talk about the value of the Kambi network; we are now ready to bring that story forward more clearly and confidently. It also marks an important simplification of our brand architecture, with Kambi unifying its sub-brands under one single Kambi brand. We wanted to stay true to Kambi’s established and widely recognised brand roots, because there is real equity in that, but update the identity so it better reflects both the company we have become and the opportunities ahead.",
+      "‘Powerful Network. Proven Edge.’ captures that well. This is not just a campaign line but a description of what makes Kambi unique and how we work. Every partner on our network makes the whole network smarter, but the real difference is the capability we have built to convert that intelligence into a tangible, measurable edge for operators. That is also why the product journey is so exciting – the brand now gives us a clearer platform to define where the sportsbook product of the future is heading next, and how Kambi can continue turning the power of the network into proven value for partners.",
+      "Does this mean Kambi will offer fewer products to partners?",
+      "No. The change is about clarity, not narrowing what partners can access. We will continue to offer the capabilities operators need, including front end, esports and other specialist product areas, but they now sit more clearly within two core propositions: Turnkey Sportsbook and Odds Feed+. That gives partners a simpler way to understand how they can work with Kambi, while keeping the breadth and flexibility of the underlying product offer."
+    ]
+  }
+}

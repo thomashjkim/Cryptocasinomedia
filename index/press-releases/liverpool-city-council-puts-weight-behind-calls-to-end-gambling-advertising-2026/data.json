@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/liverpool-city-council-puts-weight-behind-calls-to-end-gambling-advertising-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/liverpool-city-council-puts-weight-behind-calls-to-end-gambling-advertising-2026/data.json",
+  "title": "Liverpool City Council puts weight behind calls to end gambling advertising — CryptoCasinoMedia",
+  "description": "Liverpool City Council has joined the Coalition to End Gambling Ads (CEGA), becoming the latest local authority to back calls for tighter restrictions on gambling advertising as part of its wider strategy to reduce gambling-related harm. The move follows the l",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Liverpool-City-Council-CEGA.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/liverpool-city-council-puts-weight-behind-calls-to-end-gambling-advertising-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Liverpool City Council puts weight behind calls to end gambling advertising",
+        "description": "Liverpool City Council has joined the Coalition to End Gambling Ads (CEGA), becoming the latest local authority to back calls for tighter restrictions on gambling advertising as part of its wider strategy to reduce gambling-related harm. The move follows the l",
+        "datePublished": "2026-07-10T14:48:50Z",
+        "dateModified": "2026-07-10T14:48:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/liverpool-city-council-puts-weight-behind-calls-to-end-gambling-advertising-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Liverpool-City-Council-CEGA.jpg?v=3",
+          "caption": "Liverpool City Council puts weight behind calls to end gambling advertising",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Liverpool City Council has joined the Coalition to End Gambling Ads (CEGA), becoming the latest local authority to back calls for tighter restrictions on gambling advertising as part of its wider strategy to reduce gambling-related harm. The move follows the launch of the council’s Reducing Gambling Harms Action Plan earlier this year, which sets out measures to improve early intervention, increase access to support services and reduce residents’ exposure to gambling marketing. According to the council, around one in six young adults in Liverpool experience gambling-related harm, with men and people facing financial disadvantage considered most at risk. It said gambling-related problems can contribute to debt, poor mental health, relationship breakdown, homelessness and contact with the criminal justice system. The council said joining CEGA would strengthen its efforts to address what it described as the normalisation of gambling through widespread advertising across television, social media, sport and public spaces, with the gambling industry spending an estimated £2bn annually on advertising in the UK. Liverpool council has previously partnered with gambling harm charity Chapter One on awareness campaigns during major sporting events, including the FIFA World Cup, when gambling advertising typically increases.",
+        "dateline": "2026-07-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Liverpool City Council has joined the Coalition to End Gambling Ads (CEGA), becoming the latest local authority to back calls for tighter restrictions on gambling advertising as part of its wider strategy to reduce gambling-related harm."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The move follows the launch of the council’s Reducing Gambling Harms Action Plan earlier this year, which sets out measures to improve early intervention, increase access to support services and reduce residents’ exposure to gambling marketing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Liverpool City Council puts weight behind calls to end gambling advertising",
+            "item": "https://cryptocasinomedia.com/press-releases/liverpool-city-council-puts-weight-behind-calls-to-end-gambling-advertising-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51593765",
+    "slug": "liverpool-city-council-puts-weight-behind-calls-to-end-gambling-advertising-2026",
+    "title": "Liverpool City Council puts weight behind calls to end gambling advertising",
+    "publishedAt": "2026-07-10T14:48:50Z",
+    "modifiedAt": "2026-07-10T14:48:50Z",
+    "dateline": "2026-07-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/07/10/liverpool-city-council-joins-cega/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Liverpool-City-Council-CEGA.jpg?v=3",
+    "excerpt": "Liverpool City Council has joined the Coalition to End Gambling Ads (CEGA), becoming the latest local authority to back calls for tighter restrictions on gambling advertising as part of its wider strategy to reduce gambling-related harm. The move follows the l",
+    "lede": "Liverpool City Council has joined the Coalition to End Gambling Ads (CEGA), becoming the latest local authority to back calls for tighter restrictions on gambling advertising as part of its wider strategy to reduce gambling-related harm.",
+    "body": [
+      "Liverpool City Council has joined the Coalition to End Gambling Ads (CEGA), becoming the latest local authority to back calls for tighter restrictions on gambling advertising as part of its wider strategy to reduce gambling-related harm.",
+      "The move follows the launch of the council’s Reducing Gambling Harms Action Plan earlier this year, which sets out measures to improve early intervention, increase access to support services and reduce residents’ exposure to gambling marketing.",
+      "According to the council, around one in six young adults in Liverpool experience gambling-related harm, with men and people facing financial disadvantage considered most at risk.",
+      "It said gambling-related problems can contribute to debt, poor mental health, relationship breakdown, homelessness and contact with the criminal justice system.",
+      "The council said joining CEGA would strengthen its efforts to address what it described as the normalisation of gambling through widespread advertising across television, social media, sport and public spaces, with the gambling industry spending an estimated £2bn annually on advertising in the UK.",
+      "Liverpool council has previously partnered with gambling harm charity Chapter One on awareness campaigns during major sporting events, including the FIFA World Cup, when gambling advertising typically increases."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/data.json",
+  "title": "Man Utd secure Betway partnership over two months after rumours began — CryptoCasinoMedia",
+  "description": "Super Group’s Betway has confirmed its much-anticipated partnership with Manchester United, becoming the club’s principal partner and exclusive global betting partner. The deal will begin at the beginning of the new Premier League season this month, seeing Man",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Betway-secure-Man-Utd-sponsorship.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Man Utd secure Betway partnership over two months after rumours began",
+        "description": "Super Group’s Betway has confirmed its much-anticipated partnership with Manchester United, becoming the club’s principal partner and exclusive global betting partner. The deal will begin at the beginning of the new Premier League season this month, seeing Man",
+        "datePublished": "2026-08-04T10:50:52Z",
+        "dateModified": "2026-08-04T10:50:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Betway-secure-Man-Utd-sponsorship.jpg?v=3",
+          "caption": "Man Utd secure Betway partnership over two months after rumours began",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Super Group ’s Betway has confirmed its much-anticipated partnership with Manchester United , becoming the club’s principal partner and exclusive global betting partner. The deal will begin at the beginning of the new Premier League season this month, seeing Man Utd’s men’s and women’s teams training kits adorn the Betway logo. Betway has described it as its “biggest deal to date”, adding Man Utd to a sports sponsorship portfolio that includes deals across football, Formula 1, rugby union, cricket, basketball and tennis. In May, it was rumoured that the deal had been agreed, with Betway reported to be paying Man Utd a fee of around £20m . But it has taken until today – over two months later – for the Guernsey-headquartered business to nail down an agreement with the 13-time Premier League champions. “We are thrilled that our Betway brand will be the Official Principal Partner and Exclusive Global Betting Partner of one of the world’s biggest football clubs,” said Neal Menashe , Chief Executive Officer of Super Group.",
+        "dateline": "2026-08-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Super Group ’s Betway has confirmed its much-anticipated partnership with Manchester United , becoming the club’s principal partner and exclusive global betting partner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal will begin at the beginning of the new Premier League season this month, seeing Man Utd’s men’s and women’s teams training kits adorn the Betway logo."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Man Utd secure Betway partnership over two months after rumours began",
+            "item": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-27649992",
+    "slug": "man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026",
+    "title": "Man Utd secure Betway partnership over two months after rumours began",
+    "publishedAt": "2026-08-04T10:50:52Z",
+    "modifiedAt": "2026-08-04T10:50:52Z",
+    "dateline": "2026-08-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/04/man-utd-betway-confirm-deal/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Betway-secure-Man-Utd-sponsorship.jpg?v=3",
+    "excerpt": "Super Group’s Betway has confirmed its much-anticipated partnership with Manchester United, becoming the club’s principal partner and exclusive global betting partner. The deal will begin at the beginning of the new Premier League season this month, seeing Man",
+    "lede": "Super Group ’s Betway has confirmed its much-anticipated partnership with Manchester United , becoming the club’s principal partner and exclusive global betting partner.",
+    "body": [
+      "Super Group ’s Betway has confirmed its much-anticipated partnership with Manchester United , becoming the club’s principal partner and exclusive global betting partner.",
+      "The deal will begin at the beginning of the new Premier League season this month, seeing Man Utd’s men’s and women’s teams training kits adorn the Betway logo.",
+      "Betway has described it as its “biggest deal to date”, adding Man Utd to a sports sponsorship portfolio that includes deals across football, Formula 1, rugby union, cricket, basketball and tennis.",
+      "In May, it was rumoured that the deal had been agreed, with Betway reported to be paying Man Utd a fee of around £20m .",
+      "But it has taken until today – over two months later – for the Guernsey-headquartered business to nail down an agreement with the 13-time Premier League champions.",
+      "“We are thrilled that our Betway brand will be the Official Principal Partner and Exclusive Global Betting Partner of one of the world’s biggest football clubs,” said Neal Menashe , Chief Executive Officer of Super Group."
+    ]
+  }
+}

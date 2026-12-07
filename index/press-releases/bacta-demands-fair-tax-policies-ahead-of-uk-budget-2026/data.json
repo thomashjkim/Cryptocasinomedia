@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bacta-demands-fair-tax-policies-ahead-of-uk-budget-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bacta-demands-fair-tax-policies-ahead-of-uk-budget-2026/data.json",
+  "title": "Bacta demands fair tax policies ahead of UK budget — CryptoCasinoMedia",
+  "description": "Bacta, the UK trade body for low-stakes entertainment, has posted a letter co-signed by 120 independent businesses demanding that Chancellor of the Exchequer John Healey retain the Machine Games Duty (MGD) at 20%. Healey will announce the country’s budget tomo",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Machine-games.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bacta-demands-fair-tax-policies-ahead-of-uk-budget-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bacta demands fair tax policies ahead of UK budget",
+        "description": "Bacta, the UK trade body for low-stakes entertainment, has posted a letter co-signed by 120 independent businesses demanding that Chancellor of the Exchequer John Healey retain the Machine Games Duty (MGD) at 20%. Healey will announce the country’s budget tomo",
+        "datePublished": "2026-10-27T13:45:31Z",
+        "dateModified": "2026-10-27T13:45:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bacta-demands-fair-tax-policies-ahead-of-uk-budget-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Machine-games.jpg?v=3",
+          "caption": "Bacta demands fair tax policies ahead of UK budget",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Bacta , the UK trade body for low-stakes entertainment, has posted a letter co-signed by 120 independent businesses demanding that Chancellor of the Exchequer John Healey retain the Machine Games Duty (MGD) at 20%. Healey will announce the country’s budget tomorrow, 28 October, with a hike in MGD having been rumored for months now. What will be the new rate remains a speculative topic, with some expecting it to climb to 25%, while others fear a doubling to 40%. This has prompted the UK gambling sector to launch a coordinated lobbying campaign against the increase, arguing that thousands of land-based betting jobs will be put at risk. Bacta has remained relatively quiet compared to the rest of the industry, deciding to dish out its biggest pushback mere hours prior to Healey’s decision with its own letter. All 120 co-signers, which include operators and family businesses, warn that an increase in MGD would put their venues into a legislative trap, due to the fact that stake and prize levels are capped by law and cannot be raised by operators to mitigate rising costs. These costs, the letter continues, have already been heightened by spikes in energy bills, commercial rents, wage inflation and increased National Insurance contributions for employers. What’s more, Bacta members also noted that they pay Value Added Tax (VAT) on the services they offer, with non-recoverable VAT reaching £56m in 2025 – having a direct impact on the available capital to reinvest into businesses.",
+        "dateline": "2026-10-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bacta , the UK trade body for low-stakes entertainment, has posted a letter co-signed by 120 independent businesses demanding that Chancellor of the Exchequer John Healey retain the Machine Games Duty (MGD) at 20%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Healey will announce the country’s budget tomorrow, 28 October, with a hike in MGD having been rumored for months now. What will be the new rate remains a speculative topic, with some expecting it to climb to 25%, while others fear a doubling to 40%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bacta demands fair tax policies ahead of UK budget",
+            "item": "https://cryptocasinomedia.com/press-releases/bacta-demands-fair-tax-policies-ahead-of-uk-budget-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23721661",
+    "slug": "bacta-demands-fair-tax-policies-ahead-of-uk-budget-2026",
+    "title": "Bacta demands fair tax policies ahead of UK budget",
+    "publishedAt": "2026-10-27T13:45:31Z",
+    "modifiedAt": "2026-10-27T13:45:31Z",
+    "dateline": "2026-10-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/10/27/bacta-uk-budget/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Machine-games.jpg?v=3",
+    "excerpt": "Bacta, the UK trade body for low-stakes entertainment, has posted a letter co-signed by 120 independent businesses demanding that Chancellor of the Exchequer John Healey retain the Machine Games Duty (MGD) at 20%. Healey will announce the country’s budget tomo",
+    "lede": "Bacta , the UK trade body for low-stakes entertainment, has posted a letter co-signed by 120 independent businesses demanding that Chancellor of the Exchequer John Healey retain the Machine Games Duty (MGD) at 20%.",
+    "body": [
+      "Bacta , the UK trade body for low-stakes entertainment, has posted a letter co-signed by 120 independent businesses demanding that Chancellor of the Exchequer John Healey retain the Machine Games Duty (MGD) at 20%.",
+      "Healey will announce the country’s budget tomorrow, 28 October, with a hike in MGD having been rumored for months now. What will be the new rate remains a speculative topic, with some expecting it to climb to 25%, while others fear a doubling to 40%.",
+      "This has prompted the UK gambling sector to launch a coordinated lobbying campaign against the increase, arguing that thousands of land-based betting jobs will be put at risk. Bacta has remained relatively quiet compared to the rest of the industry, deciding to dish out its biggest pushback mere hours prior to Healey’s decision with its own letter.",
+      "All 120 co-signers, which include operators and family businesses, warn that an increase in MGD would put their venues into a legislative trap, due to the fact that stake and prize levels are capped by law and cannot be raised by operators to mitigate rising costs.",
+      "These costs, the letter continues, have already been heightened by spikes in energy bills, commercial rents, wage inflation and increased National Insurance contributions for employers.",
+      "What’s more, Bacta members also noted that they pay Value Added Tax (VAT) on the services they offer, with non-recoverable VAT reaching £56m in 2025 – having a direct impact on the available capital to reinvest into businesses."
+    ]
+  }
+}

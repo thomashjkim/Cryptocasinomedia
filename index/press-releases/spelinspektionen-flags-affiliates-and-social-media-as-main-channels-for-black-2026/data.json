@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/data.json",
+  "title": "Spelinspektionen flags affiliates and social media as main channels for black market advertising — CryptoCasinoMedia",
+  "description": "The report comes months before the proposed EU Digital Fairness Act (DFA), which is predicted to include tighter restrictions on influencers, is put into action.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/dlxmedia-hu-rzbfj6smmza-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Spelinspektionen flags affiliates and social media as main channels for black market advertising",
+        "description": "The report comes months before the proposed EU Digital Fairness Act (DFA), which is predicted to include tighter restrictions on influencers, is put into action.",
+        "datePublished": "2026-07-21T11:26:18Z",
+        "dateModified": "2026-07-21T11:26:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/dlxmedia-hu-rzbfj6smmza-unsplash-scaled.jpg?v=3",
+          "caption": "Spelinspektionen flags affiliates and social media as main channels for black market advertising",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "According to a new report by Sweden’s gambling regulator, Spelinspektionen, influencers remain a prominent factor in the promotion of unlicensed online gambling services to the nation’s consumers. The authority warned that this activity is particularly visible in environments popular with young people, raising concerns about consumer protection and regulatory enforcement. Published online on Monday, the Spelinspektionen report mapped out the various platforms and marketing strategies employed by unliensed gambling operators in them market. These included livestreaming platforms, affiliate link networks, sponsorships and social media networks. The regulator identified affiliate marketing networks and ‘link farms’ that redirected search traffic towards unlicensed casinos as primary channels for influencers promoting illegal sites. Many affiliate domains operated briefly, serving thousands of Swedish IP addresses, before disappearing and reappearing under new domains. Some brand-specific affiliate landing pages used Swedish (.se) domains but redirect users to English-language gambling sites, thereby masking the operators’ jurisdictions while targeting Swedish players.",
+        "dateline": "2026-07-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to a new report by Sweden’s gambling regulator, Spelinspektionen, influencers remain a prominent factor in the promotion of unlicensed online gambling services to the nation’s consumers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The authority warned that this activity is particularly visible in environments popular with young people, raising concerns about consumer protection and regulatory enforcement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Spelinspektionen flags affiliates and social media as main channels for black market advertising",
+            "item": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94030934",
+    "slug": "spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026",
+    "title": "Spelinspektionen flags affiliates and social media as main channels for black market advertising",
+    "publishedAt": "2026-07-21T11:26:18Z",
+    "modifiedAt": "2026-07-21T11:26:18Z",
+    "dateline": "2026-07-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/influencers-unlicensed-online-gambling-services-sweden-regulator/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/dlxmedia-hu-rzbfj6smmza-unsplash-scaled.jpg?v=3",
+    "excerpt": "The report comes months before the proposed EU Digital Fairness Act (DFA), which is predicted to include tighter restrictions on influencers, is put into action.",
+    "lede": "According to a new report by Sweden’s gambling regulator, Spelinspektionen, influencers remain a prominent factor in the promotion of unlicensed online gambling services to the nation’s consumers.",
+    "body": [
+      "According to a new report by Sweden’s gambling regulator, Spelinspektionen, influencers remain a prominent factor in the promotion of unlicensed online gambling services to the nation’s consumers.",
+      "The authority warned that this activity is particularly visible in environments popular with young people, raising concerns about consumer protection and regulatory enforcement.",
+      "Published online on Monday, the Spelinspektionen report mapped out the various platforms and marketing strategies employed by unliensed gambling operators in them market.",
+      "These included livestreaming platforms, affiliate link networks, sponsorships and social media networks.",
+      "The regulator identified affiliate marketing networks and ‘link farms’ that redirected search traffic towards unlicensed casinos as primary channels for influencers promoting illegal sites. Many affiliate domains operated briefly, serving thousands of Swedish IP addresses, before disappearing and reappearing under new domains.",
+      "Some brand-specific affiliate landing pages used Swedish (.se) domains but redirect users to English-language gambling sites, thereby masking the operators’ jurisdictions while targeting Swedish players."
+    ]
+  }
+}

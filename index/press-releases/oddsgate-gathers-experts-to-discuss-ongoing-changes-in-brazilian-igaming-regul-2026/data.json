@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oddsgate-gathers-experts-to-discuss-ongoing-changes-in-brazilian-igaming-regul-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddsgate-gathers-experts-to-discuss-ongoing-changes-in-brazilian-igaming-regul-2026/data.json",
+  "title": "Oddsgate gathers experts to discuss ongoing changes in Brazilian igaming regulation — CryptoCasinoMedia",
+  "description": "A free webinar on September 23 will discuss key current regulatory developments and their market impact.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Oddsgate-Brazilian-igaming-regulation.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oddsgate-gathers-experts-to-discuss-ongoing-changes-in-brazilian-igaming-regul-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Oddsgate gathers experts to discuss ongoing changes in Brazilian igaming regulation",
+        "description": "A free webinar on September 23 will discuss key current regulatory developments and their market impact.",
+        "datePublished": "2026-09-21T16:12:28Z",
+        "dateModified": "2026-09-21T16:12:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oddsgate-gathers-experts-to-discuss-ongoing-changes-in-brazilian-igaming-regul-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Oddsgate-Brazilian-igaming-regulation.jpg?v=3",
+          "caption": "Oddsgate gathers experts to discuss ongoing changes in Brazilian igaming regulation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A free webinar on September 23 will discuss key current regulatory developments and their market impact. Press release.- The regulation of fixed-odds betting in Brazil continues to advance, with significant topics under public consultation and new guidelines already signalled to the sector. The pace of these changes requires operators, technology providers, and legal and compliance professionals to pay increasing attention to regulatory developments, which directly impact how platforms are designed, games are certified, and supplier contracts are structured. To help the market closely follow this landscape, Oddsgate is organising a free webinar on September 23 at 7:00 PM (São Paulo time) titled “Regulation in Progress: What is Changing in Brazilian iGaming.” The event brings together professionals from various sectors of the industry for an in-depth discussion on the current regulatory climate and the issues likely to guide future decisions by operators and suppliers in the country. The webinar comes at a strategic time for the Brazilian igaming market. Currently, an update to Ordinance SPA/MF No. 827/2024—regarding authorisation rules for operating fixed-odds betting—has been under public consultation. At the same time, the Ministry of Finance’s Secretary of Prizes and Betting (SPA/MF) recently shared preliminary details with the National Association of Legal Games (Associação Nacional dos Jogos Legais, ANJL) regarding a future interministerial ordinance focused on platform design, user experience (UX), and online game certification. Together, these two developments reveal the direction Brazilian regulation is expected to take in the coming months: on one hand, an update already undergoing public consultation; on the other, indications of a future rule likely to raise standards regarding player experience and the integrity of the games offered. Gaining a deep understanding of these changes is becoming a prerequisite for operators and suppliers to maintain legal certainty and competitiveness in the Brazilian market.",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A free webinar on September 23 will discuss key current regulatory developments and their market impact."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- The regulation of fixed-odds betting in Brazil continues to advance, with significant topics under public consultation and new guidelines already signalled to the sector. The pace of these changes requires operators, technology providers, and legal and compliance professionals to pay increasing attention to regulatory developments, which directly impact how platforms are designed, games are certified, and supplier contracts are structured."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Oddsgate gathers experts to discuss ongoing changes in Brazilian igaming regulation",
+            "item": "https://cryptocasinomedia.com/press-releases/oddsgate-gathers-experts-to-discuss-ongoing-changes-in-brazilian-igaming-regul-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-98373649",
+    "slug": "oddsgate-gathers-experts-to-discuss-ongoing-changes-in-brazilian-igaming-regul-2026",
+    "title": "Oddsgate gathers experts to discuss ongoing changes in Brazilian igaming regulation",
+    "publishedAt": "2026-09-21T16:12:28Z",
+    "modifiedAt": "2026-09-21T16:12:28Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/oddsgate-gathers-experts-to-discuss-ongoing-changes-in-brazilian-igaming-regulation",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Oddsgate-Brazilian-igaming-regulation.jpg?v=3",
+    "excerpt": "A free webinar on September 23 will discuss key current regulatory developments and their market impact.",
+    "lede": "A free webinar on September 23 will discuss key current regulatory developments and their market impact.",
+    "body": [
+      "A free webinar on September 23 will discuss key current regulatory developments and their market impact.",
+      "Press release.- The regulation of fixed-odds betting in Brazil continues to advance, with significant topics under public consultation and new guidelines already signalled to the sector. The pace of these changes requires operators, technology providers, and legal and compliance professionals to pay increasing attention to regulatory developments, which directly impact how platforms are designed, games are certified, and supplier contracts are structured.",
+      "To help the market closely follow this landscape, Oddsgate is organising a free webinar on September 23 at 7:00 PM (São Paulo time) titled “Regulation in Progress: What is Changing in Brazilian iGaming.” The event brings together professionals from various sectors of the industry for an in-depth discussion on the current regulatory climate and the issues likely to guide future decisions by operators and suppliers in the country.",
+      "The webinar comes at a strategic time for the Brazilian igaming market. Currently, an update to Ordinance SPA/MF No. 827/2024—regarding authorisation rules for operating fixed-odds betting—has been under public consultation.",
+      "At the same time, the Ministry of Finance’s Secretary of Prizes and Betting (SPA/MF) recently shared preliminary details with the National Association of Legal Games (Associação Nacional dos Jogos Legais, ANJL) regarding a future interministerial ordinance focused on platform design, user experience (UX), and online game certification.",
+      "Together, these two developments reveal the direction Brazilian regulation is expected to take in the coming months: on one hand, an update already undergoing public consultation; on the other, indications of a future rule likely to raise standards regarding player experience and the integrity of the games offered. Gaining a deep understanding of these changes is becoming a prerequisite for operators and suppliers to maintain legal certainty and competitiveness in the Brazilian market."
+    ]
+  }
+}

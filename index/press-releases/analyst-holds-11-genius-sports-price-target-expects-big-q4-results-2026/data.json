@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/analyst-holds-11-genius-sports-price-target-expects-big-q4-results-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/analyst-holds-11-genius-sports-price-target-expects-big-q4-results-2026/data.json",
+  "title": "Analyst Holds $11 Genius Sports Price Target, Expects Big Q4 Results — CryptoCasinoMedia",
+  "description": "Genius Sports beat consensus on revenue and EBITDA in Q3, and Macquarie says management raised guidance by only the size of the beat Macquarie has kept Genius Sports at Outperform with an $11 price target after a third-quarter beat, saying the fourth quarter “",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/genius-sports.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/analyst-holds-11-genius-sports-price-target-expects-big-q4-results-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Analyst Holds $11 Genius Sports Price Target, Expects Big Q4 Results",
+        "description": "Genius Sports beat consensus on revenue and EBITDA in Q3, and Macquarie says management raised guidance by only the size of the beat Macquarie has kept Genius Sports at Outperform with an $11 price target after a third-quarter beat, saying the fourth quarter “",
+        "datePublished": "2026-11-09T10:31:09Z",
+        "dateModified": "2026-11-09T10:31:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/analyst-holds-11-genius-sports-price-target-expects-big-q4-results-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/genius-sports.jpg?v=3",
+          "caption": "Analyst Holds $11 Genius Sports Price Target, Expects Big Q4 Results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Genius Sports beat consensus on revenue and EBITDA in Q3, and Macquarie says management raised guidance by only the size of the beat Macquarie has kept Genius Sports at Outperform with an $11 price target after a third-quarter beat, saying the fourth quarter “could be one of the largest beats in our space.” The target implies 86% upside from the Nov. 5 close of $5.92, according to a note from senior gaming analyst Chad Beynon shared with Gambling Insider. Genius Sports is a B2B sports data and technology provider. It holds official data rights from leagues including the NFL and the English Premier League, and sells live data and betting services to sportsbooks and prediction markets, along with sports advertising technology through its Media division. Revenue rose 62% to $269.9 million, 3% above consensus, and adjusted EBITDA rose 156% to $87.1 million, 2% ahead, at a 32.3% margin, according to Genius’ third-quarter interim report . Media revenue more than doubled after the Legend acquisition that investors questioned , a deal first announced alongside Q4 results .",
+        "dateline": "2026-11-09 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Genius Sports beat consensus on revenue and EBITDA in Q3, and Macquarie says management raised guidance by only the size of the beat"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Macquarie has kept Genius Sports at Outperform with an $11 price target after a third-quarter beat, saying the fourth quarter “could be one of the largest beats in our space.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Analyst Holds $11 Genius Sports Price Target, Expects Big Q4 Results",
+            "item": "https://cryptocasinomedia.com/press-releases/analyst-holds-11-genius-sports-price-target-expects-big-q4-results-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50700371",
+    "slug": "analyst-holds-11-genius-sports-price-target-expects-big-q4-results-2026",
+    "title": "Analyst Holds $11 Genius Sports Price Target, Expects Big Q4 Results",
+    "publishedAt": "2026-11-09T10:31:09Z",
+    "modifiedAt": "2026-11-09T10:31:09Z",
+    "dateline": "2026-11-09 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/202620/macquarie-genius-sports-q3-2026-prediction-markets-target",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/genius-sports.jpg?v=3",
+    "excerpt": "Genius Sports beat consensus on revenue and EBITDA in Q3, and Macquarie says management raised guidance by only the size of the beat Macquarie has kept Genius Sports at Outperform with an $11 price target after a third-quarter beat, saying the fourth quarter “",
+    "lede": "Genius Sports beat consensus on revenue and EBITDA in Q3, and Macquarie says management raised guidance by only the size of the beat",
+    "body": [
+      "Genius Sports beat consensus on revenue and EBITDA in Q3, and Macquarie says management raised guidance by only the size of the beat",
+      "Macquarie has kept Genius Sports at Outperform with an $11 price target after a third-quarter beat, saying the fourth quarter “could be one of the largest beats in our space.”",
+      "The target implies 86% upside from the Nov. 5 close of $5.92, according to a note from senior gaming analyst Chad Beynon shared with Gambling Insider.",
+      "Genius Sports is a B2B sports data and technology provider. It holds official data rights from leagues including the NFL and the English Premier League, and sells live data and betting services to sportsbooks and prediction markets, along with sports advertising technology through its Media division.",
+      "Revenue rose 62% to $269.9 million, 3% above consensus, and adjusted EBITDA rose 156% to $87.1 million, 2% ahead, at a 32.3% margin, according to Genius’ third-quarter interim report .",
+      "Media revenue more than doubled after the Legend acquisition that investors questioned , a deal first announced alongside Q4 results ."
+    ]
+  }
+}

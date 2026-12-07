@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/james-coxon-to-take-the-helm-as-uk-tote-ceo-as-alex-frost-steps-down-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/james-coxon-to-take-the-helm-as-uk-tote-ceo-as-alex-frost-steps-down-2026/data.json",
+  "title": "James Coxon to take the helm as UK Tote CEO as Alex Frost steps down — CryptoCasinoMedia",
+  "description": "Alex Frost will leave UK Tote Group after almost 10 years with the pool betting operator.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/49425ea2-ea5f-4672-a952-cc3a57cef879.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/james-coxon-to-take-the-helm-as-uk-tote-ceo-as-alex-frost-steps-down-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "James Coxon to take the helm as UK Tote CEO as Alex Frost steps down",
+        "description": "Alex Frost will leave UK Tote Group after almost 10 years with the pool betting operator.",
+        "datePublished": "2026-10-08T18:13:12Z",
+        "dateModified": "2026-10-08T18:13:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/james-coxon-to-take-the-helm-as-uk-tote-ceo-as-alex-frost-steps-down-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/49425ea2-ea5f-4672-a952-cc3a57cef879.jpg?v=3",
+          "caption": "James Coxon to take the helm as UK Tote CEO as Alex Frost steps down",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Alex Frost will leave UK Tote Group after almost 10 years with the pool betting operator. UK.- Alex Frost is set to step down after almost a decade as CEO of the heritage pool betting operator UK Tote Group. James Coxon , most recently Vice President International at DraftKings, will take the helm from the start of 2027. The UK’s tote pool betting has been in operation since 1928. Frost was involved in the creation of its latest incarnation as UK Tote Group in 2019. The Alizeti racehorse owners’ consortium provided backing to acquire the historic pool betting business from Betfred . Since then, the business has expanded its footprint internationally through its involvement in the Hong Kong Jockey Club-led World Pool initiative and its strategic alliance with Tote Ireland . It’s also navigated a series of regulatory and political challenges facing both betting and British racing, including the review of the Gambling Act 2005 and now the implementation of financial risk assessments , which have generated concern about the potential impact on the racing sector. After lobbying from the British Horseracing Authority, Pool Betting Duty ultimately remained unchanged amid the changes to Remote Gaming Duty and General Betting Duty announced in last year’s Autumn Budget. While Frost will step down at the end of the year, he will remain involved with the company, serving in an executive capacity during 2027 before moving into a non-executive director position from 2028.",
+        "dateline": "2026-10-08 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alex Frost will leave UK Tote Group after almost 10 years with the pool betting operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Alex Frost is set to step down after almost a decade as CEO of the heritage pool betting operator UK Tote Group. James Coxon , most recently Vice President International at DraftKings, will take the helm from the start of 2027."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "James Coxon to take the helm as UK Tote CEO as Alex Frost steps down",
+            "item": "https://cryptocasinomedia.com/press-releases/james-coxon-to-take-the-helm-as-uk-tote-ceo-as-alex-frost-steps-down-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36377565",
+    "slug": "james-coxon-to-take-the-helm-as-uk-tote-ceo-as-alex-frost-steps-down-2026",
+    "title": "James Coxon to take the helm as UK Tote CEO as Alex Frost steps down",
+    "publishedAt": "2026-10-08T18:13:12Z",
+    "modifiedAt": "2026-10-08T18:13:12Z",
+    "dateline": "2026-10-08 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/james-coxon-to-take-the-helm-as-uk-tote-ceo-as-alex-frost-steps-down",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/49425ea2-ea5f-4672-a952-cc3a57cef879.jpg?v=3",
+    "excerpt": "Alex Frost will leave UK Tote Group after almost 10 years with the pool betting operator.",
+    "lede": "Alex Frost will leave UK Tote Group after almost 10 years with the pool betting operator.",
+    "body": [
+      "Alex Frost will leave UK Tote Group after almost 10 years with the pool betting operator.",
+      "UK.- Alex Frost is set to step down after almost a decade as CEO of the heritage pool betting operator UK Tote Group. James Coxon , most recently Vice President International at DraftKings, will take the helm from the start of 2027.",
+      "The UK’s tote pool betting has been in operation since 1928. Frost was involved in the creation of its latest incarnation as UK Tote Group in 2019. The Alizeti racehorse owners’ consortium provided backing to acquire the historic pool betting business from Betfred .",
+      "Since then, the business has expanded its footprint internationally through its involvement in the Hong Kong Jockey Club-led World Pool initiative and its strategic alliance with Tote Ireland . It’s also navigated a series of regulatory and political challenges facing both betting and British racing, including the review of the Gambling Act 2005 and now the implementation of financial risk assessments , which have generated concern about the potential impact on the racing sector.",
+      "After lobbying from the British Horseracing Authority, Pool Betting Duty ultimately remained unchanged amid the changes to Remote Gaming Duty and General Betting Duty announced in last year’s Autumn Budget.",
+      "While Frost will step down at the end of the year, he will remain involved with the company, serving in an executive capacity during 2027 before moving into a non-executive director position from 2028."
+    ]
+  }
+}

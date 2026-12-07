@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/malaysian-government-denies-new-gambling-permits-have-been-issued-since-the-19-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/malaysian-government-denies-new-gambling-permits-have-been-issued-since-the-19-2026/data.json",
+  "title": "Malaysian government denies new gambling permits have been issued since the 1990s — CryptoCasinoMedia",
+  "description": "The rebuttal follows an earlier rejection of an application that sought to overturn rulings that barred the government from refusing to renew gambling licences.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/k-x-i-t-h-v-i-s-u-a-l-s-g0clgu4ygkc-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/malaysian-government-denies-new-gambling-permits-have-been-issued-since-the-19-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Malaysian government denies new gambling permits have been issued since the 1990s",
+        "description": "The rebuttal follows an earlier rejection of an application that sought to overturn rulings that barred the government from refusing to renew gambling licences.",
+        "datePublished": "2026-08-27T10:48:28Z",
+        "dateModified": "2026-08-27T10:48:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/malaysian-government-denies-new-gambling-permits-have-been-issued-since-the-19-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/k-x-i-t-h-v-i-s-u-a-l-s-g0clgu4ygkc-unsplash-scaled.jpg?v=3",
+          "caption": "Malaysian government denies new gambling permits have been issued since the 1990s",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Malaysian finance ministry has rejected recent claims by Kedah Chief Minister Sanusi Nor, who accused the federal government of failing to control gambling or issuing fresh permits within the state. As reported by local media on Thursday, the ministry reiterated that no new gambling licences have been granted and that the number of licensed gambling outlets has remained unchanged since the 1990s. “The number of existing licences and permits remain the same as those approved since the 1990s,” the ministry stated, emphasising the Madani government’s commitment to a “stern and responsible approach” towards limiting licensed gambling activities and enforcing strict regulations. The rebuttal follows a recent legal development where the Federal Court on 12 August declined Kedah’s application to overturn a prior ruling that barred the state government from refusing to renew licences for pool betting and lottery businesses. According to Bernama , the three-judge panel concluded that Kedah did not meet the required threshold stipulated under Section 96(a) of the Courts of Judicature Act 1964 which sets the rules for getting permission to overrule a civil decision. This conclusion resulted in the state being ordered to pay RM50,000 ($12,397) in legal costs. Earlier, the Court of Appeal had ruled that states could not impose broad bans on gambling operations purely based on principled opposition to gambling.",
+        "dateline": "2026-08-27 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Malaysian finance ministry has rejected recent claims by Kedah Chief Minister Sanusi Nor, who accused the federal government of failing to control gambling or issuing fresh permits within the state."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As reported by local media on Thursday, the ministry reiterated that no new gambling licences have been granted and that the number of licensed gambling outlets has remained unchanged since the 1990s."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Malaysian government denies new gambling permits have been issued since the 1990s",
+            "item": "https://cryptocasinomedia.com/press-releases/malaysian-government-denies-new-gambling-permits-have-been-issued-since-the-19-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-21123368",
+    "slug": "malaysian-government-denies-new-gambling-permits-have-been-issued-since-the-19-2026",
+    "title": "Malaysian government denies new gambling permits have been issued since the 1990s",
+    "publishedAt": "2026-08-27T10:48:28Z",
+    "modifiedAt": "2026-08-27T10:48:28Z",
+    "dateline": "2026-08-27 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/malaysian-finance-ministry-deny-new-gambling-permits-have-been-issued-since-1990s/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/k-x-i-t-h-v-i-s-u-a-l-s-g0clgu4ygkc-unsplash-scaled.jpg?v=3",
+    "excerpt": "The rebuttal follows an earlier rejection of an application that sought to overturn rulings that barred the government from refusing to renew gambling licences.",
+    "lede": "The Malaysian finance ministry has rejected recent claims by Kedah Chief Minister Sanusi Nor, who accused the federal government of failing to control gambling or issuing fresh permits within the state.",
+    "body": [
+      "The Malaysian finance ministry has rejected recent claims by Kedah Chief Minister Sanusi Nor, who accused the federal government of failing to control gambling or issuing fresh permits within the state.",
+      "As reported by local media on Thursday, the ministry reiterated that no new gambling licences have been granted and that the number of licensed gambling outlets has remained unchanged since the 1990s.",
+      "“The number of existing licences and permits remain the same as those approved since the 1990s,” the ministry stated, emphasising the Madani government’s commitment to a “stern and responsible approach” towards limiting licensed gambling activities and enforcing strict regulations.",
+      "The rebuttal follows a recent legal development where the Federal Court on 12 August declined Kedah’s application to overturn a prior ruling that barred the state government from refusing to renew licences for pool betting and lottery businesses.",
+      "According to Bernama , the three-judge panel concluded that Kedah did not meet the required threshold stipulated under Section 96(a) of the Courts of Judicature Act 1964 which sets the rules for getting permission to overrule a civil decision. This conclusion resulted in the state being ordered to pay RM50,000 ($12,397) in legal costs.",
+      "Earlier, the Court of Appeal had ruled that states could not impose broad bans on gambling operations purely based on principled opposition to gambling."
+    ]
+  }
+}

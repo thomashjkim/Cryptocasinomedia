@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/south-africas-ngb-blocking-plan-advances-as-eoi-deadline-approaches-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-africas-ngb-blocking-plan-advances-as-eoi-deadline-approaches-2026/data.json",
+  "title": "South Africa’s NGB blocking plan advances as EOI deadline approaches — CryptoCasinoMedia",
+  "description": "South Africa is moving to strengthen its fight against illegal online gambling, although questions remain over how the blocking would work.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/12/south-africa-ga657306af_1920.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/south-africas-ngb-blocking-plan-advances-as-eoi-deadline-approaches-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "South Africa’s NGB blocking plan advances as EOI deadline approaches",
+        "description": "South Africa is moving to strengthen its fight against illegal online gambling, although questions remain over how the blocking would work.",
+        "datePublished": "2026-08-24T10:05:47Z",
+        "dateModified": "2026-08-24T10:05:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/south-africas-ngb-blocking-plan-advances-as-eoi-deadline-approaches-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/12/south-africa-ga657306af_1920.jpg?v=3",
+          "caption": "South Africa’s NGB blocking plan advances as EOI deadline approaches",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The National Gambling Board (NGB) wants a service provider to monitor, block, track and report illegal online gambling websites targeting South African consumers. Published on 30 June, the expression of interest was amended on 17 July. The NGB moved the closing date from 7 August to 4 September 2026 after a briefing session for prospective bidders on 15 July. The illegal market targeted by the initiative is substantial. Yield Sec research commissioned by the South African Bookmakers’ Association (SABA) attributes roughly 62% of online gambling activity in the country to illegal operators. More than R50 billion ($3.1 billion) in gross gambling revenue flows offshore each year, according to the research. In June, acting chief executive Lungile Dukwana told parliament’s Portfolio Committee on Trade, Industry and Competition that no national policy position on interactive gambling had been finalised. He said South Africa still needed to develop a legal framework for online gambling. The board is engaging the National Gambling Policy Council on the issue. Speaking to Business Day TV , Dukwana said blocking raises technical and legal concerns for some but is long overdue in the view of others. He described the procurement as a scoping exercise: “We want to understand what is in the market.” The proposed service would monitor and profile illegal gambling websites targeting South Africans. This would include their country of origin, licence status and ownership.",
+        "dateline": "2026-08-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The National Gambling Board (NGB) wants a service provider to monitor, block, track and report illegal online gambling websites targeting South African consumers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Published on 30 June, the expression of interest was amended on 17 July. The NGB moved the closing date from 7 August to 4 September 2026 after a briefing session for prospective bidders on 15 July."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "South Africa’s NGB blocking plan advances as EOI deadline approaches",
+            "item": "https://cryptocasinomedia.com/press-releases/south-africas-ngb-blocking-plan-advances-as-eoi-deadline-approaches-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2461624",
+    "slug": "south-africas-ngb-blocking-plan-advances-as-eoi-deadline-approaches-2026",
+    "title": "South Africa’s NGB blocking plan advances as EOI deadline approaches",
+    "publishedAt": "2026-08-24T10:05:47Z",
+    "modifiedAt": "2026-08-24T10:05:47Z",
+    "dateline": "2026-08-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/south-africa-ngb-blocking-plan-advances-eoi-deadline-approaches/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/12/south-africa-ga657306af_1920.jpg?v=3",
+    "excerpt": "South Africa is moving to strengthen its fight against illegal online gambling, although questions remain over how the blocking would work.",
+    "lede": "The National Gambling Board (NGB) wants a service provider to monitor, block, track and report illegal online gambling websites targeting South African consumers.",
+    "body": [
+      "The National Gambling Board (NGB) wants a service provider to monitor, block, track and report illegal online gambling websites targeting South African consumers.",
+      "Published on 30 June, the expression of interest was amended on 17 July. The NGB moved the closing date from 7 August to 4 September 2026 after a briefing session for prospective bidders on 15 July.",
+      "The illegal market targeted by the initiative is substantial. Yield Sec research commissioned by the South African Bookmakers’ Association (SABA) attributes roughly 62% of online gambling activity in the country to illegal operators. More than R50 billion ($3.1 billion) in gross gambling revenue flows offshore each year, according to the research.",
+      "In June, acting chief executive Lungile Dukwana told parliament’s Portfolio Committee on Trade, Industry and Competition that no national policy position on interactive gambling had been finalised. He said South Africa still needed to develop a legal framework for online gambling. The board is engaging the National Gambling Policy Council on the issue.",
+      "Speaking to Business Day TV , Dukwana said blocking raises technical and legal concerns for some but is long overdue in the view of others. He described the procurement as a scoping exercise: “We want to understand what is in the market.”",
+      "The proposed service would monitor and profile illegal gambling websites targeting South Africans. This would include their country of origin, licence status and ownership."
+    ]
+  }
+}

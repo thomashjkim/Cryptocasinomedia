@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/asa-orders-removal-of-oddschecker-instagram-post-featuring-harry-kane-and-erli-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/asa-orders-removal-of-oddschecker-instagram-post-featuring-harry-kane-and-erli-2026/data.json",
+  "title": "ASA orders removal of Oddschecker Instagram post featuring Harry Kane and Erling Haaland — CryptoCasinoMedia",
+  "description": "The ASA Oddschecker ruling follows a Betway Thierry Henry Instagram ad complaint not being upheld.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/emilio-garcia-awdcgddedh0-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/asa-orders-removal-of-oddschecker-instagram-post-featuring-harry-kane-and-erli-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ASA orders removal of Oddschecker Instagram post featuring Harry Kane and Erling Haaland",
+        "description": "The ASA Oddschecker ruling follows a Betway Thierry Henry Instagram ad complaint not being upheld.",
+        "datePublished": "2026-05-28T08:52:43Z",
+        "dateModified": "2026-05-28T08:52:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/asa-orders-removal-of-oddschecker-instagram-post-featuring-harry-kane-and-erli-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/emilio-garcia-awdcgddedh0-unsplash-scaled.jpg?v=3",
+          "caption": "ASA orders removal of Oddschecker Instagram post featuring Harry Kane and Erling Haaland",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Advertising Standards Authority (ASA) has upheld complaints against Cyan Blue Odds Ltd, trading as Oddschecker, over two Instagram posts that breached advertising rules relating to gambling and the protection of under-18s. ASA announced their findings and subsequent conclusion on Wednesday . The posts, published on the company’s OddscheckerTV Instagram account in November 2025, featured prominent footballers Harry Kane and Erling Haaland and referenced betting activity, prompting regulatory intervention. One Instagram post showcased England captain Kane with the tagline: “Harry Kane is the most backed player to win the Ballon d’Or in 2026 (32% of bets)”. A second post featured Norwegian striker Erling Haaland and commented: “Norway are the most backed to win 2026 WC”, highlighting shortened odds and citing higher prices available with some bookmakers. The complaint was lodged by a University of Bristol researcher who raised concerns that the posts’ use of high-profile footballers would have strong appeal to under-18s, potentially encouraging gambling among young people.",
+        "dateline": "2026-05-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Advertising Standards Authority (ASA) has upheld complaints against Cyan Blue Odds Ltd, trading as Oddschecker, over two Instagram posts that breached advertising rules relating to gambling and the protection of under-18s."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The posts, published on the company’s OddscheckerTV Instagram account in November 2025, featured prominent footballers Harry Kane and Erling Haaland and referenced betting activity, prompting regulatory intervention."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ASA orders removal of Oddschecker Instagram post featuring Harry Kane and Erling Haaland",
+            "item": "https://cryptocasinomedia.com/press-releases/asa-orders-removal-of-oddschecker-instagram-post-featuring-harry-kane-and-erli-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69203346",
+    "slug": "asa-orders-removal-of-oddschecker-instagram-post-featuring-harry-kane-and-erli-2026",
+    "title": "ASA orders removal of Oddschecker Instagram post featuring Harry Kane and Erling Haaland",
+    "publishedAt": "2026-05-28T08:52:43Z",
+    "modifiedAt": "2026-05-28T08:52:43Z",
+    "dateline": "2026-05-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/asa-orders-removal-oddchecker-instagram-featuring-footballers/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/emilio-garcia-awdcgddedh0-unsplash-scaled.jpg?v=3",
+    "excerpt": "The ASA Oddschecker ruling follows a Betway Thierry Henry Instagram ad complaint not being upheld.",
+    "lede": "The Advertising Standards Authority (ASA) has upheld complaints against Cyan Blue Odds Ltd, trading as Oddschecker, over two Instagram posts that breached advertising rules relating to gambling and the protection of under-18s.",
+    "body": [
+      "The Advertising Standards Authority (ASA) has upheld complaints against Cyan Blue Odds Ltd, trading as Oddschecker, over two Instagram posts that breached advertising rules relating to gambling and the protection of under-18s.",
+      "ASA announced their findings and subsequent conclusion on Wednesday .",
+      "The posts, published on the company’s OddscheckerTV Instagram account in November 2025, featured prominent footballers Harry Kane and Erling Haaland and referenced betting activity, prompting regulatory intervention.",
+      "One Instagram post showcased England captain Kane with the tagline: “Harry Kane is the most backed player to win the Ballon d’Or in 2026 (32% of bets)”.",
+      "A second post featured Norwegian striker Erling Haaland and commented: “Norway are the most backed to win 2026 WC”, highlighting shortened odds and citing higher prices available with some bookmakers.",
+      "The complaint was lodged by a University of Bristol researcher who raised concerns that the posts’ use of high-profile footballers would have strong appeal to under-18s, potentially encouraging gambling among young people."
+    ]
+  }
+}

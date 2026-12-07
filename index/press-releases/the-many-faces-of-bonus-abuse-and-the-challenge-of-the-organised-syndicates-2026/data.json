@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-many-faces-of-bonus-abuse-and-the-challenge-of-the-organised-syndicates-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-many-faces-of-bonus-abuse-and-the-challenge-of-the-organised-syndicates-2026/data.json",
+  "title": "The many faces of bonus abuse – and the challenge of the organised syndicates — CryptoCasinoMedia",
+  "description": "Bonus abuse has many faces – and operators that believe it can be managed as a standalone and sporadic problem are underestimating the scale of the problem, according to EveryMatrix’s Tetiana Dychenko and Stian Enger Pettersen.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/12/Fraud-Bonus-Abuse.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-many-faces-of-bonus-abuse-and-the-challenge-of-the-organised-syndicates-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The many faces of bonus abuse – and the challenge of the organised syndicates",
+        "description": "Bonus abuse has many faces – and operators that believe it can be managed as a standalone and sporadic problem are underestimating the scale of the problem, according to EveryMatrix’s Tetiana Dychenko and Stian Enger Pettersen.",
+        "datePublished": "2026-06-17T08:15:03Z",
+        "dateModified": "2026-06-17T08:15:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-many-faces-of-bonus-abuse-and-the-challenge-of-the-organised-syndicates-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/12/Fraud-Bonus-Abuse.jpg?v=3",
+          "caption": "The many faces of bonus abuse – and the challenge of the organised syndicates",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Bonus abuse has traditionally been viewed as an isolated player problem; a sporadic challenge conducted by standalone bad actors. However, the reality is that there are many faces of bonus abuse. Indeed, EveryMatrix , which has published a white paper on the issue, outlines four types of bonus abuser. A solo ‘bonus hunter’ uses throwaway accounts and quick cashouts with wagering loopholes, multi-accounting and bonus parking. The ‘sports trader’ exploits differences between bookmakers or bonus rollover rules to lock in risk-free profits with automated betting scripts and cross-book hedging. Meanwhile, the ‘insider’ is a marketing infiltrator who leverages traffic laundering, fake conversions and referral farming. However, it is the fourth profile – the ‘syndicate’ – that is of particular concern to operators. This opponent is organised, coordinated and able to circumvent systems on an industrial scale – from cash-out networks and identity spoofing to IP farming and bot armies. Leveraging AI and automation, such syndicates are increasingly sophisticated and technology-driven, and are thought to account for a significant proportion of the overall problem. Notably, fraud schemes are now the fastest-growing area of organised crime, according to Europol – and the transactions involved in the online betting and gaming space ensure it is ripe for targeting. “What begins as a minor issue can escalate into significant financial losses in a very short time”",
+        "dateline": "2026-06-17 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bonus abuse has traditionally been viewed as an isolated player problem; a sporadic challenge conducted by standalone bad actors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "However, the reality is that there are many faces of bonus abuse. Indeed, EveryMatrix , which has published a white paper on the issue, outlines four types of bonus abuser."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The many faces of bonus abuse – and the challenge of the organised syndicates",
+            "item": "https://cryptocasinomedia.com/press-releases/the-many-faces-of-bonus-abuse-and-the-challenge-of-the-organised-syndicates-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7169865",
+    "slug": "the-many-faces-of-bonus-abuse-and-the-challenge-of-the-organised-syndicates-2026",
+    "title": "The many faces of bonus abuse – and the challenge of the organised syndicates",
+    "publishedAt": "2026-06-17T08:15:03Z",
+    "modifiedAt": "2026-06-17T08:15:03Z",
+    "dateline": "2026-06-17 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/tech-innovation/fraud/many-faces-bonus-abuse/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/12/Fraud-Bonus-Abuse.jpg?v=3",
+    "excerpt": "Bonus abuse has many faces – and operators that believe it can be managed as a standalone and sporadic problem are underestimating the scale of the problem, according to EveryMatrix’s Tetiana Dychenko and Stian Enger Pettersen.",
+    "lede": "Bonus abuse has traditionally been viewed as an isolated player problem; a sporadic challenge conducted by standalone bad actors.",
+    "body": [
+      "Bonus abuse has traditionally been viewed as an isolated player problem; a sporadic challenge conducted by standalone bad actors.",
+      "However, the reality is that there are many faces of bonus abuse. Indeed, EveryMatrix , which has published a white paper on the issue, outlines four types of bonus abuser.",
+      "A solo ‘bonus hunter’ uses throwaway accounts and quick cashouts with wagering loopholes, multi-accounting and bonus parking. The ‘sports trader’ exploits differences between bookmakers or bonus rollover rules to lock in risk-free profits with automated betting scripts and cross-book hedging. Meanwhile, the ‘insider’ is a marketing infiltrator who leverages traffic laundering, fake conversions and referral farming.",
+      "However, it is the fourth profile – the ‘syndicate’ – that is of particular concern to operators. This opponent is organised, coordinated and able to circumvent systems on an industrial scale – from cash-out networks and identity spoofing to IP farming and bot armies.",
+      "Leveraging AI and automation, such syndicates are increasingly sophisticated and technology-driven, and are thought to account for a significant proportion of the overall problem. Notably, fraud schemes are now the fastest-growing area of organised crime, according to Europol – and the transactions involved in the online betting and gaming space ensure it is ripe for targeting.",
+      "“What begins as a minor issue can escalate into significant financial losses in a very short time”"
+    ]
+  }
+}

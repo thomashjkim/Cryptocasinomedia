@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nfl-and-midnite-take-a-punt-on-a-multi-year-deal-in-the-midst-of-leagues-annua-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nfl-and-midnite-take-a-punt-on-a-multi-year-deal-in-the-midst-of-leagues-annua-2026/data.json",
+  "title": "NFL and Midnite take a punt on a multi-year deal in the midst of league’s annual London trip — CryptoCasinoMedia",
+  "description": "UK-focused bookmaker Midnite has become the National Football League’s (NFL) sports betting partner across the UK and Ireland, agreeing a multi-year deal. The London-based challenger brand, which has been on an extensive sponsorship and marketing drive over th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/NFL.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nfl-and-midnite-take-a-punt-on-a-multi-year-deal-in-the-midst-of-leagues-annua-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NFL and Midnite take a punt on a multi-year deal in the midst of league’s annual London trip",
+        "description": "UK-focused bookmaker Midnite has become the National Football League’s (NFL) sports betting partner across the UK and Ireland, agreeing a multi-year deal. The London-based challenger brand, which has been on an extensive sponsorship and marketing drive over th",
+        "datePublished": "2026-10-08T09:00:00Z",
+        "dateModified": "2026-10-08T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nfl-and-midnite-take-a-punt-on-a-multi-year-deal-in-the-midst-of-leagues-annua-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/NFL.jpg?v=3",
+          "caption": "NFL and Midnite take a punt on a multi-year deal in the midst of league’s annual London trip",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "UK-focused bookmaker Midnite has become the National Football League ’s (NFL) sports betting partner across the UK and Ireland, agreeing a multi-year deal. The London-based challenger brand, which has been on an extensive sponsorship and marketing drive over the past year, will have exclusive access to a wide range of league rights, spanning broadcast, content, free-to-play, live games and fan engagement. The deal follows the return of NFL London for 2026, which kicked off this weekend at the Tottenham Hotspur Stadium when the Indianapolis Colts beat the Washington Commanders 30-13. The Philadelphia Eagles face the Jacksonville Jaguars this weekend (11 October) at the same stadium, before the Jaguars play the Houston Texans the weekend after (18 October) at Wembley Stadium . There are also plans for the competition to return to Dublin after it debuted at Croke Park last year. This makes the timing of the Midnite deal fitting, with the operator able to capitalise on any growing NFL hype across the UK and Ireland.",
+        "dateline": "2026-10-08 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK-focused bookmaker Midnite has become the National Football League ’s (NFL) sports betting partner across the UK and Ireland, agreeing a multi-year deal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The London-based challenger brand, which has been on an extensive sponsorship and marketing drive over the past year, will have exclusive access to a wide range of league rights, spanning broadcast, content, free-to-play, live games and fan engagement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NFL and Midnite take a punt on a multi-year deal in the midst of league’s annual London trip",
+            "item": "https://cryptocasinomedia.com/press-releases/nfl-and-midnite-take-a-punt-on-a-multi-year-deal-in-the-midst-of-leagues-annua-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51924213",
+    "slug": "nfl-and-midnite-take-a-punt-on-a-multi-year-deal-in-the-midst-of-leagues-annua-2026",
+    "title": "NFL and Midnite take a punt on a multi-year deal in the midst of league’s annual London trip",
+    "publishedAt": "2026-10-08T09:00:00Z",
+    "modifiedAt": "2026-10-08T09:00:00Z",
+    "dateline": "2026-10-08 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/08/midnite-nfl-partnership/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/NFL.jpg?v=3",
+    "excerpt": "UK-focused bookmaker Midnite has become the National Football League’s (NFL) sports betting partner across the UK and Ireland, agreeing a multi-year deal. The London-based challenger brand, which has been on an extensive sponsorship and marketing drive over th",
+    "lede": "UK-focused bookmaker Midnite has become the National Football League ’s (NFL) sports betting partner across the UK and Ireland, agreeing a multi-year deal.",
+    "body": [
+      "UK-focused bookmaker Midnite has become the National Football League ’s (NFL) sports betting partner across the UK and Ireland, agreeing a multi-year deal.",
+      "The London-based challenger brand, which has been on an extensive sponsorship and marketing drive over the past year, will have exclusive access to a wide range of league rights, spanning broadcast, content, free-to-play, live games and fan engagement.",
+      "The deal follows the return of NFL London for 2026, which kicked off this weekend at the Tottenham Hotspur Stadium when the Indianapolis Colts beat the Washington Commanders 30-13.",
+      "The Philadelphia Eagles face the Jacksonville Jaguars this weekend (11 October) at the same stadium, before the Jaguars play the Houston Texans the weekend after (18 October) at Wembley Stadium .",
+      "There are also plans for the competition to return to Dublin after it debuted at Croke Park last year.",
+      "This makes the timing of the Midnite deal fitting, with the operator able to capitalise on any growing NFL hype across the UK and Ireland."
+    ]
+  }
+}

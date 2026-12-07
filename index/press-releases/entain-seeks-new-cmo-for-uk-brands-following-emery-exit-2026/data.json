@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-seeks-new-cmo-for-uk-brands-following-emery-exit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-seeks-new-cmo-for-uk-brands-following-emery-exit-2026/data.json",
+  "title": "Entain seeks new CMO for UK brands following Emery exit — CryptoCasinoMedia",
+  "description": "Entain Plc has confirmed the departure of Charlotte Emery as Chief Marketing Officer for its UK brands, with the FTSE 250 gambling group launching an executive search for her successor. The new CMO will oversee the strategic direction of marketing, media plann",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Charlotte_Emery.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-seeks-new-cmo-for-uk-brands-following-emery-exit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain seeks new CMO for UK brands following Emery exit",
+        "description": "Entain Plc has confirmed the departure of Charlotte Emery as Chief Marketing Officer for its UK brands, with the FTSE 250 gambling group launching an executive search for her successor. The new CMO will oversee the strategic direction of marketing, media plann",
+        "datePublished": "2026-07-21T08:56:28Z",
+        "dateModified": "2026-07-21T08:56:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-seeks-new-cmo-for-uk-brands-following-emery-exit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Charlotte_Emery.jpg?v=3",
+          "caption": "Entain seeks new CMO for UK brands following Emery exit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Entain Plc has confirmed the departure of Charlotte Emery as Chief Marketing Officer for its UK brands, with the FTSE 250 gambling group launching an executive search for her successor. The new CMO will oversee the strategic direction of marketing, media planning and brand development across Entain’s UK portfolio, including flagship brands Ladbrokes, Coral, Gala and Foxy Bingo. Emery departs on mutually agreed terms, with Entain thanking her for leading a series of high-profile marketing initiatives during her two-year tenure. Among her most significant projects was the overhaul of Entain’s UK agency roster. In June 2025, the group appointed Atomic London as Ladbrokes’ lead creative agency following a competitive review overseen by Emery. Later in 2025, Entain concluded a review of its estimated £90m UK and Ireland media account, appointing PHD (Omnicom Media Group) to replace long-standing incumbent the7stars across Ladbrokes, Coral, Gala and Foxy Bingo. A dedicated athlete, Emery made national headlines in 2025 as one of the amateur jockeys selected to ride in the Markel Magnolia Cup at Glorious Goodwood. Her fundraising campaign, supported by Coral UK, helped raise more than £56,000 for The King’s Trust International, funding education and training programmes for young women in the world’s poorest communities.",
+        "dateline": "2026-07-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain Plc has confirmed the departure of Charlotte Emery as Chief Marketing Officer for its UK brands, with the FTSE 250 gambling group launching an executive search for her successor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new CMO will oversee the strategic direction of marketing, media planning and brand development across Entain’s UK portfolio, including flagship brands Ladbrokes, Coral, Gala and Foxy Bingo."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain seeks new CMO for UK brands following Emery exit",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-seeks-new-cmo-for-uk-brands-following-emery-exit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-72114389",
+    "slug": "entain-seeks-new-cmo-for-uk-brands-following-emery-exit-2026",
+    "title": "Entain seeks new CMO for UK brands following Emery exit",
+    "publishedAt": "2026-07-21T08:56:28Z",
+    "modifiedAt": "2026-07-21T08:56:28Z",
+    "dateline": "2026-07-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/07/21/entain-emery-exit/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Charlotte_Emery.jpg?v=3",
+    "excerpt": "Entain Plc has confirmed the departure of Charlotte Emery as Chief Marketing Officer for its UK brands, with the FTSE 250 gambling group launching an executive search for her successor. The new CMO will oversee the strategic direction of marketing, media plann",
+    "lede": "Entain Plc has confirmed the departure of Charlotte Emery as Chief Marketing Officer for its UK brands, with the FTSE 250 gambling group launching an executive search for her successor.",
+    "body": [
+      "Entain Plc has confirmed the departure of Charlotte Emery as Chief Marketing Officer for its UK brands, with the FTSE 250 gambling group launching an executive search for her successor.",
+      "The new CMO will oversee the strategic direction of marketing, media planning and brand development across Entain’s UK portfolio, including flagship brands Ladbrokes, Coral, Gala and Foxy Bingo.",
+      "Emery departs on mutually agreed terms, with Entain thanking her for leading a series of high-profile marketing initiatives during her two-year tenure.",
+      "Among her most significant projects was the overhaul of Entain’s UK agency roster. In June 2025, the group appointed Atomic London as Ladbrokes’ lead creative agency following a competitive review overseen by Emery.",
+      "Later in 2025, Entain concluded a review of its estimated £90m UK and Ireland media account, appointing PHD (Omnicom Media Group) to replace long-standing incumbent the7stars across Ladbrokes, Coral, Gala and Foxy Bingo.",
+      "A dedicated athlete, Emery made national headlines in 2025 as one of the amateur jockeys selected to ride in the Markel Magnolia Cup at Glorious Goodwood. Her fundraising campaign, supported by Coral UK, helped raise more than £56,000 for The King’s Trust International, funding education and training programmes for young women in the world’s poorest communities."
+    ]
+  }
+}

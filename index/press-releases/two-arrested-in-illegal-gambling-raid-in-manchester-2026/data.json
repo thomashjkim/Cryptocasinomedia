@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/two-arrested-in-illegal-gambling-raid-in-manchester-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/two-arrested-in-illegal-gambling-raid-in-manchester-2026/data.json",
+  "title": "Two arrested in illegal gambling raid in Manchester — CryptoCasinoMedia",
+  "description": "A joint operation saw a suspected unlicensed gambling venue raided last week, with police seizing cash and gambling equipment.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/manchester-street-view.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/two-arrested-in-illegal-gambling-raid-in-manchester-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Two arrested in illegal gambling raid in Manchester",
+        "description": "A joint operation saw a suspected unlicensed gambling venue raided last week, with police seizing cash and gambling equipment.",
+        "datePublished": "2026-06-01T12:45:40Z",
+        "dateModified": "2026-06-01T12:45:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/two-arrested-in-illegal-gambling-raid-in-manchester-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/manchester-street-view.jpg?v=3",
+          "caption": "Two arrested in illegal gambling raid in Manchester",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Two people were arrested during a coordinated enforcement operation targeting an alleged unlicensed gambling venue on Chester Road in Manchester city centre last week. Officers from the Greater Manchester Police ‘s City of Manchester team carried out the raid on 28 May alongside representatives from the Gambling Commission and Manchester City Council’s licensing team. A 33‑year‑old man and a 66‑year‑old woman were detained on suspicion of offences under the Gambling Act 2005 and the Licensing Act 2003. Police reported that gambling tables, chips, records, account books, alcohol and other material were found at the premises. Cash and mobile phones were seized. Specialist investigators from the force’s Financial Crime and Money Laundering teams are supporting the inquiry. “Illegal gambling can cause many issues – from disputes about cash to money laundering – and it is important that we shut them down whenever we come across them,” said PC Nial Vivian of the incident. Greater Manchester Police and partner bodies said they conducted the visit as part of “partnership enforcement activity”.",
+        "dateline": "2026-06-01 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two people were arrested during a coordinated enforcement operation targeting an alleged unlicensed gambling venue on Chester Road in Manchester city centre last week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Officers from the Greater Manchester Police ‘s City of Manchester team carried out the raid on 28 May alongside representatives from the Gambling Commission and Manchester City Council’s licensing team."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Two arrested in illegal gambling raid in Manchester",
+            "item": "https://cryptocasinomedia.com/press-releases/two-arrested-in-illegal-gambling-raid-in-manchester-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14891189",
+    "slug": "two-arrested-in-illegal-gambling-raid-in-manchester-2026",
+    "title": "Two arrested in illegal gambling raid in Manchester",
+    "publishedAt": "2026-06-01T12:45:40Z",
+    "modifiedAt": "2026-06-01T12:45:40Z",
+    "dateline": "2026-06-01 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/two-arrested-illegal-gambling-raid-manchester/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/manchester-street-view.jpg?v=3",
+    "excerpt": "A joint operation saw a suspected unlicensed gambling venue raided last week, with police seizing cash and gambling equipment.",
+    "lede": "Two people were arrested during a coordinated enforcement operation targeting an alleged unlicensed gambling venue on Chester Road in Manchester city centre last week.",
+    "body": [
+      "Two people were arrested during a coordinated enforcement operation targeting an alleged unlicensed gambling venue on Chester Road in Manchester city centre last week.",
+      "Officers from the Greater Manchester Police ‘s City of Manchester team carried out the raid on 28 May alongside representatives from the Gambling Commission and Manchester City Council’s licensing team.",
+      "A 33‑year‑old man and a 66‑year‑old woman were detained on suspicion of offences under the Gambling Act 2005 and the Licensing Act 2003.",
+      "Police reported that gambling tables, chips, records, account books, alcohol and other material were found at the premises. Cash and mobile phones were seized. Specialist investigators from the force’s Financial Crime and Money Laundering teams are supporting the inquiry.",
+      "“Illegal gambling can cause many issues – from disputes about cash to money laundering – and it is important that we shut them down whenever we come across them,” said PC Nial Vivian of the incident.",
+      "Greater Manchester Police and partner bodies said they conducted the visit as part of “partnership enforcement activity”."
+    ]
+  }
+}

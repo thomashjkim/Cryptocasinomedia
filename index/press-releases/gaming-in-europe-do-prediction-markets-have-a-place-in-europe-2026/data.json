@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gaming-in-europe-do-prediction-markets-have-a-place-in-europe-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-in-europe-do-prediction-markets-have-a-place-in-europe-2026/data.json",
+  "title": "Gaming in Europe: Do prediction markets have a place in Europe? — CryptoCasinoMedia",
+  "description": "Prediction markets were placed front and centre at the latest Gaming in Europe webinar, with a panel of legal and gambling experts setting the record straight about the medium’s place in the local market. Platforms like Kalshi and Polymarket have caused a stir",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/09/Amelco-entering-Europe.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gaming-in-europe-do-prediction-markets-have-a-place-in-europe-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gaming in Europe: Do prediction markets have a place in Europe?",
+        "description": "Prediction markets were placed front and centre at the latest Gaming in Europe webinar, with a panel of legal and gambling experts setting the record straight about the medium’s place in the local market. Platforms like Kalshi and Polymarket have caused a stir",
+        "datePublished": "2026-07-06T08:30:00Z",
+        "dateModified": "2026-07-06T08:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gaming-in-europe-do-prediction-markets-have-a-place-in-europe-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/09/Amelco-entering-Europe.jpg?v=3",
+          "caption": "Gaming in Europe: Do prediction markets have a place in Europe?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Prediction markets were placed front and centre at the latest Gaming in Europe webinar, with a panel of legal and gambling experts setting the record straight about the medium’s place in the local market. Platforms like Kalshi and Polymarket have caused a stir across the regulated gambling sector over the past few years. Many believe that their offer is not much different from sports betting, but prediction market platforms have remained adamant that they are event contracts instead. In their home market back in the US, these products are regulated by the Commodity Futures Trading Commission (CFTC) as financial investments. In Europe, however, regulators have taken a more staunch stance, branding predictions as a gambling product – therefore banning prediction platforms until they acquire the relevant licence. Such is the case with Spain. But that still hasn’t stopped the conversation from taking place among local gambling stakeholders. The latest panel was hosted by Josh Hodgson , Chief Operating Officer (COO) at H2 Gambling Capital , as well as Camille Gonzálvez , iGaming Lawyer, and Xavi Munoz Bellvehí , Managing Partner – both part of law firm ECIJA . To put the global growth of prediction markets into perspective, Hodgson highlighted that the total volume of the vertical reached around $77bn (£57.3bn) in Q1 2026 – more than 10 times in growth over the last 12 months. Half of all transaction volume came from sports predictions, standing at $40bn and up from the $3.3bn reported in Q1 2025.",
+        "dateline": "2026-07-06 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets were placed front and centre at the latest Gaming in Europe webinar, with a panel of legal and gambling experts setting the record straight about the medium’s place in the local market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Platforms like Kalshi and Polymarket have caused a stir across the regulated gambling sector over the past few years. Many believe that their offer is not much different from sports betting, but prediction market platforms have remained adamant that they are event contracts instead."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gaming in Europe: Do prediction markets have a place in Europe?",
+            "item": "https://cryptocasinomedia.com/press-releases/gaming-in-europe-do-prediction-markets-have-a-place-in-europe-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80351337",
+    "slug": "gaming-in-europe-do-prediction-markets-have-a-place-in-europe-2026",
+    "title": "Gaming in Europe: Do prediction markets have a place in Europe?",
+    "publishedAt": "2026-07-06T08:30:00Z",
+    "modifiedAt": "2026-07-06T08:30:00Z",
+    "dateline": "2026-07-06 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/07/06/prediction-markets-europe/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/09/Amelco-entering-Europe.jpg?v=3",
+    "excerpt": "Prediction markets were placed front and centre at the latest Gaming in Europe webinar, with a panel of legal and gambling experts setting the record straight about the medium’s place in the local market. Platforms like Kalshi and Polymarket have caused a stir",
+    "lede": "Prediction markets were placed front and centre at the latest Gaming in Europe webinar, with a panel of legal and gambling experts setting the record straight about the medium’s place in the local market.",
+    "body": [
+      "Prediction markets were placed front and centre at the latest Gaming in Europe webinar, with a panel of legal and gambling experts setting the record straight about the medium’s place in the local market.",
+      "Platforms like Kalshi and Polymarket have caused a stir across the regulated gambling sector over the past few years. Many believe that their offer is not much different from sports betting, but prediction market platforms have remained adamant that they are event contracts instead.",
+      "In their home market back in the US, these products are regulated by the Commodity Futures Trading Commission (CFTC) as financial investments. In Europe, however, regulators have taken a more staunch stance, branding predictions as a gambling product – therefore banning prediction platforms until they acquire the relevant licence. Such is the case with Spain.",
+      "But that still hasn’t stopped the conversation from taking place among local gambling stakeholders. The latest panel was hosted by Josh Hodgson , Chief Operating Officer (COO) at H2 Gambling Capital , as well as Camille Gonzálvez , iGaming Lawyer, and Xavi Munoz Bellvehí , Managing Partner – both part of law firm ECIJA .",
+      "To put the global growth of prediction markets into perspective, Hodgson highlighted that the total volume of the vertical reached around $77bn (£57.3bn) in Q1 2026 – more than 10 times in growth over the last 12 months.",
+      "Half of all transaction volume came from sports predictions, standing at $40bn and up from the $3.3bn reported in Q1 2025."
+    ]
+  }
+}

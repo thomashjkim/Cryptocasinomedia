@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fdj-united-reports-45-revenue-dip-as-uk-and-netherlands-markets-struggle-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-united-reports-45-revenue-dip-as-uk-and-netherlands-markets-struggle-2026/data.json",
+  "title": "FDJ United reports 4.5% revenue dip as UK and Netherlands markets struggle — CryptoCasinoMedia",
+  "description": "FDJ United has reported a 4.5% year-on-year revenue drop for the first half of 2026, citing “challenging” and “difficult” circumstances in the Netherlands and the UK weighing on performance. Revenue for H1 2026 fell to €1.782bn (£1.528bn) from €1.867bn in the ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/FDJ-United.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fdj-united-reports-45-revenue-dip-as-uk-and-netherlands-markets-struggle-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FDJ United reports 4.5% revenue dip as UK and Netherlands markets struggle",
+        "description": "FDJ United has reported a 4.5% year-on-year revenue drop for the first half of 2026, citing “challenging” and “difficult” circumstances in the Netherlands and the UK weighing on performance. Revenue for H1 2026 fell to €1.782bn (£1.528bn) from €1.867bn in the ",
+        "datePublished": "2026-07-30T08:30:00Z",
+        "dateModified": "2026-07-30T08:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fdj-united-reports-45-revenue-dip-as-uk-and-netherlands-markets-struggle-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/FDJ-United.jpg?v=3",
+          "caption": "FDJ United reports 4.5% revenue dip as UK and Netherlands markets struggle",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "FDJ United has reported a 4.5% year-on-year revenue drop for the first half of 2026, citing “challenging” and “difficult” circumstances in the Netherlands and the UK weighing on performance. Revenue for H1 2026 fell to €1.782bn (£1.528bn) from €1.867bn in the first half of 2025, as gross gaming revenue (GGR) also dipped 1.3% from €4.37bn to €4.314bn. The France-headquartered, Paris Euronext -listed firm also saw adjusted net profit plummet by 19% to €180 though this was impacted by a €20m exceptional tax contribution on large companies. On the back of the results, FDJ has launched a review of its market portfolio within its online betting and gaming business units, as well as its non-core assets. For that unit, GGR remained stable at €702m, though revenue declined 7.4% to €431m, which FDJ attributed entirely due to the cumulative tax hikes in France, the UK, the Netherlands and Romania. Q2 revenue showed a 2.4% increase over Q1, aided by the Champions League and 2026 World Cup , the latter of which generated over €700m in stakes for the group.",
+        "dateline": "2026-07-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FDJ United has reported a 4.5% year-on-year revenue drop for the first half of 2026, citing “challenging” and “difficult” circumstances in the Netherlands and the UK weighing on performance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Revenue for H1 2026 fell to €1.782bn (£1.528bn) from €1.867bn in the first half of 2025, as gross gaming revenue (GGR) also dipped 1.3% from €4.37bn to €4.314bn."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FDJ United reports 4.5% revenue dip as UK and Netherlands markets struggle",
+            "item": "https://cryptocasinomedia.com/press-releases/fdj-united-reports-45-revenue-dip-as-uk-and-netherlands-markets-struggle-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55621977",
+    "slug": "fdj-united-reports-45-revenue-dip-as-uk-and-netherlands-markets-struggle-2026",
+    "title": "FDJ United reports 4.5% revenue dip as UK and Netherlands markets struggle",
+    "publishedAt": "2026-07-30T08:30:00Z",
+    "modifiedAt": "2026-07-30T08:30:00Z",
+    "dateline": "2026-07-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/30/fdj-united-h1-results/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/FDJ-United.jpg?v=3",
+    "excerpt": "FDJ United has reported a 4.5% year-on-year revenue drop for the first half of 2026, citing “challenging” and “difficult” circumstances in the Netherlands and the UK weighing on performance. Revenue for H1 2026 fell to €1.782bn (£1.528bn) from €1.867bn in the ",
+    "lede": "FDJ United has reported a 4.5% year-on-year revenue drop for the first half of 2026, citing “challenging” and “difficult” circumstances in the Netherlands and the UK weighing on performance.",
+    "body": [
+      "FDJ United has reported a 4.5% year-on-year revenue drop for the first half of 2026, citing “challenging” and “difficult” circumstances in the Netherlands and the UK weighing on performance.",
+      "Revenue for H1 2026 fell to €1.782bn (£1.528bn) from €1.867bn in the first half of 2025, as gross gaming revenue (GGR) also dipped 1.3% from €4.37bn to €4.314bn.",
+      "The France-headquartered, Paris Euronext -listed firm also saw adjusted net profit plummet by 19% to €180 though this was impacted by a €20m exceptional tax contribution on large companies.",
+      "On the back of the results, FDJ has launched a review of its market portfolio within its online betting and gaming business units, as well as its non-core assets.",
+      "For that unit, GGR remained stable at €702m, though revenue declined 7.4% to €431m, which FDJ attributed entirely due to the cumulative tax hikes in France, the UK, the Netherlands and Romania.",
+      "Q2 revenue showed a 2.4% increase over Q1, aided by the Champions League and 2026 World Cup , the latter of which generated over €700m in stakes for the group."
+    ]
+  }
+}

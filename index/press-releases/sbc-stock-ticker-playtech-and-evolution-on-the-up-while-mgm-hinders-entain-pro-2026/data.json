@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/data.json",
+  "title": "SBC Stock Ticker: Playtech and Evolution on the up while MGM hinders Entain progress — CryptoCasinoMedia",
+  "description": "SBC News takes a look at some of the biggest moves in July for gambling PLCs, as there were notable movements at Playtech, Evolution and Entain among others. It’s that time of the year again – Q2 and H1 results are flooding in across the gambling industry, as ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/06/SBC-Stock-Ticker-visual.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Stock Ticker: Playtech and Evolution on the up while MGM hinders Entain progress",
+        "description": "SBC News takes a look at some of the biggest moves in July for gambling PLCs, as there were notable movements at Playtech, Evolution and Entain among others. It’s that time of the year again – Q2 and H1 results are flooding in across the gambling industry, as ",
+        "datePublished": "2026-08-03T09:05:00Z",
+        "dateModified": "2026-08-03T09:05:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/06/SBC-Stock-Ticker-visual.jpg?v=3",
+          "caption": "SBC Stock Ticker: Playtech and Evolution on the up while MGM hinders Entain progress",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC News takes a look at some of the biggest moves in July for gambling PLCs, as there were notable movements at Playtech, Evolution and Entain among others. It’s that time of the year again – Q2 and H1 results are flooding in across the gambling industry, as onlookers get their first insights into the impact of the said-to-be record-breaking 2026 World Cup . From what we’ve seen so far, it hasn’t exactly been groundbreaking for operators – though Spanish giant CIRSA did reveal that sports betting turnover increased by 10.8% year-on-year. It was actually suppliers that saw major share price boosts in July, as Evolution and Playtech – two businesses currently embroiled in an ongoing dispute – rose by 10.03% and 18.22% respectively. For Playtech, a big jump came after a H1 trading update announced on 9 July. The LSE -listed firm reported “continued strength in Mexico and Colombia” and “excellent performance” in the US.",
+        "dateline": "2026-08-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC News takes a look at some of the biggest moves in July for gambling PLCs, as there were notable movements at Playtech, Evolution and Entain among others."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s that time of the year again – Q2 and H1 results are flooding in across the gambling industry, as onlookers get their first insights into the impact of the said-to-be record-breaking 2026 World Cup ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Stock Ticker: Playtech and Evolution on the up while MGM hinders Entain progress",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66488301",
+    "slug": "sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026",
+    "title": "SBC Stock Ticker: Playtech and Evolution on the up while MGM hinders Entain progress",
+    "publishedAt": "2026-08-03T09:05:00Z",
+    "modifiedAt": "2026-08-03T09:05:00Z",
+    "dateline": "2026-08-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/08/03/sbc-stock-ticker-july-playtech-evolution-rise/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/06/SBC-Stock-Ticker-visual.jpg?v=3",
+    "excerpt": "SBC News takes a look at some of the biggest moves in July for gambling PLCs, as there were notable movements at Playtech, Evolution and Entain among others. It’s that time of the year again – Q2 and H1 results are flooding in across the gambling industry, as ",
+    "lede": "SBC News takes a look at some of the biggest moves in July for gambling PLCs, as there were notable movements at Playtech, Evolution and Entain among others.",
+    "body": [
+      "SBC News takes a look at some of the biggest moves in July for gambling PLCs, as there were notable movements at Playtech, Evolution and Entain among others.",
+      "It’s that time of the year again – Q2 and H1 results are flooding in across the gambling industry, as onlookers get their first insights into the impact of the said-to-be record-breaking 2026 World Cup .",
+      "From what we’ve seen so far, it hasn’t exactly been groundbreaking for operators – though Spanish giant CIRSA did reveal that sports betting turnover increased by 10.8% year-on-year.",
+      "It was actually suppliers that saw major share price boosts in July, as Evolution and Playtech – two businesses currently embroiled in an ongoing dispute – rose by 10.03% and 18.22% respectively.",
+      "For Playtech, a big jump came after a H1 trading update announced on 9 July.",
+      "The LSE -listed firm reported “continued strength in Mexico and Colombia” and “excellent performance” in the US."
+    ]
+  }
+}

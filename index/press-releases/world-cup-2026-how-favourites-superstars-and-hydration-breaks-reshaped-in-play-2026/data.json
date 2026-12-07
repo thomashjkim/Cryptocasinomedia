@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/world-cup-2026-how-favourites-superstars-and-hydration-breaks-reshaped-in-play-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-2026-how-favourites-superstars-and-hydration-breaks-reshaped-in-play-2026/data.json",
+  "title": "World Cup 2026: how favourites, superstars and hydration breaks reshaped in-play betting — CryptoCasinoMedia",
+  "description": "After 104 games and 308 goals, Spain lifted the trophy triumphantly at the end of the biggest World Cup in the tournament’s history. With 48 teams and more fixtures than any edition before it, the 2026 tournament was billed as one of the largest betting events",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a68cf48867b4-6ae0734b61ea5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/world-cup-2026-how-favourites-superstars-and-hydration-breaks-reshaped-in-play-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "World Cup 2026: how favourites, superstars and hydration breaks reshaped in-play betting",
+        "description": "After 104 games and 308 goals, Spain lifted the trophy triumphantly at the end of the biggest World Cup in the tournament’s history. With 48 teams and more fixtures than any edition before it, the 2026 tournament was billed as one of the largest betting events",
+        "datePublished": "2026-07-28T15:48:15Z",
+        "dateModified": "2026-07-28T15:48:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/world-cup-2026-how-favourites-superstars-and-hydration-breaks-reshaped-in-play-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a68cf48867b4-6ae0734b61ea5.jpg?v=3",
+          "caption": "World Cup 2026: how favourites, superstars and hydration breaks reshaped in-play betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "After 104 games and 308 goals, Spain lifted the trophy triumphantly at the end of the biggest World Cup in the tournament’s history. With 48 teams and more fixtures than any edition before it, the 2026 tournament was billed as one of the largest betting events on the sporting calendar. But how did trading actually play out, and did the top seeds making it deep into the tournament help or hurt operators? On this episode of iGaming Daily, supported by OptiMove , host Charlie Horner is joined by EveryMatrix Head of Trading Mark Wilson to break down what five weeks of World Cup trading revealed about modern football betting. Wilson was unequivocal on the scale of the event: “You can’t really compare it,” he said of the five-week concentration of fixtures, noting that one-off matches such as the Super Bowl, the Champions League final or the Grand National can produce huge single-day volumes, but nothing sustains attention quite like a World Cup, where “every game has its own time” and “there’s complete focus on every match.” With the top four FIFA-ranked sides progressing to the semi-finals, and two of the top four seeds meeting in the final, this was on paper a chalk-heavy tournament for punters. Wilson conceded the result “went against us in terms of the amount of favourites winning,” but pointed to shocks along the way, most notably Spain’s early scare against Cape Verde, as evidence that operators still had plenty to work with.",
+        "dateline": "2026-07-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After 104 games and 308 goals, Spain lifted the trophy triumphantly at the end of the biggest World Cup in the tournament’s history."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With 48 teams and more fixtures than any edition before it, the 2026 tournament was billed as one of the largest betting events on the sporting calendar. But how did trading actually play out, and did the top seeds making it deep into the tournament help or hurt operators?"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "World Cup 2026: how favourites, superstars and hydration breaks reshaped in-play betting",
+            "item": "https://cryptocasinomedia.com/press-releases/world-cup-2026-how-favourites-superstars-and-hydration-breaks-reshaped-in-play-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43316225",
+    "slug": "world-cup-2026-how-favourites-superstars-and-hydration-breaks-reshaped-in-play-2026",
+    "title": "World Cup 2026: how favourites, superstars and hydration breaks reshaped in-play betting",
+    "publishedAt": "2026-07-28T15:48:15Z",
+    "modifiedAt": "2026-07-28T15:48:15Z",
+    "dateline": "2026-07-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/07/28/world-cup-2026-how-favourites-superstars-and-hydration-breaks-reshaped-in-play-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a68cf48867b4-6ae0734b61ea5.jpg?v=3",
+    "excerpt": "After 104 games and 308 goals, Spain lifted the trophy triumphantly at the end of the biggest World Cup in the tournament’s history. With 48 teams and more fixtures than any edition before it, the 2026 tournament was billed as one of the largest betting events",
+    "lede": "After 104 games and 308 goals, Spain lifted the trophy triumphantly at the end of the biggest World Cup in the tournament’s history.",
+    "body": [
+      "After 104 games and 308 goals, Spain lifted the trophy triumphantly at the end of the biggest World Cup in the tournament’s history.",
+      "With 48 teams and more fixtures than any edition before it, the 2026 tournament was billed as one of the largest betting events on the sporting calendar. But how did trading actually play out, and did the top seeds making it deep into the tournament help or hurt operators?",
+      "On this episode of iGaming Daily, supported by OptiMove , host Charlie Horner is joined by EveryMatrix Head of Trading Mark Wilson to break down what five weeks of World Cup trading revealed about modern football betting.",
+      "Wilson was unequivocal on the scale of the event: “You can’t really compare it,” he said of the five-week concentration of fixtures, noting that one-off matches such as the Super Bowl, the Champions League final or the Grand National can produce huge single-day volumes, but nothing sustains attention quite like a World Cup, where “every game has its own time” and “there’s complete focus on every match.”",
+      "With the top four FIFA-ranked sides progressing to the semi-finals, and two of the top four seeds meeting in the final, this was on paper a chalk-heavy tournament for punters.",
+      "Wilson conceded the result “went against us in terms of the amount of favourites winning,” but pointed to shocks along the way, most notably Spain’s early scare against Cape Verde, as evidence that operators still had plenty to work with."
+    ]
+  }
+}

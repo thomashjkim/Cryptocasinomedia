@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-launches-powerball-uk-as-next-phase-of-national-lottery-revamp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-launches-powerball-uk-as-next-phase-of-national-lottery-revamp-2026/data.json",
+  "title": "Allwyn launches Powerball UK as next phase of National Lottery revamp — CryptoCasinoMedia",
+  "description": "The hugely popular US lottery format of Powerball has landed in the UK as National Lottery operator Allwyn gets long-held plans in motion. Launching Powerball in the UK forms part of Allwyn UK’s strategy to revamp and expand the National Lottery with the end g",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Powerball-lands-in-UK-villiage.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-launches-powerball-uk-as-next-phase-of-national-lottery-revamp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn launches Powerball UK as next phase of National Lottery revamp",
+        "description": "The hugely popular US lottery format of Powerball has landed in the UK as National Lottery operator Allwyn gets long-held plans in motion. Launching Powerball in the UK forms part of Allwyn UK’s strategy to revamp and expand the National Lottery with the end g",
+        "datePublished": "2026-07-21T14:00:00Z",
+        "dateModified": "2026-07-21T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-launches-powerball-uk-as-next-phase-of-national-lottery-revamp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Powerball-lands-in-UK-villiage.jpg?v=3",
+          "caption": "Allwyn launches Powerball UK as next phase of National Lottery revamp",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The hugely popular US lottery format of Powerball has landed in the UK as National Lottery operator Allwyn gets long-held plans in motion. Launching Powerball in the UK forms part of Allwyn UK’s strategy to revamp and expand the National Lottery with the end goal of doubling weekly returns to good causes by 2034. The first retail ticket was sold at the Sewell on the Go shop in Pocklington, Yorkshire, just after 5am on Tuesday 21 July. The first online ticket was bought on the National Lottery app by a Brighton player at 5:54am. The first Powerball draw will take place on Thursday 23 July. The cut-off to buy tickets to enter the draw is 11:55pm Wednesday 22 July. In the US, Powerball essentially functions as a ‘National Lottery’ with the prize draw being multi-state, while other lottery games are operated by state lotteries. The game’s biggest selling point is its huge jackpot potential. The UK version will see a £4 Powerball ticket enter players into an estimated £300m jackpot.",
+        "dateline": "2026-07-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The hugely popular US lottery format of Powerball has landed in the UK as National Lottery operator Allwyn gets long-held plans in motion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Launching Powerball in the UK forms part of Allwyn UK’s strategy to revamp and expand the National Lottery with the end goal of doubling weekly returns to good causes by 2034."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn launches Powerball UK as next phase of National Lottery revamp",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-launches-powerball-uk-as-next-phase-of-national-lottery-revamp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-93748392",
+    "slug": "allwyn-launches-powerball-uk-as-next-phase-of-national-lottery-revamp-2026",
+    "title": "Allwyn launches Powerball UK as next phase of National Lottery revamp",
+    "publishedAt": "2026-07-21T14:00:00Z",
+    "modifiedAt": "2026-07-21T14:00:00Z",
+    "dateline": "2026-07-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/07/21/powerball-uk-lottery-launch/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Powerball-lands-in-UK-villiage.jpg?v=3",
+    "excerpt": "The hugely popular US lottery format of Powerball has landed in the UK as National Lottery operator Allwyn gets long-held plans in motion. Launching Powerball in the UK forms part of Allwyn UK’s strategy to revamp and expand the National Lottery with the end g",
+    "lede": "The hugely popular US lottery format of Powerball has landed in the UK as National Lottery operator Allwyn gets long-held plans in motion.",
+    "body": [
+      "The hugely popular US lottery format of Powerball has landed in the UK as National Lottery operator Allwyn gets long-held plans in motion.",
+      "Launching Powerball in the UK forms part of Allwyn UK’s strategy to revamp and expand the National Lottery with the end goal of doubling weekly returns to good causes by 2034.",
+      "The first retail ticket was sold at the Sewell on the Go shop in Pocklington, Yorkshire, just after 5am on Tuesday 21 July. The first online ticket was bought on the National Lottery app by a Brighton player at 5:54am.",
+      "The first Powerball draw will take place on Thursday 23 July. The cut-off to buy tickets to enter the draw is 11:55pm Wednesday 22 July.",
+      "In the US, Powerball essentially functions as a ‘National Lottery’ with the prize draw being multi-state, while other lottery games are operated by state lotteries. The game’s biggest selling point is its huge jackpot potential.",
+      "The UK version will see a £4 Powerball ticket enter players into an estimated £300m jackpot."
+    ]
+  }
+}

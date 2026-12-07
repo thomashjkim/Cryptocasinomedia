@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michigan-utah-prediction-market-hearings-headline-this-weeks-gambling-stories-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-utah-prediction-market-hearings-headline-this-weeks-gambling-stories-2026/data.json",
+  "title": "Michigan, Utah Prediction Market Hearings Headline This Week’s Gambling Stories to Watch — CryptoCasinoMedia",
+  "description": "Prediction market litigation will again dominate the week, with hearings scheduled in Michigan and Utah and several major filing deadlines approaching. Several key prediction market cases return to court this week, with key hearings scheduled in Michigan and U",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/stories-to-watch-gambling-industry-roundup-june-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michigan-utah-prediction-market-hearings-headline-this-weeks-gambling-stories-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michigan, Utah Prediction Market Hearings Headline This Week’s Gambling Stories to Watch",
+        "description": "Prediction market litigation will again dominate the week, with hearings scheduled in Michigan and Utah and several major filing deadlines approaching. Several key prediction market cases return to court this week, with key hearings scheduled in Michigan and U",
+        "datePublished": "2026-06-22T09:08:24Z",
+        "dateModified": "2026-06-22T09:08:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michigan-utah-prediction-market-hearings-headline-this-weeks-gambling-stories-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/stories-to-watch-gambling-industry-roundup-june-.jpg?v=3",
+          "caption": "Michigan, Utah Prediction Market Hearings Headline This Week’s Gambling Stories to Watch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Prediction market litigation will again dominate the week, with hearings scheduled in Michigan and Utah and several major filing deadlines approaching. Several key prediction market cases return to court this week, with key hearings scheduled in Michigan and Utah. Elsewhere, the fallout from Brendan Sorsby’s gambling case continues, Indiana regulators will discuss college prop bets, and Pennsylvania lawmakers face renewed pressure to address skill games following last week’s state Supreme Court ruling. Here are the gambling stories to watch this week. In Michigan, a federal judge will hear arguments in Coinbase’s motion for a preliminary injunction against state officials on June 24. The hearing comes shortly after a separate Michigan federal judge denied preliminary injunction requests from Polymarket and Robinhood. A day later, another Michigan hearing is scheduled in the state’s lawsuit against Kalshi , where the court will consider the state’s motion to remand the case back to state court. On June 25, there will also be a hearing in Utah. A federal court is scheduled to hear Kalshi’s motion for a preliminary injunction against state enforcement efforts.",
+        "dateline": "2026-06-22 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction market litigation will again dominate the week, with hearings scheduled in Michigan and Utah and several major filing deadlines approaching."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Several key prediction market cases return to court this week, with key hearings scheduled in Michigan and Utah. Elsewhere, the fallout from Brendan Sorsby’s gambling case continues, Indiana regulators will discuss college prop bets, and Pennsylvania lawmakers face renewed pressure to address skill games following last week’s state Supreme Court ruling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michigan, Utah Prediction Market Hearings Headline This Week’s Gambling Stories to Watch",
+            "item": "https://cryptocasinomedia.com/press-releases/michigan-utah-prediction-market-hearings-headline-this-weeks-gambling-stories-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47994594",
+    "slug": "michigan-utah-prediction-market-hearings-headline-this-weeks-gambling-stories-2026",
+    "title": "Michigan, Utah Prediction Market Hearings Headline This Week’s Gambling Stories to Watch",
+    "publishedAt": "2026-06-22T09:08:24Z",
+    "modifiedAt": "2026-06-22T09:08:24Z",
+    "dateline": "2026-06-22 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/167916/prediction-market-hearings-world-cup-betting-stories-to-watch",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/stories-to-watch-gambling-industry-roundup-june-.jpg?v=3",
+    "excerpt": "Prediction market litigation will again dominate the week, with hearings scheduled in Michigan and Utah and several major filing deadlines approaching. Several key prediction market cases return to court this week, with key hearings scheduled in Michigan and U",
+    "lede": "Prediction market litigation will again dominate the week, with hearings scheduled in Michigan and Utah and several major filing deadlines approaching.",
+    "body": [
+      "Prediction market litigation will again dominate the week, with hearings scheduled in Michigan and Utah and several major filing deadlines approaching.",
+      "Several key prediction market cases return to court this week, with key hearings scheduled in Michigan and Utah. Elsewhere, the fallout from Brendan Sorsby’s gambling case continues, Indiana regulators will discuss college prop bets, and Pennsylvania lawmakers face renewed pressure to address skill games following last week’s state Supreme Court ruling.",
+      "Here are the gambling stories to watch this week.",
+      "In Michigan, a federal judge will hear arguments in Coinbase’s motion for a preliminary injunction against state officials on June 24. The hearing comes shortly after a separate Michigan federal judge denied preliminary injunction requests from Polymarket and Robinhood.",
+      "A day later, another Michigan hearing is scheduled in the state’s lawsuit against Kalshi , where the court will consider the state’s motion to remand the case back to state court.",
+      "On June 25, there will also be a hearing in Utah. A federal court is scheduled to hear Kalshi’s motion for a preliminary injunction against state enforcement efforts."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/caution-on-approach-eu-igaming-tax-could-be-the-first-step-towards-harmonisati-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/caution-on-approach-eu-igaming-tax-could-be-the-first-step-towards-harmonisati-2026/data.json",
+  "title": "Caution on approach… EU iGaming tax could be the first step towards harmonisation — CryptoCasinoMedia",
+  "description": "The EU has many circles to square before it can impose a unified tax on online gambling. Yet legal expert Claire Pinson-Bessonnet argues that the process itself could open a much-needed debate over an industry that has remained on the sidelines of EU policymak",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/EU_Strasbroug-e1787216407857.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/caution-on-approach-eu-igaming-tax-could-be-the-first-step-towards-harmonisati-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Caution on approach… EU iGaming tax could be the first step towards harmonisation",
+        "description": "The EU has many circles to square before it can impose a unified tax on online gambling. Yet legal expert Claire Pinson-Bessonnet argues that the process itself could open a much-needed debate over an industry that has remained on the sidelines of EU policymak",
+        "datePublished": "2026-08-20T09:30:13Z",
+        "dateModified": "2026-08-20T09:30:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/caution-on-approach-eu-igaming-tax-could-be-the-first-step-towards-harmonisati-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/EU_Strasbroug-e1787216407857.jpg?v=3",
+          "caption": "Caution on approach… EU iGaming tax could be the first step towards harmonisation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The EU has many circles to square before it can impose a unified tax on online gambling. Yet legal expert Claire Pinson-Bessonnet argues that the process itself could open a much-needed debate over an industry that has remained on the sidelines of EU policymaking for far too long … The European Union (EU) has spent decades engineering a single market while leaving one fundamental online and cross-border sector largely outside of its political remit … online gambling. A high-risk and mass market sector has remained largely on the sidelines of licensing, common rules, binding standards, uniformed enforcement practices and authorisation of the economic area. National autonomy is left to the discretion of 27 member states , with each taking an individual approach to governing gambling sectors that has led to fragmented technology stacks, core platforms, compliance and customer care solutions. Applying this same condition to the high risk sectors of online banking, insurance, payments and more recently fintech would be unthinkable, with customers, technology, payments and operators routinely crossing borders in these sectors also. An uneasy settlement is now being tested by an unnerving argument ostensibly on taxation. … a dynamic European gambling cannot hide from.",
+        "dateline": "2026-08-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The EU has many circles to square before it can impose a unified tax on online gambling. Yet legal expert Claire Pinson-Bessonnet argues that the process itself could open a much-needed debate over an industry that has remained on the sidelines of EU policymaking for far too long …"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The European Union (EU) has spent decades engineering a single market while leaving one fundamental online and cross-border sector largely outside of its political remit … online gambling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Caution on approach… EU iGaming tax could be the first step towards harmonisation",
+            "item": "https://cryptocasinomedia.com/press-releases/caution-on-approach-eu-igaming-tax-could-be-the-first-step-towards-harmonisati-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53059406",
+    "slug": "caution-on-approach-eu-igaming-tax-could-be-the-first-step-towards-harmonisati-2026",
+    "title": "Caution on approach… EU iGaming tax could be the first step towards harmonisation",
+    "publishedAt": "2026-08-20T09:30:13Z",
+    "modifiedAt": "2026-08-20T09:30:13Z",
+    "dateline": "2026-08-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/08/20/eu-union-tax-igaming/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/EU_Strasbroug-e1787216407857.jpg?v=3",
+    "excerpt": "The EU has many circles to square before it can impose a unified tax on online gambling. Yet legal expert Claire Pinson-Bessonnet argues that the process itself could open a much-needed debate over an industry that has remained on the sidelines of EU policymak",
+    "lede": "The EU has many circles to square before it can impose a unified tax on online gambling. Yet legal expert Claire Pinson-Bessonnet argues that the process itself could open a much-needed debate over an industry that has remained on the sidelines of EU policymaking for far too long …",
+    "body": [
+      "The EU has many circles to square before it can impose a unified tax on online gambling. Yet legal expert Claire Pinson-Bessonnet argues that the process itself could open a much-needed debate over an industry that has remained on the sidelines of EU policymaking for far too long …",
+      "The European Union (EU) has spent decades engineering a single market while leaving one fundamental online and cross-border sector largely outside of its political remit … online gambling.",
+      "A high-risk and mass market sector has remained largely on the sidelines of licensing, common rules, binding standards, uniformed enforcement practices and authorisation of the economic area.",
+      "National autonomy is left to the discretion of 27 member states , with each taking an individual approach to governing gambling sectors that has led to fragmented technology stacks, core platforms, compliance and customer care solutions.",
+      "Applying this same condition to the high risk sectors of online banking, insurance, payments and more recently fintech would be unthinkable, with customers, technology, payments and operators routinely crossing borders in these sectors also.",
+      "An uneasy settlement is now being tested by an unnerving argument ostensibly on taxation. … a dynamic European gambling cannot hide from."
+    ]
+  }
+}

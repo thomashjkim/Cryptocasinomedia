@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/city-views-steady-turnaround-for-big-cargos-of-entain-and-flutter-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/city-views-steady-turnaround-for-big-cargos-of-entain-and-flutter-2026/data.json",
+  "title": "City views steady turnaround for big cargos of Entain and Flutter — CryptoCasinoMedia",
+  "description": "City analysts appear more optimistic on the future of Flutter Entertainment and Entain on public markets despite both profiles being impacted by huge stock declines in 2026 trading to date. Recently relegated off the London Stock Exchange’s (LSE) prestigious F",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/potential-turnaround-for-Flutter-and-Entain.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/city-views-steady-turnaround-for-big-cargos-of-entain-and-flutter-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "City views steady turnaround for big cargos of Entain and Flutter",
+        "description": "City analysts appear more optimistic on the future of Flutter Entertainment and Entain on public markets despite both profiles being impacted by huge stock declines in 2026 trading to date. Recently relegated off the London Stock Exchange’s (LSE) prestigious F",
+        "datePublished": "2026-10-09T09:25:00Z",
+        "dateModified": "2026-10-09T09:25:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/city-views-steady-turnaround-for-big-cargos-of-entain-and-flutter-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/potential-turnaround-for-Flutter-and-Entain.jpg?v=3",
+          "caption": "City views steady turnaround for big cargos of Entain and Flutter",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "City analysts appear more optimistic on the future of Flutter Entertainment and Entain on public markets despite both profiles being impacted by huge stock declines in 2026 trading to date. Recently relegated off the London Stock Exchange ’s (LSE) prestigious FTSE 100 to the FTSE 250 index , the underperforming stock of Entain is being circled by analysts at JP Morgan . The world’s largest investment bank believes that Entain’s share price has witnessed an “unjustified 45% share price decline this year despite improving fundamentals”. JP Morgan views Entain as undervalued, and has reiterated its ‘overweight’ rating. A potential wipeout in Brazil would have contributed to JP Morgan cutting its target price from £10.50 to £9.65, as Entain maintains a podium presence in the market where the future of online gambling is in the political balance. However, this target price would still represent an increase of over 120% on its current share price of around £4.31. JP Morgan also clearly thinks that Entain could weather the storm should Machine Games Duty (MGD) rise in the UK Autumn Budget – an outcome that would once more impact its estates held by Ladbrokes and Coral .",
+        "dateline": "2026-10-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "City analysts appear more optimistic on the future of Flutter Entertainment and Entain on public markets despite both profiles being impacted by huge stock declines in 2026 trading to date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recently relegated off the London Stock Exchange ’s (LSE) prestigious FTSE 100 to the FTSE 250 index , the underperforming stock of Entain is being circled by analysts at JP Morgan ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "City views steady turnaround for big cargos of Entain and Flutter",
+            "item": "https://cryptocasinomedia.com/press-releases/city-views-steady-turnaround-for-big-cargos-of-entain-and-flutter-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46488299",
+    "slug": "city-views-steady-turnaround-for-big-cargos-of-entain-and-flutter-2026",
+    "title": "City views steady turnaround for big cargos of Entain and Flutter",
+    "publishedAt": "2026-10-09T09:25:00Z",
+    "modifiedAt": "2026-10-09T09:25:00Z",
+    "dateline": "2026-10-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/09/flutter-entain-stock/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/potential-turnaround-for-Flutter-and-Entain.jpg?v=3",
+    "excerpt": "City analysts appear more optimistic on the future of Flutter Entertainment and Entain on public markets despite both profiles being impacted by huge stock declines in 2026 trading to date. Recently relegated off the London Stock Exchange’s (LSE) prestigious F",
+    "lede": "City analysts appear more optimistic on the future of Flutter Entertainment and Entain on public markets despite both profiles being impacted by huge stock declines in 2026 trading to date.",
+    "body": [
+      "City analysts appear more optimistic on the future of Flutter Entertainment and Entain on public markets despite both profiles being impacted by huge stock declines in 2026 trading to date.",
+      "Recently relegated off the London Stock Exchange ’s (LSE) prestigious FTSE 100 to the FTSE 250 index , the underperforming stock of Entain is being circled by analysts at JP Morgan .",
+      "The world’s largest investment bank believes that Entain’s share price has witnessed an “unjustified 45% share price decline this year despite improving fundamentals”. JP Morgan views Entain as undervalued, and has reiterated its ‘overweight’ rating.",
+      "A potential wipeout in Brazil would have contributed to JP Morgan cutting its target price from £10.50 to £9.65, as Entain maintains a podium presence in the market where the future of online gambling is in the political balance.",
+      "However, this target price would still represent an increase of over 120% on its current share price of around £4.31.",
+      "JP Morgan also clearly thinks that Entain could weather the storm should Machine Games Duty (MGD) rise in the UK Autumn Budget – an outcome that would once more impact its estates held by Ladbrokes and Coral ."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/data.json",
+  "title": "Dart’s Candle Lake makes modest Evolution mandatory takeover offer — CryptoCasinoMedia",
+  "description": "Kenneth Dart’s investment vehicle Candle Lake has launched a mandatory cash offer to acquire all outstanding shares in Evolution at SEK695 per share. The offer, which was triggered after Dart’s holding in the live casino technology provider exceeded 30%, value",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Evolution.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dart’s Candle Lake makes modest Evolution mandatory takeover offer",
+        "description": "Kenneth Dart’s investment vehicle Candle Lake has launched a mandatory cash offer to acquire all outstanding shares in Evolution at SEK695 per share. The offer, which was triggered after Dart’s holding in the live casino technology provider exceeded 30%, value",
+        "datePublished": "2026-08-14T09:56:36Z",
+        "dateModified": "2026-08-14T09:56:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Evolution.jpg?v=3",
+          "caption": "Dart’s Candle Lake makes modest Evolution mandatory takeover offer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Kenneth Dart ’s investment vehicle Candle Lake has launched a mandatory cash offer to acquire all outstanding shares in Evolution at SEK695 per share. The offer, which was triggered after Dart’s holding in the live casino technology provider exceeded 30% , values the group at approximately SEK131.7bn (£10.21bn). Candle Lake now holds or controls 31.56% of the Stockholm-listed firm, with additional exposure through cash-settled total return swaps taking its overall financial exposure to 32.04%. However, the offer is fairly tame, and it doesn’t look as though Dart has any interest in a takeover of the fourth-largest publicly-listed gambling group. The SEK695 per-share bid represents a discount of around 5.7% compared to the closing share price of SEK737.2 on 12 August, which was the last day before the offer was made. A company statement made clear the intention, or lack thereof, behind the forced bid.",
+        "dateline": "2026-08-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenneth Dart ’s investment vehicle Candle Lake has launched a mandatory cash offer to acquire all outstanding shares in Evolution at SEK695 per share."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The offer, which was triggered after Dart’s holding in the live casino technology provider exceeded 30% , values the group at approximately SEK131.7bn (£10.21bn)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dart’s Candle Lake makes modest Evolution mandatory takeover offer",
+            "item": "https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60287740",
+    "slug": "darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026",
+    "title": "Dart’s Candle Lake makes modest Evolution mandatory takeover offer",
+    "publishedAt": "2026-08-14T09:56:36Z",
+    "modifiedAt": "2026-08-14T09:56:36Z",
+    "dateline": "2026-08-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/08/14/evolution-candle-lake-offer/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Evolution.jpg?v=3",
+    "excerpt": "Kenneth Dart’s investment vehicle Candle Lake has launched a mandatory cash offer to acquire all outstanding shares in Evolution at SEK695 per share. The offer, which was triggered after Dart’s holding in the live casino technology provider exceeded 30%, value",
+    "lede": "Kenneth Dart ’s investment vehicle Candle Lake has launched a mandatory cash offer to acquire all outstanding shares in Evolution at SEK695 per share.",
+    "body": [
+      "Kenneth Dart ’s investment vehicle Candle Lake has launched a mandatory cash offer to acquire all outstanding shares in Evolution at SEK695 per share.",
+      "The offer, which was triggered after Dart’s holding in the live casino technology provider exceeded 30% , values the group at approximately SEK131.7bn (£10.21bn).",
+      "Candle Lake now holds or controls 31.56% of the Stockholm-listed firm, with additional exposure through cash-settled total return swaps taking its overall financial exposure to 32.04%.",
+      "However, the offer is fairly tame, and it doesn’t look as though Dart has any interest in a takeover of the fourth-largest publicly-listed gambling group.",
+      "The SEK695 per-share bid represents a discount of around 5.7% compared to the closing share price of SEK737.2 on 12 August, which was the last day before the offer was made.",
+      "A company statement made clear the intention, or lack thereof, behind the forced bid."
+    ]
+  }
+}

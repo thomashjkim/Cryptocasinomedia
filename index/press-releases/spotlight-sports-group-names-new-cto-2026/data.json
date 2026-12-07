@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-names-new-cto-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-names-new-cto-2026/data.json",
+  "title": "Spotlight Sports Group names new CTO — CryptoCasinoMedia",
+  "description": "The group behind the Racing Post has hired a new technology chief to support its next phase of growth.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/adam-gill-cto-e1780996254444.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-names-new-cto-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Spotlight Sports Group names new CTO",
+        "description": "The group behind the Racing Post has hired a new technology chief to support its next phase of growth.",
+        "datePublished": "2026-06-09T09:40:25Z",
+        "dateModified": "2026-06-09T09:40:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-names-new-cto-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/adam-gill-cto-e1780996254444.jpg?v=3",
+          "caption": "Spotlight Sports Group names new CTO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Spotlight Sports Group has appointed Adam Gill as its new chief technology officer, strengthening its senior leadership team. Gill joined Spotlight on 2 June from market research company Savanta. He will lead technology and engineering across the Spotlight group, including software development and team management. Additionally, he will also lead Spotlight’s AI adoption programme, with a focus on utilising technology to engage new audiences. Based in Spotlight’s London office, Gill will look to use his experience across data-led businesses to bolster the offering of Spotlight’s sports media outlet Racing Post. He voiced his excitement at the new role, stating his belief that Spotlight had built “something genuinely rare” with its trusted brands and engaged customer base. “As Racing Post enters its 40th year, there is a real opportunity to use technology to engage new audiences, deepen the value we deliver to operators and make AI a practical capability across the business,” Gill said.",
+        "dateline": "2026-06-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spotlight Sports Group has appointed Adam Gill as its new chief technology officer, strengthening its senior leadership team."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gill joined Spotlight on 2 June from market research company Savanta. He will lead technology and engineering across the Spotlight group, including software development and team management."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Spotlight Sports Group names new CTO",
+            "item": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-names-new-cto-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24295493",
+    "slug": "spotlight-sports-group-names-new-cto-2026",
+    "title": "Spotlight Sports Group names new CTO",
+    "publishedAt": "2026-06-09T09:40:25Z",
+    "modifiedAt": "2026-06-09T09:40:25Z",
+    "dateline": "2026-06-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/people-moves/spotlight-sports-group-adam-gill-cto/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/adam-gill-cto-e1780996254444.jpg?v=3",
+    "excerpt": "The group behind the Racing Post has hired a new technology chief to support its next phase of growth.",
+    "lede": "Spotlight Sports Group has appointed Adam Gill as its new chief technology officer, strengthening its senior leadership team.",
+    "body": [
+      "Spotlight Sports Group has appointed Adam Gill as its new chief technology officer, strengthening its senior leadership team.",
+      "Gill joined Spotlight on 2 June from market research company Savanta. He will lead technology and engineering across the Spotlight group, including software development and team management.",
+      "Additionally, he will also lead Spotlight’s AI adoption programme, with a focus on utilising technology to engage new audiences.",
+      "Based in Spotlight’s London office, Gill will look to use his experience across data-led businesses to bolster the offering of Spotlight’s sports media outlet Racing Post.",
+      "He voiced his excitement at the new role, stating his belief that Spotlight had built “something genuinely rare” with its trusted brands and engaged customer base.",
+      "“As Racing Post enters its 40th year, there is a real opportunity to use technology to engage new audiences, deepen the value we deliver to operators and make AI a practical capability across the business,” Gill said."
+    ]
+  }
+}

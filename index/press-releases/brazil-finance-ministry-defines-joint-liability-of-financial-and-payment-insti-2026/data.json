@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-defines-joint-liability-of-financial-and-payment-insti-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-defines-joint-liability-of-financial-and-payment-insti-2026/data.json",
+  "title": "Brazil finance ministry defines joint liability of financial and payment institutions in illegal betting — CryptoCasinoMedia",
+  "description": "Tax liability for banks or companies assisting or promoting illegal betting in Brazil has been detailed in Ordinance 1,766, published this week.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/09/Stop-sign-Brazil.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-defines-joint-liability-of-financial-and-payment-insti-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil finance ministry defines joint liability of financial and payment institutions in illegal betting",
+        "description": "Tax liability for banks or companies assisting or promoting illegal betting in Brazil has been detailed in Ordinance 1,766, published this week.",
+        "datePublished": "2026-06-19T09:35:32Z",
+        "dateModified": "2026-06-19T09:35:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-defines-joint-liability-of-financial-and-payment-insti-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/09/Stop-sign-Brazil.jpg?v=3",
+          "caption": "Brazil finance ministry defines joint liability of financial and payment institutions in illegal betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "An administrative order published on Thursday established that entities facilitating financial transactions for illegal betting would be liable for taxes and should block such transactions within 24 hours of receiving notification from the ministry. Through Ministry of Finance Ordinance No. 1,766 , the department has established the liability of financial and payment institutions for the payment of taxes owed by illegal online betting and gaming companies. The goal is to curb clandestine activities and, with this measure, the government has sought to stifle unlicensed operations. The joint and several liability of financial institutions takes effect immediately. The ordinance regulates tax liability related to the unauthorised operation of fixed-odds betting, as provided for in Article 6 of Complementary Law No. 224/2025. Banks, financial institutions and payment institutions are now liable for taxes owed by operators without a federal licence. They will be held liable following formal notification by the Ministry of Finance. In the ordinance, the ministry also imposes joint and several liability on individuals or legal entities that publish advertisements or promotional material for illegal betting operations. For these entities, no prior notice will be required, and they will be held liable for publishing unlicensed betting websites. The Secretariat of Lotteries and Betting (SPA) and the Federal Revenue Service will be responsible for notifying financial and payment institutions. These institutions will have 24 hours to restrict transactions; if they fail to comply, they will be held liable for the payment of the taxes due. The formal and specific notice regarding the joint and several liability of financial and payment institutions:",
+        "dateline": "2026-06-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An administrative order published on Thursday established that entities facilitating financial transactions for illegal betting would be liable for taxes and should block such transactions within 24 hours of receiving notification from the ministry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through Ministry of Finance Ordinance No. 1,766 , the department has established the liability of financial and payment institutions for the payment of taxes owed by illegal online betting and gaming companies. The goal is to curb clandestine activities and, with this measure, the government has sought to stifle unlicensed operations. The joint and several liability of financial institutions takes effect immediately."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil finance ministry defines joint liability of financial and payment institutions in illegal betting",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-defines-joint-liability-of-financial-and-payment-insti-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57362858",
+    "slug": "brazil-finance-ministry-defines-joint-liability-of-financial-and-payment-insti-2026",
+    "title": "Brazil finance ministry defines joint liability of financial and payment institutions in illegal betting",
+    "publishedAt": "2026-06-19T09:35:32Z",
+    "modifiedAt": "2026-06-19T09:35:32Z",
+    "dateline": "2026-06-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/tax/brazil-defines-joint-liability-illegal-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/09/Stop-sign-Brazil.jpg?v=3",
+    "excerpt": "Tax liability for banks or companies assisting or promoting illegal betting in Brazil has been detailed in Ordinance 1,766, published this week.",
+    "lede": "An administrative order published on Thursday established that entities facilitating financial transactions for illegal betting would be liable for taxes and should block such transactions within 24 hours of receiving notification from the ministry.",
+    "body": [
+      "An administrative order published on Thursday established that entities facilitating financial transactions for illegal betting would be liable for taxes and should block such transactions within 24 hours of receiving notification from the ministry.",
+      "Through Ministry of Finance Ordinance No. 1,766 , the department has established the liability of financial and payment institutions for the payment of taxes owed by illegal online betting and gaming companies. The goal is to curb clandestine activities and, with this measure, the government has sought to stifle unlicensed operations. The joint and several liability of financial institutions takes effect immediately.",
+      "The ordinance regulates tax liability related to the unauthorised operation of fixed-odds betting, as provided for in Article 6 of Complementary Law No. 224/2025. Banks, financial institutions and payment institutions are now liable for taxes owed by operators without a federal licence. They will be held liable following formal notification by the Ministry of Finance.",
+      "In the ordinance, the ministry also imposes joint and several liability on individuals or legal entities that publish advertisements or promotional material for illegal betting operations. For these entities, no prior notice will be required, and they will be held liable for publishing unlicensed betting websites.",
+      "The Secretariat of Lotteries and Betting (SPA) and the Federal Revenue Service will be responsible for notifying financial and payment institutions. These institutions will have 24 hours to restrict transactions; if they fail to comply, they will be held liable for the payment of the taxes due.",
+      "The formal and specific notice regarding the joint and several liability of financial and payment institutions:"
+    ]
+  }
+}

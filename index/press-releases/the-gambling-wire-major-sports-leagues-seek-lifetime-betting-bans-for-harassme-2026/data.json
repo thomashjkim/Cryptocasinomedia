@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-major-sports-leagues-seek-lifetime-betting-bans-for-harassme-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-major-sports-leagues-seek-lifetime-betting-bans-for-harassme-2026/data.json",
+  "title": "The Gambling Wire: Major Sports Leagues Seek Lifetime Betting Bans for Harassment — CryptoCasinoMedia",
+  "description": "Prediction-market battles spread across Connecticut, Iowa, Washington and Texas, while federal and state lawmakers weighed changes affecting bettors and gambling operators. The NFL, MLB, MLS, NBA and NHL, together with their players’ associations, are calling ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/sports-betting-fan-smartphone-live-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-major-sports-leagues-seek-lifetime-betting-bans-for-harassme-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Major Sports Leagues Seek Lifetime Betting Bans for Harassment",
+        "description": "Prediction-market battles spread across Connecticut, Iowa, Washington and Texas, while federal and state lawmakers weighed changes affecting bettors and gambling operators. The NFL, MLB, MLS, NBA and NHL, together with their players’ associations, are calling ",
+        "datePublished": "2026-09-17T06:43:12Z",
+        "dateModified": "2026-09-17T06:43:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-major-sports-leagues-seek-lifetime-betting-bans-for-harassme-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/sports-betting-fan-smartphone-live-.jpg?v=3",
+          "caption": "The Gambling Wire: Major Sports Leagues Seek Lifetime Betting Bans for Harassment",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Prediction-market battles spread across Connecticut, Iowa, Washington and Texas, while federal and state lawmakers weighed changes affecting bettors and gambling operators. The NFL, MLB, MLS, NBA and NHL, together with their players’ associations, are calling on state regulators to permanently ban bettors who threaten or harass athletes, coaches, officials and their families. The proposal leads a busy gambling and prediction-market news cycle, with event contracts facing new court, legislative and regulatory developments in Iowa, Texas, Connecticut and Washington. In a Sept. 15 letter sent to gambling regulators in 35 states and Washington, D.C., the NFL, MLB, MLS, NBA and NHL, along with their respective players’ associations, called for uniform rules and legislative safeguards as they warned of an “escalating threat” of betting-related harassment and violent threats. Too often, individuals who lose sports bets direct threatening and harassing messages toward players, coaches, and their families via social media and in-person interactions,” the groups wrote. The safety and well-being of players, coaches, officials and their families must always come before a wager,” the letter said. The groups pointed to Ohio, West Virginia, Louisiana and Wyoming, which have implemented anti-harassment provisions. Some operators, such as BetMGM, have introduced policies to ban bettors who harass athletes .",
+        "dateline": "2026-09-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction-market battles spread across Connecticut, Iowa, Washington and Texas, while federal and state lawmakers weighed changes affecting bettors and gambling operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NFL, MLB, MLS, NBA and NHL, together with their players’ associations, are calling on state regulators to permanently ban bettors who threaten or harass athletes, coaches, officials and their families. The proposal leads a busy gambling and prediction-market news cycle, with event contracts facing new court, legislative and regulatory developments in Iowa, Texas, Connecticut and Washington."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Major Sports Leagues Seek Lifetime Betting Bans for Harassment",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-major-sports-leagues-seek-lifetime-betting-bans-for-harassme-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50314491",
+    "slug": "the-gambling-wire-major-sports-leagues-seek-lifetime-betting-bans-for-harassme-2026",
+    "title": "The Gambling Wire: Major Sports Leagues Seek Lifetime Betting Bans for Harassment",
+    "publishedAt": "2026-09-17T06:43:12Z",
+    "modifiedAt": "2026-09-17T06:43:12Z",
+    "dateline": "2026-09-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195510/sports-leagues-lifetime-betting-bans-prediction-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/sports-betting-fan-smartphone-live-.jpg?v=3",
+    "excerpt": "Prediction-market battles spread across Connecticut, Iowa, Washington and Texas, while federal and state lawmakers weighed changes affecting bettors and gambling operators. The NFL, MLB, MLS, NBA and NHL, together with their players’ associations, are calling ",
+    "lede": "Prediction-market battles spread across Connecticut, Iowa, Washington and Texas, while federal and state lawmakers weighed changes affecting bettors and gambling operators.",
+    "body": [
+      "Prediction-market battles spread across Connecticut, Iowa, Washington and Texas, while federal and state lawmakers weighed changes affecting bettors and gambling operators.",
+      "The NFL, MLB, MLS, NBA and NHL, together with their players’ associations, are calling on state regulators to permanently ban bettors who threaten or harass athletes, coaches, officials and their families. The proposal leads a busy gambling and prediction-market news cycle, with event contracts facing new court, legislative and regulatory developments in Iowa, Texas, Connecticut and Washington.",
+      "In a Sept. 15 letter sent to gambling regulators in 35 states and Washington, D.C., the NFL, MLB, MLS, NBA and NHL, along with their respective players’ associations, called for uniform rules and legislative safeguards as they warned of an “escalating threat” of betting-related harassment and violent threats.",
+      "Too often, individuals who lose sports bets direct threatening and harassing messages toward players, coaches, and their families via social media and in-person interactions,” the groups wrote.",
+      "The safety and well-being of players, coaches, officials and their families must always come before a wager,” the letter said.",
+      "The groups pointed to Ohio, West Virginia, Louisiana and Wyoming, which have implemented anti-harassment provisions. Some operators, such as BetMGM, have introduced policies to ban bettors who harass athletes ."
+    ]
+  }
+}

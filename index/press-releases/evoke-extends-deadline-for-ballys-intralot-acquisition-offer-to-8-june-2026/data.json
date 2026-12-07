@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/data.json",
+  "title": "Evoke extends deadline for Bally’s Intralot acquisition offer to 8 June — CryptoCasinoMedia",
+  "description": "Evoke has pushed back the deadline for Bally’s Intralot’s potential acquisition offer as negotiations continue between both parties.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/03/William-Hill_stock-ticker-detail.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Evoke extends deadline for Bally’s Intralot acquisition offer to 8 June",
+        "description": "Evoke has pushed back the deadline for Bally’s Intralot’s potential acquisition offer as negotiations continue between both parties.",
+        "datePublished": "2026-05-19T10:48:13Z",
+        "dateModified": "2026-05-19T10:48:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/03/William-Hill_stock-ticker-detail.jpg?v=3",
+          "caption": "Evoke extends deadline for Bally’s Intralot acquisition offer to 8 June",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Evoke has extended the deadline for Bally’s Intralot to announce a potential acquisition offer. On Monday, when the deadline for deal talks timed out, Evoke said in an update that “constructive discussions” were continuing between the parties over the proposal, which could comprise an all-share combination with a partial cash alternative. On 20 April, Evoke confirmed it was in talks with Bally’s Intralot over a potential takeover deal, priced at £0.50 ($0.67) per Evoke share. The initial deadline was set for 18 May, but at Bally’s Intralot’s request, it now has until 5pm BST on 8 June to announce whether it intends to make an offer. This deadline could be extended further, provided Evoke again agrees to an extension. Bally’s Intralot reserves the right to vary the terms of any potential offer. Evoke, the embattled William Hill owner, initiated a strategic review in December, stating it was in the process of exploring a partial or full sale.",
+        "dateline": "2026-05-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evoke has extended the deadline for Bally’s Intralot to announce a potential acquisition offer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Monday, when the deadline for deal talks timed out, Evoke said in an update that “constructive discussions” were continuing between the parties over the proposal, which could comprise an all-share combination with a partial cash alternative."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Evoke extends deadline for Bally’s Intralot acquisition offer to 8 June",
+            "item": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68988588",
+    "slug": "evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026",
+    "title": "Evoke extends deadline for Bally’s Intralot acquisition offer to 8 June",
+    "publishedAt": "2026-05-19T10:48:13Z",
+    "modifiedAt": "2026-05-19T10:48:13Z",
+    "dateline": "2026-05-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/evoke-extends-deadline-ballys-intralot-acquisition-offer/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/03/William-Hill_stock-ticker-detail.jpg?v=3",
+    "excerpt": "Evoke has pushed back the deadline for Bally’s Intralot’s potential acquisition offer as negotiations continue between both parties.",
+    "lede": "Evoke has extended the deadline for Bally’s Intralot to announce a potential acquisition offer.",
+    "body": [
+      "Evoke has extended the deadline for Bally’s Intralot to announce a potential acquisition offer.",
+      "On Monday, when the deadline for deal talks timed out, Evoke said in an update that “constructive discussions” were continuing between the parties over the proposal, which could comprise an all-share combination with a partial cash alternative.",
+      "On 20 April, Evoke confirmed it was in talks with Bally’s Intralot over a potential takeover deal, priced at £0.50 ($0.67) per Evoke share.",
+      "The initial deadline was set for 18 May, but at Bally’s Intralot’s request, it now has until 5pm BST on 8 June to announce whether it intends to make an offer.",
+      "This deadline could be extended further, provided Evoke again agrees to an extension. Bally’s Intralot reserves the right to vary the terms of any potential offer.",
+      "Evoke, the embattled William Hill owner, initiated a strategic review in December, stating it was in the process of exploring a partial or full sale."
+    ]
+  }
+}

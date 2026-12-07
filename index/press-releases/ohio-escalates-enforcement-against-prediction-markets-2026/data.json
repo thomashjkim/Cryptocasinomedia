@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/data.json",
+  "title": "Ohio escalates enforcement against prediction markets — CryptoCasinoMedia",
+  "description": "DeWine says Ohio’s 2005 ban on certain bets, such as wagers on specific plays, may also apply to event contracts.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/ff07789b-c7b2-4a7b-99f3-9c2b1dbb09e0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ohio escalates enforcement against prediction markets",
+        "description": "DeWine says Ohio’s 2005 ban on certain bets, such as wagers on specific plays, may also apply to event contracts.",
+        "datePublished": "2026-10-20T13:16:13Z",
+        "dateModified": "2026-10-20T13:16:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/ff07789b-c7b2-4a7b-99f3-9c2b1dbb09e0.jpg?v=3",
+          "caption": "Ohio escalates enforcement against prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "DeWine says Ohio’s 2005 ban on certain bets, such as wagers on specific plays, may also apply to event contracts. US.- Ohio Governor Mike DeWine has said the state will pursue further enforcement against prediction market operators offering sports-related contracts, arguing that their products violate state gambling laws. The Ohio Casino Control Commission has already issued cease-and-desist notices to companies including Kalshi, Polymarket and Robinhood , as state officials challenge their ability to operate outside the rules governing licensed sportsbooks. DeWine has questioned why prediction market platforms should be allowed to offer sports-related wagers without meeting the same requirements as traditional betting operators. Ohio has prohibited certain types of sports bets since 2005, including wagers on specific plays within a game, and officials argue that these restrictions may also apply to event contracts regardless of how platforms classify their products. The governor has also criticised prediction market advertising during sporting events, saying companies are using a different regulatory framework to avoid state oversight, according to The Statehouse News Bureau. An Ohio federal court recently ruled that Kalshi must comply with state law. The company has challenged the decision, arguing that its products were swaps regulated exclusively by the Commodity Futures Trading Commission (CFTC), meaning state gambling laws could not apply. As for federal preemption, the court said that even if Kalshi’s contracts were considered swaps, the CEA would not prevent the state from enforcing its gambling laws against the company. Last September, the Ohio Casino Control Commission ended its relationship with the National Council on Problem Gambling (NCPG) after Kalshi joined the body.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DeWine says Ohio’s 2005 ban on certain bets, such as wagers on specific plays, may also apply to event contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Ohio Governor Mike DeWine has said the state will pursue further enforcement against prediction market operators offering sports-related contracts, arguing that their products violate state gambling laws. The Ohio Casino Control Commission has already issued cease-and-desist notices to companies including Kalshi, Polymarket and Robinhood , as state officials challenge their ability to operate outside the rules governing licensed sportsbooks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ohio escalates enforcement against prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17111348",
+    "slug": "ohio-escalates-enforcement-against-prediction-markets-2026",
+    "title": "Ohio escalates enforcement against prediction markets",
+    "publishedAt": "2026-10-20T13:16:13Z",
+    "modifiedAt": "2026-10-20T13:16:13Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ohio-prediction-markets-cease-desist",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/ff07789b-c7b2-4a7b-99f3-9c2b1dbb09e0.jpg?v=3",
+    "excerpt": "DeWine says Ohio’s 2005 ban on certain bets, such as wagers on specific plays, may also apply to event contracts.",
+    "lede": "DeWine says Ohio’s 2005 ban on certain bets, such as wagers on specific plays, may also apply to event contracts.",
+    "body": [
+      "DeWine says Ohio’s 2005 ban on certain bets, such as wagers on specific plays, may also apply to event contracts.",
+      "US.- Ohio Governor Mike DeWine has said the state will pursue further enforcement against prediction market operators offering sports-related contracts, arguing that their products violate state gambling laws. The Ohio Casino Control Commission has already issued cease-and-desist notices to companies including Kalshi, Polymarket and Robinhood , as state officials challenge their ability to operate outside the rules governing licensed sportsbooks.",
+      "DeWine has questioned why prediction market platforms should be allowed to offer sports-related wagers without meeting the same requirements as traditional betting operators. Ohio has prohibited certain types of sports bets since 2005, including wagers on specific plays within a game, and officials argue that these restrictions may also apply to event contracts regardless of how platforms classify their products.",
+      "The governor has also criticised prediction market advertising during sporting events, saying companies are using a different regulatory framework to avoid state oversight, according to The Statehouse News Bureau.",
+      "An Ohio federal court recently ruled that Kalshi must comply with state law. The company has challenged the decision, arguing that its products were swaps regulated exclusively by the Commodity Futures Trading Commission (CFTC), meaning state gambling laws could not apply. As for federal preemption, the court said that even if Kalshi’s contracts were considered swaps, the CEA would not prevent the state from enforcing its gambling laws against the company.",
+      "Last September, the Ohio Casino Control Commission ended its relationship with the National Council on Problem Gambling (NCPG) after Kalshi joined the body."
+    ]
+  }
+}

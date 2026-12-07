@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michigan-judge-denies-polymarket-and-robinhood-injunctions-says-sports-event-c-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-judge-denies-polymarket-and-robinhood-injunctions-says-sports-event-c-2026/data.json",
+  "title": "Michigan Judge Denies Polymarket and Robinhood Injunctions, Says Sports-Event Contracts Likely Are Not Swaps — CryptoCasinoMedia",
+  "description": "The rulings concluded that sports-event contracts are likely not swaps and found no clear evidence that Congress intended to preempt state gambling laws. A federal judge in Michigan denied preliminary injunction requests by Polymarket and Robinhood, concluding",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/michigan-polymarket-robinhood-injunction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michigan-judge-denies-polymarket-and-robinhood-injunctions-says-sports-event-c-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michigan Judge Denies Polymarket and Robinhood Injunctions, Says Sports-Event Contracts Likely Are Not Swaps",
+        "description": "The rulings concluded that sports-event contracts are likely not swaps and found no clear evidence that Congress intended to preempt state gambling laws. A federal judge in Michigan denied preliminary injunction requests by Polymarket and Robinhood, concluding",
+        "datePublished": "2026-06-18T11:13:18Z",
+        "dateModified": "2026-06-18T11:13:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michigan-judge-denies-polymarket-and-robinhood-injunctions-says-sports-event-c-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/michigan-polymarket-robinhood-injunction-.jpg?v=3",
+          "caption": "Michigan Judge Denies Polymarket and Robinhood Injunctions, Says Sports-Event Contracts Likely Are Not Swaps",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The rulings concluded that sports-event contracts are likely not swaps and found no clear evidence that Congress intended to preempt state gambling laws. A federal judge in Michigan denied preliminary injunction requests by Polymarket and Robinhood, concluding that the companies were unlikely to succeed in challenging Michigan’s efforts to regulate sports-event contracts under state gambling laws. In two nearly identical opinions, U.S. District Judge Paul Maloney rejected arguments that sports-event contracts qualify as swaps under the Dodd-Frank Act. The judge also questioned whether Congress ever intended federal commodities regulation to displace state authority over gambling. Plaintiff thus has not met its burden to show a likelihood of success on the merits, and the cloudy legal forecast weakens its showings on the other factors,” Maloney wrote. “Plaintiff’s motion for a preliminary injunction will thus be denied.” The rulings arrive one week before Maloney is scheduled to hear arguments on Michigan’s motion to remand a separate lawsuit against Kalshi to state court after the company removed the case to federal court. Both Polymarket and Robinhood argued that the sports-event contracts at issue fall within the Commodity Exchange Act’s (CEA) definition of swaps. The companies argued that, as swaps, the contracts fall under the exclusive jurisdiction of the Commodity Futures Trading Commission (CFTC).",
+        "dateline": "2026-06-18 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The rulings concluded that sports-event contracts are likely not swaps and found no clear evidence that Congress intended to preempt state gambling laws."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge in Michigan denied preliminary injunction requests by Polymarket and Robinhood, concluding that the companies were unlikely to succeed in challenging Michigan’s efforts to regulate sports-event contracts under state gambling laws."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michigan Judge Denies Polymarket and Robinhood Injunctions, Says Sports-Event Contracts Likely Are Not Swaps",
+            "item": "https://cryptocasinomedia.com/press-releases/michigan-judge-denies-polymarket-and-robinhood-injunctions-says-sports-event-c-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-72827973",
+    "slug": "michigan-judge-denies-polymarket-and-robinhood-injunctions-says-sports-event-c-2026",
+    "title": "Michigan Judge Denies Polymarket and Robinhood Injunctions, Says Sports-Event Contracts Likely Are Not Swaps",
+    "publishedAt": "2026-06-18T11:13:18Z",
+    "modifiedAt": "2026-06-18T11:13:18Z",
+    "dateline": "2026-06-18 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/167546/michigan-judge-denies-polymarket-robinhood-injunctions",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/michigan-polymarket-robinhood-injunction-.jpg?v=3",
+    "excerpt": "The rulings concluded that sports-event contracts are likely not swaps and found no clear evidence that Congress intended to preempt state gambling laws. A federal judge in Michigan denied preliminary injunction requests by Polymarket and Robinhood, concluding",
+    "lede": "The rulings concluded that sports-event contracts are likely not swaps and found no clear evidence that Congress intended to preempt state gambling laws.",
+    "body": [
+      "The rulings concluded that sports-event contracts are likely not swaps and found no clear evidence that Congress intended to preempt state gambling laws.",
+      "A federal judge in Michigan denied preliminary injunction requests by Polymarket and Robinhood, concluding that the companies were unlikely to succeed in challenging Michigan’s efforts to regulate sports-event contracts under state gambling laws.",
+      "In two nearly identical opinions, U.S. District Judge Paul Maloney rejected arguments that sports-event contracts qualify as swaps under the Dodd-Frank Act. The judge also questioned whether Congress ever intended federal commodities regulation to displace state authority over gambling.",
+      "Plaintiff thus has not met its burden to show a likelihood of success on the merits, and the cloudy legal forecast weakens its showings on the other factors,” Maloney wrote. “Plaintiff’s motion for a preliminary injunction will thus be denied.”",
+      "The rulings arrive one week before Maloney is scheduled to hear arguments on Michigan’s motion to remand a separate lawsuit against Kalshi to state court after the company removed the case to federal court.",
+      "Both Polymarket and Robinhood argued that the sports-event contracts at issue fall within the Commodity Exchange Act’s (CEA) definition of swaps. The companies argued that, as swaps, the contracts fall under the exclusive jurisdiction of the Commodity Futures Trading Commission (CFTC)."
+    ]
+  }
+}

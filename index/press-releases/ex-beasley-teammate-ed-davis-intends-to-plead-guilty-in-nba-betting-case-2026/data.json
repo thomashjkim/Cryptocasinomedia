@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ex-beasley-teammate-ed-davis-intends-to-plead-guilty-in-nba-betting-case-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ex-beasley-teammate-ed-davis-intends-to-plead-guilty-in-nba-betting-case-2026/data.json",
+  "title": "Ex-Beasley teammate Ed Davis intends to plead guilty in NBA betting case — CryptoCasinoMedia",
+  "description": "By next month, the former teammates could become the latest NBA alums to formally plead guilty in a series of disparate cases that have rocked the league.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/brooklyn-nets-ed-davis-screenshot.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ex-beasley-teammate-ed-davis-intends-to-plead-guilty-in-nba-betting-case-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ex-Beasley teammate Ed Davis intends to plead guilty in NBA betting case",
+        "description": "By next month, the former teammates could become the latest NBA alums to formally plead guilty in a series of disparate cases that have rocked the league.",
+        "datePublished": "2026-11-09T21:56:07Z",
+        "dateModified": "2026-11-09T21:56:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ex-beasley-teammate-ed-davis-intends-to-plead-guilty-in-nba-betting-case-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/brooklyn-nets-ed-davis-screenshot.jpg?v=3",
+          "caption": "Ex-Beasley teammate Ed Davis intends to plead guilty in NBA betting case",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ed Davis, a 12-year NBA veteran and former teammate of disgraced Minnesota Timberwolves guard Malik Beasley, intends to plead guilty to federal sports bribery charges, according to court filings. Next month, Davis is scheduled to appear before US Magistrate Judge Taryn A Merkl for a change of plea hearing. The hearing is scheduled to be held 24 hours after Beasley is set to appear before the same judge. Beasley, who last played in the NBA in 2024-25, pleaded not guilty in July but informed the court last month of his intention to change his plea. Merkl, who joined the US District Court for the Eastern District of New York in 2021, signed the order regarding Davis’ plea earlier on Monday. According to a federal complaint, Beasley and Davis communicated via text to allegedly coordinate a prop-fixing scheme. The two players allegedly collaborated on the scheme during the 2023-24 season when Beasley started 77 games for the Milwaukee Bucks. Selected in the first round of the 2010 NBA Draft, Davis spent time with seven NBA teams before concluding his NBA career with the Cleveland Cavaliers in 2021-22. Several years earlier, Davis spent one season with the Brooklyn Nets, where he averaged 8.6 rebounds per game as a backup center. Davis, the 13th pick in the 2010 NBA Draft, notched the rebound total in just 17.9 minutes per game with the Nets. Since 2012, the Nets have played their home games at Barclays Center in Downtown Brooklyn, following the team’s move from New Jersey. Davis is scheduled to appear on 10 December at a federal courthouse located several miles from the arena. A McDonald’s All-American, Davis appeared in all 38 games for the University of North Carolina in 2008-09, a season in which the Tar Heels won the national championship. After receiving inclusion on the ACC All-Freshman Team in 2009, Davis returned to school for his sophomore year, where he started 23 games. Davis spent time with three NBA teams early in his career, before signing a three-year, $20 million contract with the Portland Trail Blazers in 2015.",
+        "dateline": "2026-11-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ed Davis, a 12-year NBA veteran and former teammate of disgraced Minnesota Timberwolves guard Malik Beasley, intends to plead guilty to federal sports bribery charges, according to court filings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Next month, Davis is scheduled to appear before US Magistrate Judge Taryn A Merkl for a change of plea hearing. The hearing is scheduled to be held 24 hours after Beasley is set to appear before the same judge. Beasley, who last played in the NBA in 2024-25, pleaded not guilty in July but informed the court last month of his intention to change his plea."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ex-Beasley teammate Ed Davis intends to plead guilty in NBA betting case",
+            "item": "https://cryptocasinomedia.com/press-releases/ex-beasley-teammate-ed-davis-intends-to-plead-guilty-in-nba-betting-case-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1998291",
+    "slug": "ex-beasley-teammate-ed-davis-intends-to-plead-guilty-in-nba-betting-case-2026",
+    "title": "Ex-Beasley teammate Ed Davis intends to plead guilty in NBA betting case",
+    "publishedAt": "2026-11-09T21:56:07Z",
+    "modifiedAt": "2026-11-09T21:56:07Z",
+    "dateline": "2026-11-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/ex-beasley-teammate-ed-davis-intends-to-plead-guilty/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/brooklyn-nets-ed-davis-screenshot.jpg?v=3",
+    "excerpt": "By next month, the former teammates could become the latest NBA alums to formally plead guilty in a series of disparate cases that have rocked the league.",
+    "lede": "Ed Davis, a 12-year NBA veteran and former teammate of disgraced Minnesota Timberwolves guard Malik Beasley, intends to plead guilty to federal sports bribery charges, according to court filings.",
+    "body": [
+      "Ed Davis, a 12-year NBA veteran and former teammate of disgraced Minnesota Timberwolves guard Malik Beasley, intends to plead guilty to federal sports bribery charges, according to court filings.",
+      "Next month, Davis is scheduled to appear before US Magistrate Judge Taryn A Merkl for a change of plea hearing. The hearing is scheduled to be held 24 hours after Beasley is set to appear before the same judge. Beasley, who last played in the NBA in 2024-25, pleaded not guilty in July but informed the court last month of his intention to change his plea.",
+      "Merkl, who joined the US District Court for the Eastern District of New York in 2021, signed the order regarding Davis’ plea earlier on Monday. According to a federal complaint, Beasley and Davis communicated via text to allegedly coordinate a prop-fixing scheme. The two players allegedly collaborated on the scheme during the 2023-24 season when Beasley started 77 games for the Milwaukee Bucks.",
+      "Selected in the first round of the 2010 NBA Draft, Davis spent time with seven NBA teams before concluding his NBA career with the Cleveland Cavaliers in 2021-22. Several years earlier, Davis spent one season with the Brooklyn Nets, where he averaged 8.6 rebounds per game as a backup center. Davis, the 13th pick in the 2010 NBA Draft, notched the rebound total in just 17.9 minutes per game with the Nets.",
+      "Since 2012, the Nets have played their home games at Barclays Center in Downtown Brooklyn, following the team’s move from New Jersey. Davis is scheduled to appear on 10 December at a federal courthouse located several miles from the arena.",
+      "A McDonald’s All-American, Davis appeared in all 38 games for the University of North Carolina in 2008-09, a season in which the Tar Heels won the national championship. After receiving inclusion on the ACC All-Freshman Team in 2009, Davis returned to school for his sophomore year, where he started 23 games. Davis spent time with three NBA teams early in his career, before signing a three-year, $20 million contract with the Portland Trail Blazers in 2015."
+    ]
+  }
+}

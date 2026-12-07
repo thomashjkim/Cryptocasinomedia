@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/thrilltech-launches-world-first-tournament-platform-thrillarena-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/thrilltech-launches-world-first-tournament-platform-thrillarena-2026/data.json",
+  "title": "ThrillTech launches world-first tournament platform ThrillArena — CryptoCasinoMedia",
+  "description": "Side-betting technology company ThrillTech has launched a unique new tournament platform in an attempt to “reimagine how operators can engage and reward players across casino, live and sports”. The new product, ThrillArena, has been designed to boost prize poo",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/ThrillTech.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/thrilltech-launches-world-first-tournament-platform-thrillarena-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ThrillTech launches world-first tournament platform ThrillArena",
+        "description": "Side-betting technology company ThrillTech has launched a unique new tournament platform in an attempt to “reimagine how operators can engage and reward players across casino, live and sports”. The new product, ThrillArena, has been designed to boost prize poo",
+        "datePublished": "2026-09-28T12:00:00Z",
+        "dateModified": "2026-09-28T12:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/thrilltech-launches-world-first-tournament-platform-thrillarena-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/ThrillTech.jpg?v=3",
+          "caption": "ThrillTech launches world-first tournament platform ThrillArena",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Side-betting technology company ThrillTech has launched a unique new tournament platform in an attempt to “reimagine how operators can engage and reward players across casino, live and sports”. The new product, ThrillArena , has been designed to boost prize pools and give new revenue opportunities without traditional operator-funded prizes. It brings together SlotsArena , LiveArena and SportsArena into one proposition and is entirely player-funded, meaning there is no operator contribution needed for prize pools. Players can choose to participate by opting in. Tournament scoring is driven by a range of carefully calibrated factors, creating a dynamic points system that can evolve to deliver engaging and balanced competition. At its core, the system is designed to keep tournaments open and competitive, giving players who join later a genuine opportunity to catch up, climb the leaderboard and compete for top rewards. ThrillArena also includes ‘ Battle Mode ’, enabling limited player-vs-player challenges where participants can compete directly against one another, earn points and rise through the rankings.",
+        "dateline": "2026-09-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Side-betting technology company ThrillTech has launched a unique new tournament platform in an attempt to “reimagine how operators can engage and reward players across casino, live and sports”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new product, ThrillArena , has been designed to boost prize pools and give new revenue opportunities without traditional operator-funded prizes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ThrillTech launches world-first tournament platform ThrillArena",
+            "item": "https://cryptocasinomedia.com/press-releases/thrilltech-launches-world-first-tournament-platform-thrillarena-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52880676",
+    "slug": "thrilltech-launches-world-first-tournament-platform-thrillarena-2026",
+    "title": "ThrillTech launches world-first tournament platform ThrillArena",
+    "publishedAt": "2026-09-28T12:00:00Z",
+    "modifiedAt": "2026-09-28T12:00:00Z",
+    "dateline": "2026-09-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/latestnews/2026/09/28/thrilltech-thrillarena-launch/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/ThrillTech.jpg?v=3",
+    "excerpt": "Side-betting technology company ThrillTech has launched a unique new tournament platform in an attempt to “reimagine how operators can engage and reward players across casino, live and sports”. The new product, ThrillArena, has been designed to boost prize poo",
+    "lede": "Side-betting technology company ThrillTech has launched a unique new tournament platform in an attempt to “reimagine how operators can engage and reward players across casino, live and sports”.",
+    "body": [
+      "Side-betting technology company ThrillTech has launched a unique new tournament platform in an attempt to “reimagine how operators can engage and reward players across casino, live and sports”.",
+      "The new product, ThrillArena , has been designed to boost prize pools and give new revenue opportunities without traditional operator-funded prizes.",
+      "It brings together SlotsArena , LiveArena and SportsArena into one proposition and is entirely player-funded, meaning there is no operator contribution needed for prize pools. Players can choose to participate by opting in.",
+      "Tournament scoring is driven by a range of carefully calibrated factors, creating a dynamic points system that can evolve to deliver engaging and balanced competition.",
+      "At its core, the system is designed to keep tournaments open and competitive, giving players who join later a genuine opportunity to catch up, climb the leaderboard and compete for top rewards.",
+      "ThrillArena also includes ‘ Battle Mode ’, enabling limited player-vs-player challenges where participants can compete directly against one another, earn points and rise through the rankings."
+    ]
+  }
+}

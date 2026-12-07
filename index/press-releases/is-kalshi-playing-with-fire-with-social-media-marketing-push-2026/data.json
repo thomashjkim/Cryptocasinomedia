@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/is-kalshi-playing-with-fire-with-social-media-marketing-push-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-kalshi-playing-with-fire-with-social-media-marketing-push-2026/data.json",
+  "title": "Is Kalshi playing with fire with social media marketing push? — CryptoCasinoMedia",
+  "description": "Kalshi has been identified as the latest company deploying unusual marketing techniques on social media platform X. The US-based prediction market platform’s betting slips have been spotted on various videos from an account with the handle @FCReplays. This acc",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/06/X.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/is-kalshi-playing-with-fire-with-social-media-marketing-push-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Is Kalshi playing with fire with social media marketing push?",
+        "description": "Kalshi has been identified as the latest company deploying unusual marketing techniques on social media platform X. The US-based prediction market platform’s betting slips have been spotted on various videos from an account with the handle @FCReplays. This acc",
+        "datePublished": "2026-06-30T14:00:00Z",
+        "dateModified": "2026-06-30T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/is-kalshi-playing-with-fire-with-social-media-marketing-push-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/06/X.jpg?v=3",
+          "caption": "Is Kalshi playing with fire with social media marketing push?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kalshi has been identified as the latest company deploying unusual marketing techniques on social media platform X . The US-based prediction market platform’s betting slips have been spotted on various videos from an account with the handle @FCReplays . This account showcases some of the most iconic moments in recent football history, such as Zlatan Ibrahimović ’s 40-yard overhead kick goal against England in 2012 and a compilation of Cristiano Ronaldo ’s World Cup goals over the years. Zlatan Ibrahimovic's famous 30-yard bicycle kick vs England pic.twitter.com/X8XZIzokRC — Football Replays (@FCReplays) June 28, 2026 What’s striking about the videos though is that almost all of them contain a screenshot of a Kalshi betting slip – or “events contract slip” midway through them.",
+        "dateline": "2026-06-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi has been identified as the latest company deploying unusual marketing techniques on social media platform X ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The US-based prediction market platform’s betting slips have been spotted on various videos from an account with the handle @FCReplays ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Is Kalshi playing with fire with social media marketing push?",
+            "item": "https://cryptocasinomedia.com/press-releases/is-kalshi-playing-with-fire-with-social-media-marketing-push-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50107621",
+    "slug": "is-kalshi-playing-with-fire-with-social-media-marketing-push-2026",
+    "title": "Is Kalshi playing with fire with social media marketing push?",
+    "publishedAt": "2026-06-30T14:00:00Z",
+    "modifiedAt": "2026-06-30T14:00:00Z",
+    "dateline": "2026-06-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/06/30/kalshi-x-marketing/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/06/X.jpg?v=3",
+    "excerpt": "Kalshi has been identified as the latest company deploying unusual marketing techniques on social media platform X. The US-based prediction market platform’s betting slips have been spotted on various videos from an account with the handle @FCReplays. This acc",
+    "lede": "Kalshi has been identified as the latest company deploying unusual marketing techniques on social media platform X .",
+    "body": [
+      "Kalshi has been identified as the latest company deploying unusual marketing techniques on social media platform X .",
+      "The US-based prediction market platform’s betting slips have been spotted on various videos from an account with the handle @FCReplays .",
+      "This account showcases some of the most iconic moments in recent football history, such as Zlatan Ibrahimović ’s 40-yard overhead kick goal against England in 2012 and a compilation of Cristiano Ronaldo ’s World Cup goals over the years.",
+      "Zlatan Ibrahimovic's famous 30-yard bicycle kick vs England pic.twitter.com/X8XZIzokRC",
+      "— Football Replays (@FCReplays) June 28, 2026",
+      "What’s striking about the videos though is that almost all of them contain a screenshot of a Kalshi betting slip – or “events contract slip” midway through them."
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/data.json",
+  "title": "Tennessee Sweeps Ban, Oklahoma Rejection Lead This Week’s Gambling Bills That Mattered — CryptoCasinoMedia",
+  "description": "Tennessee advances a sweepstakes casino ban, Oklahoma’s sports betting push stalls again, and Colorado lawmakers pivot on prop bets. This week saw lawmakers in Tennessee advancing measures addressing sweepstakes casinos and prediction markets while Oklahoma, a",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/colorado-state-capitol-denver-winter-156137.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tennessee Sweeps Ban, Oklahoma Rejection Lead This Week’s Gambling Bills That Mattered",
+        "description": "Tennessee advances a sweepstakes casino ban, Oklahoma’s sports betting push stalls again, and Colorado lawmakers pivot on prop bets. This week saw lawmakers in Tennessee advancing measures addressing sweepstakes casinos and prediction markets while Oklahoma, a",
+        "datePublished": "2026-04-24T09:22:58Z",
+        "dateModified": "2026-04-24T09:22:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/colorado-state-capitol-denver-winter-156137.jpg?v=3",
+          "caption": "Tennessee Sweeps Ban, Oklahoma Rejection Lead This Week’s Gambling Bills That Mattered",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Tennessee advances a sweepstakes casino ban, Oklahoma’s sports betting push stalls again, and Colorado lawmakers pivot on prop bets. This week saw lawmakers in Tennessee advancing measures addressing sweepstakes casinos and prediction markets while Oklahoma, and Colorado arejected sports betting legislation. Here are the gambling bills that mattered this week: Perhaps the most significant updates came from Tennessee, where lawmakers advanced separate bills targeting sweepstakes casinos and prediction markets. In a session filled with floor rejections, a conference committee standoff, and the adoption of a final compromise measure, the legislature passed SB 2136 , which bans dual-currency sweepstakes casinos. The measure now awaits formal enrollment and certification by legislative leadership before heading to the governor’s desk. If the governor signs the bill, it becomes law immediately.",
+        "dateline": "2026-04-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Oklahoma",
+            "sameAs": "https://en.wikipedia.org/wiki/Oklahoma"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tennessee advances a sweepstakes casino ban, Oklahoma’s sports betting push stalls again, and Colorado lawmakers pivot on prop bets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This week saw lawmakers in Tennessee advancing measures addressing sweepstakes casinos and prediction markets while Oklahoma, and Colorado arejected sports betting legislation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tennessee Sweeps Ban, Oklahoma Rejection Lead This Week’s Gambling Bills That Mattered",
+            "item": "https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89698692",
+    "slug": "tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026",
+    "title": "Tennessee Sweeps Ban, Oklahoma Rejection Lead This Week’s Gambling Bills That Mattered",
+    "publishedAt": "2026-04-24T09:22:58Z",
+    "modifiedAt": "2026-04-24T09:22:58Z",
+    "dateline": "2026-04-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/156136/gambling-bills-tennessee-sweeps-ban-oklahoma-sports-betting-colorado-prop-bet",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/colorado-state-capitol-denver-winter-156137.jpg?v=3",
+    "excerpt": "Tennessee advances a sweepstakes casino ban, Oklahoma’s sports betting push stalls again, and Colorado lawmakers pivot on prop bets. This week saw lawmakers in Tennessee advancing measures addressing sweepstakes casinos and prediction markets while Oklahoma, a",
+    "lede": "Tennessee advances a sweepstakes casino ban, Oklahoma’s sports betting push stalls again, and Colorado lawmakers pivot on prop bets.",
+    "body": [
+      "Tennessee advances a sweepstakes casino ban, Oklahoma’s sports betting push stalls again, and Colorado lawmakers pivot on prop bets.",
+      "This week saw lawmakers in Tennessee advancing measures addressing sweepstakes casinos and prediction markets while Oklahoma, and Colorado arejected sports betting legislation.",
+      "Here are the gambling bills that mattered this week:",
+      "Perhaps the most significant updates came from Tennessee, where lawmakers advanced separate bills targeting sweepstakes casinos and prediction markets.",
+      "In a session filled with floor rejections, a conference committee standoff, and the adoption of a final compromise measure, the legislature passed SB 2136 , which bans dual-currency sweepstakes casinos.",
+      "The measure now awaits formal enrollment and certification by legislative leadership before heading to the governor’s desk. If the governor signs the bill, it becomes law immediately."
+    ]
+  }
+}

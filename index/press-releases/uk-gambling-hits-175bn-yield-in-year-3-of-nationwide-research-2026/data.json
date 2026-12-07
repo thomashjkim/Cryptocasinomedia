@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-hits-175bn-yield-in-year-3-of-nationwide-research-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-hits-175bn-yield-in-year-3-of-nationwide-research-2026/data.json",
+  "title": "UK gambling hits £17.5bn yield in year-3 of nationwide research — CryptoCasinoMedia",
+  "description": "The Gambling Commission has published new annual reports and updated datasets to enhance insights and statistics on gambling activities, yields, trends and prevalence across the UK. Headline statistics on UK gambling have been mapped out in the Commission’s An",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Coral-Betfred-on-a-high-street.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gambling-hits-175bn-yield-in-year-3-of-nationwide-research-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK gambling hits £17.5bn yield in year-3 of nationwide research",
+        "description": "The Gambling Commission has published new annual reports and updated datasets to enhance insights and statistics on gambling activities, yields, trends and prevalence across the UK. Headline statistics on UK gambling have been mapped out in the Commission’s An",
+        "datePublished": "2026-09-17T13:37:33Z",
+        "dateModified": "2026-09-17T13:37:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gambling-hits-175bn-yield-in-year-3-of-nationwide-research-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Coral-Betfred-on-a-high-street.jpg?v=3",
+          "caption": "UK gambling hits £17.5bn yield in year-3 of nationwide research",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Gambling Commission has published new annual reports and updated datasets to enhance insights and statistics on gambling activities, yields, trends and prevalence across the UK. Headline statistics on UK gambling have been mapped out in the Commission’s Annual Report for the April 2025-March 2026 financial year. Insight on trends, participation and prevalence of gambling activities are presented in the third wave of datasets of the Gambling Survey for Great Britain (GSGB) . The project serves as the headline data collection, statistics fieldwork and insights programme of the Commission, initiated as of July 2023. Audiences analysing the Commission report are warned by Ben Haden, Director of Research and Policy, Gambling Commission, that “the market shifts that we see in industry data trends, and this year is no different, are complex and will be down to a mix of factors that need more than one source to unpick”. To help present the data, the Commission has published a new intelligence dashboard powered by Microsoft BI .",
+        "dateline": "2026-09-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission has published new annual reports and updated datasets to enhance insights and statistics on gambling activities, yields, trends and prevalence across the UK."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Headline statistics on UK gambling have been mapped out in the Commission’s Annual Report for the April 2025-March 2026 financial year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK gambling hits £17.5bn yield in year-3 of nationwide research",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gambling-hits-175bn-yield-in-year-3-of-nationwide-research-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70221005",
+    "slug": "uk-gambling-hits-175bn-yield-in-year-3-of-nationwide-research-2026",
+    "title": "UK gambling hits £17.5bn yield in year-3 of nationwide research",
+    "publishedAt": "2026-09-17T13:37:33Z",
+    "modifiedAt": "2026-09-17T13:37:33Z",
+    "dateline": "2026-09-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/09/17/uk-commission-data-yield-2026/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Coral-Betfred-on-a-high-street.jpg?v=3",
+    "excerpt": "The Gambling Commission has published new annual reports and updated datasets to enhance insights and statistics on gambling activities, yields, trends and prevalence across the UK. Headline statistics on UK gambling have been mapped out in the Commission’s An",
+    "lede": "The Gambling Commission has published new annual reports and updated datasets to enhance insights and statistics on gambling activities, yields, trends and prevalence across the UK.",
+    "body": [
+      "The Gambling Commission has published new annual reports and updated datasets to enhance insights and statistics on gambling activities, yields, trends and prevalence across the UK.",
+      "Headline statistics on UK gambling have been mapped out in the Commission’s Annual Report for the April 2025-March 2026 financial year.",
+      "Insight on trends, participation and prevalence of gambling activities are presented in the third wave of datasets of the Gambling Survey for Great Britain (GSGB) .",
+      "The project serves as the headline data collection, statistics fieldwork and insights programme of the Commission, initiated as of July 2023.",
+      "Audiences analysing the Commission report are warned by Ben Haden, Director of Research and Policy, Gambling Commission, that “the market shifts that we see in industry data trends, and this year is no different, are complex and will be down to a mix of factors that need more than one source to unpick”.",
+      "To help present the data, the Commission has published a new intelligence dashboard powered by Microsoft BI ."
+    ]
+  }
+}

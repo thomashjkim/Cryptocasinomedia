@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-to-probe-draftkings-use-of-ai-on-bettors-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-to-probe-draftkings-use-of-ai-on-bettors-2026/data.json",
+  "title": "Massachusetts to probe DraftKings’ use of AI on bettors — CryptoCasinoMedia",
+  "description": "The probe follows reporting that DraftKings used machine learning to flag customers likely to keep losing money after promotional offers.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/e219ad67-51e1-412c-ad62-4341ef9e1d4e.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-to-probe-draftkings-use-of-ai-on-bettors-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts to probe DraftKings’ use of AI on bettors",
+        "description": "The probe follows reporting that DraftKings used machine learning to flag customers likely to keep losing money after promotional offers.",
+        "datePublished": "2026-09-25T16:08:11Z",
+        "dateModified": "2026-09-25T16:08:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-to-probe-draftkings-use-of-ai-on-bettors-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/e219ad67-51e1-412c-ad62-4341ef9e1d4e.jpg?v=3",
+          "caption": "Massachusetts to probe DraftKings’ use of AI on bettors",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The probe follows reporting that DraftKings used machine learning to flag customers likely to keep losing money after promotional offers. U.S.- The Massachusetts Gaming Commission (MGC) has announced that it will examine how DraftKings and other licensed sportsbooks use artificial intelligence after a New York Times investigation raised questions about the technology’s role in betting promotions. MGC Chairman Jordan Maynard announced the review on September 24 and said the commission would first engage with DraftKings to establish the facts surrounding the reported practices. The New York Times reported that DraftKings had used machine learning to analyse customer betting data and identify users who were more likely to continue gambling and lose money after receiving promotional offers. It found that the company had explored AI tools to identify customers who might require responsible gambling interventions, although those efforts were later sidelined. Maynard said the commission would look beyond DraftKings and assess AI use across the state’s licensed sports betting operators. Earlier this month, the Public Health Advocacy Institute agreed to dismiss a lawsuit against the Massachusetts Gaming Commission after the regulator launched a portal giving qualified researchers access to anonymised casino player data. See also: Massachusetts regulator launches Bet On Respect initiative",
+        "dateline": "2026-09-25 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The probe follows reporting that DraftKings used machine learning to flag customers likely to keep losing money after promotional offers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Massachusetts Gaming Commission (MGC) has announced that it will examine how DraftKings and other licensed sportsbooks use artificial intelligence after a New York Times investigation raised questions about the technology’s role in betting promotions. MGC Chairman Jordan Maynard announced the review on September 24 and said the commission would first engage with DraftKings to establish the facts surrounding the reported practices."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts to probe DraftKings’ use of AI on bettors",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-to-probe-draftkings-use-of-ai-on-bettors-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46336559",
+    "slug": "massachusetts-to-probe-draftkings-use-of-ai-on-bettors-2026",
+    "title": "Massachusetts to probe DraftKings’ use of AI on bettors",
+    "publishedAt": "2026-09-25T16:08:11Z",
+    "modifiedAt": "2026-09-25T16:08:11Z",
+    "dateline": "2026-09-25 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/massachusetts-draftkings-ai-review",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/e219ad67-51e1-412c-ad62-4341ef9e1d4e.jpg?v=3",
+    "excerpt": "The probe follows reporting that DraftKings used machine learning to flag customers likely to keep losing money after promotional offers.",
+    "lede": "The probe follows reporting that DraftKings used machine learning to flag customers likely to keep losing money after promotional offers.",
+    "body": [
+      "The probe follows reporting that DraftKings used machine learning to flag customers likely to keep losing money after promotional offers.",
+      "U.S.- The Massachusetts Gaming Commission (MGC) has announced that it will examine how DraftKings and other licensed sportsbooks use artificial intelligence after a New York Times investigation raised questions about the technology’s role in betting promotions. MGC Chairman Jordan Maynard announced the review on September 24 and said the commission would first engage with DraftKings to establish the facts surrounding the reported practices.",
+      "The New York Times reported that DraftKings had used machine learning to analyse customer betting data and identify users who were more likely to continue gambling and lose money after receiving promotional offers. It found that the company had explored AI tools to identify customers who might require responsible gambling interventions, although those efforts were later sidelined.",
+      "Maynard said the commission would look beyond DraftKings and assess AI use across the state’s licensed sports betting operators.",
+      "Earlier this month, the Public Health Advocacy Institute agreed to dismiss a lawsuit against the Massachusetts Gaming Commission after the regulator launched a portal giving qualified researchers access to anonymised casino player data.",
+      "See also: Massachusetts regulator launches Bet On Respect initiative"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tcus-public-prosecutors-office-wants-to-know-the-names-of-the-owners-of-brazil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tcus-public-prosecutors-office-wants-to-know-the-names-of-the-owners-of-brazil-2026/data.json",
+  "title": "TCU’s Public Prosecutor’s Office wants to know the names of the owners of Brazilian betting companies — CryptoCasinoMedia",
+  "description": "The Brazil Deputy Attorney General has filed a complaint with the Federal Court of Accounts (TCU) to mandate that the Ministry of Finance ensures full transparency in the authorisation processes for betting establishments, prohibiting the secrecy and redaction",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/tcu.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tcus-public-prosecutors-office-wants-to-know-the-names-of-the-owners-of-brazil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TCU’s Public Prosecutor’s Office wants to know the names of the owners of Brazilian betting companies",
+        "description": "The Brazil Deputy Attorney General has filed a complaint with the Federal Court of Accounts (TCU) to mandate that the Ministry of Finance ensures full transparency in the authorisation processes for betting establishments, prohibiting the secrecy and redaction",
+        "datePublished": "2026-06-16T12:15:02Z",
+        "dateModified": "2026-06-16T12:15:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tcus-public-prosecutors-office-wants-to-know-the-names-of-the-owners-of-brazil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/tcu.jpg?v=3",
+          "caption": "TCU’s Public Prosecutor’s Office wants to know the names of the owners of Brazilian betting companies",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Public Prosecutor’s Office at the Federal Court of Accounts (MPTCU) has requested that the TCU transparently discloses the authorisation processes for Brazilian betting companies. Deputy Prosecutor Lucas Rocha Furtado questioned the partial secrecy of data from the licensing processes. Last week, the Minister of Finance, Dario Durigan, announced that he would release information from the processes, redacting the names of the betting company partners. According to Durigan, the measure aims to comply with data protection legislation, with sensitive information concealed. According to the deputy attorney general, such concealment finds no support in the Constitution or the Access to Information Law (LAI). He argues that this measure violates the principles of transparency and morality, “especially in a sector of high risk and economic importance that demands reinforced social and institutional control”. In his representation, Furtado states that there is no valid legal basis in the rules governing public transparency that would authorise the imposition of secrecy on the identification of partners and ultimate beneficiaries of companies. According to him, the corporate structure and the identity of ultimate beneficiaries are essential conditions for adequate oversight by regulatory bodies. Lucas Furtado emphasises that the Constitution does not contemplate generalised secrecy in favor of the private interests of regulated companies. “Secrecy is the exception and must be interpreted restrictively, always with an express legal basis and in a duly justified manner,” he argues.",
+        "dateline": "2026-06-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Public Prosecutor’s Office at the Federal Court of Accounts (MPTCU) has requested that the TCU transparently discloses the authorisation processes for Brazilian betting companies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Deputy Prosecutor Lucas Rocha Furtado questioned the partial secrecy of data from the licensing processes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TCU’s Public Prosecutor’s Office wants to know the names of the owners of Brazilian betting companies",
+            "item": "https://cryptocasinomedia.com/press-releases/tcus-public-prosecutors-office-wants-to-know-the-names-of-the-owners-of-brazil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96935635",
+    "slug": "tcus-public-prosecutors-office-wants-to-know-the-names-of-the-owners-of-brazil-2026",
+    "title": "TCU’s Public Prosecutor’s Office wants to know the names of the owners of Brazilian betting companies",
+    "publishedAt": "2026-06-16T12:15:02Z",
+    "modifiedAt": "2026-06-16T12:15:02Z",
+    "dateline": "2026-06-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/sports-betting-regulation/tcus-public-prosecutors-office-wants-to-know-the-names-of-the-owners-of-brazilian-betting-companies/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/tcu.jpg?v=3",
+    "excerpt": "The Brazil Deputy Attorney General has filed a complaint with the Federal Court of Accounts (TCU) to mandate that the Ministry of Finance ensures full transparency in the authorisation processes for betting establishments, prohibiting the secrecy and redaction",
+    "lede": "The Public Prosecutor’s Office at the Federal Court of Accounts (MPTCU) has requested that the TCU transparently discloses the authorisation processes for Brazilian betting companies.",
+    "body": [
+      "The Public Prosecutor’s Office at the Federal Court of Accounts (MPTCU) has requested that the TCU transparently discloses the authorisation processes for Brazilian betting companies.",
+      "Deputy Prosecutor Lucas Rocha Furtado questioned the partial secrecy of data from the licensing processes.",
+      "Last week, the Minister of Finance, Dario Durigan, announced that he would release information from the processes, redacting the names of the betting company partners. According to Durigan, the measure aims to comply with data protection legislation, with sensitive information concealed.",
+      "According to the deputy attorney general, such concealment finds no support in the Constitution or the Access to Information Law (LAI). He argues that this measure violates the principles of transparency and morality, “especially in a sector of high risk and economic importance that demands reinforced social and institutional control”.",
+      "In his representation, Furtado states that there is no valid legal basis in the rules governing public transparency that would authorise the imposition of secrecy on the identification of partners and ultimate beneficiaries of companies. According to him, the corporate structure and the identity of ultimate beneficiaries are essential conditions for adequate oversight by regulatory bodies.",
+      "Lucas Furtado emphasises that the Constitution does not contemplate generalised secrecy in favor of the private interests of regulated companies. “Secrecy is the exception and must be interpreted restrictively, always with an express legal basis and in a duly justified manner,” he argues."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/data.json",
+  "title": "Alea expands casino offering through partnership with ICONIC21 — CryptoCasinoMedia",
+  "description": "Alea integrates nearly 90 live casino, slot, and RNG titles from ICONIC21 into its aggregation platform, giving global operators instant access to top-performing games through a single API integration.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Alea-iconic.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alea expands casino offering through partnership with ICONIC21",
+        "description": "Alea integrates nearly 90 live casino, slot, and RNG titles from ICONIC21 into its aggregation platform, giving global operators instant access to top-performing games through a single API integration.",
+        "datePublished": "2026-09-03T11:18:56Z",
+        "dateModified": "2026-09-03T11:18:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Alea-iconic.jpg?v=3",
+          "caption": "Alea expands casino offering through partnership with ICONIC21",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Alea integrates nearly 90 live casino, slot, and RNG titles from ICONIC21 into its aggregation platform, giving global operators instant access to top-performing games through a single API integration. Press release.- Alea has partnered with ICONIC21 , bringing almost 90 of the provider’s games into its aggregation solution and further expanding the content available to operators. The agreement includes titles such as Gravity Roulette, Gravity Blackjack, Live Roulette, and Gravity Plinko. Best known for its live casino content, ICONIC21 has more recently expanded its offering to include slot and RNG games, broadening the range of content available through the partnership. Ramon Glieneke , COO at Alea , said: “ICONIC21’s games are gaining traction with operators across different markets, including within our own network. Their expansion into slots and RNG adds to an already varied offering, and we believe that broader mix of content is a strong fit for our operators.” Alina Mihaela Popa , CCO at ICONIC21, added: “Alea has built a strong operator network across international markets, making this partnership a natural step as we continue to grow the reach of our games. We’re looking forward to working together and bringing more of our content to operators through Alea.” The partnership brings ICONIC21 into Alea’s growing provider network, with its content now available through a single API integration.",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alea integrates nearly 90 live casino, slot, and RNG titles from ICONIC21 into its aggregation platform, giving global operators instant access to top-performing games through a single API integration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Alea has partnered with ICONIC21 , bringing almost 90 of the provider’s games into its aggregation solution and further expanding the content available to operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alea expands casino offering through partnership with ICONIC21",
+            "item": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3762893",
+    "slug": "alea-expands-casino-offering-through-partnership-with-iconic21-2026",
+    "title": "Alea expands casino offering through partnership with ICONIC21",
+    "publishedAt": "2026-09-03T11:18:56Z",
+    "modifiedAt": "2026-09-03T11:18:56Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/alea-expands-casino-offering-through-partnership-with-iconic21",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Alea-iconic.jpg?v=3",
+    "excerpt": "Alea integrates nearly 90 live casino, slot, and RNG titles from ICONIC21 into its aggregation platform, giving global operators instant access to top-performing games through a single API integration.",
+    "lede": "Alea integrates nearly 90 live casino, slot, and RNG titles from ICONIC21 into its aggregation platform, giving global operators instant access to top-performing games through a single API integration.",
+    "body": [
+      "Alea integrates nearly 90 live casino, slot, and RNG titles from ICONIC21 into its aggregation platform, giving global operators instant access to top-performing games through a single API integration.",
+      "Press release.- Alea has partnered with ICONIC21 , bringing almost 90 of the provider’s games into its aggregation solution and further expanding the content available to operators.",
+      "The agreement includes titles such as Gravity Roulette, Gravity Blackjack, Live Roulette, and Gravity Plinko. Best known for its live casino content, ICONIC21 has more recently expanded its offering to include slot and RNG games, broadening the range of content available through the partnership.",
+      "Ramon Glieneke , COO at Alea , said: “ICONIC21’s games are gaining traction with operators across different markets, including within our own network. Their expansion into slots and RNG adds to an already varied offering, and we believe that broader mix of content is a strong fit for our operators.”",
+      "Alina Mihaela Popa , CCO at ICONIC21, added: “Alea has built a strong operator network across international markets, making this partnership a natural step as we continue to grow the reach of our games. We’re looking forward to working together and bringing more of our content to operators through Alea.”",
+      "The partnership brings ICONIC21 into Alea’s growing provider network, with its content now available through a single API integration."
+    ]
+  }
+}

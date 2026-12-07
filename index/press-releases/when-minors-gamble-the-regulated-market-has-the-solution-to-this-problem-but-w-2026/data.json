@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/when-minors-gamble-the-regulated-market-has-the-solution-to-this-problem-but-w-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/when-minors-gamble-the-regulated-market-has-the-solution-to-this-problem-but-w-2026/data.json",
+  "title": "When minors gamble: The regulated market has the solution to this problem, but we need more — CryptoCasinoMedia",
+  "description": "Guilherme Bauab, co-CEO of Legitimuz, advocates for the use of robust user identification technology combined with joint efforts by the government, businesses and society to prevent minors from accessing illegal websites.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/ezgif-7d5fe6323391e0bb.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/when-minors-gamble-the-regulated-market-has-the-solution-to-this-problem-but-w-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "When minors gamble: The regulated market has the solution to this problem, but we need more",
+        "description": "Guilherme Bauab, co-CEO of Legitimuz, advocates for the use of robust user identification technology combined with joint efforts by the government, businesses and society to prevent minors from accessing illegal websites.",
+        "datePublished": "2026-05-14T12:02:56Z",
+        "dateModified": "2026-05-14T12:02:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/when-minors-gamble-the-regulated-market-has-the-solution-to-this-problem-but-w-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/ezgif-7d5fe6323391e0bb.jpg?v=3",
+          "caption": "When minors gamble: The regulated market has the solution to this problem, but we need more",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The rise of online gambling among minors in Brazil highlights a major flaw in the public debate as not all platforms operate under the same rules. Bauab argues that teenagers access betting sites through illegal platforms, not regulated ones. Since January 2025, regulated operators have been required to implement robust identity verification mechanisms. Taxpayer number validation, document review, facial recognition and proof-of-life verification are some of them. According to him, studies that treat the market as a single entity end up distorting the issue by failing to distinguish between legal and illegal operators. This distinction, he argues, is crucial to understanding why minors are still able to place bets. At licensed companies, the KYC process automatically rejects registrations from users who are underage. In the underground market, however, a self-declaration of age, or sometimes not even that, is often sufficient. Bauab argues that the technology available today already provides effective tools for preventing fraud and unauthorised access. Facial biometrics, OCR, cross-referencing with official databases, risk analysis, device intelligence, and deep-fake detection make it much more difficult to attempt to circumvent the systems of regulated operators. Data shows that 70% of the regulated market undergoes verification by Legitimuz and that the approval rate in the KYC funnel reaches 98.6%, with the youngest demographic concentrated in the 18–24 age group. According to Legitimuz’s co-CEO, the real critical issue lies outside the regulated environment. Estimates suggest that the illegal market may generate more than BRL40 billion ($8 billion) annually, in addition to accounting for a significant portion of the bets placed in the country. He advocates for a coordinated response involving the government, regulators, technology companies, financial institutions, schools and families. The measures include the widespread blocking of unlicensed websites, enforcement of the Digital Children and Adolescents Statute (ECA), awareness campaigns, and financial restrictions on illegal operators. The conclusion is that the protection of minors depends not only on technological innovation, but also on collaboration between the public and private sectors to shut down the black market and strengthen the credibility of the regulated environment. It’s no secret that minors in Brazil try to access online gambling platforms in creative ways. Recent industry surveys indicate that up to 11% of Brazilian youth—specifically those between the ages of 10 and 17—have managed to place bets illegally. Whether out of curiosity, the illusion of easy money, or the influence of social media content, the fact is that teenagers have been circumventing barriers that should be strong enough to stop them.",
+        "dateline": "2026-05-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The rise of online gambling among minors in Brazil highlights a major flaw in the public debate as not all platforms operate under the same rules. Bauab argues that teenagers access betting sites through illegal platforms, not regulated ones. Since January 2025, regulated operators have been required to implement robust identity verification mechanisms. Taxpayer number validation, document review, facial recognition and proof-of-life verification are some of them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to him, studies that treat the market as a single entity end up distorting the issue by failing to distinguish between legal and illegal operators. This distinction, he argues, is crucial to understanding why minors are still able to place bets. At licensed companies, the KYC process automatically rejects registrations from users who are underage. In the underground market, however, a self-declaration of age, or sometimes not even that, is often sufficient."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "When minors gamble: The regulated market has the solution to this problem, but we need more",
+            "item": "https://cryptocasinomedia.com/press-releases/when-minors-gamble-the-regulated-market-has-the-solution-to-this-problem-but-w-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12353067",
+    "slug": "when-minors-gamble-the-regulated-market-has-the-solution-to-this-problem-but-w-2026",
+    "title": "When minors gamble: The regulated market has the solution to this problem, but we need more",
+    "publishedAt": "2026-05-14T12:02:56Z",
+    "modifiedAt": "2026-05-14T12:02:56Z",
+    "dateline": "2026-05-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/responsible-gambling/when-minors-gamble-underage-gambling-brazil-legitimuz-guillerme-bauab/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/ezgif-7d5fe6323391e0bb.jpg?v=3",
+    "excerpt": "Guilherme Bauab, co-CEO of Legitimuz, advocates for the use of robust user identification technology combined with joint efforts by the government, businesses and society to prevent minors from accessing illegal websites.",
+    "lede": "The rise of online gambling among minors in Brazil highlights a major flaw in the public debate as not all platforms operate under the same rules. Bauab argues that teenagers access betting sites through illegal platforms, not regulated ones. Since January 2025, regulated operators have been required to implement robust identity verification mechanisms. Taxpayer number validation, document review, facial recognition and proof-of-life verification are some of them.",
+    "body": [
+      "The rise of online gambling among minors in Brazil highlights a major flaw in the public debate as not all platforms operate under the same rules. Bauab argues that teenagers access betting sites through illegal platforms, not regulated ones. Since January 2025, regulated operators have been required to implement robust identity verification mechanisms. Taxpayer number validation, document review, facial recognition and proof-of-life verification are some of them.",
+      "According to him, studies that treat the market as a single entity end up distorting the issue by failing to distinguish between legal and illegal operators. This distinction, he argues, is crucial to understanding why minors are still able to place bets. At licensed companies, the KYC process automatically rejects registrations from users who are underage. In the underground market, however, a self-declaration of age, or sometimes not even that, is often sufficient.",
+      "Bauab argues that the technology available today already provides effective tools for preventing fraud and unauthorised access. Facial biometrics, OCR, cross-referencing with official databases, risk analysis, device intelligence, and deep-fake detection make it much more difficult to attempt to circumvent the systems of regulated operators. Data shows that 70% of the regulated market undergoes verification by Legitimuz and that the approval rate in the KYC funnel reaches 98.6%, with the youngest demographic concentrated in the 18–24 age group.",
+      "According to Legitimuz’s co-CEO, the real critical issue lies outside the regulated environment. Estimates suggest that the illegal market may generate more than BRL40 billion ($8 billion) annually, in addition to accounting for a significant portion of the bets placed in the country. He advocates for a coordinated response involving the government, regulators, technology companies, financial institutions, schools and families. The measures include the widespread blocking of unlicensed websites, enforcement of the Digital Children and Adolescents Statute (ECA), awareness campaigns, and financial restrictions on illegal operators.",
+      "The conclusion is that the protection of minors depends not only on technological innovation, but also on collaboration between the public and private sectors to shut down the black market and strengthen the credibility of the regulated environment.",
+      "It’s no secret that minors in Brazil try to access online gambling platforms in creative ways. Recent industry surveys indicate that up to 11% of Brazilian youth—specifically those between the ages of 10 and 17—have managed to place bets illegally. Whether out of curiosity, the illusion of easy money, or the influence of social media content, the fact is that teenagers have been circumventing barriers that should be strong enough to stop them."
+    ]
+  }
+}

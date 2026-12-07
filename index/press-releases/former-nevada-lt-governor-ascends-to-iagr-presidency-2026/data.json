@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/data.json",
+  "title": "Former Nevada Lt-Governor ascends to IAGR Presidency — CryptoCasinoMedia",
+  "description": "The International Association of Gaming Regulators (IAGR) has appointed veteran Nevada politician Brian Krolick as its new President. Krolick’s appointment marks a transatlantic pivot in the leadership of IAGR. Krolick succeeds Ben Haden, Director of Research ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Las-Vegas-Neveda-e1794482275833.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Former Nevada Lt-Governor ascends to IAGR Presidency",
+        "description": "The International Association of Gaming Regulators (IAGR) has appointed veteran Nevada politician Brian Krolick as its new President. Krolick’s appointment marks a transatlantic pivot in the leadership of IAGR. Krolick succeeds Ben Haden, Director of Research ",
+        "datePublished": "2026-11-12T09:00:00Z",
+        "dateModified": "2026-11-12T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Las-Vegas-Neveda-e1794482275833.jpg?v=3",
+          "caption": "Former Nevada Lt-Governor ascends to IAGR Presidency",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The International Association of Gaming Regulators (IAGR) has appointed veteran Nevada politician Brian Krolick as its new President. Krolick’s appointment marks a transatlantic pivot in the leadership of IAGR. Krolick succeeds Ben Haden , Director of Research and Statistics at Britain’s Gambling Commission , as IAGR President. “On behalf of our Board and members, I want to thank Ben for his leadership and dedication over the past three years,” said Krolick. A member of the Nevada Gaming Commission since 2023, Krolick has a three-decade career in politics and regulation in the state. His first major position there was State Treasurer, a position he filled between 1999-2007. He then went on to become the 33rd Lieutenant Governor of Nevada in 2007, securing re-election to the role in 2010 and stepping down in 2015 after completing his two-term limit. Krolick was previously Vice President of the IAGR. This role has also been filled this week, with the co-chair of the organisation’s Illegal Gambling Working Group, Dave Phillips , stepping into the position.",
+        "dateline": "2026-11-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The International Association of Gaming Regulators (IAGR) has appointed veteran Nevada politician Brian Krolick as its new President."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Krolick’s appointment marks a transatlantic pivot in the leadership of IAGR. Krolick succeeds Ben Haden , Director of Research and Statistics at Britain’s Gambling Commission , as IAGR President."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Former Nevada Lt-Governor ascends to IAGR Presidency",
+            "item": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41326928",
+    "slug": "former-nevada-lt-governor-ascends-to-iagr-presidency-2026",
+    "title": "Former Nevada Lt-Governor ascends to IAGR Presidency",
+    "publishedAt": "2026-11-12T09:00:00Z",
+    "modifiedAt": "2026-11-12T09:00:00Z",
+    "dateline": "2026-11-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/11/12/nevada-lt-governor-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Las-Vegas-Neveda-e1794482275833.jpg?v=3",
+    "excerpt": "The International Association of Gaming Regulators (IAGR) has appointed veteran Nevada politician Brian Krolick as its new President. Krolick’s appointment marks a transatlantic pivot in the leadership of IAGR. Krolick succeeds Ben Haden, Director of Research ",
+    "lede": "The International Association of Gaming Regulators (IAGR) has appointed veteran Nevada politician Brian Krolick as its new President.",
+    "body": [
+      "The International Association of Gaming Regulators (IAGR) has appointed veteran Nevada politician Brian Krolick as its new President.",
+      "Krolick’s appointment marks a transatlantic pivot in the leadership of IAGR. Krolick succeeds Ben Haden , Director of Research and Statistics at Britain’s Gambling Commission , as IAGR President.",
+      "“On behalf of our Board and members, I want to thank Ben for his leadership and dedication over the past three years,” said Krolick.",
+      "A member of the Nevada Gaming Commission since 2023, Krolick has a three-decade career in politics and regulation in the state. His first major position there was State Treasurer, a position he filled between 1999-2007.",
+      "He then went on to become the 33rd Lieutenant Governor of Nevada in 2007, securing re-election to the role in 2010 and stepping down in 2015 after completing his two-term limit.",
+      "Krolick was previously Vice President of the IAGR. This role has also been filled this week, with the co-chair of the organisation’s Illegal Gambling Working Group, Dave Phillips , stepping into the position."
+    ]
+  }
+}

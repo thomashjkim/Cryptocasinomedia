@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-weighs-ideas-to-raise-more-revenue-from-gambling-sector-in-2027-budget-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-weighs-ideas-to-raise-more-revenue-from-gambling-sector-in-2027-budget-2026/data.json",
+  "title": "Italy weighs ideas to raise more revenue from gambling sector in 2027 budget — CryptoCasinoMedia",
+  "description": "With Italy’s land-based gambling reforms on hold, the government is considering a range of options to eke more revenue out of the sector.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/252d8bad-0d8f-4b20-87d7-6e7ad756259a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-weighs-ideas-to-raise-more-revenue-from-gambling-sector-in-2027-budget-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy weighs ideas to raise more revenue from gambling sector in 2027 budget",
+        "description": "With Italy’s land-based gambling reforms on hold, the government is considering a range of options to eke more revenue out of the sector.",
+        "datePublished": "2026-09-21T19:32:08Z",
+        "dateModified": "2026-09-21T19:32:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-weighs-ideas-to-raise-more-revenue-from-gambling-sector-in-2027-budget-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/252d8bad-0d8f-4b20-87d7-6e7ad756259a.jpg?v=3",
+          "caption": "Italy weighs ideas to raise more revenue from gambling sector in 2027 budget",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "With Italy’s land-based gambling reforms on hold, the government is considering a range of options to eke more revenue out of the sector. Italy.- The Italian government is reportedly considering new measures that would seek to raise revenue from gambling licences as it prepares the 2027 budget. Prime Minister Giorgia Meloni has tasked the Ministry of Economy and Finance (MEF) with examining provisional options that could deliver between €400m and €500m from the regulated sector, though none have yet been formally included in the draft Budget Law. The largest contribution would come from a three‑year extension of retail gambling concessions , currently due to expire at the end of 2026. The MEF is considering pushing the deadline to the end of 2029, allowing the state to continue collecting licensing fees while buying time to resolve the long‑delayed reorganisation of Italy’s retail gambling network . Meloni ended negotiations with the Conference of Regions and Autonomous Provinces in August, closing almost three years of talks and removing the reform from the 2027 legislative agenda. Reports suggest the failure to proceed with tenders will cost the state around €1.5bn in anticipated proceeds. The mandate attached to Italy’s Tax Delegation Law expired on August 29 without agreement between state and regional authorities on the future distribution of betting shops, gaming halls and machines. A temporary extension could generate €200m to €250m annually for the Treasury over three years. Under current rules, concessionaires pay €120 per year for each amusement‑with‑prizes machine, €4,000 for every video lottery terminal, €9,500 per betting agency, €5,700 per betting corner, and bingo operators pay €2,800 per hall each month. Beyond maintaining revenues, the extension would give the government time to test new machine requirements , reopen discussions with local authorities and prepare tenders for a long‑term framework. MEF is also expected to table the next scratch‑card concession , currently held by Brightstar Lottery until September 2028. The starting price is reportedly set at around €1bn, with the single‑concessionaire model likely to remain. Scratch cards are a major asset, generating close to €500m annually from a six per cent premium on approximately €8bn in sales. However, the tender would not provide immediate relief for the 2027 budget, as the Treasury is unlikely to collect instalments before 2028.",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With Italy’s land-based gambling reforms on hold, the government is considering a range of options to eke more revenue out of the sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy.- The Italian government is reportedly considering new measures that would seek to raise revenue from gambling licences as it prepares the 2027 budget. Prime Minister Giorgia Meloni has tasked the Ministry of Economy and Finance (MEF) with examining provisional options that could deliver between €400m and €500m from the regulated sector, though none have yet been formally included in the draft Budget Law."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy weighs ideas to raise more revenue from gambling sector in 2027 budget",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-weighs-ideas-to-raise-more-revenue-from-gambling-sector-in-2027-budget-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-842243",
+    "slug": "italy-weighs-ideas-to-raise-more-revenue-from-gambling-sector-in-2027-budget-2026",
+    "title": "Italy weighs ideas to raise more revenue from gambling sector in 2027 budget",
+    "publishedAt": "2026-09-21T19:32:08Z",
+    "modifiedAt": "2026-09-21T19:32:08Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/italy-weighs-ideas-to-raise-more-revenue-from-gambling-sector-in-2027-budget",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/252d8bad-0d8f-4b20-87d7-6e7ad756259a.jpg?v=3",
+    "excerpt": "With Italy’s land-based gambling reforms on hold, the government is considering a range of options to eke more revenue out of the sector.",
+    "lede": "With Italy’s land-based gambling reforms on hold, the government is considering a range of options to eke more revenue out of the sector.",
+    "body": [
+      "With Italy’s land-based gambling reforms on hold, the government is considering a range of options to eke more revenue out of the sector.",
+      "Italy.- The Italian government is reportedly considering new measures that would seek to raise revenue from gambling licences as it prepares the 2027 budget. Prime Minister Giorgia Meloni has tasked the Ministry of Economy and Finance (MEF) with examining provisional options that could deliver between €400m and €500m from the regulated sector, though none have yet been formally included in the draft Budget Law.",
+      "The largest contribution would come from a three‑year extension of retail gambling concessions , currently due to expire at the end of 2026. The MEF is considering pushing the deadline to the end of 2029, allowing the state to continue collecting licensing fees while buying time to resolve the long‑delayed reorganisation of Italy’s retail gambling network . Meloni ended negotiations with the Conference of Regions and Autonomous Provinces in August, closing almost three years of talks and removing the reform from the 2027 legislative agenda. Reports suggest the failure to proceed with tenders will cost the state around €1.5bn in anticipated proceeds.",
+      "The mandate attached to Italy’s Tax Delegation Law expired on August 29 without agreement between state and regional authorities on the future distribution of betting shops, gaming halls and machines. A temporary extension could generate €200m to €250m annually for the Treasury over three years. Under current rules, concessionaires pay €120 per year for each amusement‑with‑prizes machine, €4,000 for every video lottery terminal, €9,500 per betting agency, €5,700 per betting corner, and bingo operators pay €2,800 per hall each month.",
+      "Beyond maintaining revenues, the extension would give the government time to test new machine requirements , reopen discussions with local authorities and prepare tenders for a long‑term framework. MEF is also expected to table the next scratch‑card concession , currently held by Brightstar Lottery until September 2028. The starting price is reportedly set at around €1bn, with the single‑concessionaire model likely to remain.",
+      "Scratch cards are a major asset, generating close to €500m annually from a six per cent premium on approximately €8bn in sales. However, the tender would not provide immediate relief for the 2027 budget, as the Treasury is unlikely to collect instalments before 2028."
+    ]
+  }
+}

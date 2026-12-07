@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hmrc-stats-create-new-talking-point-in-uk-gambling-tax-battle-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hmrc-stats-create-new-talking-point-in-uk-gambling-tax-battle-2026/data.json",
+  "title": "HMRC stats create new talking point in UK gambling tax battle — CryptoCasinoMedia",
+  "description": "Receipts from the early stages of the UK’s new gambling tax framework have presented a new challenge for industry lobbying amid yet another intense conversation about whether Machine Games Duty (MGD) will increase in the next budget. Remote Gaming Duty (RGD), ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/HMRC-tax-receipts-e1791194054877.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hmrc-stats-create-new-talking-point-in-uk-gambling-tax-battle-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "HMRC stats create new talking point in UK gambling tax battle",
+        "description": "Receipts from the early stages of the UK’s new gambling tax framework have presented a new challenge for industry lobbying amid yet another intense conversation about whether Machine Games Duty (MGD) will increase in the next budget. Remote Gaming Duty (RGD), ",
+        "datePublished": "2026-10-05T09:54:38Z",
+        "dateModified": "2026-10-05T09:54:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hmrc-stats-create-new-talking-point-in-uk-gambling-tax-battle-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/HMRC-tax-receipts-e1791194054877.jpg?v=3",
+          "caption": "HMRC stats create new talking point in UK gambling tax battle",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Receipts from the early stages of the UK’s new gambling tax framework have presented a new challenge for industry lobbying amid yet another intense conversation about whether Machine Games Duty (MGD) will increase in the next budget. Remote Gaming Duty (RGD), the tax paid on online gambling, increased from 21% to 40% on 1 April 2026, though sports betting is excluded. According to HM Revenue and Customs (HMRC), the UK tax office, provisional stats for April-June show RGD receipts of £376m. This is 22% higher, or £67m higher, than during Q2 2025. However, it is less than the £360m collected in Q1 2026, the final quarter of RGD being set at 21%. Nonetheless, the April-June figures fly in the face of one of the industry’s main arguments against increasing gambling tax rates. A key industry talking point is that increasing tax rates ultimately leads to tax receipts declining due to operators taking mitigation measures like cutting odds and marketing budgeted which in turn leads to their own revenue – and therefore tax collected on this revenue – decreasing. To give the industry some credit, it is still early days on the new tax framework and the full impact of any mitigation measures hasn’t yet been felt. The Netherlands is often cited as the best long-term example, with duty increases in 2025 leading to just €2m extra being collected , as opposed to the €108m extra the Dutch government expected.",
+        "dateline": "2026-10-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Receipts from the early stages of the UK’s new gambling tax framework have presented a new challenge for industry lobbying amid yet another intense conversation about whether Machine Games Duty (MGD) will increase in the next budget."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Remote Gaming Duty (RGD), the tax paid on online gambling, increased from 21% to 40% on 1 April 2026, though sports betting is excluded. According to HM Revenue and Customs (HMRC), the UK tax office, provisional stats for April-June show RGD receipts of £376m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HMRC stats create new talking point in UK gambling tax battle",
+            "item": "https://cryptocasinomedia.com/press-releases/hmrc-stats-create-new-talking-point-in-uk-gambling-tax-battle-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31058091",
+    "slug": "hmrc-stats-create-new-talking-point-in-uk-gambling-tax-battle-2026",
+    "title": "HMRC stats create new talking point in UK gambling tax battle",
+    "publishedAt": "2026-10-05T09:54:38Z",
+    "modifiedAt": "2026-10-05T09:54:38Z",
+    "dateline": "2026-10-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/10/05/hmrc-gambling-tax/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/HMRC-tax-receipts-e1791194054877.jpg?v=3",
+    "excerpt": "Receipts from the early stages of the UK’s new gambling tax framework have presented a new challenge for industry lobbying amid yet another intense conversation about whether Machine Games Duty (MGD) will increase in the next budget. Remote Gaming Duty (RGD), ",
+    "lede": "Receipts from the early stages of the UK’s new gambling tax framework have presented a new challenge for industry lobbying amid yet another intense conversation about whether Machine Games Duty (MGD) will increase in the next budget.",
+    "body": [
+      "Receipts from the early stages of the UK’s new gambling tax framework have presented a new challenge for industry lobbying amid yet another intense conversation about whether Machine Games Duty (MGD) will increase in the next budget.",
+      "Remote Gaming Duty (RGD), the tax paid on online gambling, increased from 21% to 40% on 1 April 2026, though sports betting is excluded. According to HM Revenue and Customs (HMRC), the UK tax office, provisional stats for April-June show RGD receipts of £376m.",
+      "This is 22% higher, or £67m higher, than during Q2 2025. However, it is less than the £360m collected in Q1 2026, the final quarter of RGD being set at 21%. Nonetheless, the April-June figures fly in the face of one of the industry’s main arguments against increasing gambling tax rates.",
+      "A key industry talking point is that increasing tax rates ultimately leads to tax receipts declining due to operators taking mitigation measures like cutting odds and marketing budgeted which in turn leads to their own revenue – and therefore tax collected on this revenue – decreasing.",
+      "To give the industry some credit, it is still early days on the new tax framework and the full impact of any mitigation measures hasn’t yet been felt.",
+      "The Netherlands is often cited as the best long-term example, with duty increases in 2025 leading to just €2m extra being collected , as opposed to the €108m extra the Dutch government expected."
+    ]
+  }
+}

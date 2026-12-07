@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alea-brings-data-sportsbook-and-innovation-to-sbc-lisbon-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-brings-data-sportsbook-and-innovation-to-sbc-lisbon-2026/data.json",
+  "title": "Alea brings data, sportsbook and innovation to SBC Lisbon — CryptoCasinoMedia",
+  "description": "Alea is using SBC Summit Lisbon to showcase its expanded product portfolio while putting its leadership team at the centre of the conference programme.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Alea-SBC-Summit-Lisbon-2026-Photo-3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alea-brings-data-sportsbook-and-innovation-to-sbc-lisbon-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alea brings data, sportsbook and innovation to SBC Lisbon",
+        "description": "Alea is using SBC Summit Lisbon to showcase its expanded product portfolio while putting its leadership team at the centre of the conference programme.",
+        "datePublished": "2026-09-30T08:08:31Z",
+        "dateModified": "2026-09-30T08:08:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alea-brings-data-sportsbook-and-innovation-to-sbc-lisbon-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Alea-SBC-Summit-Lisbon-2026-Photo-3.jpg?v=3",
+          "caption": "Alea brings data, sportsbook and innovation to SBC Lisbon",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Alea is using SBC Summit Lisbon to showcase its expanded product portfolio while putting its leadership team at the centre of the conference programme. Press release.- Alea heads into the second day of SBC Summit Lisbon following an opening day of meetings with operators, studios and industry partners at Booth B213 . Across the event, the team is discussing Alea’s aggregation solution, including the Alea Jackpot , Alea Pay , and its newly introduced sportsbook offering powered by FIRST.bet . A key part of Alea’s presence in Lisbon is its conference programme, with founder Alexandre Tomic and CEO Jordi Sendra taking part in four sessions across September 30 and October 1. Alexandre Tomic: “Beyond the Hype: What the Data Really Says About Sweepstakes” Global & Emerging Markets Stage – Western Europe, Stage 2",
+        "dateline": "2026-09-30 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alea is using SBC Summit Lisbon to showcase its expanded product portfolio while putting its leadership team at the centre of the conference programme."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Alea heads into the second day of SBC Summit Lisbon following an opening day of meetings with operators, studios and industry partners at Booth B213 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alea brings data, sportsbook and innovation to SBC Lisbon",
+            "item": "https://cryptocasinomedia.com/press-releases/alea-brings-data-sportsbook-and-innovation-to-sbc-lisbon-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77656513",
+    "slug": "alea-brings-data-sportsbook-and-innovation-to-sbc-lisbon-2026",
+    "title": "Alea brings data, sportsbook and innovation to SBC Lisbon",
+    "publishedAt": "2026-09-30T08:08:31Z",
+    "modifiedAt": "2026-09-30T08:08:31Z",
+    "dateline": "2026-09-30 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/alea-sbc-summit-lisbon",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Alea-SBC-Summit-Lisbon-2026-Photo-3.jpg?v=3",
+    "excerpt": "Alea is using SBC Summit Lisbon to showcase its expanded product portfolio while putting its leadership team at the centre of the conference programme.",
+    "lede": "Alea is using SBC Summit Lisbon to showcase its expanded product portfolio while putting its leadership team at the centre of the conference programme.",
+    "body": [
+      "Alea is using SBC Summit Lisbon to showcase its expanded product portfolio while putting its leadership team at the centre of the conference programme.",
+      "Press release.- Alea heads into the second day of SBC Summit Lisbon following an opening day of meetings with operators, studios and industry partners at Booth B213 .",
+      "Across the event, the team is discussing Alea’s aggregation solution, including the Alea Jackpot , Alea Pay , and its newly introduced sportsbook offering powered by FIRST.bet .",
+      "A key part of Alea’s presence in Lisbon is its conference programme, with founder Alexandre Tomic and CEO Jordi Sendra taking part in four sessions across September 30 and October 1.",
+      "Alexandre Tomic: “Beyond the Hype: What the Data Really Says About Sweepstakes”",
+      "Global & Emerging Markets Stage – Western Europe, Stage 2"
+    ]
+  }
+}

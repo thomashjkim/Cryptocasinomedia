@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bowyer-gon-burnett-las-vegas-sands-scandals-plagued-its-final-decade-on-the-st-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bowyer-gon-burnett-las-vegas-sands-scandals-plagued-its-final-decade-on-the-st-2026/data.json",
+  "title": "Bowyer, Gon, Burnett: Las Vegas Sands scandals plagued its final decade on the Strip — CryptoCasinoMedia",
+  "description": "The Venetian’s AML violations related to Mathew Bowyer were, in retrospect, the last of several scandals for Las Vegas Sands prior to its Sin City exit.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/11/Venetian-shops-integrated-resorts-retail-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bowyer-gon-burnett-las-vegas-sands-scandals-plagued-its-final-decade-on-the-st-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bowyer, Gon, Burnett: Las Vegas Sands scandals plagued its final decade on the Strip",
+        "description": "The Venetian’s AML violations related to Mathew Bowyer were, in retrospect, the last of several scandals for Las Vegas Sands prior to its Sin City exit.",
+        "datePublished": "2026-07-14T23:46:11Z",
+        "dateModified": "2026-07-14T23:46:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bowyer-gon-burnett-las-vegas-sands-scandals-plagued-its-final-decade-on-the-st-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/11/Venetian-shops-integrated-resorts-retail-scaled.jpg?v=3",
+          "caption": "Bowyer, Gon, Burnett: Las Vegas Sands scandals plagued its final decade on the Strip",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Last week, news broke that the Venetian had agreed to a $7.2 million anti-money laundering fine with the Nevada Gaming Control Board, for failures related to illegal bookmaker Mathew Bowyer that spanned both the current owner, Apollo Global Management, as well as the original owner, Las Vegas Sands. In retrospect, the Bowyer scandal capped a somewhat tumultuous final decade in Las Vegas for the world’s largest casino operator. When Sands sold the Venetian to Apollo in 2021 , it represented the company’s formal exit from its namesake market. The operator now focuses exclusively on Macau and Singapore after stalled US expansion quests in Texas and New York. Sands is still headquartered in Las Vegas but its casinos are sold and its digital arm, which had been based in Las Vegas, was shuttered last year . According to the board’s investigation, Bowyer, who has now been at the centre of $34 million worth of combined AML fines across four Las Vegas operators, was a patron of the Venetian since 1999, its opening year. But the crux of the AML violations came in 2019 to 2021, at the tail end of Sands’ ownership. The casino failed to substantiate his source of funds beginning in 2019 and did not formally ban him until 2024, long after Apollo had taken over. Between 2019 and 2021 Bowyer made 30 trips to the Venetian, deposited $22.3 million and lost $3.6 million, according to the NGCB. With those findings now unearthed, it adds to what was a litany of negative developments for Sands in the years leading to the Venetian sale. The NGCB declined to comment on the matter until it is considered by the Nevada Gaming Commission. Sands did not respond to a request for comment for this story. By the time Bowyer returned to the Venetian in 2019 after some years away, he was one the biggest illegal bookmakers in the US. He is best known as the bookmaker for Ippei Mizuhara, the former interpreter for Shohei Ohtani who embezzled millions from the MLB star to wager with Bowyer.",
+        "dateline": "2026-07-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last week, news broke that the Venetian had agreed to a $7.2 million anti-money laundering fine with the Nevada Gaming Control Board, for failures related to illegal bookmaker Mathew Bowyer that spanned both the current owner, Apollo Global Management, as well as the original owner, Las Vegas Sands. In retrospect, the Bowyer scandal capped a somewhat tumultuous final decade in Las Vegas for the world’s largest casino operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When Sands sold the Venetian to Apollo in 2021 , it represented the company’s formal exit from its namesake market. The operator now focuses exclusively on Macau and Singapore after stalled US expansion quests in Texas and New York. Sands is still headquartered in Las Vegas but its casinos are sold and its digital arm, which had been based in Las Vegas, was shuttered last year ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bowyer, Gon, Burnett: Las Vegas Sands scandals plagued its final decade on the Strip",
+            "item": "https://cryptocasinomedia.com/press-releases/bowyer-gon-burnett-las-vegas-sands-scandals-plagued-its-final-decade-on-the-st-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84316068",
+    "slug": "bowyer-gon-burnett-las-vegas-sands-scandals-plagued-its-final-decade-on-the-st-2026",
+    "title": "Bowyer, Gon, Burnett: Las Vegas Sands scandals plagued its final decade on the Strip",
+    "publishedAt": "2026-07-14T23:46:11Z",
+    "modifiedAt": "2026-07-14T23:46:11Z",
+    "dateline": "2026-07-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/casino-regulation/sands-scandals-las-vegas/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/11/Venetian-shops-integrated-resorts-retail-scaled.jpg?v=3",
+    "excerpt": "The Venetian’s AML violations related to Mathew Bowyer were, in retrospect, the last of several scandals for Las Vegas Sands prior to its Sin City exit.",
+    "lede": "Last week, news broke that the Venetian had agreed to a $7.2 million anti-money laundering fine with the Nevada Gaming Control Board, for failures related to illegal bookmaker Mathew Bowyer that spanned both the current owner, Apollo Global Management, as well as the original owner, Las Vegas Sands. In retrospect, the Bowyer scandal capped a somewhat tumultuous final decade in Las Vegas for the world’s largest casino operator.",
+    "body": [
+      "Last week, news broke that the Venetian had agreed to a $7.2 million anti-money laundering fine with the Nevada Gaming Control Board, for failures related to illegal bookmaker Mathew Bowyer that spanned both the current owner, Apollo Global Management, as well as the original owner, Las Vegas Sands. In retrospect, the Bowyer scandal capped a somewhat tumultuous final decade in Las Vegas for the world’s largest casino operator.",
+      "When Sands sold the Venetian to Apollo in 2021 , it represented the company’s formal exit from its namesake market. The operator now focuses exclusively on Macau and Singapore after stalled US expansion quests in Texas and New York. Sands is still headquartered in Las Vegas but its casinos are sold and its digital arm, which had been based in Las Vegas, was shuttered last year .",
+      "According to the board’s investigation, Bowyer, who has now been at the centre of $34 million worth of combined AML fines across four Las Vegas operators, was a patron of the Venetian since 1999, its opening year. But the crux of the AML violations came in 2019 to 2021, at the tail end of Sands’ ownership.",
+      "The casino failed to substantiate his source of funds beginning in 2019 and did not formally ban him until 2024, long after Apollo had taken over. Between 2019 and 2021 Bowyer made 30 trips to the Venetian, deposited $22.3 million and lost $3.6 million, according to the NGCB. With those findings now unearthed, it adds to what was a litany of negative developments for Sands in the years leading to the Venetian sale.",
+      "The NGCB declined to comment on the matter until it is considered by the Nevada Gaming Commission. Sands did not respond to a request for comment for this story.",
+      "By the time Bowyer returned to the Venetian in 2019 after some years away, he was one the biggest illegal bookmakers in the US. He is best known as the bookmaker for Ippei Mizuhara, the former interpreter for Shohei Ohtani who embezzled millions from the MLB star to wager with Bowyer."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sunbet-outpaces-south-african-market-growth-in-h1-driving-group-income-up-7-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sunbet-outpaces-south-african-market-growth-in-h1-driving-group-income-up-7-2026/data.json",
+  "title": "SunBet outpaces South African market growth in H1, driving group income up 7% — CryptoCasinoMedia",
+  "description": "Despite growth across various channels, Sun International is eyeing a “lower-cost, more centralised operating model”, meaning a restructure is on the horizon.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/06/ulrik-bengtsson-e1742470153961.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sunbet-outpaces-south-african-market-growth-in-h1-driving-group-income-up-7-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SunBet outpaces South African market growth in H1, driving group income up 7%",
+        "description": "Despite growth across various channels, Sun International is eyeing a “lower-cost, more centralised operating model”, meaning a restructure is on the horizon.",
+        "datePublished": "2026-09-07T10:31:56Z",
+        "dateModified": "2026-09-07T10:31:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sunbet-outpaces-south-african-market-growth-in-h1-driving-group-income-up-7-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/06/ulrik-bengtsson-e1742470153961.png?v=3",
+          "caption": "SunBet outpaces South African market growth in H1, driving group income up 7%",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Sun International reported 7.4% group income growth during its H1, driven by a strong performance from its online brand SunBet. G roup income reached R6.58 billion ($411.9 million) across the first half of the year when excluding the Table Bay Hotel (TBH), which the company is running under a management agreement with IHG. Sun International’s adjusted EBITDA (excluding TBH) edged up 2% to R1.59 billion in H1. Revenue growth was at the “upper end of expectations”. H1 growth was driven by Sun International’s online division, with revenue from SunBet surging 35.5% year-on-year to R1.18 billion. Sun International CEO Ulrik Bengtsson noted SunBet’s revenue growth of 35.5% outpaced the 19% South African online market’s overall growth of 19% during the period, SunBet’s growth was supported by a 32.3% rise in active player days, while first-time depositors also increased 17.5%.",
+        "dateline": "2026-09-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sun International reported 7.4% group income growth during its H1, driven by a strong performance from its online brand SunBet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "G roup income reached R6.58 billion ($411.9 million) across the first half of the year when excluding the Table Bay Hotel (TBH), which the company is running under a management agreement with IHG."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SunBet outpaces South African market growth in H1, driving group income up 7%",
+            "item": "https://cryptocasinomedia.com/press-releases/sunbet-outpaces-south-african-market-growth-in-h1-driving-group-income-up-7-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41212990",
+    "slug": "sunbet-outpaces-south-african-market-growth-in-h1-driving-group-income-up-7-2026",
+    "title": "SunBet outpaces South African market growth in H1, driving group income up 7%",
+    "publishedAt": "2026-09-07T10:31:56Z",
+    "modifiedAt": "2026-09-07T10:31:56Z",
+    "dateline": "2026-09-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/half-year-results/sunbet-h1-income-growth-sun-international/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/06/ulrik-bengtsson-e1742470153961.png?v=3",
+    "excerpt": "Despite growth across various channels, Sun International is eyeing a “lower-cost, more centralised operating model”, meaning a restructure is on the horizon.",
+    "lede": "Sun International reported 7.4% group income growth during its H1, driven by a strong performance from its online brand SunBet.",
+    "body": [
+      "Sun International reported 7.4% group income growth during its H1, driven by a strong performance from its online brand SunBet.",
+      "G roup income reached R6.58 billion ($411.9 million) across the first half of the year when excluding the Table Bay Hotel (TBH), which the company is running under a management agreement with IHG.",
+      "Sun International’s adjusted EBITDA (excluding TBH) edged up 2% to R1.59 billion in H1. Revenue growth was at the “upper end of expectations”.",
+      "H1 growth was driven by Sun International’s online division, with revenue from SunBet surging 35.5% year-on-year to R1.18 billion.",
+      "Sun International CEO Ulrik Bengtsson noted SunBet’s revenue growth of 35.5% outpaced the 19% South African online market’s overall growth of 19% during the period,",
+      "SunBet’s growth was supported by a 32.3% rise in active player days, while first-time depositors also increased 17.5%."
+    ]
+  }
+}

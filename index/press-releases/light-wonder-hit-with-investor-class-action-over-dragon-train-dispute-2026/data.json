@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/light-wonder-hit-with-investor-class-action-over-dragon-train-dispute-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-hit-with-investor-class-action-over-dragon-train-dispute-2026/data.json",
+  "title": "Light & Wonder Hit With Investor Class Action Over Dragon Train Dispute — CryptoCasinoMedia",
+  "description": "Light & Wonder faces a new investor class action alleging it misled the market over its Dragon Train game and Aristocrat dispute. Light & Wonder (LNW) is facing a new investor class action in Australia, with shareholders alleging the company misled the market ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/light-wonder-class-action-court-defendant-155899.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/light-wonder-hit-with-investor-class-action-over-dragon-train-dispute-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Light & Wonder Hit With Investor Class Action Over Dragon Train Dispute",
+        "description": "Light & Wonder faces a new investor class action alleging it misled the market over its Dragon Train game and Aristocrat dispute. Light & Wonder (LNW) is facing a new investor class action in Australia, with shareholders alleging the company misled the market ",
+        "datePublished": "2026-04-23T09:58:59Z",
+        "dateModified": "2026-04-23T09:58:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/light-wonder-hit-with-investor-class-action-over-dragon-train-dispute-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/light-wonder-class-action-court-defendant-155899.jpg?v=3",
+          "caption": "Light & Wonder Hit With Investor Class Action Over Dragon Train Dispute",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Light & Wonder faces a new investor class action alleging it misled the market over its Dragon Train game and Aristocrat dispute. Light & Wonder (LNW) is facing a new investor class action in Australia, with shareholders alleging the company misled the market and failed to disclose material information over its Dragon Train product and related litigation with Aristocrat Leisure. Filed in the Supreme Court of Victoria, the claim targets disclosures made during the class period, culminating in a September 2024 court ruling that brought the Dragon Train dispute into sharper public focus. In a press release, LNW said it will vigorously defend the proceeding. According to the group proceeding summary , the claim alleges that LNW: The suit covers investors who acquired Light & Wonder CHESS Depositary Interests between May 22, 2023, and Sep. 24, 2024. It argues that the company’s share price was artificially inflated during that period due to the alleged failures.",
+        "dateline": "2026-04-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Light & Wonder faces a new investor class action alleging it misled the market over its Dragon Train game and Aristocrat dispute."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Light & Wonder (LNW) is facing a new investor class action in Australia, with shareholders alleging the company misled the market and failed to disclose material information over its Dragon Train product and related litigation with Aristocrat Leisure."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Light & Wonder Hit With Investor Class Action Over Dragon Train Dispute",
+            "item": "https://cryptocasinomedia.com/press-releases/light-wonder-hit-with-investor-class-action-over-dragon-train-dispute-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3756342",
+    "slug": "light-wonder-hit-with-investor-class-action-over-dragon-train-dispute-2026",
+    "title": "Light & Wonder Hit With Investor Class Action Over Dragon Train Dispute",
+    "publishedAt": "2026-04-23T09:58:59Z",
+    "modifiedAt": "2026-04-23T09:58:59Z",
+    "dateline": "2026-04-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/155894/light-wonder-investor-class-action-dragon-train",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/light-wonder-class-action-court-defendant-155899.jpg?v=3",
+    "excerpt": "Light & Wonder faces a new investor class action alleging it misled the market over its Dragon Train game and Aristocrat dispute. Light & Wonder (LNW) is facing a new investor class action in Australia, with shareholders alleging the company misled the market ",
+    "lede": "Light & Wonder faces a new investor class action alleging it misled the market over its Dragon Train game and Aristocrat dispute.",
+    "body": [
+      "Light & Wonder faces a new investor class action alleging it misled the market over its Dragon Train game and Aristocrat dispute.",
+      "Light & Wonder (LNW) is facing a new investor class action in Australia, with shareholders alleging the company misled the market and failed to disclose material information over its Dragon Train product and related litigation with Aristocrat Leisure.",
+      "Filed in the Supreme Court of Victoria, the claim targets disclosures made during the class period, culminating in a September 2024 court ruling that brought the Dragon Train dispute into sharper public focus.",
+      "In a press release, LNW said it will vigorously defend the proceeding.",
+      "According to the group proceeding summary , the claim alleges that LNW:",
+      "The suit covers investors who acquired Light & Wonder CHESS Depositary Interests between May 22, 2023, and Sep. 24, 2024. It argues that the company’s share price was artificially inflated during that period due to the alleged failures."
+    ]
+  }
+}

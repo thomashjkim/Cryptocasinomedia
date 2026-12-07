@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lula-steps-up-attacks-on-bookmakers-in-the-final-stretch-of-his-reelection-cam-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lula-steps-up-attacks-on-bookmakers-in-the-final-stretch-of-his-reelection-cam-2026/data.json",
+  "title": "Lula steps up attacks on bookmakers in the final stretch of his reelection campaign — CryptoCasinoMedia",
+  "description": "The president has directed criticism at the betting sector during rallies and in a video posted on social media.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula-em-campanha.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lula-steps-up-attacks-on-bookmakers-in-the-final-stretch-of-his-reelection-cam-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lula steps up attacks on bookmakers in the final stretch of his reelection campaign",
+        "description": "The president has directed criticism at the betting sector during rallies and in a video posted on social media.",
+        "datePublished": "2026-09-21T14:19:46Z",
+        "dateModified": "2026-09-21T14:19:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lula-steps-up-attacks-on-bookmakers-in-the-final-stretch-of-his-reelection-cam-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula-em-campanha.jpg?v=3",
+          "caption": "Lula steps up attacks on bookmakers in the final stretch of his reelection campaign",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In the final stretch of the Brazil presidential campaign, President Lula significantly ramped up his rhetoric against betting companies, making the issue one of the core pillars of his electoral strategy. At various events across the country, Lula stated he was “determined” to put an end to these companies’ operations in Brazil. He argues the current model leads to indebtedness, encourages compulsive behavior and distorts the relationship between soccer, fans and clubs. A provisional measure restricting the operations of betting companies — and potentially banning online casino games — is expected to be issued this week. His most forceful statements were made on the 18 and 19 September during campaign events in Guarulhos (São Paulo) and Florianópolis (Santa Catarina). At both events, Lula described online betting as “a disease.” He cited cases of Brazilians who sold assets, hid debts from their families and reached desperate situations due to gambling addiction. According to him, the government intends to tackle the problem with tough measures. This includes a total ban on betting platforms — a topic that, he noted, has been under discussion for months with the economic team and the Central Bank. This narrative gained momentum following the release of a manifesto signed by major Brazilian football clubs . They advocate for the continued operation of betting companies, claiming that a potential ban could spell the “end of football” in the country.",
+        "dateline": "2026-09-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the final stretch of the Brazil presidential campaign, President Lula significantly ramped up his rhetoric against betting companies, making the issue one of the core pillars of his electoral strategy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At various events across the country, Lula stated he was “determined” to put an end to these companies’ operations in Brazil."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lula steps up attacks on bookmakers in the final stretch of his reelection campaign",
+            "item": "https://cryptocasinomedia.com/press-releases/lula-steps-up-attacks-on-bookmakers-in-the-final-stretch-of-his-reelection-cam-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47948470",
+    "slug": "lula-steps-up-attacks-on-bookmakers-in-the-final-stretch-of-his-reelection-cam-2026",
+    "title": "Lula steps up attacks on bookmakers in the final stretch of his reelection campaign",
+    "publishedAt": "2026-09-21T14:19:46Z",
+    "modifiedAt": "2026-09-21T14:19:46Z",
+    "dateline": "2026-09-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazil-president-lula-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula-em-campanha.jpg?v=3",
+    "excerpt": "The president has directed criticism at the betting sector during rallies and in a video posted on social media.",
+    "lede": "In the final stretch of the Brazil presidential campaign, President Lula significantly ramped up his rhetoric against betting companies, making the issue one of the core pillars of his electoral strategy.",
+    "body": [
+      "In the final stretch of the Brazil presidential campaign, President Lula significantly ramped up his rhetoric against betting companies, making the issue one of the core pillars of his electoral strategy.",
+      "At various events across the country, Lula stated he was “determined” to put an end to these companies’ operations in Brazil.",
+      "He argues the current model leads to indebtedness, encourages compulsive behavior and distorts the relationship between soccer, fans and clubs. A provisional measure restricting the operations of betting companies — and potentially banning online casino games — is expected to be issued this week.",
+      "His most forceful statements were made on the 18 and 19 September during campaign events in Guarulhos (São Paulo) and Florianópolis (Santa Catarina). At both events, Lula described online betting as “a disease.”",
+      "He cited cases of Brazilians who sold assets, hid debts from their families and reached desperate situations due to gambling addiction. According to him, the government intends to tackle the problem with tough measures. This includes a total ban on betting platforms — a topic that, he noted, has been under discussion for months with the economic team and the Central Bank.",
+      "This narrative gained momentum following the release of a manifesto signed by major Brazilian football clubs . They advocate for the continued operation of betting companies, claiming that a potential ban could spell the “end of football” in the country."
+    ]
+  }
+}

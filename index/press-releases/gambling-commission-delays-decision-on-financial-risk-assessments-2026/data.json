@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-commission-delays-decision-on-financial-risk-assessments-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-commission-delays-decision-on-financial-risk-assessments-2026/data.json",
+  "title": "Gambling Commission delays decision on Financial Risk Assessments — CryptoCasinoMedia",
+  "description": "The delay follows a flurry of opposition against the FRAs.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/03/Gambling-Commission.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-commission-delays-decision-on-financial-risk-assessments-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Commission delays decision on Financial Risk Assessments",
+        "description": "The delay follows a flurry of opposition against the FRAs.",
+        "datePublished": "2026-05-22T11:42:10Z",
+        "dateModified": "2026-05-22T11:42:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-commission-delays-decision-on-financial-risk-assessments-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/03/Gambling-Commission.jpg?v=3",
+          "caption": "Gambling Commission delays decision on Financial Risk Assessments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The UK Gambling Commission has postponed its decision regarding the full implementation of Financial Risk Assessments (FRAs). The announcement followed a board meeting held on 21 May. In a statement provided to iGB, the commission said its board met yesterday to consider next steps on FRAs. “[UKGC] was presented with an extensive evidence base but has not yet fully completed its assessment of that evidence. We will communicate further in due course,” it added. The planned FRAs are part of the government’s 2023 Gambling Act white paper reforms. A pilot programme launched in August 2024 sought to act as a harm-prevention tool, flagging risky gambling behaviours without imposing spending caps on customers. The Gambling Commission emphasised that these assessments were not designed to restrict expenditure, but rather to support vulnerable players by identifying those potentially experiencing financial difficulties. They concluded that only 3% of active customers would trigger intervention steps. Meanwhile 97% would undergo a frictionless assessment, without disruption . In a keynote speech at April’s Ethical Gambling Forum in London, GC Executive Director Tim Miller insisted that operators would not be required to ask for supplementary financial documents such as bank statements, following an FRA.",
+        "dateline": "2026-05-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Gambling Commission has postponed its decision regarding the full implementation of Financial Risk Assessments (FRAs). The announcement followed a board meeting held on 21 May."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a statement provided to iGB, the commission said its board met yesterday to consider next steps on FRAs."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Commission delays decision on Financial Risk Assessments",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-commission-delays-decision-on-financial-risk-assessments-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18838715",
+    "slug": "gambling-commission-delays-decision-on-financial-risk-assessments-2026",
+    "title": "Gambling Commission delays decision on Financial Risk Assessments",
+    "publishedAt": "2026-05-22T11:42:10Z",
+    "modifiedAt": "2026-05-22T11:42:10Z",
+    "dateline": "2026-05-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/ukgc-delays-decision-on-fras/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/03/Gambling-Commission.jpg?v=3",
+    "excerpt": "The delay follows a flurry of opposition against the FRAs.",
+    "lede": "The UK Gambling Commission has postponed its decision regarding the full implementation of Financial Risk Assessments (FRAs). The announcement followed a board meeting held on 21 May.",
+    "body": [
+      "The UK Gambling Commission has postponed its decision regarding the full implementation of Financial Risk Assessments (FRAs). The announcement followed a board meeting held on 21 May.",
+      "In a statement provided to iGB, the commission said its board met yesterday to consider next steps on FRAs.",
+      "“[UKGC] was presented with an extensive evidence base but has not yet fully completed its assessment of that evidence. We will communicate further in due course,” it added.",
+      "The planned FRAs are part of the government’s 2023 Gambling Act white paper reforms. A pilot programme launched in August 2024 sought to act as a harm-prevention tool, flagging risky gambling behaviours without imposing spending caps on customers.",
+      "The Gambling Commission emphasised that these assessments were not designed to restrict expenditure, but rather to support vulnerable players by identifying those potentially experiencing financial difficulties. They concluded that only 3% of active customers would trigger intervention steps. Meanwhile 97% would undergo a frictionless assessment, without disruption .",
+      "In a keynote speech at April’s Ethical Gambling Forum in London, GC Executive Director Tim Miller insisted that operators would not be required to ask for supplementary financial documents such as bank statements, following an FRA."
+    ]
+  }
+}

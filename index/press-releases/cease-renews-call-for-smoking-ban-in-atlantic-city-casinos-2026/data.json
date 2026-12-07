@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cease-renews-call-for-smoking-ban-in-atlantic-city-casinos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cease-renews-call-for-smoking-ban-in-atlantic-city-casinos-2026/data.json",
+  "title": "CEASE renews call for smoking ban in Atlantic City casinos — CryptoCasinoMedia",
+  "description": "The casino workers’ organisation argues that eliminating indoor smoking could help bring visitors back to Atlantic City’s brick-and-mortar casinos.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/76651ef5-f936-4711-884d-a5e2b3cf3ec9.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cease-renews-call-for-smoking-ban-in-atlantic-city-casinos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CEASE renews call for smoking ban in Atlantic City casinos",
+        "description": "The casino workers’ organisation argues that eliminating indoor smoking could help bring visitors back to Atlantic City’s brick-and-mortar casinos.",
+        "datePublished": "2026-09-01T20:23:15Z",
+        "dateModified": "2026-09-01T20:23:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cease-renews-call-for-smoking-ban-in-atlantic-city-casinos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/76651ef5-f936-4711-884d-a5e2b3cf3ec9.jpg?v=3",
+          "caption": "CEASE renews call for smoking ban in Atlantic City casinos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The casino workers’ organisation argues that eliminating indoor smoking could help bring visitors back to Atlantic City’s brick-and-mortar casinos. US.- Casino Employees Against Smoking Effects (CEASE) is again calling on New Jersey lawmakers to end indoor smoking at Atlantic City casinos . It argues that smoke-free venues could help improve the gaming experience and attract visitors. CEASE co-founder and table game dealer Pete Naccarelli said casino executives should support a smoking ban if they want to bring back customers who have shifted away from physical casinos. His comments follow a warning from the Atlantic County Economic Alliance that more than 8,000 casino jobs could be at risk, with online gambling and the three planned downstate New York casinos identified as major threats. Naccarelli urged lawmakers to reject continued industry opposition to legislation that would give casino employees smoke-free workplaces. He argued that eliminating indoor smoking would address both employee health concerns and the need to make Atlantic City casinos more attractive to visitors . Efforts to remove the casino exemption from New Jersey’s 2006 Smoke-Free Air Act gained significant bipartisan support during the 2022–23 legislative session . Senate Bill 264 had 23 sponsors in the 40-member Senate, while Assembly Bill 2151 was backed by 56 of the 80 Assembly members, but neither measure reached a vote. Casino operators have argued that a smoking ban could drive customers away. A 2022 study commissioned by the Casino Association of New Jersey and conducted by Spectrum Gaming estimated that a complete ban could reduce brick-and-mortar gross gaming revenue by almost 11 per cent in its first year, potentially cutting gaming tax collections by up to US$ 44 m and resulting in as many as 2,500 job losses.",
+        "dateline": "2026-09-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The casino workers’ organisation argues that eliminating indoor smoking could help bring visitors back to Atlantic City’s brick-and-mortar casinos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Casino Employees Against Smoking Effects (CEASE) is again calling on New Jersey lawmakers to end indoor smoking at Atlantic City casinos . It argues that smoke-free venues could help improve the gaming experience and attract visitors."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CEASE renews call for smoking ban in Atlantic City casinos",
+            "item": "https://cryptocasinomedia.com/press-releases/cease-renews-call-for-smoking-ban-in-atlantic-city-casinos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86993289",
+    "slug": "cease-renews-call-for-smoking-ban-in-atlantic-city-casinos-2026",
+    "title": "CEASE renews call for smoking ban in Atlantic City casinos",
+    "publishedAt": "2026-09-01T20:23:15Z",
+    "modifiedAt": "2026-09-01T20:23:15Z",
+    "dateline": "2026-09-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/cease-renews-call-for-smoking-ban-in-atlantic-city-casinos",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/76651ef5-f936-4711-884d-a5e2b3cf3ec9.jpg?v=3",
+    "excerpt": "The casino workers’ organisation argues that eliminating indoor smoking could help bring visitors back to Atlantic City’s brick-and-mortar casinos.",
+    "lede": "The casino workers’ organisation argues that eliminating indoor smoking could help bring visitors back to Atlantic City’s brick-and-mortar casinos.",
+    "body": [
+      "The casino workers’ organisation argues that eliminating indoor smoking could help bring visitors back to Atlantic City’s brick-and-mortar casinos.",
+      "US.- Casino Employees Against Smoking Effects (CEASE) is again calling on New Jersey lawmakers to end indoor smoking at Atlantic City casinos . It argues that smoke-free venues could help improve the gaming experience and attract visitors.",
+      "CEASE co-founder and table game dealer Pete Naccarelli said casino executives should support a smoking ban if they want to bring back customers who have shifted away from physical casinos. His comments follow a warning from the Atlantic County Economic Alliance that more than 8,000 casino jobs could be at risk, with online gambling and the three planned downstate New York casinos identified as major threats.",
+      "Naccarelli urged lawmakers to reject continued industry opposition to legislation that would give casino employees smoke-free workplaces. He argued that eliminating indoor smoking would address both employee health concerns and the need to make Atlantic City casinos more attractive to visitors .",
+      "Efforts to remove the casino exemption from New Jersey’s 2006 Smoke-Free Air Act gained significant bipartisan support during the 2022–23 legislative session . Senate Bill 264 had 23 sponsors in the 40-member Senate, while Assembly Bill 2151 was backed by 56 of the 80 Assembly members, but neither measure reached a vote.",
+      "Casino operators have argued that a smoking ban could drive customers away. A 2022 study commissioned by the Casino Association of New Jersey and conducted by Spectrum Gaming estimated that a complete ban could reduce brick-and-mortar gross gaming revenue by almost 11 per cent in its first year, potentially cutting gaming tax collections by up to US$ 44 m and resulting in as many as 2,500 job losses."
+    ]
+  }
+}

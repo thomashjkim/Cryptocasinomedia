@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/episode-42-nigel-eccles-on-the-fanduel-lawsuit-ruling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/episode-42-nigel-eccles-on-the-fanduel-lawsuit-ruling-2026/data.json",
+  "title": "Episode 42: Nigel Eccles on the FanDuel lawsuit ruling — CryptoCasinoMedia",
+  "description": "FanDuel’s co-founder opens up on the court ruling, his AI dealer bet and why crypto casino wasn’t the answer.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/right-to-the-source-episode-42-thumbnail.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/episode-42-nigel-eccles-on-the-fanduel-lawsuit-ruling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Episode 42: Nigel Eccles on the FanDuel lawsuit ruling",
+        "description": "FanDuel’s co-founder opens up on the court ruling, his AI dealer bet and why crypto casino wasn’t the answer.",
+        "datePublished": "2026-08-06T10:54:44Z",
+        "dateModified": "2026-08-06T10:54:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/episode-42-nigel-eccles-on-the-fanduel-lawsuit-ruling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/right-to-the-source-episode-42-thumbnail.png?v=3",
+          "caption": "Episode 42: Nigel Eccles on the FanDuel lawsuit ruling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Right to the Source is pleased to welcome Nigel Eccles , co-founder of FanDuel and now CEO of Sentient Studios, to join Robin Harrison and Ed Birkin this week. Nigel walks through the recent court ruling in his long-running case against FanDuel’s former board, discusses his new AI dealer venture and shares some sharp views on prediction markets and crypto gambling along the way. Nigel co-founded FanDuel in 2009 as a daily fantasy sports business. After PASPA was repealed in 2018, FanDuel merged its US assets with Flutter’s. This created a new combined entity in which founders, early investors and employees held 40%. The board, controlled by preferred shareholders, valued that stake at just $559 million, arguing PASPA’s repeal had no impact on its worth. However, comparable companies like DraftKings saw valuations rocket in the same period. Nigel and over 100 former employees and investors subsequently sued, arguing the board breached its fiduciary duty and engaged in fraud and secret commissions to strip value from common shareholders, before a later sale valued the same stake at $4.2 billion. As iGB reported at an earlier stage of the case , the defendants have pushed back hard. They claimed Eccles himself mismanaged the company before the sale.",
+        "dateline": "2026-08-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "FanDuel",
+            "sameAs": "https://www.fanduel.com/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Right to the Source is pleased to welcome Nigel Eccles , co-founder of FanDuel and now CEO of Sentient Studios, to join Robin Harrison and Ed Birkin this week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nigel walks through the recent court ruling in his long-running case against FanDuel’s former board, discusses his new AI dealer venture and shares some sharp views on prediction markets and crypto gambling along the way."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Episode 42: Nigel Eccles on the FanDuel lawsuit ruling",
+            "item": "https://cryptocasinomedia.com/press-releases/episode-42-nigel-eccles-on-the-fanduel-lawsuit-ruling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22277186",
+    "slug": "episode-42-nigel-eccles-on-the-fanduel-lawsuit-ruling-2026",
+    "title": "Episode 42: Nigel Eccles on the FanDuel lawsuit ruling",
+    "publishedAt": "2026-08-06T10:54:44Z",
+    "modifiedAt": "2026-08-06T10:54:44Z",
+    "dateline": "2026-08-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/right-to-the-source-nigel-eccles-fanduel-lawsuit-ai-dealer/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/right-to-the-source-episode-42-thumbnail.png?v=3",
+    "excerpt": "FanDuel’s co-founder opens up on the court ruling, his AI dealer bet and why crypto casino wasn’t the answer.",
+    "lede": "Right to the Source is pleased to welcome Nigel Eccles , co-founder of FanDuel and now CEO of Sentient Studios, to join Robin Harrison and Ed Birkin this week.",
+    "body": [
+      "Right to the Source is pleased to welcome Nigel Eccles , co-founder of FanDuel and now CEO of Sentient Studios, to join Robin Harrison and Ed Birkin this week.",
+      "Nigel walks through the recent court ruling in his long-running case against FanDuel’s former board, discusses his new AI dealer venture and shares some sharp views on prediction markets and crypto gambling along the way.",
+      "Nigel co-founded FanDuel in 2009 as a daily fantasy sports business. After PASPA was repealed in 2018, FanDuel merged its US assets with Flutter’s. This created a new combined entity in which founders, early investors and employees held 40%.",
+      "The board, controlled by preferred shareholders, valued that stake at just $559 million, arguing PASPA’s repeal had no impact on its worth. However, comparable companies like DraftKings saw valuations rocket in the same period.",
+      "Nigel and over 100 former employees and investors subsequently sued, arguing the board breached its fiduciary duty and engaged in fraud and secret commissions to strip value from common shareholders, before a later sale valued the same stake at $4.2 billion.",
+      "As iGB reported at an earlier stage of the case , the defendants have pushed back hard. They claimed Eccles himself mismanaged the company before the sale."
+    ]
+  }
+}

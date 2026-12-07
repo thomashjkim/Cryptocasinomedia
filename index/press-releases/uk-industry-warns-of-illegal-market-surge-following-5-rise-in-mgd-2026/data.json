@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-industry-warns-of-illegal-market-surge-following-5-rise-in-mgd-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-industry-warns-of-illegal-market-surge-following-5-rise-in-mgd-2026/data.json",
+  "title": "UK industry warns of illegal market surge following 5% rise in MGD — CryptoCasinoMedia",
+  "description": "The autumn budget announcement of a machine games duty (MGD) increase to 25% has sparked mixed reactions within the UK gambling industry.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/2k6kc1p-scaled-e1793041535391.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-industry-warns-of-illegal-market-surge-following-5-rise-in-mgd-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK industry warns of illegal market surge following 5% rise in MGD",
+        "description": "The autumn budget announcement of a machine games duty (MGD) increase to 25% has sparked mixed reactions within the UK gambling industry.",
+        "datePublished": "2026-10-28T15:19:22Z",
+        "dateModified": "2026-10-28T15:19:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-industry-warns-of-illegal-market-surge-following-5-rise-in-mgd-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/2k6kc1p-scaled-e1793041535391.jpg?v=3",
+          "caption": "UK industry warns of illegal market surge following 5% rise in MGD",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The five-percentage-point rise in MGD, announced by UK Chancellor John Healey on Wednesday, is considerably smaller than calls for a much higher 40% rate throughout the summer. While some figures expressed cautious relief that the increase was not as steep as had been predicted, others have issued sharp warnings that this tax hike could accelerate a shift of customers toward unregulated gambling operators. Operators and advisers have also highlighted that the new duty adds to several recent tax and regulatory changes affecting both retail and online gambling businesses. In last year’s budget, then-UK Chancellor Rachel Reeves announced a near doubling in remote gaming duty (RGD) from 21% to 40%, while a new general betting duty for remote betting will come in next year at the rate of 25%, up from 15%. Dan Waugh, partner at advisory firm Regulus, cautions against viewing the tax rise positively despite it being better than initially feared. “If your income tax went up by a quarter overnight, you wouldn’t see that as a positive,” he tells iGB.",
+        "dateline": "2026-10-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The five-percentage-point rise in MGD, announced by UK Chancellor John Healey on Wednesday, is considerably smaller than calls for a much higher 40% rate throughout the summer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While some figures expressed cautious relief that the increase was not as steep as had been predicted, others have issued sharp warnings that this tax hike could accelerate a shift of customers toward unregulated gambling operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK industry warns of illegal market surge following 5% rise in MGD",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-industry-warns-of-illegal-market-surge-following-5-rise-in-mgd-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94549498",
+    "slug": "uk-industry-warns-of-illegal-market-surge-following-5-rise-in-mgd-2026",
+    "title": "UK industry warns of illegal market surge following 5% rise in MGD",
+    "publishedAt": "2026-10-28T15:19:22Z",
+    "modifiedAt": "2026-10-28T15:19:22Z",
+    "dateline": "2026-10-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/uk-industry-warns-of-illegal-market-surge-following-5-rise-in-mgd/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/2k6kc1p-scaled-e1793041535391.jpg?v=3",
+    "excerpt": "The autumn budget announcement of a machine games duty (MGD) increase to 25% has sparked mixed reactions within the UK gambling industry.",
+    "lede": "The five-percentage-point rise in MGD, announced by UK Chancellor John Healey on Wednesday, is considerably smaller than calls for a much higher 40% rate throughout the summer.",
+    "body": [
+      "The five-percentage-point rise in MGD, announced by UK Chancellor John Healey on Wednesday, is considerably smaller than calls for a much higher 40% rate throughout the summer.",
+      "While some figures expressed cautious relief that the increase was not as steep as had been predicted, others have issued sharp warnings that this tax hike could accelerate a shift of customers toward unregulated gambling operators.",
+      "Operators and advisers have also highlighted that the new duty adds to several recent tax and regulatory changes affecting both retail and online gambling businesses.",
+      "In last year’s budget, then-UK Chancellor Rachel Reeves announced a near doubling in remote gaming duty (RGD) from 21% to 40%, while a new general betting duty for remote betting will come in next year at the rate of 25%, up from 15%.",
+      "Dan Waugh, partner at advisory firm Regulus, cautions against viewing the tax rise positively despite it being better than initially feared.",
+      "“If your income tax went up by a quarter overnight, you wouldn’t see that as a positive,” he tells iGB."
+    ]
+  }
+}

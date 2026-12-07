@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-partners-with-firstbet-to-expand-across-latam-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-partners-with-firstbet-to-expand-across-latam-2026/data.json",
+  "title": "ADI Predictstreet partners with FIRST.bet to expand across LatAm — CryptoCasinoMedia",
+  "description": "ADI Predictstreet and sportsbook technology provider FIRST.bet have announced a strategic partnership to expand regulated prediction markets across Latin America. The deal combines ADI Predictstreet’s proprietary prediction market infrastructure with FIRST.bet",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_2477373211.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-partners-with-firstbet-to-expand-across-latam-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ADI Predictstreet partners with FIRST.bet to expand across LatAm",
+        "description": "ADI Predictstreet and sportsbook technology provider FIRST.bet have announced a strategic partnership to expand regulated prediction markets across Latin America. The deal combines ADI Predictstreet’s proprietary prediction market infrastructure with FIRST.bet",
+        "datePublished": "2026-07-20T10:45:00Z",
+        "dateModified": "2026-07-20T10:45:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-partners-with-firstbet-to-expand-across-latam-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_2477373211.jpg?v=3",
+          "caption": "ADI Predictstreet partners with FIRST.bet to expand across LatAm",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "ADI Predictstreet and sportsbook technology provider FIRST.bet have announced a strategic partnership to expand regulated prediction markets across Latin America. The deal combines ADI Predictstreet’s proprietary prediction market infrastructure with FIRST.bet’s B2B sportsbook platform and regional operator network. It broadens FIRST.bet’s sportsbook offering by adding prediction markets, which have experienced a huge boom in recent years. The partnership launched around the now-concluded FIFA World Cup 2026 through a dedicated World Cup Prediction Hub , leveraging ADI Predictstreet’s position as the tournament’s official prediction market partner, though this is a rather interesting move given the lack of action left in the tournament. ADI Predictstreet is powered by its ADI Chain infrastructure, designed to support millions of concurrent users, alongside a football intelligence engine built using more than a decade of World Cup data to generate market insights. FIRST.bet Founder and Chief Executive Officer, Tom Light , commented: “Prediction markets are one of the most exciting new ways fans engage with sport, and the FIFA World Cup 2026 has proven the moment is now to bring them to Latin America at scale.",
+        "dateline": "2026-07-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ADI Predictstreet and sportsbook technology provider FIRST.bet have announced a strategic partnership to expand regulated prediction markets across Latin America."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal combines ADI Predictstreet’s proprietary prediction market infrastructure with FIRST.bet’s B2B sportsbook platform and regional operator network."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ADI Predictstreet partners with FIRST.bet to expand across LatAm",
+            "item": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-partners-with-firstbet-to-expand-across-latam-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63155451",
+    "slug": "adi-predictstreet-partners-with-firstbet-to-expand-across-latam-2026",
+    "title": "ADI Predictstreet partners with FIRST.bet to expand across LatAm",
+    "publishedAt": "2026-07-20T10:45:00Z",
+    "modifiedAt": "2026-07-20T10:45:00Z",
+    "dateline": "2026-07-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/07/20/adi-predictstreet-latam/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_2477373211.jpg?v=3",
+    "excerpt": "ADI Predictstreet and sportsbook technology provider FIRST.bet have announced a strategic partnership to expand regulated prediction markets across Latin America. The deal combines ADI Predictstreet’s proprietary prediction market infrastructure with FIRST.bet",
+    "lede": "ADI Predictstreet and sportsbook technology provider FIRST.bet have announced a strategic partnership to expand regulated prediction markets across Latin America.",
+    "body": [
+      "ADI Predictstreet and sportsbook technology provider FIRST.bet have announced a strategic partnership to expand regulated prediction markets across Latin America.",
+      "The deal combines ADI Predictstreet’s proprietary prediction market infrastructure with FIRST.bet’s B2B sportsbook platform and regional operator network.",
+      "It broadens FIRST.bet’s sportsbook offering by adding prediction markets, which have experienced a huge boom in recent years.",
+      "The partnership launched around the now-concluded FIFA World Cup 2026 through a dedicated World Cup Prediction Hub , leveraging ADI Predictstreet’s position as the tournament’s official prediction market partner, though this is a rather interesting move given the lack of action left in the tournament.",
+      "ADI Predictstreet is powered by its ADI Chain infrastructure, designed to support millions of concurrent users, alongside a football intelligence engine built using more than a decade of World Cup data to generate market insights.",
+      "FIRST.bet Founder and Chief Executive Officer, Tom Light , commented: “Prediction markets are one of the most exciting new ways fans engage with sport, and the FIFA World Cup 2026 has proven the moment is now to bring them to Latin America at scale."
+    ]
+  }
+}

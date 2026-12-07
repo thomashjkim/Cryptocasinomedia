@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-proposes-two-rules-to-claim-exclusive-jurisdiction-over-prediction-market-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-proposes-two-rules-to-claim-exclusive-jurisdiction-over-prediction-market-2026/data.json",
+  "title": "CFTC proposes two rules to claim exclusive jurisdiction over prediction markets — CryptoCasinoMedia",
+  "description": "One rule would take effect almost immediately after publication.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/e0a768bc-c460-4859-9d27-241dde8fec6c.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-proposes-two-rules-to-claim-exclusive-jurisdiction-over-prediction-market-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC proposes two rules to claim exclusive jurisdiction over prediction markets",
+        "description": "One rule would take effect almost immediately after publication.",
+        "datePublished": "2026-10-01T12:37:57Z",
+        "dateModified": "2026-10-01T12:37:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-proposes-two-rules-to-claim-exclusive-jurisdiction-over-prediction-market-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/e0a768bc-c460-4859-9d27-241dde8fec6c.jpg?v=3",
+          "caption": "CFTC proposes two rules to claim exclusive jurisdiction over prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "One rule would take effect almost immediately after publication. U.S. – The Commodity Futures Trading Commissionn (CFTC) has submitted two rules to the White House Office of Management and Budget (OMB) in an attempt to clarify federal oversight of prediction markets and contracts linked to real-world events. The measures could become important to the ongoing legal disputes over whether sports-related event contracts should be treated as financial derivatives or gambling products. One proposal would amend the definition of a swap to explicitly exclude casino-style gambling . The measure is an interim final rule that could take effect soon after publication in the Federal Register . This is a less common regulatory instrument that generally requires agencies to explain why it is necessary. The second proposal would establish that event contracts qualify as swaps, a classification that could directly affect products offered by prediction market companies such as Kalshi and Polymarket . The implementation of this rule would follow the traditional process, including a period for public comments . The CFTC’s proposals seek to draw a clearer regulatory line between event contracts, which allow users to take positions on the outcome of real-world events , including sports and other occurrences, and state-regulated gambling products. Sports event contracts have been the focus of legal disputes between prediction market operators, state authorities and federal regulators. The extent to which the proposed rules could affect those cases remains unclear. In the first meeting of the Innovation Advisory Committee , which reunited 30 representatives from financial and technology companies, including CME Group, Robinhood, Nasdaq, Polymarket and Kalshi, CFTC Chairman Michael Selig outlined a three-part regulatory roadmap covering prohibited event contracts, reporting requirements for fully collateralised contracts and rules governing how designated contract markets list contracts and protect consumers.",
+        "dateline": "2026-10-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One rule would take effect almost immediately after publication."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S. – The Commodity Futures Trading Commissionn (CFTC) has submitted two rules to the White House Office of Management and Budget (OMB) in an attempt to clarify federal oversight of prediction markets and contracts linked to real-world events. The measures could become important to the ongoing legal disputes over whether sports-related event contracts should be treated as financial derivatives or gambling products."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC proposes two rules to claim exclusive jurisdiction over prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-proposes-two-rules-to-claim-exclusive-jurisdiction-over-prediction-market-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40058146",
+    "slug": "cftc-proposes-two-rules-to-claim-exclusive-jurisdiction-over-prediction-market-2026",
+    "title": "CFTC proposes two rules to claim exclusive jurisdiction over prediction markets",
+    "publishedAt": "2026-10-01T12:37:57Z",
+    "modifiedAt": "2026-10-01T12:37:57Z",
+    "dateline": "2026-10-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/cftc-prediction-market-rules-omb",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/e0a768bc-c460-4859-9d27-241dde8fec6c.jpg?v=3",
+    "excerpt": "One rule would take effect almost immediately after publication.",
+    "lede": "One rule would take effect almost immediately after publication.",
+    "body": [
+      "One rule would take effect almost immediately after publication.",
+      "U.S. – The Commodity Futures Trading Commissionn (CFTC) has submitted two rules to the White House Office of Management and Budget (OMB) in an attempt to clarify federal oversight of prediction markets and contracts linked to real-world events. The measures could become important to the ongoing legal disputes over whether sports-related event contracts should be treated as financial derivatives or gambling products.",
+      "One proposal would amend the definition of a swap to explicitly exclude casino-style gambling . The measure is an interim final rule that could take effect soon after publication in the Federal Register . This is a less common regulatory instrument that generally requires agencies to explain why it is necessary.",
+      "The second proposal would establish that event contracts qualify as swaps, a classification that could directly affect products offered by prediction market companies such as Kalshi and Polymarket . The implementation of this rule would follow the traditional process, including a period for public comments .",
+      "The CFTC’s proposals seek to draw a clearer regulatory line between event contracts, which allow users to take positions on the outcome of real-world events , including sports and other occurrences, and state-regulated gambling products. Sports event contracts have been the focus of legal disputes between prediction market operators, state authorities and federal regulators. The extent to which the proposed rules could affect those cases remains unclear.",
+      "In the first meeting of the Innovation Advisory Committee , which reunited 30 representatives from financial and technology companies, including CME Group, Robinhood, Nasdaq, Polymarket and Kalshi, CFTC Chairman Michael Selig outlined a three-part regulatory roadmap covering prohibited event contracts, reporting requirements for fully collateralised contracts and rules governing how designated contract markets list contracts and protect consumers."
+    ]
+  }
+}

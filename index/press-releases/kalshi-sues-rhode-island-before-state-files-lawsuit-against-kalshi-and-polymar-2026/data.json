@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026/data.json",
+  "title": "Kalshi Sues Rhode Island Before State Files Lawsuit Against Kalshi and Polymarket — CryptoCasinoMedia",
+  "description": "Kalshi filed a preemptive suit against Rhode Island officials seeking to block potential enforcement action. Hours later, the Rhode Island Attorney General responded with a suit against Kalshi and Polymarket. Kalshi filed a preemptive federal lawsuit against R",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/rhode-island-federal-court-kalshi-162268.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi Sues Rhode Island Before State Files Lawsuit Against Kalshi and Polymarket",
+        "description": "Kalshi filed a preemptive suit against Rhode Island officials seeking to block potential enforcement action. Hours later, the Rhode Island Attorney General responded with a suit against Kalshi and Polymarket. Kalshi filed a preemptive federal lawsuit against R",
+        "datePublished": "2026-05-22T11:24:08Z",
+        "dateModified": "2026-05-22T11:24:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/rhode-island-federal-court-kalshi-162268.jpg?v=3",
+          "caption": "Kalshi Sues Rhode Island Before State Files Lawsuit Against Kalshi and Polymarket",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kalshi filed a preemptive suit against Rhode Island officials seeking to block potential enforcement action. Hours later, the Rhode Island Attorney General responded with a suit against Kalshi and Polymarket. Kalshi filed a preemptive federal lawsuit against Rhode Island officials on Thursday, seeking to block anticipated enforcement action against its platform. Hours later, the state sued Kalshi and Polymarket in state court, arguing that the companies’ sports-related event contracts constitute unlawful sports betting under state law. In its complaint, Kalshi stated that Rhode Island officials made clear during a May 20 meeting that they believed the company’s event contracts violated state gaming law. Officials allegedly refused to provide assurances that enforcement action would not follow. When Kalshi sought assurances that the Rhode Island Attorney General did not intend to bring an enforcement action against Kalshi, the Attorney General made clear that Kalshi would not receive any advanced notice before the state filed an enforcement action against the company.” Kalshi argued this left “little doubt” Rhode Island intended to pursue enforcement action unless the company stopped offering event contracts in the state. Kalshi also pointed to previous public comments from Rhode Island Lottery Director Mark Furcolo. Furcolo reportedly described the state’s investigation into prediction markets as “very active.”",
+        "dateline": "2026-05-22 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi filed a preemptive suit against Rhode Island officials seeking to block potential enforcement action. Hours later, the Rhode Island Attorney General responded with a suit against Kalshi and Polymarket."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi filed a preemptive federal lawsuit against Rhode Island officials on Thursday, seeking to block anticipated enforcement action against its platform. Hours later, the state sued Kalshi and Polymarket in state court, arguing that the companies’ sports-related event contracts constitute unlawful sports betting under state law."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi Sues Rhode Island Before State Files Lawsuit Against Kalshi and Polymarket",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70847292",
+    "slug": "kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026",
+    "title": "Kalshi Sues Rhode Island Before State Files Lawsuit Against Kalshi and Polymarket",
+    "publishedAt": "2026-05-22T11:24:08Z",
+    "modifiedAt": "2026-05-22T11:24:08Z",
+    "dateline": "2026-05-22 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/162266/kalshi-rhode-island-lawsuit-polymarket-sports-event-contracts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/rhode-island-federal-court-kalshi-162268.jpg?v=3",
+    "excerpt": "Kalshi filed a preemptive suit against Rhode Island officials seeking to block potential enforcement action. Hours later, the Rhode Island Attorney General responded with a suit against Kalshi and Polymarket. Kalshi filed a preemptive federal lawsuit against R",
+    "lede": "Kalshi filed a preemptive suit against Rhode Island officials seeking to block potential enforcement action. Hours later, the Rhode Island Attorney General responded with a suit against Kalshi and Polymarket.",
+    "body": [
+      "Kalshi filed a preemptive suit against Rhode Island officials seeking to block potential enforcement action. Hours later, the Rhode Island Attorney General responded with a suit against Kalshi and Polymarket.",
+      "Kalshi filed a preemptive federal lawsuit against Rhode Island officials on Thursday, seeking to block anticipated enforcement action against its platform. Hours later, the state sued Kalshi and Polymarket in state court, arguing that the companies’ sports-related event contracts constitute unlawful sports betting under state law.",
+      "In its complaint, Kalshi stated that Rhode Island officials made clear during a May 20 meeting that they believed the company’s event contracts violated state gaming law. Officials allegedly refused to provide assurances that enforcement action would not follow.",
+      "When Kalshi sought assurances that the Rhode Island Attorney General did not intend to bring an enforcement action against Kalshi, the Attorney General made clear that Kalshi would not receive any advanced notice before the state filed an enforcement action against the company.”",
+      "Kalshi argued this left “little doubt” Rhode Island intended to pursue enforcement action unless the company stopped offering event contracts in the state.",
+      "Kalshi also pointed to previous public comments from Rhode Island Lottery Director Mark Furcolo. Furcolo reportedly described the state’s investigation into prediction markets as “very active.”"
+    ]
+  }
+}

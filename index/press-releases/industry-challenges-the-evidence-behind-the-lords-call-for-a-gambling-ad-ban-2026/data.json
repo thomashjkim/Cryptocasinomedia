@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/industry-challenges-the-evidence-behind-the-lords-call-for-a-gambling-ad-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/industry-challenges-the-evidence-behind-the-lords-call-for-a-gambling-ad-ban-2026/data.json",
+  "title": "Industry challenges the evidence behind the Lords’ call for a gambling ad ban — CryptoCasinoMedia",
+  "description": "Critics say the committee relied on a disputed survey, judged the industry’s own advertising limits before they had taken effect and dismissed black market fears on the strength of interviews with state monopolies.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/04/uk-parliament-westminster.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/industry-challenges-the-evidence-behind-the-lords-call-for-a-gambling-ad-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Industry challenges the evidence behind the Lords’ call for a gambling ad ban",
+        "description": "Critics say the committee relied on a disputed survey, judged the industry’s own advertising limits before they had taken effect and dismissed black market fears on the strength of interviews with state monopolies.",
+        "datePublished": "2026-10-05T10:26:23Z",
+        "dateModified": "2026-10-05T10:26:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/industry-challenges-the-evidence-behind-the-lords-call-for-a-gambling-ad-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/04/uk-parliament-westminster.jpg?v=3",
+          "caption": "Industry challenges the evidence behind the Lords’ call for a gambling ad ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Public health campaigners have long wanted bookmakers treated like tobacco companies. On 17 September, a follow-up report from the House of Lords Liaison Committee urged the government to ban gambling advertising “as soon as practicable”. It also told ministers to abandon their aim of growing the licensed industry and to return to the pre-2005 doctrine that gambling should be tolerated but not promoted. The committee argues that there is “no evidence for the safety of gambling advertising”. The industry sees it differently. Grainne Hurst, chief executive of the Betting and Gaming Council (BGC), calls it “a deeply misguided report which risks weakening, rather than strengthening, consumer protection”. Start with the numbers. The report’s first factual claim is that between 1 million and 1.5 million adults in Great Britain gamble in a way that may be called problem gambling. That estimate comes from the Gambling Commission’s Gambling Survey for Great Britain (GSGB), which puts 2.4% of adults at a score of eight or more on the Problem Gambling Severity Index. The report itself acknowledges that the NHS Health Survey for England, which found a rate of 0.7% in 2024, implies about 350,000. Speaking to iGB, Dan Waugh, a partner at consultancy firm Regulus Partners, notes that the GSGB produces higher rates than every other official source going back almost two decades, including three NHS surveys and the commission’s own telephone survey. His explanation is topic salience: the tendency of people with an interest in a survey’s subject to be more likely to take part in it. Because the GSGB presents itself as a gambling survey, he argues, “it over-recruits gamblers and more engaged gamblers”.",
+        "dateline": "2026-10-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Public health campaigners have long wanted bookmakers treated like tobacco companies. On 17 September, a follow-up report from the House of Lords Liaison Committee urged the government to ban gambling advertising “as soon as practicable”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It also told ministers to abandon their aim of growing the licensed industry and to return to the pre-2005 doctrine that gambling should be tolerated but not promoted. The committee argues that there is “no evidence for the safety of gambling advertising”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Industry challenges the evidence behind the Lords’ call for a gambling ad ban",
+            "item": "https://cryptocasinomedia.com/press-releases/industry-challenges-the-evidence-behind-the-lords-call-for-a-gambling-ad-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58057038",
+    "slug": "industry-challenges-the-evidence-behind-the-lords-call-for-a-gambling-ad-ban-2026",
+    "title": "Industry challenges the evidence behind the Lords’ call for a gambling ad ban",
+    "publishedAt": "2026-10-05T10:26:23Z",
+    "modifiedAt": "2026-10-05T10:26:23Z",
+    "dateline": "2026-10-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/marketing-regulation/industry-challenges-evidence-lords-call-gambling-ad-ban-uk/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/04/uk-parliament-westminster.jpg?v=3",
+    "excerpt": "Critics say the committee relied on a disputed survey, judged the industry’s own advertising limits before they had taken effect and dismissed black market fears on the strength of interviews with state monopolies.",
+    "lede": "Public health campaigners have long wanted bookmakers treated like tobacco companies. On 17 September, a follow-up report from the House of Lords Liaison Committee urged the government to ban gambling advertising “as soon as practicable”.",
+    "body": [
+      "Public health campaigners have long wanted bookmakers treated like tobacco companies. On 17 September, a follow-up report from the House of Lords Liaison Committee urged the government to ban gambling advertising “as soon as practicable”.",
+      "It also told ministers to abandon their aim of growing the licensed industry and to return to the pre-2005 doctrine that gambling should be tolerated but not promoted. The committee argues that there is “no evidence for the safety of gambling advertising”.",
+      "The industry sees it differently. Grainne Hurst, chief executive of the Betting and Gaming Council (BGC), calls it “a deeply misguided report which risks weakening, rather than strengthening, consumer protection”.",
+      "Start with the numbers. The report’s first factual claim is that between 1 million and 1.5 million adults in Great Britain gamble in a way that may be called problem gambling. That estimate comes from the Gambling Commission’s Gambling Survey for Great Britain (GSGB), which puts 2.4% of adults at a score of eight or more on the Problem Gambling Severity Index. The report itself acknowledges that the NHS Health Survey for England, which found a rate of 0.7% in 2024, implies about 350,000.",
+      "Speaking to iGB, Dan Waugh, a partner at consultancy firm Regulus Partners, notes that the GSGB produces higher rates than every other official source going back almost two decades, including three NHS surveys and the commission’s own telephone survey.",
+      "His explanation is topic salience: the tendency of people with an interest in a survey’s subject to be more likely to take part in it. Because the GSGB presents itself as a gambling survey, he argues, “it over-recruits gamblers and more engaged gamblers”."
+    ]
+  }
+}

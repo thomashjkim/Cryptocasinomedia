@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/inside-the-1xcare-advisory-board-strategy-at-sbc-summit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/inside-the-1xcare-advisory-board-strategy-at-sbc-summit-2026/data.json",
+  "title": "Inside the 1xCare Advisory Board strategy at SBC Summit 2026 — CryptoCasinoMedia",
+  "description": "In June 2026, 1xCare announced itself to the industry with a promise to contribute to debates around player protection across the global sector. The body stated it would use research, education, technology and player well-being to become an international hub f",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Group-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/inside-the-1xcare-advisory-board-strategy-at-sbc-summit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Inside the 1xCare Advisory Board strategy at SBC Summit 2026",
+        "description": "In June 2026, 1xCare announced itself to the industry with a promise to contribute to debates around player protection across the global sector. The body stated it would use research, education, technology and player well-being to become an international hub f",
+        "datePublished": "2026-10-29T10:30:00Z",
+        "dateModified": "2026-10-29T10:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/inside-the-1xcare-advisory-board-strategy-at-sbc-summit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Group-1.jpg?v=3",
+          "caption": "Inside the 1xCare Advisory Board strategy at SBC Summit 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "In June 2026, 1xCare announced itself to the industry with a promise to contribute to debates around player protection across the global sector. The body stated it would use research, education, technology and player well-being to become an international hub for responsible gambling excellence and best practice. Importantly, though, it stated it would contribute to the debate, not complete it. The body carefully put together an advisory board Chaired by Simon Westbury with global and holistic industry expertise. At SBC Summit 2026 , the advisory board appeared to share some of its early findings and to discuss some of its wider aims and objectives. Westbury outlined that while 1xCare was an organic idea that came from meetings at 1xBet’s offices in Cyprus, it has full operational independence and is registered under a separate company. The advisory board autonomously makes decisions on funding, not the operator. “The actual rationale for 1xCare is to make a positive impact in a verifiable way across the industry,” he noted. Each member brings their own specialist skills to help 1xCare in its aims to contribute towards research, education, technology and wellbeing – its four key pillars on player protection.",
+        "dateline": "2026-10-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In June 2026, 1xCare announced itself to the industry with a promise to contribute to debates around player protection across the global sector. The body stated it would use research, education, technology and player well-being to become an international hub for responsible gambling excellence and best practice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Importantly, though, it stated it would contribute to the debate, not complete it. The body carefully put together an advisory board Chaired by Simon Westbury with global and holistic industry expertise."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Inside the 1xCare Advisory Board strategy at SBC Summit 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/inside-the-1xcare-advisory-board-strategy-at-sbc-summit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80883431",
+    "slug": "inside-the-1xcare-advisory-board-strategy-at-sbc-summit-2026",
+    "title": "Inside the 1xCare Advisory Board strategy at SBC Summit 2026",
+    "publishedAt": "2026-10-29T10:30:00Z",
+    "modifiedAt": "2026-10-29T10:30:00Z",
+    "dateline": "2026-10-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/10/29/1xcare-advisory-board-strategy-sbc-summit/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Group-1.jpg?v=3",
+    "excerpt": "In June 2026, 1xCare announced itself to the industry with a promise to contribute to debates around player protection across the global sector. The body stated it would use research, education, technology and player well-being to become an international hub f",
+    "lede": "In June 2026, 1xCare announced itself to the industry with a promise to contribute to debates around player protection across the global sector. The body stated it would use research, education, technology and player well-being to become an international hub for responsible gambling excellence and best practice.",
+    "body": [
+      "In June 2026, 1xCare announced itself to the industry with a promise to contribute to debates around player protection across the global sector. The body stated it would use research, education, technology and player well-being to become an international hub for responsible gambling excellence and best practice.",
+      "Importantly, though, it stated it would contribute to the debate, not complete it. The body carefully put together an advisory board Chaired by Simon Westbury with global and holistic industry expertise.",
+      "At SBC Summit 2026 , the advisory board appeared to share some of its early findings and to discuss some of its wider aims and objectives.",
+      "Westbury outlined that while 1xCare was an organic idea that came from meetings at 1xBet’s offices in Cyprus, it has full operational independence and is registered under a separate company. The advisory board autonomously makes decisions on funding, not the operator.",
+      "“The actual rationale for 1xCare is to make a positive impact in a verifiable way across the industry,” he noted.",
+      "Each member brings their own specialist skills to help 1xCare in its aims to contribute towards research, education, technology and wellbeing – its four key pillars on player protection."
+    ]
+  }
+}

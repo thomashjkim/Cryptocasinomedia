@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-seeks-1bn-budget-contribution-from-gambling-sector-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-seeks-1bn-budget-contribution-from-gambling-sector-2026/data.json",
+  "title": "Italy seeks €1bn budget contribution from gambling sector — CryptoCasinoMedia",
+  "description": "One proposal would bring forward the tender process for Italy’s next instant-win and scratchcard concession.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/69df1c3b-2a05-48d6-8ef5-2e788553f3c4.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-seeks-1bn-budget-contribution-from-gambling-sector-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy seeks €1bn budget contribution from gambling sector",
+        "description": "One proposal would bring forward the tender process for Italy’s next instant-win and scratchcard concession.",
+        "datePublished": "2026-10-14T21:18:01Z",
+        "dateModified": "2026-10-14T21:18:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-seeks-1bn-budget-contribution-from-gambling-sector-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/69df1c3b-2a05-48d6-8ef5-2e788553f3c4.jpg?v=3",
+          "caption": "Italy seeks €1bn budget contribution from gambling sector",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "One proposal would bring forward the tender process for Italy’s next instant-win and scratchcard concession. Italy.- The Ministry of Economy and Finance (MEF) has said that it expects to raise €1bn from gambling operators in Italy under the 2027 Budget Law. The projected contribution is tied to a series of reforms across Italy’s gambling sector, including changes to online gambling licensing, auditing procedures and technical standards. That includes measures introduced through the 2026 budget and follows the implementation of the new online gambling licensing regime in November 2025, which saw the introduction of an annual fee of €7m. The ministry plans to introduce new auditing requirements covering online gambling concessions and the treatment of player accounts. Operators could also face revised rules governing the accounting of winnings and withdrawals , while charges linked to extending existing concessions are expected to increase. The 2027 Budget Law is a central element of Prime Minister Giorgia Meloni’s political agenda as Italy moves towards elections in 2027. The gambling sector forms part of a revenue strategy aimed at generating between €7bn and €8bn, with banks, insurers and energy companies also expected to contribute as the government seeks to secure fiscal measures that could reinforce the position of Fratelli d’Italia within the ruling conservative coalition. For gambling operators, uncertainty remains over which proposals will ultimately be incorporated into the final budget and the financial obligations licence holders may be required to meet. Options currently under discussion include new revenue streams linked to online gambling, withdrawal transactions and concession agreements. However, neither the final rates nor implementation schedule have yet been confirmed. One proposal still awaiting parliamentary approval would allow the Customs and Monopolies Agency (ADM) to begin a tender process for Italy’s instant-win and scratchcard concession . The concession is currently operated by Lotterie Nazionali , a joint venture comprising Brightstar Lottery, Scientific Games, Arianna and Allwyn.",
+        "dateline": "2026-10-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One proposal would bring forward the tender process for Italy’s next instant-win and scratchcard concession."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy.- The Ministry of Economy and Finance (MEF) has said that it expects to raise €1bn from gambling operators in Italy under the 2027 Budget Law. The projected contribution is tied to a series of reforms across Italy’s gambling sector, including changes to online gambling licensing, auditing procedures and technical standards. That includes measures introduced through the 2026 budget and follows the implementation of the new online gambling licensing regime in November 2025, which saw the introduction of an annual fee of €7m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy seeks €1bn budget contribution from gambling sector",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-seeks-1bn-budget-contribution-from-gambling-sector-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57502231",
+    "slug": "italy-seeks-1bn-budget-contribution-from-gambling-sector-2026",
+    "title": "Italy seeks €1bn budget contribution from gambling sector",
+    "publishedAt": "2026-10-14T21:18:01Z",
+    "modifiedAt": "2026-10-14T21:18:01Z",
+    "dateline": "2026-10-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/italy-seeks-e1bn-budget-contribution-from-gambling-sector",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/69df1c3b-2a05-48d6-8ef5-2e788553f3c4.jpg?v=3",
+    "excerpt": "One proposal would bring forward the tender process for Italy’s next instant-win and scratchcard concession.",
+    "lede": "One proposal would bring forward the tender process for Italy’s next instant-win and scratchcard concession.",
+    "body": [
+      "One proposal would bring forward the tender process for Italy’s next instant-win and scratchcard concession.",
+      "Italy.- The Ministry of Economy and Finance (MEF) has said that it expects to raise €1bn from gambling operators in Italy under the 2027 Budget Law. The projected contribution is tied to a series of reforms across Italy’s gambling sector, including changes to online gambling licensing, auditing procedures and technical standards. That includes measures introduced through the 2026 budget and follows the implementation of the new online gambling licensing regime in November 2025, which saw the introduction of an annual fee of €7m.",
+      "The ministry plans to introduce new auditing requirements covering online gambling concessions and the treatment of player accounts. Operators could also face revised rules governing the accounting of winnings and withdrawals , while charges linked to extending existing concessions are expected to increase.",
+      "The 2027 Budget Law is a central element of Prime Minister Giorgia Meloni’s political agenda as Italy moves towards elections in 2027. The gambling sector forms part of a revenue strategy aimed at generating between €7bn and €8bn, with banks, insurers and energy companies also expected to contribute as the government seeks to secure fiscal measures that could reinforce the position of Fratelli d’Italia within the ruling conservative coalition.",
+      "For gambling operators, uncertainty remains over which proposals will ultimately be incorporated into the final budget and the financial obligations licence holders may be required to meet. Options currently under discussion include new revenue streams linked to online gambling, withdrawal transactions and concession agreements. However, neither the final rates nor implementation schedule have yet been confirmed.",
+      "One proposal still awaiting parliamentary approval would allow the Customs and Monopolies Agency (ADM) to begin a tender process for Italy’s instant-win and scratchcard concession . The concession is currently operated by Lotterie Nazionali , a joint venture comprising Brightstar Lottery, Scientific Games, Arianna and Allwyn."
+    ]
+  }
+}

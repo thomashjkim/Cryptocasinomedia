@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-and-pints-busy-day-for-selig-raises-questions-over-cftc-rem-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-and-pints-busy-day-for-selig-raises-questions-over-cftc-rem-2026/data.json",
+  "title": "Prediction markets and pints? Busy day for Selig raises questions over CFTC remit — CryptoCasinoMedia",
+  "description": "Sports event contracts and aluminium imports are all in a day’s work for the CFTC.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/07/Beer-foam-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-and-pints-busy-day-for-selig-raises-questions-over-cftc-rem-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction markets and pints? Busy day for Selig raises questions over CFTC remit",
+        "description": "Sports event contracts and aluminium imports are all in a day’s work for the CFTC.",
+        "datePublished": "2026-11-14T00:18:02Z",
+        "dateModified": "2026-11-14T00:18:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-and-pints-busy-day-for-selig-raises-questions-over-cftc-rem-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/07/Beer-foam-scaled.jpg?v=3",
+          "caption": "Prediction markets and pints? Busy day for Selig raises questions over CFTC remit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Friday, two very different statements from Michael Selig, chairman of the US Commodities Futures Trading Commission, showed just how wide the regulator’s remit is as scrutiny continues to mount over whether the one-man show can effectively police all of its financial beats. The day began with a CFTC announcement that it has filed suit against the state of Arkansas to “block the state’s attempts to halt event-contract trading and impose up to hundreds of millions of dollars in civil penalties on CFTC-registered exchanges”. This marks the eleventh US state the commission has filed suit against as more regulators and attorneys general across the country ramp up their opposition to the controversial platforms. In addition to the state lawsuits, the CFTC has also submitted amicus briefs in four federal circuit court cases. Arkansas Attorney General Tim Griffin announced the civil suit against Kalshi, which was filed in Independence County Circuit Court , on 4 November. The state is seeking significant penalties for what it deems to be illegal gambling, including damages and tax fees as well as restoration of lost funds for residents. By now, Kalshi and others have faced essentially every form of legal challenge, including state, federal, civil and criminal lawsuits. Selig said in a statement that prediction markets “continue to prove their value in being useful for risk management and providing the public with valuable information about the future”. Under his direction, the commission “will continue to defend its sole jurisdiction over these federally regulated markets”, he said. On the same day that Selig asserted the commission’s authority over prediction markets and their ever-increasing arsenal of event contracts, he also appeared before a very different audience – the Beer Institute’s annual membership meeting in Washington. The Beer Institute , as the name suggests, is the national trade group for the $471 billion US brewing industry, with the tagline: “We’re here for beer.”",
+        "dateline": "2026-11-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, two very different statements from Michael Selig, chairman of the US Commodities Futures Trading Commission, showed just how wide the regulator’s remit is as scrutiny continues to mount over whether the one-man show can effectively police all of its financial beats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The day began with a CFTC announcement that it has filed suit against the state of Arkansas to “block the state’s attempts to halt event-contract trading and impose up to hundreds of millions of dollars in civil penalties on CFTC-registered exchanges”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction markets and pints? Busy day for Selig raises questions over CFTC remit",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-and-pints-busy-day-for-selig-raises-questions-over-cftc-rem-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52462671",
+    "slug": "prediction-markets-and-pints-busy-day-for-selig-raises-questions-over-cftc-rem-2026",
+    "title": "Prediction markets and pints? Busy day for Selig raises questions over CFTC remit",
+    "publishedAt": "2026-11-14T00:18:02Z",
+    "modifiedAt": "2026-11-14T00:18:02Z",
+    "dateline": "2026-11-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/cftc-lawsuit-beer-selig/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/07/Beer-foam-scaled.jpg?v=3",
+    "excerpt": "Sports event contracts and aluminium imports are all in a day’s work for the CFTC.",
+    "lede": "On Friday, two very different statements from Michael Selig, chairman of the US Commodities Futures Trading Commission, showed just how wide the regulator’s remit is as scrutiny continues to mount over whether the one-man show can effectively police all of its financial beats.",
+    "body": [
+      "On Friday, two very different statements from Michael Selig, chairman of the US Commodities Futures Trading Commission, showed just how wide the regulator’s remit is as scrutiny continues to mount over whether the one-man show can effectively police all of its financial beats.",
+      "The day began with a CFTC announcement that it has filed suit against the state of Arkansas to “block the state’s attempts to halt event-contract trading and impose up to hundreds of millions of dollars in civil penalties on CFTC-registered exchanges”.",
+      "This marks the eleventh US state the commission has filed suit against as more regulators and attorneys general across the country ramp up their opposition to the controversial platforms. In addition to the state lawsuits, the CFTC has also submitted amicus briefs in four federal circuit court cases.",
+      "Arkansas Attorney General Tim Griffin announced the civil suit against Kalshi, which was filed in Independence County Circuit Court , on 4 November. The state is seeking significant penalties for what it deems to be illegal gambling, including damages and tax fees as well as restoration of lost funds for residents. By now, Kalshi and others have faced essentially every form of legal challenge, including state, federal, civil and criminal lawsuits.",
+      "Selig said in a statement that prediction markets “continue to prove their value in being useful for risk management and providing the public with valuable information about the future”. Under his direction, the commission “will continue to defend its sole jurisdiction over these federally regulated markets”, he said.",
+      "On the same day that Selig asserted the commission’s authority over prediction markets and their ever-increasing arsenal of event contracts, he also appeared before a very different audience – the Beer Institute’s annual membership meeting in Washington. The Beer Institute , as the name suggests, is the national trade group for the $471 billion US brewing industry, with the tagline: “We’re here for beer.”"
+    ]
+  }
+}

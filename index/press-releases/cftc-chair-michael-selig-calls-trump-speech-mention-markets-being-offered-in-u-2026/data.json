@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-chair-michael-selig-calls-trump-speech-mention-markets-being-offered-in-u-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-chair-michael-selig-calls-trump-speech-mention-markets-being-offered-in-u-2026/data.json",
+  "title": "CFTC Chair Michael Selig Calls Trump Speech Mention Markets Being Offered in US ‘Fake News’ — CryptoCasinoMedia",
+  "description": "CFTC Chairman Michael Selig dismissed claims that mention markets on President Donald Trump’s speeches were listed on US exchanges as “fake news.” However, Kalshi, regulated by the CFTC, offered, and continues to offer, widespread trading on the markets in the",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/01/Selig.jpeg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-chair-michael-selig-calls-trump-speech-mention-markets-being-offered-in-u-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC Chair Michael Selig Calls Trump Speech Mention Markets Being Offered in US ‘Fake News’",
+        "description": "CFTC Chairman Michael Selig dismissed claims that mention markets on President Donald Trump’s speeches were listed on US exchanges as “fake news.” However, Kalshi, regulated by the CFTC, offered, and continues to offer, widespread trading on the markets in the",
+        "datePublished": "2026-08-21T16:31:54Z",
+        "dateModified": "2026-08-21T16:31:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-chair-michael-selig-calls-trump-speech-mention-markets-being-offered-in-u-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/01/Selig.jpeg?v=3",
+          "caption": "CFTC Chair Michael Selig Calls Trump Speech Mention Markets Being Offered in US ‘Fake News’",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "CFTC Chairman Michael Selig dismissed claims that mention markets on President Donald Trump’s speeches were listed on US exchanges as “ fake news .” However, Kalshi, regulated by the CFTC, offered, and continues to offer, widespread trading on the markets in the country. Selig’s comments came during a meeting of the CFTC’s Innovation Advisory Committee on Thursday with panels on cryptocurrency, AI, and prediction markets. CME Chief Executive Terry Duffy criticized the CFTC for allowing trading on mention markets and cited other insider trading scandals. “If you look at the Maduro situation, if you look at the Trump teleprompter situation, there’s a lot of things that are susceptible, there are some sporting events that are not just outcome-based, they’re individual-based and definitely being manipulated,” Duffy said. “That is not good for our industry. That is horrible for our industry. We are not a bunch of carnival barkers at the circus.” Selig responded: “I just want to correct the record there. Those products are not listed in the United States. They never were. Those were offshore, and that’s fake news. ” Presumably, Selig believed the markets in question were listed on Polymarket’s international exchange. The CFTC regulates its US platform, but appears to take an anything-goes attitude towards its business elsewhere.",
+        "dateline": "2026-08-21 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CFTC Chairman Michael Selig dismissed claims that mention markets on President Donald Trump’s speeches were listed on US exchanges as “ fake news .” However, Kalshi, regulated by the CFTC, offered, and continues to offer, widespread trading on the markets in the country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Selig’s comments came during a meeting of the CFTC’s Innovation Advisory Committee on Thursday with panels on cryptocurrency, AI, and prediction markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC Chair Michael Selig Calls Trump Speech Mention Markets Being Offered in US ‘Fake News’",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-chair-michael-selig-calls-trump-speech-mention-markets-being-offered-in-u-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79513320",
+    "slug": "cftc-chair-michael-selig-calls-trump-speech-mention-markets-being-offered-in-u-2026",
+    "title": "CFTC Chair Michael Selig Calls Trump Speech Mention Markets Being Offered in US ‘Fake News’",
+    "publishedAt": "2026-08-21T16:31:54Z",
+    "modifiedAt": "2026-08-21T16:31:54Z",
+    "dateline": "2026-08-21 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/21/cftc-chair-michael-selig-calls-trump-speech-mention-markets-being-offered-in-us-fake-news/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/01/Selig.jpeg?v=3",
+    "excerpt": "CFTC Chairman Michael Selig dismissed claims that mention markets on President Donald Trump’s speeches were listed on US exchanges as “fake news.” However, Kalshi, regulated by the CFTC, offered, and continues to offer, widespread trading on the markets in the",
+    "lede": "CFTC Chairman Michael Selig dismissed claims that mention markets on President Donald Trump’s speeches were listed on US exchanges as “ fake news .” However, Kalshi, regulated by the CFTC, offered, and continues to offer, widespread trading on the markets in the country.",
+    "body": [
+      "CFTC Chairman Michael Selig dismissed claims that mention markets on President Donald Trump’s speeches were listed on US exchanges as “ fake news .” However, Kalshi, regulated by the CFTC, offered, and continues to offer, widespread trading on the markets in the country.",
+      "Selig’s comments came during a meeting of the CFTC’s Innovation Advisory Committee on Thursday with panels on cryptocurrency, AI, and prediction markets.",
+      "CME Chief Executive Terry Duffy criticized the CFTC for allowing trading on mention markets and cited other insider trading scandals.",
+      "“If you look at the Maduro situation, if you look at the Trump teleprompter situation, there’s a lot of things that are susceptible, there are some sporting events that are not just outcome-based, they’re individual-based and definitely being manipulated,” Duffy said. “That is not good for our industry. That is horrible for our industry. We are not a bunch of carnival barkers at the circus.”",
+      "Selig responded: “I just want to correct the record there. Those products are not listed in the United States. They never were. Those were offshore, and that’s fake news. ”",
+      "Presumably, Selig believed the markets in question were listed on Polymarket’s international exchange. The CFTC regulates its US platform, but appears to take an anything-goes attitude towards its business elsewhere."
+    ]
+  }
+}

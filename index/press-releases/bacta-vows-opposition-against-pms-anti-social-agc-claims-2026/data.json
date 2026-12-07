@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bacta-vows-opposition-against-pms-anti-social-agc-claims-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bacta-vows-opposition-against-pms-anti-social-agc-claims-2026/data.json",
+  "title": "Bacta vows opposition against PM’s “anti-social” AGC claims — CryptoCasinoMedia",
+  "description": "UK amusement and land-based gaming trade association Bacta has vowed to push back against any attempt by PM Andy Burnham and to use Adult Gaming Centres (AGCs) as means to fund tax relief for other high-street businesses. The PM’s “Burnham means business” plan",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Andy-Burnham-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bacta-vows-opposition-against-pms-anti-social-agc-claims-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bacta vows opposition against PM’s “anti-social” AGC claims",
+        "description": "UK amusement and land-based gaming trade association Bacta has vowed to push back against any attempt by PM Andy Burnham and to use Adult Gaming Centres (AGCs) as means to fund tax relief for other high-street businesses. The PM’s “Burnham means business” plan",
+        "datePublished": "2026-07-27T09:30:00Z",
+        "dateModified": "2026-07-27T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bacta-vows-opposition-against-pms-anti-social-agc-claims-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Andy-Burnham-.jpg?v=3",
+          "caption": "Bacta vows opposition against PM’s “anti-social” AGC claims",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "UK amusement and land-based gaming trade association Bacta has vowed to push back against any attempt by PM Andy Burnham and to use Adult Gaming Centres (AGCs) as means to fund tax relief for other high-street businesses. The PM’s “Burnham means business” plan aims to reinstate stability within the UK leisure economy by introducing a 20% business rate relief for pubs, clubs, and live music venues. Funding from these cuts, envisioned to be implemented in April 2027, has been confirmed in the plan to partially come from vape shops. And although AGCs have not been directly listed in the plan itself, when speaking to the media last week, Burnham named the sector outright alongside vape shops as “socially harmful” – hinting at AGCs potentially being used as an additional funding source. Prompted for a response by SBC News, Bacta remained firm that it will oppose any such action by the government, and that Burnham’s views that AGCs are a cause of harm are unfounded. Allaster Gair , Director of Communications at Bacta, said: “Bacta will oppose any attempt to make AGCs pay for relief awarded to other high street businesses.",
+        "dateline": "2026-07-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK amusement and land-based gaming trade association Bacta has vowed to push back against any attempt by PM Andy Burnham and to use Adult Gaming Centres (AGCs) as means to fund tax relief for other high-street businesses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The PM’s “Burnham means business” plan aims to reinstate stability within the UK leisure economy by introducing a 20% business rate relief for pubs, clubs, and live music venues."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bacta vows opposition against PM’s “anti-social” AGC claims",
+            "item": "https://cryptocasinomedia.com/press-releases/bacta-vows-opposition-against-pms-anti-social-agc-claims-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33181670",
+    "slug": "bacta-vows-opposition-against-pms-anti-social-agc-claims-2026",
+    "title": "Bacta vows opposition against PM’s “anti-social” AGC claims",
+    "publishedAt": "2026-07-27T09:30:00Z",
+    "modifiedAt": "2026-07-27T09:30:00Z",
+    "dateline": "2026-07-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/07/27/bacta-burnham-agcs/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Andy-Burnham-.jpg?v=3",
+    "excerpt": "UK amusement and land-based gaming trade association Bacta has vowed to push back against any attempt by PM Andy Burnham and to use Adult Gaming Centres (AGCs) as means to fund tax relief for other high-street businesses. The PM’s “Burnham means business” plan",
+    "lede": "UK amusement and land-based gaming trade association Bacta has vowed to push back against any attempt by PM Andy Burnham and to use Adult Gaming Centres (AGCs) as means to fund tax relief for other high-street businesses.",
+    "body": [
+      "UK amusement and land-based gaming trade association Bacta has vowed to push back against any attempt by PM Andy Burnham and to use Adult Gaming Centres (AGCs) as means to fund tax relief for other high-street businesses.",
+      "The PM’s “Burnham means business” plan aims to reinstate stability within the UK leisure economy by introducing a 20% business rate relief for pubs, clubs, and live music venues.",
+      "Funding from these cuts, envisioned to be implemented in April 2027, has been confirmed in the plan to partially come from vape shops.",
+      "And although AGCs have not been directly listed in the plan itself, when speaking to the media last week, Burnham named the sector outright alongside vape shops as “socially harmful” – hinting at AGCs potentially being used as an additional funding source.",
+      "Prompted for a response by SBC News, Bacta remained firm that it will oppose any such action by the government, and that Burnham’s views that AGCs are a cause of harm are unfounded.",
+      "Allaster Gair , Director of Communications at Bacta, said: “Bacta will oppose any attempt to make AGCs pay for relief awarded to other high street businesses."
+    ]
+  }
+}

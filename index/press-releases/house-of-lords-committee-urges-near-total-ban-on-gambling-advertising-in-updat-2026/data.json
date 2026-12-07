@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/house-of-lords-committee-urges-near-total-ban-on-gambling-advertising-in-updat-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/house-of-lords-committee-urges-near-total-ban-on-gambling-advertising-in-updat-2026/data.json",
+  "title": "House of Lords committee urges near-total ban on gambling advertising in updated report — CryptoCasinoMedia",
+  "description": "The report, a follow up from their 2020 inquiry, called for the Gambling Commission to become the primary statutory regulator for gambling advertising, instead of the ASA.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/martine-mussies-xnqysik6ua0-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/house-of-lords-committee-urges-near-total-ban-on-gambling-advertising-in-updat-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "House of Lords committee urges near-total ban on gambling advertising in updated report",
+        "description": "The report, a follow up from their 2020 inquiry, called for the Gambling Commission to become the primary statutory regulator for gambling advertising, instead of the ASA.",
+        "datePublished": "2026-09-17T10:45:15Z",
+        "dateModified": "2026-09-17T10:45:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/house-of-lords-committee-urges-near-total-ban-on-gambling-advertising-in-updat-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/martine-mussies-xnqysik6ua0-unsplash-scaled.jpg?v=3",
+          "caption": "House of Lords committee urges near-total ban on gambling advertising in updated report",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A cross-party committee covering gambling in the House of Lords has recommended a comprehensive ban on gambling advertising across the UK, identifying a reduction in marketing reach as the most effective measure to combat gambling-related harm in Great Britain. Published on 17 September, the House of Lords Liaison Committee’s follow-up report revisits their 2020 inquiry into the social and economic effects of the gambling industry, with a focus on advertising, marketing and sponsorship. The committee concluded that current evidence justified taking “meaningful steps” against the sector, including a comprehensive advertising ban, to reduce exposure especially among children and vulnerable groups, and to curb problem gambling. The report underscored gambling harm as a significant public health concern. It cited the Gambling Commission’s Gambling Survey for Great Britain (GSGB), which has indicated that between one and 1.5 million adults in Great Britain now score high enough on the Problem Gambling Severity Index (PGSI) rangeto indicate problem gambling. According to the system used to rank players on the PGSI, a score of 0 or between 1 and 3 is considered low-risk, while scoring between 3 and 7 suggests moderate risk, and a score of 8 or higher represents problem gambling. Although many industry commentators have pushed back against the GSGB and methods used in the survey to determine the scale of problem gambling in the UK.",
+        "dateline": "2026-09-17 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A cross-party committee covering gambling in the House of Lords has recommended a comprehensive ban on gambling advertising across the UK, identifying a reduction in marketing reach as the most effective measure to combat gambling-related harm in Great Britain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Published on 17 September, the House of Lords Liaison Committee’s follow-up report revisits their 2020 inquiry into the social and economic effects of the gambling industry, with a focus on advertising, marketing and sponsorship."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "House of Lords committee urges near-total ban on gambling advertising in updated report",
+            "item": "https://cryptocasinomedia.com/press-releases/house-of-lords-committee-urges-near-total-ban-on-gambling-advertising-in-updat-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-95568243",
+    "slug": "house-of-lords-committee-urges-near-total-ban-on-gambling-advertising-in-updat-2026",
+    "title": "House of Lords committee urges near-total ban on gambling advertising in updated report",
+    "publishedAt": "2026-09-17T10:45:15Z",
+    "modifiedAt": "2026-09-17T10:45:15Z",
+    "dateline": "2026-09-17 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/house-of-lords-urges-near-total-ban-gambling-advertising-public-health-crisis/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/martine-mussies-xnqysik6ua0-unsplash-scaled.jpg?v=3",
+    "excerpt": "The report, a follow up from their 2020 inquiry, called for the Gambling Commission to become the primary statutory regulator for gambling advertising, instead of the ASA.",
+    "lede": "A cross-party committee covering gambling in the House of Lords has recommended a comprehensive ban on gambling advertising across the UK, identifying a reduction in marketing reach as the most effective measure to combat gambling-related harm in Great Britain.",
+    "body": [
+      "A cross-party committee covering gambling in the House of Lords has recommended a comprehensive ban on gambling advertising across the UK, identifying a reduction in marketing reach as the most effective measure to combat gambling-related harm in Great Britain.",
+      "Published on 17 September, the House of Lords Liaison Committee’s follow-up report revisits their 2020 inquiry into the social and economic effects of the gambling industry, with a focus on advertising, marketing and sponsorship.",
+      "The committee concluded that current evidence justified taking “meaningful steps” against the sector, including a comprehensive advertising ban, to reduce exposure especially among children and vulnerable groups, and to curb problem gambling.",
+      "The report underscored gambling harm as a significant public health concern. It cited the Gambling Commission’s Gambling Survey for Great Britain (GSGB), which has indicated that between one and 1.5 million adults in Great Britain now score high enough on the Problem Gambling Severity Index (PGSI) rangeto indicate problem gambling.",
+      "According to the system used to rank players on the PGSI, a score of 0 or between 1 and 3 is considered low-risk, while scoring between 3 and 7 suggests moderate risk, and a score of 8 or higher represents problem gambling.",
+      "Although many industry commentators have pushed back against the GSGB and methods used in the survey to determine the scale of problem gambling in the UK."
+    ]
+  }
+}

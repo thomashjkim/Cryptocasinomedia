@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/midnite-renews-with-sheffield-united-and-adds-middlesbrough-to-championship-pa-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/midnite-renews-with-sheffield-united-and-adds-middlesbrough-to-championship-pa-2026/data.json",
+  "title": "Midnite renews with Sheffield United and adds Middlesbrough to Championship partner roster — CryptoCasinoMedia",
+  "description": "Midnite is taking over the EFL Championship, with the company extending its partnership with Sheffield United and signing a new deal with Middlesbrough. The London-headquartered betting firm is now a front-of-shirt partner of three Championship clubs, having p",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Bramall-Lane-Sheffield-United-stadium.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/midnite-renews-with-sheffield-united-and-adds-middlesbrough-to-championship-pa-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Midnite renews with Sheffield United and adds Middlesbrough to Championship partner roster",
+        "description": "Midnite is taking over the EFL Championship, with the company extending its partnership with Sheffield United and signing a new deal with Middlesbrough. The London-headquartered betting firm is now a front-of-shirt partner of three Championship clubs, having p",
+        "datePublished": "2026-07-02T09:19:03Z",
+        "dateModified": "2026-07-02T09:19:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/midnite-renews-with-sheffield-united-and-adds-middlesbrough-to-championship-pa-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Bramall-Lane-Sheffield-United-stadium.jpg?v=3",
+          "caption": "Midnite renews with Sheffield United and adds Middlesbrough to Championship partner roster",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Midnite is taking over the EFL Championship , with the company extending its partnership with Sheffield United and signing a new deal with Middlesbrough . The London-headquartered betting firm is now a front-of-shirt partner of three Championship clubs, having partnered with newly relegated side Wolverhampton Wanderers a month ago . Front-of-shirt deals in the Premier League will be banned from the 2026/27 season onwards , but the EFL remains fully available to betting marketers, making the second division Championship lucrative real-estate for branding. “The Championship is one of the most viewed football leagues in the world, with some iconic and historical names from English football competing in it,” said Andrew Mook , Midnite’s Head of Brand Marketing. “We are looking forward to being a part of the action by partnering with two of the league’s biggest clubs in what should be another thrilling season.” Midnite has been principal partner of Sheffield United since June 2025. The club has a large following around South Yorkshire, and is one of the most recognisable clubs in the second tier, having been a Premier League side just three years ago.",
+        "dateline": "2026-07-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Midnite is taking over the EFL Championship , with the company extending its partnership with Sheffield United and signing a new deal with Middlesbrough ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The London-headquartered betting firm is now a front-of-shirt partner of three Championship clubs, having partnered with newly relegated side Wolverhampton Wanderers a month ago ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Midnite renews with Sheffield United and adds Middlesbrough to Championship partner roster",
+            "item": "https://cryptocasinomedia.com/press-releases/midnite-renews-with-sheffield-united-and-adds-middlesbrough-to-championship-pa-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18821334",
+    "slug": "midnite-renews-with-sheffield-united-and-adds-middlesbrough-to-championship-pa-2026",
+    "title": "Midnite renews with Sheffield United and adds Middlesbrough to Championship partner roster",
+    "publishedAt": "2026-07-02T09:19:03Z",
+    "modifiedAt": "2026-07-02T09:19:03Z",
+    "dateline": "2026-07-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/07/02/midnite-sheffield-united-middlesbrough/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Bramall-Lane-Sheffield-United-stadium.jpg?v=3",
+    "excerpt": "Midnite is taking over the EFL Championship, with the company extending its partnership with Sheffield United and signing a new deal with Middlesbrough. The London-headquartered betting firm is now a front-of-shirt partner of three Championship clubs, having p",
+    "lede": "Midnite is taking over the EFL Championship , with the company extending its partnership with Sheffield United and signing a new deal with Middlesbrough .",
+    "body": [
+      "Midnite is taking over the EFL Championship , with the company extending its partnership with Sheffield United and signing a new deal with Middlesbrough .",
+      "The London-headquartered betting firm is now a front-of-shirt partner of three Championship clubs, having partnered with newly relegated side Wolverhampton Wanderers a month ago .",
+      "Front-of-shirt deals in the Premier League will be banned from the 2026/27 season onwards , but the EFL remains fully available to betting marketers, making the second division Championship lucrative real-estate for branding.",
+      "“The Championship is one of the most viewed football leagues in the world, with some iconic and historical names from English football competing in it,” said Andrew Mook , Midnite’s Head of Brand Marketing.",
+      "“We are looking forward to being a part of the action by partnering with two of the league’s biggest clubs in what should be another thrilling season.”",
+      "Midnite has been principal partner of Sheffield United since June 2025. The club has a large following around South Yorkshire, and is one of the most recognisable clubs in the second tier, having been a Premier League side just three years ago."
+    ]
+  }
+}

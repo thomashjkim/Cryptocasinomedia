@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flightaware-drops-kalshi-lawsuit-one-day-after-filing-as-kalshi-removes-its-na-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flightaware-drops-kalshi-lawsuit-one-day-after-filing-as-kalshi-removes-its-na-2026/data.json",
+  "title": "FlightAware Drops Kalshi Lawsuit One Day After Filing as Kalshi Removes Its Name — CryptoCasinoMedia",
+  "description": "The abrupt dismissal leaves unanswered whether the dispute was resolved privately and what it could mean for prediction markets’ reliance on third-party data. FlightAware abruptly abandoned its legal challenge against Kalshi before the case reached a courtroom",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/flightaware-kalshi-flight-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flightaware-drops-kalshi-lawsuit-one-day-after-filing-as-kalshi-removes-its-na-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FlightAware Drops Kalshi Lawsuit One Day After Filing as Kalshi Removes Its Name",
+        "description": "The abrupt dismissal leaves unanswered whether the dispute was resolved privately and what it could mean for prediction markets’ reliance on third-party data. FlightAware abruptly abandoned its legal challenge against Kalshi before the case reached a courtroom",
+        "datePublished": "2026-08-12T13:24:35Z",
+        "dateModified": "2026-08-12T13:24:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flightaware-drops-kalshi-lawsuit-one-day-after-filing-as-kalshi-removes-its-na-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/flightaware-kalshi-flight-.jpg?v=3",
+          "caption": "FlightAware Drops Kalshi Lawsuit One Day After Filing as Kalshi Removes Its Name",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The abrupt dismissal leaves unanswered whether the dispute was resolved privately and what it could mean for prediction markets’ reliance on third-party data. FlightAware abruptly abandoned its legal challenge against Kalshi before the case reached a courtroom, as the prediction market removed the flight tracker’s name from key contract-verification language at the center of the dispute. The flight tracking company sued Kalshi on August 10 in the U.S. District Court for the Southern District of New York, accusing the exchange of using FlightAware’s data and trademark without permission to run what the complaint called “gambling markets on flight cancellations.” By the following day, FlightAware filed a notice of voluntary dismissal. The company decided to walk away from the case and an accompanying request for a temporary restraining order seeking to stop Kalshi’s allegedly unauthorized use of FlightAware’s data and trademarks. FlightAware filed the one-and-a-half-page notice , dated August 11, under Federal Rule of Civil Procedure 41(a)(1)(A)(i). This provision allows a plaintiff to dismiss a case unilaterally before the defendant has answered or moved for summary judgment. It doesn’t require the judge’s permission or the other side’s consent. FlightAware dismissed the action against all four Kalshi entities without prejudice, preserving the right to bring the same claims later. The filing gave no reason. No court order, settlement agreement, or joint statement on the docket explains what changed.",
+        "dateline": "2026-08-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The abrupt dismissal leaves unanswered whether the dispute was resolved privately and what it could mean for prediction markets’ reliance on third-party data."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FlightAware abruptly abandoned its legal challenge against Kalshi before the case reached a courtroom, as the prediction market removed the flight tracker’s name from key contract-verification language at the center of the dispute."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FlightAware Drops Kalshi Lawsuit One Day After Filing as Kalshi Removes Its Name",
+            "item": "https://cryptocasinomedia.com/press-releases/flightaware-drops-kalshi-lawsuit-one-day-after-filing-as-kalshi-removes-its-na-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94076743",
+    "slug": "flightaware-drops-kalshi-lawsuit-one-day-after-filing-as-kalshi-removes-its-na-2026",
+    "title": "FlightAware Drops Kalshi Lawsuit One Day After Filing as Kalshi Removes Its Name",
+    "publishedAt": "2026-08-12T13:24:35Z",
+    "modifiedAt": "2026-08-12T13:24:35Z",
+    "dateline": "2026-08-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/185880/flightaware-drops-kalshi-lawsuit",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/flightaware-kalshi-flight-.jpg?v=3",
+    "excerpt": "The abrupt dismissal leaves unanswered whether the dispute was resolved privately and what it could mean for prediction markets’ reliance on third-party data. FlightAware abruptly abandoned its legal challenge against Kalshi before the case reached a courtroom",
+    "lede": "The abrupt dismissal leaves unanswered whether the dispute was resolved privately and what it could mean for prediction markets’ reliance on third-party data.",
+    "body": [
+      "The abrupt dismissal leaves unanswered whether the dispute was resolved privately and what it could mean for prediction markets’ reliance on third-party data.",
+      "FlightAware abruptly abandoned its legal challenge against Kalshi before the case reached a courtroom, as the prediction market removed the flight tracker’s name from key contract-verification language at the center of the dispute.",
+      "The flight tracking company sued Kalshi on August 10 in the U.S. District Court for the Southern District of New York, accusing the exchange of using FlightAware’s data and trademark without permission to run what the complaint called “gambling markets on flight cancellations.”",
+      "By the following day, FlightAware filed a notice of voluntary dismissal. The company decided to walk away from the case and an accompanying request for a temporary restraining order seeking to stop Kalshi’s allegedly unauthorized use of FlightAware’s data and trademarks.",
+      "FlightAware filed the one-and-a-half-page notice , dated August 11, under Federal Rule of Civil Procedure 41(a)(1)(A)(i). This provision allows a plaintiff to dismiss a case unilaterally before the defendant has answered or moved for summary judgment. It doesn’t require the judge’s permission or the other side’s consent.",
+      "FlightAware dismissed the action against all four Kalshi entities without prejudice, preserving the right to bring the same claims later. The filing gave no reason. No court order, settlement agreement, or joint statement on the docket explains what changed."
+    ]
+  }
+}

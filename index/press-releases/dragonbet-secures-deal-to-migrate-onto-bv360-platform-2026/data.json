@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dragonbet-secures-deal-to-migrate-onto-bv360-platform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dragonbet-secures-deal-to-migrate-onto-bv360-platform-2026/data.json",
+  "title": "DragonBet secures deal to migrate onto BV:360 platform — CryptoCasinoMedia",
+  "description": "UK-focused bookmaker DragonBet has entered into a technology agreement with BVGroup, migrating its online sportsbook and casino operations onto the BV:360 platform. DragonBet, which will retain its independence and identity despite the deal, is set to leverage",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/dragon.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dragonbet-secures-deal-to-migrate-onto-bv360-platform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DragonBet secures deal to migrate onto BV:360 platform",
+        "description": "UK-focused bookmaker DragonBet has entered into a technology agreement with BVGroup, migrating its online sportsbook and casino operations onto the BV:360 platform. DragonBet, which will retain its independence and identity despite the deal, is set to leverage",
+        "datePublished": "2026-09-21T11:52:34Z",
+        "dateModified": "2026-09-21T11:52:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dragonbet-secures-deal-to-migrate-onto-bv360-platform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/dragon.jpg?v=3",
+          "caption": "DragonBet secures deal to migrate onto BV:360 platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "UK-focused bookmaker DragonBet has entered into a technology agreement with BVGroup , migrating its online sportsbook and casino operations onto the BV:360 platform. DragonBet, which will retain its independence and identity despite the deal, is set to leverage BVGroup’s sportsbook, casino, player account management, payments and compliance capabilities. The firm becomes the latest addition to the BVGroup portfolio, which includes flagship brand BetVictor , alongside Parimatch UK , Betano UK and talkSPORT BET , among others. It follows the company’s venture into Ireland at the beginning of 2026. The operator was granted a Remote Bookmaker’s Licence in January – just months before huge regulatory change in the jurisdiction, with the Gambling Regulatory Authority of Ireland (GRAI) now overseeing the sector . The business has embarked on somewhat of a marketing spree in recent months as it tries to expand its audience despite the increase in Remote Gaming Duty (RGD) from 21% to 40% and pending General Betting Duty (GBD) rise from 15% to 25%. A back-of-shirt sponsorship deal with Cardiff City in 2025 preceded a major long-term agreement to sponsor Cardiff Rugby this season .",
+        "dateline": "2026-09-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK-focused bookmaker DragonBet has entered into a technology agreement with BVGroup , migrating its online sportsbook and casino operations onto the BV:360 platform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DragonBet, which will retain its independence and identity despite the deal, is set to leverage BVGroup’s sportsbook, casino, player account management, payments and compliance capabilities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DragonBet secures deal to migrate onto BV:360 platform",
+            "item": "https://cryptocasinomedia.com/press-releases/dragonbet-secures-deal-to-migrate-onto-bv360-platform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64372951",
+    "slug": "dragonbet-secures-deal-to-migrate-onto-bv360-platform-2026",
+    "title": "DragonBet secures deal to migrate onto BV:360 platform",
+    "publishedAt": "2026-09-21T11:52:34Z",
+    "modifiedAt": "2026-09-21T11:52:34Z",
+    "dateline": "2026-09-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/21/dragonbet-bv360-migration/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/dragon.jpg?v=3",
+    "excerpt": "UK-focused bookmaker DragonBet has entered into a technology agreement with BVGroup, migrating its online sportsbook and casino operations onto the BV:360 platform. DragonBet, which will retain its independence and identity despite the deal, is set to leverage",
+    "lede": "UK-focused bookmaker DragonBet has entered into a technology agreement with BVGroup , migrating its online sportsbook and casino operations onto the BV:360 platform.",
+    "body": [
+      "UK-focused bookmaker DragonBet has entered into a technology agreement with BVGroup , migrating its online sportsbook and casino operations onto the BV:360 platform.",
+      "DragonBet, which will retain its independence and identity despite the deal, is set to leverage BVGroup’s sportsbook, casino, player account management, payments and compliance capabilities.",
+      "The firm becomes the latest addition to the BVGroup portfolio, which includes flagship brand BetVictor , alongside Parimatch UK , Betano UK and talkSPORT BET , among others.",
+      "It follows the company’s venture into Ireland at the beginning of 2026. The operator was granted a Remote Bookmaker’s Licence in January – just months before huge regulatory change in the jurisdiction, with the Gambling Regulatory Authority of Ireland (GRAI) now overseeing the sector .",
+      "The business has embarked on somewhat of a marketing spree in recent months as it tries to expand its audience despite the increase in Remote Gaming Duty (RGD) from 21% to 40% and pending General Betting Duty (GBD) rise from 15% to 25%.",
+      "A back-of-shirt sponsorship deal with Cardiff City in 2025 preceded a major long-term agreement to sponsor Cardiff Rugby this season ."
+    ]
+  }
+}

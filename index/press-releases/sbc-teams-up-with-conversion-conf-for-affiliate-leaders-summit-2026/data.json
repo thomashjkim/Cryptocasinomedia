@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-teams-up-with-conversion-conf-for-affiliate-leaders-summit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-teams-up-with-conversion-conf-for-affiliate-leaders-summit-2026/data.json",
+  "title": "SBC teams up with Conversion Conf for Affiliate Leaders Summit 2026 — CryptoCasinoMedia",
+  "description": "Global events and media business SBC has announced a strategic partnership with Conversion Conf ahead of Affiliate Leaders Summit 2026, further strengthening its commitment to delivering one of the industry’s leading events for the global affiliate and perform",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Affiliate-Leaders-Summit-SBC-Summit-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-teams-up-with-conversion-conf-for-affiliate-leaders-summit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC teams up with Conversion Conf for Affiliate Leaders Summit 2026",
+        "description": "Global events and media business SBC has announced a strategic partnership with Conversion Conf ahead of Affiliate Leaders Summit 2026, further strengthening its commitment to delivering one of the industry’s leading events for the global affiliate and perform",
+        "datePublished": "2026-07-17T10:00:21Z",
+        "dateModified": "2026-07-17T10:00:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-teams-up-with-conversion-conf-for-affiliate-leaders-summit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Affiliate-Leaders-Summit-SBC-Summit-2.jpg?v=3",
+          "caption": "SBC teams up with Conversion Conf for Affiliate Leaders Summit 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Global events and media business SBC has announced a strategic partnership with Conversion Conf ahead of Affiliate Leaders Summit 2026 , further strengthening its commitment to delivering one of the industry’s leading events for the global affiliate and performance marketing community. Bringing together 10,000 affiliates, media buyers, operator acquisition teams, digital marketers, technology providers and other industry stakeholders, Affiliate Leaders Summit is SBC’s dedicated event for the affiliate and performance marketing community. Taking place alongside the SBC Summit from 29 September to 1 October 2026 at the Feira Internacional de Lisboa (FIL) and MEO Arena, it combines specialist conference content, targeted networking and a dedicated exhibition in an environment designed around the needs of the community. The partnership will see SBC combine its global events platform with Conversion Conf’s extensive affiliate network and community expertise to further enhance the Affiliate Leaders Summit experience. Together, the two organisations will expand the event’s international reach, strengthen its conference programme and create even more opportunities for the global affiliate community to connect, learn and do business. “The affiliate and performance marketing sector has evolved considerably in recent years, and with that evolution has come the need for a more focused event built around the community’s unique priorities and opportunities,” said Rasmus Sojmark , CEO & Founder of SBC . “Affiliate Leaders Summit was created to meet that need.” He added: “Conversion Conf has built an exceptional global community, and bringing our teams together feels like a natural next step. Together, we’ll create an even better experience for everyone who comes to the Affiliate Leaders Summit.”",
+        "dateline": "2026-07-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Global events and media business SBC has announced a strategic partnership with Conversion Conf ahead of Affiliate Leaders Summit 2026 , further strengthening its commitment to delivering one of the industry’s leading events for the global affiliate and performance marketing community."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bringing together 10,000 affiliates, media buyers, operator acquisition teams, digital marketers, technology providers and other industry stakeholders, Affiliate Leaders Summit is SBC’s dedicated event for the affiliate and performance marketing community."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC teams up with Conversion Conf for Affiliate Leaders Summit 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-teams-up-with-conversion-conf-for-affiliate-leaders-summit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57478580",
+    "slug": "sbc-teams-up-with-conversion-conf-for-affiliate-leaders-summit-2026",
+    "title": "SBC teams up with Conversion Conf for Affiliate Leaders Summit 2026",
+    "publishedAt": "2026-07-17T10:00:21Z",
+    "modifiedAt": "2026-07-17T10:00:21Z",
+    "dateline": "2026-07-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/07/17/sbc-affiliate-leaders/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Affiliate-Leaders-Summit-SBC-Summit-2.jpg?v=3",
+    "excerpt": "Global events and media business SBC has announced a strategic partnership with Conversion Conf ahead of Affiliate Leaders Summit 2026, further strengthening its commitment to delivering one of the industry’s leading events for the global affiliate and perform",
+    "lede": "Global events and media business SBC has announced a strategic partnership with Conversion Conf ahead of Affiliate Leaders Summit 2026 , further strengthening its commitment to delivering one of the industry’s leading events for the global affiliate and performance marketing community.",
+    "body": [
+      "Global events and media business SBC has announced a strategic partnership with Conversion Conf ahead of Affiliate Leaders Summit 2026 , further strengthening its commitment to delivering one of the industry’s leading events for the global affiliate and performance marketing community.",
+      "Bringing together 10,000 affiliates, media buyers, operator acquisition teams, digital marketers, technology providers and other industry stakeholders, Affiliate Leaders Summit is SBC’s dedicated event for the affiliate and performance marketing community.",
+      "Taking place alongside the SBC Summit from 29 September to 1 October 2026 at the Feira Internacional de Lisboa (FIL) and MEO Arena, it combines specialist conference content, targeted networking and a dedicated exhibition in an environment designed around the needs of the community.",
+      "The partnership will see SBC combine its global events platform with Conversion Conf’s extensive affiliate network and community expertise to further enhance the Affiliate Leaders Summit experience. Together, the two organisations will expand the event’s international reach, strengthen its conference programme and create even more opportunities for the global affiliate community to connect, learn and do business.",
+      "“The affiliate and performance marketing sector has evolved considerably in recent years, and with that evolution has come the need for a more focused event built around the community’s unique priorities and opportunities,” said Rasmus Sojmark , CEO & Founder of SBC . “Affiliate Leaders Summit was created to meet that need.”",
+      "He added: “Conversion Conf has built an exceptional global community, and bringing our teams together feels like a natural next step. Together, we’ll create an even better experience for everyone who comes to the Affiliate Leaders Summit.”"
+    ]
+  }
+}

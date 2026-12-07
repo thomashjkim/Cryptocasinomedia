@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-rolls-out-structured-networking-powered-by-sbc-connect-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-rolls-out-structured-networking-powered-by-sbc-connect-2026/data.json",
+  "title": "SBC Summit 2026 rolls out structured networking, powered by SBC Connect — CryptoCasinoMedia",
+  "description": "SBC Summit is giving delegates greater control over who they meet in Lisbon, with a new structured networking programme, powered by SBC Connect, that lets attendees pre-arrange meetings, get curated introductions and join market-specific conversations before t",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-networking.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-rolls-out-structured-networking-powered-by-sbc-connect-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit 2026 rolls out structured networking, powered by SBC Connect",
+        "description": "SBC Summit is giving delegates greater control over who they meet in Lisbon, with a new structured networking programme, powered by SBC Connect, that lets attendees pre-arrange meetings, get curated introductions and join market-specific conversations before t",
+        "datePublished": "2026-08-06T10:15:32Z",
+        "dateModified": "2026-08-06T10:15:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-rolls-out-structured-networking-powered-by-sbc-connect-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-networking.jpg?v=3",
+          "caption": "SBC Summit 2026 rolls out structured networking, powered by SBC Connect",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC Summit is giving delegates greater control over who they meet in Lisbon, with a new structured networking programme , powered by SBC Connect , that lets attendees pre-arrange meetings, get curated introductions and join market-specific conversations before they even arrive. Taking place at Feira Internacional de Lisboa and the MEO Arena from 29 September to 1 October, SBC Summit will bring together more than 40,000 professionals from across the global betting and gaming industry. To help delegates navigate an event of this scale, the Summit’s networking programme will feature five structured daytime formats: SBC Connect Meets , Speed Networking , Regulatory Gaming Meetups , Show Floor Tours and Smart Connect . These will be complemented by a programme of evening events designed to allow conversations to continue in a more relaxed environment. Rasmus Sojmark , CEO and Founder of SBC, said: “With more than 40,000 people in one place, the real challenge is helping delegates make the best use of their time. “We’ve built the networking programme around different needs. Some attendees want meetings lined up before they arrive, while others want introductions to unfamiliar sectors or a quicker way to expand their network.” At the centre of the networking programme is SBC Connect Meets , which allows attendees to begin networking before they arrive in Lisbon.",
+        "dateline": "2026-08-06 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit is giving delegates greater control over who they meet in Lisbon, with a new structured networking programme , powered by SBC Connect , that lets attendees pre-arrange meetings, get curated introductions and join market-specific conversations before they even arrive."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place at Feira Internacional de Lisboa and the MEO Arena from 29 September to 1 October, SBC Summit will bring together more than 40,000 professionals from across the global betting and gaming industry."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit 2026 rolls out structured networking, powered by SBC Connect",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-rolls-out-structured-networking-powered-by-sbc-connect-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11060363",
+    "slug": "sbc-summit-2026-rolls-out-structured-networking-powered-by-sbc-connect-2026",
+    "title": "SBC Summit 2026 rolls out structured networking, powered by SBC Connect",
+    "publishedAt": "2026-08-06T10:15:32Z",
+    "modifiedAt": "2026-08-06T10:15:32Z",
+    "dateline": "2026-08-06 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/08/06/sbc-summit-2026-networking/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-networking.jpg?v=3",
+    "excerpt": "SBC Summit is giving delegates greater control over who they meet in Lisbon, with a new structured networking programme, powered by SBC Connect, that lets attendees pre-arrange meetings, get curated introductions and join market-specific conversations before t",
+    "lede": "SBC Summit is giving delegates greater control over who they meet in Lisbon, with a new structured networking programme , powered by SBC Connect , that lets attendees pre-arrange meetings, get curated introductions and join market-specific conversations before they even arrive.",
+    "body": [
+      "SBC Summit is giving delegates greater control over who they meet in Lisbon, with a new structured networking programme , powered by SBC Connect , that lets attendees pre-arrange meetings, get curated introductions and join market-specific conversations before they even arrive.",
+      "Taking place at Feira Internacional de Lisboa and the MEO Arena from 29 September to 1 October, SBC Summit will bring together more than 40,000 professionals from across the global betting and gaming industry.",
+      "To help delegates navigate an event of this scale, the Summit’s networking programme will feature five structured daytime formats: SBC Connect Meets , Speed Networking , Regulatory Gaming Meetups , Show Floor Tours and Smart Connect . These will be complemented by a programme of evening events designed to allow conversations to continue in a more relaxed environment.",
+      "Rasmus Sojmark , CEO and Founder of SBC, said: “With more than 40,000 people in one place, the real challenge is helping delegates make the best use of their time.",
+      "“We’ve built the networking programme around different needs. Some attendees want meetings lined up before they arrive, while others want introductions to unfamiliar sectors or a quicker way to expand their network.”",
+      "At the centre of the networking programme is SBC Connect Meets , which allows attendees to begin networking before they arrive in Lisbon."
+    ]
+  }
+}

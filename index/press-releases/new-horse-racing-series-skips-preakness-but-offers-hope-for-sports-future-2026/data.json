@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/data.json",
+  "title": "New Horse Racing Series Skips Preakness But Offers Hope for Sport’s Future — CryptoCasinoMedia",
+  "description": "Churchill Downs Inc. and NYRA believe the six-event series will inject excitement into thoroughbred racing. Monday may have been a bleak day for sports in Baltimore, and I’m not just talking about the Orioles trading one-time franchise cornerstone Adley Rutsch",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/Churchill_sign.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New Horse Racing Series Skips Preakness But Offers Hope for Sport’s Future",
+        "description": "Churchill Downs Inc. and NYRA believe the six-event series will inject excitement into thoroughbred racing. Monday may have been a bleak day for sports in Baltimore, and I’m not just talking about the Orioles trading one-time franchise cornerstone Adley Rutsch",
+        "datePublished": "2026-08-04T19:27:20Z",
+        "dateModified": "2026-08-04T19:27:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/Churchill_sign.jpg?v=3",
+          "caption": "New Horse Racing Series Skips Preakness But Offers Hope for Sport’s Future",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Churchill Downs Inc. and NYRA believe the six-event series will inject excitement into thoroughbred racing . Monday may have been a bleak day for sports in Baltimore, and I’m not just talking about the Orioles trading one-time franchise cornerstone Adley Rutschman . Earlier in the day, Churchill Downs Inc . and the New York Racing Association announced the creation of the Thoroughbred Championship Series, a new six-race series for 3-year-old horses that would start next May with the Kentucky Derby at Churchill and end with a yet-to-be-named race at the Louisville track sometime in September. In between, the series includes the Belmont Stakes at Belmont Park, the Matt Winn at Churchill Downs, and the Jim Dandy and Travers at Saratoga. Beyond the millions of dollars at stake in each of the races, $5 million will be awarded among the eight horses earning the most points throughout the series. You’ll notice the Preakness Stakes at the soon-to-be reopened Pimlico Race Course in Baltimore was nowhere in that last paragraph. The middle jewel of racing’s Triple Crown is bookended by the Derby and Belmont. Earlier this year, Churchill Downs announced it intended to buy the intellectual property rights to the Preakness for $85 million. That bid fell through after the state of Maryland intervened and used its right-of-first-refusal in June to acquire the rights instead.",
+        "dateline": "2026-08-04 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Churchill Downs Inc. and NYRA believe the six-event series will inject excitement into thoroughbred racing ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monday may have been a bleak day for sports in Baltimore, and I’m not just talking about the Orioles trading one-time franchise cornerstone Adley Rutschman ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New Horse Racing Series Skips Preakness But Offers Hope for Sport’s Future",
+            "item": "https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86942077",
+    "slug": "new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026",
+    "title": "New Horse Racing Series Skips Preakness But Offers Hope for Sport’s Future",
+    "publishedAt": "2026-08-04T19:27:20Z",
+    "modifiedAt": "2026-08-04T19:27:20Z",
+    "dateline": "2026-08-04 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/181759/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/Churchill_sign.jpg?v=3",
+    "excerpt": "Churchill Downs Inc. and NYRA believe the six-event series will inject excitement into thoroughbred racing. Monday may have been a bleak day for sports in Baltimore, and I’m not just talking about the Orioles trading one-time franchise cornerstone Adley Rutsch",
+    "lede": "Churchill Downs Inc. and NYRA believe the six-event series will inject excitement into thoroughbred racing .",
+    "body": [
+      "Churchill Downs Inc. and NYRA believe the six-event series will inject excitement into thoroughbred racing .",
+      "Monday may have been a bleak day for sports in Baltimore, and I’m not just talking about the Orioles trading one-time franchise cornerstone Adley Rutschman .",
+      "Earlier in the day, Churchill Downs Inc . and the New York Racing Association announced the creation of the Thoroughbred Championship Series, a new six-race series for 3-year-old horses that would start next May with the Kentucky Derby at Churchill and end with a yet-to-be-named race at the Louisville track sometime in September.",
+      "In between, the series includes the Belmont Stakes at Belmont Park, the Matt Winn at Churchill Downs, and the Jim Dandy and Travers at Saratoga. Beyond the millions of dollars at stake in each of the races, $5 million will be awarded among the eight horses earning the most points throughout the series.",
+      "You’ll notice the Preakness Stakes at the soon-to-be reopened Pimlico Race Course in Baltimore was nowhere in that last paragraph. The middle jewel of racing’s Triple Crown is bookended by the Derby and Belmont.",
+      "Earlier this year, Churchill Downs announced it intended to buy the intellectual property rights to the Preakness for $85 million. That bid fell through after the state of Maryland intervened and used its right-of-first-refusal in June to acquire the rights instead."
+    ]
+  }
+}

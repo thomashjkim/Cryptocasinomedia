@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-operators-are-future-proofing-their-payment-infrastructure-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-operators-are-future-proofing-their-payment-infrastructure-2026/data.json",
+  "title": "How operators are future-proofing their payment infrastructure — CryptoCasinoMedia",
+  "description": "RYKI is helping operators to harness the opportunity presented by virtual assets by launching a dedicated service line for the global gaming industry, helping to bring together same-day, cross-border settlement and regulated, gaming-aware compliance. RYKI CEO ",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/4.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-operators-are-future-proofing-their-payment-infrastructure-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How operators are future-proofing their payment infrastructure",
+        "description": "RYKI is helping operators to harness the opportunity presented by virtual assets by launching a dedicated service line for the global gaming industry, helping to bring together same-day, cross-border settlement and regulated, gaming-aware compliance. RYKI CEO ",
+        "datePublished": "2026-07-02T14:07:06Z",
+        "dateModified": "2026-07-02T14:07:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-operators-are-future-proofing-their-payment-infrastructure-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/4.png?v=3",
+          "caption": "How operators are future-proofing their payment infrastructure",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The staggering financial scale of the global online market is firmly on an upward trajectory. The sector was valued at roughly $88bn in 2025 and is on track to more than double by the early 2030s, according to Grand View Research . However, according to RYKI , a Virtual Asset Service Provider (VASP), the industry has outgrown its payment infrastructure. Digital asset payments are becoming increasingly significant within the space. RYKI cites industry analysts who estimate that crypto-funded wagers now account for close to 17% of all iGaming bets globally, and that more than 30% of online operators already support some form of cryptocurrency payment. Most of that demand still runs on payment systems built for an earlier era, where cross-border flows depend on correspondent banking and wires that bring multi-day settlement, foreign-exchange spreads and banking cut-off delays. The pain points facing gaming businesses are clear, beginning with slow, costly cross-border settlement. International payments routed through SWIFT and correspondent banks can take three to seven days to clear, with foreign exchange conversion adding 50 to 100 basis points per transaction. Double conversion is also an issue. Operators without a gaming-friendly settlement partner in the western hemisphere often see crypto off-ramps settle in euros, forcing a second conversion to dollars and a second spread on every transaction.",
+        "dateline": "2026-07-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The staggering financial scale of the global online market is firmly on an upward trajectory. The sector was valued at roughly $88bn in 2025 and is on track to more than double by the early 2030s, according to Grand View Research ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "However, according to RYKI , a Virtual Asset Service Provider (VASP), the industry has outgrown its payment infrastructure."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How operators are future-proofing their payment infrastructure",
+            "item": "https://cryptocasinomedia.com/press-releases/how-operators-are-future-proofing-their-payment-infrastructure-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83949477",
+    "slug": "how-operators-are-future-proofing-their-payment-infrastructure-2026",
+    "title": "How operators are future-proofing their payment infrastructure",
+    "publishedAt": "2026-07-02T14:07:06Z",
+    "modifiedAt": "2026-07-02T14:07:06Z",
+    "dateline": "2026-07-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/tech-innovation/payments/ryki-future-proof-payments/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/4.png?v=3",
+    "excerpt": "RYKI is helping operators to harness the opportunity presented by virtual assets by launching a dedicated service line for the global gaming industry, helping to bring together same-day, cross-border settlement and regulated, gaming-aware compliance. RYKI CEO ",
+    "lede": "The staggering financial scale of the global online market is firmly on an upward trajectory. The sector was valued at roughly $88bn in 2025 and is on track to more than double by the early 2030s, according to Grand View Research .",
+    "body": [
+      "The staggering financial scale of the global online market is firmly on an upward trajectory. The sector was valued at roughly $88bn in 2025 and is on track to more than double by the early 2030s, according to Grand View Research .",
+      "However, according to RYKI , a Virtual Asset Service Provider (VASP), the industry has outgrown its payment infrastructure.",
+      "Digital asset payments are becoming increasingly significant within the space. RYKI cites industry analysts who estimate that crypto-funded wagers now account for close to 17% of all iGaming bets globally, and that more than 30% of online operators already support some form of cryptocurrency payment.",
+      "Most of that demand still runs on payment systems built for an earlier era, where cross-border flows depend on correspondent banking and wires that bring multi-day settlement, foreign-exchange spreads and banking cut-off delays.",
+      "The pain points facing gaming businesses are clear, beginning with slow, costly cross-border settlement. International payments routed through SWIFT and correspondent banks can take three to seven days to clear, with foreign exchange conversion adding 50 to 100 basis points per transaction.",
+      "Double conversion is also an issue. Operators without a gaming-friendly settlement partner in the western hemisphere often see crypto off-ramps settle in euros, forcing a second conversion to dollars and a second spread on every transaction."
+    ]
+  }
+}

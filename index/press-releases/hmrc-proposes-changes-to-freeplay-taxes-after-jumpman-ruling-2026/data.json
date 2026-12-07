@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hmrc-proposes-changes-to-freeplay-taxes-after-jumpman-ruling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hmrc-proposes-changes-to-freeplay-taxes-after-jumpman-ruling-2026/data.json",
+  "title": "HMRC proposes changes to freeplay taxes after Jumpman ruling — CryptoCasinoMedia",
+  "description": "For the British betting industry, the standout change in yesterday’s budget was of course the five point increase in Machine Games Duty (MGD), but a proposed change to Remote Games Duty (RGD) has gone a little more under the radar. A policy paper published by ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/HM-revenue-and-Customs-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hmrc-proposes-changes-to-freeplay-taxes-after-jumpman-ruling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "HMRC proposes changes to freeplay taxes after Jumpman ruling",
+        "description": "For the British betting industry, the standout change in yesterday’s budget was of course the five point increase in Machine Games Duty (MGD), but a proposed change to Remote Games Duty (RGD) has gone a little more under the radar. A policy paper published by ",
+        "datePublished": "2026-10-29T11:30:00Z",
+        "dateModified": "2026-10-29T11:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hmrc-proposes-changes-to-freeplay-taxes-after-jumpman-ruling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/HM-revenue-and-Customs-.jpg?v=3",
+          "caption": "HMRC proposes changes to freeplay taxes after Jumpman ruling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "For the British betting industry, the standout change in yesterday’s budget was of course the five point increase in Machine Games Duty (MGD) , but a proposed change to Remote Games Duty (RGD) has gone a little more under the radar. A policy paper published by HM Revenue and Customs (HMRC) yesterday revealed a proposed amendment to the 2014 Finance Act relating to RGD – specifically how the online gaming tax is applied to ‘freeplays’, like free bets and free spins promotional offers. The proposed change comes a few weeks after Jumpman Gaming won a major legal case around taxation of promotional bets . The firm saw its tax bill of £3.2m wiped clean by the Upper Tribunal. HMRC has proposed that “freeplays”, as referred to in the 2014 Finance Act , should be referred to as “restricted plays”. The tax office detailed that operators offering tournaments or “other arrangements” will be affected by the amended legislation. The office wants to set out the exact circumstances in which a freeplay won from another freeplay can be excluded from an operator’s tax bill. It wants to see a won freeplay excluded when used for remote gaming and when no other benefit has been offered as a result of its use – i.e if another freeplay hasn’t been won via its use. It also wants to amend the meaning of a “prize”, setting out that something is only a prize when it is required to be paid or provided under the published rules of a game. This could also see the return of payment when a game is interrupted or terminated be treated as a prize.",
+        "dateline": "2026-10-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For the British betting industry, the standout change in yesterday’s budget was of course the five point increase in Machine Games Duty (MGD) , but a proposed change to Remote Games Duty (RGD) has gone a little more under the radar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A policy paper published by HM Revenue and Customs (HMRC) yesterday revealed a proposed amendment to the 2014 Finance Act relating to RGD – specifically how the online gaming tax is applied to ‘freeplays’, like free bets and free spins promotional offers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HMRC proposes changes to freeplay taxes after Jumpman ruling",
+            "item": "https://cryptocasinomedia.com/press-releases/hmrc-proposes-changes-to-freeplay-taxes-after-jumpman-ruling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2129393",
+    "slug": "hmrc-proposes-changes-to-freeplay-taxes-after-jumpman-ruling-2026",
+    "title": "HMRC proposes changes to freeplay taxes after Jumpman ruling",
+    "publishedAt": "2026-10-29T11:30:00Z",
+    "modifiedAt": "2026-10-29T11:30:00Z",
+    "dateline": "2026-10-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/10/29/hmrc-freeplay-tax/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/HM-revenue-and-Customs-.jpg?v=3",
+    "excerpt": "For the British betting industry, the standout change in yesterday’s budget was of course the five point increase in Machine Games Duty (MGD), but a proposed change to Remote Games Duty (RGD) has gone a little more under the radar. A policy paper published by ",
+    "lede": "For the British betting industry, the standout change in yesterday’s budget was of course the five point increase in Machine Games Duty (MGD) , but a proposed change to Remote Games Duty (RGD) has gone a little more under the radar.",
+    "body": [
+      "For the British betting industry, the standout change in yesterday’s budget was of course the five point increase in Machine Games Duty (MGD) , but a proposed change to Remote Games Duty (RGD) has gone a little more under the radar.",
+      "A policy paper published by HM Revenue and Customs (HMRC) yesterday revealed a proposed amendment to the 2014 Finance Act relating to RGD – specifically how the online gaming tax is applied to ‘freeplays’, like free bets and free spins promotional offers.",
+      "The proposed change comes a few weeks after Jumpman Gaming won a major legal case around taxation of promotional bets . The firm saw its tax bill of £3.2m wiped clean by the Upper Tribunal.",
+      "HMRC has proposed that “freeplays”, as referred to in the 2014 Finance Act , should be referred to as “restricted plays”. The tax office detailed that operators offering tournaments or “other arrangements” will be affected by the amended legislation.",
+      "The office wants to set out the exact circumstances in which a freeplay won from another freeplay can be excluded from an operator’s tax bill. It wants to see a won freeplay excluded when used for remote gaming and when no other benefit has been offered as a result of its use – i.e if another freeplay hasn’t been won via its use.",
+      "It also wants to amend the meaning of a “prize”, setting out that something is only a prize when it is required to be paid or provided under the published rules of a game. This could also see the return of payment when a game is interrupted or terminated be treated as a prize."
+    ]
+  }
+}

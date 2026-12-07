@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/stakes-brazil-revival-short-lived-as-court-overturns-resumption-of-operations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakes-brazil-revival-short-lived-as-court-overturns-resumption-of-operations-2026/data.json",
+  "title": "Stake’s Brazil revival short-lived as court overturns resumption of operations — CryptoCasinoMedia",
+  "description": "Stake has been blocked from operating in Brazil again after a federal court suspended an injunction allowing it to remain active.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/04/e0db8y-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/stakes-brazil-revival-short-lived-as-court-overturns-resumption-of-operations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Stake’s Brazil revival short-lived as court overturns resumption of operations",
+        "description": "Stake has been blocked from operating in Brazil again after a federal court suspended an injunction allowing it to remain active.",
+        "datePublished": "2026-10-13T07:46:04Z",
+        "dateModified": "2026-10-13T07:46:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/stakes-brazil-revival-short-lived-as-court-overturns-resumption-of-operations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/04/e0db8y-scaled.jpg?v=3",
+          "caption": "Stake’s Brazil revival short-lived as court overturns resumption of operations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The president of the Federal Regional Court of the 3rd Region (TRF-3) has suspended the decision that allowed Stake to continue operating until 25 October. The action taken on Friday by Judge Luis Antonio Johonsom di Salvo responded to a request from the Attorney General’s Office (AGU) and overturned a preliminary injunction granted last Thursday by Federal Judge Cristiane Farias Rodrigues dos Santos, which allowed Stake to operate until late October. As a result, the betting operation is once again blocked in the country. The AGU appeal argued the injunction favoured only Stake over other betting companies, giving it an unfair competitive advantage. The judge accepted the request, also considering that the authorisation created inequality in the application of the rules and could encourage other companies to seek similar decisions. “In this case, I consider the evidence of serious harm to administrative public order to be sufficiently established,” the ruling read.",
+        "dateline": "2026-10-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The president of the Federal Regional Court of the 3rd Region (TRF-3) has suspended the decision that allowed Stake to continue operating until 25 October."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The action taken on Friday by Judge Luis Antonio Johonsom di Salvo responded to a request from the Attorney General’s Office (AGU) and overturned a preliminary injunction granted last Thursday by Federal Judge Cristiane Farias Rodrigues dos Santos, which allowed Stake to operate until late October."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Stake’s Brazil revival short-lived as court overturns resumption of operations",
+            "item": "https://cryptocasinomedia.com/press-releases/stakes-brazil-revival-short-lived-as-court-overturns-resumption-of-operations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91064511",
+    "slug": "stakes-brazil-revival-short-lived-as-court-overturns-resumption-of-operations-2026",
+    "title": "Stake’s Brazil revival short-lived as court overturns resumption of operations",
+    "publishedAt": "2026-10-13T07:46:04Z",
+    "modifiedAt": "2026-10-13T07:46:04Z",
+    "dateline": "2026-10-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/legal/stake-brazil-revival-short-lived-court-overturns-resumption-operations/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/04/e0db8y-scaled.jpg?v=3",
+    "excerpt": "Stake has been blocked from operating in Brazil again after a federal court suspended an injunction allowing it to remain active.",
+    "lede": "The president of the Federal Regional Court of the 3rd Region (TRF-3) has suspended the decision that allowed Stake to continue operating until 25 October.",
+    "body": [
+      "The president of the Federal Regional Court of the 3rd Region (TRF-3) has suspended the decision that allowed Stake to continue operating until 25 October.",
+      "The action taken on Friday by Judge Luis Antonio Johonsom di Salvo responded to a request from the Attorney General’s Office (AGU) and overturned a preliminary injunction granted last Thursday by Federal Judge Cristiane Farias Rodrigues dos Santos, which allowed Stake to operate until late October.",
+      "As a result, the betting operation is once again blocked in the country.",
+      "The AGU appeal argued the injunction favoured only Stake over other betting companies, giving it an unfair competitive advantage.",
+      "The judge accepted the request, also considering that the authorisation created inequality in the application of the rules and could encourage other companies to seek similar decisions.",
+      "“In this case, I consider the evidence of serious harm to administrative public order to be sufficiently established,” the ruling read."
+    ]
+  }
+}

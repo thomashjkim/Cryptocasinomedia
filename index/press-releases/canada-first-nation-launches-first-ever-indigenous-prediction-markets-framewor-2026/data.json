@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/canada-first-nation-launches-first-ever-indigenous-prediction-markets-framewor-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/canada-first-nation-launches-first-ever-indigenous-prediction-markets-framewor-2026/data.json",
+  "title": "Canada First Nation launches first-ever indigenous prediction markets framework — CryptoCasinoMedia",
+  "description": "A First Nation community in New Brunswick, Canada has become the latest jurisdiction to set up its own prediction markets regulations, perhaps taking a cue from Gibraltar over in Europe. The Tobique First Nation, which has a population of less than 3,000 commu",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/New-Brunswick.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/canada-first-nation-launches-first-ever-indigenous-prediction-markets-framewor-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Canada First Nation launches first-ever indigenous prediction markets framework",
+        "description": "A First Nation community in New Brunswick, Canada has become the latest jurisdiction to set up its own prediction markets regulations, perhaps taking a cue from Gibraltar over in Europe. The Tobique First Nation, which has a population of less than 3,000 commu",
+        "datePublished": "2026-11-02T09:09:31Z",
+        "dateModified": "2026-11-02T09:09:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/canada-first-nation-launches-first-ever-indigenous-prediction-markets-framewor-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/New-Brunswick.jpg?v=3",
+          "caption": "Canada First Nation launches first-ever indigenous prediction markets framework",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A First Nation community in New Brunswick, Canada has become the latest jurisdiction to set up its own prediction markets regulations, perhaps taking a cue from Gibraltar over in Europe. The Tobique First Nation , which has a population of less than 3,000 community members according to a 2025 census, has its own independent gambling regulator – the Tobique Gaming Commission (TGC). Established with the Tobique Gaming Act of 2023 and built upon the nation’s inherent right to self-govern, the regulator is a sovereign authority that operates outside of Canada’s provincial and federal gambling legislation. Through its self-governance powers, Tobiuqe has now also enacted its Prediction Markets Act and established the Tobique Prediction Market Authority , which will fulfil its functions as a separate entity from the TGC that solely governs relevant permit holders. “Pursuant to their rights of self-government, the new statute has been duly enacted with the hope of promoting and preserving the reputation of the Tobique First Nation as an internationally credible jurisdiction for regulated Prediction Markets,” the First Nation added. What’s more, it has selected CL Specialist Projects Limited as its principal advisory partner regarding global market and business developments, with Cliff Lewin , Director of CL Ltd, as the primary advisory contact.",
+        "dateline": "2026-11-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A First Nation community in New Brunswick, Canada has become the latest jurisdiction to set up its own prediction markets regulations, perhaps taking a cue from Gibraltar over in Europe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Tobique First Nation , which has a population of less than 3,000 community members according to a 2025 census, has its own independent gambling regulator – the Tobique Gaming Commission (TGC)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Canada First Nation launches first-ever indigenous prediction markets framework",
+            "item": "https://cryptocasinomedia.com/press-releases/canada-first-nation-launches-first-ever-indigenous-prediction-markets-framewor-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39958904",
+    "slug": "canada-first-nation-launches-first-ever-indigenous-prediction-markets-framewor-2026",
+    "title": "Canada First Nation launches first-ever indigenous prediction markets framework",
+    "publishedAt": "2026-11-02T09:09:31Z",
+    "modifiedAt": "2026-11-02T09:09:31Z",
+    "dateline": "2026-11-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/northamerica/2026/11/02/canada-prediction-markets/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/New-Brunswick.jpg?v=3",
+    "excerpt": "A First Nation community in New Brunswick, Canada has become the latest jurisdiction to set up its own prediction markets regulations, perhaps taking a cue from Gibraltar over in Europe. The Tobique First Nation, which has a population of less than 3,000 commu",
+    "lede": "A First Nation community in New Brunswick, Canada has become the latest jurisdiction to set up its own prediction markets regulations, perhaps taking a cue from Gibraltar over in Europe.",
+    "body": [
+      "A First Nation community in New Brunswick, Canada has become the latest jurisdiction to set up its own prediction markets regulations, perhaps taking a cue from Gibraltar over in Europe.",
+      "The Tobique First Nation , which has a population of less than 3,000 community members according to a 2025 census, has its own independent gambling regulator – the Tobique Gaming Commission (TGC).",
+      "Established with the Tobique Gaming Act of 2023 and built upon the nation’s inherent right to self-govern, the regulator is a sovereign authority that operates outside of Canada’s provincial and federal gambling legislation.",
+      "Through its self-governance powers, Tobiuqe has now also enacted its Prediction Markets Act and established the Tobique Prediction Market Authority , which will fulfil its functions as a separate entity from the TGC that solely governs relevant permit holders.",
+      "“Pursuant to their rights of self-government, the new statute has been duly enacted with the hope of promoting and preserving the reputation of the Tobique First Nation as an internationally credible jurisdiction for regulated Prediction Markets,” the First Nation added.",
+      "What’s more, it has selected CL Specialist Projects Limited as its principal advisory partner regarding global market and business developments, with Cliff Lewin , Director of CL Ltd, as the primary advisory contact."
+    ]
+  }
+}

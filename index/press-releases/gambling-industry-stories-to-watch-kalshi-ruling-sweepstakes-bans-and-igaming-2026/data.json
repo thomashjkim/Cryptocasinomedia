@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-industry-stories-to-watch-kalshi-ruling-sweepstakes-bans-and-igaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-industry-stories-to-watch-kalshi-ruling-sweepstakes-bans-and-igaming-2026/data.json",
+  "title": "Gambling Industry Stories To Watch: Kalshi Ruling, Sweepstakes Bans and iGaming Floor Votes — CryptoCasinoMedia",
+  "description": "A pivotal court ruling on Kalshi, sweepstakes bans in multiple states, and key iGaming floor votes headline a consequential week for the U.S. gambling industry. As regulators and courts confront the rapid expansion of prediction markets, states are simultaneou",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/gambling-industry-news-111958.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-industry-stories-to-watch-kalshi-ruling-sweepstakes-bans-and-igaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Industry Stories To Watch: Kalshi Ruling, Sweepstakes Bans and iGaming Floor Votes",
+        "description": "A pivotal court ruling on Kalshi, sweepstakes bans in multiple states, and key iGaming floor votes headline a consequential week for the U.S. gambling industry. As regulators and courts confront the rapid expansion of prediction markets, states are simultaneou",
+        "datePublished": "2026-02-16T10:45:24Z",
+        "dateModified": "2026-02-16T10:45:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-industry-stories-to-watch-kalshi-ruling-sweepstakes-bans-and-igaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/gambling-industry-news-111958.jpg?v=3",
+          "caption": "Gambling Industry Stories To Watch: Kalshi Ruling, Sweepstakes Bans and iGaming Floor Votes",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "A pivotal court ruling on Kalshi, sweepstakes bans in multiple states, and key iGaming floor votes headline a consequential week for the U.S. gambling industry. As regulators and courts confront the rapid expansion of prediction markets, states are simultaneously advancing sweepstakes crackdowns and gambling expansion — setting up a week that could reshape both enforcement strategy and market growth. Add in a busy earnings slate, and the next few days could materially influence both regulatory trajectories and operator strategy. A key procedural ruling is expected by Monday, Feb. 16, on whether the Ninth Circuit grants Kalshi’s emergency request for a stay. Kalshi is asking the court to pause Nevada enforcement while its appeal plays out. The decision will determine whether Nevada can proceed with its planned civil enforcement action against Kalshi. If the Ninth Circuit denies Kalshi’s stay, Nevada has indicated it will file the action on Feb. 17. The state is also expected to seek a temporary restraining order that could force Kalshi to cease operating in the state, as Polymarket , Crypto.com, and Robinhood have been forced to do .",
+        "dateline": "2026-02-16 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A pivotal court ruling on Kalshi, sweepstakes bans in multiple states, and key iGaming floor votes headline a consequential week for the U.S. gambling industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As regulators and courts confront the rapid expansion of prediction markets, states are simultaneously advancing sweepstakes crackdowns and gambling expansion — setting up a week that could reshape both enforcement strategy and market growth."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Industry Stories To Watch: Kalshi Ruling, Sweepstakes Bans and iGaming Floor Votes",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-industry-stories-to-watch-kalshi-ruling-sweepstakes-bans-and-igaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12238184",
+    "slug": "gambling-industry-stories-to-watch-kalshi-ruling-sweepstakes-bans-and-igaming-2026",
+    "title": "Gambling Industry Stories To Watch: Kalshi Ruling, Sweepstakes Bans and iGaming Floor Votes",
+    "publishedAt": "2026-02-16T10:45:24Z",
+    "modifiedAt": "2026-02-16T10:45:24Z",
+    "dateline": "2026-02-16 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/111946/kalshi-ruling-sweepstakes-bans-igaming-votes-stories-to-watch",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/gambling-industry-news-111958.jpg?v=3",
+    "excerpt": "A pivotal court ruling on Kalshi, sweepstakes bans in multiple states, and key iGaming floor votes headline a consequential week for the U.S. gambling industry. As regulators and courts confront the rapid expansion of prediction markets, states are simultaneou",
+    "lede": "A pivotal court ruling on Kalshi, sweepstakes bans in multiple states, and key iGaming floor votes headline a consequential week for the U.S. gambling industry.",
+    "body": [
+      "A pivotal court ruling on Kalshi, sweepstakes bans in multiple states, and key iGaming floor votes headline a consequential week for the U.S. gambling industry.",
+      "As regulators and courts confront the rapid expansion of prediction markets, states are simultaneously advancing sweepstakes crackdowns and gambling expansion — setting up a week that could reshape both enforcement strategy and market growth.",
+      "Add in a busy earnings slate, and the next few days could materially influence both regulatory trajectories and operator strategy.",
+      "A key procedural ruling is expected by Monday, Feb. 16, on whether the Ninth Circuit grants Kalshi’s emergency request for a stay. Kalshi is asking the court to pause Nevada enforcement while its appeal plays out.",
+      "The decision will determine whether Nevada can proceed with its planned civil enforcement action against Kalshi. If the Ninth Circuit denies Kalshi’s stay, Nevada has indicated it will file the action on Feb. 17.",
+      "The state is also expected to seek a temporary restraining order that could force Kalshi to cease operating in the state, as Polymarket , Crypto.com, and Robinhood have been forced to do ."
+    ]
+  }
+}

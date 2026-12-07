@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/proposed-gambling-regulations-in-kentucky-new-york-earn-different-grades-in-th-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/proposed-gambling-regulations-in-kentucky-new-york-earn-different-grades-in-th-2026/data.json",
+  "title": "Proposed Gambling Regulations in Kentucky, New York Earn Different Grades in This Week’s Bingos & Busts — CryptoCasinoMedia",
+  "description": "It’s been another hectic week in the gambling industry. Here are some names, entities and verticals that made the headlines. The Final Four is set for this weekend in Indianapolis, signaling a start to a bit of a lull in the sports calendar. Sure, The Masters ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/proposed-gambling-regulations-in-kentucky-new-york-earn-different-grades-in-th-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Proposed Gambling Regulations in Kentucky, New York Earn Different Grades in This Week’s Bingos & Busts",
+        "description": "It’s been another hectic week in the gambling industry. Here are some names, entities and verticals that made the headlines. The Final Four is set for this weekend in Indianapolis, signaling a start to a bit of a lull in the sports calendar. Sure, The Masters ",
+        "datePublished": "2026-04-03T15:34:25Z",
+        "dateModified": "2026-04-03T15:34:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/proposed-gambling-regulations-in-kentucky-new-york-earn-different-grades-in-th-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+          "caption": "Proposed Gambling Regulations in Kentucky, New York Earn Different Grades in This Week’s Bingos & Busts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "It’s been another hectic week in the gambling industry. Here are some names, entities and verticals that made the headlines. The Final Four is set for this weekend in Indianapolis, signaling a start to a bit of a lull in the sports calendar. Sure, The Masters is on tap next week, the NBA and NHL playoffs are about to begin, and the World Cup will provide a summer bump, but it’ll be several months until football-driven handle picks back up for sportsbooks. The gambling industry as a whole knows no such lull, especially during these turbulent times. With the news cycle as busy as ever, here are some good and not-so-good developments from the past week. A bill sent to Kentucky Gov. Andy Beshear ’s desk makes progressive and reasonable changes to the state’s gambling laws, including raising the minimum age from 18 to the more national standard of 21, banning ‘under’ bets on in-state college players, green-lighting fixed-odds horse racing, and prohibiting operators from offering prediction markets within the state. There’s still some confusion about the prediction markets provision, but the scaled-back version allows the largest operators to continue doing business in the state. We applaud well-intentioned efforts to create a safer gambling industry, but the measures proposed by the New York State Gaming Commission at the urging of Gov. Kathy Hochul – which include arbitrary deposit limits, quick triggers on gambling patterns that don’t necessarily indicate a problem, and biometric requirements for age verification – are overreaching, far too broad and nearly impossible to enforce. For decades a bane of professional leagues, Las Vegas was announced this week as the site of the 2029 Super Bowl , marking the second time the city will host the most marquee event in all of U.S. sports. Meanwhile, the NBA is evaluating Sin City as the home for a potential expansion team, and with the A’s moving into their new digs on the Strip in 2028 and the Golden Knights long established, the stigma is gone.",
+        "dateline": "2026-04-03 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s been another hectic week in the gambling industry. Here are some names, entities and verticals that made the headlines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Final Four is set for this weekend in Indianapolis, signaling a start to a bit of a lull in the sports calendar. Sure, The Masters is on tap next week, the NBA and NHL playoffs are about to begin, and the World Cup will provide a summer bump, but it’ll be several months until football-driven handle picks back up for sportsbooks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Proposed Gambling Regulations in Kentucky, New York Earn Different Grades in This Week’s Bingos & Busts",
+            "item": "https://cryptocasinomedia.com/press-releases/proposed-gambling-regulations-in-kentucky-new-york-earn-different-grades-in-th-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77991275",
+    "slug": "proposed-gambling-regulations-in-kentucky-new-york-earn-different-grades-in-th-2026",
+    "title": "Proposed Gambling Regulations in Kentucky, New York Earn Different Grades in This Week’s Bingos & Busts",
+    "publishedAt": "2026-04-03T15:34:25Z",
+    "modifiedAt": "2026-04-03T15:34:25Z",
+    "dateline": "2026-04-03 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/152350/proposed-gambling-regulations-kentucky-new-york-grades-bingos-busts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+    "excerpt": "It’s been another hectic week in the gambling industry. Here are some names, entities and verticals that made the headlines. The Final Four is set for this weekend in Indianapolis, signaling a start to a bit of a lull in the sports calendar. Sure, The Masters ",
+    "lede": "It’s been another hectic week in the gambling industry. Here are some names, entities and verticals that made the headlines.",
+    "body": [
+      "It’s been another hectic week in the gambling industry. Here are some names, entities and verticals that made the headlines.",
+      "The Final Four is set for this weekend in Indianapolis, signaling a start to a bit of a lull in the sports calendar. Sure, The Masters is on tap next week, the NBA and NHL playoffs are about to begin, and the World Cup will provide a summer bump, but it’ll be several months until football-driven handle picks back up for sportsbooks.",
+      "The gambling industry as a whole knows no such lull, especially during these turbulent times. With the news cycle as busy as ever, here are some good and not-so-good developments from the past week.",
+      "A bill sent to Kentucky Gov. Andy Beshear ’s desk makes progressive and reasonable changes to the state’s gambling laws, including raising the minimum age from 18 to the more national standard of 21, banning ‘under’ bets on in-state college players, green-lighting fixed-odds horse racing, and prohibiting operators from offering prediction markets within the state. There’s still some confusion about the prediction markets provision, but the scaled-back version allows the largest operators to continue doing business in the state.",
+      "We applaud well-intentioned efforts to create a safer gambling industry, but the measures proposed by the New York State Gaming Commission at the urging of Gov. Kathy Hochul – which include arbitrary deposit limits, quick triggers on gambling patterns that don’t necessarily indicate a problem, and biometric requirements for age verification – are overreaching, far too broad and nearly impossible to enforce.",
+      "For decades a bane of professional leagues, Las Vegas was announced this week as the site of the 2029 Super Bowl , marking the second time the city will host the most marquee event in all of U.S. sports. Meanwhile, the NBA is evaluating Sin City as the home for a potential expansion team, and with the A’s moving into their new digs on the Strip in 2028 and the Golden Knights long established, the stigma is gone."
+    ]
+  }
+}

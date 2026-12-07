@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/report-tennessee-house-speaker-cameron-sexton-maneuvered-to-keep-247-sportsboo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/report-tennessee-house-speaker-cameron-sexton-maneuvered-to-keep-247-sportsboo-2026/data.json",
+  "title": "Report: Tennessee House Speaker Cameron Sexton Maneuvered To Keep 24/7 Sportsbook Afloat — CryptoCasinoMedia",
+  "description": "Tennessee Speaker of the House Cameron Sexton (R, 25th District) faces serious allegations tied to the sports betting industry, according to an article published today by Tennessee Lookout and ProPublica. The piece, entitled “How Tennessee’s Speaker of the Hou",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Tennessee-House-Speaker-Cameron-Sexton-1200.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/report-tennessee-house-speaker-cameron-sexton-maneuvered-to-keep-247-sportsboo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Report: Tennessee House Speaker Cameron Sexton Maneuvered To Keep 24/7 Sportsbook Afloat",
+        "description": "Tennessee Speaker of the House Cameron Sexton (R, 25th District) faces serious allegations tied to the sports betting industry, according to an article published today by Tennessee Lookout and ProPublica. The piece, entitled “How Tennessee’s Speaker of the Hou",
+        "datePublished": "2026-01-27T19:39:53Z",
+        "dateModified": "2026-01-27T19:39:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/report-tennessee-house-speaker-cameron-sexton-maneuvered-to-keep-247-sportsboo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Tennessee-House-Speaker-Cameron-Sexton-1200.png?v=3",
+          "caption": "Report: Tennessee House Speaker Cameron Sexton Maneuvered To Keep 24/7 Sportsbook Afloat",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tennessee Speaker of the House Cameron Sexton (R, 25th District) faces serious allegations tied to the sports betting industry , according to an article published today by Tennessee Lookout and ProPublica. The piece, entitled “How Tennessee’s Speaker of the House Helped Keep a Payday Lender’s Struggling Sports Gambling Company Alive,” reports on legislative actions that benefitted Action 24/7 , a struggling and now defunct state-licensed sportsbook owned by Michael and Tina Hodges , the same couple that owns Nashville-based payday lending company Advance Financial . With Action 24/7 facing possible regulatory sanctions, Sexton reportedly took steps to enable the company to continue to operate. The sports betting platform used Advance Financials’ 78 locations (57 towns) throughout the state to help support the gambling business. Customers were allowed to borrow up to $4,000 at 279.5% interest from Advance Financial and deposit cash into a sportsbook account at the same window, the report says. Unlike some states, Tennessee permits a payday lender and a gambling company to be under the same ownership. The Hodges are among the largest donors to Sexton and his political action committee. Sexton is not part of a criminal probe for any gambling activities, personal wagering, or any kind of corruption tied to gambling.",
+        "dateline": "2026-01-27 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tennessee Speaker of the House Cameron Sexton (R, 25th District) faces serious allegations tied to the sports betting industry , according to an article published today by Tennessee Lookout and ProPublica."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The piece, entitled “How Tennessee’s Speaker of the House Helped Keep a Payday Lender’s Struggling Sports Gambling Company Alive,” reports on legislative actions that benefitted Action 24/7 , a struggling and now defunct state-licensed sportsbook owned by Michael and Tina Hodges , the same couple that owns Nashville-based payday lending company Advance Financial ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Report: Tennessee House Speaker Cameron Sexton Maneuvered To Keep 24/7 Sportsbook Afloat",
+            "item": "https://cryptocasinomedia.com/press-releases/report-tennessee-house-speaker-cameron-sexton-maneuvered-to-keep-247-sportsboo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-13084103",
+    "slug": "report-tennessee-house-speaker-cameron-sexton-maneuvered-to-keep-247-sportsboo-2026",
+    "title": "Report: Tennessee House Speaker Cameron Sexton Maneuvered To Keep 24/7 Sportsbook Afloat",
+    "publishedAt": "2026-01-27T19:39:53Z",
+    "modifiedAt": "2026-01-27T19:39:53Z",
+    "dateline": "2026-01-27 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/106959/tennessee-house-speaker-cameron-sexton-24-7-sportsbook",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Tennessee-House-Speaker-Cameron-Sexton-1200.png?v=3",
+    "excerpt": "Tennessee Speaker of the House Cameron Sexton (R, 25th District) faces serious allegations tied to the sports betting industry, according to an article published today by Tennessee Lookout and ProPublica. The piece, entitled “How Tennessee’s Speaker of the Hou",
+    "lede": "Tennessee Speaker of the House Cameron Sexton (R, 25th District) faces serious allegations tied to the sports betting industry , according to an article published today by Tennessee Lookout and ProPublica.",
+    "body": [
+      "Tennessee Speaker of the House Cameron Sexton (R, 25th District) faces serious allegations tied to the sports betting industry , according to an article published today by Tennessee Lookout and ProPublica.",
+      "The piece, entitled “How Tennessee’s Speaker of the House Helped Keep a Payday Lender’s Struggling Sports Gambling Company Alive,” reports on legislative actions that benefitted Action 24/7 , a struggling and now defunct state-licensed sportsbook owned by Michael and Tina Hodges , the same couple that owns Nashville-based payday lending company Advance Financial .",
+      "With Action 24/7 facing possible regulatory sanctions, Sexton reportedly took steps to enable the company to continue to operate. The sports betting platform used Advance Financials’ 78 locations (57 towns) throughout the state to help support the gambling business.",
+      "Customers were allowed to borrow up to $4,000 at 279.5% interest from Advance Financial and deposit cash into a sportsbook account at the same window, the report says. Unlike some states, Tennessee permits a payday lender and a gambling company to be under the same ownership.",
+      "The Hodges are among the largest donors to Sexton and his political action committee.",
+      "Sexton is not part of a criminal probe for any gambling activities, personal wagering, or any kind of corruption tied to gambling."
+    ]
+  }
+}

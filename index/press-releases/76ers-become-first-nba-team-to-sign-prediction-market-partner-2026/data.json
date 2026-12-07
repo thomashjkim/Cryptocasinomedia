@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/76ers-become-first-nba-team-to-sign-prediction-market-partner-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/76ers-become-first-nba-team-to-sign-prediction-market-partner-2026/data.json",
+  "title": "76ers become first NBA team to sign prediction market partner — CryptoCasinoMedia",
+  "description": "The Kalshi deal brings fan experiences, including a competition to win US$76,000 and free SEPTA rides for the November 2 game against the Knicks.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/5eca3189-18d3-454b-872f-9589a6bc5419.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/76ers-become-first-nba-team-to-sign-prediction-market-partner-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "76ers become first NBA team to sign prediction market partner",
+        "description": "The Kalshi deal brings fan experiences, including a competition to win US$76,000 and free SEPTA rides for the November 2 game against the Knicks.",
+        "datePublished": "2026-11-02T15:47:19Z",
+        "dateModified": "2026-11-02T15:47:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/76ers-become-first-nba-team-to-sign-prediction-market-partner-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/5eca3189-18d3-454b-872f-9589a6bc5419.jpg?v=3",
+          "caption": "76ers become first NBA team to sign prediction market partner",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Kalshi deal brings fan experiences, including a competition to win US$76,000 and free SEPTA rides for the November 2 game against the Knicks. U.S.- The Philadelphia 76ers have signed a multi-year agreement with Kalshi , making the prediction market operator the NBA team’s Official Prediction Market Partner. It’s the first time an NBA franchise has appointed a partner in this category, following Kalshi’s recently announced agreement with the league. The agreement will give Kalshi visibility at the team’s arena and across its digital channels, including the 76ers app, mobile ticketing and other team-owned platforms. Planned content also includes social media initiatives such as monthly fan voting for the team’s Top Plays. Initiatives will include Sixers Posters, a digital art series featuring work by Philadelphia-based artists and creators with ties to the city, for which Kalshi will serve as presenting partner. The company will also present Beat the Pro, a season-long fan engagement platform that will culminate in an on-court competition for the chance to face a 76ers personality to potentially win US$76,000 . In October, the NBA named Kalshi and Polymarket as its Preferred Prediction Market Exchanges and signed a memorandum of understanding with the US Commodity Futures Trading Commission (CFTC). The contracts set out integrity requirements for authorised NBA-related markets, including limits on the contracts platforms can offer, a prohibition on league and team personnel trading NBA event contracts, and obligations to share information about investigations and suspicious trading activity. The NBA’s agreements grant Kalshi and Polymarket rights to use league intellectual property, as well as marketing opportunities and promotional activations across US media channels. The platforms will receive NBA data from Sportradar , the league’s official data distribution partner, to operate and settle authorised markets linked to NBA events.",
+        "dateline": "2026-11-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Kalshi deal brings fan experiences, including a competition to win US$76,000 and free SEPTA rides for the November 2 game against the Knicks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Philadelphia 76ers have signed a multi-year agreement with Kalshi , making the prediction market operator the NBA team’s Official Prediction Market Partner. It’s the first time an NBA franchise has appointed a partner in this category, following Kalshi’s recently announced agreement with the league."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "76ers become first NBA team to sign prediction market partner",
+            "item": "https://cryptocasinomedia.com/press-releases/76ers-become-first-nba-team-to-sign-prediction-market-partner-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-19794089",
+    "slug": "76ers-become-first-nba-team-to-sign-prediction-market-partner-2026",
+    "title": "76ers become first NBA team to sign prediction market partner",
+    "publishedAt": "2026-11-02T15:47:19Z",
+    "modifiedAt": "2026-11-02T15:47:19Z",
+    "dateline": "2026-11-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/76ers-kalshi-prediction-market-partner",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/5eca3189-18d3-454b-872f-9589a6bc5419.jpg?v=3",
+    "excerpt": "The Kalshi deal brings fan experiences, including a competition to win US$76,000 and free SEPTA rides for the November 2 game against the Knicks.",
+    "lede": "The Kalshi deal brings fan experiences, including a competition to win US$76,000 and free SEPTA rides for the November 2 game against the Knicks.",
+    "body": [
+      "The Kalshi deal brings fan experiences, including a competition to win US$76,000 and free SEPTA rides for the November 2 game against the Knicks.",
+      "U.S.- The Philadelphia 76ers have signed a multi-year agreement with Kalshi , making the prediction market operator the NBA team’s Official Prediction Market Partner. It’s the first time an NBA franchise has appointed a partner in this category, following Kalshi’s recently announced agreement with the league.",
+      "The agreement will give Kalshi visibility at the team’s arena and across its digital channels, including the 76ers app, mobile ticketing and other team-owned platforms. Planned content also includes social media initiatives such as monthly fan voting for the team’s Top Plays.",
+      "Initiatives will include Sixers Posters, a digital art series featuring work by Philadelphia-based artists and creators with ties to the city, for which Kalshi will serve as presenting partner. The company will also present Beat the Pro, a season-long fan engagement platform that will culminate in an on-court competition for the chance to face a 76ers personality to potentially win US$76,000 .",
+      "In October, the NBA named Kalshi and Polymarket as its Preferred Prediction Market Exchanges and signed a memorandum of understanding with the US Commodity Futures Trading Commission (CFTC). The contracts set out integrity requirements for authorised NBA-related markets, including limits on the contracts platforms can offer, a prohibition on league and team personnel trading NBA event contracts, and obligations to share information about investigations and suspicious trading activity.",
+      "The NBA’s agreements grant Kalshi and Polymarket rights to use league intellectual property, as well as marketing opportunities and promotional activations across US media channels. The platforms will receive NBA data from Sportradar , the league’s official data distribution partner, to operate and settle authorised markets linked to NBA events."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/zenith-sustainable-profitability-will-define-latin-americas-next-growth-phase-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/zenith-sustainable-profitability-will-define-latin-americas-next-growth-phase-2026/data.json",
+  "title": "Zenith: Sustainable profitability will define Latin America’s next growth phase — CryptoCasinoMedia",
+  "description": "Latin America’s regulated gambling sector is entering a new phase. While markets such as Brazil continue to attract global investment, operators are also facing rising acquisition costs, tighter margins and increasingly demanding players, making long-term prof",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_1137516062.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/zenith-sustainable-profitability-will-define-latin-americas-next-growth-phase-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Zenith: Sustainable profitability will define Latin America’s next growth phase",
+        "description": "Latin America’s regulated gambling sector is entering a new phase. While markets such as Brazil continue to attract global investment, operators are also facing rising acquisition costs, tighter margins and increasingly demanding players, making long-term prof",
+        "datePublished": "2026-07-27T09:45:00Z",
+        "dateModified": "2026-07-27T09:45:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/zenith-sustainable-profitability-will-define-latin-americas-next-growth-phase-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_1137516062.jpg?v=3",
+          "caption": "Zenith: Sustainable profitability will define Latin America’s next growth phase",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Latin America’s regulated gambling sector is entering a new phase. While markets such as Brazil continue to attract global investment, operators are also facing rising acquisition costs, tighter margins and increasingly demanding players, making long-term profitability harder to achieve than ever before. Against this backdrop, SBC News spoke to Karina Moral , Senior Business Development Manager for Latin America at Zenith , about how the region is evolving beyond its “emerging market” label. From which jurisdictions are beginning to rival Europe’s established markets to the growing importance of localisation, platform performance and player retention, Moral explains what will separate the operators that thrive from those that struggle as competition intensifies across Latin America. SBC News: Latin America is often described as an emerging region, but are there markets that you believe have now reached a level of maturity comparable to established European jurisdictions? Karina Moral ( KM ): While Latin America is still widely considered an emerging region, some markets have clearly moved beyond the early-growth stage. Brazil, despite being newly regulated, has the scale, level of investment and competitive dynamics to become one of the most mature gaming markets globally within the next few years. Colombia remains the most established regulated market in the region, having provided operators with regulatory certainty for several years. Mexico, although operating under a different regulatory framework, has also reached a level of sophistication in terms of operator presence, player behaviour and payment infrastructure.",
+        "dateline": "2026-07-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Latin America’s regulated gambling sector is entering a new phase. While markets such as Brazil continue to attract global investment, operators are also facing rising acquisition costs, tighter margins and increasingly demanding players, making long-term profitability harder to achieve than ever before."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Against this backdrop, SBC News spoke to Karina Moral , Senior Business Development Manager for Latin America at Zenith , about how the region is evolving beyond its “emerging market” label."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Zenith: Sustainable profitability will define Latin America’s next growth phase",
+            "item": "https://cryptocasinomedia.com/press-releases/zenith-sustainable-profitability-will-define-latin-americas-next-growth-phase-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34984351",
+    "slug": "zenith-sustainable-profitability-will-define-latin-americas-next-growth-phase-2026",
+    "title": "Zenith: Sustainable profitability will define Latin America’s next growth phase",
+    "publishedAt": "2026-07-27T09:45:00Z",
+    "modifiedAt": "2026-07-27T09:45:00Z",
+    "dateline": "2026-07-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/07/27/zenith-latin-america-future/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/shutterstock_1137516062.jpg?v=3",
+    "excerpt": "Latin America’s regulated gambling sector is entering a new phase. While markets such as Brazil continue to attract global investment, operators are also facing rising acquisition costs, tighter margins and increasingly demanding players, making long-term prof",
+    "lede": "Latin America’s regulated gambling sector is entering a new phase. While markets such as Brazil continue to attract global investment, operators are also facing rising acquisition costs, tighter margins and increasingly demanding players, making long-term profitability harder to achieve than ever before.",
+    "body": [
+      "Latin America’s regulated gambling sector is entering a new phase. While markets such as Brazil continue to attract global investment, operators are also facing rising acquisition costs, tighter margins and increasingly demanding players, making long-term profitability harder to achieve than ever before.",
+      "Against this backdrop, SBC News spoke to Karina Moral , Senior Business Development Manager for Latin America at Zenith , about how the region is evolving beyond its “emerging market” label.",
+      "From which jurisdictions are beginning to rival Europe’s established markets to the growing importance of localisation, platform performance and player retention, Moral explains what will separate the operators that thrive from those that struggle as competition intensifies across Latin America.",
+      "SBC News: Latin America is often described as an emerging region, but are there markets that you believe have now reached a level of maturity comparable to established European jurisdictions?",
+      "Karina Moral ( KM ): While Latin America is still widely considered an emerging region, some markets have clearly moved beyond the early-growth stage. Brazil, despite being newly regulated, has the scale, level of investment and competitive dynamics to become one of the most mature gaming markets globally within the next few years.",
+      "Colombia remains the most established regulated market in the region, having provided operators with regulatory certainty for several years. Mexico, although operating under a different regulatory framework, has also reached a level of sophistication in terms of operator presence, player behaviour and payment infrastructure."
+    ]
+  }
+}

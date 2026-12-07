@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/estonia-pm-calls-on-review-of-igaming-tax-reduction-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/estonia-pm-calls-on-review-of-igaming-tax-reduction-2026/data.json",
+  "title": "Estonia PM calls on review of iGaming tax reduction — CryptoCasinoMedia",
+  "description": "Prime Minister Kristen Michal has ordered a review of the reduction in income from online gambling in Estonia, due to concerns on fiscal and budgetary shortfalls. Michal tasked the Riigikogu (parliament) with re-evaluating the tax reduction sanctioned in Decem",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/ShutterStock-Michal.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/estonia-pm-calls-on-review-of-igaming-tax-reduction-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Estonia PM calls on review of iGaming tax reduction",
+        "description": "Prime Minister Kristen Michal has ordered a review of the reduction in income from online gambling in Estonia, due to concerns on fiscal and budgetary shortfalls. Michal tasked the Riigikogu (parliament) with re-evaluating the tax reduction sanctioned in Decem",
+        "datePublished": "2026-08-28T08:24:10Z",
+        "dateModified": "2026-08-28T08:24:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/estonia-pm-calls-on-review-of-igaming-tax-reduction-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/ShutterStock-Michal.jpg?v=3",
+          "caption": "Estonia PM calls on review of iGaming tax reduction",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Prime Minister Kristen Michal has ordered a review of the reduction in income from online gambling in Estonia, due to concerns on fiscal and budgetary shortfalls. Michal tasked the Riigikogu (parliament) with re-evaluating the tax reduction sanctioned in December 2025, as part of the Reform-Eesti 200 budget. The reduction saw the rate on licensed online casino income dropped from 6% to 4%. The measure was due to be reviewed in 2028, following two years of its application, to assess whether it had a positive impact on Estonia’s objective of attracting new iGaming businesses to domicile in the Baltic nation and EU member state. Yet, PM Michal seeks an early review of the tax reduction, as he has been informed of fiscal challenges to complete and authorise the 2027 Budget . “Certainly this debate will happen,” he told Estonia public broadcaster ERR . “The first clear principle I stated is that culture must not lose out. We have already compensated the missing funds caused by this legislative mistake, and we must find the rest as well so that culture does not suffer.”",
+        "dateline": "2026-08-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prime Minister Kristen Michal has ordered a review of the reduction in income from online gambling in Estonia, due to concerns on fiscal and budgetary shortfalls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Michal tasked the Riigikogu (parliament) with re-evaluating the tax reduction sanctioned in December 2025, as part of the Reform-Eesti 200 budget. The reduction saw the rate on licensed online casino income dropped from 6% to 4%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Estonia PM calls on review of iGaming tax reduction",
+            "item": "https://cryptocasinomedia.com/press-releases/estonia-pm-calls-on-review-of-igaming-tax-reduction-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39745324",
+    "slug": "estonia-pm-calls-on-review-of-igaming-tax-reduction-2026",
+    "title": "Estonia PM calls on review of iGaming tax reduction",
+    "publishedAt": "2026-08-28T08:24:10Z",
+    "modifiedAt": "2026-08-28T08:24:10Z",
+    "dateline": "2026-08-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/08/28/estonia-pm-tax-deduction/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/ShutterStock-Michal.jpg?v=3",
+    "excerpt": "Prime Minister Kristen Michal has ordered a review of the reduction in income from online gambling in Estonia, due to concerns on fiscal and budgetary shortfalls. Michal tasked the Riigikogu (parliament) with re-evaluating the tax reduction sanctioned in Decem",
+    "lede": "Prime Minister Kristen Michal has ordered a review of the reduction in income from online gambling in Estonia, due to concerns on fiscal and budgetary shortfalls.",
+    "body": [
+      "Prime Minister Kristen Michal has ordered a review of the reduction in income from online gambling in Estonia, due to concerns on fiscal and budgetary shortfalls.",
+      "Michal tasked the Riigikogu (parliament) with re-evaluating the tax reduction sanctioned in December 2025, as part of the Reform-Eesti 200 budget. The reduction saw the rate on licensed online casino income dropped from 6% to 4%.",
+      "The measure was due to be reviewed in 2028, following two years of its application, to assess whether it had a positive impact on Estonia’s objective of attracting new iGaming businesses to domicile in the Baltic nation and EU member state.",
+      "Yet, PM Michal seeks an early review of the tax reduction, as he has been informed of fiscal challenges to complete and authorise the 2027 Budget .",
+      "“Certainly this debate will happen,” he told Estonia public broadcaster ERR .",
+      "“The first clear principle I stated is that culture must not lose out. We have already compensated the missing funds caused by this legislative mistake, and we must find the rest as well so that culture does not suffer.”"
+    ]
+  }
+}

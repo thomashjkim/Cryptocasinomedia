@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fast-track-earns-fifth-great-place-to-work-certification-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fast-track-earns-fifth-great-place-to-work-certification-2026/data.json",
+  "title": "Fast Track earns fifth Great Place to Work certification — CryptoCasinoMedia",
+  "description": "The company recorded an 89 per cent Trust Index score across Malta, Sweden and Spain.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/FAST-TRACK-GREAT-PLACE-TO-WORK.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fast-track-earns-fifth-great-place-to-work-certification-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fast Track earns fifth Great Place to Work certification",
+        "description": "The company recorded an 89 per cent Trust Index score across Malta, Sweden and Spain.",
+        "datePublished": "2026-10-06T11:12:15Z",
+        "dateModified": "2026-10-06T11:12:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fast-track-earns-fifth-great-place-to-work-certification-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/FAST-TRACK-GREAT-PLACE-TO-WORK.jpg?v=3",
+          "caption": "Fast Track earns fifth Great Place to Work certification",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The company recorded an 89 per cent Trust Index score across Malta, Sweden and Spain. Press release.- Fast Track has maintained its Great Place to Work certification for a fifth consecutive year while undergoing a major transformation in how its teams work around AI. The igaming technology company, which marked its tenth anniversary in 2026, achieved an 89 per cent Trust Index score across its operations in Malta, Sweden and Spain. The Great Place to Work certification is based entirely on employee feedback. With more than 100 million employees surveyed worldwide since 1992, it is one of the most credible forms of workplace recognition globally. The Trust Index measures how employees rate credibility, respect, fairness, pride and camaraderie within their organisation. An 89 per cent score places Fast Track at the level Great Place to Work ranks among world-class employers in the IT, Software and Solutions sector, a bar set by the most competitive markets it measures. Fast Track now has around 170 employees. Every employee has taken part in the survey each of the five years, and this year they completed it within two weeks again. Simon Lidzén , co-founder and CEO of Fast Track , said: “Our culture is our strongest asset, and it is what allows us to adapt, innovate and drive change at the pace we do. This year, we rebuilt the way we work around AI, with our teams driving that transformation themselves. To be recognised once again as a world-class employer is something we are incredibly proud of, and we will keep nurturing and evolving our culture to ensure Fast Track remains one.” Linda Löfman , senior consultant at Great Place to Work, said: “Maintaining certification across five consecutive years, in three separate locations, takes sustained effort. What stands out this year is that Fast Track did it while redesigning how people work around AI. That kind of change usually unsettles a workforce and pulls scores down. Fast Track’s consistency, and the fact that every employee took part again this year, shows a culture that people believe in and leaders who keep listening.”",
+        "dateline": "2026-10-06 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company recorded an 89 per cent Trust Index score across Malta, Sweden and Spain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Fast Track has maintained its Great Place to Work certification for a fifth consecutive year while undergoing a major transformation in how its teams work around AI. The igaming technology company, which marked its tenth anniversary in 2026, achieved an 89 per cent Trust Index score across its operations in Malta, Sweden and Spain."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fast Track earns fifth Great Place to Work certification",
+            "item": "https://cryptocasinomedia.com/press-releases/fast-track-earns-fifth-great-place-to-work-certification-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49530748",
+    "slug": "fast-track-earns-fifth-great-place-to-work-certification-2026",
+    "title": "Fast Track earns fifth Great Place to Work certification",
+    "publishedAt": "2026-10-06T11:12:15Z",
+    "modifiedAt": "2026-10-06T11:12:15Z",
+    "dateline": "2026-10-06 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/fast-track-great-place-work-certification",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/FAST-TRACK-GREAT-PLACE-TO-WORK.jpg?v=3",
+    "excerpt": "The company recorded an 89 per cent Trust Index score across Malta, Sweden and Spain.",
+    "lede": "The company recorded an 89 per cent Trust Index score across Malta, Sweden and Spain.",
+    "body": [
+      "The company recorded an 89 per cent Trust Index score across Malta, Sweden and Spain.",
+      "Press release.- Fast Track has maintained its Great Place to Work certification for a fifth consecutive year while undergoing a major transformation in how its teams work around AI. The igaming technology company, which marked its tenth anniversary in 2026, achieved an 89 per cent Trust Index score across its operations in Malta, Sweden and Spain.",
+      "The Great Place to Work certification is based entirely on employee feedback. With more than 100 million employees surveyed worldwide since 1992, it is one of the most credible forms of workplace recognition globally. The Trust Index measures how employees rate credibility, respect, fairness, pride and camaraderie within their organisation. An 89 per cent score places Fast Track at the level Great Place to Work ranks among world-class employers in the IT, Software and Solutions sector, a bar set by the most competitive markets it measures.",
+      "Fast Track now has around 170 employees. Every employee has taken part in the survey each of the five years, and this year they completed it within two weeks again.",
+      "Simon Lidzén , co-founder and CEO of Fast Track , said: “Our culture is our strongest asset, and it is what allows us to adapt, innovate and drive change at the pace we do. This year, we rebuilt the way we work around AI, with our teams driving that transformation themselves. To be recognised once again as a world-class employer is something we are incredibly proud of, and we will keep nurturing and evolving our culture to ensure Fast Track remains one.”",
+      "Linda Löfman , senior consultant at Great Place to Work, said: “Maintaining certification across five consecutive years, in three separate locations, takes sustained effort. What stands out this year is that Fast Track did it while redesigning how people work around AI. That kind of change usually unsettles a workforce and pulls scores down. Fast Track’s consistency, and the fact that every employee took part again this year, shows a culture that people believe in and leaders who keep listening.”"
+    ]
+  }
+}

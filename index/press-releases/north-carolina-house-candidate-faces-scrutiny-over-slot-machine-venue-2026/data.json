@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/north-carolina-house-candidate-faces-scrutiny-over-slot-machine-venue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/north-carolina-house-candidate-faces-scrutiny-over-slot-machine-venue-2026/data.json",
+  "title": "North Carolina House candidate faces scrutiny over slot machine venue — CryptoCasinoMedia",
+  "description": "Charles Taylor says he rents the building and left it off his 2025 disclosure because the purchase closed on the last day of the year.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/ab251a35-f14d-40a2-9fc9-bc8955dcf889.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/north-carolina-house-candidate-faces-scrutiny-over-slot-machine-venue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "North Carolina House candidate faces scrutiny over slot machine venue",
+        "description": "Charles Taylor says he rents the building and left it off his 2025 disclosure because the purchase closed on the last day of the year.",
+        "datePublished": "2026-10-13T13:57:06Z",
+        "dateModified": "2026-10-13T13:57:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/north-carolina-house-candidate-faces-scrutiny-over-slot-machine-venue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/ab251a35-f14d-40a2-9fc9-bc8955dcf889.jpg?v=3",
+          "caption": "North Carolina House candidate faces scrutiny over slot machine venue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Charles Taylor says he rents the building and left it off his 2025 disclosure because the purchase closed on the last day of the year. U.S.- Republican Charles Taylor , a Sanford City Council member running for North Carolina’s House of Representatives , is facing scrutiny over a commercial property he owns that reportedly operates as an unlicensed gambling venue. An investigation by The Assembly found that the building at 2101 Tramway Road, which Taylor purchased for US$60,000 in December 2025, has been converted from a former clothing store into a game room with at least 22 slot machines . Taylor is seeking to represent District 51 , succeeding retiring state Rep. John Sauls. North Carolina generally prohibits commercial businesses from operating slot machines, with legal gambling venues limited to the state’s three tribal casinos. Meanwhile, the State Government Ethics Act requires that political candidates disclose all real estate located in the State worth at least $10,000 that they or their family members own. The building is reportedly fitted with an exterior warning sign displaying a handgun and the words “THERE IS NOTHING HERE WORTH DYING FOR.” Rules posted at the entrance reportedly require visitors to be at least 21 and prohibit cellphones, cameras, alcohol and illegal substances. Taylor told The Assembly that he rents out the property and has made other real estate investments. As for why he didn’t include the property on his 2025 statement of economic interests, he said: “I have invested locally in real estate for many years and continue to do so. I bought some new properties last December and didn’t include them on my economic interest statement for 2025 since the closing happened on the final day of the year”. The candidate has also faced questions over ties to the gambling industry having received financial support from pro-gambling interests through the American Conservative Fund during his primary campaign.",
+        "dateline": "2026-10-13 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Charles Taylor says he rents the building and left it off his 2025 disclosure because the purchase closed on the last day of the year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Republican Charles Taylor , a Sanford City Council member running for North Carolina’s House of Representatives , is facing scrutiny over a commercial property he owns that reportedly operates as an unlicensed gambling venue. An investigation by The Assembly found that the building at 2101 Tramway Road, which Taylor purchased for US$60,000 in December 2025, has been converted from a former clothing store into a game room with at least 22 slot machines ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "North Carolina House candidate faces scrutiny over slot machine venue",
+            "item": "https://cryptocasinomedia.com/press-releases/north-carolina-house-candidate-faces-scrutiny-over-slot-machine-venue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88026511",
+    "slug": "north-carolina-house-candidate-faces-scrutiny-over-slot-machine-venue-2026",
+    "title": "North Carolina House candidate faces scrutiny over slot machine venue",
+    "publishedAt": "2026-10-13T13:57:06Z",
+    "modifiedAt": "2026-10-13T13:57:06Z",
+    "dateline": "2026-10-13 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/charles-taylor-slot-machines-property-north-carolina",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/ab251a35-f14d-40a2-9fc9-bc8955dcf889.jpg?v=3",
+    "excerpt": "Charles Taylor says he rents the building and left it off his 2025 disclosure because the purchase closed on the last day of the year.",
+    "lede": "Charles Taylor says he rents the building and left it off his 2025 disclosure because the purchase closed on the last day of the year.",
+    "body": [
+      "Charles Taylor says he rents the building and left it off his 2025 disclosure because the purchase closed on the last day of the year.",
+      "U.S.- Republican Charles Taylor , a Sanford City Council member running for North Carolina’s House of Representatives , is facing scrutiny over a commercial property he owns that reportedly operates as an unlicensed gambling venue. An investigation by The Assembly found that the building at 2101 Tramway Road, which Taylor purchased for US$60,000 in December 2025, has been converted from a former clothing store into a game room with at least 22 slot machines .",
+      "Taylor is seeking to represent District 51 , succeeding retiring state Rep. John Sauls. North Carolina generally prohibits commercial businesses from operating slot machines, with legal gambling venues limited to the state’s three tribal casinos. Meanwhile, the State Government Ethics Act requires that political candidates disclose all real estate located in the State worth at least $10,000 that they or their family members own.",
+      "The building is reportedly fitted with an exterior warning sign displaying a handgun and the words “THERE IS NOTHING HERE WORTH DYING FOR.” Rules posted at the entrance reportedly require visitors to be at least 21 and prohibit cellphones, cameras, alcohol and illegal substances.",
+      "Taylor told The Assembly that he rents out the property and has made other real estate investments. As for why he didn’t include the property on his 2025 statement of economic interests, he said: “I have invested locally in real estate for many years and continue to do so. I bought some new properties last December and didn’t include them on my economic interest statement for 2025 since the closing happened on the final day of the year”.",
+      "The candidate has also faced questions over ties to the gambling industry having received financial support from pro-gambling interests through the American Conservative Fund during his primary campaign."
+    ]
+  }
+}

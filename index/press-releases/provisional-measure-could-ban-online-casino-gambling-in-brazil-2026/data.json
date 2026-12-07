@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/provisional-measure-could-ban-online-casino-gambling-in-brazil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/provisional-measure-could-ban-online-casino-gambling-in-brazil-2026/data.json",
+  "title": "Provisional measure could ban online casino gambling in Brazil — CryptoCasinoMedia",
+  "description": "Reports suggest that a measure on new gambling restrictions will be sent to Brazil’s National Congress this week.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/3bf86a0e-5616-4624-a020-4cf488253695.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/provisional-measure-could-ban-online-casino-gambling-in-brazil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Provisional measure could ban online casino gambling in Brazil",
+        "description": "Reports suggest that a measure on new gambling restrictions will be sent to Brazil’s National Congress this week.",
+        "datePublished": "2026-09-09T22:17:02Z",
+        "dateModified": "2026-09-09T22:17:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/provisional-measure-could-ban-online-casino-gambling-in-brazil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/3bf86a0e-5616-4624-a020-4cf488253695.jpg?v=3",
+          "caption": "Provisional measure could ban online casino gambling in Brazil",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Reports suggest that a measure on new gambling restrictions will be sent to Brazil’s National Congress this week. Brazil.- The federal government is reportedly preparing a provisional measure aimed at imposing further restrictions on Brazil’s regulated betting operators. According to Focus Gaming News Brasil, sources close to President Luiz Inácio Lula da Silva (PT) have confirmed that the goal is to send the text to the National Congress this week. Among the potential restrictions under discussion is a ban on online casino gaming , something that Lula da Silva has already expressed commitment to. However, the Brazilian gambling regulator, the Secretariat of Prizes and Betting (SPA), linked to the Ministry of Finance, advocates for softer measures and wants efforts to be directed towards combating clandestine platforms. A provisional measure would have a more immediate effect than a standard bill, which would likely face resistance in Congress. To justify the need to curb the expansion of the betting market, sources cite polls conducted by the Workers’ Party (PT), which indicate that approximately 75 per cent of Brazilians oppose betting operations. This rejection is highest among women and young people, two key demographics for Lula’s re-election campaign. Meanwhile, a bill presented in the Chamber of Deputies proposes individual betting limits of R$ 100 (US$ 19.65) per day and R$ 500 (US$ 98.25) per week. Bill 5.317/2026, sponsored by Representatives Eduardo da Fonte (PP-PE) and Lula da Fonte (PP-PE), would establish a Public Policy on Responsible Gaming and mandate that betting limits take into account the aggregate of bets placed by the same individual (identified by their CPF tax ID) across all licensed platforms. Under the bill, operators would have to implement systems capable of preventing limits from being exceeded. The proposal also provides for classifying customers into low, moderate, high, and critical risk levels, based on factors such as betting frequency, financial volume involved, attempts to exceed limits, and simultaneous use of multiple platforms.",
+        "dateline": "2026-09-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reports suggest that a measure on new gambling restrictions will be sent to Brazil’s National Congress this week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil.- The federal government is reportedly preparing a provisional measure aimed at imposing further restrictions on Brazil’s regulated betting operators. According to Focus Gaming News Brasil, sources close to President Luiz Inácio Lula da Silva (PT) have confirmed that the goal is to send the text to the National Congress this week."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Provisional measure could ban online casino gambling in Brazil",
+            "item": "https://cryptocasinomedia.com/press-releases/provisional-measure-could-ban-online-casino-gambling-in-brazil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70560258",
+    "slug": "provisional-measure-could-ban-online-casino-gambling-in-brazil-2026",
+    "title": "Provisional measure could ban online casino gambling in Brazil",
+    "publishedAt": "2026-09-09T22:17:02Z",
+    "modifiedAt": "2026-09-09T22:17:02Z",
+    "dateline": "2026-09-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/provisional-measure-could-ban-online-casino-gambling-in-brazil",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/3bf86a0e-5616-4624-a020-4cf488253695.jpg?v=3",
+    "excerpt": "Reports suggest that a measure on new gambling restrictions will be sent to Brazil’s National Congress this week.",
+    "lede": "Reports suggest that a measure on new gambling restrictions will be sent to Brazil’s National Congress this week.",
+    "body": [
+      "Reports suggest that a measure on new gambling restrictions will be sent to Brazil’s National Congress this week.",
+      "Brazil.- The federal government is reportedly preparing a provisional measure aimed at imposing further restrictions on Brazil’s regulated betting operators. According to Focus Gaming News Brasil, sources close to President Luiz Inácio Lula da Silva (PT) have confirmed that the goal is to send the text to the National Congress this week.",
+      "Among the potential restrictions under discussion is a ban on online casino gaming , something that Lula da Silva has already expressed commitment to. However, the Brazilian gambling regulator, the Secretariat of Prizes and Betting (SPA), linked to the Ministry of Finance, advocates for softer measures and wants efforts to be directed towards combating clandestine platforms.",
+      "A provisional measure would have a more immediate effect than a standard bill, which would likely face resistance in Congress. To justify the need to curb the expansion of the betting market, sources cite polls conducted by the Workers’ Party (PT), which indicate that approximately 75 per cent of Brazilians oppose betting operations. This rejection is highest among women and young people, two key demographics for Lula’s re-election campaign.",
+      "Meanwhile, a bill presented in the Chamber of Deputies proposes individual betting limits of R$ 100 (US$ 19.65) per day and R$ 500 (US$ 98.25) per week. Bill 5.317/2026, sponsored by Representatives Eduardo da Fonte (PP-PE) and Lula da Fonte (PP-PE), would establish a Public Policy on Responsible Gaming and mandate that betting limits take into account the aggregate of bets placed by the same individual (identified by their CPF tax ID) across all licensed platforms.",
+      "Under the bill, operators would have to implement systems capable of preventing limits from being exceeded. The proposal also provides for classifying customers into low, moderate, high, and critical risk levels, based on factors such as betting frequency, financial volume involved, attempts to exceed limits, and simultaneous use of multiple platforms."
+    ]
+  }
+}

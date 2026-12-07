@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-giants-called-out-over-sis-content-deal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-giants-called-out-over-sis-content-deal-2026/data.json",
+  "title": "UK gambling giants called out over SIS content deal — CryptoCasinoMedia",
+  "description": "The Casino Secrets leak revealed a contract between SIS and a Curaçao-based gambling operator.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/b9cf50e7-7da3-4ee8-b7d6-7e06670d0f3a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gambling-giants-called-out-over-sis-content-deal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK gambling giants called out over SIS content deal",
+        "description": "The Casino Secrets leak revealed a contract between SIS and a Curaçao-based gambling operator.",
+        "datePublished": "2026-10-01T21:01:51Z",
+        "dateModified": "2026-10-01T21:01:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gambling-giants-called-out-over-sis-content-deal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/b9cf50e7-7da3-4ee8-b7d6-7e06670d0f3a.jpg?v=3",
+          "caption": "UK gambling giants called out over SIS content deal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Casino Secrets leak revealed a contract between SIS and a Curaçao-based gambling operator. UK.- Three of the biggest licensed British gambling operators are facing media scrutiny over suggestions that they indirectly profited from a commercial arrangement with a major offshore casino network . The controversy revolves around reports of a 2022 agreement between Sports Information Services (SIS) and Santeda. As reported by The Guardian, documents made public in the so-called Casino Secrets leak from Curaçao, show that SIS entered into a deal to provide services to Santeda websites for an initial two-year period, with automatic renewal unless either side chose to terminate. Under the terms, SIS received a share of revenue derived from losing bets. Santeda has been accused of targeting vulnerable UK gamblers and has been fined in Spain for operating without a licence. SIS is partly owned by Ladbrokes (Entain), William Hill (Evoke) and Betfred founder Fred Done. While the operators were reportedly unaware of the Santeda deal, they benefited from £30m in dividends paid to shareholders in 2023. Campaigners claim that represents a conflict with the operators’ calls for tougher action against unlicensed operators, and their arguments that further gambling tax hikes must be avoided so as not to benefit the black market. Entain, the owner of Ladbrokes, which holds a 23 per cent stake in SIS, said it was “not a party to the commercial or customer arrangements SIS decides to strike. Now that this relationship has come to light, we take it very seriously and have raised our concerns to SIS”. Entain chief executive Stella David has recently been pushing for Premier League clubs to drop sponsorship deals for non-UK licensed gambling operators, accusing them of “complicity” in promoting black market gambling.",
+        "dateline": "2026-10-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Casino Secrets leak revealed a contract between SIS and a Curaçao-based gambling operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Three of the biggest licensed British gambling operators are facing media scrutiny over suggestions that they indirectly profited from a commercial arrangement with a major offshore casino network . The controversy revolves around reports of a 2022 agreement between Sports Information Services (SIS) and Santeda."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK gambling giants called out over SIS content deal",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gambling-giants-called-out-over-sis-content-deal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99822654",
+    "slug": "uk-gambling-giants-called-out-over-sis-content-deal-2026",
+    "title": "UK gambling giants called out over SIS content deal",
+    "publishedAt": "2026-10-01T21:01:51Z",
+    "modifiedAt": "2026-10-01T21:01:51Z",
+    "dateline": "2026-10-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/uk-gambling-giants-called-out-over-sis-content-deal",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/b9cf50e7-7da3-4ee8-b7d6-7e06670d0f3a.jpg?v=3",
+    "excerpt": "The Casino Secrets leak revealed a contract between SIS and a Curaçao-based gambling operator.",
+    "lede": "The Casino Secrets leak revealed a contract between SIS and a Curaçao-based gambling operator.",
+    "body": [
+      "The Casino Secrets leak revealed a contract between SIS and a Curaçao-based gambling operator.",
+      "UK.- Three of the biggest licensed British gambling operators are facing media scrutiny over suggestions that they indirectly profited from a commercial arrangement with a major offshore casino network . The controversy revolves around reports of a 2022 agreement between Sports Information Services (SIS) and Santeda.",
+      "As reported by The Guardian, documents made public in the so-called Casino Secrets leak from Curaçao, show that SIS entered into a deal to provide services to Santeda websites for an initial two-year period, with automatic renewal unless either side chose to terminate. Under the terms, SIS received a share of revenue derived from losing bets. Santeda has been accused of targeting vulnerable UK gamblers and has been fined in Spain for operating without a licence.",
+      "SIS is partly owned by Ladbrokes (Entain), William Hill (Evoke) and Betfred founder Fred Done. While the operators were reportedly unaware of the Santeda deal, they benefited from £30m in dividends paid to shareholders in 2023. Campaigners claim that represents a conflict with the operators’ calls for tougher action against unlicensed operators, and their arguments that further gambling tax hikes must be avoided so as not to benefit the black market.",
+      "Entain, the owner of Ladbrokes, which holds a 23 per cent stake in SIS, said it was “not a party to the commercial or customer arrangements SIS decides to strike. Now that this relationship has come to light, we take it very seriously and have raised our concerns to SIS”.",
+      "Entain chief executive Stella David has recently been pushing for Premier League clubs to drop sponsorship deals for non-UK licensed gambling operators, accusing them of “complicity” in promoting black market gambling."
+    ]
+  }
+}

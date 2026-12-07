@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-ceo-peter-jackson-to-depart-amid-50-fall-in-2026-share-price-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-ceo-peter-jackson-to-depart-amid-50-fall-in-2026-share-price-2026/data.json",
+  "title": "Flutter CEO Peter Jackson to depart amid 50% fall in 2026 share price — CryptoCasinoMedia",
+  "description": "Peter Jackson will be replaced by Dan Taylor as Chief Executive Officer of Flutter Entertainment after a less than impressive quarter for the company. His departure comes amid a colossal fall off in Flutter’s share price on the NYSE, with its stock down 51% ye",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Flutter-Entertianment-on-the-NYSE-e1785930719710.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-ceo-peter-jackson-to-depart-amid-50-fall-in-2026-share-price-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter CEO Peter Jackson to depart amid 50% fall in 2026 share price",
+        "description": "Peter Jackson will be replaced by Dan Taylor as Chief Executive Officer of Flutter Entertainment after a less than impressive quarter for the company. His departure comes amid a colossal fall off in Flutter’s share price on the NYSE, with its stock down 51% ye",
+        "datePublished": "2026-08-05T11:53:41Z",
+        "dateModified": "2026-08-05T11:53:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-ceo-peter-jackson-to-depart-amid-50-fall-in-2026-share-price-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Flutter-Entertianment-on-the-NYSE-e1785930719710.jpg?v=3",
+          "caption": "Flutter CEO Peter Jackson to depart amid 50% fall in 2026 share price",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Peter Jackson will be replaced by Dan Taylor as Chief Executive Officer of Flutter Entertainment after a less than impressive quarter for the company . His departure comes amid a colossal fall off in Flutter’s share price on the NYSE , with its stock down 51% year-to-date from $218 per share at the start of 2026 to just $104 as of 4 August 2026. Jackson will step down from the CEO role and from Flutter’s board on 30 September, with Taylor assuming the CEO role and joining the board on 1 October. The departure brings an end to over eight years of leadership. He first took on the CEO position at Paddy Power Betfair in January 2018. The early stages of his tenure were marked by the acquisition of FanDuel in May 2018, announced shortly after the US Supreme Court repealed PASPA and opened the door to regulated sports betting. The company subsequently rebranded as Flutter Entertainment in May 2019, and in May 2020 expanded its portfolio even further with the $6bn acquisition of The Stars Group , operator of PokerStars .",
+        "dateline": "2026-08-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Peter Jackson will be replaced by Dan Taylor as Chief Executive Officer of Flutter Entertainment after a less than impressive quarter for the company ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "His departure comes amid a colossal fall off in Flutter’s share price on the NYSE , with its stock down 51% year-to-date from $218 per share at the start of 2026 to just $104 as of 4 August 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter CEO Peter Jackson to depart amid 50% fall in 2026 share price",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-ceo-peter-jackson-to-depart-amid-50-fall-in-2026-share-price-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82373541",
+    "slug": "flutter-ceo-peter-jackson-to-depart-amid-50-fall-in-2026-share-price-2026",
+    "title": "Flutter CEO Peter Jackson to depart amid 50% fall in 2026 share price",
+    "publishedAt": "2026-08-05T11:53:41Z",
+    "modifiedAt": "2026-08-05T11:53:41Z",
+    "dateline": "2026-08-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/05/flutter-ceo-peter-jackson-steps-down/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Flutter-Entertianment-on-the-NYSE-e1785930719710.jpg?v=3",
+    "excerpt": "Peter Jackson will be replaced by Dan Taylor as Chief Executive Officer of Flutter Entertainment after a less than impressive quarter for the company. His departure comes amid a colossal fall off in Flutter’s share price on the NYSE, with its stock down 51% ye",
+    "lede": "Peter Jackson will be replaced by Dan Taylor as Chief Executive Officer of Flutter Entertainment after a less than impressive quarter for the company .",
+    "body": [
+      "Peter Jackson will be replaced by Dan Taylor as Chief Executive Officer of Flutter Entertainment after a less than impressive quarter for the company .",
+      "His departure comes amid a colossal fall off in Flutter’s share price on the NYSE , with its stock down 51% year-to-date from $218 per share at the start of 2026 to just $104 as of 4 August 2026.",
+      "Jackson will step down from the CEO role and from Flutter’s board on 30 September, with Taylor assuming the CEO role and joining the board on 1 October.",
+      "The departure brings an end to over eight years of leadership. He first took on the CEO position at Paddy Power Betfair in January 2018.",
+      "The early stages of his tenure were marked by the acquisition of FanDuel in May 2018, announced shortly after the US Supreme Court repealed PASPA and opened the door to regulated sports betting.",
+      "The company subsequently rebranded as Flutter Entertainment in May 2019, and in May 2020 expanded its portfolio even further with the $6bn acquisition of The Stars Group , operator of PokerStars ."
+    ]
+  }
+}

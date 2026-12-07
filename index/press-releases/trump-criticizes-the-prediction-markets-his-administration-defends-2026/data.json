@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/trump-criticizes-the-prediction-markets-his-administration-defends-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-criticizes-the-prediction-markets-his-administration-defends-2026/data.json",
+  "title": "Trump Criticizes the Prediction Markets His Administration Defends — CryptoCasinoMedia",
+  "description": "President’s comments come after soldier faces federal charges using Polymarket to profit from classified information The Trump Administration may be actively supporting the expansion of prediction markets and the types of events on which they can offer contrac",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Trump_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/trump-criticizes-the-prediction-markets-his-administration-defends-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Trump Criticizes the Prediction Markets His Administration Defends",
+        "description": "President’s comments come after soldier faces federal charges using Polymarket to profit from classified information The Trump Administration may be actively supporting the expansion of prediction markets and the types of events on which they can offer contrac",
+        "datePublished": "2026-04-24T01:43:50Z",
+        "dateModified": "2026-04-24T01:43:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/trump-criticizes-the-prediction-markets-his-administration-defends-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Trump_1200.jpg?v=3",
+          "caption": "Trump Criticizes the Prediction Markets His Administration Defends",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "President’s comments come after soldier faces federal charges using Polymarket to profit from classified information The Trump Administration may be actively supporting the expansion of prediction markets and the types of events on which they can offer contracts. However, that doesn’t mean President Trump considers himself a fan of them. Trump spoke about the markets during a press conference in the Oval Office Thursday afternoon. A reporter asked the President about the arrest of U.S. Army Master Sgt. Gannon Ken Van Dyk , a special forces soldier, earlier in the day. Federal authorities allege Van Dyk used classified information to buy contracts at Polymarket on the military mission to capture Venezuelan President Nicolas Maduro. Van Dyk had access to that information because he helped with the mission’s planning and execution. The Commodity Futures Trading Commission said Van Dyk, under the handle “Burdensome-Mix,” bought more than 436,000 contracts on Maduro being ousted by Jan. 31, with Justice Department officials saying the soldier spent $33,034 to acquire the contracts. Van Dyk made those purchases between Dec. 30 and Jan. 2, with his investment returning more than $404,000 in profits. Prosecutors claim he then tried to delete his Polymarket account and moved his winnings into a crypto exchange account not listed to him after reports of suspicious trading on Maduro markets made headlines in the days after the military action. Trump, at first, joked, comparing the arrested soldier to the late Pete Rose , the former Cincinnati Reds player and manager whom Major League Baseball banned in 1989 after determining that Rose wagered on his team to win.",
+        "dateline": "2026-04-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "President’s comments come after soldier faces federal charges using Polymarket to profit from classified information"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Trump Administration may be actively supporting the expansion of prediction markets and the types of events on which they can offer contracts. However, that doesn’t mean President Trump considers himself a fan of them."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Trump Criticizes the Prediction Markets His Administration Defends",
+            "item": "https://cryptocasinomedia.com/press-releases/trump-criticizes-the-prediction-markets-his-administration-defends-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12481778",
+    "slug": "trump-criticizes-the-prediction-markets-his-administration-defends-2026",
+    "title": "Trump Criticizes the Prediction Markets His Administration Defends",
+    "publishedAt": "2026-04-24T01:43:50Z",
+    "modifiedAt": "2026-04-24T01:43:50Z",
+    "dateline": "2026-04-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/156107/trump-criticizes-the-prediction-markets-his-administration-defends",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Trump_1200.jpg?v=3",
+    "excerpt": "President’s comments come after soldier faces federal charges using Polymarket to profit from classified information The Trump Administration may be actively supporting the expansion of prediction markets and the types of events on which they can offer contrac",
+    "lede": "President’s comments come after soldier faces federal charges using Polymarket to profit from classified information",
+    "body": [
+      "President’s comments come after soldier faces federal charges using Polymarket to profit from classified information",
+      "The Trump Administration may be actively supporting the expansion of prediction markets and the types of events on which they can offer contracts. However, that doesn’t mean President Trump considers himself a fan of them.",
+      "Trump spoke about the markets during a press conference in the Oval Office Thursday afternoon. A reporter asked the President about the arrest of U.S. Army Master Sgt. Gannon Ken Van Dyk , a special forces soldier, earlier in the day. Federal authorities allege Van Dyk used classified information to buy contracts at Polymarket on the military mission to capture Venezuelan President Nicolas Maduro. Van Dyk had access to that information because he helped with the mission’s planning and execution.",
+      "The Commodity Futures Trading Commission said Van Dyk, under the handle “Burdensome-Mix,” bought more than 436,000 contracts on Maduro being ousted by Jan. 31, with Justice Department officials saying the soldier spent $33,034 to acquire the contracts.",
+      "Van Dyk made those purchases between Dec. 30 and Jan. 2, with his investment returning more than $404,000 in profits. Prosecutors claim he then tried to delete his Polymarket account and moved his winnings into a crypto exchange account not listed to him after reports of suspicious trading on Maduro markets made headlines in the days after the military action.",
+      "Trump, at first, joked, comparing the arrested soldier to the late Pete Rose , the former Cincinnati Reds player and manager whom Major League Baseball banned in 1989 after determining that Rose wagered on his team to win."
+    ]
+  }
+}

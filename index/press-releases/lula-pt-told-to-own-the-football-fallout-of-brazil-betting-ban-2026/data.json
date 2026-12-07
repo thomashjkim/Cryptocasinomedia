@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lula-pt-told-to-own-the-football-fallout-of-brazil-betting-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lula-pt-told-to-own-the-football-fallout-of-brazil-betting-ban-2026/data.json",
+  "title": "Lula & PT told to own the football fallout of Brazil betting ban — CryptoCasinoMedia",
+  "description": "The Supreme Court sees Football proclaim to be the ‘first casualty’ of Brazil’s pending ban on online gambling. But the government stands firm on prohibition being the only solution for a failed regulatory regime, whatever the consequences – reports Elisa Marc",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Screenshot-2026-11-04-at-09.24.25-e1793786898920.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lula-pt-told-to-own-the-football-fallout-of-brazil-betting-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lula & PT told to own the football fallout of Brazil betting ban",
+        "description": "The Supreme Court sees Football proclaim to be the ‘first casualty’ of Brazil’s pending ban on online gambling. But the government stands firm on prohibition being the only solution for a failed regulatory regime, whatever the consequences – reports Elisa Marc",
+        "datePublished": "2026-11-04T10:50:00Z",
+        "dateModified": "2026-11-04T10:50:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lula-pt-told-to-own-the-football-fallout-of-brazil-betting-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Screenshot-2026-11-04-at-09.24.25-e1793786898920.jpg?v=3",
+          "caption": "Lula & PT told to own the football fallout of Brazil betting ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Supreme Court sees Football proclaim to be the ‘first casualty’ of Brazil’s pending ban on online gambling. But the government stands firm on prohibition being the only solution for a failed regulatory regime, whatever the consequences – reports Elisa Marcante of SBC Noticias Brazil . The first arguments and opinions on the impact of federal ban on online gambling were heard by The Supreme Court of Brazil in Brasilia yesterday afternoon. The hearings examined the impact of Provisional Measure 1,394/2026, issued by President Luiz Inácio Lula da Silva on 25 September. The measure repeals the ‘Bets Law of 2024’ and bans all online gambling in Brazil, the culmination of a series of restrictive measures over the past year. Lula’s ban faces challenges on two fronts: Congress must determine whether to convert the PM into permanent legislation, with the options to reject or amend it on the table, while the STF considers challenges to its constitutionality. Leading yesterday’s hearing, Justice Luiz Fux recalled that the court had already heard extensive evidence on gambling’s social and economic consequences during public hearings carried out in 2024 prior to the Bets regime’s existence. Pre-market STF proceedings extensively examined the liabilities of regulating online gambling within a Brazilian federal framework.",
+        "dateline": "2026-11-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Supreme Court sees Football proclaim to be the ‘first casualty’ of Brazil’s pending ban on online gambling. But the government stands firm on prohibition being the only solution for a failed regulatory regime, whatever the consequences – reports Elisa Marcante of SBC Noticias Brazil ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first arguments and opinions on the impact of federal ban on online gambling were heard by The Supreme Court of Brazil in Brasilia yesterday afternoon."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lula & PT told to own the football fallout of Brazil betting ban",
+            "item": "https://cryptocasinomedia.com/press-releases/lula-pt-told-to-own-the-football-fallout-of-brazil-betting-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52030443",
+    "slug": "lula-pt-told-to-own-the-football-fallout-of-brazil-betting-ban-2026",
+    "title": "Lula & PT told to own the football fallout of Brazil betting ban",
+    "publishedAt": "2026-11-04T10:50:00Z",
+    "modifiedAt": "2026-11-04T10:50:00Z",
+    "dateline": "2026-11-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/11/04/lula-pt-football-bet-ban/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Screenshot-2026-11-04-at-09.24.25-e1793786898920.jpg?v=3",
+    "excerpt": "The Supreme Court sees Football proclaim to be the ‘first casualty’ of Brazil’s pending ban on online gambling. But the government stands firm on prohibition being the only solution for a failed regulatory regime, whatever the consequences – reports Elisa Marc",
+    "lede": "The Supreme Court sees Football proclaim to be the ‘first casualty’ of Brazil’s pending ban on online gambling. But the government stands firm on prohibition being the only solution for a failed regulatory regime, whatever the consequences – reports Elisa Marcante of SBC Noticias Brazil .",
+    "body": [
+      "The Supreme Court sees Football proclaim to be the ‘first casualty’ of Brazil’s pending ban on online gambling. But the government stands firm on prohibition being the only solution for a failed regulatory regime, whatever the consequences – reports Elisa Marcante of SBC Noticias Brazil .",
+      "The first arguments and opinions on the impact of federal ban on online gambling were heard by The Supreme Court of Brazil in Brasilia yesterday afternoon.",
+      "The hearings examined the impact of Provisional Measure 1,394/2026, issued by President Luiz Inácio Lula da Silva on 25 September. The measure repeals the ‘Bets Law of 2024’ and bans all online gambling in Brazil, the culmination of a series of restrictive measures over the past year.",
+      "Lula’s ban faces challenges on two fronts: Congress must determine whether to convert the PM into permanent legislation, with the options to reject or amend it on the table, while the STF considers challenges to its constitutionality.",
+      "Leading yesterday’s hearing, Justice Luiz Fux recalled that the court had already heard extensive evidence on gambling’s social and economic consequences during public hearings carried out in 2024 prior to the Bets regime’s existence.",
+      "Pre-market STF proceedings extensively examined the liabilities of regulating online gambling within a Brazilian federal framework."
+    ]
+  }
+}

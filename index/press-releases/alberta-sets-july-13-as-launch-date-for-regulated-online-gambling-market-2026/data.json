@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alberta-sets-july-13-as-launch-date-for-regulated-online-gambling-market-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alberta-sets-july-13-as-launch-date-for-regulated-online-gambling-market-2026/data.json",
+  "title": "Alberta Sets July 13 as Launch Date for Regulated Online Gambling Market — CryptoCasinoMedia",
+  "description": "Alberta will launch its regulated iGaming and sports betting market on July 13, becoming Canada’s second open market after Ontario. Alberta will officially launch its regulated online gambling market, which includes sports betting and iGaming, on July 13, 2026",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/alberta-igaming-market-canada-flags-rocky-151880.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alberta-sets-july-13-as-launch-date-for-regulated-online-gambling-market-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alberta Sets July 13 as Launch Date for Regulated Online Gambling Market",
+        "description": "Alberta will launch its regulated iGaming and sports betting market on July 13, becoming Canada’s second open market after Ontario. Alberta will officially launch its regulated online gambling market, which includes sports betting and iGaming, on July 13, 2026",
+        "datePublished": "2026-04-01T14:44:01Z",
+        "dateModified": "2026-04-01T14:44:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alberta-sets-july-13-as-launch-date-for-regulated-online-gambling-market-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/alberta-igaming-market-canada-flags-rocky-151880.jpg?v=3",
+          "caption": "Alberta Sets July 13 as Launch Date for Regulated Online Gambling Market",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Alberta will launch its regulated iGaming and sports betting market on July 13, becoming Canada’s second open market after Ontario. Alberta will officially launch its regulated online gambling market, which includes sports betting and iGaming, on July 13, 2026. The move will make Alberta the second Canadian province, after Ontario, to open its online gambling market to private operators. A letter to industry stakeholders from the office of Service Alberta and Red Tape Reduction Minister, Dale Nally, confirms the go-live date. The letter, first reported by Gaming News Canada, notes that “many operators need additional time to prepare” for operational, technical, and compliance requirements ahead of launch. Amendments to Alberta’s Gaming, Liquor and Cannabis Regulation were adopted on January 13, clarifying licensing, advertising, and social responsibility requirements. At the same time, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) opened registration for operators and suppliers, establishing the formal pathway into the market. Operators must complete a two-step process. First, a regulatory registration with AGLC, followed by a commercial agreement with the Alberta iGaming Corporation (AiGC), which will oversee market operations.",
+        "dateline": "2026-04-01 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta will launch its regulated iGaming and sports betting market on July 13, becoming Canada’s second open market after Ontario."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta will officially launch its regulated online gambling market, which includes sports betting and iGaming, on July 13, 2026. The move will make Alberta the second Canadian province, after Ontario, to open its online gambling market to private operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alberta Sets July 13 as Launch Date for Regulated Online Gambling Market",
+            "item": "https://cryptocasinomedia.com/press-releases/alberta-sets-july-13-as-launch-date-for-regulated-online-gambling-market-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52982762",
+    "slug": "alberta-sets-july-13-as-launch-date-for-regulated-online-gambling-market-2026",
+    "title": "Alberta Sets July 13 as Launch Date for Regulated Online Gambling Market",
+    "publishedAt": "2026-04-01T14:44:01Z",
+    "modifiedAt": "2026-04-01T14:44:01Z",
+    "dateline": "2026-04-01 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/151877/alberta-igaming-market-launch-july-13",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/alberta-igaming-market-canada-flags-rocky-151880.jpg?v=3",
+    "excerpt": "Alberta will launch its regulated iGaming and sports betting market on July 13, becoming Canada’s second open market after Ontario. Alberta will officially launch its regulated online gambling market, which includes sports betting and iGaming, on July 13, 2026",
+    "lede": "Alberta will launch its regulated iGaming and sports betting market on July 13, becoming Canada’s second open market after Ontario.",
+    "body": [
+      "Alberta will launch its regulated iGaming and sports betting market on July 13, becoming Canada’s second open market after Ontario.",
+      "Alberta will officially launch its regulated online gambling market, which includes sports betting and iGaming, on July 13, 2026. The move will make Alberta the second Canadian province, after Ontario, to open its online gambling market to private operators.",
+      "A letter to industry stakeholders from the office of Service Alberta and Red Tape Reduction Minister, Dale Nally, confirms the go-live date. The letter, first reported by Gaming News Canada, notes that “many operators need additional time to prepare” for operational, technical, and compliance requirements ahead of launch.",
+      "Amendments to Alberta’s Gaming, Liquor and Cannabis Regulation were adopted on January 13, clarifying licensing, advertising, and social responsibility requirements.",
+      "At the same time, the Alberta Gaming, Liquor and Cannabis Commission (AGLC) opened registration for operators and suppliers, establishing the formal pathway into the market.",
+      "Operators must complete a two-step process. First, a regulatory registration with AGLC, followed by a commercial agreement with the Alberta iGaming Corporation (AiGC), which will oversee market operations."
+    ]
+  }
+}

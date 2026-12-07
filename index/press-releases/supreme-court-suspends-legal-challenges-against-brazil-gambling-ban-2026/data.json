@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/data.json",
+  "title": "Supreme Court suspends legal challenges against Brazil gambling ban — CryptoCasinoMedia",
+  "description": "Brazil’s Supreme Federal Court (STF) has suspended further proceedings around President Lula da Silva’s federal ban on online betting while awaiting a ruling on the measure’s constitution. In Brasilia, news breaks that Justice Luiz Fux has granted an appeal fr",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Supreme-Court-of-Brazil-e1794228464140.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Supreme Court suspends legal challenges against Brazil gambling ban",
+        "description": "Brazil’s Supreme Federal Court (STF) has suspended further proceedings around President Lula da Silva’s federal ban on online betting while awaiting a ruling on the measure’s constitution. In Brasilia, news breaks that Justice Luiz Fux has granted an appeal fr",
+        "datePublished": "2026-11-09T15:15:55Z",
+        "dateModified": "2026-11-09T15:15:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Supreme-Court-of-Brazil-e1794228464140.jpg?v=3",
+          "caption": "Supreme Court suspends legal challenges against Brazil gambling ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Brazil’s Supreme Federal Court (STF) has suspended further proceedings around President Lula da Silva ’s federal ban on online betting while awaiting a ruling on the measure’s constitution . In Brasilia, news breaks that Justice Luiz Fux has granted an appeal from Prosecutor-General Paulo Gonet , who seeks to end bilateral rulings that have granted permission to certain firms to continue to offer online betting services. Fux reportedly wants to ensure legal clarity and certainty around the high-risk topic of gambling and the president’s desire to ban it via Provisional Measure (PM) 1,394/2026 , announced by Lula on 25 September. Following Lula’s announcement, Brazil’s Congress initiated its 120-day review of the PM while betting firms were given a short timeframe to close shop . However, exceptions were made for some companies early on, enabling these firms to continue conducting business. CDA Gaming was granted permissions by lower court rulings to continue to operate its portfolio of Casa de Apostas, BetSul and Jogo Online . Stake was also briefly allowed to continue operating until the day of the presidential election run-offs, 25 October, but this was quickly quashed. The Supreme Court has since been flooded with appeals from trade bodies arguing that Lula measure unfairly suspended a regulated market.",
+        "dateline": "2026-11-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil’s Supreme Federal Court (STF) has suspended further proceedings around President Lula da Silva ’s federal ban on online betting while awaiting a ruling on the measure’s constitution ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Brasilia, news breaks that Justice Luiz Fux has granted an appeal from Prosecutor-General Paulo Gonet , who seeks to end bilateral rulings that have granted permission to certain firms to continue to offer online betting services."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Supreme Court suspends legal challenges against Brazil gambling ban",
+            "item": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89455892",
+    "slug": "supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026",
+    "title": "Supreme Court suspends legal challenges against Brazil gambling ban",
+    "publishedAt": "2026-11-09T15:15:55Z",
+    "modifiedAt": "2026-11-09T15:15:55Z",
+    "dateline": "2026-11-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/11/09/supreme-court-brazil-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Supreme-Court-of-Brazil-e1794228464140.jpg?v=3",
+    "excerpt": "Brazil’s Supreme Federal Court (STF) has suspended further proceedings around President Lula da Silva’s federal ban on online betting while awaiting a ruling on the measure’s constitution. In Brasilia, news breaks that Justice Luiz Fux has granted an appeal fr",
+    "lede": "Brazil’s Supreme Federal Court (STF) has suspended further proceedings around President Lula da Silva ’s federal ban on online betting while awaiting a ruling on the measure’s constitution .",
+    "body": [
+      "Brazil’s Supreme Federal Court (STF) has suspended further proceedings around President Lula da Silva ’s federal ban on online betting while awaiting a ruling on the measure’s constitution .",
+      "In Brasilia, news breaks that Justice Luiz Fux has granted an appeal from Prosecutor-General Paulo Gonet , who seeks to end bilateral rulings that have granted permission to certain firms to continue to offer online betting services.",
+      "Fux reportedly wants to ensure legal clarity and certainty around the high-risk topic of gambling and the president’s desire to ban it via Provisional Measure (PM) 1,394/2026 , announced by Lula on 25 September.",
+      "Following Lula’s announcement, Brazil’s Congress initiated its 120-day review of the PM while betting firms were given a short timeframe to close shop . However, exceptions were made for some companies early on, enabling these firms to continue conducting business.",
+      "CDA Gaming was granted permissions by lower court rulings to continue to operate its portfolio of Casa de Apostas, BetSul and Jogo Online . Stake was also briefly allowed to continue operating until the day of the presidential election run-offs, 25 October, but this was quickly quashed.",
+      "The Supreme Court has since been flooded with appeals from trade bodies arguing that Lula measure unfairly suspended a regulated market."
+    ]
+  }
+}

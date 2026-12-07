@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/from-clarity-to-blue-lake-tribal-gaming-gains-ground-in-the-prediction-market-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/from-clarity-to-blue-lake-tribal-gaming-gains-ground-in-the-prediction-market-2026/data.json",
+  "title": "From CLARITY to Blue Lake, Tribal Gaming Gains Ground in the Prediction Market Fight — CryptoCasinoMedia",
+  "description": "The Ninth Circuit handed Tribal gaming an appellate victory a day after the Senate failed to advance the CLARITY Act, shifting two fronts of a prediction-market dispute that remains unresolved at the CFTC. Tribal gaming interests secured favorable outcomes on ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/sandia-resort-casino-tribal-gaming-prediction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/from-clarity-to-blue-lake-tribal-gaming-gains-ground-in-the-prediction-market-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "From CLARITY to Blue Lake, Tribal Gaming Gains Ground in the Prediction Market Fight",
+        "description": "The Ninth Circuit handed Tribal gaming an appellate victory a day after the Senate failed to advance the CLARITY Act, shifting two fronts of a prediction-market dispute that remains unresolved at the CFTC. Tribal gaming interests secured favorable outcomes on ",
+        "datePublished": "2026-09-17T16:48:04Z",
+        "dateModified": "2026-09-17T16:48:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/from-clarity-to-blue-lake-tribal-gaming-gains-ground-in-the-prediction-market-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/sandia-resort-casino-tribal-gaming-prediction-.jpg?v=3",
+          "caption": "From CLARITY to Blue Lake, Tribal Gaming Gains Ground in the Prediction Market Fight",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Ninth Circuit handed Tribal gaming an appellate victory a day after the Senate failed to advance the CLARITY Act, shifting two fronts of a prediction-market dispute that remains unresolved at the CFTC. Tribal gaming interests secured favorable outcomes on two fronts in the sports-prediction-market fight this week in Congress and federal court. On Tuesday, the Senate failed to advance the Digital Asset Market Clarity Act (CLARITY Act), an outcome that Tribal organizations had sought after months of pushing for explicit protections for the Indian Gaming Regulatory Act (IGRA), Tribal-state gaming compacts and Tribal gaming authority. A day later, the Ninth Circuit ruled that two California Tribes are likely to succeed in their claim that Kalshi’s sports event contracts violate IGRA when offered on Tribal lands. The developments came on different fronts of the broader fight over how federally regulated sports-event contracts interact with existing gaming laws and Tribal authority. Neither settles that fight. The California case now returns to the district court, while other Tribal lawsuits and the broader dispute over the Commodity Futures Trading Commission’s (CFTC) authority continue.",
+        "dateline": "2026-09-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ninth Circuit handed Tribal gaming an appellate victory a day after the Senate failed to advance the CLARITY Act, shifting two fronts of a prediction-market dispute that remains unresolved at the CFTC."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tribal gaming interests secured favorable outcomes on two fronts in the sports-prediction-market fight this week in Congress and federal court."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "From CLARITY to Blue Lake, Tribal Gaming Gains Ground in the Prediction Market Fight",
+            "item": "https://cryptocasinomedia.com/press-releases/from-clarity-to-blue-lake-tribal-gaming-gains-ground-in-the-prediction-market-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65326353",
+    "slug": "from-clarity-to-blue-lake-tribal-gaming-gains-ground-in-the-prediction-market-2026",
+    "title": "From CLARITY to Blue Lake, Tribal Gaming Gains Ground in the Prediction Market Fight",
+    "publishedAt": "2026-09-17T16:48:04Z",
+    "modifiedAt": "2026-09-17T16:48:04Z",
+    "dateline": "2026-09-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195623/tribal-gaming-blue-lake-clarity-prediction-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/sandia-resort-casino-tribal-gaming-prediction-.jpg?v=3",
+    "excerpt": "The Ninth Circuit handed Tribal gaming an appellate victory a day after the Senate failed to advance the CLARITY Act, shifting two fronts of a prediction-market dispute that remains unresolved at the CFTC. Tribal gaming interests secured favorable outcomes on ",
+    "lede": "The Ninth Circuit handed Tribal gaming an appellate victory a day after the Senate failed to advance the CLARITY Act, shifting two fronts of a prediction-market dispute that remains unresolved at the CFTC.",
+    "body": [
+      "The Ninth Circuit handed Tribal gaming an appellate victory a day after the Senate failed to advance the CLARITY Act, shifting two fronts of a prediction-market dispute that remains unresolved at the CFTC.",
+      "Tribal gaming interests secured favorable outcomes on two fronts in the sports-prediction-market fight this week in Congress and federal court.",
+      "On Tuesday, the Senate failed to advance the Digital Asset Market Clarity Act (CLARITY Act), an outcome that Tribal organizations had sought after months of pushing for explicit protections for the Indian Gaming Regulatory Act (IGRA), Tribal-state gaming compacts and Tribal gaming authority.",
+      "A day later, the Ninth Circuit ruled that two California Tribes are likely to succeed in their claim that Kalshi’s sports event contracts violate IGRA when offered on Tribal lands.",
+      "The developments came on different fronts of the broader fight over how federally regulated sports-event contracts interact with existing gaming laws and Tribal authority.",
+      "Neither settles that fight. The California case now returns to the district court, while other Tribal lawsuits and the broader dispute over the Commodity Futures Trading Commission’s (CFTC) authority continue."
+    ]
+  }
+}

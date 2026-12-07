@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/asa-warns-gambling-affiliate-over-ads-shown-to-self-excluding-user-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/asa-warns-gambling-affiliate-over-ads-shown-to-self-excluding-user-2026/data.json",
+  "title": "ASA warns gambling affiliate over ads shown to self-excluding user — CryptoCasinoMedia",
+  "description": "The ruling expands regulatory scrutiny beyond operators to the marketing channels that direct consumers to betting brands.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/5e82e9ce-e95c-4a44-9247-b2e4fa7101b3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/asa-warns-gambling-affiliate-over-ads-shown-to-self-excluding-user-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ASA warns gambling affiliate over ads shown to self-excluding user",
+        "description": "The ruling expands regulatory scrutiny beyond operators to the marketing channels that direct consumers to betting brands.",
+        "datePublished": "2026-10-28T23:39:05Z",
+        "dateModified": "2026-10-28T23:39:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/asa-warns-gambling-affiliate-over-ads-shown-to-self-excluding-user-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/5e82e9ce-e95c-4a44-9247-b2e4fa7101b3.jpg?v=3",
+          "caption": "ASA warns gambling affiliate over ads shown to self-excluding user",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The ruling expands regulatory scrutiny beyond operators to the marketing channels that direct consumers to betting brands. UK.- The UK Advertising Standards Authority (ASA) has ruled against gambling affiliate website Best Bookies and Betting Sites after one of its search advertisements appeared in response to a query from a user seeking self-exclusion information. It upheld a complaint against Optival Ltd , which operates, concluding that the company’s advertising controls failed to prevent gambling promotions from being shown to potentially vulnerable consumers attempting to limit their gambling activity. The ruling centred on a paid search advertisement displayed on August 10, 2026, after a user searched for “self-exclusion bookies”. The ASA determined that the search term strongly suggested the individual was looking for information on stopping or restricting gambling, making them potentially vulnerable to gambling-related harm. Despite this, the advert promoted gambling offers through a “Top 15 Betting Sites UK” listing and featured references to “Exclusive First Bet Bonus” promotions and “Best Welcome Bonus Offers by UK’s Top Online Sports Betting Brands for 2025”. Although Optival operates as an affiliate comparison website rather than a gambling operator, the regulator concluded that the advertisement effectively promoted online betting services by directing users to bookmakers. In its assessment, the ASA stressed that businesses marketing gambling-related products and services must take care not to expose vulnerable audiences to promotional content. It said that displaying betting-related advertising to users actively searching for self-exclusion information created a significant risk of harm.",
+        "dateline": "2026-10-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ruling expands regulatory scrutiny beyond operators to the marketing channels that direct consumers to betting brands."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The UK Advertising Standards Authority (ASA) has ruled against gambling affiliate website Best Bookies and Betting Sites after one of its search advertisements appeared in response to a query from a user seeking self-exclusion information. It upheld a complaint against Optival Ltd , which operates, concluding that the company’s advertising controls failed to prevent gambling promotions from being shown to potentially vulnerable consumers attempting to limit their gambling activity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ASA warns gambling affiliate over ads shown to self-excluding user",
+            "item": "https://cryptocasinomedia.com/press-releases/asa-warns-gambling-affiliate-over-ads-shown-to-self-excluding-user-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73054873",
+    "slug": "asa-warns-gambling-affiliate-over-ads-shown-to-self-excluding-user-2026",
+    "title": "ASA warns gambling affiliate over ads shown to self-excluding user",
+    "publishedAt": "2026-10-28T23:39:05Z",
+    "modifiedAt": "2026-10-28T23:39:05Z",
+    "dateline": "2026-10-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/asa-gambling-affiliate-self-exclusion-ad",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/5e82e9ce-e95c-4a44-9247-b2e4fa7101b3.jpg?v=3",
+    "excerpt": "The ruling expands regulatory scrutiny beyond operators to the marketing channels that direct consumers to betting brands.",
+    "lede": "The ruling expands regulatory scrutiny beyond operators to the marketing channels that direct consumers to betting brands.",
+    "body": [
+      "The ruling expands regulatory scrutiny beyond operators to the marketing channels that direct consumers to betting brands.",
+      "UK.- The UK Advertising Standards Authority (ASA) has ruled against gambling affiliate website Best Bookies and Betting Sites after one of its search advertisements appeared in response to a query from a user seeking self-exclusion information. It upheld a complaint against Optival Ltd , which operates, concluding that the company’s advertising controls failed to prevent gambling promotions from being shown to potentially vulnerable consumers attempting to limit their gambling activity.",
+      "The ruling centred on a paid search advertisement displayed on August 10, 2026, after a user searched for “self-exclusion bookies”. The ASA determined that the search term strongly suggested the individual was looking for information on stopping or restricting gambling, making them potentially vulnerable to gambling-related harm.",
+      "Despite this, the advert promoted gambling offers through a “Top 15 Betting Sites UK” listing and featured references to “Exclusive First Bet Bonus” promotions and “Best Welcome Bonus Offers by UK’s Top Online Sports Betting Brands for 2025”.",
+      "Although Optival operates as an affiliate comparison website rather than a gambling operator, the regulator concluded that the advertisement effectively promoted online betting services by directing users to bookmakers.",
+      "In its assessment, the ASA stressed that businesses marketing gambling-related products and services must take care not to expose vulnerable audiences to promotional content. It said that displaying betting-related advertising to users actively searching for self-exclusion information created a significant risk of harm."
+    ]
+  }
+}

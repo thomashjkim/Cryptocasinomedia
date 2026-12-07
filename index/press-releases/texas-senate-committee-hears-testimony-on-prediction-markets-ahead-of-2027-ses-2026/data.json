@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/data.json",
+  "title": "Texas Senate committee hears testimony on prediction markets ahead of 2027 session — CryptoCasinoMedia",
+  "description": "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/06/7504d31b-3521-47c3-967a-2e21f8fcc402.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Texas Senate committee hears testimony on prediction markets ahead of 2027 session",
+        "description": "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court.",
+        "datePublished": "2026-09-16T09:03:11Z",
+        "dateModified": "2026-09-16T09:03:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/06/7504d31b-3521-47c3-967a-2e21f8fcc402.jpg?v=3",
+          "caption": "Texas Senate committee hears testimony on prediction markets ahead of 2027 session",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court. US.- The Texas Senate Committee on State Affairs has heard testimony on whether Texas can restrict prediction market platforms such as Kalshi and Polymarket that offer sports event contracts in the state despite its prohibition on sports betting. The hearing, chaired by Senator Bryan Hughes was directed to study “the sudden inundation of prediction market gambling and the exploitation of federal law to circumvent Texas gambling prohibitions by allowing users to place bets on the outcome of elections and other events.” American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court and treat sports event contracts as illegal gambling under existing state law. He said states had won 36 of 42 state and federal rulings issued so far. York said: “This legislature has made the decision to not authorise sports betting in the state for now, but whether you want it or not, prediction markets like Kalshi have defied your authority and given it to Texans anyway.” Robert DeNault , Kalshi’s head of enforcement and legal counsel, touted the company’s protection by Commodity Futures Trading Commission and suggested a ban would be fruitless. He said: “You could go the combative route and try to ban something that’s here in the United States and already federally regulated, but what you’ll end up with is a bunch of customers here in Texas just going offshore to an even more dangerous platform.” DeNault said advertising limits, risk disclosures and protections for younger customers could address state concerns without a prohibition.",
+        "dateline": "2026-09-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Texas Senate Committee on State Affairs has heard testimony on whether Texas can restrict prediction market platforms such as Kalshi and Polymarket that offer sports event contracts in the state despite its prohibition on sports betting. The hearing, chaired by Senator Bryan Hughes was directed to study “the sudden inundation of prediction market gambling and the exploitation of federal law to circumvent Texas gambling prohibitions by allowing users to place bets on the outcome of elections and other events.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Texas Senate committee hears testimony on prediction markets ahead of 2027 session",
+            "item": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75068178",
+    "slug": "texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026",
+    "title": "Texas Senate committee hears testimony on prediction markets ahead of 2027 session",
+    "publishedAt": "2026-09-16T09:03:11Z",
+    "modifiedAt": "2026-09-16T09:03:11Z",
+    "dateline": "2026-09-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-session",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/06/7504d31b-3521-47c3-967a-2e21f8fcc402.jpg?v=3",
+    "excerpt": "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court.",
+    "lede": "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court.",
+    "body": [
+      "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court.",
+      "US.- The Texas Senate Committee on State Affairs has heard testimony on whether Texas can restrict prediction market platforms such as Kalshi and Polymarket that offer sports event contracts in the state despite its prohibition on sports betting. The hearing, chaired by Senator Bryan Hughes was directed to study “the sudden inundation of prediction market gambling and the exploitation of federal law to circumvent Texas gambling prohibitions by allowing users to place bets on the outcome of elections and other events.”",
+      "American Gaming Association vice president Tres York said Texas should sue prediction market operators in state court and treat sports event contracts as illegal gambling under existing state law. He said states had won 36 of 42 state and federal rulings issued so far.",
+      "York said: “This legislature has made the decision to not authorise sports betting in the state for now, but whether you want it or not, prediction markets like Kalshi have defied your authority and given it to Texans anyway.”",
+      "Robert DeNault , Kalshi’s head of enforcement and legal counsel, touted the company’s protection by Commodity Futures Trading Commission and suggested a ban would be fruitless. He said: “You could go the combative route and try to ban something that’s here in the United States and already federally regulated, but what you’ll end up with is a bunch of customers here in Texas just going offshore to an even more dangerous platform.”",
+      "DeNault said advertising limits, risk disclosures and protections for younger customers could address state concerns without a prohibition."
+    ]
+  }
+}

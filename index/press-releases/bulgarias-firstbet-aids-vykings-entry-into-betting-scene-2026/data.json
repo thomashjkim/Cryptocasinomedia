@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bulgarias-firstbet-aids-vykings-entry-into-betting-scene-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bulgarias-firstbet-aids-vykings-entry-into-betting-scene-2026/data.json",
+  "title": "Bulgaria’s FIRST.bet aids Vyking’s entry into betting scene — CryptoCasinoMedia",
+  "description": "Multinational casino aggregation platform Vyking has made its debut in the sports betting space, with support from technology company FIRST.bet. The sportsbook platform was designed and built by Vyking, which operates the frontend across both desktop and mobil",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/collection-of-sports-equiopment.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bulgarias-firstbet-aids-vykings-entry-into-betting-scene-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bulgaria’s FIRST.bet aids Vyking’s entry into betting scene",
+        "description": "Multinational casino aggregation platform Vyking has made its debut in the sports betting space, with support from technology company FIRST.bet. The sportsbook platform was designed and built by Vyking, which operates the frontend across both desktop and mobil",
+        "datePublished": "2026-09-21T10:39:06Z",
+        "dateModified": "2026-09-21T10:39:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bulgarias-firstbet-aids-vykings-entry-into-betting-scene-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/collection-of-sports-equiopment.jpg?v=3",
+          "caption": "Bulgaria’s FIRST.bet aids Vyking’s entry into betting scene",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Multinational casino aggregation platform Vyking has made its debut in the sports betting space, with support from technology company FIRST.bet . The sportsbook platform was designed and built by Vyking, which operates the frontend across both desktop and mobile. FIRST.bet’s role in the project is that of managing pricing, training, risk, bet acceptance, and settlement. FIRST.bet has provided its SportOS “frontend-less” sportsbook operating system to support Vyking’s new betting ambitions. The player interface, as well as decision making around design, user flow and bet slip behaviour, is handled by Vyking. “Vyking did the hard part,” said Tom Light , Chief Executive Officer of FIRST.bet. “They had a clear view of what their clients needed and they built it themselves, rather than asking someone else to build it for them. That is what SportOS is for. “Our job is the sportsbook behind their product: pricing, trading, risk, bet acceptance and settlement. What the player sees belongs to Vyking. I do not think an operator should have to inherit our visual identity in order to use our engine.”",
+        "dateline": "2026-09-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multinational casino aggregation platform Vyking has made its debut in the sports betting space, with support from technology company FIRST.bet ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The sportsbook platform was designed and built by Vyking, which operates the frontend across both desktop and mobile. FIRST.bet’s role in the project is that of managing pricing, training, risk, bet acceptance, and settlement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bulgaria’s FIRST.bet aids Vyking’s entry into betting scene",
+            "item": "https://cryptocasinomedia.com/press-releases/bulgarias-firstbet-aids-vykings-entry-into-betting-scene-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34575023",
+    "slug": "bulgarias-firstbet-aids-vykings-entry-into-betting-scene-2026",
+    "title": "Bulgaria’s FIRST.bet aids Vyking’s entry into betting scene",
+    "publishedAt": "2026-09-21T10:39:06Z",
+    "modifiedAt": "2026-09-21T10:39:06Z",
+    "dateline": "2026-09-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/21/vyking-first-bet-sportsbook/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/collection-of-sports-equiopment.jpg?v=3",
+    "excerpt": "Multinational casino aggregation platform Vyking has made its debut in the sports betting space, with support from technology company FIRST.bet. The sportsbook platform was designed and built by Vyking, which operates the frontend across both desktop and mobil",
+    "lede": "Multinational casino aggregation platform Vyking has made its debut in the sports betting space, with support from technology company FIRST.bet .",
+    "body": [
+      "Multinational casino aggregation platform Vyking has made its debut in the sports betting space, with support from technology company FIRST.bet .",
+      "The sportsbook platform was designed and built by Vyking, which operates the frontend across both desktop and mobile. FIRST.bet’s role in the project is that of managing pricing, training, risk, bet acceptance, and settlement.",
+      "FIRST.bet has provided its SportOS “frontend-less” sportsbook operating system to support Vyking’s new betting ambitions. The player interface, as well as decision making around design, user flow and bet slip behaviour, is handled by Vyking.",
+      "“Vyking did the hard part,” said Tom Light , Chief Executive Officer of FIRST.bet.",
+      "“They had a clear view of what their clients needed and they built it themselves, rather than asking someone else to build it for them. That is what SportOS is for.",
+      "“Our job is the sportsbook behind their product: pricing, trading, risk, bet acceptance and settlement. What the player sees belongs to Vyking. I do not think an operator should have to inherit our visual identity in order to use our engine.”"
+    ]
+  }
+}

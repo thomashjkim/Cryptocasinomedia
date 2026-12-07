@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazilian-organisations-support-federal-government-crackdown-on-illegal-bettin-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazilian-organisations-support-federal-government-crackdown-on-illegal-bettin-2026/data.json",
+  "title": "Brazilian organisations support federal government crackdown on illegal betting — CryptoCasinoMedia",
+  "description": "The Brazilian Institute for Responsible Gaming (IBJR) and the National Association of Games and Lotteries (ANJL) expressed their support for the government’s decision to combat illegal betting by suffocating payment institutions.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/entidades.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazilian-organisations-support-federal-government-crackdown-on-illegal-bettin-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazilian organisations support federal government crackdown on illegal betting",
+        "description": "The Brazilian Institute for Responsible Gaming (IBJR) and the National Association of Games and Lotteries (ANJL) expressed their support for the government’s decision to combat illegal betting by suffocating payment institutions.",
+        "datePublished": "2026-06-24T09:26:48Z",
+        "dateModified": "2026-06-24T09:26:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazilian-organisations-support-federal-government-crackdown-on-illegal-bettin-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/entidades.jpg?v=3",
+          "caption": "Brazilian organisations support federal government crackdown on illegal betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Friday, President Lula signed a decree adopting a series of measures to combat illegal betting and strengthen the regulated market in Brazil. For the ANJL, the measures represent another step forward in protecting the regulated market. They are the result of an ongoing process of institutional cooperation between the Secretariat of Prizes and Bets (SPA), representatives of the regulated sector and other actors involved in the regulation of the sector. According to data released by the minister of justice, Wellington César Lima, at a press conference on the subject , 25.2 million Brazilians bet on illegal websites. For the president of the ANJL, Plínio Lemos Jorge, the number shows the scale of the challenge and justifies the strengthening of the announced inspection measures. “The illegal betting industry exposes consumers to risks, evades taxes and generates unfair competition in relation to companies that comply with Brazilian regulatory requirements,” Lemos Jorge said. “The announced actions represent an important step in strengthening the regulated market. The advances are the result of an environment of dialogue and institutional cooperation that allowed us to gather information, develop tools and expand our understanding of the activities of illegal operators in the country.” According to the organisation, the SPA has been fundamental in consolidating the regulation of the sector and in building mechanisms capable of making the state’s actions against clandestine operators more efficient. He emphasised that the new decree strengthened the state’s ability to target not only illegal operators, but also the structures that contribute to their dissemination and financial support.",
+        "dateline": "2026-06-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, President Lula signed a decree adopting a series of measures to combat illegal betting and strengthen the regulated market in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For the ANJL, the measures represent another step forward in protecting the regulated market. They are the result of an ongoing process of institutional cooperation between the Secretariat of Prizes and Bets (SPA), representatives of the regulated sector and other actors involved in the regulation of the sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazilian organisations support federal government crackdown on illegal betting",
+            "item": "https://cryptocasinomedia.com/press-releases/brazilian-organisations-support-federal-government-crackdown-on-illegal-bettin-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43230128",
+    "slug": "brazilian-organisations-support-federal-government-crackdown-on-illegal-bettin-2026",
+    "title": "Brazilian organisations support federal government crackdown on illegal betting",
+    "publishedAt": "2026-06-24T09:26:48Z",
+    "modifiedAt": "2026-06-24T09:26:48Z",
+    "dateline": "2026-06-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/brazil-bodies-support-government-crackdown-illegal-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/entidades.jpg?v=3",
+    "excerpt": "The Brazilian Institute for Responsible Gaming (IBJR) and the National Association of Games and Lotteries (ANJL) expressed their support for the government’s decision to combat illegal betting by suffocating payment institutions.",
+    "lede": "On Friday, President Lula signed a decree adopting a series of measures to combat illegal betting and strengthen the regulated market in Brazil.",
+    "body": [
+      "On Friday, President Lula signed a decree adopting a series of measures to combat illegal betting and strengthen the regulated market in Brazil.",
+      "For the ANJL, the measures represent another step forward in protecting the regulated market. They are the result of an ongoing process of institutional cooperation between the Secretariat of Prizes and Bets (SPA), representatives of the regulated sector and other actors involved in the regulation of the sector.",
+      "According to data released by the minister of justice, Wellington César Lima, at a press conference on the subject , 25.2 million Brazilians bet on illegal websites. For the president of the ANJL, Plínio Lemos Jorge, the number shows the scale of the challenge and justifies the strengthening of the announced inspection measures.",
+      "“The illegal betting industry exposes consumers to risks, evades taxes and generates unfair competition in relation to companies that comply with Brazilian regulatory requirements,” Lemos Jorge said. “The announced actions represent an important step in strengthening the regulated market. The advances are the result of an environment of dialogue and institutional cooperation that allowed us to gather information, develop tools and expand our understanding of the activities of illegal operators in the country.”",
+      "According to the organisation, the SPA has been fundamental in consolidating the regulation of the sector and in building mechanisms capable of making the state’s actions against clandestine operators more efficient.",
+      "He emphasised that the new decree strengthened the state’s ability to target not only illegal operators, but also the structures that contribute to their dissemination and financial support."
+    ]
+  }
+}

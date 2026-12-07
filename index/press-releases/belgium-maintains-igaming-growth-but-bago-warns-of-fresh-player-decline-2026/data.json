@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/belgium-maintains-igaming-growth-but-bago-warns-of-fresh-player-decline-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/belgium-maintains-igaming-growth-but-bago-warns-of-fresh-player-decline-2026/data.json",
+  "title": "Belgium maintains iGaming growth but BAGO warns of fresh player decline — CryptoCasinoMedia",
+  "description": "Belgium’s licensed online gambling market continued to grow in 2025, but has witnessed a sharp decline in new (first time) players, a trend that raises concerns about the active exposure of black market gambling. Publishing its 2025 Annual Report, Kansspelcomm",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2022/10/Shutterstock_1859710561.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/belgium-maintains-igaming-growth-but-bago-warns-of-fresh-player-decline-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Belgium maintains iGaming growth but BAGO warns of fresh player decline",
+        "description": "Belgium’s licensed online gambling market continued to grow in 2025, but has witnessed a sharp decline in new (first time) players, a trend that raises concerns about the active exposure of black market gambling. Publishing its 2025 Annual Report, Kansspelcomm",
+        "datePublished": "2026-09-17T09:15:00Z",
+        "dateModified": "2026-09-17T09:15:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/belgium-maintains-igaming-growth-but-bago-warns-of-fresh-player-decline-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2022/10/Shutterstock_1859710561.jpg?v=3",
+          "caption": "Belgium maintains iGaming growth but BAGO warns of fresh player decline",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Belgium ’s licensed online gambling market continued to grow in 2025, but has witnessed a sharp decline in new (first time) players, a trend that raises concerns about the active exposure of black market gambling. Publishing its 2025 Annual Report, Kansspelcommissie (KSC), the Gambling Authority of Belgium, recorded online gross gaming revenue (GGR) of €965m (£826m), up 5.4% year-on-year. As stands, KSC views that online gambling accounts for “59% of the regulated market” and firmly positioned as the most popular gambling channel for Belgian consumers. By comparison, revenue from land-based gambling activities fell by 7% to €656.09m. The results underline contrasting developments in player recruitment, daily participation and demand for gambling exclusions. The 2025 report marks a change in how KSC has gathered data from gambling licences, due to compliance and auditing changes imposed as of 2024. KSC licence holders have been required to submit financial information digitally each quarter. However, the regulator initially lacked sufficient capacity to process submissions fully, leaving the data absent from its previous annual report.",
+        "dateline": "2026-09-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Belgium ’s licensed online gambling market continued to grow in 2025, but has witnessed a sharp decline in new (first time) players, a trend that raises concerns about the active exposure of black market gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Publishing its 2025 Annual Report, Kansspelcommissie (KSC), the Gambling Authority of Belgium, recorded online gross gaming revenue (GGR) of €965m (£826m), up 5.4% year-on-year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Belgium maintains iGaming growth but BAGO warns of fresh player decline",
+            "item": "https://cryptocasinomedia.com/press-releases/belgium-maintains-igaming-growth-but-bago-warns-of-fresh-player-decline-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85935929",
+    "slug": "belgium-maintains-igaming-growth-but-bago-warns-of-fresh-player-decline-2026",
+    "title": "Belgium maintains iGaming growth but BAGO warns of fresh player decline",
+    "publishedAt": "2026-09-17T09:15:00Z",
+    "modifiedAt": "2026-09-17T09:15:00Z",
+    "dateline": "2026-09-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/17/belgium-fresh-decline/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2022/10/Shutterstock_1859710561.jpg?v=3",
+    "excerpt": "Belgium’s licensed online gambling market continued to grow in 2025, but has witnessed a sharp decline in new (first time) players, a trend that raises concerns about the active exposure of black market gambling. Publishing its 2025 Annual Report, Kansspelcomm",
+    "lede": "Belgium ’s licensed online gambling market continued to grow in 2025, but has witnessed a sharp decline in new (first time) players, a trend that raises concerns about the active exposure of black market gambling.",
+    "body": [
+      "Belgium ’s licensed online gambling market continued to grow in 2025, but has witnessed a sharp decline in new (first time) players, a trend that raises concerns about the active exposure of black market gambling.",
+      "Publishing its 2025 Annual Report, Kansspelcommissie (KSC), the Gambling Authority of Belgium, recorded online gross gaming revenue (GGR) of €965m (£826m), up 5.4% year-on-year.",
+      "As stands, KSC views that online gambling accounts for “59% of the regulated market” and firmly positioned as the most popular gambling channel for Belgian consumers.",
+      "By comparison, revenue from land-based gambling activities fell by 7% to €656.09m. The results underline contrasting developments in player recruitment, daily participation and demand for gambling exclusions.",
+      "The 2025 report marks a change in how KSC has gathered data from gambling licences, due to compliance and auditing changes imposed as of 2024.",
+      "KSC licence holders have been required to submit financial information digitally each quarter. However, the regulator initially lacked sufficient capacity to process submissions fully, leaving the data absent from its previous annual report."
+    ]
+  }
+}

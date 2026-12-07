@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-commissions-20-month-wait-for-a-permanent-chair-ends-as-it-hires-ruth-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-commissions-20-month-wait-for-a-permanent-chair-ends-as-it-hires-ruth-2026/data.json",
+  "title": "Gambling Commission’s 20 month wait for a permanent Chair ends as it hires Ruth Evans — CryptoCasinoMedia",
+  "description": "Lisa Nandy has made a key appointment in the UK gambling sector, entrusting Ruth Evans with the role of Chair of the Gambling Commission. Evans, appointed by the Department for Digital, Culture, Media and Sport (DCMS), becomes the Commission’s first permanent ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/shutterstock_2459640907-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-commissions-20-month-wait-for-a-permanent-chair-ends-as-it-hires-ruth-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Commission’s 20 month wait for a permanent Chair ends as it hires Ruth Evans",
+        "description": "Lisa Nandy has made a key appointment in the UK gambling sector, entrusting Ruth Evans with the role of Chair of the Gambling Commission. Evans, appointed by the Department for Digital, Culture, Media and Sport (DCMS), becomes the Commission’s first permanent ",
+        "datePublished": "2026-09-07T14:14:30Z",
+        "dateModified": "2026-09-07T14:14:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-commissions-20-month-wait-for-a-permanent-chair-ends-as-it-hires-ruth-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/shutterstock_2459640907-1.jpg?v=3",
+          "caption": "Gambling Commission’s 20 month wait for a permanent Chair ends as it hires Ruth Evans",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Lisa Nandy has made a key appointment in the UK gambling sector, entrusting Ruth Evans with the role of Chair of the Gambling Commission . Evans, appointed by the Department for Digital, Culture, Media and Sport (DCMS), becomes the Commission’s first permanent Chair in nearly two years . It ticks off one of the three key appointments needed at the regulator, which, before this appointment, had no permanent Chair, Chief Executive Officer or Executive Director. Charles Counsell had been serving in the role of Chair on an interim basis following the departure of Marcus Boyle back in January 2025. Over 18 months later, the regulator has a replacement, who will join on 30 September for a five-year term. “I am pleased to announce Ruth Evans as the incoming chair of the Gambling Commission,” said Nandy.",
+        "dateline": "2026-09-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lisa Nandy has made a key appointment in the UK gambling sector, entrusting Ruth Evans with the role of Chair of the Gambling Commission ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evans, appointed by the Department for Digital, Culture, Media and Sport (DCMS), becomes the Commission’s first permanent Chair in nearly two years ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Commission’s 20 month wait for a permanent Chair ends as it hires Ruth Evans",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-commissions-20-month-wait-for-a-permanent-chair-ends-as-it-hires-ruth-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99327265",
+    "slug": "gambling-commissions-20-month-wait-for-a-permanent-chair-ends-as-it-hires-ruth-2026",
+    "title": "Gambling Commission’s 20 month wait for a permanent Chair ends as it hires Ruth Evans",
+    "publishedAt": "2026-09-07T14:14:30Z",
+    "modifiedAt": "2026-09-07T14:14:30Z",
+    "dateline": "2026-09-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/09/07/gambling-commission-appoints-new-chair/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/shutterstock_2459640907-1.jpg?v=3",
+    "excerpt": "Lisa Nandy has made a key appointment in the UK gambling sector, entrusting Ruth Evans with the role of Chair of the Gambling Commission. Evans, appointed by the Department for Digital, Culture, Media and Sport (DCMS), becomes the Commission’s first permanent ",
+    "lede": "Lisa Nandy has made a key appointment in the UK gambling sector, entrusting Ruth Evans with the role of Chair of the Gambling Commission .",
+    "body": [
+      "Lisa Nandy has made a key appointment in the UK gambling sector, entrusting Ruth Evans with the role of Chair of the Gambling Commission .",
+      "Evans, appointed by the Department for Digital, Culture, Media and Sport (DCMS), becomes the Commission’s first permanent Chair in nearly two years .",
+      "It ticks off one of the three key appointments needed at the regulator, which, before this appointment, had no permanent Chair, Chief Executive Officer or Executive Director.",
+      "Charles Counsell had been serving in the role of Chair on an interim basis following the departure of Marcus Boyle back in January 2025.",
+      "Over 18 months later, the regulator has a replacement, who will join on 30 September for a five-year term.",
+      "“I am pleased to announce Ruth Evans as the incoming chair of the Gambling Commission,” said Nandy."
+    ]
+  }
+}

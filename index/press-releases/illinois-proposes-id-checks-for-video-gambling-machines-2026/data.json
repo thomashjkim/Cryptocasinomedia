@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illinois-proposes-id-checks-for-video-gambling-machines-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-proposes-id-checks-for-video-gambling-machines-2026/data.json",
+  "title": "Illinois proposes ID checks for video gambling machines — CryptoCasinoMedia",
+  "description": "Machines would stop taking cash directly, and every voucher purchase would verify age and self-exclusion status.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/87b9738f-9c78-42e3-8be7-3536fe66db62.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illinois-proposes-id-checks-for-video-gambling-machines-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illinois proposes ID checks for video gambling machines",
+        "description": "Machines would stop taking cash directly, and every voucher purchase would verify age and self-exclusion status.",
+        "datePublished": "2026-10-23T14:56:50Z",
+        "dateModified": "2026-10-23T14:56:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illinois-proposes-id-checks-for-video-gambling-machines-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/87b9738f-9c78-42e3-8be7-3536fe66db62.jpg?v=3",
+          "caption": "Illinois proposes ID checks for video gambling machines",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Machines would stop taking cash directly, and every voucher purchase would verify age and self-exclusion status. U.S.- The Illinois Gaming Board has proposed the introduction of mandatory identity checks before players can buy credits for video gambling terminals. It’s also proposed extending the state’s voluntary self-exclusion programme to around 50,000 machines in bars, petrol stations and other businesses. The proposal, unanimously approved by the board on Thursday, now goes to the General Assembly’s Joint Committee on Administrative Rules for review, a process that typically takes six months to a year and includes a public comment period. Under the proposed rules, video gambling machines would no longer accept cash directly . Instead, players would buy vouchers at payout terminals using cash or digital payments through a video gaming account. Both methods would require identity verification to confirm that customers are at least 21 and are not registered on the self-exclusion list. Opening a video gaming account would remain optional. Operators offering accounts would have to provide tools for setting responsible gambling limits , prevent excluded individuals from opening accounts and stop sending promotional materials to those on the list. They could also offer rewards programmes to players who have not self-excluded. The changes would introduce additional payment options and allow operators to apply player controls and anti-money laundering measures, Gaming Board Administrator Marcus Fruchter said. The board has also identified the expansion of self-exclusion coverage as a public health priority. The Gaming Board has contracted LNW Gaming , a supplier of slot machines and table games, to carry out upgrades to connect the self-exclusion database. Fruchter said he was confident the work would be ready for deployment next year. See also: Polymarket launches “responsible trading” features, including deposit limits and self-exclusion tools",
+        "dateline": "2026-10-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Machines would stop taking cash directly, and every voucher purchase would verify age and self-exclusion status."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Illinois Gaming Board has proposed the introduction of mandatory identity checks before players can buy credits for video gambling terminals. It’s also proposed extending the state’s voluntary self-exclusion programme to around 50,000 machines in bars, petrol stations and other businesses. The proposal, unanimously approved by the board on Thursday, now goes to the General Assembly’s Joint Committee on Administrative Rules for review, a process that typically takes six months to a year and includes a public comment period."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illinois proposes ID checks for video gambling machines",
+            "item": "https://cryptocasinomedia.com/press-releases/illinois-proposes-id-checks-for-video-gambling-machines-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39889253",
+    "slug": "illinois-proposes-id-checks-for-video-gambling-machines-2026",
+    "title": "Illinois proposes ID checks for video gambling machines",
+    "publishedAt": "2026-10-23T14:56:50Z",
+    "modifiedAt": "2026-10-23T14:56:50Z",
+    "dateline": "2026-10-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/illinois-video-gambling-self-exclusion",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/87b9738f-9c78-42e3-8be7-3536fe66db62.jpg?v=3",
+    "excerpt": "Machines would stop taking cash directly, and every voucher purchase would verify age and self-exclusion status.",
+    "lede": "Machines would stop taking cash directly, and every voucher purchase would verify age and self-exclusion status.",
+    "body": [
+      "Machines would stop taking cash directly, and every voucher purchase would verify age and self-exclusion status.",
+      "U.S.- The Illinois Gaming Board has proposed the introduction of mandatory identity checks before players can buy credits for video gambling terminals. It’s also proposed extending the state’s voluntary self-exclusion programme to around 50,000 machines in bars, petrol stations and other businesses. The proposal, unanimously approved by the board on Thursday, now goes to the General Assembly’s Joint Committee on Administrative Rules for review, a process that typically takes six months to a year and includes a public comment period.",
+      "Under the proposed rules, video gambling machines would no longer accept cash directly . Instead, players would buy vouchers at payout terminals using cash or digital payments through a video gaming account. Both methods would require identity verification to confirm that customers are at least 21 and are not registered on the self-exclusion list.",
+      "Opening a video gaming account would remain optional. Operators offering accounts would have to provide tools for setting responsible gambling limits , prevent excluded individuals from opening accounts and stop sending promotional materials to those on the list. They could also offer rewards programmes to players who have not self-excluded. The changes would introduce additional payment options and allow operators to apply player controls and anti-money laundering measures, Gaming Board Administrator Marcus Fruchter said. The board has also identified the expansion of self-exclusion coverage as a public health priority.",
+      "The Gaming Board has contracted LNW Gaming , a supplier of slot machines and table games, to carry out upgrades to connect the self-exclusion database. Fruchter said he was confident the work would be ready for deployment next year.",
+      "See also: Polymarket launches “responsible trading” features, including deposit limits and self-exclusion tools"
+    ]
+  }
+}

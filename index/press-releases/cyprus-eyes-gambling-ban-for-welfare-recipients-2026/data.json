@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cyprus-eyes-gambling-ban-for-welfare-recipients-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cyprus-eyes-gambling-ban-for-welfare-recipients-2026/data.json",
+  "title": "Cyprus eyes gambling ban for welfare recipients — CryptoCasinoMedia",
+  "description": "Lawmakers and regulators have met to explore how welfare recipients could be identified and prevented from gambling.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/e41e3e78-a5e3-482f-a306-29be4bb5f9cd.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cyprus-eyes-gambling-ban-for-welfare-recipients-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cyprus eyes gambling ban for welfare recipients",
+        "description": "Lawmakers and regulators have met to explore how welfare recipients could be identified and prevented from gambling.",
+        "datePublished": "2026-09-09T02:13:18Z",
+        "dateModified": "2026-09-09T02:13:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cyprus-eyes-gambling-ban-for-welfare-recipients-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/e41e3e78-a5e3-482f-a306-29be4bb5f9cd.jpg?v=3",
+          "caption": "Cyprus eyes gambling ban for welfare recipients",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Lawmakers and regulators have met to explore how welfare recipients could be identified and prevented from gambling. Cyprus.- Cypriot lawmakers and regulators are reportedly looking into ways to prevent recipients of the Guaranteed Minimum Income (GMI) from using welfare payments for gambling. The review has been fuelled by concerns about the use of state support funds by vulnerable households. Known locally as EEE , the GMI is a welfare benefit designed to guarantee a legal minimum income for residents whose earnings are insufficient to meet basic living costs. Similar debates over gambling with welfare payments have been heard in other jurisdictions. Brazil introduced a ban on gambling for certain welfare recipients last year. According to Cyprus Mail, members of the House Audit Committee , the Data Protection Commissioner and representatives from the Welfare Benefits Administration Service (WBAS), the Gaming & Casino Supervision Commission and the National Betting Authority (NBA) have discussed potential measures for identifying and restricting gambling among GMI beneficiaries. However, the discussions brought up a range of legal, technical and privacy challenges that could complicate enforcement. Harris Tsangarides , executive director of the Gaming and Casino Supervision Commission, said the regulator had observed increases in gambling activity around the dates when GMI payments are distributed. As a result, authorities have explored a “technical solution” that would allow beneficiary records to be cross-checked against casino membership databases . A key issue raised during the discussions was the limited access that authorities currently have to the banking information of welfare recipients. Giannis Vasiliadis , director of the WBAS, noted that available banking data can sometimes indicate potentially suspicious behaviour but does not provide sufficient evidence to conclusively determine whether transactions are linked to gambling.",
+        "dateline": "2026-09-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers and regulators have met to explore how welfare recipients could be identified and prevented from gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cyprus.- Cypriot lawmakers and regulators are reportedly looking into ways to prevent recipients of the Guaranteed Minimum Income (GMI) from using welfare payments for gambling. The review has been fuelled by concerns about the use of state support funds by vulnerable households."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cyprus eyes gambling ban for welfare recipients",
+            "item": "https://cryptocasinomedia.com/press-releases/cyprus-eyes-gambling-ban-for-welfare-recipients-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45672241",
+    "slug": "cyprus-eyes-gambling-ban-for-welfare-recipients-2026",
+    "title": "Cyprus eyes gambling ban for welfare recipients",
+    "publishedAt": "2026-09-09T02:13:18Z",
+    "modifiedAt": "2026-09-09T02:13:18Z",
+    "dateline": "2026-09-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/cyprus-eyes-gambling-ban-for-welfare-recipients",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/e41e3e78-a5e3-482f-a306-29be4bb5f9cd.jpg?v=3",
+    "excerpt": "Lawmakers and regulators have met to explore how welfare recipients could be identified and prevented from gambling.",
+    "lede": "Lawmakers and regulators have met to explore how welfare recipients could be identified and prevented from gambling.",
+    "body": [
+      "Lawmakers and regulators have met to explore how welfare recipients could be identified and prevented from gambling.",
+      "Cyprus.- Cypriot lawmakers and regulators are reportedly looking into ways to prevent recipients of the Guaranteed Minimum Income (GMI) from using welfare payments for gambling. The review has been fuelled by concerns about the use of state support funds by vulnerable households.",
+      "Known locally as EEE , the GMI is a welfare benefit designed to guarantee a legal minimum income for residents whose earnings are insufficient to meet basic living costs. Similar debates over gambling with welfare payments have been heard in other jurisdictions. Brazil introduced a ban on gambling for certain welfare recipients last year.",
+      "According to Cyprus Mail, members of the House Audit Committee , the Data Protection Commissioner and representatives from the Welfare Benefits Administration Service (WBAS), the Gaming & Casino Supervision Commission and the National Betting Authority (NBA) have discussed potential measures for identifying and restricting gambling among GMI beneficiaries. However, the discussions brought up a range of legal, technical and privacy challenges that could complicate enforcement.",
+      "Harris Tsangarides , executive director of the Gaming and Casino Supervision Commission, said the regulator had observed increases in gambling activity around the dates when GMI payments are distributed. As a result, authorities have explored a “technical solution” that would allow beneficiary records to be cross-checked against casino membership databases .",
+      "A key issue raised during the discussions was the limited access that authorities currently have to the banking information of welfare recipients. Giannis Vasiliadis , director of the WBAS, noted that available banking data can sometimes indicate potentially suspicious behaviour but does not provide sufficient evidence to conclusively determine whether transactions are linked to gambling."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gcs-tim-miller-flags-disconnect-between-regulator-and-sector-in-fras-debate-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gcs-tim-miller-flags-disconnect-between-regulator-and-sector-in-fras-debate-2026/data.json",
+  "title": "GC’s Tim Miller flags ‘disconnect’ between regulator and sector in FRAs debate — CryptoCasinoMedia",
+  "description": "On his exit from the Gambling Commission Miller said more information would be made available in September. He said he was extremely committed to finishing a number of policy changes before his departure.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gcs-tim-miller-flags-disconnect-between-regulator-and-sector-in-fras-debate-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GC’s Tim Miller flags ‘disconnect’ between regulator and sector in FRAs debate",
+        "description": "On his exit from the Gambling Commission Miller said more information would be made available in September. He said he was extremely committed to finishing a number of policy changes before his departure.",
+        "datePublished": "2026-07-02T11:57:54Z",
+        "dateModified": "2026-07-02T11:57:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gcs-tim-miller-flags-disconnect-between-regulator-and-sector-in-fras-debate-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+          "caption": "GC’s Tim Miller flags ‘disconnect’ between regulator and sector in FRAs debate",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Speaking at iGB Live on Wednesday, Gambling Commission executive director Tim Miller said the regulator’s financial risk assessment (FRA) pilot had flagged a cohort of players in arrears, which were not being picked up by operators’ current processes. “We want to focus on those,” he told the audience. Miller said there was a “disconnect” between the regulator and industry over FRAs, after significant pushback from the sector regarding the potential policy. Initially described as “rebranded affordability checks” by some in the sector, FRAs were first proposed in the Gambling Act review white paper. A pilot scheme was initiated by the Commission in August 2024. A number of tier one operators participated in the pilot, which triggered additional checks when a player’s net monthly deposit hit £500 in the first light touch check. A second phase from February 2025 lowered the net deposit to a threshold of £150 or above. In May 2025, the Gambling Commission said the vast majority of checks (97%) in the second half of the pilot had been considered “frictionless” . But a targeted attack against the policy saw the Commission in May delay its decision on fully implementing the checks.",
+        "dateline": "2026-07-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking at iGB Live on Wednesday, Gambling Commission executive director Tim Miller said the regulator’s financial risk assessment (FRA) pilot had flagged a cohort of players in arrears, which were not being picked up by operators’ current processes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“We want to focus on those,” he told the audience. Miller said there was a “disconnect” between the regulator and industry over FRAs, after significant pushback from the sector regarding the potential policy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GC’s Tim Miller flags ‘disconnect’ between regulator and sector in FRAs debate",
+            "item": "https://cryptocasinomedia.com/press-releases/gcs-tim-miller-flags-disconnect-between-regulator-and-sector-in-fras-debate-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-90740620",
+    "slug": "gcs-tim-miller-flags-disconnect-between-regulator-and-sector-in-fras-debate-2026",
+    "title": "GC’s Tim Miller flags ‘disconnect’ between regulator and sector in FRAs debate",
+    "publishedAt": "2026-07-02T11:57:54Z",
+    "modifiedAt": "2026-07-02T11:57:54Z",
+    "dateline": "2026-07-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/gambing-commission-tim-miller-disconnect-on-fras/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+    "excerpt": "On his exit from the Gambling Commission Miller said more information would be made available in September. He said he was extremely committed to finishing a number of policy changes before his departure.",
+    "lede": "Speaking at iGB Live on Wednesday, Gambling Commission executive director Tim Miller said the regulator’s financial risk assessment (FRA) pilot had flagged a cohort of players in arrears, which were not being picked up by operators’ current processes.",
+    "body": [
+      "Speaking at iGB Live on Wednesday, Gambling Commission executive director Tim Miller said the regulator’s financial risk assessment (FRA) pilot had flagged a cohort of players in arrears, which were not being picked up by operators’ current processes.",
+      "“We want to focus on those,” he told the audience. Miller said there was a “disconnect” between the regulator and industry over FRAs, after significant pushback from the sector regarding the potential policy.",
+      "Initially described as “rebranded affordability checks” by some in the sector, FRAs were first proposed in the Gambling Act review white paper. A pilot scheme was initiated by the Commission in August 2024.",
+      "A number of tier one operators participated in the pilot, which triggered additional checks when a player’s net monthly deposit hit £500 in the first light touch check. A second phase from February 2025 lowered the net deposit to a threshold of £150 or above.",
+      "In May 2025, the Gambling Commission said the vast majority of checks (97%) in the second half of the pilot had been considered “frictionless” .",
+      "But a targeted attack against the policy saw the Commission in May delay its decision on fully implementing the checks."
+    ]
+  }
+}

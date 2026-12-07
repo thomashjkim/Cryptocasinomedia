@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/data.json",
+  "title": "Sudden Change on Prediction Markets Puts Them at Odds with Traders — CryptoCasinoMedia",
+  "description": "Turns out, quite a few people like American odds. ProphetX sent an announcement this week to the traders who subscribe to the prediction exchange’s Discord channel. It was almost identical to an email traders received Sunday afternoon. American odds, the forma",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Prediction-Markets_percentages.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sudden Change on Prediction Markets Puts Them at Odds with Traders",
+        "description": "Turns out, quite a few people like American odds. ProphetX sent an announcement this week to the traders who subscribe to the prediction exchange’s Discord channel. It was almost identical to an email traders received Sunday afternoon. American odds, the forma",
+        "datePublished": "2026-09-04T11:50:42Z",
+        "dateModified": "2026-09-04T11:50:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Prediction-Markets_percentages.jpg?v=3",
+          "caption": "Sudden Change on Prediction Markets Puts Them at Odds with Traders",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Turns out, quite a few people like American odds . American odds, the format most U.S. sportsbooks use, is no longer an available option on the sports-centric prediction market . Instead, when traders opened the app as of Monday, they began to see percentages listed under point spreads, moneylines, totals, and props. By the reaction ProphetX received from some customers, you would have thought a player they bet on just left the game early with an injury. “Give me American odds back,” one trader posted on Discord. “Does anyone know of an extension that changes the odds for you?,” asked another. “Will you ever add American odds back?,” wondered a user on X after the operator posted about its upcoming 2.0 version",
+        "dateline": "2026-09-04 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Turns out, quite a few people like American odds ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "American odds, the format most U.S. sportsbooks use, is no longer an available option on the sports-centric prediction market . Instead, when traders opened the app as of Monday, they began to see percentages listed under point spreads, moneylines, totals, and props."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sudden Change on Prediction Markets Puts Them at Odds with Traders",
+            "item": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-19039525",
+    "slug": "sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026",
+    "title": "Sudden Change on Prediction Markets Puts Them at Odds with Traders",
+    "publishedAt": "2026-09-04T11:50:42Z",
+    "modifiedAt": "2026-09-04T11:50:42Z",
+    "dateline": "2026-09-04 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195019/prediction-markets-odds-format",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Prediction-Markets_percentages.jpg?v=3",
+    "excerpt": "Turns out, quite a few people like American odds. ProphetX sent an announcement this week to the traders who subscribe to the prediction exchange’s Discord channel. It was almost identical to an email traders received Sunday afternoon. American odds, the forma",
+    "lede": "Turns out, quite a few people like American odds .",
+    "body": [
+      "Turns out, quite a few people like American odds .",
+      "American odds, the format most U.S. sportsbooks use, is no longer an available option on the sports-centric prediction market . Instead, when traders opened the app as of Monday, they began to see percentages listed under point spreads, moneylines, totals, and props.",
+      "By the reaction ProphetX received from some customers, you would have thought a player they bet on just left the game early with an injury.",
+      "“Give me American odds back,” one trader posted on Discord.",
+      "“Does anyone know of an extension that changes the odds for you?,” asked another.",
+      "“Will you ever add American odds back?,” wondered a user on X after the operator posted about its upcoming 2.0 version"
+    ]
+  }
+}

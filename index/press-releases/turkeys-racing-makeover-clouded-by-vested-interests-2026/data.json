@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/turkeys-racing-makeover-clouded-by-vested-interests-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/turkeys-racing-makeover-clouded-by-vested-interests-2026/data.json",
+  "title": "Turkey’s racing makeover clouded by vested interests — CryptoCasinoMedia",
+  "description": "The new commercial structure applied to Turkish horseracing has come under scrutiny, as concerns are raised on a squeeze of commission fees, and conflicts of interest on ownership. This year will see a strategic shift for Turkish racing, as the sport looks to ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Turkish_Lira-e1786352944979.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/turkeys-racing-makeover-clouded-by-vested-interests-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Turkey’s racing makeover clouded by vested interests",
+        "description": "The new commercial structure applied to Turkish horseracing has come under scrutiny, as concerns are raised on a squeeze of commission fees, and conflicts of interest on ownership. This year will see a strategic shift for Turkish racing, as the sport looks to ",
+        "datePublished": "2026-08-10T08:00:00Z",
+        "dateModified": "2026-08-10T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/turkeys-racing-makeover-clouded-by-vested-interests-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Turkish_Lira-e1786352944979.jpg?v=3",
+          "caption": "Turkey’s racing makeover clouded by vested interests",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The new commercial structure applied to Turkish horseracing has come under scrutiny, as concerns are raised on a squeeze of commission fees, and conflicts of interest on ownership. This year will see a strategic shift for Turkish racing, as the sport looks to revitalise its commercial structure, with ownership of the pari-mutuel wagering system transferred to United Racing Şans Oyunları . United Racing had secured a 10-year contract granted by the Türkiye Wealth Fund (TVF) to manage a new pari-mutuel wagering system for the races/fixtures of Türkiye Jokey Kulübü (TJK) . The Türkiye Wealth Fund serves as the principal economic project of President Recep Tayyip Erdoğan and the AKP government . Established in 2016, TVF controls a portfolio of strategic investments authorised by AKP including Turkish Airlines , Türk Telekom , Turkcell , Ziraat Bank , Halkbank , BOTAŞ Gas and TPAO infrastructure. In 2019, TVF took majority ownership rights of Jokey Kulübü, on the mandate to overhaul and improve the economic performance and structure of the operating company of Turkish racing since 1950. The arrangement has not seen Turkey privatize horseracing itself. The statutory rights remain under state control through TVF, while United Racing has been entrusted with operating the betting system and expanding its commercial reach.",
+        "dateline": "2026-08-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new commercial structure applied to Turkish horseracing has come under scrutiny, as concerns are raised on a squeeze of commission fees, and conflicts of interest on ownership."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This year will see a strategic shift for Turkish racing, as the sport looks to revitalise its commercial structure, with ownership of the pari-mutuel wagering system transferred to United Racing Şans Oyunları ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Turkey’s racing makeover clouded by vested interests",
+            "item": "https://cryptocasinomedia.com/press-releases/turkeys-racing-makeover-clouded-by-vested-interests-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65878450",
+    "slug": "turkeys-racing-makeover-clouded-by-vested-interests-2026",
+    "title": "Turkey’s racing makeover clouded by vested interests",
+    "publishedAt": "2026-08-10T08:00:00Z",
+    "modifiedAt": "2026-08-10T08:00:00Z",
+    "dateline": "2026-08-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sport-business/horseracing/2026/08/10/turkey-racing-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Turkish_Lira-e1786352944979.jpg?v=3",
+    "excerpt": "The new commercial structure applied to Turkish horseracing has come under scrutiny, as concerns are raised on a squeeze of commission fees, and conflicts of interest on ownership. This year will see a strategic shift for Turkish racing, as the sport looks to ",
+    "lede": "The new commercial structure applied to Turkish horseracing has come under scrutiny, as concerns are raised on a squeeze of commission fees, and conflicts of interest on ownership.",
+    "body": [
+      "The new commercial structure applied to Turkish horseracing has come under scrutiny, as concerns are raised on a squeeze of commission fees, and conflicts of interest on ownership.",
+      "This year will see a strategic shift for Turkish racing, as the sport looks to revitalise its commercial structure, with ownership of the pari-mutuel wagering system transferred to United Racing Şans Oyunları .",
+      "United Racing had secured a 10-year contract granted by the Türkiye Wealth Fund (TVF) to manage a new pari-mutuel wagering system for the races/fixtures of Türkiye Jokey Kulübü (TJK) .",
+      "The Türkiye Wealth Fund serves as the principal economic project of President Recep Tayyip Erdoğan and the AKP government . Established in 2016, TVF controls a portfolio of strategic investments authorised by AKP including Turkish Airlines , Türk Telekom , Turkcell , Ziraat Bank , Halkbank , BOTAŞ Gas and TPAO infrastructure.",
+      "In 2019, TVF took majority ownership rights of Jokey Kulübü, on the mandate to overhaul and improve the economic performance and structure of the operating company of Turkish racing since 1950.",
+      "The arrangement has not seen Turkey privatize horseracing itself. The statutory rights remain under state control through TVF, while United Racing has been entrusted with operating the betting system and expanding its commercial reach."
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-sues-massachusetts-as-kalshi-faces-statewide-sports-markets-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-sues-massachusetts-as-kalshi-faces-statewide-sports-markets-ban-2026/data.json",
+  "title": "Polymarket Sues Massachusetts as Kalshi Faces Statewide Sports Markets Ban — CryptoCasinoMedia",
+  "description": "As Kalshi blocks Massachusetts users, Polymarket is escalating the battle to the federal court, claiming state gambling laws can’t touch CFTC-regulated prediction markets. Polymarket has sued Massachusetts in federal court, arguing the state has no authority t",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/boston-massachusetts-skyline-prediction-markets-110207.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-sues-massachusetts-as-kalshi-faces-statewide-sports-markets-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket Sues Massachusetts as Kalshi Faces Statewide Sports Markets Ban",
+        "description": "As Kalshi blocks Massachusetts users, Polymarket is escalating the battle to the federal court, claiming state gambling laws can’t touch CFTC-regulated prediction markets. Polymarket has sued Massachusetts in federal court, arguing the state has no authority t",
+        "datePublished": "2026-02-09T15:50:05Z",
+        "dateModified": "2026-02-09T15:50:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-sues-massachusetts-as-kalshi-faces-statewide-sports-markets-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/boston-massachusetts-skyline-prediction-markets-110207.jpg?v=3",
+          "caption": "Polymarket Sues Massachusetts as Kalshi Faces Statewide Sports Markets Ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "As Kalshi blocks Massachusetts users, Polymarket is escalating the battle to the federal court, claiming state gambling laws can’t touch CFTC-regulated prediction markets. Polymarket has sued Massachusetts in federal court, arguing the state has no authority to block its prediction market platform — just days after regulators forced Kalshi to geofence residents from similar sports contracts. Massachusetts Attorney General Andrea Joy Campbell has already succeeded in stopping Kalshi from offering them in the state while its appeal remains pending. Polymarket filed the lawsuit on Monday in the U.S. District Court for the District of Massachusetts. The company argues that federal law takes precedence over state gaming laws. It says the Commodity Futures Trading Commission (CFTC), through the Commodity Exchange Act (CEA), has exclusive authority to regulate those contracts. In the complaint, Polymarket describes sports prediction markets as federally regulated “swaps.” It argues that even if the contracts resemble gambling, Congress explicitly gave the CFTC the power to decide whether to allow or prohibit them. The CFTC has not banned these contracts, which the company says effectively permits their operation nationwide. Polymarket also argues that federal law fully “occupies the field” of swaps and futures regulation, leaving no room for state intervention. The filing warns that allowing Massachusetts to act could open the door for all 50 states to impose their own rules on federally approved exchanges, undermining what it calls Congress’s goal of maintaining uniform national markets.",
+        "dateline": "2026-02-09 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As Kalshi blocks Massachusetts users, Polymarket is escalating the battle to the federal court, claiming state gambling laws can’t touch CFTC-regulated prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Polymarket has sued Massachusetts in federal court, arguing the state has no authority to block its prediction market platform — just days after regulators forced Kalshi to geofence residents from similar sports contracts. Massachusetts Attorney General Andrea Joy Campbell has already succeeded in stopping Kalshi from offering them in the state while its appeal remains pending."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket Sues Massachusetts as Kalshi Faces Statewide Sports Markets Ban",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-sues-massachusetts-as-kalshi-faces-statewide-sports-markets-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34752327",
+    "slug": "polymarket-sues-massachusetts-as-kalshi-faces-statewide-sports-markets-ban-2026",
+    "title": "Polymarket Sues Massachusetts as Kalshi Faces Statewide Sports Markets Ban",
+    "publishedAt": "2026-02-09T15:50:05Z",
+    "modifiedAt": "2026-02-09T15:50:05Z",
+    "dateline": "2026-02-09 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110203/polymarket-lawsuit-massachusetts-kalshi-sports-markets-ban",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/boston-massachusetts-skyline-prediction-markets-110207.jpg?v=3",
+    "excerpt": "As Kalshi blocks Massachusetts users, Polymarket is escalating the battle to the federal court, claiming state gambling laws can’t touch CFTC-regulated prediction markets. Polymarket has sued Massachusetts in federal court, arguing the state has no authority t",
+    "lede": "As Kalshi blocks Massachusetts users, Polymarket is escalating the battle to the federal court, claiming state gambling laws can’t touch CFTC-regulated prediction markets.",
+    "body": [
+      "As Kalshi blocks Massachusetts users, Polymarket is escalating the battle to the federal court, claiming state gambling laws can’t touch CFTC-regulated prediction markets.",
+      "Polymarket has sued Massachusetts in federal court, arguing the state has no authority to block its prediction market platform — just days after regulators forced Kalshi to geofence residents from similar sports contracts. Massachusetts Attorney General Andrea Joy Campbell has already succeeded in stopping Kalshi from offering them in the state while its appeal remains pending.",
+      "Polymarket filed the lawsuit on Monday in the U.S. District Court for the District of Massachusetts. The company argues that federal law takes precedence over state gaming laws. It says the Commodity Futures Trading Commission (CFTC), through the Commodity Exchange Act (CEA), has exclusive authority to regulate those contracts.",
+      "In the complaint, Polymarket describes sports prediction markets as federally regulated “swaps.” It argues that even if the contracts resemble gambling, Congress explicitly gave the CFTC the power to decide whether to allow or prohibit them. The CFTC has not banned these contracts, which the company says effectively permits their operation nationwide.",
+      "Polymarket also argues that federal law fully “occupies the field” of swaps and futures regulation, leaving no room for state intervention.",
+      "The filing warns that allowing Massachusetts to act could open the door for all 50 states to impose their own rules on federally approved exchanges, undermining what it calls Congress’s goal of maintaining uniform national markets."
+    ]
+  }
+}

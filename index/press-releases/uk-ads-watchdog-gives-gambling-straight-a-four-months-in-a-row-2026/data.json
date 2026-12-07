@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-ads-watchdog-gives-gambling-straight-a-four-months-in-a-row-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-ads-watchdog-gives-gambling-straight-a-four-months-in-a-row-2026/data.json",
+  "title": "UK ads watchdog gives gambling straight-A four months in a row — CryptoCasinoMedia",
+  "description": "All things considered, the UK licensed gambling sector seems to have kept on the good side of the Advertising Standards Authority (ASA). As its name suggests, the ASA is responsible for monitoring marketing and advertising standards compliance, especially acro",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Good-performance.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-ads-watchdog-gives-gambling-straight-a-four-months-in-a-row-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK ads watchdog gives gambling straight-A four months in a row",
+        "description": "All things considered, the UK licensed gambling sector seems to have kept on the good side of the Advertising Standards Authority (ASA). As its name suggests, the ASA is responsible for monitoring marketing and advertising standards compliance, especially acro",
+        "datePublished": "2026-07-23T14:53:25Z",
+        "dateModified": "2026-07-23T14:53:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-ads-watchdog-gives-gambling-straight-a-four-months-in-a-row-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Good-performance.jpg?v=3",
+          "caption": "UK ads watchdog gives gambling straight-A four months in a row",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "All things considered, the UK licensed gambling sector seems to have kept on the good side of the Advertising Standards Authority (ASA). As its name suggests, the ASA is responsible for monitoring marketing and advertising standards compliance, especially across digital platforms. The authority has now released a glimpse into how well those standards are being followed by both the alcohol and gambling sector, focusing on the period between July and November 2025. In addition, the snapshot is also a way for the regulator to flex its oversight capabilities which were significantly strengthened over the last 12 months with the roll out of its Active Ad Monitoring system powered by Artificial Intelligence. Thanks to the improvement, the regulator was able to capture around 13,000 unique paid-for and organic ads across the alcohol and gambling sectors within the period described above, flagging down any potential breaches where a person or people under the age of 25 are featured. The results were positive overall. A total of 86.7% of alcohol ads were in the green, 10.8% were marked as possible breaches, while 2.5% were definitely a compliance failure.",
+        "dateline": "2026-07-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All things considered, the UK licensed gambling sector seems to have kept on the good side of the Advertising Standards Authority (ASA)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As its name suggests, the ASA is responsible for monitoring marketing and advertising standards compliance, especially across digital platforms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK ads watchdog gives gambling straight-A four months in a row",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-ads-watchdog-gives-gambling-straight-a-four-months-in-a-row-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80798820",
+    "slug": "uk-ads-watchdog-gives-gambling-straight-a-four-months-in-a-row-2026",
+    "title": "UK ads watchdog gives gambling straight-A four months in a row",
+    "publishedAt": "2026-07-23T14:53:25Z",
+    "modifiedAt": "2026-07-23T14:53:25Z",
+    "dateline": "2026-07-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/07/23/gambling-ads-uk/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Good-performance.jpg?v=3",
+    "excerpt": "All things considered, the UK licensed gambling sector seems to have kept on the good side of the Advertising Standards Authority (ASA). As its name suggests, the ASA is responsible for monitoring marketing and advertising standards compliance, especially acro",
+    "lede": "All things considered, the UK licensed gambling sector seems to have kept on the good side of the Advertising Standards Authority (ASA).",
+    "body": [
+      "All things considered, the UK licensed gambling sector seems to have kept on the good side of the Advertising Standards Authority (ASA).",
+      "As its name suggests, the ASA is responsible for monitoring marketing and advertising standards compliance, especially across digital platforms.",
+      "The authority has now released a glimpse into how well those standards are being followed by both the alcohol and gambling sector, focusing on the period between July and November 2025.",
+      "In addition, the snapshot is also a way for the regulator to flex its oversight capabilities which were significantly strengthened over the last 12 months with the roll out of its Active Ad Monitoring system powered by Artificial Intelligence.",
+      "Thanks to the improvement, the regulator was able to capture around 13,000 unique paid-for and organic ads across the alcohol and gambling sectors within the period described above, flagging down any potential breaches where a person or people under the age of 25 are featured.",
+      "The results were positive overall. A total of 86.7% of alcohol ads were in the green, 10.8% were marked as possible breaches, while 2.5% were definitely a compliance failure."
+    ]
+  }
+}

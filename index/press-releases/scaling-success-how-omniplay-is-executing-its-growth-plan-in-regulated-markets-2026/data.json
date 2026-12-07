@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/scaling-success-how-omniplay-is-executing-its-growth-plan-in-regulated-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/scaling-success-how-omniplay-is-executing-its-growth-plan-in-regulated-markets-2026/data.json",
+  "title": "Scaling success: How OMNIPLAY is executing its growth plan in regulated markets — CryptoCasinoMedia",
+  "description": "Expanding into new regulated markets presents suppliers with challenges around localisation, scaling and maintaining consistent performance across different player audiences. OMNIPLAY tells iGamingBusiness how it plans to build on its success in the Philippine",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/omniplay-top.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/scaling-success-how-omniplay-is-executing-its-growth-plan-in-regulated-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Scaling success: How OMNIPLAY is executing its growth plan in regulated markets",
+        "description": "Expanding into new regulated markets presents suppliers with challenges around localisation, scaling and maintaining consistent performance across different player audiences. OMNIPLAY tells iGamingBusiness how it plans to build on its success in the Philippine",
+        "datePublished": "2026-05-20T08:04:29Z",
+        "dateModified": "2026-05-20T08:04:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/scaling-success-how-omniplay-is-executing-its-growth-plan-in-regulated-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/omniplay-top.jpg?v=3",
+          "caption": "Scaling success: How OMNIPLAY is executing its growth plan in regulated markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The burgeoning Philippines online gaming market is firmly on the radar of operators with international businesses and ambitions. Last year, for the first time, online platforms in the country yielded more than half of the Philippines’ total gambling revenues . Despite expectations of consolidation , explosive domestic growth means an increasing number of investors from Europe and elsewhere are looking east to a country that is set to confirm its status as Asia’s second-biggest gambling market. Such momentum, though, can also be exported from east to west. Indeed, that is what Philippines-based OMNIPLAY is trying to prove as it takes its first steps towards cracking Europe and North America. At home, the fast-growing iGaming content provider’s certified slot games are live across the country’s major platforms with more than 20 operators on board, while several of its top titles consistently feature in high-traffic positions. However, the hurdles associated with these ambitions are obvious. Breaking into mature, regulated gaming markets is difficult enough. Replicating that success in multiple jurisdictions is an even greater challenge, particularly in an industry where player behaviour, regulatory requirements and operator expectations vary significantly from market to market.",
+        "dateline": "2026-05-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The burgeoning Philippines online gaming market is firmly on the radar of operators with international businesses and ambitions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last year, for the first time, online platforms in the country yielded more than half of the Philippines’ total gambling revenues . Despite expectations of consolidation , explosive domestic growth means an increasing number of investors from Europe and elsewhere are looking east to a country that is set to confirm its status as Asia’s second-biggest gambling market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Scaling success: How OMNIPLAY is executing its growth plan in regulated markets",
+            "item": "https://cryptocasinomedia.com/press-releases/scaling-success-how-omniplay-is-executing-its-growth-plan-in-regulated-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86490405",
+    "slug": "scaling-success-how-omniplay-is-executing-its-growth-plan-in-regulated-markets-2026",
+    "title": "Scaling success: How OMNIPLAY is executing its growth plan in regulated markets",
+    "publishedAt": "2026-05-20T08:04:29Z",
+    "modifiedAt": "2026-05-20T08:04:29Z",
+    "dateline": "2026-05-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/omniplay-executing-growth-plan-regulated-markets/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/omniplay-top.jpg?v=3",
+    "excerpt": "Expanding into new regulated markets presents suppliers with challenges around localisation, scaling and maintaining consistent performance across different player audiences. OMNIPLAY tells iGamingBusiness how it plans to build on its success in the Philippine",
+    "lede": "The burgeoning Philippines online gaming market is firmly on the radar of operators with international businesses and ambitions.",
+    "body": [
+      "The burgeoning Philippines online gaming market is firmly on the radar of operators with international businesses and ambitions.",
+      "Last year, for the first time, online platforms in the country yielded more than half of the Philippines’ total gambling revenues . Despite expectations of consolidation , explosive domestic growth means an increasing number of investors from Europe and elsewhere are looking east to a country that is set to confirm its status as Asia’s second-biggest gambling market.",
+      "Such momentum, though, can also be exported from east to west. Indeed, that is what Philippines-based OMNIPLAY is trying to prove as it takes its first steps towards cracking Europe and North America.",
+      "At home, the fast-growing iGaming content provider’s certified slot games are live across the country’s major platforms with more than 20 operators on board, while several of its top titles consistently feature in high-traffic positions.",
+      "However, the hurdles associated with these ambitions are obvious.",
+      "Breaking into mature, regulated gaming markets is difficult enough. Replicating that success in multiple jurisdictions is an even greater challenge, particularly in an industry where player behaviour, regulatory requirements and operator expectations vary significantly from market to market."
+    ]
+  }
+}

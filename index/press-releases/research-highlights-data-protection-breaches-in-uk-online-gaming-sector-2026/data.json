@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/research-highlights-data-protection-breaches-in-uk-online-gaming-sector-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/research-highlights-data-protection-breaches-in-uk-online-gaming-sector-2026/data.json",
+  "title": "Research highlights data protection breaches in UK online gaming sector — CryptoCasinoMedia",
+  "description": "The study alleges that 86 per cent of Gambling Commission-licensed websites breached General Data Protection Regulation (GDPR) requirements.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/a3bf42bd-964f-4d7a-9281-15fd0736ed0a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/research-highlights-data-protection-breaches-in-uk-online-gaming-sector-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Research highlights data protection breaches in UK online gaming sector",
+        "description": "The study alleges that 86 per cent of Gambling Commission-licensed websites breached General Data Protection Regulation (GDPR) requirements.",
+        "datePublished": "2026-09-21T19:23:12Z",
+        "dateModified": "2026-09-21T19:23:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/research-highlights-data-protection-breaches-in-uk-online-gaming-sector-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/a3bf42bd-964f-4d7a-9281-15fd0736ed0a.jpg?v=3",
+          "caption": "Research highlights data protection breaches in UK online gaming sector",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The study alleges that 86 per cent of Gambling Commission-licensed websites breached General Data Protection Regulation (GDPR) requirements. UK.- New research from Swansea University’s Gambling Research, Education and Treatment (GREAT) Centre claims to have found widespread data protection failings across the UK’s online gambling sector. The study found 86 per cent of Gambling Commission-licensed websites allegedly operating in breach of General Data Protection Regulation (GDPR) requirements. According to the findings, 67 per cent of sites began gathering personally identifiable information before consent had been granted, transmitting unique user identifiers to third-party analytics and marketing services. Meanwhile, 24 per cent of websites provided no option for users to refuse tracking, including 2 per cent that displayed no consent banner at all. The audit also found that only 29 per cent of consent banners allowed users to reject tracking as easily as they could accept it. On some gambling websites, users were required to make as many as 15 clicks to decline tracking technologies. Researchers said the majority of websites relied on so-called “dark patterns” , interface designs intended to influence user behaviour towards less privacy-friendly choices. Common practices included visually highlighting the accept button, a tactic observed on 60 per cent of sites, hiding the reject option behind an additional menu layer on 47 per cent of sites, and pre-selecting settings that favoured data collection on 29 per cent of sites. The research team also conducted an experiment involving 615 UK online gamblers to assess how different consent banner designs affected user decision-making. Participants were shown a simulated betting website featuring one of six consent banner formats.",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The study alleges that 86 per cent of Gambling Commission-licensed websites breached General Data Protection Regulation (GDPR) requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- New research from Swansea University’s Gambling Research, Education and Treatment (GREAT) Centre claims to have found widespread data protection failings across the UK’s online gambling sector. The study found 86 per cent of Gambling Commission-licensed websites allegedly operating in breach of General Data Protection Regulation (GDPR) requirements."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Research highlights data protection breaches in UK online gaming sector",
+            "item": "https://cryptocasinomedia.com/press-releases/research-highlights-data-protection-breaches-in-uk-online-gaming-sector-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43692917",
+    "slug": "research-highlights-data-protection-breaches-in-uk-online-gaming-sector-2026",
+    "title": "Research highlights data protection breaches in UK online gaming sector",
+    "publishedAt": "2026-09-21T19:23:12Z",
+    "modifiedAt": "2026-09-21T19:23:12Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/research-highlights-data-protection-breaches-in-uk-online-gaming-sector",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/a3bf42bd-964f-4d7a-9281-15fd0736ed0a.jpg?v=3",
+    "excerpt": "The study alleges that 86 per cent of Gambling Commission-licensed websites breached General Data Protection Regulation (GDPR) requirements.",
+    "lede": "The study alleges that 86 per cent of Gambling Commission-licensed websites breached General Data Protection Regulation (GDPR) requirements.",
+    "body": [
+      "The study alleges that 86 per cent of Gambling Commission-licensed websites breached General Data Protection Regulation (GDPR) requirements.",
+      "UK.- New research from Swansea University’s Gambling Research, Education and Treatment (GREAT) Centre claims to have found widespread data protection failings across the UK’s online gambling sector. The study found 86 per cent of Gambling Commission-licensed websites allegedly operating in breach of General Data Protection Regulation (GDPR) requirements.",
+      "According to the findings, 67 per cent of sites began gathering personally identifiable information before consent had been granted, transmitting unique user identifiers to third-party analytics and marketing services. Meanwhile, 24 per cent of websites provided no option for users to refuse tracking, including 2 per cent that displayed no consent banner at all.",
+      "The audit also found that only 29 per cent of consent banners allowed users to reject tracking as easily as they could accept it. On some gambling websites, users were required to make as many as 15 clicks to decline tracking technologies.",
+      "Researchers said the majority of websites relied on so-called “dark patterns” , interface designs intended to influence user behaviour towards less privacy-friendly choices. Common practices included visually highlighting the accept button, a tactic observed on 60 per cent of sites, hiding the reject option behind an additional menu layer on 47 per cent of sites, and pre-selecting settings that favoured data collection on 29 per cent of sites.",
+      "The research team also conducted an experiment involving 615 UK online gamblers to assess how different consent banner designs affected user decision-making. Participants were shown a simulated betting website featuring one of six consent banner formats."
+    ]
+  }
+}

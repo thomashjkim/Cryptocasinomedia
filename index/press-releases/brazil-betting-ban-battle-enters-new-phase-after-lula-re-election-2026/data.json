@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-battle-enters-new-phase-after-lula-re-election-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-battle-enters-new-phase-after-lula-re-election-2026/data.json",
+  "title": "Brazil betting ban battle enters new phase after Lula re-election — CryptoCasinoMedia",
+  "description": "The sector believed that Flávio Bolsonaro would win and was already negotiating with the candidate’s interlocutors to revise Provisional Measure 1,394.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-battle-enters-new-phase-after-lula-re-election-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil betting ban battle enters new phase after Lula re-election",
+        "description": "The sector believed that Flávio Bolsonaro would win and was already negotiating with the candidate’s interlocutors to revise Provisional Measure 1,394.",
+        "datePublished": "2026-10-26T09:29:58Z",
+        "dateModified": "2026-10-26T09:29:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-battle-enters-new-phase-after-lula-re-election-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula.jpg?v=3",
+          "caption": "Brazil betting ban battle enters new phase after Lula re-election",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Superior Electoral Court (TSE) of Brazil officially confirmed Lula’s re-election as the nation’s president on Sunday. He reached almost 52% of the votes, against just over 48% for Flávio Bolsonaro. The small difference, of just over 4.3 million votes, demonstrates how close the contest was. Lula’s anti-betting stance helped pave the way for the publication of MP 1,394, which banned gambling. Lula may feel strengthened by the result of the polls and continue to criticise the betting sector. His campaign team even stated that the election would be a plebiscite for or against betting. The fight begins again this Monday to reverse the provisional measure on two fronts: the Supreme Federal Court (STF) and the National Congress. After the enactment of Provisional Measure 1,394, Lula spent days stressing that the ban on bets was focused on protecting indebted families.",
+        "dateline": "2026-10-26 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Superior Electoral Court (TSE) of Brazil officially confirmed Lula’s re-election as the nation’s president on Sunday."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "He reached almost 52% of the votes, against just over 48% for Flávio Bolsonaro. The small difference, of just over 4.3 million votes, demonstrates how close the contest was."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil betting ban battle enters new phase after Lula re-election",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-battle-enters-new-phase-after-lula-re-election-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70563986",
+    "slug": "brazil-betting-ban-battle-enters-new-phase-after-lula-re-election-2026",
+    "title": "Brazil betting ban battle enters new phase after Lula re-election",
+    "publishedAt": "2026-10-26T09:29:58Z",
+    "modifiedAt": "2026-10-26T09:29:58Z",
+    "dateline": "2026-10-26 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazil-betting-ban-battle-enters-new-phase-lula-re-election/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula.jpg?v=3",
+    "excerpt": "The sector believed that Flávio Bolsonaro would win and was already negotiating with the candidate’s interlocutors to revise Provisional Measure 1,394.",
+    "lede": "The Superior Electoral Court (TSE) of Brazil officially confirmed Lula’s re-election as the nation’s president on Sunday.",
+    "body": [
+      "The Superior Electoral Court (TSE) of Brazil officially confirmed Lula’s re-election as the nation’s president on Sunday.",
+      "He reached almost 52% of the votes, against just over 48% for Flávio Bolsonaro. The small difference, of just over 4.3 million votes, demonstrates how close the contest was.",
+      "Lula’s anti-betting stance helped pave the way for the publication of MP 1,394, which banned gambling.",
+      "Lula may feel strengthened by the result of the polls and continue to criticise the betting sector. His campaign team even stated that the election would be a plebiscite for or against betting.",
+      "The fight begins again this Monday to reverse the provisional measure on two fronts: the Supreme Federal Court (STF) and the National Congress.",
+      "After the enactment of Provisional Measure 1,394, Lula spent days stressing that the ban on bets was focused on protecting indebted families."
+    ]
+  }
+}

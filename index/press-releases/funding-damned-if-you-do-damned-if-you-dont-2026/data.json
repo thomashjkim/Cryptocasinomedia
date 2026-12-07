@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/funding-damned-if-you-do-damned-if-you-dont-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/funding-damned-if-you-do-damned-if-you-dont-2026/data.json",
+  "title": "Funding: Damned if you do, damned if you don’t — CryptoCasinoMedia",
+  "description": "Jon Bruford explores the argument against industry-funded gambling harms research.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-karola-g-4968384-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/funding-damned-if-you-do-damned-if-you-dont-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Funding: Damned if you do, damned if you don’t",
+        "description": "Jon Bruford explores the argument against industry-funded gambling harms research.",
+        "datePublished": "2026-09-23T11:26:42Z",
+        "dateModified": "2026-09-23T11:26:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/funding-damned-if-you-do-damned-if-you-dont-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-karola-g-4968384-scaled.jpg?v=3",
+          "caption": "Funding: Damned if you do, damned if you don’t",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Funding – for lots of things, but specifically for gambling addiction research and treatment – is a really thorny problem. I mean, it isn’t, or it shouldn’t be. But the reality is very different. I remember seeing, with my own innocent eyes, a critic of the industry on Twitter (when it still was) saying how the industry should be paying toward research and treatment for gambling addiction. One week later, the same critic was saying how the industry should not be allowed anywhere near funding for treatment or research. Dawg, make your mind up. This is not a topic that needs emotional reactions, it needs hard logic. Or at least consistent logic. Or… well, any logic, because what I read was just bonkers. It’s 2026, and it’s pretty easy to distance a contribution from the actual end goal or programme. It’s genuinely really simple to do. A donation, or contribution, can be given to an organisation for a specific reason; say, to research the occurrence of gambling addiction in the disabled population. Then the group that’s given the money steps away and waits for the research to be done and published, probably a few years later. Why on earth would anyone think that the gambling industry would even want to influence such research? I can’t think of much research that the industry even could influence. One of the main reasons the industry must be involved in research and treatment is, bluntly, we have all the data . Another reason, our critics could and probably should argue is that we may have been a contributing factor to the player’s problems (ignoring a plea for self exclusion, marketing to players that have self-excluded – you know what I’m talking about…). If that’s the case, why on earth should we not be a part of finding out all we can about the problem? There is very little funding, generally, for gambling addiction treatment, and it is sometimes lumped in with other addiction treatment despite having relatively little commonality with, say, drug abuse. Although, oddly enough, drug abuse can be a significant contributor to gambling addiction, it doesn’t mean the two things require the same kinds of treatment.",
+        "dateline": "2026-09-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Funding – for lots of things, but specifically for gambling addiction research and treatment – is a really thorny problem. I mean, it isn’t, or it shouldn’t be. But the reality is very different."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I remember seeing, with my own innocent eyes, a critic of the industry on Twitter (when it still was) saying how the industry should be paying toward research and treatment for gambling addiction. One week later, the same critic was saying how the industry should not be allowed anywhere near funding for treatment or research. Dawg, make your mind up. This is not a topic that needs emotional reactions, it needs hard logic. Or at least consistent logic. Or… well, any logic, because what I read was just bonkers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Funding: Damned if you do, damned if you don’t",
+            "item": "https://cryptocasinomedia.com/press-releases/funding-damned-if-you-do-damned-if-you-dont-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53040340",
+    "slug": "funding-damned-if-you-do-damned-if-you-dont-2026",
+    "title": "Funding: Damned if you do, damned if you don’t",
+    "publishedAt": "2026-09-23T11:26:42Z",
+    "modifiedAt": "2026-09-23T11:26:42Z",
+    "dateline": "2026-09-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/responsible-gambling/gambling-funding-damned-if-you-do-damned-if-you-dont/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-karola-g-4968384-scaled.jpg?v=3",
+    "excerpt": "Jon Bruford explores the argument against industry-funded gambling harms research.",
+    "lede": "Funding – for lots of things, but specifically for gambling addiction research and treatment – is a really thorny problem. I mean, it isn’t, or it shouldn’t be. But the reality is very different.",
+    "body": [
+      "Funding – for lots of things, but specifically for gambling addiction research and treatment – is a really thorny problem. I mean, it isn’t, or it shouldn’t be. But the reality is very different.",
+      "I remember seeing, with my own innocent eyes, a critic of the industry on Twitter (when it still was) saying how the industry should be paying toward research and treatment for gambling addiction. One week later, the same critic was saying how the industry should not be allowed anywhere near funding for treatment or research. Dawg, make your mind up. This is not a topic that needs emotional reactions, it needs hard logic. Or at least consistent logic. Or… well, any logic, because what I read was just bonkers.",
+      "It’s 2026, and it’s pretty easy to distance a contribution from the actual end goal or programme. It’s genuinely really simple to do. A donation, or contribution, can be given to an organisation for a specific reason; say, to research the occurrence of gambling addiction in the disabled population. Then the group that’s given the money steps away and waits for the research to be done and published, probably a few years later.",
+      "Why on earth would anyone think that the gambling industry would even want to influence such research? I can’t think of much research that the industry even could influence.",
+      "One of the main reasons the industry must be involved in research and treatment is, bluntly, we have all the data . Another reason, our critics could and probably should argue is that we may have been a contributing factor to the player’s problems (ignoring a plea for self exclusion, marketing to players that have self-excluded – you know what I’m talking about…). If that’s the case, why on earth should we not be a part of finding out all we can about the problem?",
+      "There is very little funding, generally, for gambling addiction treatment, and it is sometimes lumped in with other addiction treatment despite having relatively little commonality with, say, drug abuse. Although, oddly enough, drug abuse can be a significant contributor to gambling addiction, it doesn’t mean the two things require the same kinds of treatment."
+    ]
+  }
+}

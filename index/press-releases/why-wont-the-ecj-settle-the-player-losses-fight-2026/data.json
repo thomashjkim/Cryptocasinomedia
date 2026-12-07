@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/why-wont-the-ecj-settle-the-player-losses-fight-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-wont-the-ecj-settle-the-player-losses-fight-2026/data.json",
+  "title": "Why won’t the ECJ settle the player-losses fight? — CryptoCasinoMedia",
+  "description": "Despite years of referrals and rulings, the EU’s top court continues to defer to national judges, leaving operator liability and player-loss claims unresolved across Germany, Austria and beyond.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/sky-star-europe-flag-blue-international-623459-pxhere.com_.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/why-wont-the-ecj-settle-the-player-losses-fight-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Why won’t the ECJ settle the player-losses fight?",
+        "description": "Despite years of referrals and rulings, the EU’s top court continues to defer to national judges, leaving operator liability and player-loss claims unresolved across Germany, Austria and beyond.",
+        "datePublished": "2026-06-03T11:05:44Z",
+        "dateModified": "2026-06-03T11:05:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/why-wont-the-ecj-settle-the-player-losses-fight-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/sky-star-europe-flag-blue-international-623459-pxhere.com_.jpg?v=3",
+          "caption": "Why won’t the ECJ settle the player-losses fight?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "For years, Europe’s gambling industry looked towards Luxembourg in the hope that the European Court of Justice (ECJ) could deliver a decisive answer to one of the sector’s most expensive and politically charged disputes: whether players should be entitled to recover losses incurred with operators that were licensed in one EU member state but lacked authorisation in another. Instead, over the course of the last 12 months the court has largely avoided answering the bigger questions operators, investors and litigators hoped would finally be settled. Through a succession of rulings, opinions and referrals concerning German and Austrian player-losses claims the ECJ has only clarified certain legal principles. Rather than imposing a uniform European solution, the ECJ has repeatedly deferred to national and regional courts, effectively telling them to interpret their own gambling laws to determine the consequences of these cases. The result is a paradox. After years of litigation and multiple referrals to Europe’s highest court, the industry may have more guidance than before – but not necessarily more certainty. That uncertainty is now shaping everything from Germany’s player-losses market and Austria’s restitution claims, to Malta’s controversial efforts to shield locally licensed operators from foreign judgments . It is also reviving a debate about whether Europe’s fragmented gambling regime can continue to function without some degree of harmonisation? The original hope among many operators was straightforward. If the ECJ ruled decisively on the compatibility of historic gambling restrictions with EU law, it might finally settle whether players could recover losses incurred before newer licensing frameworks emerged. Instead, the court has largely chosen judicial restraint.",
+        "dateline": "2026-06-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For years, Europe’s gambling industry looked towards Luxembourg in the hope that the European Court of Justice (ECJ) could deliver a decisive answer to one of the sector’s most expensive and politically charged disputes: whether players should be entitled to recover losses incurred with operators that were licensed in one EU member state but lacked authorisation in another."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instead, over the course of the last 12 months the court has largely avoided answering the bigger questions operators, investors and litigators hoped would finally be settled. Through a succession of rulings, opinions and referrals concerning German and Austrian player-losses claims the ECJ has only clarified certain legal principles."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Why won’t the ECJ settle the player-losses fight?",
+            "item": "https://cryptocasinomedia.com/press-releases/why-wont-the-ecj-settle-the-player-losses-fight-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17082870",
+    "slug": "why-wont-the-ecj-settle-the-player-losses-fight-2026",
+    "title": "Why won’t the ECJ settle the player-losses fight?",
+    "publishedAt": "2026-06-03T11:05:44Z",
+    "modifiedAt": "2026-06-03T11:05:44Z",
+    "dateline": "2026-06-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/why-wont-ecj-settle-player-losses-fight/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/sky-star-europe-flag-blue-international-623459-pxhere.com_.jpg?v=3",
+    "excerpt": "Despite years of referrals and rulings, the EU’s top court continues to defer to national judges, leaving operator liability and player-loss claims unresolved across Germany, Austria and beyond.",
+    "lede": "For years, Europe’s gambling industry looked towards Luxembourg in the hope that the European Court of Justice (ECJ) could deliver a decisive answer to one of the sector’s most expensive and politically charged disputes: whether players should be entitled to recover losses incurred with operators that were licensed in one EU member state but lacked authorisation in another.",
+    "body": [
+      "For years, Europe’s gambling industry looked towards Luxembourg in the hope that the European Court of Justice (ECJ) could deliver a decisive answer to one of the sector’s most expensive and politically charged disputes: whether players should be entitled to recover losses incurred with operators that were licensed in one EU member state but lacked authorisation in another.",
+      "Instead, over the course of the last 12 months the court has largely avoided answering the bigger questions operators, investors and litigators hoped would finally be settled. Through a succession of rulings, opinions and referrals concerning German and Austrian player-losses claims the ECJ has only clarified certain legal principles.",
+      "Rather than imposing a uniform European solution, the ECJ has repeatedly deferred to national and regional courts, effectively telling them to interpret their own gambling laws to determine the consequences of these cases.",
+      "The result is a paradox. After years of litigation and multiple referrals to Europe’s highest court, the industry may have more guidance than before – but not necessarily more certainty.",
+      "That uncertainty is now shaping everything from Germany’s player-losses market and Austria’s restitution claims, to Malta’s controversial efforts to shield locally licensed operators from foreign judgments . It is also reviving a debate about whether Europe’s fragmented gambling regime can continue to function without some degree of harmonisation?",
+      "The original hope among many operators was straightforward. If the ECJ ruled decisively on the compatibility of historic gambling restrictions with EU law, it might finally settle whether players could recover losses incurred before newer licensing frameworks emerged. Instead, the court has largely chosen judicial restraint."
+    ]
+  }
+}

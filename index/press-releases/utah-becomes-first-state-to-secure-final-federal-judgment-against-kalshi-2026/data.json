@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/utah-becomes-first-state-to-secure-final-federal-judgment-against-kalshi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/utah-becomes-first-state-to-secure-final-federal-judgment-against-kalshi-2026/data.json",
+  "title": "Utah Becomes First State to Secure Final Federal Judgment Against Kalshi — CryptoCasinoMedia",
+  "description": "The court sided with Utah, rejecting Kalshi’s claim that federal law supersedes state gambling regulation. A federal judge in Utah has become the first in the country to enter a final judgment rejecting Kalshi’s argument that federal commodities law prevents s",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/kalshi-utah-federal-court-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/utah-becomes-first-state-to-secure-final-federal-judgment-against-kalshi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Utah Becomes First State to Secure Final Federal Judgment Against Kalshi",
+        "description": "The court sided with Utah, rejecting Kalshi’s claim that federal law supersedes state gambling regulation. A federal judge in Utah has become the first in the country to enter a final judgment rejecting Kalshi’s argument that federal commodities law prevents s",
+        "datePublished": "2026-08-05T13:32:03Z",
+        "dateModified": "2026-08-05T13:32:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/utah-becomes-first-state-to-secure-final-federal-judgment-against-kalshi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/kalshi-utah-federal-court-.jpg?v=3",
+          "caption": "Utah Becomes First State to Secure Final Federal Judgment Against Kalshi",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The court sided with Utah, rejecting Kalshi’s claim that federal law supersedes state gambling regulation. A federal judge in Utah has become the first in the country to enter a final judgment rejecting Kalshi’s argument that federal commodities law prevents states from enforcing their gambling laws against the prediction market operator. U.S. District Judge Robert J. Shelby granted summary judgment to Utah on Tuesday. He concluded that the Commodity Exchange Act (CEA) does not preempt Utah’s anti-gambling laws. Therefore, the CEA does not prevent the state from enforcing its laws against Kalshi’s sports-event contracts. The ruling closes the case. Kalshi plans to appeal the decision. That means the Tenth Circuit Court of Appeals will be the latest appellate court to be involved in prediction market litigation, following the First, Second, Third, Fourth, Sixth and Ninth. Gaming attorney Daniel Wallach noted on X that the decision marks the first final merits ruling in the growing wave of state litigation against prediction markets . Previous federal court decisions in states including Minnesota, Wisconsin, Nevada, Michigan and New York largely addressed requests for preliminary injunctions rather than entering final judgment. Kalshi will appeal the Utah federal court decision to the Tenth Circuit. When that happens, there will be prediction market appeals in 7 out of 13 federal judicial circuits (1st, 2nd, 3rd, 4th, 6th, 9th & 10th), with 2 more (7th & 8th Circuits) ready to join soon. #CircuitSplit",
+        "dateline": "2026-08-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The court sided with Utah, rejecting Kalshi’s claim that federal law supersedes state gambling regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge in Utah has become the first in the country to enter a final judgment rejecting Kalshi’s argument that federal commodities law prevents states from enforcing their gambling laws against the prediction market operator."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Utah Becomes First State to Secure Final Federal Judgment Against Kalshi",
+            "item": "https://cryptocasinomedia.com/press-releases/utah-becomes-first-state-to-secure-final-federal-judgment-against-kalshi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89142802",
+    "slug": "utah-becomes-first-state-to-secure-final-federal-judgment-against-kalshi-2026",
+    "title": "Utah Becomes First State to Secure Final Federal Judgment Against Kalshi",
+    "publishedAt": "2026-08-05T13:32:03Z",
+    "modifiedAt": "2026-08-05T13:32:03Z",
+    "dateline": "2026-08-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/181939/utah-first-final-federal-decision-kalshi-prediction-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/kalshi-utah-federal-court-.jpg?v=3",
+    "excerpt": "The court sided with Utah, rejecting Kalshi’s claim that federal law supersedes state gambling regulation. A federal judge in Utah has become the first in the country to enter a final judgment rejecting Kalshi’s argument that federal commodities law prevents s",
+    "lede": "The court sided with Utah, rejecting Kalshi’s claim that federal law supersedes state gambling regulation.",
+    "body": [
+      "The court sided with Utah, rejecting Kalshi’s claim that federal law supersedes state gambling regulation.",
+      "A federal judge in Utah has become the first in the country to enter a final judgment rejecting Kalshi’s argument that federal commodities law prevents states from enforcing their gambling laws against the prediction market operator.",
+      "U.S. District Judge Robert J. Shelby granted summary judgment to Utah on Tuesday. He concluded that the Commodity Exchange Act (CEA) does not preempt Utah’s anti-gambling laws. Therefore, the CEA does not prevent the state from enforcing its laws against Kalshi’s sports-event contracts. The ruling closes the case.",
+      "Kalshi plans to appeal the decision. That means the Tenth Circuit Court of Appeals will be the latest appellate court to be involved in prediction market litigation, following the First, Second, Third, Fourth, Sixth and Ninth.",
+      "Gaming attorney Daniel Wallach noted on X that the decision marks the first final merits ruling in the growing wave of state litigation against prediction markets . Previous federal court decisions in states including Minnesota, Wisconsin, Nevada, Michigan and New York largely addressed requests for preliminary injunctions rather than entering final judgment.",
+      "Kalshi will appeal the Utah federal court decision to the Tenth Circuit. When that happens, there will be prediction market appeals in 7 out of 13 federal judicial circuits (1st, 2nd, 3rd, 4th, 6th, 9th & 10th), with 2 more (7th & 8th Circuits) ready to join soon. #CircuitSplit"
+    ]
+  }
+}

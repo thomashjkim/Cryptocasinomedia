@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/roanoke-leaders-keep-casino-option-alive-as-virginia-senate-advances-fairfax-p-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/roanoke-leaders-keep-casino-option-alive-as-virginia-senate-advances-fairfax-p-2026/data.json",
+  "title": "Roanoke Leaders Keep Casino Option Alive as Virginia Senate Advances Fairfax Proposal — CryptoCasinoMedia",
+  "description": "Roanoke is studying a casino redevelopment without legislation in hand. At the same time, the Virginia Senate advances a Fairfax proposal, and early revenue from Petersburg’s temporary casino adds fresh context to the debate. Roanoke officials are keeping aliv",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/roanoke-virginia-skyline-blue-ridge-mountains-112921.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/roanoke-leaders-keep-casino-option-alive-as-virginia-senate-advances-fairfax-p-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Roanoke Leaders Keep Casino Option Alive as Virginia Senate Advances Fairfax Proposal",
+        "description": "Roanoke is studying a casino redevelopment without legislation in hand. At the same time, the Virginia Senate advances a Fairfax proposal, and early revenue from Petersburg’s temporary casino adds fresh context to the debate. Roanoke officials are keeping aliv",
+        "datePublished": "2026-02-18T15:33:02Z",
+        "dateModified": "2026-02-18T15:33:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/roanoke-leaders-keep-casino-option-alive-as-virginia-senate-advances-fairfax-p-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/roanoke-virginia-skyline-blue-ridge-mountains-112921.jpg?v=3",
+          "caption": "Roanoke Leaders Keep Casino Option Alive as Virginia Senate Advances Fairfax Proposal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Roanoke is studying a casino redevelopment without legislation in hand. At the same time, the Virginia Senate advances a Fairfax proposal, and early revenue from Petersburg’s temporary casino adds fresh context to the debate. Roanoke officials are keeping alive a casino-anchored redevelopment of the Berglund Center — even though no legislation has been introduced for the city this session — while the Virginia Senate has advanced a separate bill that would authorize a casino in Fairfax County. In Virginia, the Legislature must approve a casino site, which is then sent to residents for approval via referendum. According to the latest reporting from Cardinal News , local efforts are shifting toward analysis rather than immediate legislation. Del. Sam Rasou l has proposed a state budget amendment that would allocate $600,000 to study redevelopment options for downtown Roanoke, including the Berglund Center site. Rasoul made clear that the funding request is not an endorsement of a casino itself, saying in a Facebook post: “A casino is not the answer, but our city still needs investment.”",
+        "dateline": "2026-02-18 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Roanoke is studying a casino redevelopment without legislation in hand. At the same time, the Virginia Senate advances a Fairfax proposal, and early revenue from Petersburg’s temporary casino adds fresh context to the debate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Roanoke officials are keeping alive a casino-anchored redevelopment of the Berglund Center — even though no legislation has been introduced for the city this session — while the Virginia Senate has advanced a separate bill that would authorize a casino in Fairfax County."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Roanoke Leaders Keep Casino Option Alive as Virginia Senate Advances Fairfax Proposal",
+            "item": "https://cryptocasinomedia.com/press-releases/roanoke-leaders-keep-casino-option-alive-as-virginia-senate-advances-fairfax-p-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38419884",
+    "slug": "roanoke-leaders-keep-casino-option-alive-as-virginia-senate-advances-fairfax-p-2026",
+    "title": "Roanoke Leaders Keep Casino Option Alive as Virginia Senate Advances Fairfax Proposal",
+    "publishedAt": "2026-02-18T15:33:02Z",
+    "modifiedAt": "2026-02-18T15:33:02Z",
+    "dateline": "2026-02-18 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/112916/roanoke-casino-fairfax-bill-petersburg-revenue",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/roanoke-virginia-skyline-blue-ridge-mountains-112921.jpg?v=3",
+    "excerpt": "Roanoke is studying a casino redevelopment without legislation in hand. At the same time, the Virginia Senate advances a Fairfax proposal, and early revenue from Petersburg’s temporary casino adds fresh context to the debate. Roanoke officials are keeping aliv",
+    "lede": "Roanoke is studying a casino redevelopment without legislation in hand. At the same time, the Virginia Senate advances a Fairfax proposal, and early revenue from Petersburg’s temporary casino adds fresh context to the debate.",
+    "body": [
+      "Roanoke is studying a casino redevelopment without legislation in hand. At the same time, the Virginia Senate advances a Fairfax proposal, and early revenue from Petersburg’s temporary casino adds fresh context to the debate.",
+      "Roanoke officials are keeping alive a casino-anchored redevelopment of the Berglund Center — even though no legislation has been introduced for the city this session — while the Virginia Senate has advanced a separate bill that would authorize a casino in Fairfax County.",
+      "In Virginia, the Legislature must approve a casino site, which is then sent to residents for approval via referendum.",
+      "According to the latest reporting from Cardinal News , local efforts are shifting toward analysis rather than immediate legislation. Del. Sam Rasou l has proposed a state budget amendment that would allocate $600,000 to study redevelopment options for downtown Roanoke, including the Berglund Center site.",
+      "Rasoul made clear that the funding request is not an endorsement of a casino itself, saying in a Facebook post:",
+      "“A casino is not the answer, but our city still needs investment.”"
+    ]
+  }
+}

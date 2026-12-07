@@ -1,0 +1,167 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fishing-time-by-bgaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fishing-time-by-bgaming-2026/data.json",
+  "title": "Fishing Time by BGaming — CryptoCasinoMedia",
+  "description": "Fishing Time is the latest crash game solution, which imitates popular live casino experiences without the strain on the network or players’ devices.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/flg-bgaming-fishing-time.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fishing-time-by-bgaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fishing Time by BGaming",
+        "description": "Fishing Time is the latest crash game solution, which imitates popular live casino experiences without the strain on the network or players’ devices.",
+        "datePublished": "2026-06-19T14:35:01Z",
+        "dateModified": "2026-06-19T14:35:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fishing-time-by-bgaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/flg-bgaming-fishing-time.jpg?v=3",
+          "caption": "Fishing Time by BGaming",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Wheel of Fortune with random multipliers and 3 types of special Bonus sectors, a generous choice of betting options, and a highly relevant ice fishing theme make this trendy crash game from BGaming a must-have for operators looking to attract players worldwide with a smooth, stable, fast-loading experience that features mobile-first graphics. It guarantees stable, hassle-free gameplay accessible on the go. Fans of mobile gaming will find the stylistic choice familiar, and BGaming’s audience will recognize the angler character from Winter Fishing Club. Meanwhile, iGaming enthusiasts are sure to recognize the current trend, brought to them, unexpectedly, in a crash package!",
+        "dateline": "2026-06-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Wheel of Fortune with random multipliers and 3 types of special Bonus sectors, a generous choice of betting options, and a highly relevant ice fishing theme make this trendy crash game from BGaming a must-have for operators looking to attract players worldwide with a smooth, stable, fast-loading experience that features mobile-first graphics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It guarantees stable, hassle-free gameplay accessible on the go. Fans of mobile gaming will find the stylistic choice familiar, and BGaming’s audience will recognize the angler character from Winter Fishing Club. Meanwhile, iGaming enthusiasts are sure to recognize the current trend, brought to them, unexpectedly, in a crash package!"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fishing Time by BGaming",
+            "item": "https://cryptocasinomedia.com/press-releases/fishing-time-by-bgaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69387692",
+    "slug": "fishing-time-by-bgaming-2026",
+    "title": "Fishing Time by BGaming",
+    "publishedAt": "2026-06-19T14:35:01Z",
+    "modifiedAt": "2026-06-19T14:35:01Z",
+    "dateline": "2026-06-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/slots/fishing-time-by-bgaming/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/flg-bgaming-fishing-time.jpg?v=3",
+    "excerpt": "Fishing Time is the latest crash game solution, which imitates popular live casino experiences without the strain on the network or players’ devices.",
+    "lede": "The Wheel of Fortune with random multipliers and 3 types of special Bonus sectors, a generous choice of betting options, and a highly relevant ice fishing theme make this trendy crash game from BGaming a must-have for operators looking to attract players worldwide with a smooth, stable, fast-loading experience that features mobile-first graphics.",
+    "body": [
+      "The Wheel of Fortune with random multipliers and 3 types of special Bonus sectors, a generous choice of betting options, and a highly relevant ice fishing theme make this trendy crash game from BGaming a must-have for operators looking to attract players worldwide with a smooth, stable, fast-loading experience that features mobile-first graphics.",
+      "It guarantees stable, hassle-free gameplay accessible on the go. Fans of mobile gaming will find the stylistic choice familiar, and BGaming’s audience will recognize the angler character from Winter Fishing Club. Meanwhile, iGaming enthusiasts are sure to recognize the current trend, brought to them, unexpectedly, in a crash package!"
+    ]
+  }
+}

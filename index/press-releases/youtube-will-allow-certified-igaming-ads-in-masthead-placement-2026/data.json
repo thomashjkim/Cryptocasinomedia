@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/youtube-will-allow-certified-igaming-ads-in-masthead-placement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/youtube-will-allow-certified-igaming-ads-in-masthead-placement-2026/data.json",
+  "title": "YouTube will allow certified igaming ads in masthead placement — CryptoCasinoMedia",
+  "description": "Google has not yet said which markets will be covered, and only operators with mandatory gambling registration will qualify.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/e917a533-6d7d-4a28-b15e-a9c111eb6104.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/youtube-will-allow-certified-igaming-ads-in-masthead-placement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "YouTube will allow certified igaming ads in masthead placement",
+        "description": "Google has not yet said which markets will be covered, and only operators with mandatory gambling registration will qualify.",
+        "datePublished": "2026-10-12T18:31:09Z",
+        "dateModified": "2026-10-12T18:31:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/youtube-will-allow-certified-igaming-ads-in-masthead-placement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/e917a533-6d7d-4a28-b15e-a9c111eb6104.jpg?v=3",
+          "caption": "YouTube will allow certified igaming ads in masthead placement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Google has not yet said which markets will be covered, and only operators with mandatory gambling registration will qualify. US.- Google will allow certified online gambling operators to advertise through YouTube’s Masthead placement from October 21, 2026, extending eligibility beyond sports betting to other forms of online gaming. The format offers a video advertisement at the top of YouTube’s homepage, giving advertisers prominent visibility. Google has not yet specified which markets will be included in the expansion. Operators will need to hold certification under Google’s Gambling and Games policy and comply with applicable legislation, regional licensing conditions and age restrictions, it said. The updated policy excludes advertisers who are not subject to state or national gambling registration requirements . The change follows an update to Google’s gambling advertising certification process on September 14 . This extended the “good policy health” checks that the company began applying in selected gambling markets in March 2026 to every category covered by the Gambling and Games Policy. Advertisers must obtain and maintain certification before gambling ads can run. Accounts that fail the checks can be blocked from advertising, and existing certifications can be withdrawn. The update also tightened oversight of Manager Accounts (MCCs), the agency and third-party structures used to run multiple advertiser accounts. MCCs with repeated online gambling certificate revocations, or accounts under MCC management that are repeatedly flagged for gambling violations while using a certificate, forfeit eligibility to apply for any new online gambling certificates and may have existing certifications revoked. Meanwhile, Google prohibited browser extensions that facilitate or promote real-money prediction markets from the Chrome Web Store from August 1. The new Developer Program Policies affect extensions linked to platforms such as Kalshi and Polymarket, which typically display real-time contract prices, send alerts or simplify order placement while users browse. Simulated products that offer no cash prizes may remain available if they clearly state that users cannot win real money.",
+        "dateline": "2026-10-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google has not yet said which markets will be covered, and only operators with mandatory gambling registration will qualify."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Google will allow certified online gambling operators to advertise through YouTube’s Masthead placement from October 21, 2026, extending eligibility beyond sports betting to other forms of online gaming. The format offers a video advertisement at the top of YouTube’s homepage, giving advertisers prominent visibility."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "YouTube will allow certified igaming ads in masthead placement",
+            "item": "https://cryptocasinomedia.com/press-releases/youtube-will-allow-certified-igaming-ads-in-masthead-placement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59616689",
+    "slug": "youtube-will-allow-certified-igaming-ads-in-masthead-placement-2026",
+    "title": "YouTube will allow certified igaming ads in masthead placement",
+    "publishedAt": "2026-10-12T18:31:09Z",
+    "modifiedAt": "2026-10-12T18:31:09Z",
+    "dateline": "2026-10-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/youtube-masthead-online-gambling-ads",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/e917a533-6d7d-4a28-b15e-a9c111eb6104.jpg?v=3",
+    "excerpt": "Google has not yet said which markets will be covered, and only operators with mandatory gambling registration will qualify.",
+    "lede": "Google has not yet said which markets will be covered, and only operators with mandatory gambling registration will qualify.",
+    "body": [
+      "Google has not yet said which markets will be covered, and only operators with mandatory gambling registration will qualify.",
+      "US.- Google will allow certified online gambling operators to advertise through YouTube’s Masthead placement from October 21, 2026, extending eligibility beyond sports betting to other forms of online gaming. The format offers a video advertisement at the top of YouTube’s homepage, giving advertisers prominent visibility.",
+      "Google has not yet specified which markets will be included in the expansion. Operators will need to hold certification under Google’s Gambling and Games policy and comply with applicable legislation, regional licensing conditions and age restrictions, it said. The updated policy excludes advertisers who are not subject to state or national gambling registration requirements .",
+      "The change follows an update to Google’s gambling advertising certification process on September 14 . This extended the “good policy health” checks that the company began applying in selected gambling markets in March 2026 to every category covered by the Gambling and Games Policy. Advertisers must obtain and maintain certification before gambling ads can run. Accounts that fail the checks can be blocked from advertising, and existing certifications can be withdrawn.",
+      "The update also tightened oversight of Manager Accounts (MCCs), the agency and third-party structures used to run multiple advertiser accounts. MCCs with repeated online gambling certificate revocations, or accounts under MCC management that are repeatedly flagged for gambling violations while using a certificate, forfeit eligibility to apply for any new online gambling certificates and may have existing certifications revoked.",
+      "Meanwhile, Google prohibited browser extensions that facilitate or promote real-money prediction markets from the Chrome Web Store from August 1. The new Developer Program Policies affect extensions linked to platforms such as Kalshi and Polymarket, which typically display real-time contract prices, send alerts or simplify order placement while users browse. Simulated products that offer no cash prizes may remain available if they clearly state that users cannot win real money."
+    ]
+  }
+}

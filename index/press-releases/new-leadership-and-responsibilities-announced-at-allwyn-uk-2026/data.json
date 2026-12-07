@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/data.json",
+  "title": "New leadership and responsibilities announced at Allwyn UK — CryptoCasinoMedia",
+  "description": "Allwyn UK is initiating major changes to its leadership structure with a particular emphasis on how it manages the technology side of its business. The restructuring comes amid a change in Chief Executive Officer at the company, the UK division of Allwyn Inter",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Allwyn-UK-e1793964142885.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New leadership and responsibilities announced at Allwyn UK",
+        "description": "Allwyn UK is initiating major changes to its leadership structure with a particular emphasis on how it manages the technology side of its business. The restructuring comes amid a change in Chief Executive Officer at the company, the UK division of Allwyn Inter",
+        "datePublished": "2026-11-05T15:14:46Z",
+        "dateModified": "2026-11-05T15:14:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Allwyn-UK-e1793964142885.jpg?v=3",
+          "caption": "New leadership and responsibilities announced at Allwyn UK",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Allwyn UK is initiating major changes to its leadership structure with a particular emphasis on how it manages the technology side of its business. The restructuring comes amid a change in Chief Executive Officer at the company, the UK division of Allwyn International and operator of the UK National Lottery since February 2024. Three new positions are being created – Director of Social Impact, Chief Marketing Officer, and Chief Digital Officer. Two of these three roles have already been filled, with Chief Impact Officer, Alastair Ruxton , taking on the role of Director of Social Impact. Stephen Taylor , founder of strategic marketing advisory business CMO Thrive, will take on the CMO role on an interim basis from 17 November 2026. The new CDO is yet to be filled. Phil Walker , who replaced three-year CEO Adriana Vidler as interim CEO of Allwyn UK in September , will also take on the responsibilities of Chief Strategy and Transformation Officer (CSTO), one of three roles being phased out. “The transformation of The National Lottery has involved an enormous amount of work across our business,” Walker remarked.",
+        "dateline": "2026-11-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allwyn UK is initiating major changes to its leadership structure with a particular emphasis on how it manages the technology side of its business."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The restructuring comes amid a change in Chief Executive Officer at the company, the UK division of Allwyn International and operator of the UK National Lottery since February 2024."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New leadership and responsibilities announced at Allwyn UK",
+            "item": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78697295",
+    "slug": "new-leadership-and-responsibilities-announced-at-allwyn-uk-2026",
+    "title": "New leadership and responsibilities announced at Allwyn UK",
+    "publishedAt": "2026-11-05T15:14:46Z",
+    "modifiedAt": "2026-11-05T15:14:46Z",
+    "dateline": "2026-11-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/11/05/allwyn-uk-leadership-change/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Allwyn-UK-e1793964142885.jpg?v=3",
+    "excerpt": "Allwyn UK is initiating major changes to its leadership structure with a particular emphasis on how it manages the technology side of its business. The restructuring comes amid a change in Chief Executive Officer at the company, the UK division of Allwyn Inter",
+    "lede": "Allwyn UK is initiating major changes to its leadership structure with a particular emphasis on how it manages the technology side of its business.",
+    "body": [
+      "Allwyn UK is initiating major changes to its leadership structure with a particular emphasis on how it manages the technology side of its business.",
+      "The restructuring comes amid a change in Chief Executive Officer at the company, the UK division of Allwyn International and operator of the UK National Lottery since February 2024.",
+      "Three new positions are being created – Director of Social Impact, Chief Marketing Officer, and Chief Digital Officer. Two of these three roles have already been filled, with Chief Impact Officer, Alastair Ruxton , taking on the role of Director of Social Impact.",
+      "Stephen Taylor , founder of strategic marketing advisory business CMO Thrive, will take on the CMO role on an interim basis from 17 November 2026. The new CDO is yet to be filled.",
+      "Phil Walker , who replaced three-year CEO Adriana Vidler as interim CEO of Allwyn UK in September , will also take on the responsibilities of Chief Strategy and Transformation Officer (CSTO), one of three roles being phased out.",
+      "“The transformation of The National Lottery has involved an enormous amount of work across our business,” Walker remarked."
+    ]
+  }
+}

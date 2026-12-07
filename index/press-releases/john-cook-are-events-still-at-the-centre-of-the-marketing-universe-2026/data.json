@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/john-cook-are-events-still-at-the-centre-of-the-marketing-universe-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/john-cook-are-events-still-at-the-centre-of-the-marketing-universe-2026/data.json",
+  "title": "John Cook: are events still at the centre of the marketing universe? — CryptoCasinoMedia",
+  "description": "Writing for SBC News, SBC Media Commercial Director John Cook explores the relationship between media and events as he explains how media can enable marketeers to make the most out of the industry shows. In the iGaming industry, much of our calendars are domin",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/How-To-Get-Away-With-Marketing-banners-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/john-cook-are-events-still-at-the-centre-of-the-marketing-universe-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "John Cook: are events still at the centre of the marketing universe?",
+        "description": "Writing for SBC News, SBC Media Commercial Director John Cook explores the relationship between media and events as he explains how media can enable marketeers to make the most out of the industry shows. In the iGaming industry, much of our calendars are domin",
+        "datePublished": "2026-07-09T09:40:00Z",
+        "dateModified": "2026-07-09T09:40:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/john-cook-are-events-still-at-the-centre-of-the-marketing-universe-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/How-To-Get-Away-With-Marketing-banners-2.jpg?v=3",
+          "caption": "John Cook: are events still at the centre of the marketing universe?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Writing for SBC News , SBC Media Commercial Director John Cook explores the relationship between media and events as he explains how media can enable marketeers to make the most out of the industry shows. In the iGaming industry, much of our calendars are dominated by the various different conferences and exhibitions dotted throughout the year. Whether it’s ICE in Barcelona at the start of the year, SBC Summit in Lisbon, or SiGMA in Rome rounding things off, we’re heavily focused on making sure our investment in expo booths and sponsorships gets a good bang for its buck. But even with the launch of new products or the emergence of new technologies, the industry’s default marketing impulse remains reassuringly traditional: we pack our bags, build massive stands and head to the expo floor. For years now, marketing executives have treated events as the ultimate holy grail – a catch-all to fill the commercial pipeline, grow brand exposure and single-handedly guarantee that annual commercial targets are met. There is immense value in face-to-face networking. This is a relationship-driven business, after all. Organisations such as SBC do a huge amount to ensure we get the right audience, but also that we curate the right environment for the right people to attend.",
+        "dateline": "2026-07-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Writing for SBC News , SBC Media Commercial Director John Cook explores the relationship between media and events as he explains how media can enable marketeers to make the most out of the industry shows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the iGaming industry, much of our calendars are dominated by the various different conferences and exhibitions dotted throughout the year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "John Cook: are events still at the centre of the marketing universe?",
+            "item": "https://cryptocasinomedia.com/press-releases/john-cook-are-events-still-at-the-centre-of-the-marketing-universe-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89328831",
+    "slug": "john-cook-are-events-still-at-the-centre-of-the-marketing-universe-2026",
+    "title": "John Cook: are events still at the centre of the marketing universe?",
+    "publishedAt": "2026-07-09T09:40:00Z",
+    "modifiedAt": "2026-07-09T09:40:00Z",
+    "dateline": "2026-07-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/07/09/john-cook-events-marketing-media/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/How-To-Get-Away-With-Marketing-banners-2.jpg?v=3",
+    "excerpt": "Writing for SBC News, SBC Media Commercial Director John Cook explores the relationship between media and events as he explains how media can enable marketeers to make the most out of the industry shows. In the iGaming industry, much of our calendars are domin",
+    "lede": "Writing for SBC News , SBC Media Commercial Director John Cook explores the relationship between media and events as he explains how media can enable marketeers to make the most out of the industry shows.",
+    "body": [
+      "Writing for SBC News , SBC Media Commercial Director John Cook explores the relationship between media and events as he explains how media can enable marketeers to make the most out of the industry shows.",
+      "In the iGaming industry, much of our calendars are dominated by the various different conferences and exhibitions dotted throughout the year.",
+      "Whether it’s ICE in Barcelona at the start of the year, SBC Summit in Lisbon, or SiGMA in Rome rounding things off, we’re heavily focused on making sure our investment in expo booths and sponsorships gets a good bang for its buck.",
+      "But even with the launch of new products or the emergence of new technologies, the industry’s default marketing impulse remains reassuringly traditional: we pack our bags, build massive stands and head to the expo floor.",
+      "For years now, marketing executives have treated events as the ultimate holy grail – a catch-all to fill the commercial pipeline, grow brand exposure and single-handedly guarantee that annual commercial targets are met.",
+      "There is immense value in face-to-face networking. This is a relationship-driven business, after all. Organisations such as SBC do a huge amount to ensure we get the right audience, but also that we curate the right environment for the right people to attend."
+    ]
+  }
+}

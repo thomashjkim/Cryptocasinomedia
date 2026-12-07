@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-maps-out-the-successful-igaming-market-expansion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-maps-out-the-successful-igaming-market-expansion-2026/data.json",
+  "title": "SOFTSWISS maps out the successful iGaming market expansion — CryptoCasinoMedia",
+  "description": "When an iGaming operator looks at a market expansion, it usually goes one of two ways – either the move becomes profitable or it creates a level of unnecessary complexity. How to avoid the latter became the main talking point in a discussion between Sergey Kas",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/0148_resized.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-maps-out-the-successful-igaming-market-expansion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SOFTSWISS maps out the successful iGaming market expansion",
+        "description": "When an iGaming operator looks at a market expansion, it usually goes one of two ways – either the move becomes profitable or it creates a level of unnecessary complexity. How to avoid the latter became the main talking point in a discussion between Sergey Kas",
+        "datePublished": "2026-10-23T07:00:00Z",
+        "dateModified": "2026-10-23T07:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-maps-out-the-successful-igaming-market-expansion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/0148_resized.jpg?v=3",
+          "caption": "SOFTSWISS maps out the successful iGaming market expansion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "When an iGaming operator looks at a market expansion, it usually goes one of two ways – either the move becomes profitable or it creates a level of unnecessary complexity. How to avoid the latter became the main talking point in a discussion between Sergey Kastukevich, Chief Technology Officer at SOFTSWISS , and Nick Dvas , Chief Operations and Product Officer at iGaming infrastructure provider Servers.com . Both C-level executives met at last month’s Tech Race Summit by SOFTSWISS , resulting in a conversation that produced takeaways about market expansion and the way of thinking that operators should adopt when looking to grow internationally. The first question on the agenda was what should companies solve before even entering a new market. For Kastukevich and Dvas, regulation should be one of the key drivers behind the decision. Dvas said: “Some jurisdictions require data to remain within their borders, which means the operator needs geographically distributed infrastructure. At the same time, different markets can impose incompatible requirements around data protection, storage and retention. “Sports betting illustrates the challenge particularly well. The system has to be distributed enough to provide a competitive user experience, but coordinated enough to avoid opportunities created by timing differences between locations. If odds are updated at slightly different moments, geographical distribution can create arbitrage opportunities.”",
+        "dateline": "2026-10-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When an iGaming operator looks at a market expansion, it usually goes one of two ways – either the move becomes profitable or it creates a level of unnecessary complexity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "How to avoid the latter became the main talking point in a discussion between Sergey Kastukevich, Chief Technology Officer at SOFTSWISS , and Nick Dvas , Chief Operations and Product Officer at iGaming infrastructure provider Servers.com ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SOFTSWISS maps out the successful iGaming market expansion",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-maps-out-the-successful-igaming-market-expansion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15983977",
+    "slug": "softswiss-maps-out-the-successful-igaming-market-expansion-2026",
+    "title": "SOFTSWISS maps out the successful iGaming market expansion",
+    "publishedAt": "2026-10-23T07:00:00Z",
+    "modifiedAt": "2026-10-23T07:00:00Z",
+    "dateline": "2026-10-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/10/23/softswiss-tech-race-summit-2/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/0148_resized.jpg?v=3",
+    "excerpt": "When an iGaming operator looks at a market expansion, it usually goes one of two ways – either the move becomes profitable or it creates a level of unnecessary complexity. How to avoid the latter became the main talking point in a discussion between Sergey Kas",
+    "lede": "When an iGaming operator looks at a market expansion, it usually goes one of two ways – either the move becomes profitable or it creates a level of unnecessary complexity.",
+    "body": [
+      "When an iGaming operator looks at a market expansion, it usually goes one of two ways – either the move becomes profitable or it creates a level of unnecessary complexity.",
+      "How to avoid the latter became the main talking point in a discussion between Sergey Kastukevich, Chief Technology Officer at SOFTSWISS , and Nick Dvas , Chief Operations and Product Officer at iGaming infrastructure provider Servers.com .",
+      "Both C-level executives met at last month’s Tech Race Summit by SOFTSWISS , resulting in a conversation that produced takeaways about market expansion and the way of thinking that operators should adopt when looking to grow internationally.",
+      "The first question on the agenda was what should companies solve before even entering a new market. For Kastukevich and Dvas, regulation should be one of the key drivers behind the decision.",
+      "Dvas said: “Some jurisdictions require data to remain within their borders, which means the operator needs geographically distributed infrastructure. At the same time, different markets can impose incompatible requirements around data protection, storage and retention.",
+      "“Sports betting illustrates the challenge particularly well. The system has to be distributed enough to provide a competitive user experience, but coordinated enough to avoid opportunities created by timing differences between locations. If odds are updated at slightly different moments, geographical distribution can create arbitrage opportunities.”"
+    ]
+  }
+}

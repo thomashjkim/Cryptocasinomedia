@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/data.json",
+  "title": "DOJ and CFTC sue Arkansas over Kalshi event contract action — CryptoCasinoMedia",
+  "description": "The federal complaint asks the court to bar Arkansas from enforcing gambling and consumer protection laws against event contracts on CFTC-regulated exchanges.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/08/photo-1589829545856-d10d557cf95f.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DOJ and CFTC sue Arkansas over Kalshi event contract action",
+        "description": "The federal complaint asks the court to bar Arkansas from enforcing gambling and consumer protection laws against event contracts on CFTC-regulated exchanges.",
+        "datePublished": "2026-11-13T14:39:56Z",
+        "dateModified": "2026-11-13T14:39:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/08/photo-1589829545856-d10d557cf95f.jpg?v=3",
+          "caption": "DOJ and CFTC sue Arkansas over Kalshi event contract action",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The federal complaint asks the court to bar Arkansas from enforcing gambling and consumer protection laws against event contracts on CFTC-regulated exchanges. US.- The US Department of Justice (DOJ) and the Commodity Futures Trading Commission (CFTC) have filed a federal lawsuit against Arkansas over the state’s attempt to take legal action against prediction market operator Kalshi. Filed on November 12, the complaint seeks to prevent the state from applying its gambling and consumer protection laws to event contracts traded on federally regulated exchanges. The federal complaint, filed in the US District Court for the Eastern District of Arkansas, names the state and Arkansas Attorney General Tim Griffin as defendants. It argues that the Commodity Exchange Act gives the CFTC exclusive jurisdiction over derivatives traded on designated contract markets, including the event contracts at the centre of the Arkansas case. The DOJ and CFTC are asking the court to declare that Arkansas cannot enforce its gambling and consumer protection laws against these transactions. Their request for preliminary and permanent injunctions extends beyond Kalshi to other CFTC-registered exchanges, as well as their affiliates and business partners. Griffin brought lawsuits against Kalshi and online gaming company Virtual Gaming Worlds (VGW), alleging that they offered illegal gambling in the state. Filed on November 4, the complaints also accuse the companies of misleading consumers about the legality of their products . Griffin is seeking restitution for affected customers, civil penalties and unpaid taxes, as well as court orders preventing both companies from commercialising their products. In the case against Kalshi, Griffin argued that the company’s event contracts constitute gambling rather than financial prediction products. He pointed to features such as self-exclusion options, deposit limits and problem-gambling resources, which he said are typically associated with gambling operators.",
+        "dateline": "2026-11-13 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The federal complaint asks the court to bar Arkansas from enforcing gambling and consumer protection laws against event contracts on CFTC-regulated exchanges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The US Department of Justice (DOJ) and the Commodity Futures Trading Commission (CFTC) have filed a federal lawsuit against Arkansas over the state’s attempt to take legal action against prediction market operator Kalshi. Filed on November 12, the complaint seeks to prevent the state from applying its gambling and consumer protection laws to event contracts traded on federally regulated exchanges."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DOJ and CFTC sue Arkansas over Kalshi event contract action",
+            "item": "https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79097356",
+    "slug": "doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026",
+    "title": "DOJ and CFTC sue Arkansas over Kalshi event contract action",
+    "publishedAt": "2026-11-13T14:39:56Z",
+    "modifiedAt": "2026-11-13T14:39:56Z",
+    "dateline": "2026-11-13 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/doj-cftc-arkansas-lawsuit-event-contracts",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/08/photo-1589829545856-d10d557cf95f.jpg?v=3",
+    "excerpt": "The federal complaint asks the court to bar Arkansas from enforcing gambling and consumer protection laws against event contracts on CFTC-regulated exchanges.",
+    "lede": "The federal complaint asks the court to bar Arkansas from enforcing gambling and consumer protection laws against event contracts on CFTC-regulated exchanges.",
+    "body": [
+      "The federal complaint asks the court to bar Arkansas from enforcing gambling and consumer protection laws against event contracts on CFTC-regulated exchanges.",
+      "US.- The US Department of Justice (DOJ) and the Commodity Futures Trading Commission (CFTC) have filed a federal lawsuit against Arkansas over the state’s attempt to take legal action against prediction market operator Kalshi. Filed on November 12, the complaint seeks to prevent the state from applying its gambling and consumer protection laws to event contracts traded on federally regulated exchanges.",
+      "The federal complaint, filed in the US District Court for the Eastern District of Arkansas, names the state and Arkansas Attorney General Tim Griffin as defendants. It argues that the Commodity Exchange Act gives the CFTC exclusive jurisdiction over derivatives traded on designated contract markets, including the event contracts at the centre of the Arkansas case.",
+      "The DOJ and CFTC are asking the court to declare that Arkansas cannot enforce its gambling and consumer protection laws against these transactions. Their request for preliminary and permanent injunctions extends beyond Kalshi to other CFTC-registered exchanges, as well as their affiliates and business partners.",
+      "Griffin brought lawsuits against Kalshi and online gaming company Virtual Gaming Worlds (VGW), alleging that they offered illegal gambling in the state. Filed on November 4, the complaints also accuse the companies of misleading consumers about the legality of their products . Griffin is seeking restitution for affected customers, civil penalties and unpaid taxes, as well as court orders preventing both companies from commercialising their products.",
+      "In the case against Kalshi, Griffin argued that the company’s event contracts constitute gambling rather than financial prediction products. He pointed to features such as self-exclusion options, deposit limits and problem-gambling resources, which he said are typically associated with gambling operators."
+    ]
+  }
+}

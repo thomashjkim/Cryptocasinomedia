@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-posts-strong-q2-results-with-revenue-up-27-per-cent-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-posts-strong-q2-results-with-revenue-up-27-per-cent-2026/data.json",
+  "title": "Allwyn posts strong Q2 results, with revenue up 27 per cent — CryptoCasinoMedia",
+  "description": "The gaming operator received a boost from its acquisition of a majority stake in US daily fantasy sports operator PrizePicks.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/6a84ae81-264e-44aa-9049-17c1145ad2ec.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-posts-strong-q2-results-with-revenue-up-27-per-cent-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn posts strong Q2 results, with revenue up 27 per cent",
+        "description": "The gaming operator received a boost from its acquisition of a majority stake in US daily fantasy sports operator PrizePicks.",
+        "datePublished": "2026-08-27T19:28:06Z",
+        "dateModified": "2026-08-27T19:28:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-posts-strong-q2-results-with-revenue-up-27-per-cent-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/6a84ae81-264e-44aa-9049-17c1145ad2ec.jpg?v=3",
+          "caption": "Allwyn posts strong Q2 results, with revenue up 27 per cent",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The gaming operator received a boost from its acquisition of a majority stake in US daily fantasy sports operator PrizePicks. Switzerland.- Allwyn has reported strong second quarter results, with net revenue climbing 27 per cent year-on-year to €1.25bn . The increase was largely attributed to its acquisition of a majority stake in US daily fantasy sports operator PrizePicks in January. Adjusted EBITDA rose 29 per cent to €458m, with margin improving slightly from 36.3 to 36.8 per cent. Excluding the impact of the acquisition and higher Austrian gaming taxes, revenue grew 5 per cent year-on-year, while adjusted EBITDA increased 9 per cent, factoring in higher licence fee amortisation at LottoItalia. Continental Europe net revenue was up 4 per cent to €731m, or 6 per cent when excluding the Austrian tax impact, which Allwyn noted was the final quarter to face this headwind. UK revenue grew 2 per cent to €236m, while profitability improved significantly, with adjusted EBITDA rising from €6m to €23m, aided by the completion of the National Lottery technology transformation . Chief Executive Robert Chvátal highlighted ongoing investment in product development, including new or enhanced draw-based games in Austria, the Czech Republic and the UK, where Allwyn became the first operator outside the US to offer Powerball. North American net revenue rose from €54m to €294m, driven by PrizePicks , with adjusted EBITDA reaching €104m. On a standalone constant currency basis, PrizePicks net revenue grew 3 per cent year-on-year.",
+        "dateline": "2026-08-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The gaming operator received a boost from its acquisition of a majority stake in US daily fantasy sports operator PrizePicks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switzerland.- Allwyn has reported strong second quarter results, with net revenue climbing 27 per cent year-on-year to €1.25bn . The increase was largely attributed to its acquisition of a majority stake in US daily fantasy sports operator PrizePicks in January."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn posts strong Q2 results, with revenue up 27 per cent",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-posts-strong-q2-results-with-revenue-up-27-per-cent-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81976715",
+    "slug": "allwyn-posts-strong-q2-results-with-revenue-up-27-per-cent-2026",
+    "title": "Allwyn posts strong Q2 results, with revenue up 27 per cent",
+    "publishedAt": "2026-08-27T19:28:06Z",
+    "modifiedAt": "2026-08-27T19:28:06Z",
+    "dateline": "2026-08-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/allwyn-posts-strong-q2-results-with-revenue-up-27-per-cent",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/6a84ae81-264e-44aa-9049-17c1145ad2ec.jpg?v=3",
+    "excerpt": "The gaming operator received a boost from its acquisition of a majority stake in US daily fantasy sports operator PrizePicks.",
+    "lede": "The gaming operator received a boost from its acquisition of a majority stake in US daily fantasy sports operator PrizePicks.",
+    "body": [
+      "The gaming operator received a boost from its acquisition of a majority stake in US daily fantasy sports operator PrizePicks.",
+      "Switzerland.- Allwyn has reported strong second quarter results, with net revenue climbing 27 per cent year-on-year to €1.25bn . The increase was largely attributed to its acquisition of a majority stake in US daily fantasy sports operator PrizePicks in January.",
+      "Adjusted EBITDA rose 29 per cent to €458m, with margin improving slightly from 36.3 to 36.8 per cent. Excluding the impact of the acquisition and higher Austrian gaming taxes, revenue grew 5 per cent year-on-year, while adjusted EBITDA increased 9 per cent, factoring in higher licence fee amortisation at LottoItalia.",
+      "Continental Europe net revenue was up 4 per cent to €731m, or 6 per cent when excluding the Austrian tax impact, which Allwyn noted was the final quarter to face this headwind. UK revenue grew 2 per cent to €236m, while profitability improved significantly, with adjusted EBITDA rising from €6m to €23m, aided by the completion of the National Lottery technology transformation .",
+      "Chief Executive Robert Chvátal highlighted ongoing investment in product development, including new or enhanced draw-based games in Austria, the Czech Republic and the UK, where Allwyn became the first operator outside the US to offer Powerball.",
+      "North American net revenue rose from €54m to €294m, driven by PrizePicks , with adjusted EBITDA reaching €104m. On a standalone constant currency basis, PrizePicks net revenue grew 3 per cent year-on-year."
+    ]
+  }
+}

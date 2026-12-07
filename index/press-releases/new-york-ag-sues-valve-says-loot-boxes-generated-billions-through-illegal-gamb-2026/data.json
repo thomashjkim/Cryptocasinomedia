@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-valve-says-loot-boxes-generated-billions-through-illegal-gamb-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-valve-says-loot-boxes-generated-billions-through-illegal-gamb-2026/data.json",
+  "title": "New York AG Sues Valve, Says Loot Boxes Generated Billions Through Illegal Gambling — CryptoCasinoMedia",
+  "description": "New York’s Attorney General Letitia James is targeting what she calls an illegal gambling system embedded inside some of the world’s most popular video games. James says Valve’s loot boxes generate billions while exposing minors to addictive betting-style mech",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/new-york-ag-valve-loot-box-lawsuit-esports-114573.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-valve-says-loot-boxes-generated-billions-through-illegal-gamb-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New York AG Sues Valve, Says Loot Boxes Generated Billions Through Illegal Gambling",
+        "description": "New York’s Attorney General Letitia James is targeting what she calls an illegal gambling system embedded inside some of the world’s most popular video games. James says Valve’s loot boxes generate billions while exposing minors to addictive betting-style mech",
+        "datePublished": "2026-02-26T14:18:26Z",
+        "dateModified": "2026-02-26T14:18:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-valve-says-loot-boxes-generated-billions-through-illegal-gamb-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/new-york-ag-valve-loot-box-lawsuit-esports-114573.jpg?v=3",
+          "caption": "New York AG Sues Valve, Says Loot Boxes Generated Billions Through Illegal Gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "New York’s Attorney General Letitia James is targeting what she calls an illegal gambling system embedded inside some of the world’s most popular video games. James says Valve’s loot boxes generate billions while exposing minors to addictive betting-style mechanics. New York Attorney General Letitia James filed a lawsuit against Valve Corporation on Wednesday, claiming that its loot box system constitutes illegal gambling under the state’s Constitution and Penal Law. James said in an X post that the company has “made billions of dollars by letting children and adults illegally gamble for the chance to win valuable virtual prizes.” In the lawsuit, the state alleges that Valve “pioneer[ed] an alternative model for monetizing its games: gambling.” She argues that these features are “addictive and harmful,” which is why she is suing Valve to stop it from targeting New Yorkers. Valve is the creator of popular games like Counter-Strike and Dota 2 and offers loot boxes in many of its titles. Players spend real money to open virtual containers that include randomly selected cosmetic items, such as weapon skins. Items vary in rarity, and users buy and sell them on Steam’s Community Market and third-party marketplaces.",
+        "dateline": "2026-02-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York’s Attorney General Letitia James is targeting what she calls an illegal gambling system embedded inside some of the world’s most popular video games. James says Valve’s loot boxes generate billions while exposing minors to addictive betting-style mechanics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York Attorney General Letitia James filed a lawsuit against Valve Corporation on Wednesday, claiming that its loot box system constitutes illegal gambling under the state’s Constitution and Penal Law."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New York AG Sues Valve, Says Loot Boxes Generated Billions Through Illegal Gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-valve-says-loot-boxes-generated-billions-through-illegal-gamb-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69466829",
+    "slug": "new-york-ag-sues-valve-says-loot-boxes-generated-billions-through-illegal-gamb-2026",
+    "title": "New York AG Sues Valve, Says Loot Boxes Generated Billions Through Illegal Gambling",
+    "publishedAt": "2026-02-26T14:18:26Z",
+    "modifiedAt": "2026-02-26T14:18:26Z",
+    "dateline": "2026-02-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114563/new-york-ag-sues-valve-loot-box-illegal-gambling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/new-york-ag-valve-loot-box-lawsuit-esports-114573.jpg?v=3",
+    "excerpt": "New York’s Attorney General Letitia James is targeting what she calls an illegal gambling system embedded inside some of the world’s most popular video games. James says Valve’s loot boxes generate billions while exposing minors to addictive betting-style mech",
+    "lede": "New York’s Attorney General Letitia James is targeting what she calls an illegal gambling system embedded inside some of the world’s most popular video games. James says Valve’s loot boxes generate billions while exposing minors to addictive betting-style mechanics.",
+    "body": [
+      "New York’s Attorney General Letitia James is targeting what she calls an illegal gambling system embedded inside some of the world’s most popular video games. James says Valve’s loot boxes generate billions while exposing minors to addictive betting-style mechanics.",
+      "New York Attorney General Letitia James filed a lawsuit against Valve Corporation on Wednesday, claiming that its loot box system constitutes illegal gambling under the state’s Constitution and Penal Law.",
+      "James said in an X post that the company has “made billions of dollars by letting children and adults illegally gamble for the chance to win valuable virtual prizes.” In the lawsuit, the state alleges that Valve “pioneer[ed] an alternative model for monetizing its games: gambling.”",
+      "She argues that these features are “addictive and harmful,” which is why she is suing Valve to stop it from targeting New Yorkers.",
+      "Valve is the creator of popular games like Counter-Strike and Dota 2 and offers loot boxes in many of its titles. Players spend real money to open virtual containers that include randomly selected cosmetic items, such as weapon skins.",
+      "Items vary in rarity, and users buy and sell them on Steam’s Community Market and third-party marketplaces."
+    ]
+  }
+}

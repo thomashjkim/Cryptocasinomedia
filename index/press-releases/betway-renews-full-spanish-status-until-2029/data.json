@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/data.json",
+  "title": "Betway renews full Spanish status until 2029 — CryptoCasinoMedia",
+  "description": "Betway the flagship sportsbook brand of Super Group (SGHC) has renewed its Spanish .es online gambling licence for a further three-years. The extension of the licence was disclosed by the registry of Spain’s Directorate General of Gambling (DGOJ) which granted",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Spain-football-fans.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betway renews full Spanish status until 2029",
+        "description": "Betway the flagship sportsbook brand of Super Group (SGHC) has renewed its Spanish .es online gambling licence for a further three-years. The extension of the licence was disclosed by the registry of Spain’s Directorate General of Gambling (DGOJ) which granted",
+        "datePublished": "2026-11-09T10:14:12Z",
+        "dateModified": "2026-11-09T10:14:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Spain-football-fans.jpg?v=3",
+          "caption": "Betway renews full Spanish status until 2029",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Betway the flagship sportsbook brand of Super Group (SGHC) has renewed its Spanish .es online gambling licence for a further three-years. The extension of the licence was disclosed by the registry of Spain’s Directorate General of Gambling (DGOJ) which granted Betway Spain authorisation until the end of 2029. The renewal of Betway Spain licence also carried extensions of the roulette, blackjack and fixed-odds horse-racing. The DGOJ’s licensing framework requires operators to hold individual authorisations for specific gambling products, alongside their general licences. The renewals support Betway Spain’s continued provision of sportsbook and online casino services to Spanish consumers, with its licensed portfolio covering sports betting, horse-racing betting, slots, roulette and blackjack. The renewals come as Betway parent Super Group continues to grow its European business. The NYSE-listed gambling group recorded European revenue of $360m (£268m) for the first nine months of 2026, up 15% year-on-year.",
+        "dateline": "2026-11-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betway the flagship sportsbook brand of Super Group (SGHC) has renewed its Spanish .es online gambling licence for a further three-years."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The extension of the licence was disclosed by the registry of Spain’s Directorate General of Gambling (DGOJ) which granted Betway Spain authorisation until the end of 2029."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betway renews full Spanish status until 2029",
+            "item": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99973326",
+    "slug": "betway-renews-full-spanish-status-until-2029",
+    "title": "Betway renews full Spanish status until 2029",
+    "publishedAt": "2026-11-09T10:14:12Z",
+    "modifiedAt": "2026-11-09T10:14:12Z",
+    "dateline": "2026-11-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/11/09/betway-spain-status/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Spain-football-fans.jpg?v=3",
+    "excerpt": "Betway the flagship sportsbook brand of Super Group (SGHC) has renewed its Spanish .es online gambling licence for a further three-years. The extension of the licence was disclosed by the registry of Spain’s Directorate General of Gambling (DGOJ) which granted",
+    "lede": "Betway the flagship sportsbook brand of Super Group (SGHC) has renewed its Spanish .es online gambling licence for a further three-years.",
+    "body": [
+      "Betway the flagship sportsbook brand of Super Group (SGHC) has renewed its Spanish .es online gambling licence for a further three-years.",
+      "The extension of the licence was disclosed by the registry of Spain’s Directorate General of Gambling (DGOJ) which granted Betway Spain authorisation until the end of 2029.",
+      "The renewal of Betway Spain licence also carried extensions of the roulette, blackjack and fixed-odds horse-racing.",
+      "The DGOJ’s licensing framework requires operators to hold individual authorisations for specific gambling products, alongside their general licences.",
+      "The renewals support Betway Spain’s continued provision of sportsbook and online casino services to Spanish consumers, with its licensed portfolio covering sports betting, horse-racing betting, slots, roulette and blackjack.",
+      "The renewals come as Betway parent Super Group continues to grow its European business. The NYSE-listed gambling group recorded European revenue of $360m (£268m) for the first nine months of 2026, up 15% year-on-year."
+    ]
+  }
+}

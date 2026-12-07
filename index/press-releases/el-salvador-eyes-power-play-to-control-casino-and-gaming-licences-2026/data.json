@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/el-salvador-eyes-power-play-to-control-casino-and-gaming-licences-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/el-salvador-eyes-power-play-to-control-casino-and-gaming-licences-2026/data.json",
+  "title": "El Salvador eyes power play to control casino and gaming licences — CryptoCasinoMedia",
+  "description": "El Salvador needs to bring gambling licensing under the authority of the LNB. President Javier Milián tells Damian Martínez of SBC Noticias, his forthcoming reforms are no power grab, but an opportunity to strengthen protections and attract foreign investment ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-27-at-10.45.41.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/el-salvador-eyes-power-play-to-control-casino-and-gaming-licences-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "El Salvador eyes power play to control casino and gaming licences",
+        "description": "El Salvador needs to bring gambling licensing under the authority of the LNB. President Javier Milián tells Damian Martínez of SBC Noticias, his forthcoming reforms are no power grab, but an opportunity to strengthen protections and attract foreign investment ",
+        "datePublished": "2026-10-27T11:03:00Z",
+        "dateModified": "2026-10-27T11:03:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/el-salvador-eyes-power-play-to-control-casino-and-gaming-licences-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-27-at-10.45.41.jpg?v=3",
+          "caption": "El Salvador eyes power play to control casino and gaming licences",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "El Salvador needs to bring gambling licensing under the authority of the LNB. President Javier Milián tells Damian Martínez of SBC Noticias, his forthcoming reforms are no power grab, but an opportunity to strengthen protections and attract foreign investment to El Salvador. The National Charity Lottery (LNB) of El Salvador is seeking to expand its regulatory authority on land-based gambling licences. Proposals that will be initiated in 2027 were disclosed to SBC Noticias by LNB President Javier Milián, who thinks that reforms will help El Salvador harmonise laws and benefit local economies. Milián was amongst the delegates of last week’s IAGR conference for South American regulators in Lima, Peru. Speaking to SBC Noticias, he outlined plans to overhaul the LNB’s duties and controls formed under the institution’s ‘Organic Law’. As stands, the Organic Law gives the LNB regulatory responsibility over lottery concessions (lotto and instant win), online casino and sports betting. Milián seeks to expand these powers to cover land-based casinos and gaming halls, alongside B2B elements related to system and equipment suppliers. “The entity is working on a reform to its Organic Law to assume the regulation of land-based casinos and gaming halls,” Milián explained.",
+        "dateline": "2026-10-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Salvador needs to bring gambling licensing under the authority of the LNB. President Javier Milián tells Damian Martínez of SBC Noticias, his forthcoming reforms are no power grab, but an opportunity to strengthen protections and attract foreign investment to El Salvador."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The National Charity Lottery (LNB) of El Salvador is seeking to expand its regulatory authority on land-based gambling licences."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "El Salvador eyes power play to control casino and gaming licences",
+            "item": "https://cryptocasinomedia.com/press-releases/el-salvador-eyes-power-play-to-control-casino-and-gaming-licences-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31359555",
+    "slug": "el-salvador-eyes-power-play-to-control-casino-and-gaming-licences-2026",
+    "title": "El Salvador eyes power play to control casino and gaming licences",
+    "publishedAt": "2026-10-27T11:03:00Z",
+    "modifiedAt": "2026-10-27T11:03:00Z",
+    "dateline": "2026-10-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/10/27/el-salvador-lnb/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Screenshot-2026-10-27-at-10.45.41.jpg?v=3",
+    "excerpt": "El Salvador needs to bring gambling licensing under the authority of the LNB. President Javier Milián tells Damian Martínez of SBC Noticias, his forthcoming reforms are no power grab, but an opportunity to strengthen protections and attract foreign investment ",
+    "lede": "El Salvador needs to bring gambling licensing under the authority of the LNB. President Javier Milián tells Damian Martínez of SBC Noticias, his forthcoming reforms are no power grab, but an opportunity to strengthen protections and attract foreign investment to El Salvador.",
+    "body": [
+      "El Salvador needs to bring gambling licensing under the authority of the LNB. President Javier Milián tells Damian Martínez of SBC Noticias, his forthcoming reforms are no power grab, but an opportunity to strengthen protections and attract foreign investment to El Salvador.",
+      "The National Charity Lottery (LNB) of El Salvador is seeking to expand its regulatory authority on land-based gambling licences.",
+      "Proposals that will be initiated in 2027 were disclosed to SBC Noticias by LNB President Javier Milián, who thinks that reforms will help El Salvador harmonise laws and benefit local economies.",
+      "Milián was amongst the delegates of last week’s IAGR conference for South American regulators in Lima, Peru. Speaking to SBC Noticias, he outlined plans to overhaul the LNB’s duties and controls formed under the institution’s ‘Organic Law’.",
+      "As stands, the Organic Law gives the LNB regulatory responsibility over lottery concessions (lotto and instant win), online casino and sports betting. Milián seeks to expand these powers to cover land-based casinos and gaming halls, alongside B2B elements related to system and equipment suppliers.",
+      "“The entity is working on a reform to its Organic Law to assume the regulation of land-based casinos and gaming halls,” Milián explained."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summits-western-europe-track-to-examine-regulation-technology-and-market-c-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summits-western-europe-track-to-examine-regulation-technology-and-market-c-2026/data.json",
+  "title": "SBC Summit’s Western Europe track to examine regulation, technology and market competition — CryptoCasinoMedia",
+  "description": "SBC Summit’s dedicated Western Europe track will help operators navigate the mounting pressures facing the region’s mature gambling markets, including tighter regulation, black-market activity and the growing challenge of retaining players. Taking place on Wed",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Summit-Europe.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summits-western-europe-track-to-examine-regulation-technology-and-market-c-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit’s Western Europe track to examine regulation, technology and market competition",
+        "description": "SBC Summit’s dedicated Western Europe track will help operators navigate the mounting pressures facing the region’s mature gambling markets, including tighter regulation, black-market activity and the growing challenge of retaining players. Taking place on Wed",
+        "datePublished": "2026-09-04T09:55:37Z",
+        "dateModified": "2026-09-04T09:55:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summits-western-europe-track-to-examine-regulation-technology-and-market-c-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Summit-Europe.jpg?v=3",
+          "caption": "SBC Summit’s Western Europe track to examine regulation, technology and market competition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC Summit’s dedicated Western Europe track will help operators navigate the mounting pressures facing the region’s mature gambling markets, including tighter regulation, black-market activity and the growing challenge of retaining players. Taking place on Wednesday, 30 September on the Global & Emerging Markets Stage , the track will bring together operators, regulators and industry leaders to examine how technology, policy reform and changing player behaviour are reshaping some of Europe’s most mature gaming markets. Across the programme, discussions will cover developments in the Netherlands, UK, Italy, Scandinavia, and Portugal, alongside the growing influence of prediction markets and technology’s role in protecting revenue and long-term commercial value. Rasmus Sojmark , CEO and Founder of SBC, said: “Western Europe is home to some of the world’s most established regulated gambling markets, but maturity doesn’t necessarily mean stability. Rising taxes and shifting regulation mean companies now have to navigate a genuinely complicated period. “This track is about understanding what operators can actually do next. By comparing how mature markets are responding to similar pressures, delegates can see which strategies are working, where regulation may be creating unintended consequences, and what those lessons mean for sustainable growth across the region.” Opening the track is the session The Impact of Tech on Operator Revenues and Player Retention in Europe , examining how technology can help operators unlock growth against an increasingly competitive European landscape. Featuring Andrew Cochrane (Chief Commercial Officer, Soft2Bet), Paddy Desmond (Group Chief Operating Officer, Tote), Eberhard Dürrschmid (CEO, Golden Whale), Elena Rousseva (CEO of Managed Services, Playtech) and Marinos Shiapanis (CEO, Campeon Gaming), the panel will assess which innovations are increasing player value and retention, and which risk adding complexity without delivering a return on investment.",
+        "dateline": "2026-09-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit’s dedicated Western Europe track will help operators navigate the mounting pressures facing the region’s mature gambling markets, including tighter regulation, black-market activity and the growing challenge of retaining players."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place on Wednesday, 30 September on the Global & Emerging Markets Stage , the track will bring together operators, regulators and industry leaders to examine how technology, policy reform and changing player behaviour are reshaping some of Europe’s most mature gaming markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit’s Western Europe track to examine regulation, technology and market competition",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summits-western-europe-track-to-examine-regulation-technology-and-market-c-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62275928",
+    "slug": "sbc-summits-western-europe-track-to-examine-regulation-technology-and-market-c-2026",
+    "title": "SBC Summit’s Western Europe track to examine regulation, technology and market competition",
+    "publishedAt": "2026-09-04T09:55:37Z",
+    "modifiedAt": "2026-09-04T09:55:37Z",
+    "dateline": "2026-09-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/09/04/sbc-summit-europe/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Summit-Europe.jpg?v=3",
+    "excerpt": "SBC Summit’s dedicated Western Europe track will help operators navigate the mounting pressures facing the region’s mature gambling markets, including tighter regulation, black-market activity and the growing challenge of retaining players. Taking place on Wed",
+    "lede": "SBC Summit’s dedicated Western Europe track will help operators navigate the mounting pressures facing the region’s mature gambling markets, including tighter regulation, black-market activity and the growing challenge of retaining players.",
+    "body": [
+      "SBC Summit’s dedicated Western Europe track will help operators navigate the mounting pressures facing the region’s mature gambling markets, including tighter regulation, black-market activity and the growing challenge of retaining players.",
+      "Taking place on Wednesday, 30 September on the Global & Emerging Markets Stage , the track will bring together operators, regulators and industry leaders to examine how technology, policy reform and changing player behaviour are reshaping some of Europe’s most mature gaming markets.",
+      "Across the programme, discussions will cover developments in the Netherlands, UK, Italy, Scandinavia, and Portugal, alongside the growing influence of prediction markets and technology’s role in protecting revenue and long-term commercial value.",
+      "Rasmus Sojmark , CEO and Founder of SBC, said: “Western Europe is home to some of the world’s most established regulated gambling markets, but maturity doesn’t necessarily mean stability. Rising taxes and shifting regulation mean companies now have to navigate a genuinely complicated period.",
+      "“This track is about understanding what operators can actually do next. By comparing how mature markets are responding to similar pressures, delegates can see which strategies are working, where regulation may be creating unintended consequences, and what those lessons mean for sustainable growth across the region.”",
+      "Opening the track is the session The Impact of Tech on Operator Revenues and Player Retention in Europe , examining how technology can help operators unlock growth against an increasingly competitive European landscape. Featuring Andrew Cochrane (Chief Commercial Officer, Soft2Bet), Paddy Desmond (Group Chief Operating Officer, Tote), Eberhard Dürrschmid (CEO, Golden Whale), Elena Rousseva (CEO of Managed Services, Playtech) and Marinos Shiapanis (CEO, Campeon Gaming), the panel will assess which innovations are increasing player value and retention, and which risk adding complexity without delivering a return on investment."
+    ]
+  }
+}

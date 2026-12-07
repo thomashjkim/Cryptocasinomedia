@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/data.json",
+  "title": "Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers — CryptoCasinoMedia",
+  "description": "Consumers are turning to Massachusetts gambling regulators for help with prediction markets, but dozens of inquiries reveal confusion over who can intervene when disputes arise. Massachusetts residents are turning to the state’s gambling regulator for help wit",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/Massachusetts-Regulator-Reports-Dozens-Of-Prediction-Market-Inquiries-From-Consumers.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers",
+        "description": "Consumers are turning to Massachusetts gambling regulators for help with prediction markets, but dozens of inquiries reveal confusion over who can intervene when disputes arise. Massachusetts residents are turning to the state’s gambling regulator for help wit",
+        "datePublished": "2026-11-11T20:18:50Z",
+        "dateModified": "2026-11-11T20:18:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/Massachusetts-Regulator-Reports-Dozens-Of-Prediction-Market-Inquiries-From-Consumers.png?v=3",
+          "caption": "Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Consumers are turning to Massachusetts gambling regulators for help with prediction markets, but dozens of inquiries reveal confusion over who can intervene when disputes arise. Massachusetts residents are turning to the state’s gambling regulator for help with prediction markets , only to be told to contact a federal agency instead. A Massachusetts Gaming Commission (MGC) spokesperson told Gambling Insider they had personally seen dozens of inquiries involving platforms the commission has no authority to regulate. The disclosure follows congressional testimony from MGC Chair Jordan Maynard, who revealed that consumers were approaching the commission for help with disputes involving operators outside its jurisdiction. Maynard said the problem was partly one of appearances: to customers, a sports prediction market can look much like a licensed sportsbook, even though the two operate under different rules. Personally, I have seen dozens that make their way into a general email box that my team monitors,” the spokesperson said. “When we receive those emails, we respond and let folks know the MGC does not regulate prediction markets and direct them to the CFTC.” The spokesperson could not immediately provide a precise count or say how many messages concerned actual customer disputes. Gambling Insider will update these figures once the commission provides further information. The response did not identify any operators or indicate whether the Commodity Futures Trading Commission (CFTC) subsequently helped those consumers. The disclosure follows a November 11 hearing of the House Subcommittee on Higher Education and Workforce Development examining the rise of sports gambling on college campuses. During an exchange with Rep. Alma Adams, Maynard argued that consumers cannot easily distinguish between state-licensed sportsbooks and prediction market platforms offering similar sports-related products.",
+        "dateline": "2026-11-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Consumers are turning to Massachusetts gambling regulators for help with prediction markets, but dozens of inquiries reveal confusion over who can intervene when disputes arise."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Massachusetts residents are turning to the state’s gambling regulator for help with prediction markets , only to be told to contact a federal agency instead. A Massachusetts Gaming Commission (MGC) spokesperson told Gambling Insider they had personally seen dozens of inquiries involving platforms the commission has no authority to regulate."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76411696",
+    "slug": "massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026",
+    "title": "Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers",
+    "publishedAt": "2026-11-11T20:18:50Z",
+    "modifiedAt": "2026-11-11T20:18:50Z",
+    "dateline": "2026-11-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/203614/massachusetts-regulator-prediction-markets-inquiries-cftc",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/Massachusetts-Regulator-Reports-Dozens-Of-Prediction-Market-Inquiries-From-Consumers.png?v=3",
+    "excerpt": "Consumers are turning to Massachusetts gambling regulators for help with prediction markets, but dozens of inquiries reveal confusion over who can intervene when disputes arise. Massachusetts residents are turning to the state’s gambling regulator for help wit",
+    "lede": "Consumers are turning to Massachusetts gambling regulators for help with prediction markets, but dozens of inquiries reveal confusion over who can intervene when disputes arise.",
+    "body": [
+      "Consumers are turning to Massachusetts gambling regulators for help with prediction markets, but dozens of inquiries reveal confusion over who can intervene when disputes arise.",
+      "Massachusetts residents are turning to the state’s gambling regulator for help with prediction markets , only to be told to contact a federal agency instead. A Massachusetts Gaming Commission (MGC) spokesperson told Gambling Insider they had personally seen dozens of inquiries involving platforms the commission has no authority to regulate.",
+      "The disclosure follows congressional testimony from MGC Chair Jordan Maynard, who revealed that consumers were approaching the commission for help with disputes involving operators outside its jurisdiction. Maynard said the problem was partly one of appearances: to customers, a sports prediction market can look much like a licensed sportsbook, even though the two operate under different rules.",
+      "Personally, I have seen dozens that make their way into a general email box that my team monitors,” the spokesperson said. “When we receive those emails, we respond and let folks know the MGC does not regulate prediction markets and direct them to the CFTC.”",
+      "The spokesperson could not immediately provide a precise count or say how many messages concerned actual customer disputes. Gambling Insider will update these figures once the commission provides further information. The response did not identify any operators or indicate whether the Commodity Futures Trading Commission (CFTC) subsequently helped those consumers.",
+      "The disclosure follows a November 11 hearing of the House Subcommittee on Higher Education and Workforce Development examining the rise of sports gambling on college campuses. During an exchange with Rep. Alma Adams, Maynard argued that consumers cannot easily distinguish between state-licensed sportsbooks and prediction market platforms offering similar sports-related products."
+    ]
+  }
+}

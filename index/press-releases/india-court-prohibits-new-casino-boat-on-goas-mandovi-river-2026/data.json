@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/india-court-prohibits-new-casino-boat-on-goas-mandovi-river-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/india-court-prohibits-new-casino-boat-on-goas-mandovi-river-2026/data.json",
+  "title": "India court prohibits new casino boat on Goa’s Mandovi River — CryptoCasinoMedia",
+  "description": "A Bombay high court has barred a massive casino boat from operating on India’s Mandovi River, off the coast of Goa.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/deltin-royale-casino.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/india-court-prohibits-new-casino-boat-on-goas-mandovi-river-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "India court prohibits new casino boat on Goa’s Mandovi River",
+        "description": "A Bombay high court has barred a massive casino boat from operating on India’s Mandovi River, off the coast of Goa.",
+        "datePublished": "2026-05-12T20:20:22Z",
+        "dateModified": "2026-05-12T20:20:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/india-court-prohibits-new-casino-boat-on-goas-mandovi-river-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/deltin-royale-casino.jpg?v=3",
+          "caption": "India court prohibits new casino boat on Goa’s Mandovi River",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A new 2,000-capacity casino vessel will not replace a smaller, 70-guest casino boat on India’s Mandovi River. On 6 May, the Bombay High Court in Goa barred the 112-metre, seven-storey MV Deltin Royale from joining a cluster of floating casinos on the waterway. The order came down from Justices Valmiki Menezes and Amit Jamsandekar. They ruled that, without certificate of survey to verify its seaworthiness, the “vessel in question shall not sail into the Panaji Port. … Further, even if such certificates and requirements for sailing of the vessel into the Panaji Port are obtained, the vessel shall not sail into the port without prior permission of this court.” Many Goans have long opposed casino boats on the Mandovi, saying they pollute the estuary and damage local fisheries. Environmentalists say the local government cleared the hulking Deltin Royale to berth despite statements from the captain and secretary of ports that it “may create further navigational hazards [and] create a bottleneck at mooring positions”. In a petition, they pointed out that the Deltin Royale has a larger guest capacity than the six existing riverboats combined. Father Bolmax Pereira of the Archdiocese of Goa and Daman’s Commission for Ecology hailed the recent court order, reported UCA News . “The casino vessel debate is not an isolated controversy, but part of a wider ecological awakening in Goa,” he said. Pereira called it “symbolic of a larger pattern of unsustainable development in ecologically fragile zones”.",
+        "dateline": "2026-05-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new 2,000-capacity casino vessel will not replace a smaller, 70-guest casino boat on India’s Mandovi River. On 6 May, the Bombay High Court in Goa barred the 112-metre, seven-storey MV Deltin Royale from joining a cluster of floating casinos on the waterway."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The order came down from Justices Valmiki Menezes and Amit Jamsandekar. They ruled that, without certificate of survey to verify its seaworthiness, the “vessel in question shall not sail into the Panaji Port. … Further, even if such certificates and requirements for sailing of the vessel into the Panaji Port are obtained, the vessel shall not sail into the port without prior permission of this court.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "India court prohibits new casino boat on Goa’s Mandovi River",
+            "item": "https://cryptocasinomedia.com/press-releases/india-court-prohibits-new-casino-boat-on-goas-mandovi-river-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52161704",
+    "slug": "india-court-prohibits-new-casino-boat-on-goas-mandovi-river-2026",
+    "title": "India court prohibits new casino boat on Goa’s Mandovi River",
+    "publishedAt": "2026-05-12T20:20:22Z",
+    "modifiedAt": "2026-05-12T20:20:22Z",
+    "dateline": "2026-05-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/india-court-prohibits-new-casino-boat-on-goas-mandovi-river/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/deltin-royale-casino.jpg?v=3",
+    "excerpt": "A Bombay high court has barred a massive casino boat from operating on India’s Mandovi River, off the coast of Goa.",
+    "lede": "A new 2,000-capacity casino vessel will not replace a smaller, 70-guest casino boat on India’s Mandovi River. On 6 May, the Bombay High Court in Goa barred the 112-metre, seven-storey MV Deltin Royale from joining a cluster of floating casinos on the waterway.",
+    "body": [
+      "A new 2,000-capacity casino vessel will not replace a smaller, 70-guest casino boat on India’s Mandovi River. On 6 May, the Bombay High Court in Goa barred the 112-metre, seven-storey MV Deltin Royale from joining a cluster of floating casinos on the waterway.",
+      "The order came down from Justices Valmiki Menezes and Amit Jamsandekar. They ruled that, without certificate of survey to verify its seaworthiness, the “vessel in question shall not sail into the Panaji Port. … Further, even if such certificates and requirements for sailing of the vessel into the Panaji Port are obtained, the vessel shall not sail into the port without prior permission of this court.”",
+      "Many Goans have long opposed casino boats on the Mandovi, saying they pollute the estuary and damage local fisheries.",
+      "Environmentalists say the local government cleared the hulking Deltin Royale to berth despite statements from the captain and secretary of ports that it “may create further navigational hazards [and] create a bottleneck at mooring positions”. In a petition, they pointed out that the Deltin Royale has a larger guest capacity than the six existing riverboats combined.",
+      "Father Bolmax Pereira of the Archdiocese of Goa and Daman’s Commission for Ecology hailed the recent court order, reported UCA News .",
+      "“The casino vessel debate is not an isolated controversy, but part of a wider ecological awakening in Goa,” he said. Pereira called it “symbolic of a larger pattern of unsustainable development in ecologically fragile zones”."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru-2026/data.json",
+  "title": "Olimpo.bet Keeps Kambi’s Turnkey Sportsbook in Peru — CryptoCasinoMedia",
+  "description": "Kambi sportsbook partnership with Olimpo.bet continues under a new multi-year deal, keeping it on Kambi’s Turnkey Sportsbook in Peru.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/09/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Olimpo.bet Keeps Kambi’s Turnkey Sportsbook in Peru",
+        "description": "Kambi sportsbook partnership with Olimpo.bet continues under a new multi-year deal, keeping it on Kambi’s Turnkey Sportsbook in Peru.",
+        "datePublished": "2026-09-29T11:51:48Z",
+        "dateModified": "2026-09-29T11:51:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/09/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru.webp?v=3",
+          "caption": "Olimpo.bet Keeps Kambi’s Turnkey Sportsbook in Peru",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kambi and Peruvian operator Olimpo.bet have signed a new multi-year agreement extending their sportsbook partnership, the companies confirmed on Monday 28 September. Under the renewed deal, Olimpo.bet will continue to run on Kambi’s Turnkey Sportsbook, a platform Kambi describes as a high-performance, fully managed offering tailored to local player preferences. The extension builds on a relationship that dates back to 2021, when Olimpo.bet first launched with Kambi as its sportsbook technology provider. Neither company disclosed the value or exact duration of the new contract. The renewal means Olimpo.bet will continue using Kambi’s Turnkey Sportsbook. Kambi says its offering includes pricing and trading capabilities, advanced risk management and differentiation tools, supporting partners competing in regulated markets across the region. That kind of long-run platform continuity matters in a region where sportsbook margins increasingly hinge on product depth rather than marketing spend alone, a dynamic sportsbooks are increasingly leaning on for real growth as in-play and micro-betting features become table stakes. Neither party detailed specific product additions coming under the new agreement, and the announcement did not reference any expansion of the partnership beyond Peru. Kambi frames the extension as reinforcing its position in Latin America, a claim the supplier makes about its own market standing rather than an outcome verified by an independent ranking. The company also characterises Olimpo.bet as a local operator with a strong grasp of its market and player base. Olimpo.bet says Kambi’s Turnkey Sportsbook has allowed it to deliver an experience that resonates with Peruvian players and supports strong engagement. How that plays out commercially depends heavily on execution at the trading and pricing level, an area where suppliers and operators alike are under growing scrutiny, a point explored in a recent look at the art of bookmaking . Peru’s regulatory environment for online betting has continued to formalise in recent years, though the specifics of that framework sit outside the scope of Monday’s announcement and were not addressed by either company.",
+        "dateline": "2026-09-29 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kambi and Peruvian operator Olimpo.bet have signed a new multi-year agreement extending their sportsbook partnership, the companies confirmed on Monday 28 September. Under the renewed deal, Olimpo.bet will continue to run on Kambi’s Turnkey Sportsbook, a platform Kambi describes as a high-performance, fully managed offering tailored to local player preferences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The extension builds on a relationship that dates back to 2021, when Olimpo.bet first launched with Kambi as its sportsbook technology provider. Neither company disclosed the value or exact duration of the new contract."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Olimpo.bet Keeps Kambi’s Turnkey Sportsbook in Peru",
+            "item": "https://cryptocasinomedia.com/press-releases/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36603830",
+    "slug": "olimpobet-keeps-kambis-turnkey-sportsbook-in-peru-2026",
+    "title": "Olimpo.bet Keeps Kambi’s Turnkey Sportsbook in Peru",
+    "publishedAt": "2026-09-29T11:51:48Z",
+    "modifiedAt": "2026-09-29T11:51:48Z",
+    "dateline": "2026-09-29 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/09/29/kambi-sportsbook-partnership/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/09/olimpobet-keeps-kambis-turnkey-sportsbook-in-peru.webp?v=3",
+    "excerpt": "Kambi sportsbook partnership with Olimpo.bet continues under a new multi-year deal, keeping it on Kambi’s Turnkey Sportsbook in Peru.",
+    "lede": "Kambi and Peruvian operator Olimpo.bet have signed a new multi-year agreement extending their sportsbook partnership, the companies confirmed on Monday 28 September. Under the renewed deal, Olimpo.bet will continue to run on Kambi’s Turnkey Sportsbook, a platform Kambi describes as a high-performance, fully managed offering tailored to local player preferences.",
+    "body": [
+      "Kambi and Peruvian operator Olimpo.bet have signed a new multi-year agreement extending their sportsbook partnership, the companies confirmed on Monday 28 September. Under the renewed deal, Olimpo.bet will continue to run on Kambi’s Turnkey Sportsbook, a platform Kambi describes as a high-performance, fully managed offering tailored to local player preferences.",
+      "The extension builds on a relationship that dates back to 2021, when Olimpo.bet first launched with Kambi as its sportsbook technology provider. Neither company disclosed the value or exact duration of the new contract.",
+      "The renewal means Olimpo.bet will continue using Kambi’s Turnkey Sportsbook. Kambi says its offering includes pricing and trading capabilities, advanced risk management and differentiation tools, supporting partners competing in regulated markets across the region.",
+      "That kind of long-run platform continuity matters in a region where sportsbook margins increasingly hinge on product depth rather than marketing spend alone, a dynamic sportsbooks are increasingly leaning on for real growth as in-play and micro-betting features become table stakes. Neither party detailed specific product additions coming under the new agreement, and the announcement did not reference any expansion of the partnership beyond Peru.",
+      "Kambi frames the extension as reinforcing its position in Latin America, a claim the supplier makes about its own market standing rather than an outcome verified by an independent ranking. The company also characterises Olimpo.bet as a local operator with a strong grasp of its market and player base. Olimpo.bet says Kambi’s Turnkey Sportsbook has allowed it to deliver an experience that resonates with Peruvian players and supports strong engagement.",
+      "How that plays out commercially depends heavily on execution at the trading and pricing level, an area where suppliers and operators alike are under growing scrutiny, a point explored in a recent look at the art of bookmaking . Peru’s regulatory environment for online betting has continued to formalise in recent years, though the specifics of that framework sit outside the scope of Monday’s announcement and were not addressed by either company."
+    ]
+  }
+}

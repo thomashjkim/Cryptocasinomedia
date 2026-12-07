@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/as-trump-asks-congress-to-pass-clarity-act-better-markets-analyst-says-bill-wi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/as-trump-asks-congress-to-pass-clarity-act-better-markets-analyst-says-bill-wi-2026/data.json",
+  "title": "As Trump Asks Congress to Pass Clarity Act, Better Markets Analyst Says Bill Will Fail; States and Tribes Will Prevail Over Prediction Markets — CryptoCasinoMedia",
+  "description": "As President Trump called on Congress to pass the stalled Clarity Act, Better Markets’ policy director Amanda Fischer predicted the bill to regulate cryptocurrency will ultimately fail and states and tribes will prevail over prediction markets. On the same day",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/mike-selig-standing-next-to-trump-speaks-at-white-house-crypto-event.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/as-trump-asks-congress-to-pass-clarity-act-better-markets-analyst-says-bill-wi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "As Trump Asks Congress to Pass Clarity Act, Better Markets Analyst Says Bill Will Fail; States and Tribes Will Prevail Over Prediction Markets",
+        "description": "As President Trump called on Congress to pass the stalled Clarity Act, Better Markets’ policy director Amanda Fischer predicted the bill to regulate cryptocurrency will ultimately fail and states and tribes will prevail over prediction markets. On the same day",
+        "datePublished": "2026-08-21T13:18:57Z",
+        "dateModified": "2026-08-21T13:18:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/as-trump-asks-congress-to-pass-clarity-act-better-markets-analyst-says-bill-wi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/mike-selig-standing-next-to-trump-speaks-at-white-house-crypto-event.jpg?v=3",
+          "caption": "As Trump Asks Congress to Pass Clarity Act, Better Markets Analyst Says Bill Will Fail; States and Tribes Will Prevail Over Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "As President Trump called on Congress to pass the stalled Clarity Act, Better Markets’ policy director Amanda Fischer predicted the bill to regulate cryptocurrency will ultimately fail and states and tribes will prevail over prediction markets. On the same day that President Donald Trump urged Congress to pass the Clarity Act during a White House meeting with CFTC chairman Michael Selig and top crypto executives, policy analyst Amanda Fischer predicted the bill to regulate cryptocurrency would ultimately fail. Fischer is policy director and chief operating officer at Better Markets, which bills itself as an independent and nonpartisan nonprofit focused on America’s financial and economic issues. She was Chief of Staff at the Securities and Exchange Commission (SEC) under the Biden Administration . The Senate did not vote on the Digital Asset Market Clarity Act before its August recess. Senate Majority Leader John Thune filed cloture on a motion to revisit the bill in mid-September, when lawmakers return to the capital. In an appearance on Wednesday’s New Normal webcast with the Indian Gaming Association’s (IGA) Victor Rocha and David Bean , Fischer predicted unaddressed issues would stop the Clarity Act from getting the required cloture votes. “I don’t think they get to 60,” said Fischer, “because there’s so many outstanding issues that need to be resolved… And frankly, I don’t even know if they can be.”",
+        "dateline": "2026-08-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As President Trump called on Congress to pass the stalled Clarity Act, Better Markets’ policy director Amanda Fischer predicted the bill to regulate cryptocurrency will ultimately fail and states and tribes will prevail over prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the same day that President Donald Trump urged Congress to pass the Clarity Act during a White House meeting with CFTC chairman Michael Selig and top crypto executives, policy analyst Amanda Fischer predicted the bill to regulate cryptocurrency would ultimately fail."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "As Trump Asks Congress to Pass Clarity Act, Better Markets Analyst Says Bill Will Fail; States and Tribes Will Prevail Over Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/as-trump-asks-congress-to-pass-clarity-act-better-markets-analyst-says-bill-wi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69928608",
+    "slug": "as-trump-asks-congress-to-pass-clarity-act-better-markets-analyst-says-bill-wi-2026",
+    "title": "As Trump Asks Congress to Pass Clarity Act, Better Markets Analyst Says Bill Will Fail; States and Tribes Will Prevail Over Prediction Markets",
+    "publishedAt": "2026-08-21T13:18:57Z",
+    "modifiedAt": "2026-08-21T13:18:57Z",
+    "dateline": "2026-08-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/188916/trump-pushes-crypto-bill-but-analyst-expects-act-will-fail-states-tribes-prevail-over-predictions-battle",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/mike-selig-standing-next-to-trump-speaks-at-white-house-crypto-event.jpg?v=3",
+    "excerpt": "As President Trump called on Congress to pass the stalled Clarity Act, Better Markets’ policy director Amanda Fischer predicted the bill to regulate cryptocurrency will ultimately fail and states and tribes will prevail over prediction markets. On the same day",
+    "lede": "As President Trump called on Congress to pass the stalled Clarity Act, Better Markets’ policy director Amanda Fischer predicted the bill to regulate cryptocurrency will ultimately fail and states and tribes will prevail over prediction markets.",
+    "body": [
+      "As President Trump called on Congress to pass the stalled Clarity Act, Better Markets’ policy director Amanda Fischer predicted the bill to regulate cryptocurrency will ultimately fail and states and tribes will prevail over prediction markets.",
+      "On the same day that President Donald Trump urged Congress to pass the Clarity Act during a White House meeting with CFTC chairman Michael Selig and top crypto executives, policy analyst Amanda Fischer predicted the bill to regulate cryptocurrency would ultimately fail.",
+      "Fischer is policy director and chief operating officer at Better Markets, which bills itself as an independent and nonpartisan nonprofit focused on America’s financial and economic issues. She was Chief of Staff at the Securities and Exchange Commission (SEC) under the Biden Administration .",
+      "The Senate did not vote on the Digital Asset Market Clarity Act before its August recess. Senate Majority Leader John Thune filed cloture on a motion to revisit the bill in mid-September, when lawmakers return to the capital.",
+      "In an appearance on Wednesday’s New Normal webcast with the Indian Gaming Association’s (IGA) Victor Rocha and David Bean , Fischer predicted unaddressed issues would stop the Clarity Act from getting the required cloture votes.",
+      "“I don’t think they get to 60,” said Fischer, “because there’s so many outstanding issues that need to be resolved… And frankly, I don’t even know if they can be.”"
+    ]
+  }
+}

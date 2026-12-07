@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-ready-to-go-on-offence-vs-prediction-rivals-after-mixed-q2-earnings-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-ready-to-go-on-offence-vs-prediction-rivals-after-mixed-q2-earnings-2026/data.json",
+  "title": "DraftKings ready to go on ‘offence’ vs prediction rivals after mixed Q2 earnings — CryptoCasinoMedia",
+  "description": "DraftKings devoted most of its Q2 call to laying out a blueprint for its attempt to outlast rivals when prediction markets go full throttle this autumn.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/Vegas-DK-cafe.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-ready-to-go-on-offence-vs-prediction-rivals-after-mixed-q2-earnings-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings ready to go on ‘offence’ vs prediction rivals after mixed Q2 earnings",
+        "description": "DraftKings devoted most of its Q2 call to laying out a blueprint for its attempt to outlast rivals when prediction markets go full throttle this autumn.",
+        "datePublished": "2026-08-07T17:41:02Z",
+        "dateModified": "2026-08-07T17:41:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-ready-to-go-on-offence-vs-prediction-rivals-after-mixed-q2-earnings-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/Vegas-DK-cafe.jpg?v=3",
+          "caption": "DraftKings ready to go on ‘offence’ vs prediction rivals after mixed Q2 earnings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On a balmy morning in Boston’s Back Bay neighbourhood, DraftKings CEO Jason Robins appeared on CNBC’s Squawk Box talk show at a momentous period for the US sports wagering and predictions industry. Before a vast streaming audience, Robins was asked about the mounting challenges from Kalshi and Polymarket, two nascent operators that are garnering valuations north of $20 billion. DraftKings is several weeks removed from the rollout of DKeX , the company’s proprietary prediction market exchange. The launch is part of a transition where DraftKings has integrated its predictions segment into its broader sports offerings. Unlike the two aforementioned apps, DraftKings also operates a traditional online sports betting platform. Kalshi, the putative market leader in predictions, has recorded $39.7 billion in annualised trading volume thus far in 2026. In response to a question from CNBC’s Joe Kernan on whether the companies have capitalised on a regulatory loophole, Robins responded that DraftKings welcomes the competition. Robins then launched a tactical war of words. The DraftKings executive accused the companies of perpetuating a myth that he says could inflict “long-term harm to the trust of the industry”. Specifically, Robins is miffed on perceived notions that the companies have no incentive to “see people win or lose”. He went on to suggest that the claims are somewhat of a misnomer considering that recreational customers often serve as counterparties to powerful institutional market makers, armed with sophisticated tools on quantitative analysis. “Some of the companies out there are spinning narratives that just aren’t true,” Robins told CNBC.",
+        "dateline": "2026-08-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On a balmy morning in Boston’s Back Bay neighbourhood, DraftKings CEO Jason Robins appeared on CNBC’s Squawk Box talk show at a momentous period for the US sports wagering and predictions industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Before a vast streaming audience, Robins was asked about the mounting challenges from Kalshi and Polymarket, two nascent operators that are garnering valuations north of $20 billion. DraftKings is several weeks removed from the rollout of DKeX , the company’s proprietary prediction market exchange. The launch is part of a transition where DraftKings has integrated its predictions segment into its broader sports offerings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings ready to go on ‘offence’ vs prediction rivals after mixed Q2 earnings",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-ready-to-go-on-offence-vs-prediction-rivals-after-mixed-q2-earnings-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31235458",
+    "slug": "draftkings-ready-to-go-on-offence-vs-prediction-rivals-after-mixed-q2-earnings-2026",
+    "title": "DraftKings ready to go on ‘offence’ vs prediction rivals after mixed Q2 earnings",
+    "publishedAt": "2026-08-07T17:41:02Z",
+    "modifiedAt": "2026-08-07T17:41:02Z",
+    "dateline": "2026-08-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/quarterly-results/draftkings-2026-q2-earnings-predictions/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/Vegas-DK-cafe.jpg?v=3",
+    "excerpt": "DraftKings devoted most of its Q2 call to laying out a blueprint for its attempt to outlast rivals when prediction markets go full throttle this autumn.",
+    "lede": "On a balmy morning in Boston’s Back Bay neighbourhood, DraftKings CEO Jason Robins appeared on CNBC’s Squawk Box talk show at a momentous period for the US sports wagering and predictions industry.",
+    "body": [
+      "On a balmy morning in Boston’s Back Bay neighbourhood, DraftKings CEO Jason Robins appeared on CNBC’s Squawk Box talk show at a momentous period for the US sports wagering and predictions industry.",
+      "Before a vast streaming audience, Robins was asked about the mounting challenges from Kalshi and Polymarket, two nascent operators that are garnering valuations north of $20 billion. DraftKings is several weeks removed from the rollout of DKeX , the company’s proprietary prediction market exchange. The launch is part of a transition where DraftKings has integrated its predictions segment into its broader sports offerings.",
+      "Unlike the two aforementioned apps, DraftKings also operates a traditional online sports betting platform. Kalshi, the putative market leader in predictions, has recorded $39.7 billion in annualised trading volume thus far in 2026. In response to a question from CNBC’s Joe Kernan on whether the companies have capitalised on a regulatory loophole, Robins responded that DraftKings welcomes the competition.",
+      "Robins then launched a tactical war of words. The DraftKings executive accused the companies of perpetuating a myth that he says could inflict “long-term harm to the trust of the industry”. Specifically, Robins is miffed on perceived notions that the companies have no incentive to “see people win or lose”.",
+      "He went on to suggest that the claims are somewhat of a misnomer considering that recreational customers often serve as counterparties to powerful institutional market makers, armed with sophisticated tools on quantitative analysis.",
+      "“Some of the companies out there are spinning narratives that just aren’t true,” Robins told CNBC."
+    ]
+  }
+}

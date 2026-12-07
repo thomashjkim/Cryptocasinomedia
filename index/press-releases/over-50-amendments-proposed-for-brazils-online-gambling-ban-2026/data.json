@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/over-50-amendments-proposed-for-brazils-online-gambling-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/over-50-amendments-proposed-for-brazils-online-gambling-ban-2026/data.json",
+  "title": "Over 50 amendments proposed for Brazil’s online gambling ban — CryptoCasinoMedia",
+  "description": "Proposed changes include the exclusion of sports betting from the ban on online gambling in Brazil.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/984c8760-83ef-44e8-9b1c-b763c5c040ef.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/over-50-amendments-proposed-for-brazils-online-gambling-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Over 50 amendments proposed for Brazil’s online gambling ban",
+        "description": "Proposed changes include the exclusion of sports betting from the ban on online gambling in Brazil.",
+        "datePublished": "2026-10-12T11:20:33Z",
+        "dateModified": "2026-10-12T11:20:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/over-50-amendments-proposed-for-brazils-online-gambling-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/984c8760-83ef-44e8-9b1c-b763c5c040ef.jpg?v=3",
+          "caption": "Over 50 amendments proposed for Brazil’s online gambling ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Proposed changes include the exclusion of sports betting from the ban on online gambling in Brazil. Brazil.- Legislators have already submitted 54 proposals of amendments to Provisional Measure (MP) nº 1,394/2026 , which bans betting and online casino gambling i n Brazil . They have until October 13 to present more to the National Congress. Like any provisional measure, the government’s proposal announced by surprise two weeks ago will need to be approved by a joint commission of federal deputies and senators within 120 days after publication. Proposed amendments must also be considered and possible modifications may be made to the original text. The 54 suggestions for amendments received so far cover various topics, but the most significant for the industry involve proposals withdrawal of sports bets from activities prohibited by the provisional measure. For at least seven parliamentarians, only online casino games should be banned in the country. That’s the measure that President Lula da Silva had initially been expected to announce given his previous comments calling for an online casino ban only. The federal deputies Marcos Braz (PSDB-RJ), Julio Lopes (PP-RJ), Pedro Aihara (PP-MG), Felipe Francischini (Vamos-PR) and Julio Arcoverde (PP-PI) and the senators Marcos Pontes (PL-SP) and Hiran Gonçalves (PP-RR) has backed calls for the ban to be modified in this direction. Deputy Carlos Roberto Rodrigues, or Bebeto (PP-RJ), suggests the liberation of all gambling modalities that operated before MP 1,394/2026, rather than being maintained as restrictions on advertising in the sector but that advertising be banned, including a prohibition of the acquisition of naming rights for football stadiums.",
+        "dateline": "2026-10-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Proposed changes include the exclusion of sports betting from the ban on online gambling in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil.- Legislators have already submitted 54 proposals of amendments to Provisional Measure (MP) nº 1,394/2026 , which bans betting and online casino gambling i n Brazil . They have until October 13 to present more to the National Congress."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Over 50 amendments proposed for Brazil’s online gambling ban",
+            "item": "https://cryptocasinomedia.com/press-releases/over-50-amendments-proposed-for-brazils-online-gambling-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70639311",
+    "slug": "over-50-amendments-proposed-for-brazils-online-gambling-ban-2026",
+    "title": "Over 50 amendments proposed for Brazil’s online gambling ban",
+    "publishedAt": "2026-10-12T11:20:33Z",
+    "modifiedAt": "2026-10-12T11:20:33Z",
+    "dateline": "2026-10-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/over-50-amendments-proposed-for-brazils-online-gambling-ban",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/984c8760-83ef-44e8-9b1c-b763c5c040ef.jpg?v=3",
+    "excerpt": "Proposed changes include the exclusion of sports betting from the ban on online gambling in Brazil.",
+    "lede": "Proposed changes include the exclusion of sports betting from the ban on online gambling in Brazil.",
+    "body": [
+      "Proposed changes include the exclusion of sports betting from the ban on online gambling in Brazil.",
+      "Brazil.- Legislators have already submitted 54 proposals of amendments to Provisional Measure (MP) nº 1,394/2026 , which bans betting and online casino gambling i n Brazil . They have until October 13 to present more to the National Congress.",
+      "Like any provisional measure, the government’s proposal announced by surprise two weeks ago will need to be approved by a joint commission of federal deputies and senators within 120 days after publication. Proposed amendments must also be considered and possible modifications may be made to the original text.",
+      "The 54 suggestions for amendments received so far cover various topics, but the most significant for the industry involve proposals withdrawal of sports bets from activities prohibited by the provisional measure. For at least seven parliamentarians, only online casino games should be banned in the country.",
+      "That’s the measure that President Lula da Silva had initially been expected to announce given his previous comments calling for an online casino ban only. The federal deputies Marcos Braz (PSDB-RJ), Julio Lopes (PP-RJ), Pedro Aihara (PP-MG), Felipe Francischini (Vamos-PR) and Julio Arcoverde (PP-PI) and the senators Marcos Pontes (PL-SP) and Hiran Gonçalves (PP-RR) has backed calls for the ban to be modified in this direction.",
+      "Deputy Carlos Roberto Rodrigues, or Bebeto (PP-RJ), suggests the liberation of all gambling modalities that operated before MP 1,394/2026, rather than being maintained as restrictions on advertising in the sector but that advertising be banned, including a prohibition of the acquisition of naming rights for football stadiums."
+    ]
+  }
+}

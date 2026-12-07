@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/vyking-builds-its-own-sportsbook-on-firstbets-sportos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/vyking-builds-its-own-sportsbook-on-firstbets-sportos-2026/data.json",
+  "title": "Vyking builds its own sportsbook on FIRST.bet’s SportOS — CryptoCasinoMedia",
+  "description": "Vyking designed, built and owns the sportsbook frontend, including mobile, while FIRST.bet runs pricing, trading, risk, bet acceptance and settlement behind it.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/FIRST-PR-VykingPartnership-1200x800-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/vyking-builds-its-own-sportsbook-on-firstbets-sportos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Vyking builds its own sportsbook on FIRST.bet’s SportOS",
+        "description": "Vyking designed, built and owns the sportsbook frontend, including mobile, while FIRST.bet runs pricing, trading, risk, bet acceptance and settlement behind it.",
+        "datePublished": "2026-09-21T11:10:48Z",
+        "dateModified": "2026-09-21T11:10:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/vyking-builds-its-own-sportsbook-on-firstbets-sportos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/FIRST-PR-VykingPartnership-1200x800-1.jpg?v=3",
+          "caption": "Vyking builds its own sportsbook on FIRST.bet’s SportOS",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Vyking designed, built and owns the sportsbook frontend, including mobile, while FIRST.bet runs pricing, trading, risk, bet acceptance and settlement behind it. Press release.- Vyking has built its own sportsbook on SportOS , the frontend-less sportsbook operating system from FIRST.bet . Vyking’s product team designed and developed the entire player experience with FIRST.bet running the sportsbook engine behind it. Vyking owns the player interface and every decision about design and user flow, from the way markets are presented in play to how the bet slip behaves. That included building the mobile product where most betting happens, shaped around how players actually bet rather than around a shared roadmap. SportOS is built for operators that want to compete through their own product. A supplier frontend remains a sensible choice for many businesses, but a business whose strategy depends on doing something specific to its markets needs to be able to build that and ship it. Vyking took the work on in full, putting its own design, frontend development and testing behind the product. FIRST.bet provides the sportsbook capability underneath : pricing, trading and risk, including bet acceptance and settlement. New backend capability is still built together, and owning the frontend does not change that. Tom Light, founder and CEO of FIRST.bet , said: “Vyking did the hard part. They had a clear view of what their clients needed, and they built it themselves, rather than asking someone else to build it for them. That is what SportOS is for.",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vyking designed, built and owns the sportsbook frontend, including mobile, while FIRST.bet runs pricing, trading, risk, bet acceptance and settlement behind it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Vyking has built its own sportsbook on SportOS , the frontend-less sportsbook operating system from FIRST.bet . Vyking’s product team designed and developed the entire player experience with FIRST.bet running the sportsbook engine behind it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Vyking builds its own sportsbook on FIRST.bet’s SportOS",
+            "item": "https://cryptocasinomedia.com/press-releases/vyking-builds-its-own-sportsbook-on-firstbets-sportos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69017542",
+    "slug": "vyking-builds-its-own-sportsbook-on-firstbets-sportos-2026",
+    "title": "Vyking builds its own sportsbook on FIRST.bet’s SportOS",
+    "publishedAt": "2026-09-21T11:10:48Z",
+    "modifiedAt": "2026-09-21T11:10:48Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/vyking-builds-its-own-sportsbook-on-first-bets-sportos",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/FIRST-PR-VykingPartnership-1200x800-1.jpg?v=3",
+    "excerpt": "Vyking designed, built and owns the sportsbook frontend, including mobile, while FIRST.bet runs pricing, trading, risk, bet acceptance and settlement behind it.",
+    "lede": "Vyking designed, built and owns the sportsbook frontend, including mobile, while FIRST.bet runs pricing, trading, risk, bet acceptance and settlement behind it.",
+    "body": [
+      "Vyking designed, built and owns the sportsbook frontend, including mobile, while FIRST.bet runs pricing, trading, risk, bet acceptance and settlement behind it.",
+      "Press release.- Vyking has built its own sportsbook on SportOS , the frontend-less sportsbook operating system from FIRST.bet . Vyking’s product team designed and developed the entire player experience with FIRST.bet running the sportsbook engine behind it.",
+      "Vyking owns the player interface and every decision about design and user flow, from the way markets are presented in play to how the bet slip behaves. That included building the mobile product where most betting happens, shaped around how players actually bet rather than around a shared roadmap.",
+      "SportOS is built for operators that want to compete through their own product. A supplier frontend remains a sensible choice for many businesses, but a business whose strategy depends on doing something specific to its markets needs to be able to build that and ship it. Vyking took the work on in full, putting its own design, frontend development and testing behind the product.",
+      "FIRST.bet provides the sportsbook capability underneath : pricing, trading and risk, including bet acceptance and settlement. New backend capability is still built together, and owning the frontend does not change that.",
+      "Tom Light, founder and CEO of FIRST.bet , said: “Vyking did the hard part. They had a clear view of what their clients needed, and they built it themselves, rather than asking someone else to build it for them. That is what SportOS is for."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-names-former-virginia-lottery-chief-as-north-america-ceo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-names-former-virginia-lottery-chief-as-north-america-ceo-2026/data.json",
+  "title": "Allwyn names former Virginia Lottery chief as North America CEO — CryptoCasinoMedia",
+  "description": "Khalid Reede Jones will assume the Chicago-based role on 6 July, taking charge of expanding Allwyn’s presence across the region.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/khalid-reede-jones-portrait.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-names-former-virginia-lottery-chief-as-north-america-ceo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn names former Virginia Lottery chief as North America CEO",
+        "description": "Khalid Reede Jones will assume the Chicago-based role on 6 July, taking charge of expanding Allwyn’s presence across the region.",
+        "datePublished": "2026-06-03T10:55:35Z",
+        "dateModified": "2026-06-03T10:55:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-names-former-virginia-lottery-chief-as-north-america-ceo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/khalid-reede-jones-portrait.png?v=3",
+          "caption": "Allwyn names former Virginia Lottery chief as North America CEO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Global gambling group Allwyn has appointed Khalid Reede Jones as the new chief executive officer of its North American division, the company announced on Tuesday . Jones will assume the Chicago-based role on 6 July, taking charge of expanding Allwyn’s presence across the region. Jones joins Allwyn from the Virginia Lottery, where he served as executive director. He brings over 20 years of experience in lottery, gaming enforcement, licensing and private investment. Allwyn highlighted his “rare combination of commercial discipline, regulatory credibility and digital-first thinking”, as key assets for the role. In his new position, Jones will be responsible for overseeing Allwyn’s North American operations, focusing on expanding its market footprint and delivering technology and games to lottery customers throughout the region. This includes serving as the operating partner for the Illinois Lottery under Allwyn’s existing state contract. However, his portfolio does not extend to PrizePicks, Allwyn’s majority-owned fantasy sports business.",
+        "dateline": "2026-06-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Global gambling group Allwyn has appointed Khalid Reede Jones as the new chief executive officer of its North American division, the company announced on Tuesday ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jones will assume the Chicago-based role on 6 July, taking charge of expanding Allwyn’s presence across the region."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn names former Virginia Lottery chief as North America CEO",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-names-former-virginia-lottery-chief-as-north-america-ceo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33581008",
+    "slug": "allwyn-names-former-virginia-lottery-chief-as-north-america-ceo-2026",
+    "title": "Allwyn names former Virginia Lottery chief as North America CEO",
+    "publishedAt": "2026-06-03T10:55:35Z",
+    "modifiedAt": "2026-06-03T10:55:35Z",
+    "dateline": "2026-06-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/allwyn-former-virginia-lottery-chief-ceo-north-american-unit/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/khalid-reede-jones-portrait.png?v=3",
+    "excerpt": "Khalid Reede Jones will assume the Chicago-based role on 6 July, taking charge of expanding Allwyn’s presence across the region.",
+    "lede": "Global gambling group Allwyn has appointed Khalid Reede Jones as the new chief executive officer of its North American division, the company announced on Tuesday .",
+    "body": [
+      "Global gambling group Allwyn has appointed Khalid Reede Jones as the new chief executive officer of its North American division, the company announced on Tuesday .",
+      "Jones will assume the Chicago-based role on 6 July, taking charge of expanding Allwyn’s presence across the region.",
+      "Jones joins Allwyn from the Virginia Lottery, where he served as executive director. He brings over 20 years of experience in lottery, gaming enforcement, licensing and private investment.",
+      "Allwyn highlighted his “rare combination of commercial discipline, regulatory credibility and digital-first thinking”, as key assets for the role.",
+      "In his new position, Jones will be responsible for overseeing Allwyn’s North American operations, focusing on expanding its market footprint and delivering technology and games to lottery customers throughout the region.",
+      "This includes serving as the operating partner for the Illinois Lottery under Allwyn’s existing state contract. However, his portfolio does not extend to PrizePicks, Allwyn’s majority-owned fantasy sports business."
+    ]
+  }
+}

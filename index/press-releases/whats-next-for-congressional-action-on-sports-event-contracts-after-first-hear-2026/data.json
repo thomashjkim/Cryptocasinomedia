@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/whats-next-for-congressional-action-on-sports-event-contracts-after-first-hear-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/whats-next-for-congressional-action-on-sports-event-contracts-after-first-hear-2026/data.json",
+  "title": "What’s next for Congressional action on sports event contracts after first hearing on prediction markets? — CryptoCasinoMedia",
+  "description": "Although a federal ban on sports event contracts appears unlikely, this week’s hearing on prediction markets probably won’t be the last.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/predictions-subcommittee-screenshot.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/whats-next-for-congressional-action-on-sports-event-contracts-after-first-hear-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "What’s next for Congressional action on sports event contracts after first hearing on prediction markets?",
+        "description": "Although a federal ban on sports event contracts appears unlikely, this week’s hearing on prediction markets probably won’t be the last.",
+        "datePublished": "2026-07-23T18:01:03Z",
+        "dateModified": "2026-07-23T18:01:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/whats-next-for-congressional-action-on-sports-event-contracts-after-first-hear-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/predictions-subcommittee-screenshot.jpg?v=3",
+          "caption": "What’s next for Congressional action on sports event contracts after first hearing on prediction markets?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In May, several days before Memorial Day weekend, the US Senate held its first hearing on sports betting in more than a year. Although the hearing, entitled, “No Sure Bets: Protecting Sports Integrity in America”, was meant to address a rash of sports betting scandals, it quickly devolved into a fiery debate on prediction markets. This week, the House of Representatives took its shot at tackling a host of pressing issues surrounding the new asset class. A House subcommittee convened on Tuesday morning for a hearing on market integrity regarding sports derivative contracts. The hearing represented the first on the topic since members of Congress introduced more than a dozen proposed bills that have sought to establish guardrails on the multibillion-dollar industry. As the recent 2026 Fifa World Cup indicates, public appetite for sports event contracts is significant. By some estimates, trading volume during the quadrennial event topped $50 billion. At the same time, the high volumes underscore a bitter dispute on the regulation of sports event derivatives, which states’ rights advocates claim are illegal. Two gaming industry trade groups, the American Gaming Association and the Indian Gaming Association, believe that states and tribal nations are losing millions in revenue from the proliferation of prediction markets. Representatives from both associations testified at the hearing. Two other witnesses, a pair of attorneys, provided insights from the market perspective at the two-hour event. A fifth witness, Asaf Meir, CEO of Solidus Labs, gave testimony on the market surveillance capabilities that can be utilised to detect and enforce insider trading. Alabama Representative Shomari Figures called the hearing the “most balanced” he’ has ever attended in terms of witness composition. The balanced composition generated strong intellectual debate on the topic, he emphasised. After prediction markets went mainstream in 2025 , the battle over sports event contract has reached a fever pitch this year. The US Commodity Futures Trading Commission, the federal regulator on derivatives, has led a charge to defend the legality of sports event contracts against state governments throughout the country.",
+        "dateline": "2026-07-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In May, several days before Memorial Day weekend, the US Senate held its first hearing on sports betting in more than a year. Although the hearing, entitled, “No Sure Bets: Protecting Sports Integrity in America”, was meant to address a rash of sports betting scandals, it quickly devolved into a fiery debate on prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This week, the House of Representatives took its shot at tackling a host of pressing issues surrounding the new asset class. A House subcommittee convened on Tuesday morning for a hearing on market integrity regarding sports derivative contracts. The hearing represented the first on the topic since members of Congress introduced more than a dozen proposed bills that have sought to establish guardrails on the multibillion-dollar industry."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "What’s next for Congressional action on sports event contracts after first hearing on prediction markets?",
+            "item": "https://cryptocasinomedia.com/press-releases/whats-next-for-congressional-action-on-sports-event-contracts-after-first-hear-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84993972",
+    "slug": "whats-next-for-congressional-action-on-sports-event-contracts-after-first-hear-2026",
+    "title": "What’s next for Congressional action on sports event contracts after first hearing on prediction markets?",
+    "publishedAt": "2026-07-23T18:01:03Z",
+    "modifiedAt": "2026-07-23T18:01:03Z",
+    "dateline": "2026-07-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/first-congressional-hearing-on-sports-event-contracts/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/predictions-subcommittee-screenshot.jpg?v=3",
+    "excerpt": "Although a federal ban on sports event contracts appears unlikely, this week’s hearing on prediction markets probably won’t be the last.",
+    "lede": "In May, several days before Memorial Day weekend, the US Senate held its first hearing on sports betting in more than a year. Although the hearing, entitled, “No Sure Bets: Protecting Sports Integrity in America”, was meant to address a rash of sports betting scandals, it quickly devolved into a fiery debate on prediction markets.",
+    "body": [
+      "In May, several days before Memorial Day weekend, the US Senate held its first hearing on sports betting in more than a year. Although the hearing, entitled, “No Sure Bets: Protecting Sports Integrity in America”, was meant to address a rash of sports betting scandals, it quickly devolved into a fiery debate on prediction markets.",
+      "This week, the House of Representatives took its shot at tackling a host of pressing issues surrounding the new asset class. A House subcommittee convened on Tuesday morning for a hearing on market integrity regarding sports derivative contracts. The hearing represented the first on the topic since members of Congress introduced more than a dozen proposed bills that have sought to establish guardrails on the multibillion-dollar industry.",
+      "As the recent 2026 Fifa World Cup indicates, public appetite for sports event contracts is significant. By some estimates, trading volume during the quadrennial event topped $50 billion. At the same time, the high volumes underscore a bitter dispute on the regulation of sports event derivatives, which states’ rights advocates claim are illegal.",
+      "Two gaming industry trade groups, the American Gaming Association and the Indian Gaming Association, believe that states and tribal nations are losing millions in revenue from the proliferation of prediction markets. Representatives from both associations testified at the hearing. Two other witnesses, a pair of attorneys, provided insights from the market perspective at the two-hour event. A fifth witness, Asaf Meir, CEO of Solidus Labs, gave testimony on the market surveillance capabilities that can be utilised to detect and enforce insider trading.",
+      "Alabama Representative Shomari Figures called the hearing the “most balanced” he’ has ever attended in terms of witness composition. The balanced composition generated strong intellectual debate on the topic, he emphasised.",
+      "After prediction markets went mainstream in 2025 , the battle over sports event contract has reached a fever pitch this year. The US Commodity Futures Trading Commission, the federal regulator on derivatives, has led a charge to defend the legality of sports event contracts against state governments throughout the country."
+    ]
+  }
+}

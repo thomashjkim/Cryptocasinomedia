@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/auckland-operator-charged-over-illegal-poker-venues-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/auckland-operator-charged-over-illegal-poker-venues-2026/data.json",
+  "title": "Auckland operator charged over illegal poker venues — CryptoCasinoMedia",
+  "description": "Investigation by DIA officials, conducted under the title “Operation Turbo”, uncovered venues “masquerading as legitimate businesses” while running commercial poker games.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-throughnislens-33058895-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/auckland-operator-charged-over-illegal-poker-venues-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Auckland operator charged over illegal poker venues",
+        "description": "Investigation by DIA officials, conducted under the title “Operation Turbo”, uncovered venues “masquerading as legitimate businesses” while running commercial poker games.",
+        "datePublished": "2026-05-22T08:25:51Z",
+        "dateModified": "2026-05-22T08:25:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/auckland-operator-charged-over-illegal-poker-venues-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-throughnislens-33058895-scaled.jpg?v=3",
+          "caption": "Auckland operator charged over illegal poker venues",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "An Auckland man has been charged in connection with two illegal poker venues allegedly operating in central Auckland, the Department of Internal Affairs (DIA) confirmed on Wednesday . The defendant, who did not appear at Auckland District Court prompting a warrant for their arrest, faces eight charges under the Gambling Act. The charges relate to conducting and advertising unauthorised commercial gambling activities via corporate entities. Notably, the implicated companies themselves have also been charged. Additionally, the operator faces a separate charge of “theft by a person in a special relationship” under the Crimes Act, an offence which carries a maximum penalty of up to seven years in prison. The alleged offences reportedly took place over a period of two years and three months. Authorities estimated the illegal enterprises generated profits exceeding NZ$1 million, excluding untraceable cash and cryptocurrency transactions. Vicki Scott, director of gambling at the DIA, expressed concern in a statement: “Operating illegal commercial poker venues in plain sight, next to other popular hospitality businesses, causes a significant risk to the public. “Players are often unaware that they are participating in illegal gambling or that they have no protection if things go wrong.",
+        "dateline": "2026-05-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An Auckland man has been charged in connection with two illegal poker venues allegedly operating in central Auckland, the Department of Internal Affairs (DIA) confirmed on Wednesday ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The defendant, who did not appear at Auckland District Court prompting a warrant for their arrest, faces eight charges under the Gambling Act. The charges relate to conducting and advertising unauthorised commercial gambling activities via corporate entities. Notably, the implicated companies themselves have also been charged."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Auckland operator charged over illegal poker venues",
+            "item": "https://cryptocasinomedia.com/press-releases/auckland-operator-charged-over-illegal-poker-venues-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91765595",
+    "slug": "auckland-operator-charged-over-illegal-poker-venues-2026",
+    "title": "Auckland operator charged over illegal poker venues",
+    "publishedAt": "2026-05-22T08:25:51Z",
+    "modifiedAt": "2026-05-22T08:25:51Z",
+    "dateline": "2026-05-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/auckland-operator-charged-over-illegal-poker-venues/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-throughnislens-33058895-scaled.jpg?v=3",
+    "excerpt": "Investigation by DIA officials, conducted under the title “Operation Turbo”, uncovered venues “masquerading as legitimate businesses” while running commercial poker games.",
+    "lede": "An Auckland man has been charged in connection with two illegal poker venues allegedly operating in central Auckland, the Department of Internal Affairs (DIA) confirmed on Wednesday .",
+    "body": [
+      "An Auckland man has been charged in connection with two illegal poker venues allegedly operating in central Auckland, the Department of Internal Affairs (DIA) confirmed on Wednesday .",
+      "The defendant, who did not appear at Auckland District Court prompting a warrant for their arrest, faces eight charges under the Gambling Act. The charges relate to conducting and advertising unauthorised commercial gambling activities via corporate entities. Notably, the implicated companies themselves have also been charged.",
+      "Additionally, the operator faces a separate charge of “theft by a person in a special relationship” under the Crimes Act, an offence which carries a maximum penalty of up to seven years in prison.",
+      "The alleged offences reportedly took place over a period of two years and three months. Authorities estimated the illegal enterprises generated profits exceeding NZ$1 million, excluding untraceable cash and cryptocurrency transactions.",
+      "Vicki Scott, director of gambling at the DIA, expressed concern in a statement: “Operating illegal commercial poker venues in plain sight, next to other popular hospitality businesses, causes a significant risk to the public.",
+      "“Players are often unaware that they are participating in illegal gambling or that they have no protection if things go wrong."
+    ]
+  }
+}

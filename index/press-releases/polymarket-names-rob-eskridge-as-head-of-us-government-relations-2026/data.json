@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-names-rob-eskridge-as-head-of-us-government-relations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-names-rob-eskridge-as-head-of-us-government-relations-2026/data.json",
+  "title": "Polymarket names Rob Eskridge as head of US government relations — CryptoCasinoMedia",
+  "description": "The former Intercontinental Exchange and New York Stock Exchange official will lead the operator’s engagement with US policymakers.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/09/a9cbb103-abd4-4067-bd5d-677faf9f0186.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-names-rob-eskridge-as-head-of-us-government-relations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket names Rob Eskridge as head of US government relations",
+        "description": "The former Intercontinental Exchange and New York Stock Exchange official will lead the operator’s engagement with US policymakers.",
+        "datePublished": "2026-09-17T05:31:26Z",
+        "dateModified": "2026-09-17T05:31:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-names-rob-eskridge-as-head-of-us-government-relations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/09/a9cbb103-abd4-4067-bd5d-677faf9f0186.jpg?v=3",
+          "caption": "Polymarket names Rob Eskridge as head of US government relations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The former Intercontinental Exchange and New York Stock Exchange official will lead the operator’s engagement with US policymakers. US.- Prediction market operator Polymarket has appointed Rob Eskridge as head of US government relations. The move comes as it continues to fight legal action in various states that claim its sports events contracts amount to illegal sports betting. Eskridge was previously responsible for federal government affairs at the Intercontinental Exchange and the New York Stock Exchange and has also served as counsel to the US House Committee on Ethics and chief of staff to Congressman Al Green , a senior member of the House Financial Services Committee. He was Ohio’s associate attorney general earlier in his career. Polymarket said: “Prediction markets sit at a unique intersection of technology, financial markets, and public policy. As the policy framework around this emerging industry continues to develop, Polymarket intends to be an active and constructive participant in that conversation.” Polymarket said in a statement that it recorded 762,000 app downloads during the first week of the new NFL season, a 13,509 per cent weekly increase to account for 25 per cent of total category downloads, ahead of Kalshi, DraftKings and FanDuel. According to Bank of America, Kalshi and Polymarket together topped $1bn in National Football League trading over the first six days of Week 1. Kalshi recorded $983.4m , according to DeFi Rate, with a a market share fell of 82 per cent.",
+        "dateline": "2026-09-17 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The former Intercontinental Exchange and New York Stock Exchange official will lead the operator’s engagement with US policymakers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Prediction market operator Polymarket has appointed Rob Eskridge as head of US government relations. The move comes as it continues to fight legal action in various states that claim its sports events contracts amount to illegal sports betting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket names Rob Eskridge as head of US government relations",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-names-rob-eskridge-as-head-of-us-government-relations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-30680910",
+    "slug": "polymarket-names-rob-eskridge-as-head-of-us-government-relations-2026",
+    "title": "Polymarket names Rob Eskridge as head of US government relations",
+    "publishedAt": "2026-09-17T05:31:26Z",
+    "modifiedAt": "2026-09-17T05:31:26Z",
+    "dateline": "2026-09-17 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/polymarket-names-rob-eskridge-as-head-of-us-government-relations",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/09/a9cbb103-abd4-4067-bd5d-677faf9f0186.jpg?v=3",
+    "excerpt": "The former Intercontinental Exchange and New York Stock Exchange official will lead the operator’s engagement with US policymakers.",
+    "lede": "The former Intercontinental Exchange and New York Stock Exchange official will lead the operator’s engagement with US policymakers.",
+    "body": [
+      "The former Intercontinental Exchange and New York Stock Exchange official will lead the operator’s engagement with US policymakers.",
+      "US.- Prediction market operator Polymarket has appointed Rob Eskridge as head of US government relations. The move comes as it continues to fight legal action in various states that claim its sports events contracts amount to illegal sports betting.",
+      "Eskridge was previously responsible for federal government affairs at the Intercontinental Exchange and the New York Stock Exchange and has also served as counsel to the US House Committee on Ethics and chief of staff to Congressman Al Green , a senior member of the House Financial Services Committee. He was Ohio’s associate attorney general earlier in his career.",
+      "Polymarket said: “Prediction markets sit at a unique intersection of technology, financial markets, and public policy. As the policy framework around this emerging industry continues to develop, Polymarket intends to be an active and constructive participant in that conversation.”",
+      "Polymarket said in a statement that it recorded 762,000 app downloads during the first week of the new NFL season, a 13,509 per cent weekly increase to account for 25 per cent of total category downloads, ahead of Kalshi, DraftKings and FanDuel.",
+      "According to Bank of America, Kalshi and Polymarket together topped $1bn in National Football League trading over the first six days of Week 1. Kalshi recorded $983.4m , according to DeFi Rate, with a a market share fell of 82 per cent."
+    ]
+  }
+}

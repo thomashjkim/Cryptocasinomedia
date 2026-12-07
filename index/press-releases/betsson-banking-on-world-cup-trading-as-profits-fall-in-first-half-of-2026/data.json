@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betsson-banking-on-world-cup-trading-as-profits-fall-in-first-half-of-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betsson-banking-on-world-cup-trading-as-profits-fall-in-first-half-of-2026/data.json",
+  "title": "Betsson banking on World Cup trading as profits fall in first half of 2026 — CryptoCasinoMedia",
+  "description": "Swedish gambling multinational Betsson expects a big boost from the World Cup as it heads into H2 trading after detailing ‘record high revenue’ during Q2 2026. The online betting and gaming group, active across Europe, Africa and Latin America, reported total ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Profit-and-loss-concept.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betsson-banking-on-world-cup-trading-as-profits-fall-in-first-half-of-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betsson banking on World Cup trading as profits fall in first half of 2026",
+        "description": "Swedish gambling multinational Betsson expects a big boost from the World Cup as it heads into H2 trading after detailing ‘record high revenue’ during Q2 2026. The online betting and gaming group, active across Europe, Africa and Latin America, reported total ",
+        "datePublished": "2026-07-17T08:54:27Z",
+        "dateModified": "2026-07-17T08:54:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betsson-banking-on-world-cup-trading-as-profits-fall-in-first-half-of-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Profit-and-loss-concept.jpg?v=3",
+          "caption": "Betsson banking on World Cup trading as profits fall in first half of 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Swedish gambling multinational Betsson expects a big boost from the World Cup as it heads into H2 trading after detailing ‘record high revenue’ during Q2 2026. The online betting and gaming group, active across Europe, Africa and Latin America, reported total revenue of €595.5m (£505m) for January-June 2026 and €310.2m between April-June 2026. This represented growth of 5% from €597.3m in H1 2025 and 6% from €303.7m in Q2, respectively. The growth was not replicated in EBITDA, however, with the H1 figure falling 33% to €108.4m (€161.8m) and the Q2 figure by 31% to €58.5m (H1 2025: €84.1m). “The second quarter was characterised by continued healthy growth in our B2C business, positively impacted by the FIFA World Cup that kicked off in June,” said Pontus Lindwall , Betsson’s Chief Executive Officer. The group has had to acknowledge a number of headwinds, however. Although asserting to analysts that B2B revenue has stabilised on a post-Q2 webcast, Lindwall noted this morning that the figure “remained at a lower level than previous year”.",
+        "dateline": "2026-07-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Swedish gambling multinational Betsson expects a big boost from the World Cup as it heads into H2 trading after detailing ‘record high revenue’ during Q2 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The online betting and gaming group, active across Europe, Africa and Latin America, reported total revenue of €595.5m (£505m) for January-June 2026 and €310.2m between April-June 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betsson banking on World Cup trading as profits fall in first half of 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/betsson-banking-on-world-cup-trading-as-profits-fall-in-first-half-of-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52732368",
+    "slug": "betsson-banking-on-world-cup-trading-as-profits-fall-in-first-half-of-2026",
+    "title": "Betsson banking on World Cup trading as profits fall in first half of 2026",
+    "publishedAt": "2026-07-17T08:54:27Z",
+    "modifiedAt": "2026-07-17T08:54:27Z",
+    "dateline": "2026-07-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/07/17/betsson-world-cup-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Profit-and-loss-concept.jpg?v=3",
+    "excerpt": "Swedish gambling multinational Betsson expects a big boost from the World Cup as it heads into H2 trading after detailing ‘record high revenue’ during Q2 2026. The online betting and gaming group, active across Europe, Africa and Latin America, reported total ",
+    "lede": "Swedish gambling multinational Betsson expects a big boost from the World Cup as it heads into H2 trading after detailing ‘record high revenue’ during Q2 2026.",
+    "body": [
+      "Swedish gambling multinational Betsson expects a big boost from the World Cup as it heads into H2 trading after detailing ‘record high revenue’ during Q2 2026.",
+      "The online betting and gaming group, active across Europe, Africa and Latin America, reported total revenue of €595.5m (£505m) for January-June 2026 and €310.2m between April-June 2026.",
+      "This represented growth of 5% from €597.3m in H1 2025 and 6% from €303.7m in Q2, respectively.",
+      "The growth was not replicated in EBITDA, however, with the H1 figure falling 33% to €108.4m (€161.8m) and the Q2 figure by 31% to €58.5m (H1 2025: €84.1m).",
+      "“The second quarter was characterised by continued healthy growth in our B2C business, positively impacted by the FIFA World Cup that kicked off in June,” said Pontus Lindwall , Betsson’s Chief Executive Officer.",
+      "The group has had to acknowledge a number of headwinds, however. Although asserting to analysts that B2B revenue has stabilised on a post-Q2 webcast, Lindwall noted this morning that the figure “remained at a lower level than previous year”."
+    ]
+  }
+}

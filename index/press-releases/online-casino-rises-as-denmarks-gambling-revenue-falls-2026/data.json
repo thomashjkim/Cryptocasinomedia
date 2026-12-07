@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/online-casino-rises-as-denmarks-gambling-revenue-falls-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/online-casino-rises-as-denmarks-gambling-revenue-falls-2026/data.json",
+  "title": "Online casino rises as Denmark’s gambling revenue falls — CryptoCasinoMedia",
+  "description": "Denmark gambling revenue fell 7.1% to DKK678m in August 2026 as sports betting dropped 42.7%, despite online casino growth of 12.5%.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/online-casino-rises-as-denmarks-gambling-revenue-falls.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/online-casino-rises-as-denmarks-gambling-revenue-falls-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Online casino rises as Denmark’s gambling revenue falls",
+        "description": "Denmark gambling revenue fell 7.1% to DKK678m in August 2026 as sports betting dropped 42.7%, despite online casino growth of 12.5%.",
+        "datePublished": "2026-10-12T08:11:00Z",
+        "dateModified": "2026-10-12T08:11:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/online-casino-rises-as-denmarks-gambling-revenue-falls-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/online-casino-rises-as-denmarks-gambling-revenue-falls.webp?v=3",
+          "caption": "Online casino rises as Denmark’s gambling revenue falls",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Denmark’s gambling GGR fell 7.1% year on year to DKK678m in August 2026 , with a 42.7% contraction in sports betting driving the decline, according to figures from the Danish Gambling Authority, Spillemyndigheden . Online casino moved in the opposite direction, rising 12.5% to DKK415m. Sports-betting GGR reached DKK132m , down 42.7% year on year. The result made betting the main source of the fall in total gambling revenue, while online casino’s increase provided a substantial counterpoint within the month’s figures. The remaining reported segments showed a more varied picture. Gaming-machine revenue was unchanged at DKK95m ; land-based casino GGR rose 8.7% to DKK34m ; and land-based bingo grew 6.4% to DKK3m . Those gains did not offset the drop in betting. The figures capture a single month’s market performance and identify sports betting as the segment behind the overall year-on-year decline; they do not, on their own, establish why betting revenue fell or whether the movement will continue. Spillemyndigheden’s statistics page also lists DKK678m as August spending on Denmark’s liberalised gambling market and identifies online casino as its largest gambling type by GGR for the month. Its collection provides monthly market figures dating back to January 2012, offering a continuing dataset against which later results can be compared. The segment split underlines the different directions within the August total: online casino generated DKK415m, compared with DKK132m for sports betting. The authority’s published figures describe revenue outcomes, rather than player numbers, individual operator results or the reasons behind changes in activity. They therefore do not show whether the betting decline was concentrated among particular products or businesses.",
+        "dateline": "2026-10-12 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Denmark’s gambling GGR fell 7.1% year on year to DKK678m in August 2026 , with a 42.7% contraction in sports betting driving the decline, according to figures from the Danish Gambling Authority, Spillemyndigheden . Online casino moved in the opposite direction, rising 12.5% to DKK415m."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sports-betting GGR reached DKK132m , down 42.7% year on year. The result made betting the main source of the fall in total gambling revenue, while online casino’s increase provided a substantial counterpoint within the month’s figures."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Online casino rises as Denmark’s gambling revenue falls",
+            "item": "https://cryptocasinomedia.com/press-releases/online-casino-rises-as-denmarks-gambling-revenue-falls-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-13692709",
+    "slug": "online-casino-rises-as-denmarks-gambling-revenue-falls-2026",
+    "title": "Online casino rises as Denmark’s gambling revenue falls",
+    "publishedAt": "2026-10-12T08:11:00Z",
+    "modifiedAt": "2026-10-12T08:11:00Z",
+    "dateline": "2026-10-12 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/12/denmark-gambling-revenue-august/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/online-casino-rises-as-denmarks-gambling-revenue-falls.webp?v=3",
+    "excerpt": "Denmark gambling revenue fell 7.1% to DKK678m in August 2026 as sports betting dropped 42.7%, despite online casino growth of 12.5%.",
+    "lede": "Denmark’s gambling GGR fell 7.1% year on year to DKK678m in August 2026 , with a 42.7% contraction in sports betting driving the decline, according to figures from the Danish Gambling Authority, Spillemyndigheden . Online casino moved in the opposite direction, rising 12.5% to DKK415m.",
+    "body": [
+      "Denmark’s gambling GGR fell 7.1% year on year to DKK678m in August 2026 , with a 42.7% contraction in sports betting driving the decline, according to figures from the Danish Gambling Authority, Spillemyndigheden . Online casino moved in the opposite direction, rising 12.5% to DKK415m.",
+      "Sports-betting GGR reached DKK132m , down 42.7% year on year. The result made betting the main source of the fall in total gambling revenue, while online casino’s increase provided a substantial counterpoint within the month’s figures.",
+      "The remaining reported segments showed a more varied picture. Gaming-machine revenue was unchanged at DKK95m ; land-based casino GGR rose 8.7% to DKK34m ; and land-based bingo grew 6.4% to DKK3m .",
+      "Those gains did not offset the drop in betting. The figures capture a single month’s market performance and identify sports betting as the segment behind the overall year-on-year decline; they do not, on their own, establish why betting revenue fell or whether the movement will continue.",
+      "Spillemyndigheden’s statistics page also lists DKK678m as August spending on Denmark’s liberalised gambling market and identifies online casino as its largest gambling type by GGR for the month. Its collection provides monthly market figures dating back to January 2012, offering a continuing dataset against which later results can be compared.",
+      "The segment split underlines the different directions within the August total: online casino generated DKK415m, compared with DKK132m for sports betting. The authority’s published figures describe revenue outcomes, rather than player numbers, individual operator results or the reasons behind changes in activity. They therefore do not show whether the betting decline was concentrated among particular products or businesses."
+    ]
+  }
+}

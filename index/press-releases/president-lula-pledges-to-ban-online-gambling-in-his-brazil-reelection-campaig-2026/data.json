@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/president-lula-pledges-to-ban-online-gambling-in-his-brazil-reelection-campaig-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/president-lula-pledges-to-ban-online-gambling-in-his-brazil-reelection-campaig-2026/data.json",
+  "title": "President Lula pledges to ban online gambling in his Brazil reelection campaign — CryptoCasinoMedia",
+  "description": "In an interview with TV Brasil’s Sem Censura (Uncensored) show, the president stated that, if it were up to him, he would advocate for abolishing all operators.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/lula-sem-censura.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/president-lula-pledges-to-ban-online-gambling-in-his-brazil-reelection-campaig-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "President Lula pledges to ban online gambling in his Brazil reelection campaign",
+        "description": "In an interview with TV Brasil’s Sem Censura (Uncensored) show, the president stated that, if it were up to him, he would advocate for abolishing all operators.",
+        "datePublished": "2026-05-28T08:49:13Z",
+        "dateModified": "2026-05-28T08:49:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/president-lula-pledges-to-ban-online-gambling-in-his-brazil-reelection-campaig-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/lula-sem-censura.jpg?v=3",
+          "caption": "President Lula pledges to ban online gambling in his Brazil reelection campaign",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Brazil President Luis Inácio Lula da Silva once again criticised the online gambling industry in an interview with TV Brasil’s Sem Censura (Uncensored) show. Speaking on the Brazilian government’s state-run network, the Workers’ Party leader stated that the decision is not solely up to him. “If it were up to the president, I would have said this during the campaign. I am in favour of shutting down all those betting sites that are not providing any useful service to this country.” Regarding his signing of the law regulating sports betting and including online gambling, Lula said that if he were to veto any part of the bill passed by Congress, the veto would likely be overturned. “It’s not up to me; I don’t own Brazil. Just as I say that [Donald] Trump doesn’t own the world, I don’t own Brazil. I am the President of the Republic. I am part of a tripartite system of institutions that governs the country. There is the National Congress and there is the judiciary,” he said. President Lula embraced the campaign rhetoric of ending online betting in Brazil as a way to appeal to more conservative voters, including evangelicals. His speeches on household debt always point to online betting as the culprit. He has never acknowledged that high interest rates are responsible for the rise in debt. The president stated on the show that the government had managed to shut down more than 90% of illegal betting operations. However, he did not explain why 50% of the market remains underground.",
+        "dateline": "2026-05-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil President Luis Inácio Lula da Silva once again criticised the online gambling industry in an interview with TV Brasil’s Sem Censura (Uncensored) show."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking on the Brazilian government’s state-run network, the Workers’ Party leader stated that the decision is not solely up to him. “If it were up to the president, I would have said this during the campaign. I am in favour of shutting down all those betting sites that are not providing any useful service to this country.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "President Lula pledges to ban online gambling in his Brazil reelection campaign",
+            "item": "https://cryptocasinomedia.com/press-releases/president-lula-pledges-to-ban-online-gambling-in-his-brazil-reelection-campaig-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-61926968",
+    "slug": "president-lula-pledges-to-ban-online-gambling-in-his-brazil-reelection-campaig-2026",
+    "title": "President Lula pledges to ban online gambling in his Brazil reelection campaign",
+    "publishedAt": "2026-05-28T08:49:13Z",
+    "modifiedAt": "2026-05-28T08:49:13Z",
+    "dateline": "2026-05-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/president-lula-ban-online-gambling-brazil/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/lula-sem-censura.jpg?v=3",
+    "excerpt": "In an interview with TV Brasil’s Sem Censura (Uncensored) show, the president stated that, if it were up to him, he would advocate for abolishing all operators.",
+    "lede": "Brazil President Luis Inácio Lula da Silva once again criticised the online gambling industry in an interview with TV Brasil’s Sem Censura (Uncensored) show.",
+    "body": [
+      "Brazil President Luis Inácio Lula da Silva once again criticised the online gambling industry in an interview with TV Brasil’s Sem Censura (Uncensored) show.",
+      "Speaking on the Brazilian government’s state-run network, the Workers’ Party leader stated that the decision is not solely up to him. “If it were up to the president, I would have said this during the campaign. I am in favour of shutting down all those betting sites that are not providing any useful service to this country.”",
+      "Regarding his signing of the law regulating sports betting and including online gambling, Lula said that if he were to veto any part of the bill passed by Congress, the veto would likely be overturned.",
+      "“It’s not up to me; I don’t own Brazil. Just as I say that [Donald] Trump doesn’t own the world, I don’t own Brazil. I am the President of the Republic. I am part of a tripartite system of institutions that governs the country. There is the National Congress and there is the judiciary,” he said.",
+      "President Lula embraced the campaign rhetoric of ending online betting in Brazil as a way to appeal to more conservative voters, including evangelicals. His speeches on household debt always point to online betting as the culprit. He has never acknowledged that high interest rates are responsible for the rise in debt.",
+      "The president stated on the show that the government had managed to shut down more than 90% of illegal betting operations. However, he did not explain why 50% of the market remains underground."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ice-arrests-121-at-memphis-nightclub-targeted-in-illegal-gambling-probe-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ice-arrests-121-at-memphis-nightclub-targeted-in-illegal-gambling-probe-2026/data.json",
+  "title": "ICE arrests 121 at Memphis nightclub targeted in illegal gambling probe — CryptoCasinoMedia",
+  "description": "State search warrants authorised a hunt for gambling machines and proceeds at El Corralón. Investigators say they seized evidence of illegal gambling, but no gambling charges have been announced.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/02bb5d77-b4a5-4f11-9d13-53951b1400d8.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ice-arrests-121-at-memphis-nightclub-targeted-in-illegal-gambling-probe-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ICE arrests 121 at Memphis nightclub targeted in illegal gambling probe",
+        "description": "State search warrants authorised a hunt for gambling machines and proceeds at El Corralón. Investigators say they seized evidence of illegal gambling, but no gambling charges have been announced.",
+        "datePublished": "2026-09-10T16:55:49Z",
+        "dateModified": "2026-09-10T16:55:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ice-arrests-121-at-memphis-nightclub-targeted-in-illegal-gambling-probe-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/02bb5d77-b4a5-4f11-9d13-53951b1400d8.jpg?v=3",
+          "caption": "ICE arrests 121 at Memphis nightclub targeted in illegal gambling probe",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "State search warrants authorised a hunt for gambling machines and proceeds at El Corralón. Investigators say they seized evidence of illegal gambling, but no gambling charges have been announced. US.- US Immigration and Customs Enforcement arrested 121 people at a Memphis nightclub during a multiagency operation in which the Tennessee Bureau of Investigation executed search warrants tied to alleged illegal gambling and drugs. However, the Institute for Public Service Reporting Memphis, Lucas Cameron-Vaughn of the American Civil Liberties Union of Tennessee has questioned whether illegal gambling was used as a pretext for an immigration raid. The Department of Homeland Security said ICE New Orleans conducted Operation Corral Light took place at El Corralón in the city’s Berclair neighbourhood in the early hours of August 30. Shelby County Judge Carolyn Addison had approved a TBI search warrant authorising special agent Britany Feffer to search the club for evidence of illegal gambling, including gambling machines. A second warrant covered suspected controlled substances. The TBI later said its agents seized narcotics and “evidence of illegal gambling” from the nightclub. However, the bureau declined to give further details, citing an ongoing investigation and authorities have not announced any gambling-related charges. Witnesses told The New York Times that some agents went directly to gambling machines along a wall of the club while others gathered patrons. The Tennessee Highway Patrol assisted by blocking traffic around the venue, according to the Nashville Banner. Lucas Cameron-Vaughn, of the American Civil Liberties Union of Tennessee, said search warrants targeting gambling and drugs did not, in his view, give ICE legal authority to detain and question everyone inside about their immigration status.",
+        "dateline": "2026-09-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "State search warrants authorised a hunt for gambling machines and proceeds at El Corralón. Investigators say they seized evidence of illegal gambling, but no gambling charges have been announced."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- US Immigration and Customs Enforcement arrested 121 people at a Memphis nightclub during a multiagency operation in which the Tennessee Bureau of Investigation executed search warrants tied to alleged illegal gambling and drugs. However, the Institute for Public Service Reporting Memphis, Lucas Cameron-Vaughn of the American Civil Liberties Union of Tennessee has questioned whether illegal gambling was used as a pretext for an immigration raid."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ICE arrests 121 at Memphis nightclub targeted in illegal gambling probe",
+            "item": "https://cryptocasinomedia.com/press-releases/ice-arrests-121-at-memphis-nightclub-targeted-in-illegal-gambling-probe-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37481463",
+    "slug": "ice-arrests-121-at-memphis-nightclub-targeted-in-illegal-gambling-probe-2026",
+    "title": "ICE arrests 121 at Memphis nightclub targeted in illegal gambling probe",
+    "publishedAt": "2026-09-10T16:55:49Z",
+    "modifiedAt": "2026-09-10T16:55:49Z",
+    "dateline": "2026-09-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ice-arrests-121-at-memphis-nightclub-targeted-in-illegal-gambling-probe",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/02bb5d77-b4a5-4f11-9d13-53951b1400d8.jpg?v=3",
+    "excerpt": "State search warrants authorised a hunt for gambling machines and proceeds at El Corralón. Investigators say they seized evidence of illegal gambling, but no gambling charges have been announced.",
+    "lede": "State search warrants authorised a hunt for gambling machines and proceeds at El Corralón. Investigators say they seized evidence of illegal gambling, but no gambling charges have been announced.",
+    "body": [
+      "State search warrants authorised a hunt for gambling machines and proceeds at El Corralón. Investigators say they seized evidence of illegal gambling, but no gambling charges have been announced.",
+      "US.- US Immigration and Customs Enforcement arrested 121 people at a Memphis nightclub during a multiagency operation in which the Tennessee Bureau of Investigation executed search warrants tied to alleged illegal gambling and drugs. However, the Institute for Public Service Reporting Memphis, Lucas Cameron-Vaughn of the American Civil Liberties Union of Tennessee has questioned whether illegal gambling was used as a pretext for an immigration raid.",
+      "The Department of Homeland Security said ICE New Orleans conducted Operation Corral Light took place at El Corralón in the city’s Berclair neighbourhood in the early hours of August 30. Shelby County Judge Carolyn Addison had approved a TBI search warrant authorising special agent Britany Feffer to search the club for evidence of illegal gambling, including gambling machines. A second warrant covered suspected controlled substances.",
+      "The TBI later said its agents seized narcotics and “evidence of illegal gambling” from the nightclub. However, the bureau declined to give further details, citing an ongoing investigation and authorities have not announced any gambling-related charges.",
+      "Witnesses told The New York Times that some agents went directly to gambling machines along a wall of the club while others gathered patrons. The Tennessee Highway Patrol assisted by blocking traffic around the venue, according to the Nashville Banner.",
+      "Lucas Cameron-Vaughn, of the American Civil Liberties Union of Tennessee, said search warrants targeting gambling and drugs did not, in his view, give ICE legal authority to detain and question everyone inside about their immigration status."
+    ]
+  }
+}

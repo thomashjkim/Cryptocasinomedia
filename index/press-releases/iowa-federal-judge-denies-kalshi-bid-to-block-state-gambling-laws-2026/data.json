@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iowa-federal-judge-denies-kalshi-bid-to-block-state-gambling-laws-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iowa-federal-judge-denies-kalshi-bid-to-block-state-gambling-laws-2026/data.json",
+  "title": "Iowa federal judge denies Kalshi bid to block state gambling laws — CryptoCasinoMedia",
+  "description": "US District Judge Stephen Locher has rejected the call for a preliminary injunction.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/07/d1fb2c41-338f-4eeb-84ad-37cc27fc6670.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iowa-federal-judge-denies-kalshi-bid-to-block-state-gambling-laws-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Iowa federal judge denies Kalshi bid to block state gambling laws",
+        "description": "US District Judge Stephen Locher has rejected the call for a preliminary injunction.",
+        "datePublished": "2026-09-10T17:13:05Z",
+        "dateModified": "2026-09-10T17:13:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iowa-federal-judge-denies-kalshi-bid-to-block-state-gambling-laws-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/07/d1fb2c41-338f-4eeb-84ad-37cc27fc6670.jpg?v=3",
+          "caption": "Iowa federal judge denies Kalshi bid to block state gambling laws",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "US District Judge Stephen Locher has rejected the call for a preliminary injunction. US.- District Judge Stephen Locher has denied KalshiEX LLC’s motion for a preliminary injunction that would have stopped Iowa from applying its gambling laws to the prediction market operator. The District Court for the Southern District of Iowa determined that Kalshi is unlikely to prevail in its assertion that the Commodity Exchange Act (CEA) preempts Iowa’s gambling statutes concerning contracts for sports-related events. Kalshi sought to stop Iowa Attorney General Brenna Bird and the Iowa Racing and Gaming Commission (IRGC) from taking legal action, arguing that the CFTC has exclusive jurisdiction over event contracts traded on its exchange and that state gambling laws are therefore preempted. Iowa has not brought an enforcement action against Kalshi, but the operator said a March 4 meeting with Bird’s office, and the state’s later refusal to give a long-term non-enforcement assurance, created a credible threat of prosecution. Locher said the CEA’s exclusive-jurisdiction clause covers “swaps or contracts of sale of a commodity for future delivery,” and that the statutory definition of a swap does not specifically include sports betting. He said: “In context, it is easy to conclude that the word ‘event’ or ‘occurrence’ covers events in financial or asset markets like changes in interest rates or grain prices. It is harder to conclude that Congress intended for ‘event’ or ‘occurrence’ to encompass the outcome of a sporting event.” He added that if Congress had intended to displace state gambling laws, “it should have been clear about that preemption,” and that the CEA text “does not meet the mark.” Locher said Kalshi should have anticipated that state regulators would treat sports-related event contracts as sports gambling. He wrote that the company had advertised itself as “the first app for legal sports betting in all 50 states,” and that any cost of changing its Iowa operations was “a problem of the company’s own making.”",
+        "dateline": "2026-09-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US District Judge Stephen Locher has rejected the call for a preliminary injunction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- District Judge Stephen Locher has denied KalshiEX LLC’s motion for a preliminary injunction that would have stopped Iowa from applying its gambling laws to the prediction market operator. The District Court for the Southern District of Iowa determined that Kalshi is unlikely to prevail in its assertion that the Commodity Exchange Act (CEA) preempts Iowa’s gambling statutes concerning contracts for sports-related events."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Iowa federal judge denies Kalshi bid to block state gambling laws",
+            "item": "https://cryptocasinomedia.com/press-releases/iowa-federal-judge-denies-kalshi-bid-to-block-state-gambling-laws-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49253979",
+    "slug": "iowa-federal-judge-denies-kalshi-bid-to-block-state-gambling-laws-2026",
+    "title": "Iowa federal judge denies Kalshi bid to block state gambling laws",
+    "publishedAt": "2026-09-10T17:13:05Z",
+    "modifiedAt": "2026-09-10T17:13:05Z",
+    "dateline": "2026-09-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/iowa-federal-judge-denies-kalshi-bid-to-block-state-gambling-laws",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/07/d1fb2c41-338f-4eeb-84ad-37cc27fc6670.jpg?v=3",
+    "excerpt": "US District Judge Stephen Locher has rejected the call for a preliminary injunction.",
+    "lede": "US District Judge Stephen Locher has rejected the call for a preliminary injunction.",
+    "body": [
+      "US District Judge Stephen Locher has rejected the call for a preliminary injunction.",
+      "US.- District Judge Stephen Locher has denied KalshiEX LLC’s motion for a preliminary injunction that would have stopped Iowa from applying its gambling laws to the prediction market operator. The District Court for the Southern District of Iowa determined that Kalshi is unlikely to prevail in its assertion that the Commodity Exchange Act (CEA) preempts Iowa’s gambling statutes concerning contracts for sports-related events.",
+      "Kalshi sought to stop Iowa Attorney General Brenna Bird and the Iowa Racing and Gaming Commission (IRGC) from taking legal action, arguing that the CFTC has exclusive jurisdiction over event contracts traded on its exchange and that state gambling laws are therefore preempted. Iowa has not brought an enforcement action against Kalshi, but the operator said a March 4 meeting with Bird’s office, and the state’s later refusal to give a long-term non-enforcement assurance, created a credible threat of prosecution.",
+      "Locher said the CEA’s exclusive-jurisdiction clause covers “swaps or contracts of sale of a commodity for future delivery,” and that the statutory definition of a swap does not specifically include sports betting. He said: “In context, it is easy to conclude that the word ‘event’ or ‘occurrence’ covers events in financial or asset markets like changes in interest rates or grain prices. It is harder to conclude that Congress intended for ‘event’ or ‘occurrence’ to encompass the outcome of a sporting event.”",
+      "He added that if Congress had intended to displace state gambling laws, “it should have been clear about that preemption,” and that the CEA text “does not meet the mark.”",
+      "Locher said Kalshi should have anticipated that state regulators would treat sports-related event contracts as sports gambling. He wrote that the company had advertised itself as “the first app for legal sports betting in all 50 states,” and that any cost of changing its Iowa operations was “a problem of the company’s own making.”"
+    ]
+  }
+}

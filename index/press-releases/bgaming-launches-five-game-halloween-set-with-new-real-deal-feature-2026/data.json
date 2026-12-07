@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bgaming-launches-five-game-halloween-set-with-new-real-deal-feature-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgaming-launches-five-game-halloween-set-with-new-real-deal-feature-2026/data.json",
+  "title": "BGaming launches five-game Halloween set with new Real Deal feature — CryptoCasinoMedia",
+  "description": "The seasonal pack spans BGaming’s three game worlds and includes Halloween versions of Aviamasters 2 and Chicken Shot.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Halloween-Seasonal-Promotion-Set.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bgaming-launches-five-game-halloween-set-with-new-real-deal-feature-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BGaming launches five-game Halloween set with new Real Deal feature",
+        "description": "The seasonal pack spans BGaming’s three game worlds and includes Halloween versions of Aviamasters 2 and Chicken Shot.",
+        "datePublished": "2026-10-13T10:51:43Z",
+        "dateModified": "2026-10-13T10:51:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bgaming-launches-five-game-halloween-set-with-new-real-deal-feature-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Halloween-Seasonal-Promotion-Set.jpg?v=3",
+          "caption": "BGaming launches five-game Halloween set with new Real Deal feature",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The seasonal pack spans BGaming’s three game worlds and includes Halloween versions of Aviamasters 2 and Chicken Shot. Press release.- BGaming is giving players a pleasant fright this October with the release of five new Halloween-themed games . These titles will join BGaming’s tailor-made Halloween games collection. This new themed promotional set follows in the footsteps of the studio’s previous holiday-themed offerings. This includes last year’s Halloween release, as well as Xmas, Oktoberfest, Valentine’s Day, and Chinese New Year sets released over the last 12 months. Each set delivers a range of games that celebrate an upcoming event or holiday while highlighting BGaming’s three gaming worlds. It provides operating partners with products that meet customer demand during some of the busiest times of the year. BGaming recognises that different players look for different experiences during Halloween, with some preferring cosy autumnal nights and others looking for more thrilling, horror-themed action. As such, this year’s Halloween pack features five unique titles. The playful, original #Classic slot Spider Circus Hold and Win leads the pack, while Halloween spin-offs of two of the studio’s most popular titles, Aviamasters 2 and Chicken Shot , are also scheduled for release. The first of the new five games to hit the market was Witchcraft Riches , a highly volatile, witch-themed #Entertainment slot developed alongside GammaPlay Studios. It features familiar gameplay mechanics, including multipliers, cascading wins, and free spins.",
+        "dateline": "2026-10-13 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The seasonal pack spans BGaming’s three game worlds and includes Halloween versions of Aviamasters 2 and Chicken Shot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BGaming is giving players a pleasant fright this October with the release of five new Halloween-themed games . These titles will join BGaming’s tailor-made Halloween games collection."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BGaming launches five-game Halloween set with new Real Deal feature",
+            "item": "https://cryptocasinomedia.com/press-releases/bgaming-launches-five-game-halloween-set-with-new-real-deal-feature-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89318160",
+    "slug": "bgaming-launches-five-game-halloween-set-with-new-real-deal-feature-2026",
+    "title": "BGaming launches five-game Halloween set with new Real Deal feature",
+    "publishedAt": "2026-10-13T10:51:43Z",
+    "modifiedAt": "2026-10-13T10:51:43Z",
+    "dateline": "2026-10-13 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bgaming-halloween-games-promotion-set",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Halloween-Seasonal-Promotion-Set.jpg?v=3",
+    "excerpt": "The seasonal pack spans BGaming’s three game worlds and includes Halloween versions of Aviamasters 2 and Chicken Shot.",
+    "lede": "The seasonal pack spans BGaming’s three game worlds and includes Halloween versions of Aviamasters 2 and Chicken Shot.",
+    "body": [
+      "The seasonal pack spans BGaming’s three game worlds and includes Halloween versions of Aviamasters 2 and Chicken Shot.",
+      "Press release.- BGaming is giving players a pleasant fright this October with the release of five new Halloween-themed games . These titles will join BGaming’s tailor-made Halloween games collection.",
+      "This new themed promotional set follows in the footsteps of the studio’s previous holiday-themed offerings. This includes last year’s Halloween release, as well as Xmas, Oktoberfest, Valentine’s Day, and Chinese New Year sets released over the last 12 months.",
+      "Each set delivers a range of games that celebrate an upcoming event or holiday while highlighting BGaming’s three gaming worlds. It provides operating partners with products that meet customer demand during some of the busiest times of the year.",
+      "BGaming recognises that different players look for different experiences during Halloween, with some preferring cosy autumnal nights and others looking for more thrilling, horror-themed action. As such, this year’s Halloween pack features five unique titles. The playful, original #Classic slot Spider Circus Hold and Win leads the pack, while Halloween spin-offs of two of the studio’s most popular titles, Aviamasters 2 and Chicken Shot , are also scheduled for release.",
+      "The first of the new five games to hit the market was Witchcraft Riches , a highly volatile, witch-themed #Entertainment slot developed alongside GammaPlay Studios. It features familiar gameplay mechanics, including multipliers, cascading wins, and free spins."
+    ]
+  }
+}

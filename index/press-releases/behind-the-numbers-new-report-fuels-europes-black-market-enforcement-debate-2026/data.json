@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/behind-the-numbers-new-report-fuels-europes-black-market-enforcement-debate-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/behind-the-numbers-new-report-fuels-europes-black-market-enforcement-debate-2026/data.json",
+  "title": "Behind the numbers: New report fuels Europe’s black market enforcement debate — CryptoCasinoMedia",
+  "description": "An analysis commissioned by the Campaign for Fairer Gambling puts the EU’s black market at a number that exceeds other estimates. Everyone agrees enforcement is failing, but who should pay to fix it?",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/roof-building-skyscraper-wall-europe-pattern.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/behind-the-numbers-new-report-fuels-europes-black-market-enforcement-debate-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Behind the numbers: New report fuels Europe’s black market enforcement debate",
+        "description": "An analysis commissioned by the Campaign for Fairer Gambling puts the EU’s black market at a number that exceeds other estimates. Everyone agrees enforcement is failing, but who should pay to fix it?",
+        "datePublished": "2026-09-29T14:59:42Z",
+        "dateModified": "2026-09-29T14:59:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/behind-the-numbers-new-report-fuels-europes-black-market-enforcement-debate-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/roof-building-skyscraper-wall-europe-pattern.jpg?v=3",
+          "caption": "Behind the numbers: New report fuels Europe’s black market enforcement debate",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Europe’s online gambling market is increasingly being shaped by a contest taking place largely outside the boundaries of national gambling licences. The scale of that contest is the subject of a new report from the Campaign for Fairer Gambling – an organisation that campaigns for reform to reduce harm and inequity across online gambling marketplaces. The analysis estimates that, in 2025, unregulated operators accounted for €91.6 billion of gross gambling revenue in the EU’s 27 member states, compared with €36.5 billion for regulated operators. That would put the unregulated sector at 72% of the total €128 billion online gambling marketplace. It is a striking figure, and one that is attracting scrutiny from the industry – something the Campaign fully expects. Ismail Vali, president of Gaming Compliance International (GCI), which carried out the analysis, welcomes the scrutiny. “For years, the unregulated sector has often been discussed using broad estimates, partial datasets or individual operator and traffic measures. We are putting a quantified value on the total marketplace, using the same methodology across regulated and unregulated activity.”",
+        "dateline": "2026-09-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Europe’s online gambling market is increasingly being shaped by a contest taking place largely outside the boundaries of national gambling licences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The scale of that contest is the subject of a new report from the Campaign for Fairer Gambling – an organisation that campaigns for reform to reduce harm and inequity across online gambling marketplaces."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Behind the numbers: New report fuels Europe’s black market enforcement debate",
+            "item": "https://cryptocasinomedia.com/press-releases/behind-the-numbers-new-report-fuels-europes-black-market-enforcement-debate-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50607008",
+    "slug": "behind-the-numbers-new-report-fuels-europes-black-market-enforcement-debate-2026",
+    "title": "Behind the numbers: New report fuels Europe’s black market enforcement debate",
+    "publishedAt": "2026-09-29T14:59:42Z",
+    "modifiedAt": "2026-09-29T14:59:42Z",
+    "dateline": "2026-09-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/new-report-fuels-europe-black-market-enforcement-debate/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/roof-building-skyscraper-wall-europe-pattern.jpg?v=3",
+    "excerpt": "An analysis commissioned by the Campaign for Fairer Gambling puts the EU’s black market at a number that exceeds other estimates. Everyone agrees enforcement is failing, but who should pay to fix it?",
+    "lede": "Europe’s online gambling market is increasingly being shaped by a contest taking place largely outside the boundaries of national gambling licences.",
+    "body": [
+      "Europe’s online gambling market is increasingly being shaped by a contest taking place largely outside the boundaries of national gambling licences.",
+      "The scale of that contest is the subject of a new report from the Campaign for Fairer Gambling – an organisation that campaigns for reform to reduce harm and inequity across online gambling marketplaces.",
+      "The analysis estimates that, in 2025, unregulated operators accounted for €91.6 billion of gross gambling revenue in the EU’s 27 member states, compared with €36.5 billion for regulated operators.",
+      "That would put the unregulated sector at 72% of the total €128 billion online gambling marketplace. It is a striking figure, and one that is attracting scrutiny from the industry – something the Campaign fully expects.",
+      "Ismail Vali, president of Gaming Compliance International (GCI), which carried out the analysis, welcomes the scrutiny.",
+      "“For years, the unregulated sector has often been discussed using broad estimates, partial datasets or individual operator and traffic measures. We are putting a quantified value on the total marketplace, using the same methodology across regulated and unregulated activity.”"
+    ]
+  }
+}

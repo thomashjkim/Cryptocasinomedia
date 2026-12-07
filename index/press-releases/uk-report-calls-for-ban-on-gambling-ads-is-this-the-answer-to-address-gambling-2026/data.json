@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-report-calls-for-ban-on-gambling-ads-is-this-the-answer-to-address-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-report-calls-for-ban-on-gambling-ads-is-this-the-answer-to-address-gambling-2026/data.json",
+  "title": "UK Report Calls for Ban on Gambling Ads: Is This the Answer to Address Gambling Harm? — CryptoCasinoMedia",
+  "description": "A House of Lords Liaison Committee’s report in the UK has called for a comprehensive ban on gambling advertising, marketing, and sports sponsorship. The report notes that between 1 and 1.5 million British adults, around 2.4% of those aged 18 or over, meet crit",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Red-Road-Sign.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-report-calls-for-ban-on-gambling-ads-is-this-the-answer-to-address-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK Report Calls for Ban on Gambling Ads: Is This the Answer to Address Gambling Harm?",
+        "description": "A House of Lords Liaison Committee’s report in the UK has called for a comprehensive ban on gambling advertising, marketing, and sports sponsorship. The report notes that between 1 and 1.5 million British adults, around 2.4% of those aged 18 or over, meet crit",
+        "datePublished": "2026-09-16T23:59:00Z",
+        "dateModified": "2026-09-16T23:59:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-report-calls-for-ban-on-gambling-ads-is-this-the-answer-to-address-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Red-Road-Sign.jpg?v=3",
+          "caption": "UK Report Calls for Ban on Gambling Ads: Is This the Answer to Address Gambling Harm?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A House of Lords Liaison Committee’s report in the UK has called for a comprehensive ban on gambling advertising, marketing, and sports sponsorship. The report notes that between 1 and 1.5 million British adults, around 2.4% of those aged 18 or over, meet criteria for problem gambling. It argues “that a comprehensive ban on gambling advertising represents the most effective policy option to advance meaningfully the Government’s aim of reducing gambling harms and represents a vital part of a public health approach.” “This report should spur the Burnham government to continue what they’ve started on gambling reform and ban these harmful ads,” Will Prochaska , Director of the Coalition to End Gambling Ads , told GamblingInsider. The report highlights testimony from Dr. Matt Gaskell and Dr. Raffaello Rossi , prominent researchers on gambling. Dr. Rossi said the “evidence base is incredibly clear on the link between gambling advertising and participation.” For example, researchers at the University of Sheffield revealed that soccer fans were 22-33% more likely to bet when watching World Cup matches with gambling ads on TV.",
+        "dateline": "2026-09-16 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A House of Lords Liaison Committee’s report in the UK has called for a comprehensive ban on gambling advertising, marketing, and sports sponsorship."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The report notes that between 1 and 1.5 million British adults, around 2.4% of those aged 18 or over, meet criteria for problem gambling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK Report Calls for Ban on Gambling Ads: Is This the Answer to Address Gambling Harm?",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-report-calls-for-ban-on-gambling-ads-is-this-the-answer-to-address-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67705946",
+    "slug": "uk-report-calls-for-ban-on-gambling-ads-is-this-the-answer-to-address-gambling-2026",
+    "title": "UK Report Calls for Ban on Gambling Ads: Is This the Answer to Address Gambling Harm?",
+    "publishedAt": "2026-09-16T23:59:00Z",
+    "modifiedAt": "2026-09-16T23:59:00Z",
+    "dateline": "2026-09-16 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195535/uk-gambling-advertising-ban-house-of-lords-report",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Red-Road-Sign.jpg?v=3",
+    "excerpt": "A House of Lords Liaison Committee’s report in the UK has called for a comprehensive ban on gambling advertising, marketing, and sports sponsorship. The report notes that between 1 and 1.5 million British adults, around 2.4% of those aged 18 or over, meet crit",
+    "lede": "A House of Lords Liaison Committee’s report in the UK has called for a comprehensive ban on gambling advertising, marketing, and sports sponsorship.",
+    "body": [
+      "A House of Lords Liaison Committee’s report in the UK has called for a comprehensive ban on gambling advertising, marketing, and sports sponsorship.",
+      "The report notes that between 1 and 1.5 million British adults, around 2.4% of those aged 18 or over, meet criteria for problem gambling.",
+      "It argues “that a comprehensive ban on gambling advertising represents the most effective policy option to advance meaningfully the Government’s aim of reducing gambling harms and represents a vital part of a public health approach.”",
+      "“This report should spur the Burnham government to continue what they’ve started on gambling reform and ban these harmful ads,” Will Prochaska , Director of the Coalition to End Gambling Ads , told GamblingInsider.",
+      "The report highlights testimony from Dr. Matt Gaskell and Dr. Raffaello Rossi , prominent researchers on gambling. Dr. Rossi said the “evidence base is incredibly clear on the link between gambling advertising and participation.”",
+      "For example, researchers at the University of Sheffield revealed that soccer fans were 22-33% more likely to bet when watching World Cup matches with gambling ads on TV."
+    ]
+  }
+}

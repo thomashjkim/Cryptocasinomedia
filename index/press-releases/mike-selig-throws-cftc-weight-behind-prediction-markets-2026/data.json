@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mike-selig-throws-cftc-weight-behind-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mike-selig-throws-cftc-weight-behind-prediction-markets-2026/data.json",
+  "title": "Mike Selig Throws CFTC Weight Behind Prediction Markets — CryptoCasinoMedia",
+  "description": "After deflecting questions from senators in November, Mike Selig indicates the CFTC will back prediction markets’ ability to offer sports- and political-based event contracts. Commodities Futures Trading Commission Chairman Michael Selig is no longer mincing w",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Mike-Selig-CFTC-chairman.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mike-selig-throws-cftc-weight-behind-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Mike Selig Throws CFTC Weight Behind Prediction Markets",
+        "description": "After deflecting questions from senators in November, Mike Selig indicates the CFTC will back prediction markets’ ability to offer sports- and political-based event contracts. Commodities Futures Trading Commission Chairman Michael Selig is no longer mincing w",
+        "datePublished": "2026-01-30T13:19:00Z",
+        "dateModified": "2026-01-30T13:19:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mike-selig-throws-cftc-weight-behind-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Mike-Selig-CFTC-chairman.jpg?v=3",
+          "caption": "Mike Selig Throws CFTC Weight Behind Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "After deflecting questions from senators in November, Mike Selig indicates the CFTC will back prediction markets’ ability to offer sports- and political-based event contracts. Commodities Futures Trading Commission Chairman Michael Selig is no longer mincing words on how he plans to address the prediction markets landscape. Making his first public remarks since being named CFTC chairman in December, Selig threw his full support behind prediction markets and said his agency will take all the necessary steps to remove uncertainty and clear up the legal gray areas that have overshadowed them. Selig said he has directed the CFTC to withdraw a rule proposed in 2024 that would prohibit prediction markets from offering event contracts tied to sports and politics . He also said the agency may back prediction markets in federal and circuit courts . The views he expressed on Thursday mark a stark contrast to the vague answers he gave to senators during his confirmation process. “It’s time for clear rules and clear understanding that the CFTC supports lawful innovation in these markets,” Selig said during his opening statement at the CFTC and SEC Harmonization joint event in Washington D.C. “Consistent with my commitment to fostering responsible innovation in crypto asset markets, I will continue to support the responsible development of event contract markets and the important role they play in the broader financial system.”",
+        "dateline": "2026-01-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After deflecting questions from senators in November, Mike Selig indicates the CFTC will back prediction markets’ ability to offer sports- and political-based event contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commodities Futures Trading Commission Chairman Michael Selig is no longer mincing words on how he plans to address the prediction markets landscape."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Mike Selig Throws CFTC Weight Behind Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/mike-selig-throws-cftc-weight-behind-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63121923",
+    "slug": "mike-selig-throws-cftc-weight-behind-prediction-markets-2026",
+    "title": "Mike Selig Throws CFTC Weight Behind Prediction Markets",
+    "publishedAt": "2026-01-30T13:19:00Z",
+    "modifiedAt": "2026-01-30T13:19:00Z",
+    "dateline": "2026-01-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/107717/mike-selig-throws-cftc-weight-behind-prediction-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Mike-Selig-CFTC-chairman.jpg?v=3",
+    "excerpt": "After deflecting questions from senators in November, Mike Selig indicates the CFTC will back prediction markets’ ability to offer sports- and political-based event contracts. Commodities Futures Trading Commission Chairman Michael Selig is no longer mincing w",
+    "lede": "After deflecting questions from senators in November, Mike Selig indicates the CFTC will back prediction markets’ ability to offer sports- and political-based event contracts.",
+    "body": [
+      "After deflecting questions from senators in November, Mike Selig indicates the CFTC will back prediction markets’ ability to offer sports- and political-based event contracts.",
+      "Commodities Futures Trading Commission Chairman Michael Selig is no longer mincing words on how he plans to address the prediction markets landscape.",
+      "Making his first public remarks since being named CFTC chairman in December, Selig threw his full support behind prediction markets and said his agency will take all the necessary steps to remove uncertainty and clear up the legal gray areas that have overshadowed them.",
+      "Selig said he has directed the CFTC to withdraw a rule proposed in 2024 that would prohibit prediction markets from offering event contracts tied to sports and politics . He also said the agency may back prediction markets in federal and circuit courts .",
+      "The views he expressed on Thursday mark a stark contrast to the vague answers he gave to senators during his confirmation process.",
+      "“It’s time for clear rules and clear understanding that the CFTC supports lawful innovation in these markets,” Selig said during his opening statement at the CFTC and SEC Harmonization joint event in Washington D.C. “Consistent with my commitment to fostering responsible innovation in crypto asset markets, I will continue to support the responsible development of event contract markets and the important role they play in the broader financial system.”"
+    ]
+  }
+}

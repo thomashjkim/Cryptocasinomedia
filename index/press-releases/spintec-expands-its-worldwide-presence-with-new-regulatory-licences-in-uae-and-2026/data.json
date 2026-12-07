@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spintec-expands-its-worldwide-presence-with-new-regulatory-licences-in-uae-and-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spintec-expands-its-worldwide-presence-with-new-regulatory-licences-in-uae-and-2026/data.json",
+  "title": "Spintec expands its worldwide presence with new regulatory licences in UAE and Ontario — CryptoCasinoMedia",
+  "description": "After a long and rigorous application process, Spintec has acquired two new gaming-related vendor licences in the United Arab Emirates and in Ontario, Canada.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/UAE-and-CANADA-1200x800-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spintec-expands-its-worldwide-presence-with-new-regulatory-licences-in-uae-and-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Spintec expands its worldwide presence with new regulatory licences in UAE and Ontario",
+        "description": "After a long and rigorous application process, Spintec has acquired two new gaming-related vendor licences in the United Arab Emirates and in Ontario, Canada.",
+        "datePublished": "2026-11-03T13:28:52Z",
+        "dateModified": "2026-11-03T13:28:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spintec-expands-its-worldwide-presence-with-new-regulatory-licences-in-uae-and-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/UAE-and-CANADA-1200x800-1.jpg?v=3",
+          "caption": "Spintec expands its worldwide presence with new regulatory licences in UAE and Ontario",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "After a long and rigorous application process, Spintec has acquired two new gaming-related vendor licences in the United Arab Emirates and in Ontario, Canada. Press release.- The General Commercial Gaming Regulatory Authority (GCGRA), an independent entity of the UAE Federal Government with exclusive jurisdiction to regulate, license, and supervise all commercial gaming activities in the United Arab Emirates, has awarded Spintec a federal gaming-related vendor licence. The licence grants Spintec the right to establish vendor relations with commercial gaming operators licensed by the GCGRA in the country. This is excellent news for Spintec, which becomes one of the very first producers of electronic gaming machines to be included as a federal licence holder in the Emirates. On the other side of the world, in Ontario , Canada, Spintec has also completed the application process for a gaming-related supplier licence with the Alcohol and Gaming Commission of Ontario (AGCO). As a tightly regulated gaming market, Ontario promises great growth potential. Goran Sovilj , Spintec’s chief commercial officer, says: “We cooperated with our partner Bet Rite in the licensing process in Ontario. We have invested a lot of effort into it, as it was extremely important for us. The newly acquired licence will enable us to solidify our partnership and further enhance our presence in North America. At the same time, the UAE licence opens up new opportunities for us in the Middle East, where we are among the first licensed vendors to enter the market. Both markets are incredibly important footholds for us.” Spintec ’s roulette currently holds the title of the most successful electronic roulette solution in Western Europe, Central Europe, Latin America and North America (according to the 2026 Eilers & Krejcik Gaming performance reports).",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After a long and rigorous application process, Spintec has acquired two new gaming-related vendor licences in the United Arab Emirates and in Ontario, Canada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- The General Commercial Gaming Regulatory Authority (GCGRA), an independent entity of the UAE Federal Government with exclusive jurisdiction to regulate, license, and supervise all commercial gaming activities in the United Arab Emirates, has awarded Spintec a federal gaming-related vendor licence. The licence grants Spintec the right to establish vendor relations with commercial gaming operators licensed by the GCGRA in the country."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Spintec expands its worldwide presence with new regulatory licences in UAE and Ontario",
+            "item": "https://cryptocasinomedia.com/press-releases/spintec-expands-its-worldwide-presence-with-new-regulatory-licences-in-uae-and-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51621269",
+    "slug": "spintec-expands-its-worldwide-presence-with-new-regulatory-licences-in-uae-and-2026",
+    "title": "Spintec expands its worldwide presence with new regulatory licences in UAE and Ontario",
+    "publishedAt": "2026-11-03T13:28:52Z",
+    "modifiedAt": "2026-11-03T13:28:52Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/spintec-uae-federal-gaming-vendor-licence",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/UAE-and-CANADA-1200x800-1.jpg?v=3",
+    "excerpt": "After a long and rigorous application process, Spintec has acquired two new gaming-related vendor licences in the United Arab Emirates and in Ontario, Canada.",
+    "lede": "After a long and rigorous application process, Spintec has acquired two new gaming-related vendor licences in the United Arab Emirates and in Ontario, Canada.",
+    "body": [
+      "After a long and rigorous application process, Spintec has acquired two new gaming-related vendor licences in the United Arab Emirates and in Ontario, Canada.",
+      "Press release.- The General Commercial Gaming Regulatory Authority (GCGRA), an independent entity of the UAE Federal Government with exclusive jurisdiction to regulate, license, and supervise all commercial gaming activities in the United Arab Emirates, has awarded Spintec a federal gaming-related vendor licence. The licence grants Spintec the right to establish vendor relations with commercial gaming operators licensed by the GCGRA in the country.",
+      "This is excellent news for Spintec, which becomes one of the very first producers of electronic gaming machines to be included as a federal licence holder in the Emirates.",
+      "On the other side of the world, in Ontario , Canada, Spintec has also completed the application process for a gaming-related supplier licence with the Alcohol and Gaming Commission of Ontario (AGCO). As a tightly regulated gaming market, Ontario promises great growth potential.",
+      "Goran Sovilj , Spintec’s chief commercial officer, says: “We cooperated with our partner Bet Rite in the licensing process in Ontario. We have invested a lot of effort into it, as it was extremely important for us. The newly acquired licence will enable us to solidify our partnership and further enhance our presence in North America. At the same time, the UAE licence opens up new opportunities for us in the Middle East, where we are among the first licensed vendors to enter the market. Both markets are incredibly important footholds for us.”",
+      "Spintec ’s roulette currently holds the title of the most successful electronic roulette solution in Western Europe, Central Europe, Latin America and North America (according to the 2026 Eilers & Krejcik Gaming performance reports)."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/buenos-aires-province-senator-introduces-bill-to-ban-online-gambling-ads-in-sp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/buenos-aires-province-senator-introduces-bill-to-ban-online-gambling-ads-in-sp-2026/data.json",
+  "title": "Buenos Aires Province senator introduces bill to ban online gambling ads in sport — CryptoCasinoMedia",
+  "description": "With a number of Argentina’s biggest football clubs situated within Buenos Aires Province, the ban on gambling kit sponsorship could have a huge impact.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-maggychang-31102005-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/buenos-aires-province-senator-introduces-bill-to-ban-online-gambling-ads-in-sp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Buenos Aires Province senator introduces bill to ban online gambling ads in sport",
+        "description": "With a number of Argentina’s biggest football clubs situated within Buenos Aires Province, the ban on gambling kit sponsorship could have a huge impact.",
+        "datePublished": "2026-05-06T09:56:14Z",
+        "dateModified": "2026-05-06T09:56:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/buenos-aires-province-senator-introduces-bill-to-ban-online-gambling-ads-in-sp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-maggychang-31102005-scaled.jpg?v=3",
+          "caption": "Buenos Aires Province senator introduces bill to ban online gambling ads in sport",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Buenos Aires Province Senator Malena Galmarini has introduced a bill that seeks to ban online gambling advertising at sports events. The bill would prohibit any signage within 100 metres of sports venues, including a ban on gambling advertising on sports kits. This could prove particularly problematic for the likes of football giants Boca Juniors and River Plate, both of which are based in Buenos Aires and are currently sponsored by Betsson and Codere respectively. The aim of the bill is to reduce the Buenos Aires Province population’s exposure to gambling, while also preventing gambling addiction and maintaining the social functions of sports clubs as “institutions of community benefit”. Galmarini noted the bill’s approval was particularly important for protecting children, stating: “The objective is not to ban the gambling industry itself, nor its advertising in general terms, but rather to protect a specific and particularly sensitive space: the community sports environment – a setting frequented by children, adolescents and families.” If approved, Galmarini’s bill would designate the Provincial Undersecretariat of Sports as the enforcement authority, tasked with coordinating with the affected sports establishments.",
+        "dateline": "2026-05-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buenos Aires Province Senator Malena Galmarini has introduced a bill that seeks to ban online gambling advertising at sports events."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The bill would prohibit any signage within 100 metres of sports venues, including a ban on gambling advertising on sports kits."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Buenos Aires Province senator introduces bill to ban online gambling ads in sport",
+            "item": "https://cryptocasinomedia.com/press-releases/buenos-aires-province-senator-introduces-bill-to-ban-online-gambling-ads-in-sp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38360237",
+    "slug": "buenos-aires-province-senator-introduces-bill-to-ban-online-gambling-ads-in-sp-2026",
+    "title": "Buenos Aires Province senator introduces bill to ban online gambling ads in sport",
+    "publishedAt": "2026-05-06T09:56:14Z",
+    "modifiedAt": "2026-05-06T09:56:14Z",
+    "dateline": "2026-05-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/bill-introduced-buenos-aires-province-ban-gambling-ads-sports/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-maggychang-31102005-scaled.jpg?v=3",
+    "excerpt": "With a number of Argentina’s biggest football clubs situated within Buenos Aires Province, the ban on gambling kit sponsorship could have a huge impact.",
+    "lede": "Buenos Aires Province Senator Malena Galmarini has introduced a bill that seeks to ban online gambling advertising at sports events.",
+    "body": [
+      "Buenos Aires Province Senator Malena Galmarini has introduced a bill that seeks to ban online gambling advertising at sports events.",
+      "The bill would prohibit any signage within 100 metres of sports venues, including a ban on gambling advertising on sports kits.",
+      "This could prove particularly problematic for the likes of football giants Boca Juniors and River Plate, both of which are based in Buenos Aires and are currently sponsored by Betsson and Codere respectively.",
+      "The aim of the bill is to reduce the Buenos Aires Province population’s exposure to gambling, while also preventing gambling addiction and maintaining the social functions of sports clubs as “institutions of community benefit”.",
+      "Galmarini noted the bill’s approval was particularly important for protecting children, stating: “The objective is not to ban the gambling industry itself, nor its advertising in general terms, but rather to protect a specific and particularly sensitive space: the community sports environment – a setting frequented by children, adolescents and families.”",
+      "If approved, Galmarini’s bill would designate the Provincial Undersecretariat of Sports as the enforcement authority, tasked with coordinating with the affected sports establishments."
+    ]
+  }
+}

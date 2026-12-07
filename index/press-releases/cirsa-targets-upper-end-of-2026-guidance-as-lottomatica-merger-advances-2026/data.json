@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/data.json",
+  "title": "Cirsa targets upper end of 2026 guidance as Lottomatica merger advances — CryptoCasinoMedia",
+  "description": "In its Q3 earnings update, Cirsa reported sports betting and online gaming as the group’s fastest growing division.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/calculator-pencil-closeup-blurred-background-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cirsa targets upper end of 2026 guidance as Lottomatica merger advances",
+        "description": "In its Q3 earnings update, Cirsa reported sports betting and online gaming as the group’s fastest growing division.",
+        "datePublished": "2026-11-05T10:20:13Z",
+        "dateModified": "2026-11-05T10:20:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/calculator-pencil-closeup-blurred-background-scaled.jpg?v=3",
+          "caption": "Cirsa targets upper end of 2026 guidance as Lottomatica merger advances",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Cirsa reported operating profit of €195 million in the third quarter of 2026, an increase of 6.8% on the same period last year, as revenue rose 12% to €628 million ($705 million). On Thursday , the Spanish gaming group said operating profit would have reached €203 million, up 11.1% year on year, excluding costs associated with its proposed merger with Italian operator Lottomatica. The results extend Cirsa’s reported streak of quarterly operating-profit growth to 73 consecutive quarters. For the first nine months of 2026, revenue increased by 10% and operating profit by 7.8%. The company said it expected to finish the year at the upper end of the range previously communicated to markets, but did not specify that range in its results announcement. Online gaming and sports betting was the group’s fastest-growing division. Amounts wagered increased by 43.4% in the quarter, while net revenue rose by 19%. Deposits were up 39.4%, indicating increased customer activity. The company did not provide figures showing how much of the growth in wagers and deposits translated into profit.",
+        "dateline": "2026-11-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cirsa reported operating profit of €195 million in the third quarter of 2026, an increase of 6.8% on the same period last year, as revenue rose 12% to €628 million ($705 million)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Thursday , the Spanish gaming group said operating profit would have reached €203 million, up 11.1% year on year, excluding costs associated with its proposed merger with Italian operator Lottomatica."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cirsa targets upper end of 2026 guidance as Lottomatica merger advances",
+            "item": "https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42514170",
+    "slug": "cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026",
+    "title": "Cirsa targets upper end of 2026 guidance as Lottomatica merger advances",
+    "publishedAt": "2026-11-05T10:20:13Z",
+    "modifiedAt": "2026-11-05T10:20:13Z",
+    "dateline": "2026-11-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/cirsa-targets-upper-end-2026-guidance-lottomatica-merger/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/calculator-pencil-closeup-blurred-background-scaled.jpg?v=3",
+    "excerpt": "In its Q3 earnings update, Cirsa reported sports betting and online gaming as the group’s fastest growing division.",
+    "lede": "Cirsa reported operating profit of €195 million in the third quarter of 2026, an increase of 6.8% on the same period last year, as revenue rose 12% to €628 million ($705 million).",
+    "body": [
+      "Cirsa reported operating profit of €195 million in the third quarter of 2026, an increase of 6.8% on the same period last year, as revenue rose 12% to €628 million ($705 million).",
+      "On Thursday , the Spanish gaming group said operating profit would have reached €203 million, up 11.1% year on year, excluding costs associated with its proposed merger with Italian operator Lottomatica.",
+      "The results extend Cirsa’s reported streak of quarterly operating-profit growth to 73 consecutive quarters. For the first nine months of 2026, revenue increased by 10% and operating profit by 7.8%.",
+      "The company said it expected to finish the year at the upper end of the range previously communicated to markets, but did not specify that range in its results announcement.",
+      "Online gaming and sports betting was the group’s fastest-growing division. Amounts wagered increased by 43.4% in the quarter, while net revenue rose by 19%.",
+      "Deposits were up 39.4%, indicating increased customer activity. The company did not provide figures showing how much of the growth in wagers and deposits translated into profit."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-permanently-bans-george-santos-over-insider-trading-concerns-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-permanently-bans-george-santos-over-insider-trading-concerns-2026/data.json",
+  "title": "Kalshi permanently bans George Santos over insider trading concerns — CryptoCasinoMedia",
+  "description": "The former US congressman had previously reached a settlement with the CFTC over trades linked to his attendance at a State of the Union address.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/95c0e40e-d61d-41e1-9dab-c4cb8a1886f6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-permanently-bans-george-santos-over-insider-trading-concerns-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi permanently bans George Santos over insider trading concerns",
+        "description": "The former US congressman had previously reached a settlement with the CFTC over trades linked to his attendance at a State of the Union address.",
+        "datePublished": "2026-09-01T13:03:33Z",
+        "dateModified": "2026-09-01T13:03:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-permanently-bans-george-santos-over-insider-trading-concerns-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/95c0e40e-d61d-41e1-9dab-c4cb8a1886f6.jpg?v=3",
+          "caption": "Kalshi permanently bans George Santos over insider trading concerns",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The former US congressman had previously reached a settlement with the CFTC over trades linked to his attendance at a State of the Union address. US.- Kalshi has permanently banned former US congressman George Santos following an internal investigation into trades that allegedly involved insider information. The case centred on contracts related to Santos’s attendance at the State of the Union address. Santos initially announced publicly that he would attend but later said he had missed his flight, while allegedly placing trades on Kalshi connected to his absence. The activity prompted a federal investigation, which resulted in a settlement with the Commodity Futures Trading Commission (CFTC). Santos agreed to pay $35,000 and did not face criminal charges. Kalshi’s compliance team conducted its own review and concluded that Santos’s activity showed signs of insider trading. Santos responded to the decision in a post on X, criticising Kalshi and questioning how long the company would remain in operation. The former congressman has been involved in several controversies and pleaded guilty to fraud and identity theft in 2024 before later receiving a presidential pardon. Insider trading continues to pose a challenge for prediction markets. By August, Kalshi and Polymarket had reportedly identified more than 100 potential insider trading cases in 2026 , while limited resources at the CFTC have slowed federal investigations and increased pressure on platforms to strengthen their own compliance efforts.",
+        "dateline": "2026-09-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The former US congressman had previously reached a settlement with the CFTC over trades linked to his attendance at a State of the Union address."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Kalshi has permanently banned former US congressman George Santos following an internal investigation into trades that allegedly involved insider information. The case centred on contracts related to Santos’s attendance at the State of the Union address."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi permanently bans George Santos over insider trading concerns",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-permanently-bans-george-santos-over-insider-trading-concerns-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-21206214",
+    "slug": "kalshi-permanently-bans-george-santos-over-insider-trading-concerns-2026",
+    "title": "Kalshi permanently bans George Santos over insider trading concerns",
+    "publishedAt": "2026-09-01T13:03:33Z",
+    "modifiedAt": "2026-09-01T13:03:33Z",
+    "dateline": "2026-09-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/kalshi-permanently-bans-george-santos-over-insider-trading-concerns",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/95c0e40e-d61d-41e1-9dab-c4cb8a1886f6.jpg?v=3",
+    "excerpt": "The former US congressman had previously reached a settlement with the CFTC over trades linked to his attendance at a State of the Union address.",
+    "lede": "The former US congressman had previously reached a settlement with the CFTC over trades linked to his attendance at a State of the Union address.",
+    "body": [
+      "The former US congressman had previously reached a settlement with the CFTC over trades linked to his attendance at a State of the Union address.",
+      "US.- Kalshi has permanently banned former US congressman George Santos following an internal investigation into trades that allegedly involved insider information. The case centred on contracts related to Santos’s attendance at the State of the Union address.",
+      "Santos initially announced publicly that he would attend but later said he had missed his flight, while allegedly placing trades on Kalshi connected to his absence. The activity prompted a federal investigation, which resulted in a settlement with the Commodity Futures Trading Commission (CFTC). Santos agreed to pay $35,000 and did not face criminal charges.",
+      "Kalshi’s compliance team conducted its own review and concluded that Santos’s activity showed signs of insider trading.",
+      "Santos responded to the decision in a post on X, criticising Kalshi and questioning how long the company would remain in operation. The former congressman has been involved in several controversies and pleaded guilty to fraud and identity theft in 2024 before later receiving a presidential pardon.",
+      "Insider trading continues to pose a challenge for prediction markets. By August, Kalshi and Polymarket had reportedly identified more than 100 potential insider trading cases in 2026 , while limited resources at the CFTC have slowed federal investigations and increased pressure on platforms to strengthen their own compliance efforts."
+    ]
+  }
+}

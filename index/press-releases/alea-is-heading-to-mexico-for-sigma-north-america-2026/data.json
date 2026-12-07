@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/data.json",
+  "title": "Alea is heading to Mexico for SiGMA North America — CryptoCasinoMedia",
+  "description": "The company is set to expand its presence across the Americas as its business development, partnerships, and account management teams head to SiGMA North America in Mexico this September.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/Alea-SiGMA-North-America-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alea is heading to Mexico for SiGMA North America",
+        "description": "The company is set to expand its presence across the Americas as its business development, partnerships, and account management teams head to SiGMA North America in Mexico this September.",
+        "datePublished": "2026-08-27T11:02:51Z",
+        "dateModified": "2026-08-27T11:02:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/Alea-SiGMA-North-America-2026.jpg?v=3",
+          "caption": "Alea is heading to Mexico for SiGMA North America",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The company is set to expand its presence across the Americas as its business development, partnerships, and account management teams head to SiGMA North America in Mexico this September. Press release.– Alea is heading to Mexico for SiGMA North America , taking place from September 1-3 , as the company continues to strengthen its presence across the North American and Latin American igaming markets. Based at Booth 70P , Alea’s Business Development, Partnerships, and Account Management teams will be meeting with operators, studios, and partners throughout the three-day event. Mexico provides a natural meeting point between two important regions for the industry. With North American and LatAm markets evolving at different speeds and under different commercial and regulatory conditions, staying close to local partners and understanding their priorities remains key. For Alea, SiGMA North America will be an opportunity to reconnect with existing partners, meet new contacts, and discuss the opportunities and operational challenges shaping growth across the Americas. The Alea team will be available throughout the event to discuss aggregation, game content, market expansion, and ongoing projects with operators and providers across the region.",
+        "dateline": "2026-08-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company is set to expand its presence across the Americas as its business development, partnerships, and account management teams head to SiGMA North America in Mexico this September."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.– Alea is heading to Mexico for SiGMA North America , taking place from September 1-3 , as the company continues to strengthen its presence across the North American and Latin American igaming markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alea is heading to Mexico for SiGMA North America",
+            "item": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51478235",
+    "slug": "alea-is-heading-to-mexico-for-sigma-north-america-2026",
+    "title": "Alea is heading to Mexico for SiGMA North America",
+    "publishedAt": "2026-08-27T11:02:51Z",
+    "modifiedAt": "2026-08-27T11:02:51Z",
+    "dateline": "2026-08-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/alea-is-heading-to-mexico-for-sigma-north-america",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/Alea-SiGMA-North-America-2026.jpg?v=3",
+    "excerpt": "The company is set to expand its presence across the Americas as its business development, partnerships, and account management teams head to SiGMA North America in Mexico this September.",
+    "lede": "The company is set to expand its presence across the Americas as its business development, partnerships, and account management teams head to SiGMA North America in Mexico this September.",
+    "body": [
+      "The company is set to expand its presence across the Americas as its business development, partnerships, and account management teams head to SiGMA North America in Mexico this September.",
+      "Press release.– Alea is heading to Mexico for SiGMA North America , taking place from September 1-3 , as the company continues to strengthen its presence across the North American and Latin American igaming markets.",
+      "Based at Booth 70P , Alea’s Business Development, Partnerships, and Account Management teams will be meeting with operators, studios, and partners throughout the three-day event.",
+      "Mexico provides a natural meeting point between two important regions for the industry. With North American and LatAm markets evolving at different speeds and under different commercial and regulatory conditions, staying close to local partners and understanding their priorities remains key.",
+      "For Alea, SiGMA North America will be an opportunity to reconnect with existing partners, meet new contacts, and discuss the opportunities and operational challenges shaping growth across the Americas.",
+      "The Alea team will be available throughout the event to discuss aggregation, game content, market expansion, and ongoing projects with operators and providers across the region."
+    ]
+  }
+}

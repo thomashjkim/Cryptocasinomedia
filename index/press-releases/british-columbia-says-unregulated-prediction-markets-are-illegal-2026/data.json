@@ -1,0 +1,177 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/british-columbia-says-unregulated-prediction-markets-are-illegal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/british-columbia-says-unregulated-prediction-markets-are-illegal-2026/data.json",
+  "title": "British Columbia says unregulated prediction markets are illegal — CryptoCasinoMedia",
+  "description": "The statement follows new federal guidance excluding these contracts from securities and derivatives regulation.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/b6e710b3-126e-4f22-b5e1-c3ebb68b2167.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/british-columbia-says-unregulated-prediction-markets-are-illegal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "British Columbia says unregulated prediction markets are illegal",
+        "description": "The statement follows new federal guidance excluding these contracts from securities and derivatives regulation.",
+        "datePublished": "2026-08-31T16:35:14Z",
+        "dateModified": "2026-08-31T16:35:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/british-columbia-says-unregulated-prediction-markets-are-illegal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/b6e710b3-126e-4f22-b5e1-c3ebb68b2167.jpg?v=3",
+          "caption": "British Columbia says unregulated prediction markets are illegal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The statement follows new federal guidance excluding these contracts from securities and derivatives regulation. Canada.- British Columbia’s Independent Gambling Control Office had declared that many activities offered by prediction market platforms constitute unregulated gambling and are therefore illegal in the province. Under current provincial legislation, products based on sports or entertainment outcomes are considered gambling, it said. The clarification applies to products offered by prediction market platforms including Polymarket and Kalshi . Online gambling in British Columbia is only permitted through PlayNow, the regulated platform operated by the B.C. Lottery Corporation. The statement follows a joint notice from the Canadian Securities Administrators (CSA) and the Canadian Investment Regulatory Organization (CIRO). The regulators said event contracts based on sports and entertainment outcomes should not be regulated under securities and derivatives legislation. British Columbia’s Gambling Control Office has now clarified that platforms offering sports- and entertainment-based prediction contracts without authorisation could face enforcement under the province’s existing regulatory framework. See also: Baltimore sues Kalshi and Polymarket over illegal sports betting",
+        "dateline": "2026-08-31 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The statement follows new federal guidance excluding these contracts from securities and derivatives regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- British Columbia’s Independent Gambling Control Office had declared that many activities offered by prediction market platforms constitute unregulated gambling and are therefore illegal in the province. Under current provincial legislation, products based on sports or entertainment outcomes are considered gambling, it said."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "British Columbia says unregulated prediction markets are illegal",
+            "item": "https://cryptocasinomedia.com/press-releases/british-columbia-says-unregulated-prediction-markets-are-illegal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55558764",
+    "slug": "british-columbia-says-unregulated-prediction-markets-are-illegal-2026",
+    "title": "British Columbia says unregulated prediction markets are illegal",
+    "publishedAt": "2026-08-31T16:35:14Z",
+    "modifiedAt": "2026-08-31T16:35:14Z",
+    "dateline": "2026-08-31 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/british-columbia-says-unregulated-prediction-markets-are-illegal",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/b6e710b3-126e-4f22-b5e1-c3ebb68b2167.jpg?v=3",
+    "excerpt": "The statement follows new federal guidance excluding these contracts from securities and derivatives regulation.",
+    "lede": "The statement follows new federal guidance excluding these contracts from securities and derivatives regulation.",
+    "body": [
+      "The statement follows new federal guidance excluding these contracts from securities and derivatives regulation.",
+      "Canada.- British Columbia’s Independent Gambling Control Office had declared that many activities offered by prediction market platforms constitute unregulated gambling and are therefore illegal in the province. Under current provincial legislation, products based on sports or entertainment outcomes are considered gambling, it said.",
+      "The clarification applies to products offered by prediction market platforms including Polymarket and Kalshi . Online gambling in British Columbia is only permitted through PlayNow, the regulated platform operated by the B.C. Lottery Corporation.",
+      "The statement follows a joint notice from the Canadian Securities Administrators (CSA) and the Canadian Investment Regulatory Organization (CIRO). The regulators said event contracts based on sports and entertainment outcomes should not be regulated under securities and derivatives legislation. British Columbia’s Gambling Control Office has now clarified that platforms offering sports- and entertainment-based prediction contracts without authorisation could face enforcement under the province’s existing regulatory framework.",
+      "See also: Baltimore sues Kalshi and Polymarket over illegal sports betting"
+    ]
+  }
+}

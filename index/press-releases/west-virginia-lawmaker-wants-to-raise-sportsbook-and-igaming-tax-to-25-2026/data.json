@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/west-virginia-lawmaker-wants-to-raise-sportsbook-and-igaming-tax-to-25-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/west-virginia-lawmaker-wants-to-raise-sportsbook-and-igaming-tax-to-25-2026/data.json",
+  "title": "West Virginia Lawmaker Wants to Raise Sportsbook and iGaming Tax to 25% — CryptoCasinoMedia",
+  "description": "A West Virginia lawmaker has introduced two companion bills that would significantly increase gambling taxes in the state, raising both sportsbook and online casino rates to 25%. Delegate Adam Burkhammer filed House Bill 4398 and House Bill 4397 on January 16.",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/west-virginia-new-river-gorge-105048.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/west-virginia-lawmaker-wants-to-raise-sportsbook-and-igaming-tax-to-25-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "West Virginia Lawmaker Wants to Raise Sportsbook and iGaming Tax to 25%",
+        "description": "A West Virginia lawmaker has introduced two companion bills that would significantly increase gambling taxes in the state, raising both sportsbook and online casino rates to 25%. Delegate Adam Burkhammer filed House Bill 4398 and House Bill 4397 on January 16.",
+        "datePublished": "2026-01-21T16:20:04Z",
+        "dateModified": "2026-01-21T16:20:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/west-virginia-lawmaker-wants-to-raise-sportsbook-and-igaming-tax-to-25-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/west-virginia-new-river-gorge-105048.jpg?v=3",
+          "caption": "West Virginia Lawmaker Wants to Raise Sportsbook and iGaming Tax to 25%",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A West Virginia lawmaker has introduced two companion bills that would significantly increase gambling taxes in the state, raising both sportsbook and online casino rates to 25%. Delegate Adam Burkhammer filed House Bill 4398 and House Bill 4397 on January 16. HB 4398 would increase the state’s sportsbook tax rate from 10% to 25%. Meanwhile, HB 4397 proposes raising the iGaming rate from 15% to the same level. HB 4398 would also require sportsbook operators to submit weekly tax reports and payments. The legislation would allow operators to carry forward weekly losses. However, they generally can’t get refunds unless they fully surrender their license. In that case, the bill still calculates refunds at a 10% rate. This provision appears not to have been updated to reflect the proposed increase. HB 4397 adopts a similar weekly reporting and payment structure for online casinos. However, it does not include the same loss carry-forward or surrender-refund language. Both bills are currently before the House Local Government Committee.",
+        "dateline": "2026-01-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A West Virginia lawmaker has introduced two companion bills that would significantly increase gambling taxes in the state, raising both sportsbook and online casino rates to 25%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Delegate Adam Burkhammer filed House Bill 4398 and House Bill 4397 on January 16. HB 4398 would increase the state’s sportsbook tax rate from 10% to 25%. Meanwhile, HB 4397 proposes raising the iGaming rate from 15% to the same level."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "West Virginia Lawmaker Wants to Raise Sportsbook and iGaming Tax to 25%",
+            "item": "https://cryptocasinomedia.com/press-releases/west-virginia-lawmaker-wants-to-raise-sportsbook-and-igaming-tax-to-25-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87683845",
+    "slug": "west-virginia-lawmaker-wants-to-raise-sportsbook-and-igaming-tax-to-25-2026",
+    "title": "West Virginia Lawmaker Wants to Raise Sportsbook and iGaming Tax to 25%",
+    "publishedAt": "2026-01-21T16:20:04Z",
+    "modifiedAt": "2026-01-21T16:20:04Z",
+    "dateline": "2026-01-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/105040/west-virginia-sportsbook-igaming-tax-hike-25",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/west-virginia-new-river-gorge-105048.jpg?v=3",
+    "excerpt": "A West Virginia lawmaker has introduced two companion bills that would significantly increase gambling taxes in the state, raising both sportsbook and online casino rates to 25%. Delegate Adam Burkhammer filed House Bill 4398 and House Bill 4397 on January 16.",
+    "lede": "A West Virginia lawmaker has introduced two companion bills that would significantly increase gambling taxes in the state, raising both sportsbook and online casino rates to 25%.",
+    "body": [
+      "A West Virginia lawmaker has introduced two companion bills that would significantly increase gambling taxes in the state, raising both sportsbook and online casino rates to 25%.",
+      "Delegate Adam Burkhammer filed House Bill 4398 and House Bill 4397 on January 16. HB 4398 would increase the state’s sportsbook tax rate from 10% to 25%. Meanwhile, HB 4397 proposes raising the iGaming rate from 15% to the same level.",
+      "HB 4398 would also require sportsbook operators to submit weekly tax reports and payments. The legislation would allow operators to carry forward weekly losses.",
+      "However, they generally can’t get refunds unless they fully surrender their license. In that case, the bill still calculates refunds at a 10% rate. This provision appears not to have been updated to reflect the proposed increase.",
+      "HB 4397 adopts a similar weekly reporting and payment structure for online casinos. However, it does not include the same loss carry-forward or surrender-refund language.",
+      "Both bills are currently before the House Local Government Committee."
+    ]
+  }
+}

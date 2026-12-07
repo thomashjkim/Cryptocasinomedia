@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-zealand-introduces-online-gambling-regulations-ahead-of-licensing-process-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-zealand-introduces-online-gambling-regulations-ahead-of-licensing-process-2026/data.json",
+  "title": "New Zealand introduces online gambling regulations ahead of licensing process — CryptoCasinoMedia",
+  "description": "The new regulations will come into force on 3 July 2026, the same month as the new and competitive licensing process will begin in the country.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/nico-smit-omyzidopuuq-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-zealand-introduces-online-gambling-regulations-ahead-of-licensing-process-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New Zealand introduces online gambling regulations ahead of licensing process",
+        "description": "The new regulations will come into force on 3 July 2026, the same month as the new and competitive licensing process will begin in the country.",
+        "datePublished": "2026-06-08T09:36:32Z",
+        "dateModified": "2026-06-08T09:36:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-zealand-introduces-online-gambling-regulations-ahead-of-licensing-process-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/nico-smit-omyzidopuuq-unsplash-scaled.jpg?v=3",
+          "caption": "New Zealand introduces online gambling regulations ahead of licensing process",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "On Friday, the New Zealand government officially published detailed regulations to implement the Online Casino Gambling Act 2026. These regulations , coming into force on 3 July 2026, will establish stringent operational and advertising requirements for licensed online casino operators, alongside the introduction of a new levy on online gambling profits. Notably, the regulations will come into play as the upcoming licensing process for prospective operators is predicted to begin. The regulations were issued through an Order in Council, following recommendations from the minister of internal affairs. Online casino operators will face robust obligations designed to protect consumers and minimise harm. Customers must be able to set daily, weekly or monthly limits on playtime, deposits and total spending. Operators are required to prompt limit-setting at account creation and monthly thereafter. Customers can request increases or removals of limits, subject to a mandatory 24-hour waiting period.",
+        "dateline": "2026-06-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, the New Zealand government officially published detailed regulations to implement the Online Casino Gambling Act 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "These regulations , coming into force on 3 July 2026, will establish stringent operational and advertising requirements for licensed online casino operators, alongside the introduction of a new levy on online gambling profits."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New Zealand introduces online gambling regulations ahead of licensing process",
+            "item": "https://cryptocasinomedia.com/press-releases/new-zealand-introduces-online-gambling-regulations-ahead-of-licensing-process-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17581762",
+    "slug": "new-zealand-introduces-online-gambling-regulations-ahead-of-licensing-process-2026",
+    "title": "New Zealand introduces online gambling regulations ahead of licensing process",
+    "publishedAt": "2026-06-08T09:36:32Z",
+    "modifiedAt": "2026-06-08T09:36:32Z",
+    "dateline": "2026-06-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/new-zealand-introduce-online-gambling-regulations-ahead-licensing-process/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/nico-smit-omyzidopuuq-unsplash-scaled.jpg?v=3",
+    "excerpt": "The new regulations will come into force on 3 July 2026, the same month as the new and competitive licensing process will begin in the country.",
+    "lede": "On Friday, the New Zealand government officially published detailed regulations to implement the Online Casino Gambling Act 2026.",
+    "body": [
+      "On Friday, the New Zealand government officially published detailed regulations to implement the Online Casino Gambling Act 2026.",
+      "These regulations , coming into force on 3 July 2026, will establish stringent operational and advertising requirements for licensed online casino operators, alongside the introduction of a new levy on online gambling profits.",
+      "Notably, the regulations will come into play as the upcoming licensing process for prospective operators is predicted to begin.",
+      "The regulations were issued through an Order in Council, following recommendations from the minister of internal affairs.",
+      "Online casino operators will face robust obligations designed to protect consumers and minimise harm.",
+      "Customers must be able to set daily, weekly or monthly limits on playtime, deposits and total spending. Operators are required to prompt limit-setting at account creation and monthly thereafter. Customers can request increases or removals of limits, subject to a mandatory 24-hour waiting period."
+    ]
+  }
+}

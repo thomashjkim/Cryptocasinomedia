@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/portugal-officials-welcome-sbc-summit-back-to-lisbon-for-third-year-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/portugal-officials-welcome-sbc-summit-back-to-lisbon-for-third-year-2026/data.json",
+  "title": "Portugal officials welcome SBC Summit back to Lisbon for third year — CryptoCasinoMedia",
+  "description": "Government and Lisbon city dignitaries join ribbon-cutting ceremony as SBC Summit returns to the Portuguese capital Multiple Portuguese government and Lisbon city dignitaries turned out to welcome SBC and its 40,000 attendees to the city for the third year run",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/ribbon-cutting.jpeg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/portugal-officials-welcome-sbc-summit-back-to-lisbon-for-third-year-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Portugal officials welcome SBC Summit back to Lisbon for third year",
+        "description": "Government and Lisbon city dignitaries join ribbon-cutting ceremony as SBC Summit returns to the Portuguese capital Multiple Portuguese government and Lisbon city dignitaries turned out to welcome SBC and its 40,000 attendees to the city for the third year run",
+        "datePublished": "2026-09-29T15:30:06Z",
+        "dateModified": "2026-09-29T15:30:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/portugal-officials-welcome-sbc-summit-back-to-lisbon-for-third-year-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/ribbon-cutting.jpeg?v=3",
+          "caption": "Portugal officials welcome SBC Summit back to Lisbon for third year",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Government and Lisbon city dignitaries join ribbon-cutting ceremony as SBC Summit returns to the Portuguese capital Multiple Portuguese government and Lisbon city dignitaries turned out to welcome SBC and its 40,000 attendees to the city for the third year running, taking part in an official ribbon-cutting ceremony to mark the opening of SBC Summit . The Mayor of Lisbon , Carlos Moedas, delivered the event’s opening remarks ahead of the ribbon-cutting ceremony , where officials were joined by SBC leadership and the event’s key sponsors. The dignitaries then took part in a VIP tour of the exhibition floor at Feira Internacional de Lisboa (FIL), meeting industry leaders, exhibitors and SBC Summit partners. Senior representatives from several of SBC Summit’s major sponsors also attended the ceremony, including SoftConstruct, Digitain, Alea, EGT and Amusenet, joining city officials and SBC leadership. Rasmus Sojmark, CEO & Founder of SBC, said: “We are very happy to have the support of the city we have chosen to host our biggest and most ambitious event. Year on year, Lisbon is proving to be the perfect fit, and we’re grateful for all the support we’ve received so far, and for the time everyone here today has chosen to dedicate to attending and welcoming our attendees to Lisbon.” Ahead of the ceremony, officials were hosted at the MEO Arena, Lisbon’s largest indoor venue and one of the biggest in Europe, for a Leadership in Sports Business keynote that will go down as one of the most high-profile ever staged in Europe, cementing Lisbon’s place in that history. Basketball icon, investor and philanthropist Michael Jordan , Sportradar founder and CEO Carsten Koerl , and DraftKings co-founder, CEO and Chairman Jason Robins joined broadcaster Kirsty Gallacher on stage for the conversation.",
+        "dateline": "2026-09-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Government and Lisbon city dignitaries join ribbon-cutting ceremony as SBC Summit returns to the Portuguese capital"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multiple Portuguese government and Lisbon city dignitaries turned out to welcome SBC and its 40,000 attendees to the city for the third year running, taking part in an official ribbon-cutting ceremony to mark the opening of SBC Summit ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Portugal officials welcome SBC Summit back to Lisbon for third year",
+            "item": "https://cryptocasinomedia.com/press-releases/portugal-officials-welcome-sbc-summit-back-to-lisbon-for-third-year-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-27359686",
+    "slug": "portugal-officials-welcome-sbc-summit-back-to-lisbon-for-third-year-2026",
+    "title": "Portugal officials welcome SBC Summit back to Lisbon for third year",
+    "publishedAt": "2026-09-29T15:30:06Z",
+    "modifiedAt": "2026-09-29T15:30:06Z",
+    "dateline": "2026-09-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/29/sbc-lisbon-portugal/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/ribbon-cutting.jpeg?v=3",
+    "excerpt": "Government and Lisbon city dignitaries join ribbon-cutting ceremony as SBC Summit returns to the Portuguese capital Multiple Portuguese government and Lisbon city dignitaries turned out to welcome SBC and its 40,000 attendees to the city for the third year run",
+    "lede": "Government and Lisbon city dignitaries join ribbon-cutting ceremony as SBC Summit returns to the Portuguese capital",
+    "body": [
+      "Government and Lisbon city dignitaries join ribbon-cutting ceremony as SBC Summit returns to the Portuguese capital",
+      "Multiple Portuguese government and Lisbon city dignitaries turned out to welcome SBC and its 40,000 attendees to the city for the third year running, taking part in an official ribbon-cutting ceremony to mark the opening of SBC Summit .",
+      "The Mayor of Lisbon , Carlos Moedas, delivered the event’s opening remarks ahead of the ribbon-cutting ceremony , where officials were joined by SBC leadership and the event’s key sponsors. The dignitaries then took part in a VIP tour of the exhibition floor at Feira Internacional de Lisboa (FIL), meeting industry leaders, exhibitors and SBC Summit partners.",
+      "Senior representatives from several of SBC Summit’s major sponsors also attended the ceremony, including SoftConstruct, Digitain, Alea, EGT and Amusenet, joining city officials and SBC leadership.",
+      "Rasmus Sojmark, CEO & Founder of SBC, said: “We are very happy to have the support of the city we have chosen to host our biggest and most ambitious event. Year on year, Lisbon is proving to be the perfect fit, and we’re grateful for all the support we’ve received so far, and for the time everyone here today has chosen to dedicate to attending and welcoming our attendees to Lisbon.”",
+      "Ahead of the ceremony, officials were hosted at the MEO Arena, Lisbon’s largest indoor venue and one of the biggest in Europe, for a Leadership in Sports Business keynote that will go down as one of the most high-profile ever staged in Europe, cementing Lisbon’s place in that history. Basketball icon, investor and philanthropist Michael Jordan , Sportradar founder and CEO Carsten Koerl , and DraftKings co-founder, CEO and Chairman Jason Robins joined broadcaster Kirsty Gallacher on stage for the conversation."
+    ]
+  }
+}

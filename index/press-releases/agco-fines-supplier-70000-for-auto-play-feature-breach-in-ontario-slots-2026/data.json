@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/agco-fines-supplier-70000-for-auto-play-feature-breach-in-ontario-slots-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/agco-fines-supplier-70000-for-auto-play-feature-breach-in-ontario-slots-2026/data.json",
+  "title": "AGCO fines supplier $70,000 for auto-play feature breach in Ontario slots — CryptoCasinoMedia",
+  "description": "Auto-play has been banned in Ontario since 2021.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/niek-doup-emifprdfoqu-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/agco-fines-supplier-70000-for-auto-play-feature-breach-in-ontario-slots-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "AGCO fines supplier $70,000 for auto-play feature breach in Ontario slots",
+        "description": "Auto-play has been banned in Ontario since 2021.",
+        "datePublished": "2026-08-21T13:28:35Z",
+        "dateModified": "2026-08-21T13:28:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/agco-fines-supplier-70000-for-auto-play-feature-breach-in-ontario-slots-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/niek-doup-emifprdfoqu-unsplash-scaled.jpg?v=3",
+          "caption": "AGCO fines supplier $70,000 for auto-play feature breach in Ontario slots",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Alcohol and Gaming Commission of Ontario (AGCO) has imposed a penalty of CA$70,000 (US$50,947) on Booming Games (Malta) Limited. The fine comes after discovering that several slot titles supplied by the company included a prohibited auto-play feature that was accessible to Ontario players for several months. As announced on Thursday , the regulator detected the violation through “proactive and targeted compliance efforts”. They ordered the affected games’ auto-play functionality to be disabled immediately after notifying the operator. Auto-play, which allows continuous consecutive spins without player interaction, is explicitly banned under Ontario’s game-design standards. The AGCO stated that this feature may increase the risk of prolonged gambling and potential harm by diminishing opportunities for players to pause and reassess their gameplay. The AGCO’s investigation concluded that Booming Games “failed to properly configure, test and monitor certain games before and after they launched in Ontario”. The breach involves contraventions of the Registrar’s Standards for Internet Gaming, particularly:",
+        "dateline": "2026-08-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Alcohol and Gaming Commission of Ontario (AGCO) has imposed a penalty of CA$70,000 (US$50,947) on Booming Games (Malta) Limited."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The fine comes after discovering that several slot titles supplied by the company included a prohibited auto-play feature that was accessible to Ontario players for several months."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AGCO fines supplier $70,000 for auto-play feature breach in Ontario slots",
+            "item": "https://cryptocasinomedia.com/press-releases/agco-fines-supplier-70000-for-auto-play-feature-breach-in-ontario-slots-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78987306",
+    "slug": "agco-fines-supplier-70000-for-auto-play-feature-breach-in-ontario-slots-2026",
+    "title": "AGCO fines supplier $70,000 for auto-play feature breach in Ontario slots",
+    "publishedAt": "2026-08-21T13:28:35Z",
+    "modifiedAt": "2026-08-21T13:28:35Z",
+    "dateline": "2026-08-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/agco-fines-supplier-70000-for-auto-play-feature-breach-in-ontario-slots/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/niek-doup-emifprdfoqu-unsplash-scaled.jpg?v=3",
+    "excerpt": "Auto-play has been banned in Ontario since 2021.",
+    "lede": "The Alcohol and Gaming Commission of Ontario (AGCO) has imposed a penalty of CA$70,000 (US$50,947) on Booming Games (Malta) Limited.",
+    "body": [
+      "The Alcohol and Gaming Commission of Ontario (AGCO) has imposed a penalty of CA$70,000 (US$50,947) on Booming Games (Malta) Limited.",
+      "The fine comes after discovering that several slot titles supplied by the company included a prohibited auto-play feature that was accessible to Ontario players for several months.",
+      "As announced on Thursday , the regulator detected the violation through “proactive and targeted compliance efforts”. They ordered the affected games’ auto-play functionality to be disabled immediately after notifying the operator.",
+      "Auto-play, which allows continuous consecutive spins without player interaction, is explicitly banned under Ontario’s game-design standards.",
+      "The AGCO stated that this feature may increase the risk of prolonged gambling and potential harm by diminishing opportunities for players to pause and reassess their gameplay.",
+      "The AGCO’s investigation concluded that Booming Games “failed to properly configure, test and monitor certain games before and after they launched in Ontario”. The breach involves contraventions of the Registrar’s Standards for Internet Gaming, particularly:"
+    ]
+  }
+}

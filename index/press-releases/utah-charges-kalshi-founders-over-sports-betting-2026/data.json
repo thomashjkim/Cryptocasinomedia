@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/utah-charges-kalshi-founders-over-sports-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/utah-charges-kalshi-founders-over-sports-betting-2026/data.json",
+  "title": "Utah charges Kalshi founders over sports betting — CryptoCasinoMedia",
+  "description": "The case adds to Utah’s efforts to restrict prediction markets, with prosecutors alleging that 12 sports wagers violated state gambling laws.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/83c7e247-722c-455e-aa37-f4f072beadc1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/utah-charges-kalshi-founders-over-sports-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Utah charges Kalshi founders over sports betting",
+        "description": "The case adds to Utah’s efforts to restrict prediction markets, with prosecutors alleging that 12 sports wagers violated state gambling laws.",
+        "datePublished": "2026-10-29T18:39:16Z",
+        "dateModified": "2026-10-29T18:39:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/utah-charges-kalshi-founders-over-sports-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/83c7e247-722c-455e-aa37-f4f072beadc1.jpg?v=3",
+          "caption": "Utah charges Kalshi founders over sports betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The case adds to Utah’s efforts to restrict prediction markets, with prosecutors alleging that 12 sports wagers violated state gambling laws. U.S.- Utah Attorney General’s Office has filed 14 criminal charges against Kalshi , accusing the prediction market operator of violating state gambling laws by allowing users to wager on sporting events. The case includes 13 felony counts involving the company and its founders, Tarek Mansour and Luana Lopes Lara . According to the charging documents, an attorney general’s office agent opened a Kalshi account using a Utah address , a local phone number, and a state-issued debit card. After confirming the account’s location through location services, the agent placed 12 sports-related wagers over approximately two weeks, totalling a transaction of US$114.87 and resulting in a net loss of US$25.10. The bets covered several competitions, including NFL and college football, Major League Baseball, Major League Soccer and an NHL game between the Utah Mammoth and the Colorado Avalanche. The agent correctly predicted six of the 12 outcomes . Successful predictions included the Utah Utes’ margin of victory against Utah State, Atlanta Falcons quarterback Michael Penix Jr.’s passing yards and the total points scored in an NFL game between the Philadelphia Eagles and Tennessee Titans. Each of the 12 wagers forms the basis of an alleged online gambling promotion offence, classified as a third-degree felony under Utah law, according to the filing. The charges also include allegations of a pattern of unlawful activity and general gambling promotion, the latter classified as a misdemeanour.",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The case adds to Utah’s efforts to restrict prediction markets, with prosecutors alleging that 12 sports wagers violated state gambling laws."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Utah Attorney General’s Office has filed 14 criminal charges against Kalshi , accusing the prediction market operator of violating state gambling laws by allowing users to wager on sporting events. The case includes 13 felony counts involving the company and its founders, Tarek Mansour and Luana Lopes Lara ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Utah charges Kalshi founders over sports betting",
+            "item": "https://cryptocasinomedia.com/press-releases/utah-charges-kalshi-founders-over-sports-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24864021",
+    "slug": "utah-charges-kalshi-founders-over-sports-betting-2026",
+    "title": "Utah charges Kalshi founders over sports betting",
+    "publishedAt": "2026-10-29T18:39:16Z",
+    "modifiedAt": "2026-10-29T18:39:16Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/utah-kalshi-criminal-charges-sports-betting",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/83c7e247-722c-455e-aa37-f4f072beadc1.jpg?v=3",
+    "excerpt": "The case adds to Utah’s efforts to restrict prediction markets, with prosecutors alleging that 12 sports wagers violated state gambling laws.",
+    "lede": "The case adds to Utah’s efforts to restrict prediction markets, with prosecutors alleging that 12 sports wagers violated state gambling laws.",
+    "body": [
+      "The case adds to Utah’s efforts to restrict prediction markets, with prosecutors alleging that 12 sports wagers violated state gambling laws.",
+      "U.S.- Utah Attorney General’s Office has filed 14 criminal charges against Kalshi , accusing the prediction market operator of violating state gambling laws by allowing users to wager on sporting events. The case includes 13 felony counts involving the company and its founders, Tarek Mansour and Luana Lopes Lara .",
+      "According to the charging documents, an attorney general’s office agent opened a Kalshi account using a Utah address , a local phone number, and a state-issued debit card. After confirming the account’s location through location services, the agent placed 12 sports-related wagers over approximately two weeks, totalling a transaction of US$114.87 and resulting in a net loss of US$25.10.",
+      "The bets covered several competitions, including NFL and college football, Major League Baseball, Major League Soccer and an NHL game between the Utah Mammoth and the Colorado Avalanche.",
+      "The agent correctly predicted six of the 12 outcomes . Successful predictions included the Utah Utes’ margin of victory against Utah State, Atlanta Falcons quarterback Michael Penix Jr.’s passing yards and the total points scored in an NFL game between the Philadelphia Eagles and Tennessee Titans.",
+      "Each of the 12 wagers forms the basis of an alleged online gambling promotion offence, classified as a third-degree felony under Utah law, according to the filing. The charges also include allegations of a pattern of unlawful activity and general gambling promotion, the latter classified as a misdemeanour."
+    ]
+  }
+}

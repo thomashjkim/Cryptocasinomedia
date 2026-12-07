@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gc-says-illegal-gambling-websites-used-by-25-of-uk-online-gamblers-but-gci-que-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gc-says-illegal-gambling-websites-used-by-25-of-uk-online-gamblers-but-gci-que-2026/data.json",
+  "title": "GC says illegal gambling websites used by 2.5% of UK online gamblers but GCI questions survey method — CryptoCasinoMedia",
+  "description": "Gambling Commission estimates put illegal gambling use at 0.6% of adults overall in the four weeks before the survey.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/05/laptop-gfa22ed98a_1920-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gc-says-illegal-gambling-websites-used-by-25-of-uk-online-gamblers-but-gci-que-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GC says illegal gambling websites used by 2.5% of UK online gamblers but GCI questions survey method",
+        "description": "Gambling Commission estimates put illegal gambling use at 0.6% of adults overall in the four weeks before the survey.",
+        "datePublished": "2026-11-06T11:21:05Z",
+        "dateModified": "2026-11-06T11:21:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gc-says-illegal-gambling-websites-used-by-25-of-uk-online-gamblers-but-gci-que-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/05/laptop-gfa22ed98a_1920-scaled.jpg?v=3",
+          "caption": "GC says illegal gambling websites used by 2.5% of UK online gamblers but GCI questions survey method",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "About 2.5% of adults in Great Britain who had gambled online in the previous year used an illegal gambling website in the four weeks before being surveyed, according to new estimates from the Gambling Commission . A further 1.5% said they had used such a site during the previous 12 months, but not in the preceding four weeks. Across all adults, including those who do not gamble, the corresponding estimates were 0.6% and 0.4%. The Commission said 94.4% of respondents showed no indication of using an illegal gambling website. Another 4.6% displayed some indicators, but the evidence was not sufficient to classify them as users. The figures, published on Friday, are based on the first year of questions added to the Gambling Survey for Great Britain, across four quarterly waves from April 2025 to April 2026. The analysis covered 14,257 online survey respondents and 3,569 people who had gambled online in the previous year. The Commission’s index assessed seven behaviours associated with varying likelihoods of illegal-site use. These include using a site known not to be registered with Gamstop, signing up where age or identity checks are not required, cancelling a withdrawal and using a VPN to access a gambling website unavailable in Great Britain.",
+        "dateline": "2026-11-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About 2.5% of adults in Great Britain who had gambled online in the previous year used an illegal gambling website in the four weeks before being surveyed, according to new estimates from the Gambling Commission ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A further 1.5% said they had used such a site during the previous 12 months, but not in the preceding four weeks. Across all adults, including those who do not gamble, the corresponding estimates were 0.6% and 0.4%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GC says illegal gambling websites used by 2.5% of UK online gamblers but GCI questions survey method",
+            "item": "https://cryptocasinomedia.com/press-releases/gc-says-illegal-gambling-websites-used-by-25-of-uk-online-gamblers-but-gci-que-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-9048585",
+    "slug": "gc-says-illegal-gambling-websites-used-by-25-of-uk-online-gamblers-but-gci-que-2026",
+    "title": "GC says illegal gambling websites used by 2.5% of UK online gamblers but GCI questions survey method",
+    "publishedAt": "2026-11-06T11:21:05Z",
+    "modifiedAt": "2026-11-06T11:21:05Z",
+    "dateline": "2026-11-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/illegal-gambling-websites-2-5-of-online-gamblers-in-latest-uk-survey/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/05/laptop-gfa22ed98a_1920-scaled.jpg?v=3",
+    "excerpt": "Gambling Commission estimates put illegal gambling use at 0.6% of adults overall in the four weeks before the survey.",
+    "lede": "About 2.5% of adults in Great Britain who had gambled online in the previous year used an illegal gambling website in the four weeks before being surveyed, according to new estimates from the Gambling Commission .",
+    "body": [
+      "About 2.5% of adults in Great Britain who had gambled online in the previous year used an illegal gambling website in the four weeks before being surveyed, according to new estimates from the Gambling Commission .",
+      "A further 1.5% said they had used such a site during the previous 12 months, but not in the preceding four weeks. Across all adults, including those who do not gamble, the corresponding estimates were 0.6% and 0.4%.",
+      "The Commission said 94.4% of respondents showed no indication of using an illegal gambling website. Another 4.6% displayed some indicators, but the evidence was not sufficient to classify them as users.",
+      "The figures, published on Friday, are based on the first year of questions added to the Gambling Survey for Great Britain, across four quarterly waves from April 2025 to April 2026.",
+      "The analysis covered 14,257 online survey respondents and 3,569 people who had gambled online in the previous year.",
+      "The Commission’s index assessed seven behaviours associated with varying likelihoods of illegal-site use. These include using a site known not to be registered with Gamstop, signing up where age or identity checks are not required, cancelling a withdrawal and using a VPN to access a gambling website unavailable in Great Britain."
+    ]
+  }
+}

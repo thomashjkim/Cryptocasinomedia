@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playradar-unveils-its-latest-slot-ned-ted-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playradar-unveils-its-latest-slot-ned-ted-2026/data.json",
+  "title": "Playradar unveils its latest slot: “Ned & Ted” — CryptoCasinoMedia",
+  "description": "This new online slot combines a charming farmyard duo with Multiplier Wilds, a Bonus Wheel, and innovative bonus features.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Playradar-Ned-Ted-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playradar-unveils-its-latest-slot-ned-ted-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Playradar unveils its latest slot: “Ned & Ted”",
+        "description": "This new online slot combines a charming farmyard duo with Multiplier Wilds, a Bonus Wheel, and innovative bonus features.",
+        "datePublished": "2026-09-22T11:06:46Z",
+        "dateModified": "2026-09-22T11:06:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playradar-unveils-its-latest-slot-ned-ted-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Playradar-Ned-Ted-.jpg?v=3",
+          "caption": "Playradar unveils its latest slot: “Ned & Ted”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "This new online slot combines a charming farmyard duo with Multiplier Wilds, a Bonus Wheel, and innovative bonus features. Press release.- Playradar , Sportradar’s dedicated gaming content brand, announced the release of its newest online slot, Ned & Ted . The new title drops players in the middle of a chaotic farmyard, combining popular gameplay mechanics, including Multiplier Wilds and a Bonus Wheel, with a memorable farmer-and-pig duo chasing farmyard fortunes. The slot follows the two titular characters: Ned, a sharp-dressed farmer, and Ted, his tuxedo-wearing, briefcase-toting pig sidekick. The game’s action unfolds across a 5×4 game grid , where Multiplier Wilds can boost wins up to x100, and action-packed bonus rounds can be triggered on any spin. During the game, any one of the four bonus features can be triggered if players land a Bonus Symbol, with the Bonus Wheel above the reels determining which bonus is rewarded. Three of the four bonuses are variations of Playradar’s innovative Play Link round , a respin feature where landing additional cash or jackpot symbols keeps the round alive, building tension on each spin and creating more winning opportunities. The wheel can also land on Ned & Ted’s Jackpot Showdown , a single-spin bonus where the game’s biggest prizes can be won, with the game boasting a x5,000 maximum win and a 96.20 per cent RTP.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This new online slot combines a charming farmyard duo with Multiplier Wilds, a Bonus Wheel, and innovative bonus features."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Playradar , Sportradar’s dedicated gaming content brand, announced the release of its newest online slot, Ned & Ted ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Playradar unveils its latest slot: “Ned & Ted”",
+            "item": "https://cryptocasinomedia.com/press-releases/playradar-unveils-its-latest-slot-ned-ted-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28388885",
+    "slug": "playradar-unveils-its-latest-slot-ned-ted-2026",
+    "title": "Playradar unveils its latest slot: “Ned & Ted”",
+    "publishedAt": "2026-09-22T11:06:46Z",
+    "modifiedAt": "2026-09-22T11:06:46Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/playradar-unveils-its-latest-slot-ned-ted",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Playradar-Ned-Ted-.jpg?v=3",
+    "excerpt": "This new online slot combines a charming farmyard duo with Multiplier Wilds, a Bonus Wheel, and innovative bonus features.",
+    "lede": "This new online slot combines a charming farmyard duo with Multiplier Wilds, a Bonus Wheel, and innovative bonus features.",
+    "body": [
+      "This new online slot combines a charming farmyard duo with Multiplier Wilds, a Bonus Wheel, and innovative bonus features.",
+      "Press release.- Playradar , Sportradar’s dedicated gaming content brand, announced the release of its newest online slot, Ned & Ted .",
+      "The new title drops players in the middle of a chaotic farmyard, combining popular gameplay mechanics, including Multiplier Wilds and a Bonus Wheel, with a memorable farmer-and-pig duo chasing farmyard fortunes.",
+      "The slot follows the two titular characters: Ned, a sharp-dressed farmer, and Ted, his tuxedo-wearing, briefcase-toting pig sidekick. The game’s action unfolds across a 5×4 game grid , where Multiplier Wilds can boost wins up to x100, and action-packed bonus rounds can be triggered on any spin.",
+      "During the game, any one of the four bonus features can be triggered if players land a Bonus Symbol, with the Bonus Wheel above the reels determining which bonus is rewarded. Three of the four bonuses are variations of Playradar’s innovative Play Link round , a respin feature where landing additional cash or jackpot symbols keeps the round alive, building tension on each spin and creating more winning opportunities.",
+      "The wheel can also land on Ned & Ted’s Jackpot Showdown , a single-spin bonus where the game’s biggest prizes can be won, with the game boasting a x5,000 maximum win and a 96.20 per cent RTP."
+    ]
+  }
+}

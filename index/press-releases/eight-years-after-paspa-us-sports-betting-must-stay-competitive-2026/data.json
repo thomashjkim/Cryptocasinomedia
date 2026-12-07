@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/data.json",
+  "title": "Eight years after PASPA, US sports betting must stay competitive — CryptoCasinoMedia",
+  "description": "Executives from the AGA and the Sports Betting Alliance explain how state-led models, tax choices and the fight against illegal operators will shape what comes next.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Special-report-PASPA.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Eight years after PASPA, US sports betting must stay competitive",
+        "description": "Executives from the AGA and the Sports Betting Alliance explain how state-led models, tax choices and the fight against illegal operators will shape what comes next.",
+        "datePublished": "2026-10-29T11:17:24Z",
+        "dateModified": "2026-10-29T11:17:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Special-report-PASPA.jpg?v=3",
+          "caption": "Eight years after PASPA, US sports betting must stay competitive",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Executives from the AGA and the Sports Betting Alliance explain how state-led models, tax choices and the fight against illegal operators will shape what comes next. Special report.- On May 14, 2018, the US Supreme Court decided the Professional and Amateur Sports Protection Act (PASPA), which directed states not to authorise sports betting, violated the anti-commandeering doctrine of the Tenth Amendment. Eight years later, the industry faces a different challenge: making the markets built after that decision competitive, sustainable and responsible. This is the seventh in a series of special articles analysing how the gambling industry has evolved over the past decade, the challenges it has faced and what the future holds. In this special report, Focus Gaming News examines how the fall of PASPA reshaped US sports betting, the different markets states have built and the future of the sector. The legal dispute centred on the PASPA, passed in 1992. New Jersey challenged the Act after attempting to change its own sports betting laws. The National Collegiate Athletic Association (NCAA) and major professional sports leagues opposed the state’s efforts, and the litigation eventually reached the Supreme Court. The Court stated that PASPA’s provision prohibiting the state licensing of sports gambling violated the anticommandeering rule, which stops Congress from issuing direct orders to state governments. Justice Samuel Alito wrote that the provision “unequivocally dictates what a state legislature may and may not do”. The Court added: “The legalisation of sports gambling requires an important policy choice, but the choice is not ours to make. Congress can regulate sports gambling directly, but if it elects not to do so, each State is free to act on its own.” Joe Maloney , president of the Sports Betting Alliance (SBA), told Focus Gaming News: “In a word, I would say the impact has been monumental, effectively clearing a path for states to choose to replace the federal prohibition with legal, regulated markets tailored to their own needs.”",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Executives from the AGA and the Sports Betting Alliance explain how state-led models, tax choices and the fight against illegal operators will shape what comes next."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Special report.- On May 14, 2018, the US Supreme Court decided the Professional and Amateur Sports Protection Act (PASPA), which directed states not to authorise sports betting, violated the anti-commandeering doctrine of the Tenth Amendment. Eight years later, the industry faces a different challenge: making the markets built after that decision competitive, sustainable and responsible."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Eight years after PASPA, US sports betting must stay competitive",
+            "item": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63473603",
+    "slug": "eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026",
+    "title": "Eight years after PASPA, US sports betting must stay competitive",
+    "publishedAt": "2026-10-29T11:17:24Z",
+    "modifiedAt": "2026-10-29T11:17:24Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/us-sports-betting-paspa-state-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Special-report-PASPA.jpg?v=3",
+    "excerpt": "Executives from the AGA and the Sports Betting Alliance explain how state-led models, tax choices and the fight against illegal operators will shape what comes next.",
+    "lede": "Executives from the AGA and the Sports Betting Alliance explain how state-led models, tax choices and the fight against illegal operators will shape what comes next.",
+    "body": [
+      "Executives from the AGA and the Sports Betting Alliance explain how state-led models, tax choices and the fight against illegal operators will shape what comes next.",
+      "Special report.- On May 14, 2018, the US Supreme Court decided the Professional and Amateur Sports Protection Act (PASPA), which directed states not to authorise sports betting, violated the anti-commandeering doctrine of the Tenth Amendment. Eight years later, the industry faces a different challenge: making the markets built after that decision competitive, sustainable and responsible.",
+      "This is the seventh in a series of special articles analysing how the gambling industry has evolved over the past decade, the challenges it has faced and what the future holds. In this special report, Focus Gaming News examines how the fall of PASPA reshaped US sports betting, the different markets states have built and the future of the sector.",
+      "The legal dispute centred on the PASPA, passed in 1992. New Jersey challenged the Act after attempting to change its own sports betting laws. The National Collegiate Athletic Association (NCAA) and major professional sports leagues opposed the state’s efforts, and the litigation eventually reached the Supreme Court.",
+      "The Court stated that PASPA’s provision prohibiting the state licensing of sports gambling violated the anticommandeering rule, which stops Congress from issuing direct orders to state governments. Justice Samuel Alito wrote that the provision “unequivocally dictates what a state legislature may and may not do”. The Court added: “The legalisation of sports gambling requires an important policy choice, but the choice is not ours to make. Congress can regulate sports gambling directly, but if it elects not to do so, each State is free to act on its own.”",
+      "Joe Maloney , president of the Sports Betting Alliance (SBA), told Focus Gaming News: “In a word, I would say the impact has been monumental, effectively clearing a path for states to choose to replace the federal prohibition with legal, regulated markets tailored to their own needs.”"
+    ]
+  }
+}

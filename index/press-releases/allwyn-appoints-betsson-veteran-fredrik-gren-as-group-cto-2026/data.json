@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-appoints-betsson-veteran-fredrik-gren-as-group-cto-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-appoints-betsson-veteran-fredrik-gren-as-group-cto-2026/data.json",
+  "title": "Allwyn appoints Betsson veteran Fredrik Ögren as group CTO — CryptoCasinoMedia",
+  "description": "The leadership change comes a month after a new head of responsible gaming was named.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/fredrik-ogren-jpg.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-appoints-betsson-veteran-fredrik-gren-as-group-cto-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn appoints Betsson veteran Fredrik Ögren as group CTO",
+        "description": "The leadership change comes a month after a new head of responsible gaming was named.",
+        "datePublished": "2026-10-07T07:14:27Z",
+        "dateModified": "2026-10-07T07:14:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-appoints-betsson-veteran-fredrik-gren-as-group-cto-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/fredrik-ogren-jpg.jpg?v=3",
+          "caption": "Allwyn appoints Betsson veteran Fredrik Ögren as group CTO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Allwyn AG has announced the appointment of Fredrik Ögren as its new group chief technology officer (CTO). According to Tuesday’s announcement , Ögren joins Allwyn from Betsson Group, where he served as CTO for five years. During his tenure at Betsson, he was responsible for steering technology strategy and evolving large-scale platforms to support international growth in multiple jurisdictions. This included Betsson’s recent acquisition of Canadian B2C business of Rhino Entertainment Group . Reporting to Kresimir Spajic, CEO of Allwyn Digital, Ögren will oversee the shaping and delivery of Allwyn’s technology strategy to develop a more connected and efficient ecosystem. The company aimed to enhance growth, reinforce market positions and improve customer experience across its portfolio. Talking about his appointment, Ögren commented: “I am thrilled to be joining Allwyn at such an exciting stage in its growth journey. Technology plays a critical role in creating great player experiences, enabling innovation and supporting long-term business success.",
+        "dateline": "2026-10-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allwyn AG has announced the appointment of Fredrik Ögren as its new group chief technology officer (CTO)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to Tuesday’s announcement , Ögren joins Allwyn from Betsson Group, where he served as CTO for five years."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn appoints Betsson veteran Fredrik Ögren as group CTO",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-appoints-betsson-veteran-fredrik-gren-as-group-cto-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57709049",
+    "slug": "allwyn-appoints-betsson-veteran-fredrik-gren-as-group-cto-2026",
+    "title": "Allwyn appoints Betsson veteran Fredrik Ögren as group CTO",
+    "publishedAt": "2026-10-07T07:14:27Z",
+    "modifiedAt": "2026-10-07T07:14:27Z",
+    "dateline": "2026-10-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/allwyn-betsson-fredrik-ogren-group-cto/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/fredrik-ogren-jpg.jpg?v=3",
+    "excerpt": "The leadership change comes a month after a new head of responsible gaming was named.",
+    "lede": "Allwyn AG has announced the appointment of Fredrik Ögren as its new group chief technology officer (CTO).",
+    "body": [
+      "Allwyn AG has announced the appointment of Fredrik Ögren as its new group chief technology officer (CTO).",
+      "According to Tuesday’s announcement , Ögren joins Allwyn from Betsson Group, where he served as CTO for five years.",
+      "During his tenure at Betsson, he was responsible for steering technology strategy and evolving large-scale platforms to support international growth in multiple jurisdictions. This included Betsson’s recent acquisition of Canadian B2C business of Rhino Entertainment Group .",
+      "Reporting to Kresimir Spajic, CEO of Allwyn Digital, Ögren will oversee the shaping and delivery of Allwyn’s technology strategy to develop a more connected and efficient ecosystem.",
+      "The company aimed to enhance growth, reinforce market positions and improve customer experience across its portfolio.",
+      "Talking about his appointment, Ögren commented: “I am thrilled to be joining Allwyn at such an exciting stage in its growth journey. Technology plays a critical role in creating great player experiences, enabling innovation and supporting long-term business success."
+    ]
+  }
+}

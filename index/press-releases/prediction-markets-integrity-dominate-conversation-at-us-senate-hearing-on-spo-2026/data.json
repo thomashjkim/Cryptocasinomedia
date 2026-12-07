@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-integrity-dominate-conversation-at-us-senate-hearing-on-spo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-integrity-dominate-conversation-at-us-senate-hearing-on-spo-2026/data.json",
+  "title": "Prediction markets, integrity dominate conversation at US Senate hearing on sports betting — CryptoCasinoMedia",
+  "description": "While a Senate committee has not set a timetable for crafting legislation on sports betting integrity, leading members believe the hearing created substantial progress.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/commerce-screenshot-on-sports-betting-hearing.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-integrity-dominate-conversation-at-us-senate-hearing-on-spo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction markets, integrity dominate conversation at US Senate hearing on sports betting",
+        "description": "While a Senate committee has not set a timetable for crafting legislation on sports betting integrity, leading members believe the hearing created substantial progress.",
+        "datePublished": "2026-05-21T18:23:58Z",
+        "dateModified": "2026-05-21T18:23:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-integrity-dominate-conversation-at-us-senate-hearing-on-spo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/commerce-screenshot-on-sports-betting-hearing.jpg?v=3",
+          "caption": "Prediction markets, integrity dominate conversation at US Senate hearing on sports betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "When Congress last convened for a federal hearing on sports betting, trading for event contracts remained largely confined to political outcomes, namely the 2024 US presidential election, held several weeks earlier. While Kalshi handled more than $175 million in trading volume on Donald Trump’s victory over Kamala Harris, the upstart site was still weeks away from listing derivatives on sports. Nearly 20 months later, the trading environment for the financial products has changed dramatically, with Kalshi’s valuation ballooning to $22 billion. On Wednesday, duelling factions on federal regulations on sports wagering squared off in a testy hearing on Capitol Hill. As with the previous incarnation in December 2024, the hearing ended with considerable ambiguity about whether Congress will craft legislation to help police the multibillion-dollar industry. But a rash of scandals ensnaring multiple sports leagues, combined with insider trading allegations on prediction markets has raised fresh questions on Congress’ role in protecting the market from fraud and abuse. Senator Marsha Blackburn, chair of the Senate Commerce Subcommittee on Consumer Protection, Technology and Data Privacy, convened the hearing , titled “No Sure Bets: Protecting Sports Integrity in America”. The swath of high-profile betting scandals is widening across leagues and sports – last month, a former NBA assistant coach pleaded guilty to disseminating inside information on the injury status of a player to a group of bettors, who used the tip for financial gain. Two MLB pitchers are awaiting trial on pitch-rigging charges , while the lead defendant in a college basketball point-shaving scandal is scheduled to be sentenced next month. “When Americans watch their favourite sports team, they don’t want to worry about the game being rigged. They don’t want to worry that their favourite player missed a free throw to make an extra buck on the side,” Blackburn said in opening remarks. Ahead of the hearing, Deutsche Bank released projections that the US handle from the World Cup could top $4 billion. The US is partly hosting the momentous event, which runs from 11 June to 19 July, for the first time in 32 years. At the previous hearing in 2024, Blackburn cited studies which demonstrated that about 10% of organised crime revenue from foreign enterprises is derived from illegal sports betting.",
+        "dateline": "2026-05-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When Congress last convened for a federal hearing on sports betting, trading for event contracts remained largely confined to political outcomes, namely the 2024 US presidential election, held several weeks earlier."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While Kalshi handled more than $175 million in trading volume on Donald Trump’s victory over Kamala Harris, the upstart site was still weeks away from listing derivatives on sports. Nearly 20 months later, the trading environment for the financial products has changed dramatically, with Kalshi’s valuation ballooning to $22 billion. On Wednesday, duelling factions on federal regulations on sports wagering squared off in a testy hearing on Capitol Hill."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction markets, integrity dominate conversation at US Senate hearing on sports betting",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-integrity-dominate-conversation-at-us-senate-hearing-on-spo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39438782",
+    "slug": "prediction-markets-integrity-dominate-conversation-at-us-senate-hearing-on-spo-2026",
+    "title": "Prediction markets, integrity dominate conversation at US Senate hearing on sports betting",
+    "publishedAt": "2026-05-21T18:23:58Z",
+    "modifiedAt": "2026-05-21T18:23:58Z",
+    "dateline": "2026-05-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/prediction-markets-dominate-conversation-senate-hearing-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/commerce-screenshot-on-sports-betting-hearing.jpg?v=3",
+    "excerpt": "While a Senate committee has not set a timetable for crafting legislation on sports betting integrity, leading members believe the hearing created substantial progress.",
+    "lede": "When Congress last convened for a federal hearing on sports betting, trading for event contracts remained largely confined to political outcomes, namely the 2024 US presidential election, held several weeks earlier.",
+    "body": [
+      "When Congress last convened for a federal hearing on sports betting, trading for event contracts remained largely confined to political outcomes, namely the 2024 US presidential election, held several weeks earlier.",
+      "While Kalshi handled more than $175 million in trading volume on Donald Trump’s victory over Kamala Harris, the upstart site was still weeks away from listing derivatives on sports. Nearly 20 months later, the trading environment for the financial products has changed dramatically, with Kalshi’s valuation ballooning to $22 billion. On Wednesday, duelling factions on federal regulations on sports wagering squared off in a testy hearing on Capitol Hill.",
+      "As with the previous incarnation in December 2024, the hearing ended with considerable ambiguity about whether Congress will craft legislation to help police the multibillion-dollar industry. But a rash of scandals ensnaring multiple sports leagues, combined with insider trading allegations on prediction markets has raised fresh questions on Congress’ role in protecting the market from fraud and abuse. Senator Marsha Blackburn, chair of the Senate Commerce Subcommittee on Consumer Protection, Technology and Data Privacy, convened the hearing , titled “No Sure Bets: Protecting Sports Integrity in America”.",
+      "The swath of high-profile betting scandals is widening across leagues and sports – last month, a former NBA assistant coach pleaded guilty to disseminating inside information on the injury status of a player to a group of bettors, who used the tip for financial gain. Two MLB pitchers are awaiting trial on pitch-rigging charges , while the lead defendant in a college basketball point-shaving scandal is scheduled to be sentenced next month.",
+      "“When Americans watch their favourite sports team, they don’t want to worry about the game being rigged. They don’t want to worry that their favourite player missed a free throw to make an extra buck on the side,” Blackburn said in opening remarks.",
+      "Ahead of the hearing, Deutsche Bank released projections that the US handle from the World Cup could top $4 billion. The US is partly hosting the momentous event, which runs from 11 June to 19 July, for the first time in 32 years. At the previous hearing in 2024, Blackburn cited studies which demonstrated that about 10% of organised crime revenue from foreign enterprises is derived from illegal sports betting."
+    ]
+  }
+}

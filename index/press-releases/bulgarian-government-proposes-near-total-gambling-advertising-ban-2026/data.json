@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bulgarian-government-proposes-near-total-gambling-advertising-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bulgarian-government-proposes-near-total-gambling-advertising-ban-2026/data.json",
+  "title": "Bulgarian government proposes near total gambling advertising ban — CryptoCasinoMedia",
+  "description": "Proposed new gambling reforms in Bulgaria would also include a ban on illuminated casino facades and new tax hikes.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2023/10/16437264541642689288macau-delays-gaming-law-review-due-to-the-pandemic-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bulgarian-government-proposes-near-total-gambling-advertising-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bulgarian government proposes near total gambling advertising ban",
+        "description": "Proposed new gambling reforms in Bulgaria would also include a ban on illuminated casino facades and new tax hikes.",
+        "datePublished": "2026-09-23T18:05:26Z",
+        "dateModified": "2026-09-23T18:05:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bulgarian-government-proposes-near-total-gambling-advertising-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2023/10/16437264541642689288macau-delays-gaming-law-review-due-to-the-pandemic-1.jpg?v=3",
+          "caption": "Bulgarian government proposes near total gambling advertising ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Proposed new gambling reforms in Bulgaria would also include a ban on illuminated casino facades and new tax hikes. Bulgaria.- The government is preparing major reforms to gambling legislation in Bulgaria, including a near-total ban on gambling advertising . Prime Minister Rumen Radev confirmed yesterday that a consultation will be opened on the measures alongside a proposal for new criminal penalties for customs violations. The proposed changes through amendments to the Gambling Act form part of a broader effort by the government to tighten oversight of the gambling sector, reduce addiction-related harm and strengthen enforcement against organised crime. According to the Sofia News Agency, Radev said the government was determined to reduce the visibility of gambling in everyday life, particularly for younger audiences. “The goal is greater transparency, fairer taxation, and, above all, curbing gambling addiction,” Radev said. Under the proposals, gambling advertising would be almost entirely prohibited. The only significant exception would allow sports sponsorship visibility through branding on team kits and sports facilities. The government also intends to outlaw illuminated casino and gaming hall facades , arguing that such displays have become excessively prominent in towns and cities across the country. “The lights on casino and gaming hall facades are so intense and alluring that our towns and villages have come to resemble Las Vegas; therefore, we are banning them as well,” the prime minister said.",
+        "dateline": "2026-09-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Proposed new gambling reforms in Bulgaria would also include a ban on illuminated casino facades and new tax hikes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bulgaria.- The government is preparing major reforms to gambling legislation in Bulgaria, including a near-total ban on gambling advertising . Prime Minister Rumen Radev confirmed yesterday that a consultation will be opened on the measures alongside a proposal for new criminal penalties for customs violations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bulgarian government proposes near total gambling advertising ban",
+            "item": "https://cryptocasinomedia.com/press-releases/bulgarian-government-proposes-near-total-gambling-advertising-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24331125",
+    "slug": "bulgarian-government-proposes-near-total-gambling-advertising-ban-2026",
+    "title": "Bulgarian government proposes near total gambling advertising ban",
+    "publishedAt": "2026-09-23T18:05:26Z",
+    "modifiedAt": "2026-09-23T18:05:26Z",
+    "dateline": "2026-09-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bulgarian-government-proposes-near-total-gambling-advertising-ban",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2023/10/16437264541642689288macau-delays-gaming-law-review-due-to-the-pandemic-1.jpg?v=3",
+    "excerpt": "Proposed new gambling reforms in Bulgaria would also include a ban on illuminated casino facades and new tax hikes.",
+    "lede": "Proposed new gambling reforms in Bulgaria would also include a ban on illuminated casino facades and new tax hikes.",
+    "body": [
+      "Proposed new gambling reforms in Bulgaria would also include a ban on illuminated casino facades and new tax hikes.",
+      "Bulgaria.- The government is preparing major reforms to gambling legislation in Bulgaria, including a near-total ban on gambling advertising . Prime Minister Rumen Radev confirmed yesterday that a consultation will be opened on the measures alongside a proposal for new criminal penalties for customs violations.",
+      "The proposed changes through amendments to the Gambling Act form part of a broader effort by the government to tighten oversight of the gambling sector, reduce addiction-related harm and strengthen enforcement against organised crime. According to the Sofia News Agency, Radev said the government was determined to reduce the visibility of gambling in everyday life, particularly for younger audiences.",
+      "“The goal is greater transparency, fairer taxation, and, above all, curbing gambling addiction,” Radev said.",
+      "Under the proposals, gambling advertising would be almost entirely prohibited. The only significant exception would allow sports sponsorship visibility through branding on team kits and sports facilities. The government also intends to outlaw illuminated casino and gaming hall facades , arguing that such displays have become excessively prominent in towns and cities across the country.",
+      "“The lights on casino and gaming hall facades are so intense and alluring that our towns and villages have come to resemble Las Vegas; therefore, we are banning them as well,” the prime minister said."
+    ]
+  }
+}

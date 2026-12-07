@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dutch-parliament-united-on-black-market-enforcement-government-pledges-open-di-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-parliament-united-on-black-market-enforcement-government-pledges-open-di-2026/data.json",
+  "title": "Dutch parliament united on black market enforcement, government pledges open dialogue with Meta and Google — CryptoCasinoMedia",
+  "description": "Dutch government to maintain communication with Big Tech on illegal gambling ads across social media. Once the black market is dealt with, it will revisit the possibility of raising the gambling age in Netherlands.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dutch-parliament-united-on-black-market-enforcement-government-pledges-open-di-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dutch parliament united on black market enforcement, government pledges open dialogue with Meta and Google",
+        "description": "Dutch government to maintain communication with Big Tech on illegal gambling ads across social media. Once the black market is dealt with, it will revisit the possibility of raising the gambling age in Netherlands.",
+        "datePublished": "2026-09-07T11:29:20Z",
+        "dateModified": "2026-09-07T11:29:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dutch-parliament-united-on-black-market-enforcement-government-pledges-open-di-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+          "caption": "Dutch parliament united on black market enforcement, government pledges open dialogue with Meta and Google",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "During a Gambling Committee debate on Thursday the Dutch House of Representatives vowed to make enforcement on illegal sites faster and tougher. The three-hour debate on the Dutch gambling sector centred on a number of issues, including the illegal market, advertising and the legal age limit of 18. Ten committee members, spanning the full political spectrum, addressed a number of research papers, sector activity reports and Justice State Secretary KT van Bruggen’s April 2026-dated letter, assessing the risks of gambling, and acknowledging the KSA’s estimation that channelisation had dropped below 50% . While there were differing views on much of the content, one area in which Dutch MPs were united was the illegal market. The majority of parties, including those representing the ChristenUnie, PRO and SGP, all voiced their opinions that increased enforcement against black market operators should be carried out. Members pushed the government for further action to block illegal websites, in the same way it provides power to quickly address terrorist and child pornography sites.",
+        "dateline": "2026-09-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During a Gambling Committee debate on Thursday the Dutch House of Representatives vowed to make enforcement on illegal sites faster and tougher."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The three-hour debate on the Dutch gambling sector centred on a number of issues, including the illegal market, advertising and the legal age limit of 18."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dutch parliament united on black market enforcement, government pledges open dialogue with Meta and Google",
+            "item": "https://cryptocasinomedia.com/press-releases/dutch-parliament-united-on-black-market-enforcement-government-pledges-open-di-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39393009",
+    "slug": "dutch-parliament-united-on-black-market-enforcement-government-pledges-open-di-2026",
+    "title": "Dutch parliament united on black market enforcement, government pledges open dialogue with Meta and Google",
+    "publishedAt": "2026-09-07T11:29:20Z",
+    "modifiedAt": "2026-09-07T11:29:20Z",
+    "dateline": "2026-09-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/dutch-government-met-google-illegal-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+    "excerpt": "Dutch government to maintain communication with Big Tech on illegal gambling ads across social media. Once the black market is dealt with, it will revisit the possibility of raising the gambling age in Netherlands.",
+    "lede": "During a Gambling Committee debate on Thursday the Dutch House of Representatives vowed to make enforcement on illegal sites faster and tougher.",
+    "body": [
+      "During a Gambling Committee debate on Thursday the Dutch House of Representatives vowed to make enforcement on illegal sites faster and tougher.",
+      "The three-hour debate on the Dutch gambling sector centred on a number of issues, including the illegal market, advertising and the legal age limit of 18.",
+      "Ten committee members, spanning the full political spectrum, addressed a number of research papers, sector activity reports and Justice State Secretary KT van Bruggen’s April 2026-dated letter, assessing the risks of gambling, and acknowledging the KSA’s estimation that channelisation had dropped below 50% .",
+      "While there were differing views on much of the content, one area in which Dutch MPs were united was the illegal market.",
+      "The majority of parties, including those representing the ChristenUnie, PRO and SGP, all voiced their opinions that increased enforcement against black market operators should be carried out.",
+      "Members pushed the government for further action to block illegal websites, in the same way it provides power to quickly address terrorist and child pornography sites."
+    ]
+  }
+}

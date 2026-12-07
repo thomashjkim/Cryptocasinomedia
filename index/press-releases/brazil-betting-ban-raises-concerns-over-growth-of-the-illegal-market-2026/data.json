@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/data.json",
+  "title": "Brazil betting ban raises concerns over growth of the illegal market — CryptoCasinoMedia",
+  "description": "Industry representatives have warned Brazil’s betting ban could push consumers towards illegal platforms and weaken existing safeguards against match-fixing.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/05/hugo-cornuel-bTP8herV8ug-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil betting ban raises concerns over growth of the illegal market",
+        "description": "Industry representatives have warned Brazil’s betting ban could push consumers towards illegal platforms and weaken existing safeguards against match-fixing.",
+        "datePublished": "2026-11-05T08:18:08Z",
+        "dateModified": "2026-11-05T08:18:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/05/hugo-cornuel-bTP8herV8ug-unsplash-scaled.jpg?v=3",
+          "caption": "Brazil betting ban raises concerns over growth of the illegal market",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Brazil’s betting ban has intensified a debate over whether prohibition will protect consumers or push more gambling activity towards unregulated operators, with industry representatives warning the illegal market could expand as the government attempts to restrict the sector. The issue featured prominently at a public hearing at the Supreme Federal Court (STF) on Tuesday, where 34 entities discussed Provisional Measure 1.394, which banned betting in Brazil . The Ministry of Justice said it had requested the removal of 36,905 websites between 25 September and 29 October. The figure highlighted the scale of the authorities’ efforts to tackle illegal betting, but industry representatives argued that, by reducing the role of licensed operators in monitoring activity, the ban could make enforcement more difficult. Pietro Cardia, representing the National Association of Games and Lotteries (ANJL), said betting volumes had fallen by 32% in the last three months of data released by the Ministry of Finance compared with the same period a year earlier. He also said that more than 60% of the market had been operating in the regulated segment prior to the ban. Lawyer Udo Seckelmann, representing top-flight football club Botafogo, cited figures that showed 188 websites had been authorised by the Secretariat of Prizes and Bets (SPA), the gambling regulator in Brazil, while more than 66,000 illegal sites had been blocked during the 20 months of regulation. Industry representatives argued that licensed operators had helped create monitoring structures for suspicious betting activity and supported efforts to combat match-fixing and money laundering.",
+        "dateline": "2026-11-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil’s betting ban has intensified a debate over whether prohibition will protect consumers or push more gambling activity towards unregulated operators, with industry representatives warning the illegal market could expand as the government attempts to restrict the sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The issue featured prominently at a public hearing at the Supreme Federal Court (STF) on Tuesday, where 34 entities discussed Provisional Measure 1.394, which banned betting in Brazil ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil betting ban raises concerns over growth of the illegal market",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-72193675",
+    "slug": "brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026",
+    "title": "Brazil betting ban raises concerns over growth of the illegal market",
+    "publishedAt": "2026-11-05T08:18:08Z",
+    "modifiedAt": "2026-11-05T08:18:08Z",
+    "dateline": "2026-11-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/brazil-betting-ban-raises-concerns-growth-illegal-market/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/05/hugo-cornuel-bTP8herV8ug-unsplash-scaled.jpg?v=3",
+    "excerpt": "Industry representatives have warned Brazil’s betting ban could push consumers towards illegal platforms and weaken existing safeguards against match-fixing.",
+    "lede": "Brazil’s betting ban has intensified a debate over whether prohibition will protect consumers or push more gambling activity towards unregulated operators, with industry representatives warning the illegal market could expand as the government attempts to restrict the sector.",
+    "body": [
+      "Brazil’s betting ban has intensified a debate over whether prohibition will protect consumers or push more gambling activity towards unregulated operators, with industry representatives warning the illegal market could expand as the government attempts to restrict the sector.",
+      "The issue featured prominently at a public hearing at the Supreme Federal Court (STF) on Tuesday, where 34 entities discussed Provisional Measure 1.394, which banned betting in Brazil .",
+      "The Ministry of Justice said it had requested the removal of 36,905 websites between 25 September and 29 October. The figure highlighted the scale of the authorities’ efforts to tackle illegal betting, but industry representatives argued that, by reducing the role of licensed operators in monitoring activity, the ban could make enforcement more difficult.",
+      "Pietro Cardia, representing the National Association of Games and Lotteries (ANJL), said betting volumes had fallen by 32% in the last three months of data released by the Ministry of Finance compared with the same period a year earlier. He also said that more than 60% of the market had been operating in the regulated segment prior to the ban.",
+      "Lawyer Udo Seckelmann, representing top-flight football club Botafogo, cited figures that showed 188 websites had been authorised by the Secretariat of Prizes and Bets (SPA), the gambling regulator in Brazil, while more than 66,000 illegal sites had been blocked during the 20 months of regulation.",
+      "Industry representatives argued that licensed operators had helped create monitoring structures for suspicious betting activity and supported efforts to combat match-fixing and money laundering."
+    ]
+  }
+}

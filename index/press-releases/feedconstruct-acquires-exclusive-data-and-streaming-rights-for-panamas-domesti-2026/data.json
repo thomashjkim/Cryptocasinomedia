@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/feedconstruct-acquires-exclusive-data-and-streaming-rights-for-panamas-domesti-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/feedconstruct-acquires-exclusive-data-and-streaming-rights-for-panamas-domesti-2026/data.json",
+  "title": "FeedConstruct acquires exclusive data and streaming rights for Panama’s domestic football — CryptoCasinoMedia",
+  "description": "FeedConstruct has secured exclusive global streaming and data rights for Panama’s top football leagues, the Liga Panameña de Fútbol and Liga PROM, expanding its Central American sports portfolio.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/FeedConstruct-Exclusive-coverage-in-Panama.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/feedconstruct-acquires-exclusive-data-and-streaming-rights-for-panamas-domesti-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FeedConstruct acquires exclusive data and streaming rights for Panama’s domestic football",
+        "description": "FeedConstruct has secured exclusive global streaming and data rights for Panama’s top football leagues, the Liga Panameña de Fútbol and Liga PROM, expanding its Central American sports portfolio.",
+        "datePublished": "2026-09-09T13:10:03Z",
+        "dateModified": "2026-09-09T13:10:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/feedconstruct-acquires-exclusive-data-and-streaming-rights-for-panamas-domesti-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/FeedConstruct-Exclusive-coverage-in-Panama.jpg?v=3",
+          "caption": "FeedConstruct acquires exclusive data and streaming rights for Panama’s domestic football",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "FeedConstruct has secured exclusive global streaming and data rights for Panama’s top football leagues, the Liga Panameña de Fútbol and Liga PROM, expanding its Central American sports portfolio. Press release.- FeedConstruct has acquired the exclusive global streaming and data rights for Panama’s premier football competitions : the top-tier Liga Panameña de Fútbol (LPF) and the second-division Liga PROM. The agreement covers every match across both competitions, delivering full global exclusivity to FeedConstruct’s international network. The LPF serves as the country’s leading professional competition, featuring Panama’s top clubs competing for national titles and qualification spots in regional tournaments. Together with the second-tier Liga PROM, this structure provides a complete domestic framework that guarantees a continuous, high-volume calendar of official fixtures throughout the season. Ani Isakhanyan , head of rights and content at FeedConstruct, stated, “Adding Panama’s complete professional framework directly responds to sportsbook demand for a dependable, comprehensive calendar of Central American content. Our priority is delivering fast data and streaming so our partners can scale this regional coverage without operational friction.” Ramón Cardoze , general manager at PRODENA, commented, “At PRODENA, we are committed to creating new opportunities for Panamanian football to grow beyond our borders. Partnering with FeedConstruct allows us to strengthen the international distribution of LPF and Liga PROM while ensuring that the global betting industry has access to high-quality and reliable official content. We are confident this collaboration will enhance the visibility and commercial value of our competitions.” The deal advances FeedConstruct’s broader expansion strategy across Central America , extending its footprint of official, extensive rights portfolios for international sportsbook owners.",
+        "dateline": "2026-09-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FeedConstruct has secured exclusive global streaming and data rights for Panama’s top football leagues, the Liga Panameña de Fútbol and Liga PROM, expanding its Central American sports portfolio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- FeedConstruct has acquired the exclusive global streaming and data rights for Panama’s premier football competitions : the top-tier Liga Panameña de Fútbol (LPF) and the second-division Liga PROM. The agreement covers every match across both competitions, delivering full global exclusivity to FeedConstruct’s international network."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FeedConstruct acquires exclusive data and streaming rights for Panama’s domestic football",
+            "item": "https://cryptocasinomedia.com/press-releases/feedconstruct-acquires-exclusive-data-and-streaming-rights-for-panamas-domesti-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71604810",
+    "slug": "feedconstruct-acquires-exclusive-data-and-streaming-rights-for-panamas-domesti-2026",
+    "title": "FeedConstruct acquires exclusive data and streaming rights for Panama’s domestic football",
+    "publishedAt": "2026-09-09T13:10:03Z",
+    "modifiedAt": "2026-09-09T13:10:03Z",
+    "dateline": "2026-09-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/feedconstruct-acquires-exclusive-data-and-streaming-rights-for-panamas-domestic-football",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/FeedConstruct-Exclusive-coverage-in-Panama.jpg?v=3",
+    "excerpt": "FeedConstruct has secured exclusive global streaming and data rights for Panama’s top football leagues, the Liga Panameña de Fútbol and Liga PROM, expanding its Central American sports portfolio.",
+    "lede": "FeedConstruct has secured exclusive global streaming and data rights for Panama’s top football leagues, the Liga Panameña de Fútbol and Liga PROM, expanding its Central American sports portfolio.",
+    "body": [
+      "FeedConstruct has secured exclusive global streaming and data rights for Panama’s top football leagues, the Liga Panameña de Fútbol and Liga PROM, expanding its Central American sports portfolio.",
+      "Press release.- FeedConstruct has acquired the exclusive global streaming and data rights for Panama’s premier football competitions : the top-tier Liga Panameña de Fútbol (LPF) and the second-division Liga PROM. The agreement covers every match across both competitions, delivering full global exclusivity to FeedConstruct’s international network.",
+      "The LPF serves as the country’s leading professional competition, featuring Panama’s top clubs competing for national titles and qualification spots in regional tournaments. Together with the second-tier Liga PROM, this structure provides a complete domestic framework that guarantees a continuous, high-volume calendar of official fixtures throughout the season.",
+      "Ani Isakhanyan , head of rights and content at FeedConstruct, stated, “Adding Panama’s complete professional framework directly responds to sportsbook demand for a dependable, comprehensive calendar of Central American content. Our priority is delivering fast data and streaming so our partners can scale this regional coverage without operational friction.”",
+      "Ramón Cardoze , general manager at PRODENA, commented, “At PRODENA, we are committed to creating new opportunities for Panamanian football to grow beyond our borders. Partnering with FeedConstruct allows us to strengthen the international distribution of LPF and Liga PROM while ensuring that the global betting industry has access to high-quality and reliable official content. We are confident this collaboration will enhance the visibility and commercial value of our competitions.”",
+      "The deal advances FeedConstruct’s broader expansion strategy across Central America , extending its footprint of official, extensive rights portfolios for international sportsbook owners."
+    ]
+  }
+}

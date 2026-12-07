@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-polymarket-severs-ties-with-santos-amid-insider-trad-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-polymarket-severs-ties-with-santos-amid-insider-trad-2026/data.json",
+  "title": "Prediction market roundup: Polymarket severs ties with Santos amid insider trading probe — CryptoCasinoMedia",
+  "description": "An investigation against George Santos and a $5K hedge by a NYC bar on the Knicks highlight the week.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/george-santos-congress.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-polymarket-severs-ties-with-santos-amid-insider-trad-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: Polymarket severs ties with Santos amid insider trading probe",
+        "description": "An investigation against George Santos and a $5K hedge by a NYC bar on the Knicks highlight the week.",
+        "datePublished": "2026-06-05T20:07:24Z",
+        "dateModified": "2026-06-05T20:07:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-polymarket-severs-ties-with-santos-amid-insider-trad-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/george-santos-congress.jpg?v=3",
+          "caption": "Prediction market roundup: Polymarket severs ties with Santos amid insider trading probe",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In a period rife with insider trading cases on prediction markets, a federal probe involving a disgraced former US congressman represents the latest blight. On Wednesday, Polymarket ended its paid relationship with George Santos amid a Department of Justice investigation on whether the former New York congressman placed a wager on his appearance at the State of the Union address on 24 February. Prior to the speech, Santos stated his intentions to attend the Congressional address. “I’m going to be there for the State of Union in the gallery, guys,” Santos wrote in a post on X, a day before the address. On Kalshi, a rival prediction-market site , millions of dollars were traded on whether certain individuals would make an appearance at the annual speech. Santos later posted during the address that he could not attend due to flight trouble. Multiple outlets reported this week that Santos placed wagers on himself on Kalshi. After detecting Santos’ trades, Kalshi froze his account then referred the matter to federal authorities, NPR reported. According to the time stamp on X, Santos posted the message as US President Donald Trump delivered his speech. However, the former Republican Congressman placed a wager on himself to not attend, NPR reported, citing three unnamed sources. When asked by NPR if he maintained an account at Kalshi, Santos responded: “I’m not saying yes, I’m not saying no.”",
+        "dateline": "2026-06-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a period rife with insider trading cases on prediction markets, a federal probe involving a disgraced former US congressman represents the latest blight."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Wednesday, Polymarket ended its paid relationship with George Santos amid a Department of Justice investigation on whether the former New York congressman placed a wager on his appearance at the State of the Union address on 24 February. Prior to the speech, Santos stated his intentions to attend the Congressional address."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: Polymarket severs ties with Santos amid insider trading probe",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-polymarket-severs-ties-with-santos-amid-insider-trad-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73499762",
+    "slug": "prediction-market-roundup-polymarket-severs-ties-with-santos-amid-insider-trad-2026",
+    "title": "Prediction market roundup: Polymarket severs ties with Santos amid insider trading probe",
+    "publishedAt": "2026-06-05T20:07:24Z",
+    "modifiedAt": "2026-06-05T20:07:24Z",
+    "dateline": "2026-06-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-6426/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/george-santos-congress.jpg?v=3",
+    "excerpt": "An investigation against George Santos and a $5K hedge by a NYC bar on the Knicks highlight the week.",
+    "lede": "In a period rife with insider trading cases on prediction markets, a federal probe involving a disgraced former US congressman represents the latest blight.",
+    "body": [
+      "In a period rife with insider trading cases on prediction markets, a federal probe involving a disgraced former US congressman represents the latest blight.",
+      "On Wednesday, Polymarket ended its paid relationship with George Santos amid a Department of Justice investigation on whether the former New York congressman placed a wager on his appearance at the State of the Union address on 24 February. Prior to the speech, Santos stated his intentions to attend the Congressional address.",
+      "“I’m going to be there for the State of Union in the gallery, guys,” Santos wrote in a post on X, a day before the address.",
+      "On Kalshi, a rival prediction-market site , millions of dollars were traded on whether certain individuals would make an appearance at the annual speech. Santos later posted during the address that he could not attend due to flight trouble.",
+      "Multiple outlets reported this week that Santos placed wagers on himself on Kalshi. After detecting Santos’ trades, Kalshi froze his account then referred the matter to federal authorities, NPR reported. According to the time stamp on X, Santos posted the message as US President Donald Trump delivered his speech. However, the former Republican Congressman placed a wager on himself to not attend, NPR reported, citing three unnamed sources.",
+      "When asked by NPR if he maintained an account at Kalshi, Santos responded: “I’m not saying yes, I’m not saying no.”"
+    ]
+  }
+}

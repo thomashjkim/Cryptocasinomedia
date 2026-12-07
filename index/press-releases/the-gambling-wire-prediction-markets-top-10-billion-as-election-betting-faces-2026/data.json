@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-top-10-billion-as-election-betting-faces-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-top-10-billion-as-election-betting-faces-2026/data.json",
+  "title": "The Gambling Wire: Prediction Markets Top $10 Billion as Election Betting Faces Public Opposition — CryptoCasinoMedia",
+  "description": "Another record weekend highlights the industry’s rapid growth, while a new poll reveals widespread opposition to betting on elections and government affairs. Another weekend, another prediction market trading record. Kalshi approached $8 billion in trading vol",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/prediction-markets-record-trading-volume-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-top-10-billion-as-election-betting-faces-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Prediction Markets Top $10 Billion as Election Betting Faces Public Opposition",
+        "description": "Another record weekend highlights the industry’s rapid growth, while a new poll reveals widespread opposition to betting on elections and government affairs. Another weekend, another prediction market trading record. Kalshi approached $8 billion in trading vol",
+        "datePublished": "2026-10-13T11:11:56Z",
+        "dateModified": "2026-10-13T11:11:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-top-10-billion-as-election-betting-faces-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/prediction-markets-record-trading-volume-.jpg?v=3",
+          "caption": "The Gambling Wire: Prediction Markets Top $10 Billion as Election Betting Faces Public Opposition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Another record weekend highlights the industry’s rapid growth, while a new poll reveals widespread opposition to betting on elections and government affairs. Another weekend, another prediction market trading record. Kalshi approached $8 billion in trading volume over two days as the industry topped $10 billion, with combos continuing to drive the surge. But the growth comes with a striking contrast: a new Reuters/Ipsos poll found widespread opposition to betting on elections, military actions and government decisions. Meanwhile, Kalshi and Polymarket have already cited the CFTC’s latest regulatory proposals in their court battles with states; Google has restricted prediction market advertising in Connecticut; and Macquarie sees considerably more room for industry growth this year. Prediction market platforms generated more than $10 billion in notional trading volume over the weekend, setting a new record. TickerTracker recorded $10.4 billion across tracked platforms, an 11% increase from the previous weekend. DefiRate separately reported approximately $10.5 billion. As expected, Kalshi dominated the weekend. TickerTracker reported $7.87 billion in event-contract volume, including consecutive daily records of $3.91 billion on Saturday and $3.96 billion on Sunday. DefiRate reported approximately $7.9 billion for Kalshi across the two days, although its daily figures differed.",
+        "dateline": "2026-10-13 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Another record weekend highlights the industry’s rapid growth, while a new poll reveals widespread opposition to betting on elections and government affairs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Another weekend, another prediction market trading record. Kalshi approached $8 billion in trading volume over two days as the industry topped $10 billion, with combos continuing to drive the surge. But the growth comes with a striking contrast: a new Reuters/Ipsos poll found widespread opposition to betting on elections, military actions and government decisions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Prediction Markets Top $10 Billion as Election Betting Faces Public Opposition",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-top-10-billion-as-election-betting-faces-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80277120",
+    "slug": "the-gambling-wire-prediction-markets-top-10-billion-as-election-betting-faces-2026",
+    "title": "The Gambling Wire: Prediction Markets Top $10 Billion as Election Betting Faces Public Opposition",
+    "publishedAt": "2026-10-13T11:11:56Z",
+    "modifiedAt": "2026-10-13T11:11:56Z",
+    "dateline": "2026-10-13 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196959/prediction-markets-record-volume-election-betting-poll",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/prediction-markets-record-trading-volume-.jpg?v=3",
+    "excerpt": "Another record weekend highlights the industry’s rapid growth, while a new poll reveals widespread opposition to betting on elections and government affairs. Another weekend, another prediction market trading record. Kalshi approached $8 billion in trading vol",
+    "lede": "Another record weekend highlights the industry’s rapid growth, while a new poll reveals widespread opposition to betting on elections and government affairs.",
+    "body": [
+      "Another record weekend highlights the industry’s rapid growth, while a new poll reveals widespread opposition to betting on elections and government affairs.",
+      "Another weekend, another prediction market trading record. Kalshi approached $8 billion in trading volume over two days as the industry topped $10 billion, with combos continuing to drive the surge. But the growth comes with a striking contrast: a new Reuters/Ipsos poll found widespread opposition to betting on elections, military actions and government decisions.",
+      "Meanwhile, Kalshi and Polymarket have already cited the CFTC’s latest regulatory proposals in their court battles with states; Google has restricted prediction market advertising in Connecticut; and Macquarie sees considerably more room for industry growth this year.",
+      "Prediction market platforms generated more than $10 billion in notional trading volume over the weekend, setting a new record.",
+      "TickerTracker recorded $10.4 billion across tracked platforms, an 11% increase from the previous weekend. DefiRate separately reported approximately $10.5 billion.",
+      "As expected, Kalshi dominated the weekend. TickerTracker reported $7.87 billion in event-contract volume, including consecutive daily records of $3.91 billion on Saturday and $3.96 billion on Sunday. DefiRate reported approximately $7.9 billion for Kalshi across the two days, although its daily figures differed."
+    ]
+  }
+}

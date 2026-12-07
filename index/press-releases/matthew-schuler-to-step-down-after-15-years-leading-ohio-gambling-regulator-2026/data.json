@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026/data.json",
+  "title": "Matthew Schuler to Step Down After 15 Years Leading Ohio Gambling Regulator — CryptoCasinoMedia",
+  "description": "Schuler has been among the more vocal and visible regulators regarding sports betting, athlete safety. (UPDATE: 5/20 3:30 pm ET: This story has been updated to include comments from Wednesday’s meeting, and the appointment of an interim director.) COLUMBUS, Oh",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/Ohio-flag-statehouse.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Matthew Schuler to Step Down After 15 Years Leading Ohio Gambling Regulator",
+        "description": "Schuler has been among the more vocal and visible regulators regarding sports betting, athlete safety. (UPDATE: 5/20 3:30 pm ET: This story has been updated to include comments from Wednesday’s meeting, and the appointment of an interim director.) COLUMBUS, Oh",
+        "datePublished": "2026-05-20T13:08:22Z",
+        "dateModified": "2026-05-20T13:08:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/Ohio-flag-statehouse.jpg?v=3",
+          "caption": "Matthew Schuler to Step Down After 15 Years Leading Ohio Gambling Regulator",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Schuler has been among the more vocal and visible regulators regarding sports betting, athlete safety . (UPDATE: 5/20 3:30 pm ET: This story has been updated to include comments from Wednesday’s meeting, and the appointment of an interim director.) COLUMBUS, Ohio – Matthew Schuler , who has led the Ohio Casino Control Commission since its creation more than 15 years ago, will retire as the gambling regulator’s executive director at the end of the month, Gambling Insider has learned. During the commission’s monthly board meeting Wednesday, members unanimously approved a resolution honoring Schuler. Moments before, the panel also voted without opposition to appoint current Deputy Director Executive Director and General Counsel Andromeda Morrison as the OCCC’s interim executive director. She will begin in that role on June 1. Schuler has been one of the country’s more visible and vocal gaming regulators, especially since the Buckeye State passed sports betting late in 2021. Since then, the OCCC has been one of the more vigilant and proactive agencies overseeing online wagering. That continues to the present day, as the regulator is among those looking into former University of Cincinnati quarterback Brendan Sorsby, who recently entered into a recovery program for his gambling addiction .",
+        "dateline": "2026-05-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schuler has been among the more vocal and visible regulators regarding sports betting, athlete safety ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "(UPDATE: 5/20 3:30 pm ET: This story has been updated to include comments from Wednesday’s meeting, and the appointment of an interim director.)"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Matthew Schuler to Step Down After 15 Years Leading Ohio Gambling Regulator",
+            "item": "https://cryptocasinomedia.com/press-releases/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73940226",
+    "slug": "matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026",
+    "title": "Matthew Schuler to Step Down After 15 Years Leading Ohio Gambling Regulator",
+    "publishedAt": "2026-05-20T13:08:22Z",
+    "modifiedAt": "2026-05-20T13:08:22Z",
+    "dateline": "2026-05-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/161244/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/Ohio-flag-statehouse.jpg?v=3",
+    "excerpt": "Schuler has been among the more vocal and visible regulators regarding sports betting, athlete safety. (UPDATE: 5/20 3:30 pm ET: This story has been updated to include comments from Wednesday’s meeting, and the appointment of an interim director.) COLUMBUS, Oh",
+    "lede": "Schuler has been among the more vocal and visible regulators regarding sports betting, athlete safety .",
+    "body": [
+      "Schuler has been among the more vocal and visible regulators regarding sports betting, athlete safety .",
+      "(UPDATE: 5/20 3:30 pm ET: This story has been updated to include comments from Wednesday’s meeting, and the appointment of an interim director.)",
+      "COLUMBUS, Ohio – Matthew Schuler , who has led the Ohio Casino Control Commission since its creation more than 15 years ago, will retire as the gambling regulator’s executive director at the end of the month, Gambling Insider has learned.",
+      "During the commission’s monthly board meeting Wednesday, members unanimously approved a resolution honoring Schuler. Moments before, the panel also voted without opposition to appoint current Deputy Director Executive Director and General Counsel Andromeda Morrison as the OCCC’s interim executive director. She will begin in that role on June 1.",
+      "Schuler has been one of the country’s more visible and vocal gaming regulators, especially since the Buckeye State passed sports betting late in 2021. Since then, the OCCC has been one of the more vigilant and proactive agencies overseeing online wagering.",
+      "That continues to the present day, as the regulator is among those looking into former University of Cincinnati quarterback Brendan Sorsby, who recently entered into a recovery program for his gambling addiction ."
+    ]
+  }
+}

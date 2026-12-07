@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/racing-and-sports-becoming-the-worlds-leading-racing-data-and-trading-provider-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/racing-and-sports-becoming-the-worlds-leading-racing-data-and-trading-provider-2026/data.json",
+  "title": "Racing and Sports: becoming the world’s leading racing data and trading provider — CryptoCasinoMedia",
+  "description": "A lot can happen within a short space of time amid the constant hustle and bustle of the gambling industry. This is particularly true when it comes to businesses that are looking to make waves within previously unoccupied jurisdictions. However, that was the t",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Racing-and-Sports-leading.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/racing-and-sports-becoming-the-worlds-leading-racing-data-and-trading-provider-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Racing and Sports: becoming the world’s leading racing data and trading provider",
+        "description": "A lot can happen within a short space of time amid the constant hustle and bustle of the gambling industry. This is particularly true when it comes to businesses that are looking to make waves within previously unoccupied jurisdictions. However, that was the t",
+        "datePublished": "2026-07-30T09:00:00Z",
+        "dateModified": "2026-07-30T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/racing-and-sports-becoming-the-worlds-leading-racing-data-and-trading-provider-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Racing-and-Sports-leading.jpg?v=3",
+          "caption": "Racing and Sports: becoming the world’s leading racing data and trading provider",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A lot can happen within a short space of time amid the constant hustle and bustle of the gambling industry. This is particularly true when it comes to businesses that are looking to make waves within previously unoccupied jurisdictions. However, that was the task facing Racing and Sports less than five years ago. The company, founded in 1999, made its maiden UK steps with a small team and significant ambitions. The payoff has seen a headcount grow fourfold, UK and European clients soar beyond 20 and revenue exceed £3m. This also represented a key step in the company’s wider growth story, says Managing Director for UK/Europe, Jack Kelliher . In conversation with SBC News, the newly promoted Kelliher looks at the impact of a number of organisational alterations, the effect that this will have on a worldwide basis, what the future could have in store and much more. It reflects the scale of what this business has become and the seriousness with which we are approaching the next stage of growth. The UK and European operation now represents a significant portion of the overall Racing and Sports business. That is a significant part of a global company, and it demands the right business structure and the right investment in the people who have built it.",
+        "dateline": "2026-07-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A lot can happen within a short space of time amid the constant hustle and bustle of the gambling industry. This is particularly true when it comes to businesses that are looking to make waves within previously unoccupied jurisdictions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "However, that was the task facing Racing and Sports less than five years ago. The company, founded in 1999, made its maiden UK steps with a small team and significant ambitions. The payoff has seen a headcount grow fourfold, UK and European clients soar beyond 20 and revenue exceed £3m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Racing and Sports: becoming the world’s leading racing data and trading provider",
+            "item": "https://cryptocasinomedia.com/press-releases/racing-and-sports-becoming-the-worlds-leading-racing-data-and-trading-provider-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60276104",
+    "slug": "racing-and-sports-becoming-the-worlds-leading-racing-data-and-trading-provider-2026",
+    "title": "Racing and Sports: becoming the world’s leading racing data and trading provider",
+    "publishedAt": "2026-07-30T09:00:00Z",
+    "modifiedAt": "2026-07-30T09:00:00Z",
+    "dateline": "2026-07-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/07/30/racing-and-sports-leading/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Racing-and-Sports-leading.jpg?v=3",
+    "excerpt": "A lot can happen within a short space of time amid the constant hustle and bustle of the gambling industry. This is particularly true when it comes to businesses that are looking to make waves within previously unoccupied jurisdictions. However, that was the t",
+    "lede": "A lot can happen within a short space of time amid the constant hustle and bustle of the gambling industry. This is particularly true when it comes to businesses that are looking to make waves within previously unoccupied jurisdictions.",
+    "body": [
+      "A lot can happen within a short space of time amid the constant hustle and bustle of the gambling industry. This is particularly true when it comes to businesses that are looking to make waves within previously unoccupied jurisdictions.",
+      "However, that was the task facing Racing and Sports less than five years ago. The company, founded in 1999, made its maiden UK steps with a small team and significant ambitions. The payoff has seen a headcount grow fourfold, UK and European clients soar beyond 20 and revenue exceed £3m.",
+      "This also represented a key step in the company’s wider growth story, says Managing Director for UK/Europe, Jack Kelliher .",
+      "In conversation with SBC News, the newly promoted Kelliher looks at the impact of a number of organisational alterations, the effect that this will have on a worldwide basis, what the future could have in store and much more.",
+      "It reflects the scale of what this business has become and the seriousness with which we are approaching the next stage of growth.",
+      "The UK and European operation now represents a significant portion of the overall Racing and Sports business. That is a significant part of a global company, and it demands the right business structure and the right investment in the people who have built it."
+    ]
+  }
+}

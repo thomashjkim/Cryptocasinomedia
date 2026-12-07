@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-launches-first-problem-gambling-caucus-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-launches-first-problem-gambling-caucus-2026/data.json",
+  "title": "Pennsylvania launches first Problem Gambling Caucus — CryptoCasinoMedia",
+  "description": "Lawmakers call problem gambling a public health crisis, but have not yet put forward specific legislation.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/93af9513-fd94-4d1c-91f9-3a0156db094b.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pennsylvania-launches-first-problem-gambling-caucus-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pennsylvania launches first Problem Gambling Caucus",
+        "description": "Lawmakers call problem gambling a public health crisis, but have not yet put forward specific legislation.",
+        "datePublished": "2026-10-22T14:07:56Z",
+        "dateModified": "2026-10-22T14:07:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pennsylvania-launches-first-problem-gambling-caucus-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/93af9513-fd94-4d1c-91f9-3a0156db094b.jpg?v=3",
+          "caption": "Pennsylvania launches first Problem Gambling Caucus",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Lawmakers call problem gambling a public health crisis, but have not yet put forward specific legislation. U.S.- Pennsylvania lawmakers have launched the state’s first Problem Gambling Caucus , a bipartisan initiative aimed at addressing the risks associated with online gambling. Announced on Wednesday, the group brings together legislators from both sides of the General Assembly. In Wednesday’s announcement, lawmakers and advocates described problem gambling as a public health crisis , comparing its effects with drug and alcohol addiction. Although they did not disclose specific legislative proposals, they identified three main areas of concern: easy access to online gambling, advertising and sports betting. The caucus plans to address the impact of online gambling through a range of measures focused on prevention, education and consumer protection. Its proposals include raising awareness among young people about gambling risks, examining the effects of online betting advertising and pushing for stronger safeguards to reduce gambling-related harm. Lawmakers also want to balance the state’s gaming revenue with the social costs associated with problem gambling. State Senator Joe Picozzi , a Republican representing Philadelphia County, said: “When people lose their life savings, nobody wins. State revenues are relevant to that, because there’s a huge social cost to that, too”. Underage gambling is another concern, and one of the main priorities of the new caucus is to protect children from the potentially harmful effects of gambling. Pennsylvania requires users to be at least 21 to gamble online or at casinos, but some minors reportedly bypass age checks by using virtual private networks (VPNs), fake identification or the identification documents of relatives and friends.",
+        "dateline": "2026-10-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers call problem gambling a public health crisis, but have not yet put forward specific legislation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Pennsylvania lawmakers have launched the state’s first Problem Gambling Caucus , a bipartisan initiative aimed at addressing the risks associated with online gambling. Announced on Wednesday, the group brings together legislators from both sides of the General Assembly."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pennsylvania launches first Problem Gambling Caucus",
+            "item": "https://cryptocasinomedia.com/press-releases/pennsylvania-launches-first-problem-gambling-caucus-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99052564",
+    "slug": "pennsylvania-launches-first-problem-gambling-caucus-2026",
+    "title": "Pennsylvania launches first Problem Gambling Caucus",
+    "publishedAt": "2026-10-22T14:07:56Z",
+    "modifiedAt": "2026-10-22T14:07:56Z",
+    "dateline": "2026-10-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pennsylvania-problem-gambling-caucus",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/93af9513-fd94-4d1c-91f9-3a0156db094b.jpg?v=3",
+    "excerpt": "Lawmakers call problem gambling a public health crisis, but have not yet put forward specific legislation.",
+    "lede": "Lawmakers call problem gambling a public health crisis, but have not yet put forward specific legislation.",
+    "body": [
+      "Lawmakers call problem gambling a public health crisis, but have not yet put forward specific legislation.",
+      "U.S.- Pennsylvania lawmakers have launched the state’s first Problem Gambling Caucus , a bipartisan initiative aimed at addressing the risks associated with online gambling. Announced on Wednesday, the group brings together legislators from both sides of the General Assembly.",
+      "In Wednesday’s announcement, lawmakers and advocates described problem gambling as a public health crisis , comparing its effects with drug and alcohol addiction. Although they did not disclose specific legislative proposals, they identified three main areas of concern: easy access to online gambling, advertising and sports betting.",
+      "The caucus plans to address the impact of online gambling through a range of measures focused on prevention, education and consumer protection. Its proposals include raising awareness among young people about gambling risks, examining the effects of online betting advertising and pushing for stronger safeguards to reduce gambling-related harm. Lawmakers also want to balance the state’s gaming revenue with the social costs associated with problem gambling.",
+      "State Senator Joe Picozzi , a Republican representing Philadelphia County, said: “When people lose their life savings, nobody wins. State revenues are relevant to that, because there’s a huge social cost to that, too”.",
+      "Underage gambling is another concern, and one of the main priorities of the new caucus is to protect children from the potentially harmful effects of gambling. Pennsylvania requires users to be at least 21 to gamble online or at casinos, but some minors reportedly bypass age checks by using virtual private networks (VPNs), fake identification or the identification documents of relatives and friends."
+    ]
+  }
+}

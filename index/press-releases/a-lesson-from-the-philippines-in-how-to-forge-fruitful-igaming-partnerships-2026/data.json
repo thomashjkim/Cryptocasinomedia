@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/a-lesson-from-the-philippines-in-how-to-forge-fruitful-igaming-partnerships-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-lesson-from-the-philippines-in-how-to-forge-fruitful-igaming-partnerships-2026/data.json",
+  "title": "A lesson from the Philippines in how to forge fruitful iGaming partnerships — CryptoCasinoMedia",
+  "description": "OMNIPLAY, the iGaming content provider, is focused on strengthening relationships with operators and acting on feedback to drive expansion at home and abroad.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/omni-play-2026-action-145-1-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/a-lesson-from-the-philippines-in-how-to-forge-fruitful-igaming-partnerships-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A lesson from the Philippines in how to forge fruitful iGaming partnerships",
+        "description": "OMNIPLAY, the iGaming content provider, is focused on strengthening relationships with operators and acting on feedback to drive expansion at home and abroad.",
+        "datePublished": "2026-07-13T15:42:01Z",
+        "dateModified": "2026-07-13T15:42:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/a-lesson-from-the-philippines-in-how-to-forge-fruitful-igaming-partnerships-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/omni-play-2026-action-145-1-scaled.jpg?v=3",
+          "caption": "A lesson from the Philippines in how to forge fruitful iGaming partnerships",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Despite its reputation as a transactional industry, iGaming is built on relationships. Although some arrangements live or die on relatively short-term performance metrics and bottom-line returns, there is an increasing belief that mutually beneficial collaborations are built on more sustainable foundations. This is especially the case with partnerships between suppliers and operators, for whom it is in both parties’ interests to work together to identify and deliver exactly what players want. Such an approach has been at the forefront of OMNIPLAY ’s growth journey. Over the past year, OMNIPLAY has evolved from an emerging supplier into a content provider preparing for broader international expansion. By emphasising the importance of working closely with operators on game development and distribution, the iGaming content provider’s content is now available across most major online gaming platforms in its home market, the Philippines. Meanwhile, international expansion is firmly on the agenda. A key driver behind this momentum is “disciplined product development”, an OMNIPLAY spokesperson explained, while also citing the importance of transforming successful mechanics into scalable content frameworks across multiple titles.",
+        "dateline": "2026-07-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Despite its reputation as a transactional industry, iGaming is built on relationships."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Although some arrangements live or die on relatively short-term performance metrics and bottom-line returns, there is an increasing belief that mutually beneficial collaborations are built on more sustainable foundations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A lesson from the Philippines in how to forge fruitful iGaming partnerships",
+            "item": "https://cryptocasinomedia.com/press-releases/a-lesson-from-the-philippines-in-how-to-forge-fruitful-igaming-partnerships-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20917118",
+    "slug": "a-lesson-from-the-philippines-in-how-to-forge-fruitful-igaming-partnerships-2026",
+    "title": "A lesson from the Philippines in how to forge fruitful iGaming partnerships",
+    "publishedAt": "2026-07-13T15:42:01Z",
+    "modifiedAt": "2026-07-13T15:42:01Z",
+    "dateline": "2026-07-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/a-lesson-from-the-philippines-in-how-to-forge-fruitful-igaming-partnerships/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/omni-play-2026-action-145-1-scaled.jpg?v=3",
+    "excerpt": "OMNIPLAY, the iGaming content provider, is focused on strengthening relationships with operators and acting on feedback to drive expansion at home and abroad.",
+    "lede": "Despite its reputation as a transactional industry, iGaming is built on relationships.",
+    "body": [
+      "Despite its reputation as a transactional industry, iGaming is built on relationships.",
+      "Although some arrangements live or die on relatively short-term performance metrics and bottom-line returns, there is an increasing belief that mutually beneficial collaborations are built on more sustainable foundations.",
+      "This is especially the case with partnerships between suppliers and operators, for whom it is in both parties’ interests to work together to identify and deliver exactly what players want.",
+      "Such an approach has been at the forefront of OMNIPLAY ’s growth journey. Over the past year, OMNIPLAY has evolved from an emerging supplier into a content provider preparing for broader international expansion.",
+      "By emphasising the importance of working closely with operators on game development and distribution, the iGaming content provider’s content is now available across most major online gaming platforms in its home market, the Philippines. Meanwhile, international expansion is firmly on the agenda.",
+      "A key driver behind this momentum is “disciplined product development”, an OMNIPLAY spokesperson explained, while also citing the importance of transforming successful mechanics into scalable content frameworks across multiple titles."
+    ]
+  }
+}

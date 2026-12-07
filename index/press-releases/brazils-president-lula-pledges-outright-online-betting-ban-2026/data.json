@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazils-president-lula-pledges-outright-online-betting-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazils-president-lula-pledges-outright-online-betting-ban-2026/data.json",
+  "title": "Brazil’s President Lula pledges outright online betting ban — CryptoCasinoMedia",
+  "description": "President Luiz Inácio Lula da Silva will declare an outright ban on Brazil’s Bets Law, today Friday, 25 September, as an election pledge kept by the Workers Party (PT) government. Yesterday, the news sources of O Globo and Folha de S.Paulo, reported that Lula ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/President-ula-da-Silva-of-Brazil--e1790326598373.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazils-president-lula-pledges-outright-online-betting-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil’s President Lula pledges outright online betting ban",
+        "description": "President Luiz Inácio Lula da Silva will declare an outright ban on Brazil’s Bets Law, today Friday, 25 September, as an election pledge kept by the Workers Party (PT) government. Yesterday, the news sources of O Globo and Folha de S.Paulo, reported that Lula ",
+        "datePublished": "2026-09-25T08:56:57Z",
+        "dateModified": "2026-09-25T08:56:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazils-president-lula-pledges-outright-online-betting-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/President-ula-da-Silva-of-Brazil--e1790326598373.jpg?v=3",
+          "caption": "Brazil’s President Lula pledges outright online betting ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "President Luiz Inácio Lula da Silva will declare an outright ban on Brazil’s Bets Law, today Friday, 25 September, as an election pledge kept by the Workers Party (PT) government. Yesterday, the news sources of O Globo and Folha de S.Paulo , reported that Lula had confirmed his decision in a meeting of economic ministers in São Paulo. The decision comes just nine days before Brazilians vote in the first round of the presidential election on 4 October. If no candidate wins outright, the two leading candidates will advance to the presidential runoff. The meeting in Sao Paulo, was scheduled for Lula and PT officials to present new economic measures to protect Brazilian families and strengthen budget households against inflation. Press reports state that the meeting had no agenda to debate the Bets Law, the regulatory framework that has governed Brazil’s online gambling market since 1 January 2025. The PT government is citing mounting evidence of financial distress.",
+        "dateline": "2026-09-25 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "President Luiz Inácio Lula da Silva will declare an outright ban on Brazil’s Bets Law, today Friday, 25 September, as an election pledge kept by the Workers Party (PT) government."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yesterday, the news sources of O Globo and Folha de S.Paulo , reported that Lula had confirmed his decision in a meeting of economic ministers in São Paulo."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil’s President Lula pledges outright online betting ban",
+            "item": "https://cryptocasinomedia.com/press-releases/brazils-president-lula-pledges-outright-online-betting-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78988792",
+    "slug": "brazils-president-lula-pledges-outright-online-betting-ban-2026",
+    "title": "Brazil’s President Lula pledges outright online betting ban",
+    "publishedAt": "2026-09-25T08:56:57Z",
+    "modifiedAt": "2026-09-25T08:56:57Z",
+    "dateline": "2026-09-25 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/25/brazil-online-betting-ban/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/President-ula-da-Silva-of-Brazil--e1790326598373.jpg?v=3",
+    "excerpt": "President Luiz Inácio Lula da Silva will declare an outright ban on Brazil’s Bets Law, today Friday, 25 September, as an election pledge kept by the Workers Party (PT) government. Yesterday, the news sources of O Globo and Folha de S.Paulo, reported that Lula ",
+    "lede": "President Luiz Inácio Lula da Silva will declare an outright ban on Brazil’s Bets Law, today Friday, 25 September, as an election pledge kept by the Workers Party (PT) government.",
+    "body": [
+      "President Luiz Inácio Lula da Silva will declare an outright ban on Brazil’s Bets Law, today Friday, 25 September, as an election pledge kept by the Workers Party (PT) government.",
+      "Yesterday, the news sources of O Globo and Folha de S.Paulo , reported that Lula had confirmed his decision in a meeting of economic ministers in São Paulo.",
+      "The decision comes just nine days before Brazilians vote in the first round of the presidential election on 4 October. If no candidate wins outright, the two leading candidates will advance to the presidential runoff.",
+      "The meeting in Sao Paulo, was scheduled for Lula and PT officials to present new economic measures to protect Brazilian families and strengthen budget households against inflation.",
+      "Press reports state that the meeting had no agenda to debate the Bets Law, the regulatory framework that has governed Brazil’s online gambling market since 1 January 2025.",
+      "The PT government is citing mounting evidence of financial distress."
+    ]
+  }
+}

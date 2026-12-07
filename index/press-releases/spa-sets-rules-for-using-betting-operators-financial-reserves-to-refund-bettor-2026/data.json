@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/data.json",
+  "title": "SPA sets rules for using betting operators’ financial reserves to refund bettors — CryptoCasinoMedia",
+  "description": "Brazil’s betting regulator has established rules allowing operators to access financial reserves to refund bettors following the country’s betting ban.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/How-to-Get-a-Brazil-Gaming-License.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SPA sets rules for using betting operators’ financial reserves to refund bettors",
+        "description": "Brazil’s betting regulator has established rules allowing operators to access financial reserves to refund bettors following the country’s betting ban.",
+        "datePublished": "2026-11-11T16:34:36Z",
+        "dateModified": "2026-11-11T16:34:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/How-to-Get-a-Brazil-Gaming-License.jpg?v=3",
+          "caption": "SPA sets rules for using betting operators’ financial reserves to refund bettors",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Secretariat of Prizes and Bets (SPA) has published Normative Instruction SPA/MF No. 32, setting the rules for using financial reserves so that betting operators can continue returning funds owed to bettors in Brazil. The measure is part of the wind-down actions put in place following the publication of PM 1,394, which banned betting in Brazil . The reserve, set at BRL5 million ($847,485) per company under Ordinance SPA/MF No. 615/2024, was created to protect betting consumers. Operators that lack sufficient liquid funds to return balances owed may petition the SPA for authorisation to tap into this reserve. The money must be used strictly to refund player balances. It cannot be used to cover company expenses such as payroll, taxes, administrative overhead, or costs associated with shutting down operations. To request access to the reserve, operators must submit information and documentation to the SPA substantiating the amounts owed. Companies will also be held liable for the accuracy of the data provided. Following the SPA’s review and authorisation, the funds will be transferred to Caixa Econômica Federal (CEF), which will be responsible for disbursing the refunds. The normative instruction also addresses what happens to any money left over in the financial reserve. Once all refunds have been completed, operators may request the release of the remaining balance, provided they submit proof that no further amounts remain owed to bettors.",
+        "dateline": "2026-11-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Secretariat of Prizes and Bets (SPA) has published Normative Instruction SPA/MF No. 32, setting the rules for using financial reserves so that betting operators can continue returning funds owed to bettors in Brazil. The measure is part of the wind-down actions put in place following the publication of PM 1,394, which banned betting in Brazil ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The reserve, set at BRL5 million ($847,485) per company under Ordinance SPA/MF No. 615/2024, was created to protect betting consumers. Operators that lack sufficient liquid funds to return balances owed may petition the SPA for authorisation to tap into this reserve."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SPA sets rules for using betting operators’ financial reserves to refund bettors",
+            "item": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8440453",
+    "slug": "spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026",
+    "title": "SPA sets rules for using betting operators’ financial reserves to refund bettors",
+    "publishedAt": "2026-11-11T16:34:36Z",
+    "modifiedAt": "2026-11-11T16:34:36Z",
+    "dateline": "2026-11-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/spa-sets-rules-betting-operators-financial-reserves-refund-bettors/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/How-to-Get-a-Brazil-Gaming-License.jpg?v=3",
+    "excerpt": "Brazil’s betting regulator has established rules allowing operators to access financial reserves to refund bettors following the country’s betting ban.",
+    "lede": "The Secretariat of Prizes and Bets (SPA) has published Normative Instruction SPA/MF No. 32, setting the rules for using financial reserves so that betting operators can continue returning funds owed to bettors in Brazil. The measure is part of the wind-down actions put in place following the publication of PM 1,394, which banned betting in Brazil .",
+    "body": [
+      "The Secretariat of Prizes and Bets (SPA) has published Normative Instruction SPA/MF No. 32, setting the rules for using financial reserves so that betting operators can continue returning funds owed to bettors in Brazil. The measure is part of the wind-down actions put in place following the publication of PM 1,394, which banned betting in Brazil .",
+      "The reserve, set at BRL5 million ($847,485) per company under Ordinance SPA/MF No. 615/2024, was created to protect betting consumers. Operators that lack sufficient liquid funds to return balances owed may petition the SPA for authorisation to tap into this reserve.",
+      "The money must be used strictly to refund player balances. It cannot be used to cover company expenses such as payroll, taxes, administrative overhead, or costs associated with shutting down operations.",
+      "To request access to the reserve, operators must submit information and documentation to the SPA substantiating the amounts owed. Companies will also be held liable for the accuracy of the data provided.",
+      "Following the SPA’s review and authorisation, the funds will be transferred to Caixa Econômica Federal (CEF), which will be responsible for disbursing the refunds.",
+      "The normative instruction also addresses what happens to any money left over in the financial reserve. Once all refunds have been completed, operators may request the release of the remaining balance, provided they submit proof that no further amounts remain owed to bettors."
+    ]
+  }
+}

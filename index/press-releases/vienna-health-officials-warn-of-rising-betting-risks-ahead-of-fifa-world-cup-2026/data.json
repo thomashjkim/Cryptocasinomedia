@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/vienna-health-officials-warn-of-rising-betting-risks-ahead-of-fifa-world-cup-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/vienna-health-officials-warn-of-rising-betting-risks-ahead-of-fifa-world-cup-2026/data.json",
+  "title": "Vienna health officials warn of rising betting risks ahead of FIFA World Cup — CryptoCasinoMedia",
+  "description": "Austria joins a growing list of countries warning of a potential rise in illegal and problem gambling during the World Cup.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/richard-boyle-wu7oy6xhaou-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/vienna-health-officials-warn-of-rising-betting-risks-ahead-of-fifa-world-cup-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Vienna health officials warn of rising betting risks ahead of FIFA World Cup",
+        "description": "Austria joins a growing list of countries warning of a potential rise in illegal and problem gambling during the World Cup.",
+        "datePublished": "2026-06-10T09:00:25Z",
+        "dateModified": "2026-06-10T09:00:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/vienna-health-officials-warn-of-rising-betting-risks-ahead-of-fifa-world-cup-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/richard-boyle-wu7oy6xhaou-unsplash-scaled.jpg?v=3",
+          "caption": "Vienna health officials warn of rising betting risks ahead of FIFA World Cup",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "As the FIFA World Cup approaches, Vienna’s city health authorities have issued a cautionary statement warning of the escalating risks linked to sports betting, particularly those from online wagering. On Tuesday , local officials urged enhanced legal protections and pushed for greater public awareness as the popularity of betting surges around the upcoming international football tournament. Ewald Lochner, Vienna’s coordinator for psychiatry, addiction and drug issues, together with Lisa Brunner, chairwoman of the Austrian Association for Addiction Prevention (ARGE Suchtprävention), highlighted concerns over how the tournament’s global visibility and aggressive marketing strategies are contributing to the normalisation of betting. Lochner warned that this trend particularly jeopardises vulnerable groups, potentially fostering problematic gambling habits. “Many people overestimate the influence of their expertise on their chances of winning, a so‑called illusion of control that can promote problematic gambling behaviour,” Lochner said. Brunner added that advertising plays a significant role in influencing gambling behaviours, especially among youth and other vulnerable demographics. “The more prevalent sports betting is in the context of major sporting events, the more likely it is to become socially accepted,” she said.",
+        "dateline": "2026-06-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "FIFA World Cup",
+            "sameAs": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As the FIFA World Cup approaches, Vienna’s city health authorities have issued a cautionary statement warning of the escalating risks linked to sports betting, particularly those from online wagering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Tuesday , local officials urged enhanced legal protections and pushed for greater public awareness as the popularity of betting surges around the upcoming international football tournament."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Vienna health officials warn of rising betting risks ahead of FIFA World Cup",
+            "item": "https://cryptocasinomedia.com/press-releases/vienna-health-officials-warn-of-rising-betting-risks-ahead-of-fifa-world-cup-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66962670",
+    "slug": "vienna-health-officials-warn-of-rising-betting-risks-ahead-of-fifa-world-cup-2026",
+    "title": "Vienna health officials warn of rising betting risks ahead of FIFA World Cup",
+    "publishedAt": "2026-06-10T09:00:25Z",
+    "modifiedAt": "2026-06-10T09:00:25Z",
+    "dateline": "2026-06-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/vienna-health-officials-warn-rising-betting-risks-ahead-fifa-world-cup/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/richard-boyle-wu7oy6xhaou-unsplash-scaled.jpg?v=3",
+    "excerpt": "Austria joins a growing list of countries warning of a potential rise in illegal and problem gambling during the World Cup.",
+    "lede": "As the FIFA World Cup approaches, Vienna’s city health authorities have issued a cautionary statement warning of the escalating risks linked to sports betting, particularly those from online wagering.",
+    "body": [
+      "As the FIFA World Cup approaches, Vienna’s city health authorities have issued a cautionary statement warning of the escalating risks linked to sports betting, particularly those from online wagering.",
+      "On Tuesday , local officials urged enhanced legal protections and pushed for greater public awareness as the popularity of betting surges around the upcoming international football tournament.",
+      "Ewald Lochner, Vienna’s coordinator for psychiatry, addiction and drug issues, together with Lisa Brunner, chairwoman of the Austrian Association for Addiction Prevention (ARGE Suchtprävention), highlighted concerns over how the tournament’s global visibility and aggressive marketing strategies are contributing to the normalisation of betting.",
+      "Lochner warned that this trend particularly jeopardises vulnerable groups, potentially fostering problematic gambling habits.",
+      "“Many people overestimate the influence of their expertise on their chances of winning, a so‑called illusion of control that can promote problematic gambling behaviour,” Lochner said.",
+      "Brunner added that advertising plays a significant role in influencing gambling behaviours, especially among youth and other vulnerable demographics. “The more prevalent sports betting is in the context of major sporting events, the more likely it is to become socially accepted,” she said."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/zuckerberg-bets-on-arena-as-meta-explores-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/zuckerberg-bets-on-arena-as-meta-explores-prediction-markets-2026/data.json",
+  "title": "Zuckerberg Bets on “Arena” as Meta Explores Prediction Markets — CryptoCasinoMedia",
+  "description": "Prediction markets may soon face a competitor with something neither Kalshi nor Polymarket possesses: direct access to billions of users worldwide. Mark Zuckerberg has reportedly directed a small team to build a standalone smartphone app modeled on prediction ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/meta-social-media-apps-arena-prediction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/zuckerberg-bets-on-arena-as-meta-explores-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Zuckerberg Bets on “Arena” as Meta Explores Prediction Markets",
+        "description": "Prediction markets may soon face a competitor with something neither Kalshi nor Polymarket possesses: direct access to billions of users worldwide. Mark Zuckerberg has reportedly directed a small team to build a standalone smartphone app modeled on prediction ",
+        "datePublished": "2026-06-24T13:22:17Z",
+        "dateModified": "2026-06-24T13:22:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/zuckerberg-bets-on-arena-as-meta-explores-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/meta-social-media-apps-arena-prediction-.jpg?v=3",
+          "caption": "Zuckerberg Bets on “Arena” as Meta Explores Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Prediction markets may soon face a competitor with something neither Kalshi nor Polymarket possesses: direct access to billions of users worldwide. Mark Zuckerberg has reportedly directed a small team to build a standalone smartphone app modeled on prediction market platforms Polymarket and Kalshi, potentially giving Meta a foothold in one of the fastest-growing segments of online wagering. The experimental project, known internally as “Arena,” would initially allow users to forecast real-world outcomes using a points-based system rather than real-money wagers. The New York Times reported Tuesday that two employees familiar with the plans described the app as a top priority inside the company. By avoiding real-money wagering at launch, Meta could sidestep many of the regulatory battles currently facing prediction market operators in the U.S. It would also avoid restrictions that have targeted the sector in jurisdictions such as Europe and India . Unlike existing prediction market operators, Meta would not need to build an audience from scratch. Meta plans to leverage existing audiences on Facebook, Instagram, and WhatsApp to promote Arena upon launch. These apps collectively reach more than 3.5 billion daily active users. This isn’t the first time Meta has attempted to enter the prediction market space. It launched Forecast in 2020, an app that allowed users to predict unfolding events using a points system. However, Meta shut it down in 2022.",
+        "dateline": "2026-06-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets may soon face a competitor with something neither Kalshi nor Polymarket possesses: direct access to billions of users worldwide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mark Zuckerberg has reportedly directed a small team to build a standalone smartphone app modeled on prediction market platforms Polymarket and Kalshi, potentially giving Meta a foothold in one of the fastest-growing segments of online wagering."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Zuckerberg Bets on “Arena” as Meta Explores Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/zuckerberg-bets-on-arena-as-meta-explores-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29418016",
+    "slug": "zuckerberg-bets-on-arena-as-meta-explores-prediction-markets-2026",
+    "title": "Zuckerberg Bets on “Arena” as Meta Explores Prediction Markets",
+    "publishedAt": "2026-06-24T13:22:17Z",
+    "modifiedAt": "2026-06-24T13:22:17Z",
+    "dateline": "2026-06-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168398/meta-arena-prediction-markets-app",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/meta-social-media-apps-arena-prediction-.jpg?v=3",
+    "excerpt": "Prediction markets may soon face a competitor with something neither Kalshi nor Polymarket possesses: direct access to billions of users worldwide. Mark Zuckerberg has reportedly directed a small team to build a standalone smartphone app modeled on prediction ",
+    "lede": "Prediction markets may soon face a competitor with something neither Kalshi nor Polymarket possesses: direct access to billions of users worldwide.",
+    "body": [
+      "Prediction markets may soon face a competitor with something neither Kalshi nor Polymarket possesses: direct access to billions of users worldwide.",
+      "Mark Zuckerberg has reportedly directed a small team to build a standalone smartphone app modeled on prediction market platforms Polymarket and Kalshi, potentially giving Meta a foothold in one of the fastest-growing segments of online wagering.",
+      "The experimental project, known internally as “Arena,” would initially allow users to forecast real-world outcomes using a points-based system rather than real-money wagers. The New York Times reported Tuesday that two employees familiar with the plans described the app as a top priority inside the company.",
+      "By avoiding real-money wagering at launch, Meta could sidestep many of the regulatory battles currently facing prediction market operators in the U.S. It would also avoid restrictions that have targeted the sector in jurisdictions such as Europe and India .",
+      "Unlike existing prediction market operators, Meta would not need to build an audience from scratch. Meta plans to leverage existing audiences on Facebook, Instagram, and WhatsApp to promote Arena upon launch. These apps collectively reach more than 3.5 billion daily active users.",
+      "This isn’t the first time Meta has attempted to enter the prediction market space. It launched Forecast in 2020, an app that allowed users to predict unfolding events using a points system. However, Meta shut it down in 2022."
+    ]
+  }
+}

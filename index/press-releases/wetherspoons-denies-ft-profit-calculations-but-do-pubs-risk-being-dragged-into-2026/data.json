@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wetherspoons-denies-ft-profit-calculations-but-do-pubs-risk-being-dragged-into-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wetherspoons-denies-ft-profit-calculations-but-do-pubs-risk-being-dragged-into-2026/data.json",
+  "title": "Wetherspoons denies FT profit calculations – but do pubs risk being dragged into wider gambling clampdown? — CryptoCasinoMedia",
+  "description": "UK pubs, and specifically Tim Martin’s popular pub chain JD Wetherspoon, have surprisingly been pulled into the growing debate around gaming machines fuelled by Andy Burnham’s new economic vision for the country. The issue stumbled its way into the spotlight a",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Wetherspoons-Chair-Tim-Martin.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wetherspoons-denies-ft-profit-calculations-but-do-pubs-risk-being-dragged-into-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wetherspoons denies FT profit calculations – but do pubs risk being dragged into wider gambling clampdown?",
+        "description": "UK pubs, and specifically Tim Martin’s popular pub chain JD Wetherspoon, have surprisingly been pulled into the growing debate around gaming machines fuelled by Andy Burnham’s new economic vision for the country. The issue stumbled its way into the spotlight a",
+        "datePublished": "2026-07-28T08:00:00Z",
+        "dateModified": "2026-07-28T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wetherspoons-denies-ft-profit-calculations-but-do-pubs-risk-being-dragged-into-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Wetherspoons-Chair-Tim-Martin.jpg?v=3",
+          "caption": "Wetherspoons denies FT profit calculations – but do pubs risk being dragged into wider gambling clampdown?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "UK pubs, and specifically Tim Martin ’s popular pub chain JD Wetherspoon , have surprisingly been pulled into the growing debate around gaming machines fuelled by Andy Burnham ’s new economic vision for the country. The issue stumbled its way into the spotlight after Wetherspoons – a British high street staple – hit out at the Financial Times (FT) over how much money its gaming machines generate, as the government signals a tougher approach to gambling taxation. It is worth noting that, throughout the FT article , references are made to the research lacking detail, with author Bryce Elder stating that “the estimates have very, very wide margins for error” and “we’ve put very little work into finding an answer”. This still managed to rattle the cages of Wetherspoons’ C-suite, though. Responding to the article, a notice published to the London Stock Exchange (LSE) by Wetherspoons said the suggestion that the company “might be making more from gambling than food” was “wildly out of kilter” with actual accounts. It comes as new Prime Minister Burnham pledged his support towards pubs, clubs and live music venues in the UK, cutting business rates by 20%, with the policy expected to be funded in part through higher rates on businesses deemed to have a greater “negative impact” on communities.",
+        "dateline": "2026-07-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK pubs, and specifically Tim Martin ’s popular pub chain JD Wetherspoon , have surprisingly been pulled into the growing debate around gaming machines fuelled by Andy Burnham ’s new economic vision for the country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The issue stumbled its way into the spotlight after Wetherspoons – a British high street staple – hit out at the Financial Times (FT) over how much money its gaming machines generate, as the government signals a tougher approach to gambling taxation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wetherspoons denies FT profit calculations – but do pubs risk being dragged into wider gambling clampdown?",
+            "item": "https://cryptocasinomedia.com/press-releases/wetherspoons-denies-ft-profit-calculations-but-do-pubs-risk-being-dragged-into-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65049152",
+    "slug": "wetherspoons-denies-ft-profit-calculations-but-do-pubs-risk-being-dragged-into-2026",
+    "title": "Wetherspoons denies FT profit calculations – but do pubs risk being dragged into wider gambling clampdown?",
+    "publishedAt": "2026-07-28T08:00:00Z",
+    "modifiedAt": "2026-07-28T08:00:00Z",
+    "dateline": "2026-07-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/07/28/wetherspoons-dismisses-ft-article/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Wetherspoons-Chair-Tim-Martin.jpg?v=3",
+    "excerpt": "UK pubs, and specifically Tim Martin’s popular pub chain JD Wetherspoon, have surprisingly been pulled into the growing debate around gaming machines fuelled by Andy Burnham’s new economic vision for the country. The issue stumbled its way into the spotlight a",
+    "lede": "UK pubs, and specifically Tim Martin ’s popular pub chain JD Wetherspoon , have surprisingly been pulled into the growing debate around gaming machines fuelled by Andy Burnham ’s new economic vision for the country.",
+    "body": [
+      "UK pubs, and specifically Tim Martin ’s popular pub chain JD Wetherspoon , have surprisingly been pulled into the growing debate around gaming machines fuelled by Andy Burnham ’s new economic vision for the country.",
+      "The issue stumbled its way into the spotlight after Wetherspoons – a British high street staple – hit out at the Financial Times (FT) over how much money its gaming machines generate, as the government signals a tougher approach to gambling taxation.",
+      "It is worth noting that, throughout the FT article , references are made to the research lacking detail, with author Bryce Elder stating that “the estimates have very, very wide margins for error” and “we’ve put very little work into finding an answer”.",
+      "This still managed to rattle the cages of Wetherspoons’ C-suite, though.",
+      "Responding to the article, a notice published to the London Stock Exchange (LSE) by Wetherspoons said the suggestion that the company “might be making more from gambling than food” was “wildly out of kilter” with actual accounts.",
+      "It comes as new Prime Minister Burnham pledged his support towards pubs, clubs and live music venues in the UK, cutting business rates by 20%, with the policy expected to be funded in part through higher rates on businesses deemed to have a greater “negative impact” on communities."
+    ]
+  }
+}

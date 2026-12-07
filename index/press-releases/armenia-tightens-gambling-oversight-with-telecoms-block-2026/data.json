@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/armenia-tightens-gambling-oversight-with-telecoms-block-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/armenia-tightens-gambling-oversight-with-telecoms-block-2026/data.json",
+  "title": "Armenia tightens gambling oversight with telecoms block — CryptoCasinoMedia",
+  "description": "Armenia is preparing to roll out more restrictions against illegal operators through a new reform package that would tighten the oversight of online gambling. State news agency Armenpress has reported that the State Revenue Committee (SRC) is looking at measur",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/01/shutterstock_619363979.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/armenia-tightens-gambling-oversight-with-telecoms-block-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Armenia tightens gambling oversight with telecoms block",
+        "description": "Armenia is preparing to roll out more restrictions against illegal operators through a new reform package that would tighten the oversight of online gambling. State news agency Armenpress has reported that the State Revenue Committee (SRC) is looking at measur",
+        "datePublished": "2026-09-08T09:30:00Z",
+        "dateModified": "2026-09-08T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/armenia-tightens-gambling-oversight-with-telecoms-block-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/01/shutterstock_619363979.jpg?v=3",
+          "caption": "Armenia tightens gambling oversight with telecoms block",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Armenia is preparing to roll out more restrictions against illegal operators through a new reform package that would tighten the oversight of online gambling. State news agency Armenpress has reported that the State Revenue Committee (SRC) is looking at measures to block unlicensed gambling websites through telecommunications operators. According to the state press, the new rules will be enforced on 8 February 2027, revising existing provisions under the current Law On Regulation of Gaming Activities that relate to the blocking of unlicensed operators offering online gambling and lottery services. The Committee added that the revisions are necessary to address the increased ease of access to offshore platforms through digital means. Under the new provisions, the advertising opportunities for these unlicensed operators will also be severely limited. Armenia’s gambling legislation is already undergoing a complete overhaul, having been adopted by the National Assembly in June 2024 and officially enforced on 1 January 2025. This year has already seen several major reforms introduced. In February, the National Assembly adopted amendments to create a single digital system for the regulation of gambling.",
+        "dateline": "2026-09-08 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Armenia is preparing to roll out more restrictions against illegal operators through a new reform package that would tighten the oversight of online gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "State news agency Armenpress has reported that the State Revenue Committee (SRC) is looking at measures to block unlicensed gambling websites through telecommunications operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Armenia tightens gambling oversight with telecoms block",
+            "item": "https://cryptocasinomedia.com/press-releases/armenia-tightens-gambling-oversight-with-telecoms-block-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40614260",
+    "slug": "armenia-tightens-gambling-oversight-with-telecoms-block-2026",
+    "title": "Armenia tightens gambling oversight with telecoms block",
+    "publishedAt": "2026-09-08T09:30:00Z",
+    "modifiedAt": "2026-09-08T09:30:00Z",
+    "dateline": "2026-09-08 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/asia/2026/09/08/armenia-illegal-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/01/shutterstock_619363979.jpg?v=3",
+    "excerpt": "Armenia is preparing to roll out more restrictions against illegal operators through a new reform package that would tighten the oversight of online gambling. State news agency Armenpress has reported that the State Revenue Committee (SRC) is looking at measur",
+    "lede": "Armenia is preparing to roll out more restrictions against illegal operators through a new reform package that would tighten the oversight of online gambling.",
+    "body": [
+      "Armenia is preparing to roll out more restrictions against illegal operators through a new reform package that would tighten the oversight of online gambling.",
+      "State news agency Armenpress has reported that the State Revenue Committee (SRC) is looking at measures to block unlicensed gambling websites through telecommunications operators.",
+      "According to the state press, the new rules will be enforced on 8 February 2027, revising existing provisions under the current Law On Regulation of Gaming Activities that relate to the blocking of unlicensed operators offering online gambling and lottery services.",
+      "The Committee added that the revisions are necessary to address the increased ease of access to offshore platforms through digital means. Under the new provisions, the advertising opportunities for these unlicensed operators will also be severely limited.",
+      "Armenia’s gambling legislation is already undergoing a complete overhaul, having been adopted by the National Assembly in June 2024 and officially enforced on 1 January 2025.",
+      "This year has already seen several major reforms introduced. In February, the National Assembly adopted amendments to create a single digital system for the regulation of gambling."
+    ]
+  }
+}

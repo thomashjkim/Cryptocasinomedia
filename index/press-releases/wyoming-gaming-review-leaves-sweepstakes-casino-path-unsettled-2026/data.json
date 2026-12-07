@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/data.json",
+  "title": "Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled — CryptoCasinoMedia",
+  "description": "Wyoming sweepstakes casinos remain under review after lawmakers weighed a ban against regulation, with no vote and no change to their legal status.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/wyoming-sweepstakes-gaming-review.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled",
+        "description": "Wyoming sweepstakes casinos remain under review after lawmakers weighed a ban against regulation, with no vote and no change to their legal status.",
+        "datePublished": "2026-10-08T08:11:28Z",
+        "dateModified": "2026-10-08T08:11:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/wyoming-sweepstakes-gaming-review.webp?v=3",
+          "caption": "Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Wyoming’s Select Committee on Gaming reviewed competing proposals to ban sweepstakes casinos or authorize them under regulation during meetings in Rock Springs on October 5-6, leaving the state’s approach unresolved. The committee reported no vote, and its review did not immediately change the platforms’ legal status; the work could help shape gambling legislation for the 2027 session. The proposals set out sharply different approaches. One would expand Wyoming’s professional gambling laws to prohibit online casinos and sweepstakes gaming, bringing casino-style online activity within a ban. The competing draft would authorize sweepstakes gaming within a regulated legal framework. Rather than prohibit the model, that approach would create rules under which operators could offer it. That leaves lawmakers with a fundamental policy choice: expressly outlaw sweepstakes casinos or establish a framework for them. The committee has not chosen between those options, and the available account does not establish that either draft has advanced. For operators, the distinction is material. Prohibition and authorization would produce very different conditions for market access in Wyoming, but the October review was a discussion of competing drafts, not a decision that settles which path the state will take. Wyoming Gaming Commission Executive Director Nick Larramendy presented information about how sweepstakes gaming works as committee members considered the issue. The review also included opportunities for public comment, giving residents and stakeholders a route to contribute to the discussion.",
+        "dateline": "2026-10-08 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wyoming’s Select Committee on Gaming reviewed competing proposals to ban sweepstakes casinos or authorize them under regulation during meetings in Rock Springs on October 5-6, leaving the state’s approach unresolved. The committee reported no vote, and its review did not immediately change the platforms’ legal status; the work could help shape gambling legislation for the 2027 session."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposals set out sharply different approaches. One would expand Wyoming’s professional gambling laws to prohibit online casinos and sweepstakes gaming, bringing casino-style online activity within a ban."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled",
+            "item": "https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-30441922",
+    "slug": "wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026",
+    "title": "Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled",
+    "publishedAt": "2026-10-08T08:11:28Z",
+    "modifiedAt": "2026-10-08T08:11:28Z",
+    "dateline": "2026-10-08 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/08/wyoming-sweepstakes-casinos/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/wyoming-sweepstakes-gaming-review.webp?v=3",
+    "excerpt": "Wyoming sweepstakes casinos remain under review after lawmakers weighed a ban against regulation, with no vote and no change to their legal status.",
+    "lede": "Wyoming’s Select Committee on Gaming reviewed competing proposals to ban sweepstakes casinos or authorize them under regulation during meetings in Rock Springs on October 5-6, leaving the state’s approach unresolved. The committee reported no vote, and its review did not immediately change the platforms’ legal status; the work could help shape gambling legislation for the 2027 session.",
+    "body": [
+      "Wyoming’s Select Committee on Gaming reviewed competing proposals to ban sweepstakes casinos or authorize them under regulation during meetings in Rock Springs on October 5-6, leaving the state’s approach unresolved. The committee reported no vote, and its review did not immediately change the platforms’ legal status; the work could help shape gambling legislation for the 2027 session.",
+      "The proposals set out sharply different approaches. One would expand Wyoming’s professional gambling laws to prohibit online casinos and sweepstakes gaming, bringing casino-style online activity within a ban.",
+      "The competing draft would authorize sweepstakes gaming within a regulated legal framework. Rather than prohibit the model, that approach would create rules under which operators could offer it.",
+      "That leaves lawmakers with a fundamental policy choice: expressly outlaw sweepstakes casinos or establish a framework for them. The committee has not chosen between those options, and the available account does not establish that either draft has advanced.",
+      "For operators, the distinction is material. Prohibition and authorization would produce very different conditions for market access in Wyoming, but the October review was a discussion of competing drafts, not a decision that settles which path the state will take.",
+      "Wyoming Gaming Commission Executive Director Nick Larramendy presented information about how sweepstakes gaming works as committee members considered the issue. The review also included opportunities for public comment, giving residents and stakeholders a route to contribute to the discussion."
+    ]
+  }
+}

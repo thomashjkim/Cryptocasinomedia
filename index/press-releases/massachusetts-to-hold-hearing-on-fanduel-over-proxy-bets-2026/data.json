@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/data.json",
+  "title": "Massachusetts to hold hearing on FanDuel over proxy bets — CryptoCasinoMedia",
+  "description": "The commission is examining 22 wagers totalling US$21,800 that Simmons placed through another person, which Massachusetts rules prohibit.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/413dc815-319e-4376-9c35-061fe6438d74.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts to hold hearing on FanDuel over proxy bets",
+        "description": "The commission is examining 22 wagers totalling US$21,800 that Simmons placed through another person, which Massachusetts rules prohibit.",
+        "datePublished": "2026-11-09T13:34:14Z",
+        "dateModified": "2026-11-09T13:34:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/413dc815-319e-4376-9c35-061fe6438d74.jpg?v=3",
+          "caption": "Massachusetts to hold hearing on FanDuel over proxy bets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The commission is examining 22 wagers totalling US$21,800 that Simmons placed through another person, which Massachusetts rules prohibit. U.S.- The Massachusetts Gaming Commission (MGC) will hold an adjudicatory hearing to consider enforcement action against FanDuel after media personality Bill Simmons placed US$21,800 in bets through another person. The commission approved the hearing following an investigation into 22 wagers made between August 7 and 19 in alleged breach of state regulations and the operator’s rules, which prohibit proxy betting . According to Zachary Mercer of the MGC’s Investigations Enforcement Bureau (IEB), the bets were placed over three days and totalled US$21,800. The case emerged after Simmons acknowledged on his August 30 podcast that he had asked his daughter’s boyfriend to place bets on his behalf . Simmons said he was in California at the time and wanted to wager on UCLA and Houston Texans futures through his Massachusetts FanDuel account. “I let Hank log into my FanDuel as me. I get the code to make sure it’s me to my phone. I give him the code. He logs in,” Simmons said on the podcast, adding that the experience had been “the closest I’ve ever felt to Hank”. FanDuel reported the incident to the MGC the following day and voided the wagers. It said it took action against the account but did not disclose what measures it had applied. The MGC addressed three additional compliance matters involving Fanatics Sportsbook and BetMGM . Fanatics had allowed 71 customers to generate and share 102 referral bonus links, while also failing to notify 132 customers that their accounts had been restricted between July 29 and September 7. The commission asked the IEB to investigate the referral-link issue further. In the account-restriction case, it requested additional information and voted to hold an adjudicatory hearing.",
+        "dateline": "2026-11-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "FanDuel",
+            "sameAs": "https://www.fanduel.com/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The commission is examining 22 wagers totalling US$21,800 that Simmons placed through another person, which Massachusetts rules prohibit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Massachusetts Gaming Commission (MGC) will hold an adjudicatory hearing to consider enforcement action against FanDuel after media personality Bill Simmons placed US$21,800 in bets through another person. The commission approved the hearing following an investigation into 22 wagers made between August 7 and 19 in alleged breach of state regulations and the operator’s rules, which prohibit proxy betting ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts to hold hearing on FanDuel over proxy bets",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16243463",
+    "slug": "massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026",
+    "title": "Massachusetts to hold hearing on FanDuel over proxy bets",
+    "publishedAt": "2026-11-09T13:34:14Z",
+    "modifiedAt": "2026-11-09T13:34:14Z",
+    "dateline": "2026-11-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/massachusetts-fanduel-simmons-proxy-betting-hearing",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/413dc815-319e-4376-9c35-061fe6438d74.jpg?v=3",
+    "excerpt": "The commission is examining 22 wagers totalling US$21,800 that Simmons placed through another person, which Massachusetts rules prohibit.",
+    "lede": "The commission is examining 22 wagers totalling US$21,800 that Simmons placed through another person, which Massachusetts rules prohibit.",
+    "body": [
+      "The commission is examining 22 wagers totalling US$21,800 that Simmons placed through another person, which Massachusetts rules prohibit.",
+      "U.S.- The Massachusetts Gaming Commission (MGC) will hold an adjudicatory hearing to consider enforcement action against FanDuel after media personality Bill Simmons placed US$21,800 in bets through another person. The commission approved the hearing following an investigation into 22 wagers made between August 7 and 19 in alleged breach of state regulations and the operator’s rules, which prohibit proxy betting .",
+      "According to Zachary Mercer of the MGC’s Investigations Enforcement Bureau (IEB), the bets were placed over three days and totalled US$21,800.",
+      "The case emerged after Simmons acknowledged on his August 30 podcast that he had asked his daughter’s boyfriend to place bets on his behalf . Simmons said he was in California at the time and wanted to wager on UCLA and Houston Texans futures through his Massachusetts FanDuel account.",
+      "“I let Hank log into my FanDuel as me. I get the code to make sure it’s me to my phone. I give him the code. He logs in,” Simmons said on the podcast, adding that the experience had been “the closest I’ve ever felt to Hank”. FanDuel reported the incident to the MGC the following day and voided the wagers. It said it took action against the account but did not disclose what measures it had applied.",
+      "The MGC addressed three additional compliance matters involving Fanatics Sportsbook and BetMGM . Fanatics had allowed 71 customers to generate and share 102 referral bonus links, while also failing to notify 132 customers that their accounts had been restricted between July 29 and September 7. The commission asked the IEB to investigate the referral-link issue further. In the account-restriction case, it requested additional information and voted to hold an adjudicatory hearing."
+    ]
+  }
+}

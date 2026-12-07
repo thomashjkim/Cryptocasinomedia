@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/after-house-hearing-cftc-refreshes-prediction-markets-on-self-certification-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/after-house-hearing-cftc-refreshes-prediction-markets-on-self-certification-2026/data.json",
+  "title": "After House Hearing, CFTC Refreshes Prediction Markets on Self-Certification — CryptoCasinoMedia",
+  "description": "Some prediction markets do not follow ‘core principles’ when introducing new contracts, agency advises. Last week’s hearing by a House subcommittee on prediction markets may not lead to legislation coming from the House Agriculture Committee, but it’s already ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/House-Ag-1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/after-house-hearing-cftc-refreshes-prediction-markets-on-self-certification-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "After House Hearing, CFTC Refreshes Prediction Markets on Self-Certification",
+        "description": "Some prediction markets do not follow ‘core principles’ when introducing new contracts, agency advises. Last week’s hearing by a House subcommittee on prediction markets may not lead to legislation coming from the House Agriculture Committee, but it’s already ",
+        "datePublished": "2026-07-27T20:53:37Z",
+        "dateModified": "2026-07-27T20:53:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/after-house-hearing-cftc-refreshes-prediction-markets-on-self-certification-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/House-Ag-1200.jpg?v=3",
+          "caption": "After House Hearing, CFTC Refreshes Prediction Markets on Self-Certification",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Some prediction markets do not follow ‘core principles’ when introducing new contracts, agency advises. Last week’s hearing by a House subcommittee on prediction markets may not lead to legislation coming from the House Agriculture Committee, but it’s already having an impact. Late Friday, the U.S. Commodity Futures Trading Commission put forth an advisory to prediction market operators reiterating the steps they must follow in self-certifying event contracts. The six-page memo sent by Duncan Hennes , the commission’s acting director in the Division of Market Oversight, said staff within the division have noticed a trend of operators submitting a template for contracts for multiple markets that use different sources for grading. “This practice hampers DMO’s ability to determine whether a (designated contract market) has supplied all information, explanation, and analysis required under Commission Regulation (section) 40.2 and has adequately evaluated the settlement methodology, data sources, and core-principles compliance of all permutations of the contract the DCM intends to list,” the memo stated. “Further, it prevents market participants from accessing and evaluating such information.” Friday’s memo comes more than four months after the CFTC issued an advisory to operators that they need to adhere to the nearly two dozen core principles listed in the Commodity Exchange Act . Those principles include offering contracts that can’t be easily manipulated and mandating operators develop rules that “promote fair and equitable trading.” The topic of self-certification came up during last Tuesday’s House Agriculture Subcommittee on Commodity Markets, Digital Assets, and Rural Development hearing.",
+        "dateline": "2026-07-27 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some prediction markets do not follow ‘core principles’ when introducing new contracts, agency advises."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last week’s hearing by a House subcommittee on prediction markets may not lead to legislation coming from the House Agriculture Committee, but it’s already having an impact."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "After House Hearing, CFTC Refreshes Prediction Markets on Self-Certification",
+            "item": "https://cryptocasinomedia.com/press-releases/after-house-hearing-cftc-refreshes-prediction-markets-on-self-certification-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-90972135",
+    "slug": "after-house-hearing-cftc-refreshes-prediction-markets-on-self-certification-2026",
+    "title": "After House Hearing, CFTC Refreshes Prediction Markets on Self-Certification",
+    "publishedAt": "2026-07-27T20:53:37Z",
+    "modifiedAt": "2026-07-27T20:53:37Z",
+    "dateline": "2026-07-27 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/178925/after-house-hearing-cftc-prediction-markets-refresher-self-certification",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/House-Ag-1200.jpg?v=3",
+    "excerpt": "Some prediction markets do not follow ‘core principles’ when introducing new contracts, agency advises. Last week’s hearing by a House subcommittee on prediction markets may not lead to legislation coming from the House Agriculture Committee, but it’s already ",
+    "lede": "Some prediction markets do not follow ‘core principles’ when introducing new contracts, agency advises.",
+    "body": [
+      "Some prediction markets do not follow ‘core principles’ when introducing new contracts, agency advises.",
+      "Last week’s hearing by a House subcommittee on prediction markets may not lead to legislation coming from the House Agriculture Committee, but it’s already having an impact.",
+      "Late Friday, the U.S. Commodity Futures Trading Commission put forth an advisory to prediction market operators reiterating the steps they must follow in self-certifying event contracts. The six-page memo sent by Duncan Hennes , the commission’s acting director in the Division of Market Oversight, said staff within the division have noticed a trend of operators submitting a template for contracts for multiple markets that use different sources for grading.",
+      "“This practice hampers DMO’s ability to determine whether a (designated contract market) has supplied all information, explanation, and analysis required under Commission Regulation (section) 40.2 and has adequately evaluated the settlement methodology, data sources, and core-principles compliance of all permutations of the contract the DCM intends to list,” the memo stated. “Further, it prevents market participants from accessing and evaluating such information.”",
+      "Friday’s memo comes more than four months after the CFTC issued an advisory to operators that they need to adhere to the nearly two dozen core principles listed in the Commodity Exchange Act . Those principles include offering contracts that can’t be easily manipulated and mandating operators develop rules that “promote fair and equitable trading.”",
+      "The topic of self-certification came up during last Tuesday’s House Agriculture Subcommittee on Commodity Markets, Digital Assets, and Rural Development hearing."
+    ]
+  }
+}

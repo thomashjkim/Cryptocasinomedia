@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kambi-puts-network-data-at-the-heart-of-its-sportsbook-advantage-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-puts-network-data-at-the-heart-of-its-sportsbook-advantage-2026/data.json",
+  "title": "Kambi puts network data at the heart of its sportsbook advantage — CryptoCasinoMedia",
+  "description": "Kambi is looking to turn the scale of its sportsbook network into a competitive advantage for its operator partners, with data from billions of bets informing pricing, risk management and product development. Following the launch of its updated brand and new t",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Kambi-video.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kambi-puts-network-data-at-the-heart-of-its-sportsbook-advantage-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kambi puts network data at the heart of its sportsbook advantage",
+        "description": "Kambi is looking to turn the scale of its sportsbook network into a competitive advantage for its operator partners, with data from billions of bets informing pricing, risk management and product development. Following the launch of its updated brand and new t",
+        "datePublished": "2026-09-22T07:59:32Z",
+        "dateModified": "2026-09-22T07:59:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kambi-puts-network-data-at-the-heart-of-its-sportsbook-advantage-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Kambi-video.webp?v=3",
+          "caption": "Kambi puts network data at the heart of its sportsbook advantage",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kambi is looking to turn the scale of its sportsbook network into a competitive advantage for its operator partners, with data from billions of bets informing pricing, risk management and product development. Following the launch of its updated brand and new tagline, “Powerful Network. Proven Edge.”, Kambi’s Chief Product Officer Erik Lödgberg says its network of more than 70 partners provides a depth of betting intelligence that can strengthen the sportsbook experience across the entire ecosystem. Lödgberg told SBC News that every bet placed across its network contributes valuable information that can be used to sharpen pricing and risk management. That data allows Kambi to improve margins while also giving its partners greater flexibility in the sportsbook product, including the ability to offer a wider range of combinations and betting options while maintaining profitability. The value of the network also extends beyond trading, with player behaviour providing insight into what customers want and where the next opportunities for sportsbook product development may lie. Kambi’s network effect is based on the idea that every new partner contributes additional data, which can then improve the sportsbook experience for the wider network. “When a new partner joins, they come with their player base, market conditions and betting patterns,” Lödgberg explained. “That data joins our pool and sharpens across the chain, the pricing, risk and product.”",
+        "dateline": "2026-09-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kambi is looking to turn the scale of its sportsbook network into a competitive advantage for its operator partners, with data from billions of bets informing pricing, risk management and product development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Following the launch of its updated brand and new tagline, “Powerful Network. Proven Edge.”, Kambi’s Chief Product Officer Erik Lödgberg says its network of more than 70 partners provides a depth of betting intelligence that can strengthen the sportsbook experience across the entire ecosystem."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kambi puts network data at the heart of its sportsbook advantage",
+            "item": "https://cryptocasinomedia.com/press-releases/kambi-puts-network-data-at-the-heart-of-its-sportsbook-advantage-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18328691",
+    "slug": "kambi-puts-network-data-at-the-heart-of-its-sportsbook-advantage-2026",
+    "title": "Kambi puts network data at the heart of its sportsbook advantage",
+    "publishedAt": "2026-09-22T07:59:32Z",
+    "modifiedAt": "2026-09-22T07:59:32Z",
+    "dateline": "2026-09-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/09/22/kambi-network-data-adv/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Kambi-video.webp?v=3",
+    "excerpt": "Kambi is looking to turn the scale of its sportsbook network into a competitive advantage for its operator partners, with data from billions of bets informing pricing, risk management and product development. Following the launch of its updated brand and new t",
+    "lede": "Kambi is looking to turn the scale of its sportsbook network into a competitive advantage for its operator partners, with data from billions of bets informing pricing, risk management and product development.",
+    "body": [
+      "Kambi is looking to turn the scale of its sportsbook network into a competitive advantage for its operator partners, with data from billions of bets informing pricing, risk management and product development.",
+      "Following the launch of its updated brand and new tagline, “Powerful Network. Proven Edge.”, Kambi’s Chief Product Officer Erik Lödgberg says its network of more than 70 partners provides a depth of betting intelligence that can strengthen the sportsbook experience across the entire ecosystem.",
+      "Lödgberg told SBC News that every bet placed across its network contributes valuable information that can be used to sharpen pricing and risk management. That data allows Kambi to improve margins while also giving its partners greater flexibility in the sportsbook product, including the ability to offer a wider range of combinations and betting options while maintaining profitability.",
+      "The value of the network also extends beyond trading, with player behaviour providing insight into what customers want and where the next opportunities for sportsbook product development may lie.",
+      "Kambi’s network effect is based on the idea that every new partner contributes additional data, which can then improve the sportsbook experience for the wider network.",
+      "“When a new partner joins, they come with their player base, market conditions and betting patterns,” Lödgberg explained. “That data joins our pool and sharpens across the chain, the pricing, risk and product.”"
+    ]
+  }
+}

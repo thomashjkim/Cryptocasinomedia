@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/data.json",
+  "title": "Relax Gaming launches JPX, a new side-bet jackpot solution — CryptoCasinoMedia",
+  "description": "A fully customisable jackpot layer that presents operators with an additional revenue stream across existing game portfolios.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/image001.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Relax Gaming launches JPX, a new side-bet jackpot solution",
+        "description": "A fully customisable jackpot layer that presents operators with an additional revenue stream across existing game portfolios.",
+        "datePublished": "2026-09-01T09:36:21Z",
+        "dateModified": "2026-09-01T09:36:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/image001.png?v=3",
+          "caption": "Relax Gaming launches JPX, a new side-bet jackpot solution",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "A fully customisable jackpot layer that presents operators with an additional revenue stream across existing game portfolios. Press release.- Relax Gaming has launched JPX , a jackpot solution that gives operators a new gamification tool through an optional side-bet across their existing casino offerings. Using established integrations for swift delivery, operators can customise their own branded jackpot experience , adjusting name, colours, fonts, and the all-important RTP, giving them control over their jackpot experience while Relax provides the technology and modelling expertise. JPX features a dynamic information ribbon that highlights approaching must-fall jackpot levels and provides clear calls to action, adding an extra layer of excitement, anticipation, and engagement alongside their favourite games. Flexible opt-in tiers give players a choice in how they participate, with contribution levels designed to cater to all player profiles. Future developments planned for JPX include free bets and community jackpots , with further enhancements expected as the product evolves with the market needs. Martin Stålros , chief executive officer at Relax Gaming , said: “JPX has been a long time in the making, and we’re excited to bring it to market. We wanted to create a jackpot experience that gives operators more control over how jackpot play fits into their existing casino offering, while giving players another reason to engage with the games they already love.",
+        "dateline": "2026-09-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A fully customisable jackpot layer that presents operators with an additional revenue stream across existing game portfolios."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Relax Gaming has launched JPX , a jackpot solution that gives operators a new gamification tool through an optional side-bet across their existing casino offerings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Relax Gaming launches JPX, a new side-bet jackpot solution",
+            "item": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58995342",
+    "slug": "relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026",
+    "title": "Relax Gaming launches JPX, a new side-bet jackpot solution",
+    "publishedAt": "2026-09-01T09:36:21Z",
+    "modifiedAt": "2026-09-01T09:36:21Z",
+    "dateline": "2026-09-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/image001.png?v=3",
+    "excerpt": "A fully customisable jackpot layer that presents operators with an additional revenue stream across existing game portfolios.",
+    "lede": "A fully customisable jackpot layer that presents operators with an additional revenue stream across existing game portfolios.",
+    "body": [
+      "A fully customisable jackpot layer that presents operators with an additional revenue stream across existing game portfolios.",
+      "Press release.- Relax Gaming has launched JPX , a jackpot solution that gives operators a new gamification tool through an optional side-bet across their existing casino offerings.",
+      "Using established integrations for swift delivery, operators can customise their own branded jackpot experience , adjusting name, colours, fonts, and the all-important RTP, giving them control over their jackpot experience while Relax provides the technology and modelling expertise.",
+      "JPX features a dynamic information ribbon that highlights approaching must-fall jackpot levels and provides clear calls to action, adding an extra layer of excitement, anticipation, and engagement alongside their favourite games. Flexible opt-in tiers give players a choice in how they participate, with contribution levels designed to cater to all player profiles.",
+      "Future developments planned for JPX include free bets and community jackpots , with further enhancements expected as the product evolves with the market needs.",
+      "Martin Stålros , chief executive officer at Relax Gaming , said: “JPX has been a long time in the making, and we’re excited to bring it to market. We wanted to create a jackpot experience that gives operators more control over how jackpot play fits into their existing casino offering, while giving players another reason to engage with the games they already love."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/data.json",
+  "title": "EGBA members collective gaming revenue up 34% in 2025, RTP drops as margin grows — CryptoCasinoMedia",
+  "description": "Active customer accounts increased 13% in 2025 to 43.8 million. This marked a 47% increase from 2021.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/04/d52aad-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGBA members collective gaming revenue up 34% in 2025, RTP drops as margin grows",
+        "description": "Active customer accounts increased 13% in 2025 to 43.8 million. This marked a 47% increase from 2021.",
+        "datePublished": "2026-07-10T10:32:51Z",
+        "dateModified": "2026-07-10T10:32:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/04/d52aad-scaled.jpg?v=3",
+          "caption": "EGBA members collective gaming revenue up 34% in 2025, RTP drops as margin grows",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Members of the European Gaming and Betting Association (EGBA) accounted for approximately 30% of European online gross gaming revenue (GGR) in 2025, the association reported in its 2026 Annual Activity Report 2026 . The annual report presented an overview of regulatory developments and aggregated market data from its members throughout 2025. Members include Bet365, Entain, Betsson Group, Evoke, FDJ United, Flutter, LeoVegas, Super Technologies and Tipico as of this year. EGBA members collectively held 401 online licences across 22 jurisdictions, marking a 25% increase from 321 licences in 2024. EGBA members’ aggregated data highlighted substantial growth in 2025. A total combined online GGR of €18 billion ($20.6 billion) was up 34% on the previous year, while €275.3 billion in stakes were placed – a 28% rise year-on-year.. Casino games accounted for 48% of GGR, sports betting 46%, poker 3% and other categories (including bingo, virtual betting, esports and event betting) 3%. Pre-match betting comprised 63% of sports GGR, with in-play betting at 37%.",
+        "dateline": "2026-07-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Members of the European Gaming and Betting Association (EGBA) accounted for approximately 30% of European online gross gaming revenue (GGR) in 2025, the association reported in its 2026 Annual Activity Report 2026 ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The annual report presented an overview of regulatory developments and aggregated market data from its members throughout 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGBA members collective gaming revenue up 34% in 2025, RTP drops as margin grows",
+            "item": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34194003",
+    "slug": "egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026",
+    "title": "EGBA members collective gaming revenue up 34% in 2025, RTP drops as margin grows",
+    "publishedAt": "2026-07-10T10:32:51Z",
+    "modifiedAt": "2026-07-10T10:32:51Z",
+    "dateline": "2026-07-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/egba-members-collective-gaming-revenue-up-34-year-on-year-2025/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/04/d52aad-scaled.jpg?v=3",
+    "excerpt": "Active customer accounts increased 13% in 2025 to 43.8 million. This marked a 47% increase from 2021.",
+    "lede": "Members of the European Gaming and Betting Association (EGBA) accounted for approximately 30% of European online gross gaming revenue (GGR) in 2025, the association reported in its 2026 Annual Activity Report 2026 .",
+    "body": [
+      "Members of the European Gaming and Betting Association (EGBA) accounted for approximately 30% of European online gross gaming revenue (GGR) in 2025, the association reported in its 2026 Annual Activity Report 2026 .",
+      "The annual report presented an overview of regulatory developments and aggregated market data from its members throughout 2025.",
+      "Members include Bet365, Entain, Betsson Group, Evoke, FDJ United, Flutter, LeoVegas, Super Technologies and Tipico as of this year.",
+      "EGBA members collectively held 401 online licences across 22 jurisdictions, marking a 25% increase from 321 licences in 2024.",
+      "EGBA members’ aggregated data highlighted substantial growth in 2025. A total combined online GGR of €18 billion ($20.6 billion) was up 34% on the previous year, while €275.3 billion in stakes were placed – a 28% rise year-on-year..",
+      "Casino games accounted for 48% of GGR, sports betting 46%, poker 3% and other categories (including bingo, virtual betting, esports and event betting) 3%. Pre-match betting comprised 63% of sports GGR, with in-play betting at 37%."
+    ]
+  }
+}

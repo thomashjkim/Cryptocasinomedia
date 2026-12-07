@@ -1,0 +1,177 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/florida-poker-player-arrested-for-allegedly-running-illegal-sports-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-poker-player-arrested-for-allegedly-running-illegal-sports-betting-2026/data.json",
+  "title": "Florida poker player arrested for allegedly running illegal sports betting — CryptoCasinoMedia",
+  "description": "Devon Alexander Shalmi is accused of running Allgames365.com.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/8716672f-94ab-4fa0-8dec-1c27417f62fb.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/florida-poker-player-arrested-for-allegedly-running-illegal-sports-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Florida poker player arrested for allegedly running illegal sports betting",
+        "description": "Devon Alexander Shalmi is accused of running Allgames365.com.",
+        "datePublished": "2026-09-14T10:26:08Z",
+        "dateModified": "2026-09-14T10:26:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/florida-poker-player-arrested-for-allegedly-running-illegal-sports-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/8716672f-94ab-4fa0-8dec-1c27417f62fb.jpg?v=3",
+          "caption": "Florida poker player arrested for allegedly running illegal sports betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Devon Alexander Shalmi is accused of running Allgames365.com. US.- Devon Alexander Shalmi, a 42-year-old poker player from Boca Raton, was arrested on September 8 in connection with the alleged operation of Allgames365.com. He faces charges of bookmaking, conspiracy to commit bookmaking, money laundering, conspiracy to engage in money laundering, concealment, unlawful use of a two-way communication device, and running a gambling house. Detectives say a confidential informant said Shalmi was distributing betting accounts, establishing credit limits, and collecting debts. Officers conducted 30 undercover operations and were given Allgames365.com accounts, which Shalmi is alleged to have handled over encrypted apps, including Telegram, with wins and losses settled through Zelle, Venmo, Cash App, bank wires and cash. More than $3m was allegedly traced to ILSJSF Solutions, a Boca Raton firm. Detectives also met Shalmi in person to swap cash, including at a pickleball club in Deerfield Beach and outside Seminole Coconut Creek Casino. The next hearing will be held on October 10. See also: Florida attorney general sues Stake and VGW over sweepstakes casinos",
+        "dateline": "2026-09-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Florida",
+            "sameAs": "https://en.wikipedia.org/wiki/Florida"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Devon Alexander Shalmi is accused of running Allgames365.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Devon Alexander Shalmi, a 42-year-old poker player from Boca Raton, was arrested on September 8 in connection with the alleged operation of Allgames365.com. He faces charges of bookmaking, conspiracy to commit bookmaking, money laundering, conspiracy to engage in money laundering, concealment, unlawful use of a two-way communication device, and running a gambling house."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Florida poker player arrested for allegedly running illegal sports betting",
+            "item": "https://cryptocasinomedia.com/press-releases/florida-poker-player-arrested-for-allegedly-running-illegal-sports-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65651567",
+    "slug": "florida-poker-player-arrested-for-allegedly-running-illegal-sports-betting-2026",
+    "title": "Florida poker player arrested for allegedly running illegal sports betting",
+    "publishedAt": "2026-09-14T10:26:08Z",
+    "modifiedAt": "2026-09-14T10:26:08Z",
+    "dateline": "2026-09-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/florida-poker-player-held-on-3m-bond-after-illegal-bookmaking-arrest",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/8716672f-94ab-4fa0-8dec-1c27417f62fb.jpg?v=3",
+    "excerpt": "Devon Alexander Shalmi is accused of running Allgames365.com.",
+    "lede": "Devon Alexander Shalmi is accused of running Allgames365.com.",
+    "body": [
+      "Devon Alexander Shalmi is accused of running Allgames365.com.",
+      "US.- Devon Alexander Shalmi, a 42-year-old poker player from Boca Raton, was arrested on September 8 in connection with the alleged operation of Allgames365.com. He faces charges of bookmaking, conspiracy to commit bookmaking, money laundering, conspiracy to engage in money laundering, concealment, unlawful use of a two-way communication device, and running a gambling house.",
+      "Detectives say a confidential informant said Shalmi was distributing betting accounts, establishing credit limits, and collecting debts. Officers conducted 30 undercover operations and were given Allgames365.com accounts, which Shalmi is alleged to have handled over encrypted apps, including Telegram, with wins and losses settled through Zelle, Venmo, Cash App, bank wires and cash.",
+      "More than $3m was allegedly traced to ILSJSF Solutions, a Boca Raton firm. Detectives also met Shalmi in person to swap cash, including at a pickleball club in Deerfield Beach and outside Seminole Coconut Creek Casino. The next hearing will be held on October 10.",
+      "See also: Florida attorney general sues Stake and VGW over sweepstakes casinos"
+    ]
+  }
+}

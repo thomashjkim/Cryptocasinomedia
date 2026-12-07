@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egt-philippines-regional-director-mariana-manchina-has-been-named-rising-star-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-philippines-regional-director-mariana-manchina-has-been-named-rising-star-2026/data.json",
+  "title": "EGT Philippines’ Regional Director Mariana Manchina has been named “Rising Star” at the 2026 IAG Academy IR Awards — CryptoCasinoMedia",
+  "description": "Mariana Manchina, Regional Director of EGT Philippines, has been named “Rising Star” at the 2026 IAG Academy IR Awards in recognition of her leadership in the Asia-Pacific gaming sector.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/egt_best_igaming_supplier_2026_focusgaming_1200x800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egt-philippines-regional-director-mariana-manchina-has-been-named-rising-star-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGT Philippines’ Regional Director Mariana Manchina has been named “Rising Star” at the 2026 IAG Academy IR Awards",
+        "description": "Mariana Manchina, Regional Director of EGT Philippines, has been named “Rising Star” at the 2026 IAG Academy IR Awards in recognition of her leadership in the Asia-Pacific gaming sector.",
+        "datePublished": "2026-09-18T06:16:40Z",
+        "dateModified": "2026-09-18T06:16:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egt-philippines-regional-director-mariana-manchina-has-been-named-rising-star-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/egt_best_igaming_supplier_2026_focusgaming_1200x800.jpg?v=3",
+          "caption": "EGT Philippines’ Regional Director Mariana Manchina has been named “Rising Star” at the 2026 IAG Academy IR Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Mariana Manchina, Regional Director of EGT Philippines, has been named “Rising Star” at the 2026 IAG Academy IR Awards in recognition of her leadership in the Asia-Pacific gaming sector. Press release.- Mariana Manchina , regional director of EGT Philippines, received well-deserved recognition at the 2026 IAG Academy IR Awards . At a lavish ceremony held on September 15, she has been acknowledged as a “Rising Star” , joining the Hall of Fame of the competition, which honours individuals who have made outstanding contributions to the gaming industry in the Asia-Pacific region. This distinction highlights Ms Manchina’s exceptional leadership qualities, thanks to which EGT has established itself as a preferred provider of gaming solutions for numerous key players across Asia. She commented: “I am very proud to take this accolade. I would like to congratulate the other winners and thank the organisers of the event, our clients and partners, without whose invaluable support our success tonight would not have been possible. Last but not least, I extend my heartfelt gratitude to my incredible colleagues, together with whom we have accomplished all these achievements.” In addition, EGT Digital has also been recognised at the ceremony. It won the accolade in the Best iGaming Supplier category in acknowledgement of its extensive portfolio of igaming solutions, which includes its modular platform X-Nave and the in-house developed casino games. Earlier this year, EGT Philippines obtained Game Aggregator and Game Content Provider licences from the Philippine regulator PAGCOR, enabling it to supply EGT Digital’s products to licensed operators in the country—an important step that significantly expands its reach into this high-potential market and the region as a whole. The IAG Academy IR Awards are held annually as part of IAG Expo. This year’s edition presented awards across a total of 26 industry categories and 3 special Hall of Fame categories, once again cementing its status as one of the most prestigious competitions in the gaming industry.",
+        "dateline": "2026-09-18 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mariana Manchina, Regional Director of EGT Philippines, has been named “Rising Star” at the 2026 IAG Academy IR Awards in recognition of her leadership in the Asia-Pacific gaming sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Mariana Manchina , regional director of EGT Philippines, received well-deserved recognition at the 2026 IAG Academy IR Awards . At a lavish ceremony held on September 15, she has been acknowledged as a “Rising Star” , joining the Hall of Fame of the competition, which honours individuals who have made outstanding contributions to the gaming industry in the Asia-Pacific region."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGT Philippines’ Regional Director Mariana Manchina has been named “Rising Star” at the 2026 IAG Academy IR Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/egt-philippines-regional-director-mariana-manchina-has-been-named-rising-star-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56097549",
+    "slug": "egt-philippines-regional-director-mariana-manchina-has-been-named-rising-star-2026",
+    "title": "EGT Philippines’ Regional Director Mariana Manchina has been named “Rising Star” at the 2026 IAG Academy IR Awards",
+    "publishedAt": "2026-09-18T06:16:40Z",
+    "modifiedAt": "2026-09-18T06:16:40Z",
+    "dateline": "2026-09-18 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/egt-philippines-regional-director-mariana-manchina-has-been-named-rising-star-at-the-2026-iag-academy-ir-awards",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/egt_best_igaming_supplier_2026_focusgaming_1200x800.jpg?v=3",
+    "excerpt": "Mariana Manchina, Regional Director of EGT Philippines, has been named “Rising Star” at the 2026 IAG Academy IR Awards in recognition of her leadership in the Asia-Pacific gaming sector.",
+    "lede": "Mariana Manchina, Regional Director of EGT Philippines, has been named “Rising Star” at the 2026 IAG Academy IR Awards in recognition of her leadership in the Asia-Pacific gaming sector.",
+    "body": [
+      "Mariana Manchina, Regional Director of EGT Philippines, has been named “Rising Star” at the 2026 IAG Academy IR Awards in recognition of her leadership in the Asia-Pacific gaming sector.",
+      "Press release.- Mariana Manchina , regional director of EGT Philippines, received well-deserved recognition at the 2026 IAG Academy IR Awards . At a lavish ceremony held on September 15, she has been acknowledged as a “Rising Star” , joining the Hall of Fame of the competition, which honours individuals who have made outstanding contributions to the gaming industry in the Asia-Pacific region.",
+      "This distinction highlights Ms Manchina’s exceptional leadership qualities, thanks to which EGT has established itself as a preferred provider of gaming solutions for numerous key players across Asia. She commented: “I am very proud to take this accolade. I would like to congratulate the other winners and thank the organisers of the event, our clients and partners, without whose invaluable support our success tonight would not have been possible. Last but not least, I extend my heartfelt gratitude to my incredible colleagues, together with whom we have accomplished all these achievements.”",
+      "In addition, EGT Digital has also been recognised at the ceremony. It won the accolade in the Best iGaming Supplier category in acknowledgement of its extensive portfolio of igaming solutions, which includes its modular platform X-Nave and the in-house developed casino games. Earlier this year, EGT Philippines obtained Game Aggregator and Game Content Provider licences from the Philippine regulator PAGCOR, enabling it to supply EGT Digital’s products to licensed operators in the country—an important step that significantly expands its reach into this high-potential market and the region as a whole.",
+      "The IAG Academy IR Awards are held annually as part of IAG Expo. This year’s edition presented awards across a total of 26 industry categories and 3 special Hall of Fame categories, once again cementing its status as one of the most prestigious competitions in the gaming industry."
+    ]
+  }
+}

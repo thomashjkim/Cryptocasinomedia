@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-to-release-documents-relating-to-betting-licensing-pro-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-to-release-documents-relating-to-betting-licensing-pro-2026/data.json",
+  "title": "Brazil finance ministry to release documents relating to betting licensing processes — CryptoCasinoMedia",
+  "description": "The Ministry of Finance’s decision to publish thousands of betting licence documents marks a significant transparency shift for the sector.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/brazil-betting-licensing.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-to-release-documents-relating-to-betting-licensing-pro-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil finance ministry to release documents relating to betting licensing processes",
+        "description": "The Ministry of Finance’s decision to publish thousands of betting licence documents marks a significant transparency shift for the sector.",
+        "datePublished": "2026-06-10T09:18:13Z",
+        "dateModified": "2026-06-10T09:18:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-to-release-documents-relating-to-betting-licensing-pro-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/brazil-betting-licensing.jpg?v=3",
+          "caption": "Brazil finance ministry to release documents relating to betting licensing processes",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Brazil Ministry of Finance will publish all completed processes related to the licensing of commercial operations of fixed-odds betting. More than 25,000 documents will soon be made publicly available on the ministry’s website. The announcement, made by Minister Dario Durigan alongside Daniele Cardoso, the head of the Secretary of Prizes and Betting (SPA) , increases transparency in the regulation of the sector. Minister Durigan stated that the disclosure of the proceedings will represent a new premise in the federal government’s transparency policy. “My commitment, like President Lula’s commitment, is to provide transparency,” Durigan said. “This government is not a government of secrecy, it is not a government that intends to hoard information and withhold information from people. Therefore, in the coming days, all proceedings concerning companies regulated by the SPA that have been concluded, will be widely publicised.” The disclosure of the processes will require prior processing of personal data and information protected by confidentiality. To ensure compliance with data protection legislation, sensitive information will be hidden before the documents are published. According to the ministry, this procedure will ensure preservation of personal data without compromising transparency regarding the analyses carried out by the public administration. The government is releasing access to betting data after having denied it and imposed 100 years of secrecy on the information.",
+        "dateline": "2026-06-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Brazil Ministry of Finance will publish all completed processes related to the licensing of commercial operations of fixed-odds betting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "More than 25,000 documents will soon be made publicly available on the ministry’s website. The announcement, made by Minister Dario Durigan alongside Daniele Cardoso, the head of the Secretary of Prizes and Betting (SPA) , increases transparency in the regulation of the sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil finance ministry to release documents relating to betting licensing processes",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-finance-ministry-to-release-documents-relating-to-betting-licensing-pro-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5155353",
+    "slug": "brazil-finance-ministry-to-release-documents-relating-to-betting-licensing-pro-2026",
+    "title": "Brazil finance ministry to release documents relating to betting licensing processes",
+    "publishedAt": "2026-06-10T09:18:13Z",
+    "modifiedAt": "2026-06-10T09:18:13Z",
+    "dateline": "2026-06-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/licensing/brazil-finance-ministry-documents-betting-licensing-processes/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/brazil-betting-licensing.jpg?v=3",
+    "excerpt": "The Ministry of Finance’s decision to publish thousands of betting licence documents marks a significant transparency shift for the sector.",
+    "lede": "The Brazil Ministry of Finance will publish all completed processes related to the licensing of commercial operations of fixed-odds betting.",
+    "body": [
+      "The Brazil Ministry of Finance will publish all completed processes related to the licensing of commercial operations of fixed-odds betting.",
+      "More than 25,000 documents will soon be made publicly available on the ministry’s website. The announcement, made by Minister Dario Durigan alongside Daniele Cardoso, the head of the Secretary of Prizes and Betting (SPA) , increases transparency in the regulation of the sector.",
+      "Minister Durigan stated that the disclosure of the proceedings will represent a new premise in the federal government’s transparency policy.",
+      "“My commitment, like President Lula’s commitment, is to provide transparency,” Durigan said. “This government is not a government of secrecy, it is not a government that intends to hoard information and withhold information from people. Therefore, in the coming days, all proceedings concerning companies regulated by the SPA that have been concluded, will be widely publicised.”",
+      "The disclosure of the processes will require prior processing of personal data and information protected by confidentiality. To ensure compliance with data protection legislation, sensitive information will be hidden before the documents are published.",
+      "According to the ministry, this procedure will ensure preservation of personal data without compromising transparency regarding the analyses carried out by the public administration. The government is releasing access to betting data after having denied it and imposed 100 years of secrecy on the information."
+    ]
+  }
+}

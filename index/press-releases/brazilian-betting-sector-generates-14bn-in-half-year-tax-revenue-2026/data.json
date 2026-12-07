@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazilian-betting-sector-generates-14bn-in-half-year-tax-revenue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazilian-betting-sector-generates-14bn-in-half-year-tax-revenue-2026/data.json",
+  "title": "Brazilian betting sector generates €1.4bn in half-year tax revenue — CryptoCasinoMedia",
+  "description": "A sharp rise in the betting tax haul shows the sector’s important contribution to state revenue in Brazil.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/442fdcbf-1b78-46cf-b28c-de1922372045.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazilian-betting-sector-generates-14bn-in-half-year-tax-revenue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazilian betting sector generates €1.4bn in half-year tax revenue",
+        "description": "A sharp rise in the betting tax haul shows the sector’s important contribution to state revenue in Brazil.",
+        "datePublished": "2026-08-31T21:43:49Z",
+        "dateModified": "2026-08-31T21:43:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazilian-betting-sector-generates-14bn-in-half-year-tax-revenue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/442fdcbf-1b78-46cf-b28c-de1922372045.jpg?v=3",
+          "caption": "Brazilian betting sector generates €1.4bn in half-year tax revenue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A sharp rise in the betting tax haul shows the sector’s important contribution to state revenue in Brazil. Brazil.- The nascent regulated Brazilian betting industry is facing mounting political hostility, with President Luiz Inácio Lula da Silva calling for a ban on online casino gambling and an opposition Liberal Party deputy now even proposing to prohibit sports betting in Brazil . However, the latest tax figures indicate the importance of the sector’s contributions to the state. Figures from the Federal Revenue Service show that licensed online betting and gaming companies in Brazil paid R$8.7bn (€1.4bn) in taxes between January and June 30 2026. This marks a 76.86 per cent increase compared to the same period in 2025, the first six months of Brazil’s regulated market following its launch on January 1 2025. In that initial six‑month stretch, operators contributed R$4.9bn, while the total tax intake for 2025 reached R$9.95bn under the 12 per cent levy on gross gaming revenue. The market’s rapid expansion has been striking. At launch, 63 licensed firms, both domestic and international, entered Brazil, and the country now ranks as the fourth largest betting market globally in terms of online traffic, according to Blask. Such growth has inevitably drawn political scrutiny. As well as calls for changes in legislation, advertising restrictions are already being tightened. Flavio Bolsonaro, leader of the Liberal Party and son of former president Jair Bolsonaro, is reportedly considering whether to propose a betting ban or severe restrictions in his manifesto for the upcoming elections in October. Despite the political pressure, the government’s fiscal needs are clear. Major projects, including a multi‑billion reais housing reform plan, require substantial funding. This has prompted the administration to accelerate tax increases on betting, with the rate set to rise to 15 per cent next year and 18 per cent by 2028 . Without a regulated betting industry, the government risks losing billions in revenue. Whichever administration takes office after October will face the challenge of balancing public concern and opposition with fiscal necessity.",
+        "dateline": "2026-08-31 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A sharp rise in the betting tax haul shows the sector’s important contribution to state revenue in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil.- The nascent regulated Brazilian betting industry is facing mounting political hostility, with President Luiz Inácio Lula da Silva calling for a ban on online casino gambling and an opposition Liberal Party deputy now even proposing to prohibit sports betting in Brazil . However, the latest tax figures indicate the importance of the sector’s contributions to the state."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazilian betting sector generates €1.4bn in half-year tax revenue",
+            "item": "https://cryptocasinomedia.com/press-releases/brazilian-betting-sector-generates-14bn-in-half-year-tax-revenue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58969827",
+    "slug": "brazilian-betting-sector-generates-14bn-in-half-year-tax-revenue-2026",
+    "title": "Brazilian betting sector generates €1.4bn in half-year tax revenue",
+    "publishedAt": "2026-08-31T21:43:49Z",
+    "modifiedAt": "2026-08-31T21:43:49Z",
+    "dateline": "2026-08-31 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/brazilian-betting-sector-generates-e1-4bn-in-half-year-tax-revenue",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/442fdcbf-1b78-46cf-b28c-de1922372045.jpg?v=3",
+    "excerpt": "A sharp rise in the betting tax haul shows the sector’s important contribution to state revenue in Brazil.",
+    "lede": "A sharp rise in the betting tax haul shows the sector’s important contribution to state revenue in Brazil.",
+    "body": [
+      "A sharp rise in the betting tax haul shows the sector’s important contribution to state revenue in Brazil.",
+      "Brazil.- The nascent regulated Brazilian betting industry is facing mounting political hostility, with President Luiz Inácio Lula da Silva calling for a ban on online casino gambling and an opposition Liberal Party deputy now even proposing to prohibit sports betting in Brazil . However, the latest tax figures indicate the importance of the sector’s contributions to the state.",
+      "Figures from the Federal Revenue Service show that licensed online betting and gaming companies in Brazil paid R$8.7bn (€1.4bn) in taxes between January and June 30 2026. This marks a 76.86 per cent increase compared to the same period in 2025, the first six months of Brazil’s regulated market following its launch on January 1 2025. In that initial six‑month stretch, operators contributed R$4.9bn, while the total tax intake for 2025 reached R$9.95bn under the 12 per cent levy on gross gaming revenue.",
+      "The market’s rapid expansion has been striking. At launch, 63 licensed firms, both domestic and international, entered Brazil, and the country now ranks as the fourth largest betting market globally in terms of online traffic, according to Blask.",
+      "Such growth has inevitably drawn political scrutiny. As well as calls for changes in legislation, advertising restrictions are already being tightened. Flavio Bolsonaro, leader of the Liberal Party and son of former president Jair Bolsonaro, is reportedly considering whether to propose a betting ban or severe restrictions in his manifesto for the upcoming elections in October.",
+      "Despite the political pressure, the government’s fiscal needs are clear. Major projects, including a multi‑billion reais housing reform plan, require substantial funding. This has prompted the administration to accelerate tax increases on betting, with the rate set to rise to 15 per cent next year and 18 per cent by 2028 . Without a regulated betting industry, the government risks losing billions in revenue. Whichever administration takes office after October will face the challenge of balancing public concern and opposition with fiscal necessity."
+    ]
+  }
+}

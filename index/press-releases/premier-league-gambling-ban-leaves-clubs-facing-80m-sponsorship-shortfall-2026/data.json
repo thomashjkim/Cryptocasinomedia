@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/premier-league-gambling-ban-leaves-clubs-facing-80m-sponsorship-shortfall-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/premier-league-gambling-ban-leaves-clubs-facing-80m-sponsorship-shortfall-2026/data.json",
+  "title": "Premier League Gambling Ban Leaves Clubs Facing £80m Sponsorship Shortfall — CryptoCasinoMedia",
+  "description": "An £80 million ($106 million) sponsorship gap looms as Premier League clubs struggle to replace gambling shirt deals ahead of next season. The Premier League’s (EPL) upcoming ban on front-of-shirt gambling sponsorships could see multiple teams starting the 202",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/epl-soccer-ball-goal-net-152498.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/premier-league-gambling-ban-leaves-clubs-facing-80m-sponsorship-shortfall-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Premier League Gambling Ban Leaves Clubs Facing £80m Sponsorship Shortfall",
+        "description": "An £80 million ($106 million) sponsorship gap looms as Premier League clubs struggle to replace gambling shirt deals ahead of next season. The Premier League’s (EPL) upcoming ban on front-of-shirt gambling sponsorships could see multiple teams starting the 202",
+        "datePublished": "2026-04-06T13:54:39Z",
+        "dateModified": "2026-04-06T13:54:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/premier-league-gambling-ban-leaves-clubs-facing-80m-sponsorship-shortfall-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/epl-soccer-ball-goal-net-152498.jpg?v=3",
+          "caption": "Premier League Gambling Ban Leaves Clubs Facing £80m Sponsorship Shortfall",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "An £80 million ($106 million) sponsorship gap looms as Premier League clubs struggle to replace gambling shirt deals ahead of next season. The Premier League’s (EPL) upcoming ban on front-of-shirt gambling sponsorships could see multiple teams starting the 2026/27 season without a main sponsor and facing significant revenue declines. According to The Guardian, as many as nine clubs have yet to secure front-of-shirt deals, one of their most important commercial revenue streams. Meanwhile, 12 teams have not signed contracts. The voluntary ban, agreed following consultation with the U.K. government, removes one of the most lucrative sources of EPL sponsorship. Gambling operators, particularly those targeting Asian markets , have historically paid premium rates for global visibility through Premier League exposure. Sean Connell, Editor of The Sponsor, has previously told Gambling Insider that EPL clubs with gambling sponsors “stand to lose, on average, 38% of their front-of-shirt value if forced to replace these deals with non-gambling brands.”",
+        "dateline": "2026-04-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An £80 million ($106 million) sponsorship gap looms as Premier League clubs struggle to replace gambling shirt deals ahead of next season."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Premier League’s (EPL) upcoming ban on front-of-shirt gambling sponsorships could see multiple teams starting the 2026/27 season without a main sponsor and facing significant revenue declines."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Premier League Gambling Ban Leaves Clubs Facing £80m Sponsorship Shortfall",
+            "item": "https://cryptocasinomedia.com/press-releases/premier-league-gambling-ban-leaves-clubs-facing-80m-sponsorship-shortfall-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75855305",
+    "slug": "premier-league-gambling-ban-leaves-clubs-facing-80m-sponsorship-shortfall-2026",
+    "title": "Premier League Gambling Ban Leaves Clubs Facing £80m Sponsorship Shortfall",
+    "publishedAt": "2026-04-06T13:54:39Z",
+    "modifiedAt": "2026-04-06T13:54:39Z",
+    "dateline": "2026-04-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/152495/premier-league-gambling-ban-shirt-sponsors-80m-loss",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/epl-soccer-ball-goal-net-152498.jpg?v=3",
+    "excerpt": "An £80 million ($106 million) sponsorship gap looms as Premier League clubs struggle to replace gambling shirt deals ahead of next season. The Premier League’s (EPL) upcoming ban on front-of-shirt gambling sponsorships could see multiple teams starting the 202",
+    "lede": "An £80 million ($106 million) sponsorship gap looms as Premier League clubs struggle to replace gambling shirt deals ahead of next season.",
+    "body": [
+      "An £80 million ($106 million) sponsorship gap looms as Premier League clubs struggle to replace gambling shirt deals ahead of next season.",
+      "The Premier League’s (EPL) upcoming ban on front-of-shirt gambling sponsorships could see multiple teams starting the 2026/27 season without a main sponsor and facing significant revenue declines.",
+      "According to The Guardian, as many as nine clubs have yet to secure front-of-shirt deals, one of their most important commercial revenue streams. Meanwhile, 12 teams have not signed contracts.",
+      "The voluntary ban, agreed following consultation with the U.K. government, removes one of the most lucrative sources of EPL sponsorship.",
+      "Gambling operators, particularly those targeting Asian markets , have historically paid premium rates for global visibility through Premier League exposure.",
+      "Sean Connell, Editor of The Sponsor, has previously told Gambling Insider that EPL clubs with gambling sponsors “stand to lose, on average, 38% of their front-of-shirt value if forced to replace these deals with non-gambling brands.”"
+    ]
+  }
+}

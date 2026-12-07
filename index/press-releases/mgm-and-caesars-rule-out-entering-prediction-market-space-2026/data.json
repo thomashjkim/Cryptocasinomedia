@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mgm-and-caesars-rule-out-entering-prediction-market-space-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgm-and-caesars-rule-out-entering-prediction-market-space-2026/data.json",
+  "title": "MGM and Caesars rule out entering prediction market space — CryptoCasinoMedia",
+  "description": "The companies’ CEOs cite licence risks and a regulatory gap around event contracts.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/c9ccc4be-31e5-4ba1-a0cb-e86f6ace36f5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mgm-and-caesars-rule-out-entering-prediction-market-space-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MGM and Caesars rule out entering prediction market space",
+        "description": "The companies’ CEOs cite licence risks and a regulatory gap around event contracts.",
+        "datePublished": "2026-10-02T13:17:26Z",
+        "dateModified": "2026-10-02T13:17:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgm-and-caesars-rule-out-entering-prediction-market-space-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/c9ccc4be-31e5-4ba1-a0cb-e86f6ace36f5.jpg?v=3",
+          "caption": "MGM and Caesars rule out entering prediction market space",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The companies’ CEOs cite licence risks and a regulatory gap around event contracts. U.S.- MGM Resorts International and Caesars Entertainment have ruled out entering the prediction market sector, citing concerns that offering event contracts could put their gaming licences at risk. Discussing the issue at the Global Gaming Expo (G2E) in Las Vegas, the companies’ CEOs noted that prediction markets face opposition from regulators in several states. MGM CEO Bill Hornbuckle said the company considered entering the sector in early 2025, potentially through BetMGM but abandoned the idea after Nevada regulators cautioned that offering sports event contracts could jeopardise the company’s gaming licences. Caesars CEO Tom Reeg confirmed that his company would also also avoid prediction markets, noting that its presence in multiple states could expose its casino business to regulatory consequences. The executives also questioned the rules around prediction market contracts. Reeg cited a contract concerning a possible acquisition of Caesars and said he did not believe the existing rules prevented him from trading on the market. He compared the development with the early days of daily fantasy sports , noting that the sector was able to expand before states established clearer rules governing its activities. Age requirements were a concern raised by Hornbuckle . He questioned why some prediction platforms allow customers to participate from 18 , while most US states require customers to be over 21 to partake in casino gambling and sports betting.",
+        "dateline": "2026-10-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The companies’ CEOs cite licence risks and a regulatory gap around event contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- MGM Resorts International and Caesars Entertainment have ruled out entering the prediction market sector, citing concerns that offering event contracts could put their gaming licences at risk. Discussing the issue at the Global Gaming Expo (G2E) in Las Vegas, the companies’ CEOs noted that prediction markets face opposition from regulators in several states."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MGM and Caesars rule out entering prediction market space",
+            "item": "https://cryptocasinomedia.com/press-releases/mgm-and-caesars-rule-out-entering-prediction-market-space-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41188583",
+    "slug": "mgm-and-caesars-rule-out-entering-prediction-market-space-2026",
+    "title": "MGM and Caesars rule out entering prediction market space",
+    "publishedAt": "2026-10-02T13:17:26Z",
+    "modifiedAt": "2026-10-02T13:17:26Z",
+    "dateline": "2026-10-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/mgm-caesars-prediction-markets-g2e",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/c9ccc4be-31e5-4ba1-a0cb-e86f6ace36f5.jpg?v=3",
+    "excerpt": "The companies’ CEOs cite licence risks and a regulatory gap around event contracts.",
+    "lede": "The companies’ CEOs cite licence risks and a regulatory gap around event contracts.",
+    "body": [
+      "The companies’ CEOs cite licence risks and a regulatory gap around event contracts.",
+      "U.S.- MGM Resorts International and Caesars Entertainment have ruled out entering the prediction market sector, citing concerns that offering event contracts could put their gaming licences at risk. Discussing the issue at the Global Gaming Expo (G2E) in Las Vegas, the companies’ CEOs noted that prediction markets face opposition from regulators in several states.",
+      "MGM CEO Bill Hornbuckle said the company considered entering the sector in early 2025, potentially through BetMGM but abandoned the idea after Nevada regulators cautioned that offering sports event contracts could jeopardise the company’s gaming licences.",
+      "Caesars CEO Tom Reeg confirmed that his company would also also avoid prediction markets, noting that its presence in multiple states could expose its casino business to regulatory consequences.",
+      "The executives also questioned the rules around prediction market contracts. Reeg cited a contract concerning a possible acquisition of Caesars and said he did not believe the existing rules prevented him from trading on the market. He compared the development with the early days of daily fantasy sports , noting that the sector was able to expand before states established clearer rules governing its activities.",
+      "Age requirements were a concern raised by Hornbuckle . He questioned why some prediction platforms allow customers to participate from 18 , while most US states require customers to be over 21 to partake in casino gambling and sports betting."
+    ]
+  }
+}

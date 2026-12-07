@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/where-next-for-flutter-outgoing-ceo-expects-continuation-of-strategy-under-new-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/where-next-for-flutter-outgoing-ceo-expects-continuation-of-strategy-under-new-2026/data.json",
+  "title": "Where next for Flutter? Outgoing CEO expects “continuation of strategy’ under new leadership — CryptoCasinoMedia",
+  "description": "Flutter Entertainment’s senior leadership kept their cards close to their chests yesterday following the revelation that Peter Jackson will be vacating his role as Chief Executive Officer in October. Jackson has been Flutter’s only CEO since the company’s 2019",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shutterstock_135291431-e1786010384446.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/where-next-for-flutter-outgoing-ceo-expects-continuation-of-strategy-under-new-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Where next for Flutter? Outgoing CEO expects “continuation of strategy’ under new leadership",
+        "description": "Flutter Entertainment’s senior leadership kept their cards close to their chests yesterday following the revelation that Peter Jackson will be vacating his role as Chief Executive Officer in October. Jackson has been Flutter’s only CEO since the company’s 2019",
+        "datePublished": "2026-08-06T10:00:22Z",
+        "dateModified": "2026-08-06T10:00:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/where-next-for-flutter-outgoing-ceo-expects-continuation-of-strategy-under-new-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shutterstock_135291431-e1786010384446.jpg?v=3",
+          "caption": "Where next for Flutter? Outgoing CEO expects “continuation of strategy’ under new leadership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Flutter Entertainment ’s senior leadership kept their cards close to their chests yesterday following the revelation that Peter Jackson will be vacating his role as Chief Executive Officer in October. Jackson has been Flutter’s only CEO since the company’s 2019 transition from P addy Power Betfair (PPB), which he had also been CEO of for two years prior. He has overseen a huge expansion of the business including the takeovers of FanDuel and The Stars Group . With Flutter’s share price having dropped 50% year-to-date and the company revealing a net loss of $296m (£219m) in Q2, the publication of its interim financials was accompanied by the announcement that Jackson will be replaced by Dan Taylor , President and CEO of Flutter International , as Group CEO. “Dan has been very involved in all of the strategy work that we’ve done as a group over the years and execution of the plans for the business,” Jackson told investors yesterday. “(He) is clearly very supportive of all the stuff that we’re announcing today as well. I think you’d expect to see a continuation of the strategy and the execution against it as he picks up the reins from 1 October.” Whether Flutter will adjust its strategy under Taylor is anybody’s guess – according to Jackson’s response to an analyst quoted above, it seems things will remain more or less the same.",
+        "dateline": "2026-08-06 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter Entertainment ’s senior leadership kept their cards close to their chests yesterday following the revelation that Peter Jackson will be vacating his role as Chief Executive Officer in October."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jackson has been Flutter’s only CEO since the company’s 2019 transition from P addy Power Betfair (PPB), which he had also been CEO of for two years prior. He has overseen a huge expansion of the business including the takeovers of FanDuel and The Stars Group ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Where next for Flutter? Outgoing CEO expects “continuation of strategy’ under new leadership",
+            "item": "https://cryptocasinomedia.com/press-releases/where-next-for-flutter-outgoing-ceo-expects-continuation-of-strategy-under-new-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2781511",
+    "slug": "where-next-for-flutter-outgoing-ceo-expects-continuation-of-strategy-under-new-2026",
+    "title": "Where next for Flutter? Outgoing CEO expects “continuation of strategy’ under new leadership",
+    "publishedAt": "2026-08-06T10:00:22Z",
+    "modifiedAt": "2026-08-06T10:00:22Z",
+    "dateline": "2026-08-06 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/08/06/flutter-entertainment-ceo-change/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/shutterstock_135291431-e1786010384446.jpg?v=3",
+    "excerpt": "Flutter Entertainment’s senior leadership kept their cards close to their chests yesterday following the revelation that Peter Jackson will be vacating his role as Chief Executive Officer in October. Jackson has been Flutter’s only CEO since the company’s 2019",
+    "lede": "Flutter Entertainment ’s senior leadership kept their cards close to their chests yesterday following the revelation that Peter Jackson will be vacating his role as Chief Executive Officer in October.",
+    "body": [
+      "Flutter Entertainment ’s senior leadership kept their cards close to their chests yesterday following the revelation that Peter Jackson will be vacating his role as Chief Executive Officer in October.",
+      "Jackson has been Flutter’s only CEO since the company’s 2019 transition from P addy Power Betfair (PPB), which he had also been CEO of for two years prior. He has overseen a huge expansion of the business including the takeovers of FanDuel and The Stars Group .",
+      "With Flutter’s share price having dropped 50% year-to-date and the company revealing a net loss of $296m (£219m) in Q2, the publication of its interim financials was accompanied by the announcement that Jackson will be replaced by Dan Taylor , President and CEO of Flutter International , as Group CEO.",
+      "“Dan has been very involved in all of the strategy work that we’ve done as a group over the years and execution of the plans for the business,” Jackson told investors yesterday.",
+      "“(He) is clearly very supportive of all the stuff that we’re announcing today as well. I think you’d expect to see a continuation of the strategy and the execution against it as he picks up the reins from 1 October.”",
+      "Whether Flutter will adjust its strategy under Taylor is anybody’s guess – according to Jackson’s response to an analyst quoted above, it seems things will remain more or less the same."
+    ]
+  }
+}

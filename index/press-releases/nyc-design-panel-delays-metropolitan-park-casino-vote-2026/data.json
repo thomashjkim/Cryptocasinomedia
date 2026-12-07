@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nyc-design-panel-delays-metropolitan-park-casino-vote-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyc-design-panel-delays-metropolitan-park-casino-vote-2026/data.json",
+  "title": "NYC Design Panel delays Metropolitan Park Casino vote — CryptoCasinoMedia",
+  "description": "The commission wants a clearer picture of the site’s environmental conditions before voting.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/d67faa50-b203-4316-bc2a-9494362e263d.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nyc-design-panel-delays-metropolitan-park-casino-vote-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NYC Design Panel delays Metropolitan Park Casino vote",
+        "description": "The commission wants a clearer picture of the site’s environmental conditions before voting.",
+        "datePublished": "2026-10-21T16:04:07Z",
+        "dateModified": "2026-10-21T16:04:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nyc-design-panel-delays-metropolitan-park-casino-vote-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/d67faa50-b203-4316-bc2a-9494362e263d.jpg?v=3",
+          "caption": "NYC Design Panel delays Metropolitan Park Casino vote",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The commission wants a clearer picture of the site’s environmental conditions before voting. U.S.- New York City’s Public Design Commission (PDC) unanimously postponed a vote on the design of a public-facing section of the Metropolitan Park casino project on Tuesday, October 20, following a public hearing. The central topic was the development’s potential environmental impact. Residents of Queens questioned whether the US$8bn complex planned by Steve Cohen and Hard Rock would worsen the flooding situation in an area already vulnerable to the problem. The commission is responsible for reviewing and approving the design of buildings, artworks and other structures proposed on city-owned land. Its review was initially limited to the casino’s stairway and balcony area, which would face and connect to a public park planned between the complex and Citi Field, but PDC president Deborah Marton said the commission needed a clearer understanding of the entire site before proceeding, saying that the sequence of the review had left underlying conditions unclear. Members said they were surprised by the level of public interest at Tuesday’s hearing, which lasted nearly five hours. The commission has previously approved other components of Metropolitan Park, including its master plan, lighting proposals and parking garage. In February 2025, the city concluded that Metropolitan Park’s benefits outweighed its adverse environmental impacts. However, the PDC now wants a better understanding of those effects before voting on individual design elements. Commissioners did not set a date for another vote, although member Merryl Tisch expressed confidence that the project would eventually receive approval. The commission’s authority is limited to design matters, as the casino has already received approvals from both the city and the state. Metropolitan Park was awarded one of three downstate casino licences by the New York State Gaming Commission in 2025 and obtained city permissions for construction. It’s due to have new athletic fields, a renovated transit station, 20 acres of public park space and a food hall.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The commission wants a clearer picture of the site’s environmental conditions before voting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- New York City’s Public Design Commission (PDC) unanimously postponed a vote on the design of a public-facing section of the Metropolitan Park casino project on Tuesday, October 20, following a public hearing. The central topic was the development’s potential environmental impact. Residents of Queens questioned whether the US$8bn complex planned by Steve Cohen and Hard Rock would worsen the flooding situation in an area already vulnerable to the problem."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NYC Design Panel delays Metropolitan Park Casino vote",
+            "item": "https://cryptocasinomedia.com/press-releases/nyc-design-panel-delays-metropolitan-park-casino-vote-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96173033",
+    "slug": "nyc-design-panel-delays-metropolitan-park-casino-vote-2026",
+    "title": "NYC Design Panel delays Metropolitan Park Casino vote",
+    "publishedAt": "2026-10-21T16:04:07Z",
+    "modifiedAt": "2026-10-21T16:04:07Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/metropolitan-park-casino-design-vote-delayed",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/d67faa50-b203-4316-bc2a-9494362e263d.jpg?v=3",
+    "excerpt": "The commission wants a clearer picture of the site’s environmental conditions before voting.",
+    "lede": "The commission wants a clearer picture of the site’s environmental conditions before voting.",
+    "body": [
+      "The commission wants a clearer picture of the site’s environmental conditions before voting.",
+      "U.S.- New York City’s Public Design Commission (PDC) unanimously postponed a vote on the design of a public-facing section of the Metropolitan Park casino project on Tuesday, October 20, following a public hearing. The central topic was the development’s potential environmental impact. Residents of Queens questioned whether the US$8bn complex planned by Steve Cohen and Hard Rock would worsen the flooding situation in an area already vulnerable to the problem.",
+      "The commission is responsible for reviewing and approving the design of buildings, artworks and other structures proposed on city-owned land. Its review was initially limited to the casino’s stairway and balcony area, which would face and connect to a public park planned between the complex and Citi Field, but PDC president Deborah Marton said the commission needed a clearer understanding of the entire site before proceeding, saying that the sequence of the review had left underlying conditions unclear.",
+      "Members said they were surprised by the level of public interest at Tuesday’s hearing, which lasted nearly five hours. The commission has previously approved other components of Metropolitan Park, including its master plan, lighting proposals and parking garage.",
+      "In February 2025, the city concluded that Metropolitan Park’s benefits outweighed its adverse environmental impacts. However, the PDC now wants a better understanding of those effects before voting on individual design elements. Commissioners did not set a date for another vote, although member Merryl Tisch expressed confidence that the project would eventually receive approval.",
+      "The commission’s authority is limited to design matters, as the casino has already received approvals from both the city and the state. Metropolitan Park was awarded one of three downstate casino licences by the New York State Gaming Commission in 2025 and obtained city permissions for construction. It’s due to have new athletic fields, a renovated transit station, 20 acres of public park space and a food hall."
+    ]
+  }
+}

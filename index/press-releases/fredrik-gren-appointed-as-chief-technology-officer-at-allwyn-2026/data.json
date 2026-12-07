@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/data.json",
+  "title": "Fredrik Ögren appointed as chief technology officer at Allwyn — CryptoCasinoMedia",
+  "description": "Formerly of Betsson Group, Ögren will oversee digital transformation at the global lottery operator.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/b13474ac-8cd3-434e-aa96-411c979a9ee3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fredrik Ögren appointed as chief technology officer at Allwyn",
+        "description": "Formerly of Betsson Group, Ögren will oversee digital transformation at the global lottery operator.",
+        "datePublished": "2026-10-20T23:58:27Z",
+        "dateModified": "2026-10-20T23:58:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/b13474ac-8cd3-434e-aa96-411c979a9ee3.jpg?v=3",
+          "caption": "Fredrik Ögren appointed as chief technology officer at Allwyn",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Formerly of Betsson Group, Ögren will oversee digital transformation at the global lottery operator. Switzerland.- Fredrik Ögren has taken up the role of Group Chief Technology Officer (CTO) at multinational lottery operator Allwyn . The appointment comes as the company continues to accelerate its digital transformation strategy. Based in Switzerland, Ögren, formerly CTO at Betsson Group , will work closely with Allwyn Digital CEO Kresimir Spajic . Ögren will collaborate with teams across Allwyn’s markets, including the UK, Greece, Austria and the US, with a focus on strengthening technology capabilities and supporting product innovation. “Technology plays a critical role in creating great player experiences, enabling innovation and supporting long-term business success,” he said. “I look forward to working with colleagues across the Group to build an even more connected technology ecosystem, strengthen our capabilities and help deliver the next phase of Allwyn’s growth.” Ögren succeeds interim Group CTO Brett Cross , who will remain within the business as Deputy Group CTO while also serving as CTO of Global Lottery. The new appointment comes amid a shift within the lottery sector, which has traditionally relied heavily on retail sales. While retail remains central to many lottery markets, digital participation is becoming increasingly important. In the UK, where Allwyn operates The National Lottery, digital sales now account for 51 per cent of total sales . Allwyn established Allwyn Digital in September 2025, placing former Betfred USA chief executive Spajic at the helm of the division. The unit was created to drive the company’s expanding digital ambitions as lottery operators increasingly embrace online channels and technology-led products.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Formerly of Betsson Group, Ögren will oversee digital transformation at the global lottery operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switzerland.- Fredrik Ögren has taken up the role of Group Chief Technology Officer (CTO) at multinational lottery operator Allwyn . The appointment comes as the company continues to accelerate its digital transformation strategy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fredrik Ögren appointed as chief technology officer at Allwyn",
+            "item": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26203119",
+    "slug": "fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026",
+    "title": "Fredrik Ögren appointed as chief technology officer at Allwyn",
+    "publishedAt": "2026-10-20T23:58:27Z",
+    "modifiedAt": "2026-10-20T23:58:27Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/fredrik-ogren-appointed-chief-technology-officer-allwyn",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/b13474ac-8cd3-434e-aa96-411c979a9ee3.jpg?v=3",
+    "excerpt": "Formerly of Betsson Group, Ögren will oversee digital transformation at the global lottery operator.",
+    "lede": "Formerly of Betsson Group, Ögren will oversee digital transformation at the global lottery operator.",
+    "body": [
+      "Formerly of Betsson Group, Ögren will oversee digital transformation at the global lottery operator.",
+      "Switzerland.- Fredrik Ögren has taken up the role of Group Chief Technology Officer (CTO) at multinational lottery operator Allwyn . The appointment comes as the company continues to accelerate its digital transformation strategy.",
+      "Based in Switzerland, Ögren, formerly CTO at Betsson Group , will work closely with Allwyn Digital CEO Kresimir Spajic . Ögren will collaborate with teams across Allwyn’s markets, including the UK, Greece, Austria and the US, with a focus on strengthening technology capabilities and supporting product innovation.",
+      "“Technology plays a critical role in creating great player experiences, enabling innovation and supporting long-term business success,” he said. “I look forward to working with colleagues across the Group to build an even more connected technology ecosystem, strengthen our capabilities and help deliver the next phase of Allwyn’s growth.”",
+      "Ögren succeeds interim Group CTO Brett Cross , who will remain within the business as Deputy Group CTO while also serving as CTO of Global Lottery. The new appointment comes amid a shift within the lottery sector, which has traditionally relied heavily on retail sales.",
+      "While retail remains central to many lottery markets, digital participation is becoming increasingly important. In the UK, where Allwyn operates The National Lottery, digital sales now account for 51 per cent of total sales . Allwyn established Allwyn Digital in September 2025, placing former Betfred USA chief executive Spajic at the helm of the division. The unit was created to drive the company’s expanding digital ambitions as lottery operators increasingly embrace online channels and technology-led products."
+    ]
+  }
+}

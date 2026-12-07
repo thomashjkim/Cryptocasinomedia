@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/q1-latam-round-up-broad-gambling-growth-as-brazil-regulatory-volatility-settle-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/q1-latam-round-up-broad-gambling-growth-as-brazil-regulatory-volatility-settle-2026/data.json",
+  "title": "Q1 LatAm round-up: Broad gambling growth as Brazil regulatory volatility settles — CryptoCasinoMedia",
+  "description": "Operators across Latin America posted largely strong growth in Q1, with increasing player numbers. Although expanding gaming revenues were offset in places by unfavourable sports results and market volatility.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-ian-panelo-9494909-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/q1-latam-round-up-broad-gambling-growth-as-brazil-regulatory-volatility-settle-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Q1 LatAm round-up: Broad gambling growth as Brazil regulatory volatility settles",
+        "description": "Operators across Latin America posted largely strong growth in Q1, with increasing player numbers. Although expanding gaming revenues were offset in places by unfavourable sports results and market volatility.",
+        "datePublished": "2026-05-12T09:40:06Z",
+        "dateModified": "2026-05-12T09:40:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/q1-latam-round-up-broad-gambling-growth-as-brazil-regulatory-volatility-settle-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-ian-panelo-9494909-scaled.jpg?v=3",
+          "caption": "Q1 LatAm round-up: Broad gambling growth as Brazil regulatory volatility settles",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "LatAm continued to be one of the most dynamic global regions for gambling in Q1. iGB takes a closer look at how operators fared across Central and South America in the opening quarter of 2026. Growth in Brazil in particular was slow for operators in 2025, as they adapted to new regulations and tax rates and players were flooded with new options. However, moving into 2026, a number of leading international players appear to have found their groove in the market, and Brazil performance was largely positive across the board. Flutter Entertainment reported Brazil revenue of $74 million in Q1, a 722% rise on the $9 million reported in the same quarter last year, as its acquisition of local operator NSX Group continues to pay off. Betnacional’s number of average monthly players increased over 40% year-on-year in Q1, with Flutter attributing this to continued product improvements across its sportsbook and iGaming offerings. Meanwhile the brand’s revenue grew 1% year-on-year, as growth in handle and iGaming revenue was hampered by “very unfavourable” sports results. However, Flutter achieved organic growth of 10% as Betfair Brazil lapped re-registration friction challenges following the launch of Brazil’s regulated market in January 2025.",
+        "dateline": "2026-05-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LatAm continued to be one of the most dynamic global regions for gambling in Q1. iGB takes a closer look at how operators fared across Central and South America in the opening quarter of 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Growth in Brazil in particular was slow for operators in 2025, as they adapted to new regulations and tax rates and players were flooded with new options."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Q1 LatAm round-up: Broad gambling growth as Brazil regulatory volatility settles",
+            "item": "https://cryptocasinomedia.com/press-releases/q1-latam-round-up-broad-gambling-growth-as-brazil-regulatory-volatility-settle-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66737553",
+    "slug": "q1-latam-round-up-broad-gambling-growth-as-brazil-regulatory-volatility-settle-2026",
+    "title": "Q1 LatAm round-up: Broad gambling growth as Brazil regulatory volatility settles",
+    "publishedAt": "2026-05-12T09:40:06Z",
+    "modifiedAt": "2026-05-12T09:40:06Z",
+    "dateline": "2026-05-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/quarterly-results/q1-latam-round-up-broad-gambling-growth-despite-volatility/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-ian-panelo-9494909-scaled.jpg?v=3",
+    "excerpt": "Operators across Latin America posted largely strong growth in Q1, with increasing player numbers. Although expanding gaming revenues were offset in places by unfavourable sports results and market volatility.",
+    "lede": "LatAm continued to be one of the most dynamic global regions for gambling in Q1. iGB takes a closer look at how operators fared across Central and South America in the opening quarter of 2026.",
+    "body": [
+      "LatAm continued to be one of the most dynamic global regions for gambling in Q1. iGB takes a closer look at how operators fared across Central and South America in the opening quarter of 2026.",
+      "Growth in Brazil in particular was slow for operators in 2025, as they adapted to new regulations and tax rates and players were flooded with new options.",
+      "However, moving into 2026, a number of leading international players appear to have found their groove in the market, and Brazil performance was largely positive across the board.",
+      "Flutter Entertainment reported Brazil revenue of $74 million in Q1, a 722% rise on the $9 million reported in the same quarter last year, as its acquisition of local operator NSX Group continues to pay off.",
+      "Betnacional’s number of average monthly players increased over 40% year-on-year in Q1, with Flutter attributing this to continued product improvements across its sportsbook and iGaming offerings.",
+      "Meanwhile the brand’s revenue grew 1% year-on-year, as growth in handle and iGaming revenue was hampered by “very unfavourable” sports results. However, Flutter achieved organic growth of 10% as Betfair Brazil lapped re-registration friction challenges following the launch of Brazil’s regulated market in January 2025."
+    ]
+  }
+}

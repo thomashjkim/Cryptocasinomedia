@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-is-bullish-on-new-exchange-but-questions-remain-on-fee-generation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-is-bullish-on-new-exchange-but-questions-remain-on-fee-generation-2026/data.json",
+  "title": "DraftKings is bullish on new exchange, but questions remain on fee generation — CryptoCasinoMedia",
+  "description": "Through the release of DKeX, DraftKings will captalise on trading fees, but analysts question if the company can offset massive amounts of investment.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/draftkings-predict-screenshot.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-is-bullish-on-new-exchange-but-questions-remain-on-fee-generation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings is bullish on new exchange, but questions remain on fee generation",
+        "description": "Through the release of DKeX, DraftKings will captalise on trading fees, but analysts question if the company can offset massive amounts of investment.",
+        "datePublished": "2026-06-30T19:01:13Z",
+        "dateModified": "2026-06-30T19:01:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-is-bullish-on-new-exchange-but-questions-remain-on-fee-generation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/draftkings-predict-screenshot.png?v=3",
+          "caption": "DraftKings is bullish on new exchange, but questions remain on fee generation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "DraftKings launched a new market-making division last week at a propitious time for prediction markets in general. While the NFL regular season is still months away, the rollout of DraftKings’ proprietary prediction market exchange, DKeX, coincided with another significant event, the World Cup knockout stage. Bolstered by advanced pricing and algorithmic modelling, DraftKings is expanding its prediction market offering through the new internal market-making unit before the busy fall sports calendar begins again. Given its army of data scientists and pricing expertise, DraftKings CEO Jason Robins gushed during its first-quarter earnings call that the company should theoretically become one of the world’s top three market-makers in the space. Robins is pleased with DraftKings’ inroads over an initial testing period, one that coincides with a recent benchmark when its prediction market topped $3 billion in annualised consumer volume. He is further encouraged by the synergies that could be achieved by integrating DraftKings Predictions, its prediction market arm, into the company’s newly launched “super app”. “DKeX provides a vertically integrated foundation for DraftKings Predictions, strengthening our prediction markets content and capabilities, giving us greater control over the technology that powers those offerings, and enabling us to move faster as we continue enhancing our unified app,” he wrote in a statement. Still, the launch raises questions about whether DraftKings can capture enough in trading fees to offset the considerable investment into prediction markets in 2026. The company has already cautioned that the investment could generate category losses of up to $300 million this year, an amount some analysts have described as conservative. Last December, DraftKings formally entered the prediction markets arms race with the launch of DraftKings Predictions, a platform regulated by the US Commodity Futures Trading Commission. However, DraftKings’ partnerships with the CME Group and subsequently Crypto.com deprived the company of a key revenue opportunity through trading fees. Companies that serve as market-makers collect exchange fees on the trading volume, while capitalising on the bid-ask spread for a certain security.",
+        "dateline": "2026-06-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings launched a new market-making division last week at a propitious time for prediction markets in general."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While the NFL regular season is still months away, the rollout of DraftKings’ proprietary prediction market exchange, DKeX, coincided with another significant event, the World Cup knockout stage. Bolstered by advanced pricing and algorithmic modelling, DraftKings is expanding its prediction market offering through the new internal market-making unit before the busy fall sports calendar begins again."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings is bullish on new exchange, but questions remain on fee generation",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-is-bullish-on-new-exchange-but-questions-remain-on-fee-generation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83302677",
+    "slug": "draftkings-is-bullish-on-new-exchange-but-questions-remain-on-fee-generation-2026",
+    "title": "DraftKings is bullish on new exchange, but questions remain on fee generation",
+    "publishedAt": "2026-06-30T19:01:13Z",
+    "modifiedAt": "2026-06-30T19:01:13Z",
+    "dateline": "2026-06-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/draftkings-exchange-launch-june-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/draftkings-predict-screenshot.png?v=3",
+    "excerpt": "Through the release of DKeX, DraftKings will captalise on trading fees, but analysts question if the company can offset massive amounts of investment.",
+    "lede": "DraftKings launched a new market-making division last week at a propitious time for prediction markets in general.",
+    "body": [
+      "DraftKings launched a new market-making division last week at a propitious time for prediction markets in general.",
+      "While the NFL regular season is still months away, the rollout of DraftKings’ proprietary prediction market exchange, DKeX, coincided with another significant event, the World Cup knockout stage. Bolstered by advanced pricing and algorithmic modelling, DraftKings is expanding its prediction market offering through the new internal market-making unit before the busy fall sports calendar begins again.",
+      "Given its army of data scientists and pricing expertise, DraftKings CEO Jason Robins gushed during its first-quarter earnings call that the company should theoretically become one of the world’s top three market-makers in the space. Robins is pleased with DraftKings’ inroads over an initial testing period, one that coincides with a recent benchmark when its prediction market topped $3 billion in annualised consumer volume. He is further encouraged by the synergies that could be achieved by integrating DraftKings Predictions, its prediction market arm, into the company’s newly launched “super app”.",
+      "“DKeX provides a vertically integrated foundation for DraftKings Predictions, strengthening our prediction markets content and capabilities, giving us greater control over the technology that powers those offerings, and enabling us to move faster as we continue enhancing our unified app,” he wrote in a statement.",
+      "Still, the launch raises questions about whether DraftKings can capture enough in trading fees to offset the considerable investment into prediction markets in 2026. The company has already cautioned that the investment could generate category losses of up to $300 million this year, an amount some analysts have described as conservative.",
+      "Last December, DraftKings formally entered the prediction markets arms race with the launch of DraftKings Predictions, a platform regulated by the US Commodity Futures Trading Commission. However, DraftKings’ partnerships with the CME Group and subsequently Crypto.com deprived the company of a key revenue opportunity through trading fees. Companies that serve as market-makers collect exchange fees on the trading volume, while capitalising on the bid-ask spread for a certain security."
+    ]
+  }
+}

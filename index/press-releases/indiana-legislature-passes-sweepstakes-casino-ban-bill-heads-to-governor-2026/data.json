@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/indiana-legislature-passes-sweepstakes-casino-ban-bill-heads-to-governor-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/indiana-legislature-passes-sweepstakes-casino-ban-bill-heads-to-governor-2026/data.json",
+  "title": "Indiana Legislature Passes Sweepstakes Casino Ban, Bill Heads to Governor — CryptoCasinoMedia",
+  "description": "Indiana lawmakers passed HB 1052, a bill that explicitly bans dual-currency sweepstakes casinos, sending it to the governor for a signature. The Indiana legislature has passed House Bill 1052, a broad administrative measure that includes a provision explicitly",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/indiana-senate-hb-1052-sweepstakes-ban-feb-26-114702.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/indiana-legislature-passes-sweepstakes-casino-ban-bill-heads-to-governor-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Indiana Legislature Passes Sweepstakes Casino Ban, Bill Heads to Governor",
+        "description": "Indiana lawmakers passed HB 1052, a bill that explicitly bans dual-currency sweepstakes casinos, sending it to the governor for a signature. The Indiana legislature has passed House Bill 1052, a broad administrative measure that includes a provision explicitly",
+        "datePublished": "2026-02-27T09:18:37Z",
+        "dateModified": "2026-02-27T09:18:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/indiana-legislature-passes-sweepstakes-casino-ban-bill-heads-to-governor-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/indiana-senate-hb-1052-sweepstakes-ban-feb-26-114702.jpg?v=3",
+          "caption": "Indiana Legislature Passes Sweepstakes Casino Ban, Bill Heads to Governor",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Indiana lawmakers passed HB 1052, a bill that explicitly bans dual-currency sweepstakes casinos, sending it to the governor for a signature. The Indiana legislature has passed House Bill 1052, a broad administrative measure that includes a provision explicitly prohibiting sweepstakes casinos, sending it to Governor Mike Braun’s desk for signature. If signed, Indiana would become the first state in 2026 — and join six states from 2025 — to enact a law targeting dual-currency sweepstakes casino models. The measure would take effect on July 1, 2026. HB 1052 cleared its final hurdle on Feb. 26, when both chambers adopted Conference Committee Report 1: The conference committee was appointed after the House rejected the Senate-amended version of the bill. During the conference committee meeting on Feb. 23, bill author Rep. Ethan Manning said the dissent was only to “fix small, substantive conflicts and a few technical issues.”",
+        "dateline": "2026-02-27 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Indiana lawmakers passed HB 1052, a bill that explicitly bans dual-currency sweepstakes casinos, sending it to the governor for a signature."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Indiana legislature has passed House Bill 1052, a broad administrative measure that includes a provision explicitly prohibiting sweepstakes casinos, sending it to Governor Mike Braun’s desk for signature."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Indiana Legislature Passes Sweepstakes Casino Ban, Bill Heads to Governor",
+            "item": "https://cryptocasinomedia.com/press-releases/indiana-legislature-passes-sweepstakes-casino-ban-bill-heads-to-governor-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20972352",
+    "slug": "indiana-legislature-passes-sweepstakes-casino-ban-bill-heads-to-governor-2026",
+    "title": "Indiana Legislature Passes Sweepstakes Casino Ban, Bill Heads to Governor",
+    "publishedAt": "2026-02-27T09:18:37Z",
+    "modifiedAt": "2026-02-27T09:18:37Z",
+    "dateline": "2026-02-27 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114700/indiana-hb-1052-sweepstakes-casino-ban-governor",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/indiana-senate-hb-1052-sweepstakes-ban-feb-26-114702.jpg?v=3",
+    "excerpt": "Indiana lawmakers passed HB 1052, a bill that explicitly bans dual-currency sweepstakes casinos, sending it to the governor for a signature. The Indiana legislature has passed House Bill 1052, a broad administrative measure that includes a provision explicitly",
+    "lede": "Indiana lawmakers passed HB 1052, a bill that explicitly bans dual-currency sweepstakes casinos, sending it to the governor for a signature.",
+    "body": [
+      "Indiana lawmakers passed HB 1052, a bill that explicitly bans dual-currency sweepstakes casinos, sending it to the governor for a signature.",
+      "The Indiana legislature has passed House Bill 1052, a broad administrative measure that includes a provision explicitly prohibiting sweepstakes casinos, sending it to Governor Mike Braun’s desk for signature.",
+      "If signed, Indiana would become the first state in 2026 — and join six states from 2025 — to enact a law targeting dual-currency sweepstakes casino models.",
+      "The measure would take effect on July 1, 2026.",
+      "HB 1052 cleared its final hurdle on Feb. 26, when both chambers adopted Conference Committee Report 1:",
+      "The conference committee was appointed after the House rejected the Senate-amended version of the bill. During the conference committee meeting on Feb. 23, bill author Rep. Ethan Manning said the dissent was only to “fix small, substantive conflicts and a few technical issues.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/in-an-industry-obsessed-with-product-innovation-are-we-forgetting-the-customer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/in-an-industry-obsessed-with-product-innovation-are-we-forgetting-the-customer-2026/data.json",
+  "title": "In an industry obsessed with product innovation, are we forgetting the customer? — CryptoCasinoMedia",
+  "description": "Alina Mihaela Popa of ICONIC21 tells iGB why a back-to-basics approach should not be forgotten – and why innovation alone will not define the next generation of winners in the industry.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Innovation.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/in-an-industry-obsessed-with-product-innovation-are-we-forgetting-the-customer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "In an industry obsessed with product innovation, are we forgetting the customer?",
+        "description": "Alina Mihaela Popa of ICONIC21 tells iGB why a back-to-basics approach should not be forgotten – and why innovation alone will not define the next generation of winners in the industry.",
+        "datePublished": "2026-08-03T12:46:15Z",
+        "dateModified": "2026-08-03T12:46:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/in-an-industry-obsessed-with-product-innovation-are-we-forgetting-the-customer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Innovation.jpg?v=3",
+          "caption": "In an industry obsessed with product innovation, are we forgetting the customer?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "As iGaming operators, suppliers and stakeholders strive to differentiate themselves in the age of AI, the race to innovate has become all-consuming. For evidence of this, one only needs to reflect on the conference programme at this year’s edition of iGB L!VE just a few weeks ago. No fewer than four sessions had the word ‘innovation’ in the title – not counting the multiple mentions of ‘the future’, as well as ‘new commercial models’, ‘new financial frontline’, ‘new rules’, ‘transformation’, ‘rewriting’ and ‘reimagining’. That focus reflects where much of the industry’s attention currently lies. However, change for change’s sake is no guarantee of success, and such an approach risks forgetting – or even alienating – the customers who are the lifeblood of any iGaming business. Alina Mihaela Popa, chief commercial officer of iGaming content provider ICONIC21 , argues that the industry should recognise such potential complications and not lose sight of what matters most: the customer.",
+        "dateline": "2026-08-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As iGaming operators, suppliers and stakeholders strive to differentiate themselves in the age of AI, the race to innovate has become all-consuming."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For evidence of this, one only needs to reflect on the conference programme at this year’s edition of iGB L!VE just a few weeks ago."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "In an industry obsessed with product innovation, are we forgetting the customer?",
+            "item": "https://cryptocasinomedia.com/press-releases/in-an-industry-obsessed-with-product-innovation-are-we-forgetting-the-customer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80872952",
+    "slug": "in-an-industry-obsessed-with-product-innovation-are-we-forgetting-the-customer-2026",
+    "title": "In an industry obsessed with product innovation, are we forgetting the customer?",
+    "publishedAt": "2026-08-03T12:46:15Z",
+    "modifiedAt": "2026-08-03T12:46:15Z",
+    "dateline": "2026-08-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/innovation/innovation-player-preferences-content-iconic21/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Innovation.jpg?v=3",
+    "excerpt": "Alina Mihaela Popa of ICONIC21 tells iGB why a back-to-basics approach should not be forgotten – and why innovation alone will not define the next generation of winners in the industry.",
+    "lede": "As iGaming operators, suppliers and stakeholders strive to differentiate themselves in the age of AI, the race to innovate has become all-consuming.",
+    "body": [
+      "As iGaming operators, suppliers and stakeholders strive to differentiate themselves in the age of AI, the race to innovate has become all-consuming.",
+      "For evidence of this, one only needs to reflect on the conference programme at this year’s edition of iGB L!VE just a few weeks ago.",
+      "No fewer than four sessions had the word ‘innovation’ in the title – not counting the multiple mentions of ‘the future’, as well as ‘new commercial models’, ‘new financial frontline’, ‘new rules’, ‘transformation’, ‘rewriting’ and ‘reimagining’.",
+      "That focus reflects where much of the industry’s attention currently lies.",
+      "However, change for change’s sake is no guarantee of success, and such an approach risks forgetting – or even alienating – the customers who are the lifeblood of any iGaming business.",
+      "Alina Mihaela Popa, chief commercial officer of iGaming content provider ICONIC21 , argues that the industry should recognise such potential complications and not lose sight of what matters most: the customer."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-finance-minister-wants-more-taxation-and-stricter-regulation-to-curb-be-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-finance-minister-wants-more-taxation-and-stricter-regulation-to-curb-be-2026/data.json",
+  "title": "Brazil finance minister wants more taxation and stricter regulation to curb betting — CryptoCasinoMedia",
+  "description": "Dario Durigan insists “we need to treat betting the same way we treat cigarettes”, amid calls for tighter restrictions on betting.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/dd1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-finance-minister-wants-more-taxation-and-stricter-regulation-to-curb-be-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil finance minister wants more taxation and stricter regulation to curb betting",
+        "description": "Dario Durigan insists “we need to treat betting the same way we treat cigarettes”, amid calls for tighter restrictions on betting.",
+        "datePublished": "2026-06-16T14:56:18Z",
+        "dateModified": "2026-06-16T14:56:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-finance-minister-wants-more-taxation-and-stricter-regulation-to-curb-be-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/dd1.jpg?v=3",
+          "caption": "Brazil finance minister wants more taxation and stricter regulation to curb betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Last week, Brazil Finance Minister Dario Durigan said the growth of betting companies bothered him and he sought higher taxation and more restrictions on advertising. Recalling that President Lula had previously advocated for a ban on betting, the minister underlined the need to improve regulation, increase taxation and restrict advertising to control the expansion of betting in Brazil. “I fear that a general ban will lead to an illicit market,” he stated. “We need to treat bets the same way we treat cigarettes. As it is bad for health [and] it is bad for Brazilians’ pockets, we have to tighten regulations”, he decreed in an interview with UOL News . Durigan emphasised that certain sectors of the economy have become dependent on betting companies. He noted that previous governments in Brazil gave significant weight to betting companies in the national economy. “It’s not enough for these companies to enter the country and not obey Brazilian rules,” he said. He continued by stating that the government had been effective in tightening regulations. The minister dismissed the idea that the measures had been taken to increase revenue, but rather to regulate a sector. “Betting companies pay taxes not because the government wants to collect revenue, but because we recognise that they have a presence in the Brazilian economy and have to start contributing to the country,” he said.",
+        "dateline": "2026-06-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last week, Brazil Finance Minister Dario Durigan said the growth of betting companies bothered him and he sought higher taxation and more restrictions on advertising."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recalling that President Lula had previously advocated for a ban on betting, the minister underlined the need to improve regulation, increase taxation and restrict advertising to control the expansion of betting in Brazil. “I fear that a general ban will lead to an illicit market,” he stated."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil finance minister wants more taxation and stricter regulation to curb betting",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-finance-minister-wants-more-taxation-and-stricter-regulation-to-curb-be-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29426576",
+    "slug": "brazil-finance-minister-wants-more-taxation-and-stricter-regulation-to-curb-be-2026",
+    "title": "Brazil finance minister wants more taxation and stricter regulation to curb betting",
+    "publishedAt": "2026-06-16T14:56:18Z",
+    "modifiedAt": "2026-06-16T14:56:18Z",
+    "dateline": "2026-06-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazil-finance-minister-betting-more-taxation-interview/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/dd1.jpg?v=3",
+    "excerpt": "Dario Durigan insists “we need to treat betting the same way we treat cigarettes”, amid calls for tighter restrictions on betting.",
+    "lede": "Last week, Brazil Finance Minister Dario Durigan said the growth of betting companies bothered him and he sought higher taxation and more restrictions on advertising.",
+    "body": [
+      "Last week, Brazil Finance Minister Dario Durigan said the growth of betting companies bothered him and he sought higher taxation and more restrictions on advertising.",
+      "Recalling that President Lula had previously advocated for a ban on betting, the minister underlined the need to improve regulation, increase taxation and restrict advertising to control the expansion of betting in Brazil. “I fear that a general ban will lead to an illicit market,” he stated.",
+      "“We need to treat bets the same way we treat cigarettes. As it is bad for health [and] it is bad for Brazilians’ pockets, we have to tighten regulations”, he decreed in an interview with UOL News .",
+      "Durigan emphasised that certain sectors of the economy have become dependent on betting companies. He noted that previous governments in Brazil gave significant weight to betting companies in the national economy. “It’s not enough for these companies to enter the country and not obey Brazilian rules,” he said.",
+      "He continued by stating that the government had been effective in tightening regulations. The minister dismissed the idea that the measures had been taken to increase revenue, but rather to regulate a sector.",
+      "“Betting companies pay taxes not because the government wants to collect revenue, but because we recognise that they have a presence in the Brazilian economy and have to start contributing to the country,” he said."
+    ]
+  }
+}

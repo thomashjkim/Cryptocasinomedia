@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/igaming-ontario-reports-record-july-handle-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/igaming-ontario-reports-record-july-handle-2026/data.json",
+  "title": "iGaming Ontario reports record July handle — CryptoCasinoMedia",
+  "description": "iGaming Ontario has published its latest performance metrics, revealing a landmark July with total wagering reaching a record CA$9.88bn across the province’s regulated market. Driven by strong player activity and sustained growth in online casino games, the fi",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/06/914d23b3-60f5-4fe5-b6b5-002ab3ee8f16.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/igaming-ontario-reports-record-july-handle-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "iGaming Ontario reports record July handle",
+        "description": "iGaming Ontario has published its latest performance metrics, revealing a landmark July with total wagering reaching a record CA$9.88bn across the province’s regulated market. Driven by strong player activity and sustained growth in online casino games, the fi",
+        "datePublished": "2026-09-07T07:58:22Z",
+        "dateModified": "2026-09-07T07:58:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/igaming-ontario-reports-record-july-handle-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/06/914d23b3-60f5-4fe5-b6b5-002ab3ee8f16.jpg?v=3",
+          "caption": "iGaming Ontario reports record July handle",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "iGaming Ontario has published its latest performance metrics, revealing a landmark July with total wagering reaching a record CA$9.88bn across the province’s regulated market. Driven by strong player activity and sustained growth in online casino games, the figures highlight Ontario’s continuing momentum as one of North America’s most dynamic jurisdiction models. Canada.- iGaming Ontario has reported that Ontario’s regulated online market generated a record CA$9.88bn (US$7.1bn) in wagers in July, the highest monthly total since the market’s launch in April 2022. This total represents a rise of 4 per cent from June and 31 per cent from July 2025, exceeding the former record of CA$9.59bn set in March . Non-adjusted gross gaming revenue (NAGGR) came in at CA$413.6m (US$299m), up 3 per cent from June and 33 per cent year-on-year. Only December 2025 (CA$425.6m) has been higher. Ontario’s 20 per cent tax cut reached CA$83m , taking tax collection for the first seven months of 2026 to CA$553m, from CA$2.76bn in NAGGR. Slots, table games and peer-to-peer bingo generated CA$8.78bn in wagers, 6 per cent more than in June and 89 per cent of the market. Casino NAGGR was a record CA$330.4m, up 4 per cent month-on-month. The handle from sports and other betting fell 4 per cent from June to CA$992m. NAGGR was CA$77.8m, up 47 per cent from July 2025. The peer-to-peer poker handle dropped 8 per cent to CA$116m, though poker NAGGR rose 3 per cent to CA$5.3m. The number of active player accounts was 1.37 million, reflecting a 3 per cent increase since June and a 44 per cent rise compared to the same time last year. Average revenue per account was CA$303, unchanged from June but down 7.6 per cent from July 2025.",
+        "dateline": "2026-09-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iGaming Ontario has published its latest performance metrics, revealing a landmark July with total wagering reaching a record CA$9.88bn across the province’s regulated market. Driven by strong player activity and sustained growth in online casino games, the figures highlight Ontario’s continuing momentum as one of North America’s most dynamic jurisdiction models."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- iGaming Ontario has reported that Ontario’s regulated online market generated a record CA$9.88bn (US$7.1bn) in wagers in July, the highest monthly total since the market’s launch in April 2022. This total represents a rise of 4 per cent from June and 31 per cent from July 2025, exceeding the former record of CA$9.59bn set in March ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "iGaming Ontario reports record July handle",
+            "item": "https://cryptocasinomedia.com/press-releases/igaming-ontario-reports-record-july-handle-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50585615",
+    "slug": "igaming-ontario-reports-record-july-handle-2026",
+    "title": "iGaming Ontario reports record July handle",
+    "publishedAt": "2026-09-07T07:58:22Z",
+    "modifiedAt": "2026-09-07T07:58:22Z",
+    "dateline": "2026-09-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/igaming-ontario-reports-record-ca9-88bn-july-handle",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/06/914d23b3-60f5-4fe5-b6b5-002ab3ee8f16.jpg?v=3",
+    "excerpt": "iGaming Ontario has published its latest performance metrics, revealing a landmark July with total wagering reaching a record CA$9.88bn across the province’s regulated market. Driven by strong player activity and sustained growth in online casino games, the fi",
+    "lede": "iGaming Ontario has published its latest performance metrics, revealing a landmark July with total wagering reaching a record CA$9.88bn across the province’s regulated market. Driven by strong player activity and sustained growth in online casino games, the figures highlight Ontario’s continuing momentum as one of North America’s most dynamic jurisdiction models.",
+    "body": [
+      "iGaming Ontario has published its latest performance metrics, revealing a landmark July with total wagering reaching a record CA$9.88bn across the province’s regulated market. Driven by strong player activity and sustained growth in online casino games, the figures highlight Ontario’s continuing momentum as one of North America’s most dynamic jurisdiction models.",
+      "Canada.- iGaming Ontario has reported that Ontario’s regulated online market generated a record CA$9.88bn (US$7.1bn) in wagers in July, the highest monthly total since the market’s launch in April 2022. This total represents a rise of 4 per cent from June and 31 per cent from July 2025, exceeding the former record of CA$9.59bn set in March .",
+      "Non-adjusted gross gaming revenue (NAGGR) came in at CA$413.6m (US$299m), up 3 per cent from June and 33 per cent year-on-year. Only December 2025 (CA$425.6m) has been higher. Ontario’s 20 per cent tax cut reached CA$83m , taking tax collection for the first seven months of 2026 to CA$553m, from CA$2.76bn in NAGGR.",
+      "Slots, table games and peer-to-peer bingo generated CA$8.78bn in wagers, 6 per cent more than in June and 89 per cent of the market. Casino NAGGR was a record CA$330.4m, up 4 per cent month-on-month.",
+      "The handle from sports and other betting fell 4 per cent from June to CA$992m. NAGGR was CA$77.8m, up 47 per cent from July 2025. The peer-to-peer poker handle dropped 8 per cent to CA$116m, though poker NAGGR rose 3 per cent to CA$5.3m.",
+      "The number of active player accounts was 1.37 million, reflecting a 3 per cent increase since June and a 44 per cent rise compared to the same time last year. Average revenue per account was CA$303, unchanged from June but down 7.6 per cent from July 2025."
+    ]
+  }
+}

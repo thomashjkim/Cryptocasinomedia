@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-stories-to-watch-this-week-ninth-circuit-fallout-football-season-and-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-stories-to-watch-this-week-ninth-circuit-fallout-football-season-and-2026/data.json",
+  "title": "Gambling Stories to Watch This Week: Ninth Circuit Fallout, Football Season and Responsible Gaming Education Month — CryptoCasinoMedia",
+  "description": "Prediction markets now have their first federal appellate split, raising the stakes for Kalshi, state regulators and a possible Supreme Court fight. The Ninth Circuit’s ruling against Kalshi is set to have a widespread effect well beyond Nevada this week, with",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/gambling-stories-to-watch-ninth-circuit-football-rg-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-stories-to-watch-this-week-ninth-circuit-fallout-football-season-and-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Stories to Watch This Week: Ninth Circuit Fallout, Football Season and Responsible Gaming Education Month",
+        "description": "Prediction markets now have their first federal appellate split, raising the stakes for Kalshi, state regulators and a possible Supreme Court fight. The Ninth Circuit’s ruling against Kalshi is set to have a widespread effect well beyond Nevada this week, with",
+        "datePublished": "2026-08-31T16:07:49Z",
+        "dateModified": "2026-08-31T16:07:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-stories-to-watch-this-week-ninth-circuit-fallout-football-season-and-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/gambling-stories-to-watch-ninth-circuit-football-rg-.jpg?v=3",
+          "caption": "Gambling Stories to Watch This Week: Ninth Circuit Fallout, Football Season and Responsible Gaming Education Month",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Prediction markets now have their first federal appellate split, raising the stakes for Kalshi, state regulators and a possible Supreme Court fight. The Ninth Circuit’s ruling against Kalshi is set to have a widespread effect well beyond Nevada this week, with litigants already citing the decision in other prediction market cases, and New Jersey facing a Sept. 3 deadline to seek Supreme Court review. Meanwhile, operators are turning their attention to football season, and September marks the start of the American Gaming Association’s Responsible Gaming Education Month. Here are the leading gambling stories to watch for this week. The immediate question following Friday’s ruling is how extensively states and other litigants use it in prediction market cases around the country. That process has already begun, with officials in Rhode Island and Illinois citing the Ninth Circuit decision as supplemental authority. The decision could carry even more weight in cases within the circuit. An appeal involving Arizona, Kalshi and the CFTC was stayed pending the Nevada decision. Additionally, Washington and Crypto.com agreed earlier this month to pause their case until the Nevada dispute was resolved.",
+        "dateline": "2026-08-31 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets now have their first federal appellate split, raising the stakes for Kalshi, state regulators and a possible Supreme Court fight."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ninth Circuit’s ruling against Kalshi is set to have a widespread effect well beyond Nevada this week, with litigants already citing the decision in other prediction market cases, and New Jersey facing a Sept. 3 deadline to seek Supreme Court review."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Stories to Watch This Week: Ninth Circuit Fallout, Football Season and Responsible Gaming Education Month",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-stories-to-watch-this-week-ninth-circuit-fallout-football-season-and-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16107775",
+    "slug": "gambling-stories-to-watch-this-week-ninth-circuit-fallout-football-season-and-2026",
+    "title": "Gambling Stories to Watch This Week: Ninth Circuit Fallout, Football Season and Responsible Gaming Education Month",
+    "publishedAt": "2026-08-31T16:07:49Z",
+    "modifiedAt": "2026-08-31T16:07:49Z",
+    "dateline": "2026-08-31 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/193875/gambling-stories-to-watch-ninth-circuit-football-responsible-gaming-month",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/gambling-stories-to-watch-ninth-circuit-football-rg-.jpg?v=3",
+    "excerpt": "Prediction markets now have their first federal appellate split, raising the stakes for Kalshi, state regulators and a possible Supreme Court fight. The Ninth Circuit’s ruling against Kalshi is set to have a widespread effect well beyond Nevada this week, with",
+    "lede": "Prediction markets now have their first federal appellate split, raising the stakes for Kalshi, state regulators and a possible Supreme Court fight.",
+    "body": [
+      "Prediction markets now have their first federal appellate split, raising the stakes for Kalshi, state regulators and a possible Supreme Court fight.",
+      "The Ninth Circuit’s ruling against Kalshi is set to have a widespread effect well beyond Nevada this week, with litigants already citing the decision in other prediction market cases, and New Jersey facing a Sept. 3 deadline to seek Supreme Court review.",
+      "Meanwhile, operators are turning their attention to football season, and September marks the start of the American Gaming Association’s Responsible Gaming Education Month.",
+      "Here are the leading gambling stories to watch for this week.",
+      "The immediate question following Friday’s ruling is how extensively states and other litigants use it in prediction market cases around the country. That process has already begun, with officials in Rhode Island and Illinois citing the Ninth Circuit decision as supplemental authority.",
+      "The decision could carry even more weight in cases within the circuit. An appeal involving Arizona, Kalshi and the CFTC was stayed pending the Nevada decision. Additionally, Washington and Crypto.com agreed earlier this month to pause their case until the Nevada dispute was resolved."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/data.json",
+  "title": "Brazil trade body identifies over 800 influencers promoting illegal betting on Instagram — CryptoCasinoMedia",
+  "description": "The Legitbet platform, from the National Association of Games and Lotteries, shows that 73% of profiles have between 10,000 and 100,000 followers.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/09/instagram-gb8c0c4aab_1920-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil trade body identifies over 800 influencers promoting illegal betting on Instagram",
+        "description": "The Legitbet platform, from the National Association of Games and Lotteries, shows that 73% of profiles have between 10,000 and 100,000 followers.",
+        "datePublished": "2026-11-11T11:05:53Z",
+        "dateModified": "2026-11-11T11:05:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/09/instagram-gb8c0c4aab_1920-scaled.jpg?v=3",
+          "caption": "Brazil trade body identifies over 800 influencers promoting illegal betting on Instagram",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "More than 800 influencer profiles have been using Instagram to promote links to illegal betting sites in Brazil. This was revealed in a survey from the LegitBet platform, used by the National Association of Games and Lotteries (ANJL), a Brazilian gambling trade body, to monitor the illegal market. The 802 profiles were identified from a database of 48,318 profiles monitored by the system, with data consolidated on 2 November. The monitoring worked via rounds that were conducted periodically, starting shortly before the beginning of the regulated market on 1 January 2025. The 802 profiles in the consolidated survey represent those already identified by the monitoring, and not the total number existing on Instagram. The actual size may be much larger, considering that a single round of just over an hour revealed hundreds of profiles promoting the activity. The speed of the discoveries is striking: in a single monitoring round, for example, carried out on 27 October, the system checked 908 profiles in just an hour and 25 minutes, of which 626 were identified as sharing links to suspected gambling sites. In the same round, 500 new addresses were found, of which 396 showed a pattern of affiliate links.",
+        "dateline": "2026-11-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "More than 800 influencer profiles have been using Instagram to promote links to illegal betting sites in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This was revealed in a survey from the LegitBet platform, used by the National Association of Games and Lotteries (ANJL), a Brazilian gambling trade body, to monitor the illegal market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil trade body identifies over 800 influencers promoting illegal betting on Instagram",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20724385",
+    "slug": "brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026",
+    "title": "Brazil trade body identifies over 800 influencers promoting illegal betting on Instagram",
+    "publishedAt": "2026-11-11T11:05:53Z",
+    "modifiedAt": "2026-11-11T11:05:53Z",
+    "dateline": "2026-11-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/over-800-influencers-promoting-illegal-betting-instagram-brazil-anjl/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/09/instagram-gb8c0c4aab_1920-scaled.jpg?v=3",
+    "excerpt": "The Legitbet platform, from the National Association of Games and Lotteries, shows that 73% of profiles have between 10,000 and 100,000 followers.",
+    "lede": "More than 800 influencer profiles have been using Instagram to promote links to illegal betting sites in Brazil.",
+    "body": [
+      "More than 800 influencer profiles have been using Instagram to promote links to illegal betting sites in Brazil.",
+      "This was revealed in a survey from the LegitBet platform, used by the National Association of Games and Lotteries (ANJL), a Brazilian gambling trade body, to monitor the illegal market.",
+      "The 802 profiles were identified from a database of 48,318 profiles monitored by the system, with data consolidated on 2 November.",
+      "The monitoring worked via rounds that were conducted periodically, starting shortly before the beginning of the regulated market on 1 January 2025. The 802 profiles in the consolidated survey represent those already identified by the monitoring, and not the total number existing on Instagram.",
+      "The actual size may be much larger, considering that a single round of just over an hour revealed hundreds of profiles promoting the activity.",
+      "The speed of the discoveries is striking: in a single monitoring round, for example, carried out on 27 October, the system checked 908 profiles in just an hour and 25 minutes, of which 626 were identified as sharing links to suspected gambling sites. In the same round, 500 new addresses were found, of which 396 showed a pattern of affiliate links."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/data.json",
+  "title": "Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts — CryptoCasinoMedia",
+  "description": "Half of the companies that Ohio targeted through cease-and-desist orders have now complied. Two others have sued the state, and three are in discussion with the OCCC. Four prediction companies, including Robinhood and Coinbase, have agreed to stop offering spo",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/ohio-prediction-markets-sports-contracts-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts",
+        "description": "Half of the companies that Ohio targeted through cease-and-desist orders have now complied. Two others have sued the state, and three are in discussion with the OCCC. Four prediction companies, including Robinhood and Coinbase, have agreed to stop offering spo",
+        "datePublished": "2026-11-08T10:39:29Z",
+        "dateModified": "2026-11-08T10:39:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/ohio-prediction-markets-sports-contracts-.jpg?v=3",
+          "caption": "Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Half of the companies that Ohio targeted through cease-and-desist orders have now complied. Two others have sued the state, and three are in discussion with the OCCC. Four prediction companies, including Robinhood and Coinbase, have agreed to stop offering sports event contracts in Ohio, joining Plus500US after the state sent them cease-and-desist orders in early October. The Ohio Casino Control Commission (OCCC) confirmed that Robinhood, Gemini and Moomoo Financial have already stopped offering new sports event contracts to Ohio customers. Coinbase has agreed to halt its offerings by November 13. The four companies join Plus500US , which the regulator confirmed had complied with its order on October 21. The OCCC sent cease-and-desist orders against 10 prediction market operators on October 2. It gave the companies until October 16 to confirm compliance. The latest confirmations mark significant progress for Ohio regulators. However, only half have now complied. Underdog and Polymarket filed lawsuits against the state, while Novig, ProphetX and Webull remain in discussions with the commission, according to the OCCC.",
+        "dateline": "2026-11-08 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Coinbase",
+            "sameAs": "https://en.wikipedia.org/wiki/Coinbase"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Half of the companies that Ohio targeted through cease-and-desist orders have now complied. Two others have sued the state, and three are in discussion with the OCCC."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Four prediction companies, including Robinhood and Coinbase, have agreed to stop offering sports event contracts in Ohio, joining Plus500US after the state sent them cease-and-desist orders in early October."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts",
+            "item": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-21886289",
+    "slug": "robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026",
+    "title": "Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts",
+    "publishedAt": "2026-11-08T10:39:29Z",
+    "modifiedAt": "2026-11-08T10:39:29Z",
+    "dateline": "2026-11-08 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/202535/robinhood-coinbase-gemini-moomoo-financial-halt-ohio-sports-contracts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/ohio-prediction-markets-sports-contracts-.jpg?v=3",
+    "excerpt": "Half of the companies that Ohio targeted through cease-and-desist orders have now complied. Two others have sued the state, and three are in discussion with the OCCC. Four prediction companies, including Robinhood and Coinbase, have agreed to stop offering spo",
+    "lede": "Half of the companies that Ohio targeted through cease-and-desist orders have now complied. Two others have sued the state, and three are in discussion with the OCCC.",
+    "body": [
+      "Half of the companies that Ohio targeted through cease-and-desist orders have now complied. Two others have sued the state, and three are in discussion with the OCCC.",
+      "Four prediction companies, including Robinhood and Coinbase, have agreed to stop offering sports event contracts in Ohio, joining Plus500US after the state sent them cease-and-desist orders in early October.",
+      "The Ohio Casino Control Commission (OCCC) confirmed that Robinhood, Gemini and Moomoo Financial have already stopped offering new sports event contracts to Ohio customers. Coinbase has agreed to halt its offerings by November 13.",
+      "The four companies join Plus500US , which the regulator confirmed had complied with its order on October 21.",
+      "The OCCC sent cease-and-desist orders against 10 prediction market operators on October 2. It gave the companies until October 16 to confirm compliance.",
+      "The latest confirmations mark significant progress for Ohio regulators. However, only half have now complied. Underdog and Polymarket filed lawsuits against the state, while Novig, ProphetX and Webull remain in discussions with the commission, according to the OCCC."
+    ]
+  }
+}

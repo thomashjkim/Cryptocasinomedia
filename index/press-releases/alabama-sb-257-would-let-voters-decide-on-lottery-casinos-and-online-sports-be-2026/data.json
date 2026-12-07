@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026/data.json",
+  "title": "Alabama SB 257 Would Let Voters Decide on Lottery, Casinos, and Online Sports Betting — CryptoCasinoMedia",
+  "description": "After two stalled sessions, Alabama lawmakers are again seeking to place a lottery, casinos, and online sports betting on the statewide ballot. Alabama State Sen. Merika Coleman-Evans has introduced SB 257, a constitutional amendment proposal that would put a ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/alabama-state-capitol-gambling-bill-sb257-108872.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alabama SB 257 Would Let Voters Decide on Lottery, Casinos, and Online Sports Betting",
+        "description": "After two stalled sessions, Alabama lawmakers are again seeking to place a lottery, casinos, and online sports betting on the statewide ballot. Alabama State Sen. Merika Coleman-Evans has introduced SB 257, a constitutional amendment proposal that would put a ",
+        "datePublished": "2026-02-04T10:58:38Z",
+        "dateModified": "2026-02-04T10:58:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/alabama-state-capitol-gambling-bill-sb257-108872.jpg?v=3",
+          "caption": "Alabama SB 257 Would Let Voters Decide on Lottery, Casinos, and Online Sports Betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "After two stalled sessions, Alabama lawmakers are again seeking to place a lottery, casinos, and online sports betting on the statewide ballot. Alabama State Sen. Merika Coleman-Evans has introduced SB 257, a constitutional amendment proposal that would put a state lottery, commercial casinos, and online sports betting directly before voters while creating a new statewide gaming regulator and opening the door to a tribal compact. Although many lawmakers — along with Gov. Kay Ivey and House Speaker Nathaniel Ledbetter — have expressed support for expansion, Alabama remains one of the most restricted states for legalized gambling. As gambling expansion requires amendments to the state Constitution, any proposal passed by the Legislature must be approved by voters. The last time that happened was in 1999, when voters rejected a lottery. SB 257 proposes repealing and replacing Section 65 of the Alabama Constitution, which currently restricts lotteries and most forms of gambling. Importantly, the bill does not set tax rates, license caps, revenue splits, or locations. Those details would be determined later through implementing legislation. Instead, SB 257 establishes the legal framework first, leaving operational details to future laws.",
+        "dateline": "2026-02-04 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After two stalled sessions, Alabama lawmakers are again seeking to place a lottery, casinos, and online sports betting on the statewide ballot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alabama State Sen. Merika Coleman-Evans has introduced SB 257, a constitutional amendment proposal that would put a state lottery, commercial casinos, and online sports betting directly before voters while creating a new statewide gaming regulator and opening the door to a tribal compact."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alabama SB 257 Would Let Voters Decide on Lottery, Casinos, and Online Sports Betting",
+            "item": "https://cryptocasinomedia.com/press-releases/alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47105023",
+    "slug": "alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026",
+    "title": "Alabama SB 257 Would Let Voters Decide on Lottery, Casinos, and Online Sports Betting",
+    "publishedAt": "2026-02-04T10:58:38Z",
+    "modifiedAt": "2026-02-04T10:58:38Z",
+    "dateline": "2026-02-04 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/108865/alabama-sb257-lottery-casinos-sports-betting-vote",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/alabama-state-capitol-gambling-bill-sb257-108872.jpg?v=3",
+    "excerpt": "After two stalled sessions, Alabama lawmakers are again seeking to place a lottery, casinos, and online sports betting on the statewide ballot. Alabama State Sen. Merika Coleman-Evans has introduced SB 257, a constitutional amendment proposal that would put a ",
+    "lede": "After two stalled sessions, Alabama lawmakers are again seeking to place a lottery, casinos, and online sports betting on the statewide ballot.",
+    "body": [
+      "After two stalled sessions, Alabama lawmakers are again seeking to place a lottery, casinos, and online sports betting on the statewide ballot.",
+      "Alabama State Sen. Merika Coleman-Evans has introduced SB 257, a constitutional amendment proposal that would put a state lottery, commercial casinos, and online sports betting directly before voters while creating a new statewide gaming regulator and opening the door to a tribal compact.",
+      "Although many lawmakers — along with Gov. Kay Ivey and House Speaker Nathaniel Ledbetter — have expressed support for expansion, Alabama remains one of the most restricted states for legalized gambling.",
+      "As gambling expansion requires amendments to the state Constitution, any proposal passed by the Legislature must be approved by voters. The last time that happened was in 1999, when voters rejected a lottery.",
+      "SB 257 proposes repealing and replacing Section 65 of the Alabama Constitution, which currently restricts lotteries and most forms of gambling.",
+      "Importantly, the bill does not set tax rates, license caps, revenue splits, or locations. Those details would be determined later through implementing legislation. Instead, SB 257 establishes the legal framework first, leaving operational details to future laws."
+    ]
+  }
+}

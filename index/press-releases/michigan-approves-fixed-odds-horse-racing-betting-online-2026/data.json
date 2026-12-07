@@ -1,0 +1,169 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-betting-online-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-betting-online-2026/data.json",
+  "title": "Michigan approves fixed-odds horse racing betting online — CryptoCasinoMedia",
+  "description": "Licensed online sportsbooks can now offer wagers with odds locked in at placement, subject to the state’s existing sports betting consumer protections.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/02/9e0525f7-599f-4e67-88d3-bb917f55db9b.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-betting-online-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michigan approves fixed-odds horse racing betting online",
+        "description": "Licensed online sportsbooks can now offer wagers with odds locked in at placement, subject to the state’s existing sports betting consumer protections.",
+        "datePublished": "2026-11-03T15:48:06Z",
+        "dateModified": "2026-11-03T15:48:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-betting-online-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/02/9e0525f7-599f-4e67-88d3-bb917f55db9b.jpg?v=3",
+          "caption": "Michigan approves fixed-odds horse racing betting online",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Licensed online sportsbooks can now offer wagers with odds locked in at placement, subject to the state’s existing sports betting consumer protections. US.- The Michigan Gaming Control Board (MGCB) now allows licensed online sports betting operators to offer fixed-odds wagers on horse racing. The change took place on October 30. MGCB Executive Director Henry Williams said the change was a response to developments in the horse racing industry and demand from bettors for a wagering format similar to that used in traditional sports betting. “Bettors have told us they want the same, straightforward, locked-in odds experience they’ve grown accustomed to with sports betting,” Williams said. He added that the expansion would support a regulated horse racing market while meeting those expectations. Fixed-odds horse racing bets will be available through online sports betting platforms already licensed to operate in Michigan. The MGCB said the same consumer protection requirements governing the state’s regulated sports betting market will also cover these wagers. These include operator licensing, responsible gambling tools, and age and residency verification .",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Licensed online sportsbooks can now offer wagers with odds locked in at placement, subject to the state’s existing sports betting consumer protections."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Michigan Gaming Control Board (MGCB) now allows licensed online sports betting operators to offer fixed-odds wagers on horse racing. The change took place on October 30."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michigan approves fixed-odds horse racing betting online",
+            "item": "https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-betting-online-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86834365",
+    "slug": "michigan-approves-fixed-odds-horse-racing-betting-online-2026",
+    "title": "Michigan approves fixed-odds horse racing betting online",
+    "publishedAt": "2026-11-03T15:48:06Z",
+    "modifiedAt": "2026-11-03T15:48:06Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/michigan-fixed-odds-horse-racing-betting",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/02/9e0525f7-599f-4e67-88d3-bb917f55db9b.jpg?v=3",
+    "excerpt": "Licensed online sportsbooks can now offer wagers with odds locked in at placement, subject to the state’s existing sports betting consumer protections.",
+    "lede": "Licensed online sportsbooks can now offer wagers with odds locked in at placement, subject to the state’s existing sports betting consumer protections.",
+    "body": [
+      "Licensed online sportsbooks can now offer wagers with odds locked in at placement, subject to the state’s existing sports betting consumer protections.",
+      "US.- The Michigan Gaming Control Board (MGCB) now allows licensed online sports betting operators to offer fixed-odds wagers on horse racing. The change took place on October 30.",
+      "MGCB Executive Director Henry Williams said the change was a response to developments in the horse racing industry and demand from bettors for a wagering format similar to that used in traditional sports betting. “Bettors have told us they want the same, straightforward, locked-in odds experience they’ve grown accustomed to with sports betting,” Williams said. He added that the expansion would support a regulated horse racing market while meeting those expectations.",
+      "Fixed-odds horse racing bets will be available through online sports betting platforms already licensed to operate in Michigan. The MGCB said the same consumer protection requirements governing the state’s regulated sports betting market will also cover these wagers. These include operator licensing, responsible gambling tools, and age and residency verification ."
+    ]
+  }
+}

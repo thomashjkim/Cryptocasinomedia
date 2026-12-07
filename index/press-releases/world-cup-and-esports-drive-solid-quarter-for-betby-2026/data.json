@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-solid-quarter-for-betby-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-solid-quarter-for-betby-2026/data.json",
+  "title": "World Cup and esports drive solid quarter for BETBY — CryptoCasinoMedia",
+  "description": "The year is going from strength-to-strength for sportsbook solutions company BETBY, which has reported further year-over-year growth during Q2. BETBY reported YoY Gross Gaming Revenue (GGR) growth of 42.7% during H1 2025, driven by the number of active players",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/FIFA-World-Cup-football.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-solid-quarter-for-betby-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "World Cup and esports drive solid quarter for BETBY",
+        "description": "The year is going from strength-to-strength for sportsbook solutions company BETBY, which has reported further year-over-year growth during Q2. BETBY reported YoY Gross Gaming Revenue (GGR) growth of 42.7% during H1 2025, driven by the number of active players",
+        "datePublished": "2026-07-22T14:00:00Z",
+        "dateModified": "2026-07-22T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-solid-quarter-for-betby-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/FIFA-World-Cup-football.jpg?v=3",
+          "caption": "World Cup and esports drive solid quarter for BETBY",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The year is going from strength-to-strength for sportsbook solutions company BETBY , which has reported further year-over-year growth during Q2. BETBY reported YoY Gross Gaming Revenue (GGR) growth of 42.7% during H1 2025, driven by the number of active players across its partner network growing by 47%. It also saw the total number of bets placed via its platform rise by 21.2%. BETBY attributed this to “sustained growth” across new and existing operator partnerships. Based in Malta, BETBY works with a range of operators across Latin America, Europe and Asia, with notable partners being Fun88 , SABA Sports , Broadway Platform and Weebet . As expected, the FIFA World Cup proved critical to BETBY’s Q2 performance, providing a boost during the last three weeks of June. The firm stated that there was a lot of betting activity across its partner network during this time. Leonid Pertsovskiy , Chief Executive Officer at BETBY, commented: “After a strong first quarter, we are pleased to see that the positive trend continued throughout the first half of the year.",
+        "dateline": "2026-07-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The year is going from strength-to-strength for sportsbook solutions company BETBY , which has reported further year-over-year growth during Q2."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BETBY reported YoY Gross Gaming Revenue (GGR) growth of 42.7% during H1 2025, driven by the number of active players across its partner network growing by 47%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "World Cup and esports drive solid quarter for BETBY",
+            "item": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-solid-quarter-for-betby-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-54959950",
+    "slug": "world-cup-and-esports-drive-solid-quarter-for-betby-2026",
+    "title": "World Cup and esports drive solid quarter for BETBY",
+    "publishedAt": "2026-07-22T14:00:00Z",
+    "modifiedAt": "2026-07-22T14:00:00Z",
+    "dateline": "2026-07-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/22/world-cup-betby-esports/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/FIFA-World-Cup-football.jpg?v=3",
+    "excerpt": "The year is going from strength-to-strength for sportsbook solutions company BETBY, which has reported further year-over-year growth during Q2. BETBY reported YoY Gross Gaming Revenue (GGR) growth of 42.7% during H1 2025, driven by the number of active players",
+    "lede": "The year is going from strength-to-strength for sportsbook solutions company BETBY , which has reported further year-over-year growth during Q2.",
+    "body": [
+      "The year is going from strength-to-strength for sportsbook solutions company BETBY , which has reported further year-over-year growth during Q2.",
+      "BETBY reported YoY Gross Gaming Revenue (GGR) growth of 42.7% during H1 2025, driven by the number of active players across its partner network growing by 47%.",
+      "It also saw the total number of bets placed via its platform rise by 21.2%. BETBY attributed this to “sustained growth” across new and existing operator partnerships.",
+      "Based in Malta, BETBY works with a range of operators across Latin America, Europe and Asia, with notable partners being Fun88 , SABA Sports , Broadway Platform and Weebet .",
+      "As expected, the FIFA World Cup proved critical to BETBY’s Q2 performance, providing a boost during the last three weeks of June. The firm stated that there was a lot of betting activity across its partner network during this time.",
+      "Leonid Pertsovskiy , Chief Executive Officer at BETBY, commented: “After a strong first quarter, we are pleased to see that the positive trend continued throughout the first half of the year."
+    ]
+  }
+}

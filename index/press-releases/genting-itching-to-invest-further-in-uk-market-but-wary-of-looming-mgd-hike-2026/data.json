@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/genting-itching-to-invest-further-in-uk-market-but-wary-of-looming-mgd-hike-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/genting-itching-to-invest-further-in-uk-market-but-wary-of-looming-mgd-hike-2026/data.json",
+  "title": "Genting ‘itching to invest’ further in UK market but wary of looming MGD hike — CryptoCasinoMedia",
+  "description": "UK casino operators have also flagged that current land-based reforms still need time to take effect, warning that any more reforms would have a serious impact on businesses.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/paddys-sportsbook-event-5-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/genting-itching-to-invest-further-in-uk-market-but-wary-of-looming-mgd-hike-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Genting ‘itching to invest’ further in UK market but wary of looming MGD hike",
+        "description": "UK casino operators have also flagged that current land-based reforms still need time to take effect, warning that any more reforms would have a serious impact on businesses.",
+        "datePublished": "2026-10-16T10:18:02Z",
+        "dateModified": "2026-10-16T10:18:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/genting-itching-to-invest-further-in-uk-market-but-wary-of-looming-mgd-hike-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/paddys-sportsbook-event-5-scaled.jpg?v=3",
+          "caption": "Genting ‘itching to invest’ further in UK market but wary of looming MGD hike",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "On Wednesday, leading figures from the UK’s casino sector issued a warning that the possible doubling of machine games duty (MGD), combined with wider economic pressures, threatens to impede investment and put jobs at risk, just as the industry seeks to modernise. The comments were made during a panel discussion held at the Hippodrome Casino in London featuring executives from major operators Rank Group, Genting Casinos and the Hippodrome, alongside representatives from the Night Time Industries Association (NTIA) and consultancy Regulus Partners. Richard Harris, CEO of Rank Group, expressed concern over the cumulative impact of increased taxation, tighter regulation and rising operating costs. “In my four and a half years, we’ve closed four of our venues,” Harris said. He attributed closures to the challenging financial environment caused by a high cost base, escalating taxes and regulatory tightening, stressing these factors had collectively strained profitability and cash generation. Harris highlighted that speculation around higher taxes had already impacted investment decisions. This view was echoed by Paul Willcock, COO of Genting Casinos, who described the prospect of MGD hikes as “keeping us all awake”. The potential MGD hike from 20% to 40% was proposed by thinktank the Social Market Foundation a few months ago and has been reported as being possibly on the agenda for the government’s upcoming autumn budget.",
+        "dateline": "2026-10-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Wednesday, leading figures from the UK’s casino sector issued a warning that the possible doubling of machine games duty (MGD), combined with wider economic pressures, threatens to impede investment and put jobs at risk, just as the industry seeks to modernise."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The comments were made during a panel discussion held at the Hippodrome Casino in London featuring executives from major operators Rank Group, Genting Casinos and the Hippodrome, alongside representatives from the Night Time Industries Association (NTIA) and consultancy Regulus Partners."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Genting ‘itching to invest’ further in UK market but wary of looming MGD hike",
+            "item": "https://cryptocasinomedia.com/press-releases/genting-itching-to-invest-further-in-uk-market-but-wary-of-looming-mgd-hike-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24412348",
+    "slug": "genting-itching-to-invest-further-in-uk-market-but-wary-of-looming-mgd-hike-2026",
+    "title": "Genting ‘itching to invest’ further in UK market but wary of looming MGD hike",
+    "publishedAt": "2026-10-16T10:18:02Z",
+    "modifiedAt": "2026-10-16T10:18:02Z",
+    "dateline": "2026-10-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/tax/genting-itching-invest-uk-market-industry-issues-stark-warnings-against-mgd-rise/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/paddys-sportsbook-event-5-scaled.jpg?v=3",
+    "excerpt": "UK casino operators have also flagged that current land-based reforms still need time to take effect, warning that any more reforms would have a serious impact on businesses.",
+    "lede": "On Wednesday, leading figures from the UK’s casino sector issued a warning that the possible doubling of machine games duty (MGD), combined with wider economic pressures, threatens to impede investment and put jobs at risk, just as the industry seeks to modernise.",
+    "body": [
+      "On Wednesday, leading figures from the UK’s casino sector issued a warning that the possible doubling of machine games duty (MGD), combined with wider economic pressures, threatens to impede investment and put jobs at risk, just as the industry seeks to modernise.",
+      "The comments were made during a panel discussion held at the Hippodrome Casino in London featuring executives from major operators Rank Group, Genting Casinos and the Hippodrome, alongside representatives from the Night Time Industries Association (NTIA) and consultancy Regulus Partners.",
+      "Richard Harris, CEO of Rank Group, expressed concern over the cumulative impact of increased taxation, tighter regulation and rising operating costs.",
+      "“In my four and a half years, we’ve closed four of our venues,” Harris said. He attributed closures to the challenging financial environment caused by a high cost base, escalating taxes and regulatory tightening, stressing these factors had collectively strained profitability and cash generation.",
+      "Harris highlighted that speculation around higher taxes had already impacted investment decisions. This view was echoed by Paul Willcock, COO of Genting Casinos, who described the prospect of MGD hikes as “keeping us all awake”.",
+      "The potential MGD hike from 20% to 40% was proposed by thinktank the Social Market Foundation a few months ago and has been reported as being possibly on the agenda for the government’s upcoming autumn budget."
+    ]
+  }
+}

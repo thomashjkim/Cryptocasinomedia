@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/igb-launches-most-influential-women-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/igb-launches-most-influential-women-2026/data.json",
+  "title": "iGB launches Most Influential Women 2026 — CryptoCasinoMedia",
+  "description": "Submissions for this year’s campaign are open as we once again seek to honour those women asserting their influence across all areas of the industry.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/700x394-most-influential-women-landing-page.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/igb-launches-most-influential-women-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "iGB launches Most Influential Women 2026",
+        "description": "Submissions for this year’s campaign are open as we once again seek to honour those women asserting their influence across all areas of the industry.",
+        "datePublished": "2026-09-09T10:58:45Z",
+        "dateModified": "2026-09-09T10:58:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/igb-launches-most-influential-women-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/700x394-most-influential-women-landing-page.png?v=3",
+          "caption": "iGB launches Most Influential Women 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "iGB is proud once again to launch its Most Influential Women initiative, now in its ninth year. Since 2018, we have provided a platform for females in the gaming sector to honour their work and the progress they have made in advancing DEI. Over the course of the campaign’s lifetime, various sectors and subsectors of the industry have been highlighted and the sheer diversity of talent has shone through, year after year. We have had the pleasure of delving into the careers and aspirations of our previous winners, and learned a lot about the make up of the sector along the way. From recruitment to regulation, cybersecurity, tribal gaming, affiliates, gambling law, C-suite leaders and everything else in between, the campaign has shown that where roles, companies and backgrounds differ, many of the women we have honoured share a united drive to improve diversity within the sector. This year sees the return of the majority of our judging panel for either the first, second or third consecutive year! Their confidence in the campaign, and how it’s run is a real testament to Most Influential Women, and how highly it is regarded across the sector, particularly as these types of lists and rankings gain popularity across industry media. As of today, submissions for the 2026 iGB’s Most Influential Women list are open ! We are once again looking for nominations that highlight all facets of the sector, and the women who are championing change and acting as leading forces within their company, or the sector more broadly. Please provide as much detail and insight as possible on the person/s you are nominating. The more information and background we receive, the clearer the picture of their career and achievements can be.",
+        "dateline": "2026-09-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iGB is proud once again to launch its Most Influential Women initiative, now in its ninth year. Since 2018, we have provided a platform for females in the gaming sector to honour their work and the progress they have made in advancing DEI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Over the course of the campaign’s lifetime, various sectors and subsectors of the industry have been highlighted and the sheer diversity of talent has shone through, year after year. We have had the pleasure of delving into the careers and aspirations of our previous winners, and learned a lot about the make up of the sector along the way."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "iGB launches Most Influential Women 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/igb-launches-most-influential-women-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14472632",
+    "slug": "igb-launches-most-influential-women-2026",
+    "title": "iGB launches Most Influential Women 2026",
+    "publishedAt": "2026-09-09T10:58:45Z",
+    "modifiedAt": "2026-09-09T10:58:45Z",
+    "dateline": "2026-09-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/igb-launches-most-influential-women-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/700x394-most-influential-women-landing-page.png?v=3",
+    "excerpt": "Submissions for this year’s campaign are open as we once again seek to honour those women asserting their influence across all areas of the industry.",
+    "lede": "iGB is proud once again to launch its Most Influential Women initiative, now in its ninth year. Since 2018, we have provided a platform for females in the gaming sector to honour their work and the progress they have made in advancing DEI.",
+    "body": [
+      "iGB is proud once again to launch its Most Influential Women initiative, now in its ninth year. Since 2018, we have provided a platform for females in the gaming sector to honour their work and the progress they have made in advancing DEI.",
+      "Over the course of the campaign’s lifetime, various sectors and subsectors of the industry have been highlighted and the sheer diversity of talent has shone through, year after year. We have had the pleasure of delving into the careers and aspirations of our previous winners, and learned a lot about the make up of the sector along the way.",
+      "From recruitment to regulation, cybersecurity, tribal gaming, affiliates, gambling law, C-suite leaders and everything else in between, the campaign has shown that where roles, companies and backgrounds differ, many of the women we have honoured share a united drive to improve diversity within the sector.",
+      "This year sees the return of the majority of our judging panel for either the first, second or third consecutive year! Their confidence in the campaign, and how it’s run is a real testament to Most Influential Women, and how highly it is regarded across the sector, particularly as these types of lists and rankings gain popularity across industry media.",
+      "As of today, submissions for the 2026 iGB’s Most Influential Women list are open ! We are once again looking for nominations that highlight all facets of the sector, and the women who are championing change and acting as leading forces within their company, or the sector more broadly.",
+      "Please provide as much detail and insight as possible on the person/s you are nominating. The more information and background we receive, the clearer the picture of their career and achievements can be."
+    ]
+  }
+}

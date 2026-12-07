@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/campen-gaming-why-modernising-established-operators-is-key-to-b2b-expansion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/campen-gaming-why-modernising-established-operators-is-key-to-b2b-expansion-2026/data.json",
+  "title": "Campeón Gaming: Why modernising established operators is key to B2B expansion — CryptoCasinoMedia",
+  "description": "“We are not focused solely on adding new clients; we are focused on building long-term relationships with operators where we can make a meaningful contribution to their business and growth ambitions.” For George Ioakeimidis, Head of B2B Growth at Campeón Gamin",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/shutterstock_2581656567.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/campen-gaming-why-modernising-established-operators-is-key-to-b2b-expansion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Campeón Gaming: Why modernising established operators is key to B2B expansion",
+        "description": "“We are not focused solely on adding new clients; we are focused on building long-term relationships with operators where we can make a meaningful contribution to their business and growth ambitions.” For George Ioakeimidis, Head of B2B Growth at Campeón Gamin",
+        "datePublished": "2026-11-09T09:00:00Z",
+        "dateModified": "2026-11-09T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/campen-gaming-why-modernising-established-operators-is-key-to-b2b-expansion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/shutterstock_2581656567.jpg?v=3",
+          "caption": "Campeón Gaming: Why modernising established operators is key to B2B expansion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "“We are not focused solely on adding new clients; we are focused on building long-term relationships with operators where we can make a meaningful contribution to their business and growth ambitions.” For George Ioakeimidis, Head of B2B Growth at Campeón Gaming , supporting established operators through technology modernisation is becoming an important part of the company’s international expansion strategy. This approach is reflected in Campeón Gaming’s first B2B agreement in Cyprus with Bet on Alfa , an established operator with more than 15 years of local market experience. With the platform migration now completed, Ioakeimidis speaks to SBC News about the opportunities for Bet on Alfa’s digital growth, the challenges of technology migration and why long-term partnerships are central to Campeón Gaming’s B2B ambitions. SBC News: Campeón Gaming’s partnership with Bet on Alfa marks its first B2B agreement in Cyprus. Why was this the right opportunity to enter the market, and what makes Cyprus strategically important to your wider expansion plans? George Ioakeimidis: Our partnership with Bet on Alfa represents an important milestone in Campeón Gaming’s B2B growth strategy. When entering a new market, we believe it is always good to partner with an established operator that understands its local audience, has a strong market presence, and shares our long-term vision for growth.",
+        "dateline": "2026-11-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“We are not focused solely on adding new clients; we are focused on building long-term relationships with operators where we can make a meaningful contribution to their business and growth ambitions.”"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For George Ioakeimidis, Head of B2B Growth at Campeón Gaming , supporting established operators through technology modernisation is becoming an important part of the company’s international expansion strategy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Campeón Gaming: Why modernising established operators is key to B2B expansion",
+            "item": "https://cryptocasinomedia.com/press-releases/campen-gaming-why-modernising-established-operators-is-key-to-b2b-expansion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97606287",
+    "slug": "campen-gaming-why-modernising-established-operators-is-key-to-b2b-expansion-2026",
+    "title": "Campeón Gaming: Why modernising established operators is key to B2B expansion",
+    "publishedAt": "2026-11-09T09:00:00Z",
+    "modifiedAt": "2026-11-09T09:00:00Z",
+    "dateline": "2026-11-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/11/09/campeon-b2b-expansion/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/shutterstock_2581656567.jpg?v=3",
+    "excerpt": "“We are not focused solely on adding new clients; we are focused on building long-term relationships with operators where we can make a meaningful contribution to their business and growth ambitions.” For George Ioakeimidis, Head of B2B Growth at Campeón Gamin",
+    "lede": "“We are not focused solely on adding new clients; we are focused on building long-term relationships with operators where we can make a meaningful contribution to their business and growth ambitions.”",
+    "body": [
+      "“We are not focused solely on adding new clients; we are focused on building long-term relationships with operators where we can make a meaningful contribution to their business and growth ambitions.”",
+      "For George Ioakeimidis, Head of B2B Growth at Campeón Gaming , supporting established operators through technology modernisation is becoming an important part of the company’s international expansion strategy.",
+      "This approach is reflected in Campeón Gaming’s first B2B agreement in Cyprus with Bet on Alfa , an established operator with more than 15 years of local market experience.",
+      "With the platform migration now completed, Ioakeimidis speaks to SBC News about the opportunities for Bet on Alfa’s digital growth, the challenges of technology migration and why long-term partnerships are central to Campeón Gaming’s B2B ambitions.",
+      "SBC News: Campeón Gaming’s partnership with Bet on Alfa marks its first B2B agreement in Cyprus. Why was this the right opportunity to enter the market, and what makes Cyprus strategically important to your wider expansion plans?",
+      "George Ioakeimidis: Our partnership with Bet on Alfa represents an important milestone in Campeón Gaming’s B2B growth strategy. When entering a new market, we believe it is always good to partner with an established operator that understands its local audience, has a strong market presence, and shares our long-term vision for growth."
+    ]
+  }
+}

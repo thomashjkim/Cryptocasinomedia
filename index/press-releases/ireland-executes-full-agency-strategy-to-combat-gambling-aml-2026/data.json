@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ireland-executes-full-agency-strategy-to-combat-gambling-aml-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ireland-executes-full-agency-strategy-to-combat-gambling-aml-2026/data.json",
+  "title": "Ireland executes full-agency strategy to combat gambling AML — CryptoCasinoMedia",
+  "description": "Ireland will strengthen its scrutiny of gambling as a “sector vulnerable to money laundering and criminal exposure”, as the government launches its first National Anti-Money Laundering Strategy. The strategy was revealed last Friday by Tánaiste and Minister fo",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_1443733061-e1787040473414.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ireland-executes-full-agency-strategy-to-combat-gambling-aml-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ireland executes full-agency strategy to combat gambling AML",
+        "description": "Ireland will strengthen its scrutiny of gambling as a “sector vulnerable to money laundering and criminal exposure”, as the government launches its first National Anti-Money Laundering Strategy. The strategy was revealed last Friday by Tánaiste and Minister fo",
+        "datePublished": "2026-08-18T07:46:58Z",
+        "dateModified": "2026-08-18T07:46:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ireland-executes-full-agency-strategy-to-combat-gambling-aml-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_1443733061-e1787040473414.jpg?v=3",
+          "caption": "Ireland executes full-agency strategy to combat gambling AML",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Ireland will strengthen its scrutiny of gambling as a “sector vulnerable to money laundering and criminal exposure”, as the government launches its first National Anti-Money Laundering Strategy. The strategy was revealed last Friday by Tánaiste and Minister for Finance Simon Harris . Its design establishes a full agency framework covering anti-money laundering (AML), countering the financing of terrorism (CFT) and countering proliferation financing (CPF). The Department of Finance backs the strategy to deliver key upgrades to Ireland’s governance of financial services and institutions, an overhaul needed as “ the most significant strengthening of Ireland’s anti-money laundering framework in years”. A cooperative multi-agency approach is required to deliver “a coordinated approach to prevent criminals, fraudsters and terrorist financiers from exploiting Ireland’s financial system”. The strategy follows the publication of Ireland’s 2026 National Risk Assessment (NRA) on money laundering, terrorist financing and proliferation financing, alongside its Priority Action Implementation Plan. Gambling is explicitly identified among the sectors requiring stronger supervision due to its exposure to money-laundering risks, attractive to criminal gangs and networks.",
+        "dateline": "2026-08-18 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ireland will strengthen its scrutiny of gambling as a “sector vulnerable to money laundering and criminal exposure”, as the government launches its first National Anti-Money Laundering Strategy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The strategy was revealed last Friday by Tánaiste and Minister for Finance Simon Harris . Its design establishes a full agency framework covering anti-money laundering (AML), countering the financing of terrorism (CFT) and countering proliferation financing (CPF)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ireland executes full-agency strategy to combat gambling AML",
+            "item": "https://cryptocasinomedia.com/press-releases/ireland-executes-full-agency-strategy-to-combat-gambling-aml-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73530757",
+    "slug": "ireland-executes-full-agency-strategy-to-combat-gambling-aml-2026",
+    "title": "Ireland executes full-agency strategy to combat gambling AML",
+    "publishedAt": "2026-08-18T07:46:58Z",
+    "modifiedAt": "2026-08-18T07:46:58Z",
+    "dateline": "2026-08-18 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/08/18/ireland-agency-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_1443733061-e1787040473414.jpg?v=3",
+    "excerpt": "Ireland will strengthen its scrutiny of gambling as a “sector vulnerable to money laundering and criminal exposure”, as the government launches its first National Anti-Money Laundering Strategy. The strategy was revealed last Friday by Tánaiste and Minister fo",
+    "lede": "Ireland will strengthen its scrutiny of gambling as a “sector vulnerable to money laundering and criminal exposure”, as the government launches its first National Anti-Money Laundering Strategy.",
+    "body": [
+      "Ireland will strengthen its scrutiny of gambling as a “sector vulnerable to money laundering and criminal exposure”, as the government launches its first National Anti-Money Laundering Strategy.",
+      "The strategy was revealed last Friday by Tánaiste and Minister for Finance Simon Harris . Its design establishes a full agency framework covering anti-money laundering (AML), countering the financing of terrorism (CFT) and countering proliferation financing (CPF).",
+      "The Department of Finance backs the strategy to deliver key upgrades to Ireland’s governance of financial services and institutions, an overhaul needed as “ the most significant strengthening of Ireland’s anti-money laundering framework in years”.",
+      "A cooperative multi-agency approach is required to deliver “a coordinated approach to prevent criminals, fraudsters and terrorist financiers from exploiting Ireland’s financial system”.",
+      "The strategy follows the publication of Ireland’s 2026 National Risk Assessment (NRA) on money laundering, terrorist financing and proliferation financing, alongside its Priority Action Implementation Plan.",
+      "Gambling is explicitly identified among the sectors requiring stronger supervision due to its exposure to money-laundering risks, attractive to criminal gangs and networks."
+    ]
+  }
+}

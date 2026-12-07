@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nigel-eccles-talks-ai-dealers-crypto-casinos-prediction-markets-in-gambling-in-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nigel-eccles-talks-ai-dealers-crypto-casinos-prediction-markets-in-gambling-in-2026/data.json",
+  "title": "Nigel Eccles Talks AI Dealers, Crypto Casinos, Prediction Markets in Gambling Insider Q&A — CryptoCasinoMedia",
+  "description": "We caught up with FanDuel co-founder Nigel Eccles and discussed BetHog’s product-first strategy, the rise of AI dealers, and why prediction market operators pose risks to the wider gambling industry. BetHog CEO and FanDuel co-founder Nigel Eccles believes AI d",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Nigel_Eccles_BetHog_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nigel-eccles-talks-ai-dealers-crypto-casinos-prediction-markets-in-gambling-in-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nigel Eccles Talks AI Dealers, Crypto Casinos, Prediction Markets in Gambling Insider Q&A",
+        "description": "We caught up with FanDuel co-founder Nigel Eccles and discussed BetHog’s product-first strategy, the rise of AI dealers, and why prediction market operators pose risks to the wider gambling industry. BetHog CEO and FanDuel co-founder Nigel Eccles believes AI d",
+        "datePublished": "2026-04-29T12:51:01Z",
+        "dateModified": "2026-04-29T12:51:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nigel-eccles-talks-ai-dealers-crypto-casinos-prediction-markets-in-gambling-in-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Nigel_Eccles_BetHog_1200.jpg?v=3",
+          "caption": "Nigel Eccles Talks AI Dealers, Crypto Casinos, Prediction Markets in Gambling Insider Q&A",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "We caught up with FanDuel co-founder Nigel Eccles and discussed BetHog’s product-first strategy, the rise of AI dealers, and why prediction market operators pose risks to the wider gambling industry. BetHog CEO and FanDuel co-founder Nigel Eccles believes AI dealers could become one of the most significant product shifts in online casino while recognizing broader risks across the gambling industry as prediction markets expand into sports. Eccles spoke to Gambling Insider last week, following BetHog’s launch of Sentient Studios , its B2B AI dealer platform. Our conversation covered BetHog’s product-first strategy, why Eccles believes AI dealer games can improve on live dealer, the company’s B2B opportunity in the U.S., and his concerns about prediction markets. Eccles also addressed recent short-seller scrutiny of Sportradar and crypto casinos , comments which Gambling Insider covered separately. Gambling Insider: When you launched BetHog, the ambition was to become one of the largest crypto casino and sportsbook operators. Where does that stand today?",
+        "dateline": "2026-04-29 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We caught up with FanDuel co-founder Nigel Eccles and discussed BetHog’s product-first strategy, the rise of AI dealers, and why prediction market operators pose risks to the wider gambling industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetHog CEO and FanDuel co-founder Nigel Eccles believes AI dealers could become one of the most significant product shifts in online casino while recognizing broader risks across the gambling industry as prediction markets expand into sports."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nigel Eccles Talks AI Dealers, Crypto Casinos, Prediction Markets in Gambling Insider Q&A",
+            "item": "https://cryptocasinomedia.com/press-releases/nigel-eccles-talks-ai-dealers-crypto-casinos-prediction-markets-in-gambling-in-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46054525",
+    "slug": "nigel-eccles-talks-ai-dealers-crypto-casinos-prediction-markets-in-gambling-in-2026",
+    "title": "Nigel Eccles Talks AI Dealers, Crypto Casinos, Prediction Markets in Gambling Insider Q&A",
+    "publishedAt": "2026-04-29T12:51:01Z",
+    "modifiedAt": "2026-04-29T12:51:01Z",
+    "dateline": "2026-04-29 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/156718/nigel-eccles-ai-dealers-bethog-prediction-market-risks",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Nigel_Eccles_BetHog_1200.jpg?v=3",
+    "excerpt": "We caught up with FanDuel co-founder Nigel Eccles and discussed BetHog’s product-first strategy, the rise of AI dealers, and why prediction market operators pose risks to the wider gambling industry. BetHog CEO and FanDuel co-founder Nigel Eccles believes AI d",
+    "lede": "We caught up with FanDuel co-founder Nigel Eccles and discussed BetHog’s product-first strategy, the rise of AI dealers, and why prediction market operators pose risks to the wider gambling industry.",
+    "body": [
+      "We caught up with FanDuel co-founder Nigel Eccles and discussed BetHog’s product-first strategy, the rise of AI dealers, and why prediction market operators pose risks to the wider gambling industry.",
+      "BetHog CEO and FanDuel co-founder Nigel Eccles believes AI dealers could become one of the most significant product shifts in online casino while recognizing broader risks across the gambling industry as prediction markets expand into sports.",
+      "Eccles spoke to Gambling Insider last week, following BetHog’s launch of Sentient Studios , its B2B AI dealer platform.",
+      "Our conversation covered BetHog’s product-first strategy, why Eccles believes AI dealer games can improve on live dealer, the company’s B2B opportunity in the U.S., and his concerns about prediction markets.",
+      "Eccles also addressed recent short-seller scrutiny of Sportradar and crypto casinos , comments which Gambling Insider covered separately.",
+      "Gambling Insider: When you launched BetHog, the ambition was to become one of the largest crypto casino and sportsbook operators. Where does that stand today?"
+    ]
+  }
+}

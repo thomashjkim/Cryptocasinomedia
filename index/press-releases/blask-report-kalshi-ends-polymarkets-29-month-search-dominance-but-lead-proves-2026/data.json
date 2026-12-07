@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/data.json",
+  "title": "Blask Report: Kalshi Ends Polymarket’s 29-Month Search Dominance, but Lead Proves Fragile — CryptoCasinoMedia",
+  "description": "According to Blask, Kalshi overtook Polymarket in U.S. prediction-market search demand in October, but the midterms showed how quickly attention can shift. For more than two years, Polymarket dominated U.S. prediction-market searches, even as Kalshi has domina",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/kalshi-polymarket-search-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Blask Report: Kalshi Ends Polymarket’s 29-Month Search Dominance, but Lead Proves Fragile",
+        "description": "According to Blask, Kalshi overtook Polymarket in U.S. prediction-market search demand in October, but the midterms showed how quickly attention can shift. For more than two years, Polymarket dominated U.S. prediction-market searches, even as Kalshi has domina",
+        "datePublished": "2026-11-10T17:35:50Z",
+        "dateModified": "2026-11-10T17:35:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/kalshi-polymarket-search-.jpg?v=3",
+          "caption": "Blask Report: Kalshi Ends Polymarket’s 29-Month Search Dominance, but Lead Proves Fragile",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "According to Blask, Kalshi overtook Polymarket in U.S. prediction-market search demand in October, but the midterms showed how quickly attention can shift. For more than two years, Polymarket dominated U.S. prediction-market searches, even as Kalshi has dominated overall trading volume. That changed in October, when Kalshi finally overtook its rival in search demand. New data from iGaming analytics firm Blask shows Polymarket jumped back to the top on November 4, when U.S. midterm elections drove search demand to four times October’s daily average. The data suggest that the battle for consumer attention is becoming more competitive. Blask’s reports point to sports, elections, and major geopolitical events producing different patterns of interest. Kalshi captured 51.8% of U.S. prediction-market branded search demand in October, compared with Polymarket’s 37.5%, according to Blask’s Brand Accumulated Power (BAP) metric. BAP measures each company’s share of total search demand among tracked competitors. Meanwhile, Kalshi’s Blask Index, which tracks overall branded search demand using normalized search data, jumped 153% month over month, while Polymarket’s declined 3%.",
+        "dateline": "2026-11-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to Blask, Kalshi overtook Polymarket in U.S. prediction-market search demand in October, but the midterms showed how quickly attention can shift."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For more than two years, Polymarket dominated U.S. prediction-market searches, even as Kalshi has dominated overall trading volume. That changed in October, when Kalshi finally overtook its rival in search demand."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blask Report: Kalshi Ends Polymarket’s 29-Month Search Dominance, but Lead Proves Fragile",
+            "item": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70673164",
+    "slug": "blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026",
+    "title": "Blask Report: Kalshi Ends Polymarket’s 29-Month Search Dominance, but Lead Proves Fragile",
+    "publishedAt": "2026-11-10T17:35:50Z",
+    "modifiedAt": "2026-11-10T17:35:50Z",
+    "dateline": "2026-11-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/203124/kalshi-polymarket-search-demand-october-2026-blask",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/kalshi-polymarket-search-.jpg?v=3",
+    "excerpt": "According to Blask, Kalshi overtook Polymarket in U.S. prediction-market search demand in October, but the midterms showed how quickly attention can shift. For more than two years, Polymarket dominated U.S. prediction-market searches, even as Kalshi has domina",
+    "lede": "According to Blask, Kalshi overtook Polymarket in U.S. prediction-market search demand in October, but the midterms showed how quickly attention can shift.",
+    "body": [
+      "According to Blask, Kalshi overtook Polymarket in U.S. prediction-market search demand in October, but the midterms showed how quickly attention can shift.",
+      "For more than two years, Polymarket dominated U.S. prediction-market searches, even as Kalshi has dominated overall trading volume. That changed in October, when Kalshi finally overtook its rival in search demand.",
+      "New data from iGaming analytics firm Blask shows Polymarket jumped back to the top on November 4, when U.S. midterm elections drove search demand to four times October’s daily average.",
+      "The data suggest that the battle for consumer attention is becoming more competitive. Blask’s reports point to sports, elections, and major geopolitical events producing different patterns of interest.",
+      "Kalshi captured 51.8% of U.S. prediction-market branded search demand in October, compared with Polymarket’s 37.5%, according to Blask’s Brand Accumulated Power (BAP) metric. BAP measures each company’s share of total search demand among tracked competitors.",
+      "Meanwhile, Kalshi’s Blask Index, which tracks overall branded search demand using normalized search data, jumped 153% month over month, while Polymarket’s declined 3%."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fanatics-moves-illinois-online-sports-betting-license-from-hawthorne-to-argosy-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanatics-moves-illinois-online-sports-betting-license-from-hawthorne-to-argosy-2026/data.json",
+  "title": "Fanatics Moves Illinois Online Sports Betting License from Hawthorne to Argosy — CryptoCasinoMedia",
+  "description": "Fanatics users in Illinois received a notice Tuesday that the online sports betting app changed partners, moving from Hawthorne Race Course to the Argosy Casino Alton, near St. Louis. While the move meant very little for Fanatics bettors, it is another sign of",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/pexels-coldbeer-277046249-13060104-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fanatics-moves-illinois-online-sports-betting-license-from-hawthorne-to-argosy-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fanatics Moves Illinois Online Sports Betting License from Hawthorne to Argosy",
+        "description": "Fanatics users in Illinois received a notice Tuesday that the online sports betting app changed partners, moving from Hawthorne Race Course to the Argosy Casino Alton, near St. Louis. While the move meant very little for Fanatics bettors, it is another sign of",
+        "datePublished": "2026-01-28T07:14:54Z",
+        "dateModified": "2026-01-28T07:14:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fanatics-moves-illinois-online-sports-betting-license-from-hawthorne-to-argosy-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/pexels-coldbeer-277046249-13060104-scaled.jpg?v=3",
+          "caption": "Fanatics Moves Illinois Online Sports Betting License from Hawthorne to Argosy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Fanatics users in Illinois received a notice Tuesday that the online sports betting app changed partners, moving from Hawthorne Race Course to the Argosy Casino Alton , near St. Louis. While the move meant very little for Fanatics bettors, it is another sign of trouble for the Chicago-area racetrack , which saw the Illinois Racing Board suspend its harness racing license the day before. Fanatics Sportsbook customers in Illinois will not see any disruption to our mobile sports betting app, but we did get regulatory approval to switch our mobile license from Hawthorne to Penn National’s Argosy Casino Alton,” Fanatics said in a statement provided to Gambling Insider. “Customers will receive a notice of the change via an in-app message, and all of their bets and funds will be available in the Fanatics Sportsbook app.” Fanatics’ retail license will remain tethered to Hawthorne. With that, the sports betting operator will maintain its brick-and-mortar locations at the track in Cicero and Hawthorne’s off-track betting facilities in Crestwood, Prospect Heights, and Villa Park. More Fanatics news : Kendall Jenner stars in brand’s first Super Bowl ad On Monday, the IRB announced the suspension of Hawthorne’s harness licenses, which run under the Suburban Downs name. That includes the winter meet, set to run through Feb. 15, but has been canceled each weekend this month due to financial issues. In addition, the sanction also covers the inter-track wagering (ITW), or simulcasting, license for Suburban Downs.",
+        "dateline": "2026-01-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fanatics users in Illinois received a notice Tuesday that the online sports betting app changed partners, moving from Hawthorne Race Course to the Argosy Casino Alton , near St. Louis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While the move meant very little for Fanatics bettors, it is another sign of trouble for the Chicago-area racetrack , which saw the Illinois Racing Board suspend its harness racing license the day before."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fanatics Moves Illinois Online Sports Betting License from Hawthorne to Argosy",
+            "item": "https://cryptocasinomedia.com/press-releases/fanatics-moves-illinois-online-sports-betting-license-from-hawthorne-to-argosy-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82938792",
+    "slug": "fanatics-moves-illinois-online-sports-betting-license-from-hawthorne-to-argosy-2026",
+    "title": "Fanatics Moves Illinois Online Sports Betting License from Hawthorne to Argosy",
+    "publishedAt": "2026-01-28T07:14:54Z",
+    "modifiedAt": "2026-01-28T07:14:54Z",
+    "dateline": "2026-01-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/107004/fanatics-moves-illinois-online-sports-betting-license-from-hawthorne-to-argosy",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/pexels-coldbeer-277046249-13060104-scaled.jpg?v=3",
+    "excerpt": "Fanatics users in Illinois received a notice Tuesday that the online sports betting app changed partners, moving from Hawthorne Race Course to the Argosy Casino Alton, near St. Louis. While the move meant very little for Fanatics bettors, it is another sign of",
+    "lede": "Fanatics users in Illinois received a notice Tuesday that the online sports betting app changed partners, moving from Hawthorne Race Course to the Argosy Casino Alton , near St. Louis.",
+    "body": [
+      "Fanatics users in Illinois received a notice Tuesday that the online sports betting app changed partners, moving from Hawthorne Race Course to the Argosy Casino Alton , near St. Louis.",
+      "While the move meant very little for Fanatics bettors, it is another sign of trouble for the Chicago-area racetrack , which saw the Illinois Racing Board suspend its harness racing license the day before.",
+      "Fanatics Sportsbook customers in Illinois will not see any disruption to our mobile sports betting app, but we did get regulatory approval to switch our mobile license from Hawthorne to Penn National’s Argosy Casino Alton,” Fanatics said in a statement provided to Gambling Insider. “Customers will receive a notice of the change via an in-app message, and all of their bets and funds will be available in the Fanatics Sportsbook app.”",
+      "Fanatics’ retail license will remain tethered to Hawthorne. With that, the sports betting operator will maintain its brick-and-mortar locations at the track in Cicero and Hawthorne’s off-track betting facilities in Crestwood, Prospect Heights, and Villa Park.",
+      "More Fanatics news : Kendall Jenner stars in brand’s first Super Bowl ad",
+      "On Monday, the IRB announced the suspension of Hawthorne’s harness licenses, which run under the Suburban Downs name. That includes the winter meet, set to run through Feb. 15, but has been canceled each weekend this month due to financial issues. In addition, the sanction also covers the inter-track wagering (ITW), or simulcasting, license for Suburban Downs."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-workers-set-friday-strike-deadline-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-workers-set-friday-strike-deadline-2026/data.json",
+  "title": "Encore Boston Harbor workers set Friday strike deadline — CryptoCasinoMedia",
+  "description": "More than 1,300 casino workers could walk off the job if unions fail to reach a new agreement with Encore Boston Harbor in Everett.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/2dbdd5de-5349-42fe-b5d4-47472eb2bfec.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-workers-set-friday-strike-deadline-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Encore Boston Harbor workers set Friday strike deadline",
+        "description": "More than 1,300 casino workers could walk off the job if unions fail to reach a new agreement with Encore Boston Harbor in Everett.",
+        "datePublished": "2026-09-02T14:00:22Z",
+        "dateModified": "2026-09-02T14:00:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-workers-set-friday-strike-deadline-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/2dbdd5de-5349-42fe-b5d4-47472eb2bfec.jpg?v=3",
+          "caption": "Encore Boston Harbor workers set Friday strike deadline",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "More than 1,300 casino workers could walk off the job if unions fail to reach a new agreement with Encore Boston Harbor in Everett. US.- More than 1,300 workers at Encore Boston Harbor could go on strike at 7am Friday if unions fail to reach an agreement. Contracts expired on Monday night, and employees, including housekeepers, slot attendants, waitstaff, delivery drivers and grounds staff represented by UNITE HERE Local 26 and Teamsters Local 25 approved a strike authorisation in mid-August . The unions are seeking wage increases of $10 over three years for non-tipped employees and $5 for tipped workers, which Local 26 president Carlos Aramayo said would bring wages in line with other unionised hotels in the area. They also want to preserve job security and healthcare provisions from the previous agreement, including a requirement guaranteeing a certain number of working hours. Workers say Encore is seeking to remove that provision and have healthcare costs effectively deducted from proposed wage increases. Encore has said that any new agreement must be “ grounded in financial reality ,” while emphasising long-term job protection. The casino has faced increased competition from properties in neighbouring states, as well as online sports betting and other gambling options. The resort has also experienced setbacks with some recent ventures. Encore closed Seamark Seafood & Cocktails in March after less than two years of operation, citing “economic challenges,” while a $28m investment to convert part of a restaurant into a sportsbook in 2023 performed poorly. See also: Encore Boston Harbor workers to vote on strike authorisation",
+        "dateline": "2026-09-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "More than 1,300 casino workers could walk off the job if unions fail to reach a new agreement with Encore Boston Harbor in Everett."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- More than 1,300 workers at Encore Boston Harbor could go on strike at 7am Friday if unions fail to reach an agreement. Contracts expired on Monday night, and employees, including housekeepers, slot attendants, waitstaff, delivery drivers and grounds staff represented by UNITE HERE Local 26 and Teamsters Local 25 approved a strike authorisation in mid-August ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Encore Boston Harbor workers set Friday strike deadline",
+            "item": "https://cryptocasinomedia.com/press-releases/encore-boston-harbor-workers-set-friday-strike-deadline-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46463784",
+    "slug": "encore-boston-harbor-workers-set-friday-strike-deadline-2026",
+    "title": "Encore Boston Harbor workers set Friday strike deadline",
+    "publishedAt": "2026-09-02T14:00:22Z",
+    "modifiedAt": "2026-09-02T14:00:22Z",
+    "dateline": "2026-09-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/encore-boston-harbor-workers-set-friday-strike-deadline",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/2dbdd5de-5349-42fe-b5d4-47472eb2bfec.jpg?v=3",
+    "excerpt": "More than 1,300 casino workers could walk off the job if unions fail to reach a new agreement with Encore Boston Harbor in Everett.",
+    "lede": "More than 1,300 casino workers could walk off the job if unions fail to reach a new agreement with Encore Boston Harbor in Everett.",
+    "body": [
+      "More than 1,300 casino workers could walk off the job if unions fail to reach a new agreement with Encore Boston Harbor in Everett.",
+      "US.- More than 1,300 workers at Encore Boston Harbor could go on strike at 7am Friday if unions fail to reach an agreement. Contracts expired on Monday night, and employees, including housekeepers, slot attendants, waitstaff, delivery drivers and grounds staff represented by UNITE HERE Local 26 and Teamsters Local 25 approved a strike authorisation in mid-August .",
+      "The unions are seeking wage increases of $10 over three years for non-tipped employees and $5 for tipped workers, which Local 26 president Carlos Aramayo said would bring wages in line with other unionised hotels in the area. They also want to preserve job security and healthcare provisions from the previous agreement, including a requirement guaranteeing a certain number of working hours. Workers say Encore is seeking to remove that provision and have healthcare costs effectively deducted from proposed wage increases.",
+      "Encore has said that any new agreement must be “ grounded in financial reality ,” while emphasising long-term job protection. The casino has faced increased competition from properties in neighbouring states, as well as online sports betting and other gambling options.",
+      "The resort has also experienced setbacks with some recent ventures. Encore closed Seamark Seafood & Cocktails in March after less than two years of operation, citing “economic challenges,” while a $28m investment to convert part of a restaurant into a sportsbook in 2023 performed poorly.",
+      "See also: Encore Boston Harbor workers to vote on strike authorisation"
+    ]
+  }
+}

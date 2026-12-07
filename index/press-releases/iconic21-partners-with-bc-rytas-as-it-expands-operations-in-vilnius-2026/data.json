@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iconic21-partners-with-bc-rytas-as-it-expands-operations-in-vilnius-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iconic21-partners-with-bc-rytas-as-it-expands-operations-in-vilnius-2026/data.json",
+  "title": "ICONIC21 partners with BC Rytas as it expands operations in Vilnius — CryptoCasinoMedia",
+  "description": "ICONIC21 has partnered with Lithuanian basketball club BC Rytas as the company prepares to open a new operational hub and studio centre in Vilnius later this year.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Digital-Content-Provider-ICONIC21-Partners-with-BC-Rytas-as-It-Expands-Operations-in-Vilnius.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iconic21-partners-with-bc-rytas-as-it-expands-operations-in-vilnius-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ICONIC21 partners with BC Rytas as it expands operations in Vilnius",
+        "description": "ICONIC21 has partnered with Lithuanian basketball club BC Rytas as the company prepares to open a new operational hub and studio centre in Vilnius later this year.",
+        "datePublished": "2026-09-10T07:42:00Z",
+        "dateModified": "2026-09-10T07:42:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iconic21-partners-with-bc-rytas-as-it-expands-operations-in-vilnius-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Digital-Content-Provider-ICONIC21-Partners-with-BC-Rytas-as-It-Expands-Operations-in-Vilnius.jpg?v=3",
+          "caption": "ICONIC21 partners with BC Rytas as it expands operations in Vilnius",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "ICONIC21 has partnered with Lithuanian basketball club BC Rytas as the company prepares to open a new operational hub and studio centre in Vilnius later this year. Press release.- ICONIC21 is sponsoring Lithuanian basketball club BC Rytas , as the company prepares to establish a new operational hub in Vilnius, with the official opening event set for Q4 2026. The agreement comes as ICONIC21 moves forward with plans to open new premises in the Lithuanian capital, comprising more than 1,400 square metres of office and studio space spread across two floors. The facility is expected to serve as a key centre for the company’s European operations and support future growth initiatives in the region. Recruitment for the new site is already underway, with vacancies including game presenter and studio operations positions. The company said it aims to work closely with local talent and create opportunities for individuals seeking to begin or develop careers within an international business environment. ICONIC21 said the collaboration brings together two organisations that share a focus on ambition, teamwork and sustained performance. The company also cited a natural alignment with the club’s local roots and community presence as it looks to build brand awareness and support recruitment efforts in the market. Rokas Benetis , country manager at ICONIC21, said: “We are proud to support Rytas and proud to be growing in the same city.”",
+        "dateline": "2026-09-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ICONIC21 has partnered with Lithuanian basketball club BC Rytas as the company prepares to open a new operational hub and studio centre in Vilnius later this year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- ICONIC21 is sponsoring Lithuanian basketball club BC Rytas , as the company prepares to establish a new operational hub in Vilnius, with the official opening event set for Q4 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ICONIC21 partners with BC Rytas as it expands operations in Vilnius",
+            "item": "https://cryptocasinomedia.com/press-releases/iconic21-partners-with-bc-rytas-as-it-expands-operations-in-vilnius-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84554071",
+    "slug": "iconic21-partners-with-bc-rytas-as-it-expands-operations-in-vilnius-2026",
+    "title": "ICONIC21 partners with BC Rytas as it expands operations in Vilnius",
+    "publishedAt": "2026-09-10T07:42:00Z",
+    "modifiedAt": "2026-09-10T07:42:00Z",
+    "dateline": "2026-09-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/iconic21-partners-with-bc-rytas-as-it-expands-operations-in-vilnius",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Digital-Content-Provider-ICONIC21-Partners-with-BC-Rytas-as-It-Expands-Operations-in-Vilnius.jpg?v=3",
+    "excerpt": "ICONIC21 has partnered with Lithuanian basketball club BC Rytas as the company prepares to open a new operational hub and studio centre in Vilnius later this year.",
+    "lede": "ICONIC21 has partnered with Lithuanian basketball club BC Rytas as the company prepares to open a new operational hub and studio centre in Vilnius later this year.",
+    "body": [
+      "ICONIC21 has partnered with Lithuanian basketball club BC Rytas as the company prepares to open a new operational hub and studio centre in Vilnius later this year.",
+      "Press release.- ICONIC21 is sponsoring Lithuanian basketball club BC Rytas , as the company prepares to establish a new operational hub in Vilnius, with the official opening event set for Q4 2026.",
+      "The agreement comes as ICONIC21 moves forward with plans to open new premises in the Lithuanian capital, comprising more than 1,400 square metres of office and studio space spread across two floors. The facility is expected to serve as a key centre for the company’s European operations and support future growth initiatives in the region.",
+      "Recruitment for the new site is already underway, with vacancies including game presenter and studio operations positions. The company said it aims to work closely with local talent and create opportunities for individuals seeking to begin or develop careers within an international business environment.",
+      "ICONIC21 said the collaboration brings together two organisations that share a focus on ambition, teamwork and sustained performance. The company also cited a natural alignment with the club’s local roots and community presence as it looks to build brand awareness and support recruitment efforts in the market.",
+      "Rokas Benetis , country manager at ICONIC21, said: “We are proud to support Rytas and proud to be growing in the same city.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-game-aggregator-marks-11th-anniversary-with-over-50000-games-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-game-aggregator-marks-11th-anniversary-with-over-50000-games-2026/data.json",
+  "title": "SOFTSWISS Game Aggregator marks 11th anniversary with over 50,000 games — CryptoCasinoMedia",
+  "description": "Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-Game-Aggregator-11th-Anniversary.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-game-aggregator-marks-11th-anniversary-with-over-50000-games-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SOFTSWISS Game Aggregator marks 11th anniversary with over 50,000 games",
+        "description": "Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets.",
+        "datePublished": "2026-10-22T13:58:27Z",
+        "dateModified": "2026-10-22T13:58:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-game-aggregator-marks-11th-anniversary-with-over-50000-games-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-Game-Aggregator-11th-Anniversary.jpg?v=3",
+          "caption": "SOFTSWISS Game Aggregator marks 11th anniversary with over 50,000 games",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets. Press release.- The SOFTSWISS Game Aggregator celebrates its 11th anniversary in October by reaching a major milestone: its portfolio now exceeds 50,000 titles . The SOFTSWISS Game Aggregator library has grown by more than 40 per cent over the past year, from over 35,000 titles in 2025 to more than 50,000 by the end of October 2026. Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets. A mix of internationally recognised and market-specific games gives operators the variety they need to offer relevant experiences to different players. Khoren Ispiryan , team lead of sales at SOFTSWISS Game Aggregator, said: “Today, a large game library alone is not enough. Operators also need the flexibility to adapt their content strategies, and effective solutions to engage players. The Game Aggregator’s Tournament Tool is a clear example. It lifts daily bets by 22 per cent on average and is one of the key tools that contributed to the 28.7 per cent turnover growth and 69 per cent rise in bet count that our partners saw over the past 12 months.” As the game library expands, SOFTSWISS continuously develops features to help operators maximise the value of its growing portfolio. The recently introduced Games List simplifies content navigation, while the Tournaments Report and Instant Tournaments extend the platform’s campaign analytics and player engagement capabilities.",
+        "dateline": "2026-10-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- The SOFTSWISS Game Aggregator celebrates its 11th anniversary in October by reaching a major milestone: its portfolio now exceeds 50,000 titles ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SOFTSWISS Game Aggregator marks 11th anniversary with over 50,000 games",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-game-aggregator-marks-11th-anniversary-with-over-50000-games-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67183113",
+    "slug": "softswiss-game-aggregator-marks-11th-anniversary-with-over-50000-games-2026",
+    "title": "SOFTSWISS Game Aggregator marks 11th anniversary with over 50,000 games",
+    "publishedAt": "2026-10-22T13:58:27Z",
+    "modifiedAt": "2026-10-22T13:58:27Z",
+    "dateline": "2026-10-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/softswiss-game-aggregator-50000-games",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-Game-Aggregator-11th-Anniversary.jpg?v=3",
+    "excerpt": "Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets.",
+    "lede": "Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets.",
+    "body": [
+      "Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets.",
+      "Press release.- The SOFTSWISS Game Aggregator celebrates its 11th anniversary in October by reaching a major milestone: its portfolio now exceeds 50,000 titles .",
+      "The SOFTSWISS Game Aggregator library has grown by more than 40 per cent over the past year, from over 35,000 titles in 2025 to more than 50,000 by the end of October 2026. Content from over 300 studios is available through a single API, making it easier for operators to expand and adapt their portfolios to different regulated markets.",
+      "A mix of internationally recognised and market-specific games gives operators the variety they need to offer relevant experiences to different players.",
+      "Khoren Ispiryan , team lead of sales at SOFTSWISS Game Aggregator, said: “Today, a large game library alone is not enough. Operators also need the flexibility to adapt their content strategies, and effective solutions to engage players. The Game Aggregator’s Tournament Tool is a clear example. It lifts daily bets by 22 per cent on average and is one of the key tools that contributed to the 28.7 per cent turnover growth and 69 per cent rise in bet count that our partners saw over the past 12 months.”",
+      "As the game library expands, SOFTSWISS continuously develops features to help operators maximise the value of its growing portfolio. The recently introduced Games List simplifies content navigation, while the Tournaments Report and Instant Tournaments extend the platform’s campaign analytics and player engagement capabilities."
+    ]
+  }
+}

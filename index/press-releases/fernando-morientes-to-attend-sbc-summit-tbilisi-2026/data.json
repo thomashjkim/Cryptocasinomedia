@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fernando-morientes-to-attend-sbc-summit-tbilisi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fernando-morientes-to-attend-sbc-summit-tbilisi-2026/data.json",
+  "title": "Fernando Morientes to attend SBC Summit Tbilisi — CryptoCasinoMedia",
+  "description": "SBC Summit Tbilisi 2026 – Eastern Europe and Central Asia’s leading iGaming and Sports conference – will welcome football legend, three times winner UEFA Champions League, and one of Europe’s most iconic strikers, Fernando Morientes. SBC Summit Tbilisi takes p",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Morientes-Invited-Speaker.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fernando-morientes-to-attend-sbc-summit-tbilisi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fernando Morientes to attend SBC Summit Tbilisi",
+        "description": "SBC Summit Tbilisi 2026 – Eastern Europe and Central Asia’s leading iGaming and Sports conference – will welcome football legend, three times winner UEFA Champions League, and one of Europe’s most iconic strikers, Fernando Morientes. SBC Summit Tbilisi takes p",
+        "datePublished": "2026-07-02T11:30:00Z",
+        "dateModified": "2026-07-02T11:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fernando-morientes-to-attend-sbc-summit-tbilisi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Morientes-Invited-Speaker.jpg?v=3",
+          "caption": "Fernando Morientes to attend SBC Summit Tbilisi",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC Summit Tbilisi 2026 – Eastern Europe and Central Asia’s leading iGaming and Sports conference – will welcome football legend, three times winner UEFA Champions League, and one of Europe’s most iconic strikers, Fernando Morientes. SBC Summit Tbilisi takes place from 15-16 July, where Fernando Morientes will participate as an invited speaker. He will share his extensive experience in professional football, outline his leadership principles, and present his perspective on the growing role of technology and business in modern football. Fernando Morientes’ name is closely associated with the golden era of world football. Throughout his career, he was instrumental in numerous historic victories at the highest level of European competition and established himself as a symbol of professionalism, tactical intelligence, and leadership. Today, he is among the most sought-after speakers at international sports and business conferences worldwide. On the main stage of SBC Summit Tbilisi 2026, Morientes will address how technological progress is reshaping modern football, the impact of commercial forces on the development of sport, the ways in which a culture of winning is established, and the shared principles that underpin success in both elite sport and business. Fernando Morientes said: “I am pleased to be attending SBC Summit Tbilisi 2026. I look forward to meeting participants, sharing my experience, and being part of this special event.” Lasha Machavariani, Founder of SMH, added : “SBC Summit Tbilisi is already the largest summit in Eurasia in the fields of iGaming and Sports. Fernando Morientes is a world-class athlete whose career and experience have become a benchmark of leadership and success.",
+        "dateline": "2026-07-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit Tbilisi 2026 – Eastern Europe and Central Asia’s leading iGaming and Sports conference – will welcome football legend, three times winner UEFA Champions League, and one of Europe’s most iconic strikers, Fernando Morientes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit Tbilisi takes place from 15-16 July, where Fernando Morientes will participate as an invited speaker. He will share his extensive experience in professional football, outline his leadership principles, and present his perspective on the growing role of technology and business in modern football."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fernando Morientes to attend SBC Summit Tbilisi",
+            "item": "https://cryptocasinomedia.com/press-releases/fernando-morientes-to-attend-sbc-summit-tbilisi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22647415",
+    "slug": "fernando-morientes-to-attend-sbc-summit-tbilisi-2026",
+    "title": "Fernando Morientes to attend SBC Summit Tbilisi",
+    "publishedAt": "2026-07-02T11:30:00Z",
+    "modifiedAt": "2026-07-02T11:30:00Z",
+    "dateline": "2026-07-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/2026/07/02/fernando-morientes-sbc-summit-tbillisi/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Morientes-Invited-Speaker.jpg?v=3",
+    "excerpt": "SBC Summit Tbilisi 2026 – Eastern Europe and Central Asia’s leading iGaming and Sports conference – will welcome football legend, three times winner UEFA Champions League, and one of Europe’s most iconic strikers, Fernando Morientes. SBC Summit Tbilisi takes p",
+    "lede": "SBC Summit Tbilisi 2026 – Eastern Europe and Central Asia’s leading iGaming and Sports conference – will welcome football legend, three times winner UEFA Champions League, and one of Europe’s most iconic strikers, Fernando Morientes.",
+    "body": [
+      "SBC Summit Tbilisi 2026 – Eastern Europe and Central Asia’s leading iGaming and Sports conference – will welcome football legend, three times winner UEFA Champions League, and one of Europe’s most iconic strikers, Fernando Morientes.",
+      "SBC Summit Tbilisi takes place from 15-16 July, where Fernando Morientes will participate as an invited speaker. He will share his extensive experience in professional football, outline his leadership principles, and present his perspective on the growing role of technology and business in modern football.",
+      "Fernando Morientes’ name is closely associated with the golden era of world football. Throughout his career, he was instrumental in numerous historic victories at the highest level of European competition and established himself as a symbol of professionalism, tactical intelligence, and leadership. Today, he is among the most sought-after speakers at international sports and business conferences worldwide.",
+      "On the main stage of SBC Summit Tbilisi 2026, Morientes will address how technological progress is reshaping modern football, the impact of commercial forces on the development of sport, the ways in which a culture of winning is established, and the shared principles that underpin success in both elite sport and business.",
+      "Fernando Morientes said: “I am pleased to be attending SBC Summit Tbilisi 2026. I look forward to meeting participants, sharing my experience, and being part of this special event.”",
+      "Lasha Machavariani, Founder of SMH, added : “SBC Summit Tbilisi is already the largest summit in Eurasia in the fields of iGaming and Sports. Fernando Morientes is a world-class athlete whose career and experience have become a benchmark of leadership and success."
+    ]
+  }
+}

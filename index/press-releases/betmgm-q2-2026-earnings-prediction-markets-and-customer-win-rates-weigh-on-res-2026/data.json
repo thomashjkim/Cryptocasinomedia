@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betmgm-q2-2026-earnings-prediction-markets-and-customer-win-rates-weigh-on-res-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmgm-q2-2026-earnings-prediction-markets-and-customer-win-rates-weigh-on-res-2026/data.json",
+  "title": "BetMGM Q2 2026 Earnings: Prediction Markets and Customer Win Rates Weigh on Results — CryptoCasinoMedia",
+  "description": "BetMGM’s inability to compete against the prediction markets threat is impacting top-line growth, as net revenue grew by just 3% in Q2 2026 BetMGM, the 50/50 joint venture between MGM Resorts International and Entain, released its second-quarter 2026 business ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/betmgm-q2-2026-results.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betmgm-q2-2026-earnings-prediction-markets-and-customer-win-rates-weigh-on-res-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetMGM Q2 2026 Earnings: Prediction Markets and Customer Win Rates Weigh on Results",
+        "description": "BetMGM’s inability to compete against the prediction markets threat is impacting top-line growth, as net revenue grew by just 3% in Q2 2026 BetMGM, the 50/50 joint venture between MGM Resorts International and Entain, released its second-quarter 2026 business ",
+        "datePublished": "2026-07-29T12:30:02Z",
+        "dateModified": "2026-07-29T12:30:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betmgm-q2-2026-earnings-prediction-markets-and-customer-win-rates-weigh-on-res-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/betmgm-q2-2026-results.jpg?v=3",
+          "caption": "BetMGM Q2 2026 Earnings: Prediction Markets and Customer Win Rates Weigh on Results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "BetMGM’s inability to compete against the prediction markets threat is impacting top-line growth, as net revenue grew by just 3% in Q2 2026 BetMGM , the 50/50 joint venture between MGM Resorts International and Entain , released its second-quarter 2026 business update on July 28, delivering revenue and earnings that came in below consensus forecasts. Driven by competition from prediction market operators, a near-total wipeout of retail revenue from customer-friendly betting outcomes, and heavier player reinvestment, the operator signaled a more conservative trajectory for the remainder of the year. It has also pushed back the timing of its long-term profitability target. For the three months ended June 30, BetMGM posted net revenue of $711 million, a 3% year-over-year increase from $692 million in Q2 2025 . Adjusted EBITDA fell 14% to $74 million from $86 million. Because BetMGM is not separately listed, there is no formal quarterly sell-side consensus. The nearest benchmark is Entain’s company-compiled consensus of July 17 , which put first-half net revenue at $1.43 billion and adjusted EBITDA at $113 million. BetMGM delivered $1.4 billion and $99 million — misses of 2% and 12%, respectively. Stripping out the reported Q1 print of $696 million implies a Q2 revenue expectation of roughly $739 million, against which the $711 million actual is a shortfall of just under 4%.",
+        "dateline": "2026-07-29 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BetMGM",
+            "sameAs": "https://en.wikipedia.org/wiki/BetMGM"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetMGM’s inability to compete against the prediction markets threat is impacting top-line growth, as net revenue grew by just 3% in Q2 2026"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetMGM , the 50/50 joint venture between MGM Resorts International and Entain , released its second-quarter 2026 business update on July 28, delivering revenue and earnings that came in below consensus forecasts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetMGM Q2 2026 Earnings: Prediction Markets and Customer Win Rates Weigh on Results",
+            "item": "https://cryptocasinomedia.com/press-releases/betmgm-q2-2026-earnings-prediction-markets-and-customer-win-rates-weigh-on-res-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71354652",
+    "slug": "betmgm-q2-2026-earnings-prediction-markets-and-customer-win-rates-weigh-on-res-2026",
+    "title": "BetMGM Q2 2026 Earnings: Prediction Markets and Customer Win Rates Weigh on Results",
+    "publishedAt": "2026-07-29T12:30:02Z",
+    "modifiedAt": "2026-07-29T12:30:02Z",
+    "dateline": "2026-07-29 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/179065/betmgm-q2-2026-earnings-prediction-markets-customer-win-rates-weigh-on-results",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/betmgm-q2-2026-results.jpg?v=3",
+    "excerpt": "BetMGM’s inability to compete against the prediction markets threat is impacting top-line growth, as net revenue grew by just 3% in Q2 2026 BetMGM, the 50/50 joint venture between MGM Resorts International and Entain, released its second-quarter 2026 business ",
+    "lede": "BetMGM’s inability to compete against the prediction markets threat is impacting top-line growth, as net revenue grew by just 3% in Q2 2026",
+    "body": [
+      "BetMGM’s inability to compete against the prediction markets threat is impacting top-line growth, as net revenue grew by just 3% in Q2 2026",
+      "BetMGM , the 50/50 joint venture between MGM Resorts International and Entain , released its second-quarter 2026 business update on July 28, delivering revenue and earnings that came in below consensus forecasts.",
+      "Driven by competition from prediction market operators, a near-total wipeout of retail revenue from customer-friendly betting outcomes, and heavier player reinvestment, the operator signaled a more conservative trajectory for the remainder of the year. It has also pushed back the timing of its long-term profitability target.",
+      "For the three months ended June 30, BetMGM posted net revenue of $711 million, a 3% year-over-year increase from $692 million in Q2 2025 . Adjusted EBITDA fell 14% to $74 million from $86 million.",
+      "Because BetMGM is not separately listed, there is no formal quarterly sell-side consensus. The nearest benchmark is Entain’s company-compiled consensus of July 17 , which put first-half net revenue at $1.43 billion and adjusted EBITDA at $113 million.",
+      "BetMGM delivered $1.4 billion and $99 million — misses of 2% and 12%, respectively. Stripping out the reported Q1 print of $696 million implies a Q2 revenue expectation of roughly $739 million, against which the $711 million actual is a shortfall of just under 4%."
+    ]
+  }
+}

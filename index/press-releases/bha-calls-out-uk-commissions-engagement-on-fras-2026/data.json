@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bha-calls-out-uk-commissions-engagement-on-fras-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bha-calls-out-uk-commissions-engagement-on-fras-2026/data.json",
+  "title": "BHA calls out UK Commission’s engagement on FRAs — CryptoCasinoMedia",
+  "description": "Despite the Gambling Commission stating that it has been proactive in its engagement with the British Horseracing Authority (BHA) over the implementation of Financial Risk Assessments (FRAs), the latter doesn’t seem convinced. Last week, Sarah Gardner, Acting ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Horse-race.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bha-calls-out-uk-commissions-engagement-on-fras-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BHA calls out UK Commission’s engagement on FRAs",
+        "description": "Despite the Gambling Commission stating that it has been proactive in its engagement with the British Horseracing Authority (BHA) over the implementation of Financial Risk Assessments (FRAs), the latter doesn’t seem convinced. Last week, Sarah Gardner, Acting ",
+        "datePublished": "2026-07-29T13:30:00Z",
+        "dateModified": "2026-07-29T13:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bha-calls-out-uk-commissions-engagement-on-fras-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Horse-race.jpg?v=3",
+          "caption": "BHA calls out UK Commission’s engagement on FRAs",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Despite the Gambling Commission stating that it has been proactive in its engagement with the British Horseracing Authority (BHA) over the implementation of Financial Risk Assessments (FRAs), the latter doesn’t seem convinced. Last week, Sarah Gardner , Acting Chief Officer of the Commission, responded to a query by the Culture, Media and Sport Committee relating to the Commission’s communication with gaming stakeholders prior to the FRA announcement on 7 July. In her response, among other things, Gardner assured that the BHA has been individually invited to discuss the legislative decision, with the Authority allegedly only responding to the follow-up email. “In our letter which we sent to the BHA on [7 July], we set out further details and offered a further meeting to discuss the decision. This week, we followed up that letter and reiterated our offer of a meeting, and I am delighted that the BHA has now responded to accept the offer of such a meeting,” Gardner said. Racing publication the Racing Post has now revealed details around that engagement which Gardner omitted from her response at first glance, that being the BHA’s two-month efforts to facilitate a two-sided conversation prior to the Commission’s FRA announcement, alas to no avail. Speaking to the media outlet, a BHA spokesperson said: “We’re disappointed that the Gambling Commission’s response to the Culture, Media and Sport Committee’s letter does not recognise our concern about its engagement with stakeholders and due process.",
+        "dateline": "2026-07-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Despite the Gambling Commission stating that it has been proactive in its engagement with the British Horseracing Authority (BHA) over the implementation of Financial Risk Assessments (FRAs), the latter doesn’t seem convinced."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last week, Sarah Gardner , Acting Chief Officer of the Commission, responded to a query by the Culture, Media and Sport Committee relating to the Commission’s communication with gaming stakeholders prior to the FRA announcement on 7 July."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BHA calls out UK Commission’s engagement on FRAs",
+            "item": "https://cryptocasinomedia.com/press-releases/bha-calls-out-uk-commissions-engagement-on-fras-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-98545319",
+    "slug": "bha-calls-out-uk-commissions-engagement-on-fras-2026",
+    "title": "BHA calls out UK Commission’s engagement on FRAs",
+    "publishedAt": "2026-07-29T13:30:00Z",
+    "modifiedAt": "2026-07-29T13:30:00Z",
+    "dateline": "2026-07-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/07/29/bha-ukgc-fras/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Horse-race.jpg?v=3",
+    "excerpt": "Despite the Gambling Commission stating that it has been proactive in its engagement with the British Horseracing Authority (BHA) over the implementation of Financial Risk Assessments (FRAs), the latter doesn’t seem convinced. Last week, Sarah Gardner, Acting ",
+    "lede": "Despite the Gambling Commission stating that it has been proactive in its engagement with the British Horseracing Authority (BHA) over the implementation of Financial Risk Assessments (FRAs), the latter doesn’t seem convinced.",
+    "body": [
+      "Despite the Gambling Commission stating that it has been proactive in its engagement with the British Horseracing Authority (BHA) over the implementation of Financial Risk Assessments (FRAs), the latter doesn’t seem convinced.",
+      "Last week, Sarah Gardner , Acting Chief Officer of the Commission, responded to a query by the Culture, Media and Sport Committee relating to the Commission’s communication with gaming stakeholders prior to the FRA announcement on 7 July.",
+      "In her response, among other things, Gardner assured that the BHA has been individually invited to discuss the legislative decision, with the Authority allegedly only responding to the follow-up email.",
+      "“In our letter which we sent to the BHA on [7 July], we set out further details and offered a further meeting to discuss the decision. This week, we followed up that letter and reiterated our offer of a meeting, and I am delighted that the BHA has now responded to accept the offer of such a meeting,” Gardner said.",
+      "Racing publication the Racing Post has now revealed details around that engagement which Gardner omitted from her response at first glance, that being the BHA’s two-month efforts to facilitate a two-sided conversation prior to the Commission’s FRA announcement, alas to no avail.",
+      "Speaking to the media outlet, a BHA spokesperson said: “We’re disappointed that the Gambling Commission’s response to the Culture, Media and Sport Committee’s letter does not recognise our concern about its engagement with stakeholders and due process."
+    ]
+  }
+}

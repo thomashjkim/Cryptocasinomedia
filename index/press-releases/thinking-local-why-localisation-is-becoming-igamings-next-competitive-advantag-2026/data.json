@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/thinking-local-why-localisation-is-becoming-igamings-next-competitive-advantag-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/thinking-local-why-localisation-is-becoming-igamings-next-competitive-advantag-2026/data.json",
+  "title": "Thinking local: Why localisation is becoming iGaming’s next competitive advantage — CryptoCasinoMedia",
+  "description": "As iGaming expands into an increasing number of regulated markets, localisation has become a key differentiator, helping operators align content with local player preferences and improve engagement. Markus Antl, director of global sales & marketing at Greentub",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/xpzdx.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/thinking-local-why-localisation-is-becoming-igamings-next-competitive-advantag-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Thinking local: Why localisation is becoming iGaming’s next competitive advantage",
+        "description": "As iGaming expands into an increasing number of regulated markets, localisation has become a key differentiator, helping operators align content with local player preferences and improve engagement. Markus Antl, director of global sales & marketing at Greentub",
+        "datePublished": "2026-06-25T10:13:37Z",
+        "dateModified": "2026-06-25T10:13:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/thinking-local-why-localisation-is-becoming-igamings-next-competitive-advantag-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/xpzdx.jpg?v=3",
+          "caption": "Thinking local: Why localisation is becoming iGaming’s next competitive advantage",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "As regulated iGaming continues its rapid expansion across new jurisdictions, operators face a content challenge alongside concerns over licensing, compliance and market access. Success increasingly depends on understanding what local players actually want to play. Entering a new market without a clear localisation strategy can prove costly. Language barriers, unfamiliar game concepts and even payment preferences can all undermine player engagement. In an increasingly competitive landscape, operators have little appetite for lengthy periods of trial and error. First impressions matter, and the ability to resonate with players from day one can have a significant impact on acquisition costs and long-term market share. For Greentube , the Digital Gaming and Entertainment Division of Novomatic, localisation has become an integral part of portfolio planning as the company continues to expand across regulated markets worldwide. According to Markus Antl, Greentube’s director of global sales & marketing, understanding local player preferences begins with recognising that not all successful games are created equal. “Over the years we’ve experienced that there is an appetite for specific content in certain markets,” Antl explains. “For us, a global hit is defined by the game’s KPIs across all our markets, while we produce, certify and launch a localised game in one or a selection of markets only and therefore measure its success by checking respective market KPIs.”",
+        "dateline": "2026-06-25 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As regulated iGaming continues its rapid expansion across new jurisdictions, operators face a content challenge alongside concerns over licensing, compliance and market access. Success increasingly depends on understanding what local players actually want to play."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entering a new market without a clear localisation strategy can prove costly. Language barriers, unfamiliar game concepts and even payment preferences can all undermine player engagement. In an increasingly competitive landscape, operators have little appetite for lengthy periods of trial and error. First impressions matter, and the ability to resonate with players from day one can have a significant impact on acquisition costs and long-term market share."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Thinking local: Why localisation is becoming iGaming’s next competitive advantage",
+            "item": "https://cryptocasinomedia.com/press-releases/thinking-local-why-localisation-is-becoming-igamings-next-competitive-advantag-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51102541",
+    "slug": "thinking-local-why-localisation-is-becoming-igamings-next-competitive-advantag-2026",
+    "title": "Thinking local: Why localisation is becoming iGaming’s next competitive advantage",
+    "publishedAt": "2026-06-25T10:13:37Z",
+    "modifiedAt": "2026-06-25T10:13:37Z",
+    "dateline": "2026-06-25 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/online-casino/localisation-igaming-competitive-advantage-greentube-markus-antl/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/xpzdx.jpg?v=3",
+    "excerpt": "As iGaming expands into an increasing number of regulated markets, localisation has become a key differentiator, helping operators align content with local player preferences and improve engagement. Markus Antl, director of global sales & marketing at Greentub",
+    "lede": "As regulated iGaming continues its rapid expansion across new jurisdictions, operators face a content challenge alongside concerns over licensing, compliance and market access. Success increasingly depends on understanding what local players actually want to play.",
+    "body": [
+      "As regulated iGaming continues its rapid expansion across new jurisdictions, operators face a content challenge alongside concerns over licensing, compliance and market access. Success increasingly depends on understanding what local players actually want to play.",
+      "Entering a new market without a clear localisation strategy can prove costly. Language barriers, unfamiliar game concepts and even payment preferences can all undermine player engagement. In an increasingly competitive landscape, operators have little appetite for lengthy periods of trial and error. First impressions matter, and the ability to resonate with players from day one can have a significant impact on acquisition costs and long-term market share.",
+      "For Greentube , the Digital Gaming and Entertainment Division of Novomatic, localisation has become an integral part of portfolio planning as the company continues to expand across regulated markets worldwide.",
+      "According to Markus Antl, Greentube’s director of global sales & marketing, understanding local player preferences begins with recognising that not all successful games are created equal.",
+      "“Over the years we’ve experienced that there is an appetite for specific content in certain markets,” Antl explains.",
+      "“For us, a global hit is defined by the game’s KPIs across all our markets, while we produce, certify and launch a localised game in one or a selection of markets only and therefore measure its success by checking respective market KPIs.”"
+    ]
+  }
+}

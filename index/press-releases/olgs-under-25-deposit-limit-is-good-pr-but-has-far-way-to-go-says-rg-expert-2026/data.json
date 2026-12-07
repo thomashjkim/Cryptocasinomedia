@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/olgs-under-25-deposit-limit-is-good-pr-but-has-far-way-to-go-says-rg-expert-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/olgs-under-25-deposit-limit-is-good-pr-but-has-far-way-to-go-says-rg-expert-2026/data.json",
+  "title": "OLG’s Under-25 Deposit Limit is Good PR But Has ‘Far Way to Go,’ Says RG Expert — CryptoCasinoMedia",
+  "description": "OLG’s implementation of a deposit limit for “certain” players under 25 makes for a good headline but is a “baby step” forward, says Dr. Jeffrey Derevensky. This week, the Ontario Lottery and Gaming Corporation (OLG) introduced a new safer gambling policy manda",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/car-traveling-alon-down-long-asphalt-road-banled-both-sides-green-fields-border-hedges.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/olgs-under-25-deposit-limit-is-good-pr-but-has-far-way-to-go-says-rg-expert-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "OLG’s Under-25 Deposit Limit is Good PR But Has ‘Far Way to Go,’ Says RG Expert",
+        "description": "OLG’s implementation of a deposit limit for “certain” players under 25 makes for a good headline but is a “baby step” forward, says Dr. Jeffrey Derevensky. This week, the Ontario Lottery and Gaming Corporation (OLG) introduced a new safer gambling policy manda",
+        "datePublished": "2026-06-08T13:00:00Z",
+        "dateModified": "2026-06-08T13:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/olgs-under-25-deposit-limit-is-good-pr-but-has-far-way-to-go-says-rg-expert-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/car-traveling-alon-down-long-asphalt-road-banled-both-sides-green-fields-border-hedges.jpg?v=3",
+          "caption": "OLG’s Under-25 Deposit Limit is Good PR But Has ‘Far Way to Go,’ Says RG Expert",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "OLG’s implementation of a deposit limit for “certain” players under 25 makes for a good headline but is a “baby step” forward, says Dr. Jeffrey Derevensky. This week, the Ontario Lottery and Gaming Corporation (OLG) introduced a new safer gambling policy mandating online deposit limits for “certain players under 25.” According to the announcement, the new measure will target under-25s as their engagement increases because it’s a group that “consistently identifies as potentially more vulnerable to gambling-related harm.” However, the release did not define “certain players” or other program specifics. Responding to Gambling Insider’s request for details, OLG spokesperson Tony Bitoni clarified in an email that the new policy is triggered when those under 25 deposit $500 or more at once. “Currently, after a player under 25 deposits $500 or more at one time into their account, they will be prompted to set a deposit limit.” Outside of this specific policy, Bitoni said in a follow-up email that OLG monitors all players’ actions and intervenes when necessary.",
+        "dateline": "2026-06-08 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OLG’s implementation of a deposit limit for “certain” players under 25 makes for a good headline but is a “baby step” forward, says Dr. Jeffrey Derevensky."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This week, the Ontario Lottery and Gaming Corporation (OLG) introduced a new safer gambling policy mandating online deposit limits for “certain players under 25.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "OLG’s Under-25 Deposit Limit is Good PR But Has ‘Far Way to Go,’ Says RG Expert",
+            "item": "https://cryptocasinomedia.com/press-releases/olgs-under-25-deposit-limit-is-good-pr-but-has-far-way-to-go-says-rg-expert-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73583583",
+    "slug": "olgs-under-25-deposit-limit-is-good-pr-but-has-far-way-to-go-says-rg-expert-2026",
+    "title": "OLG’s Under-25 Deposit Limit is Good PR But Has ‘Far Way to Go,’ Says RG Expert",
+    "publishedAt": "2026-06-08T13:00:00Z",
+    "modifiedAt": "2026-06-08T13:00:00Z",
+    "dateline": "2026-06-08 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/165523/olg-under-25-deposit-limit-good-pr-but-has-way-to-go",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/car-traveling-alon-down-long-asphalt-road-banled-both-sides-green-fields-border-hedges.jpg?v=3",
+    "excerpt": "OLG’s implementation of a deposit limit for “certain” players under 25 makes for a good headline but is a “baby step” forward, says Dr. Jeffrey Derevensky. This week, the Ontario Lottery and Gaming Corporation (OLG) introduced a new safer gambling policy manda",
+    "lede": "OLG’s implementation of a deposit limit for “certain” players under 25 makes for a good headline but is a “baby step” forward, says Dr. Jeffrey Derevensky.",
+    "body": [
+      "OLG’s implementation of a deposit limit for “certain” players under 25 makes for a good headline but is a “baby step” forward, says Dr. Jeffrey Derevensky.",
+      "This week, the Ontario Lottery and Gaming Corporation (OLG) introduced a new safer gambling policy mandating online deposit limits for “certain players under 25.”",
+      "According to the announcement, the new measure will target under-25s as their engagement increases because it’s a group that “consistently identifies as potentially more vulnerable to gambling-related harm.” However, the release did not define “certain players” or other program specifics.",
+      "Responding to Gambling Insider’s request for details, OLG spokesperson Tony Bitoni clarified in an email that the new policy is triggered when those under 25 deposit $500 or more at once.",
+      "“Currently, after a player under 25 deposits $500 or more at one time into their account, they will be prompted to set a deposit limit.”",
+      "Outside of this specific policy, Bitoni said in a follow-up email that OLG monitors all players’ actions and intervenes when necessary."
+    ]
+  }
+}

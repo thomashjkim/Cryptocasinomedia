@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-turns-up-the-voltage-with-expanding-wilds-in-cloudforge-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-turns-up-the-voltage-with-expanding-wilds-in-cloudforge-2026/data.json",
+  "title": "Relax Gaming turns up the voltage with expanding wilds in CloudForge — CryptoCasinoMedia",
+  "description": "The new release pairs frequent wins and simple mechanics with upward-growing wild multipliers and random electric reels to keep momentum high for casual players.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Relax-Gaming-Cloud-Forge.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/relax-gaming-turns-up-the-voltage-with-expanding-wilds-in-cloudforge-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Relax Gaming turns up the voltage with expanding wilds in CloudForge",
+        "description": "The new release pairs frequent wins and simple mechanics with upward-growing wild multipliers and random electric reels to keep momentum high for casual players.",
+        "datePublished": "2026-10-08T08:50:36Z",
+        "dateModified": "2026-10-08T08:50:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/relax-gaming-turns-up-the-voltage-with-expanding-wilds-in-cloudforge-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Relax-Gaming-Cloud-Forge.jpg?v=3",
+          "caption": "Relax Gaming turns up the voltage with expanding wilds in CloudForge",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The new release pairs frequent wins and simple mechanics with upward-growing wild multipliers and random electric reels to keep momentum high for casual players. Press release.- Relax Gaming has released CloudForge , a new slot designed to deliver straightforward gameplay with plenty of momentum. Built with casual players in mind, CloudForge combines frequent wins with simple mechanics that keep the action moving. Expanding Wilds are at the heart of every spin. They grow upwards and increase multipliers as they develop, while Electric Reels introduce sudden bursts of intensity to shake up the gameplay. Louis Manché , game product owner at Relax Gaming , said: “Expanding Wilds are a mechanic that players continue to gravitate towards, and we wanted to build an experience that puts them front and centre. With CloudForge, we’ve built the game around that mechanic and given it plenty of room to drive the action. “During free spins, progressive multipliers give each new Wild the potential to push the feature further, creating a natural sense of build-up as the round develops. It’s easy to pick up, but there’s always the anticipation that the next Wild could transform the spin.”",
+        "dateline": "2026-10-08 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new release pairs frequent wins and simple mechanics with upward-growing wild multipliers and random electric reels to keep momentum high for casual players."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Relax Gaming has released CloudForge , a new slot designed to deliver straightforward gameplay with plenty of momentum."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Relax Gaming turns up the voltage with expanding wilds in CloudForge",
+            "item": "https://cryptocasinomedia.com/press-releases/relax-gaming-turns-up-the-voltage-with-expanding-wilds-in-cloudforge-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77505577",
+    "slug": "relax-gaming-turns-up-the-voltage-with-expanding-wilds-in-cloudforge-2026",
+    "title": "Relax Gaming turns up the voltage with expanding wilds in CloudForge",
+    "publishedAt": "2026-10-08T08:50:36Z",
+    "modifiedAt": "2026-10-08T08:50:36Z",
+    "dateline": "2026-10-08 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/relax-gaming-cloudforge-slot-expanding-wilds",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Relax-Gaming-Cloud-Forge.jpg?v=3",
+    "excerpt": "The new release pairs frequent wins and simple mechanics with upward-growing wild multipliers and random electric reels to keep momentum high for casual players.",
+    "lede": "The new release pairs frequent wins and simple mechanics with upward-growing wild multipliers and random electric reels to keep momentum high for casual players.",
+    "body": [
+      "The new release pairs frequent wins and simple mechanics with upward-growing wild multipliers and random electric reels to keep momentum high for casual players.",
+      "Press release.- Relax Gaming has released CloudForge , a new slot designed to deliver straightforward gameplay with plenty of momentum.",
+      "Built with casual players in mind, CloudForge combines frequent wins with simple mechanics that keep the action moving.",
+      "Expanding Wilds are at the heart of every spin. They grow upwards and increase multipliers as they develop, while Electric Reels introduce sudden bursts of intensity to shake up the gameplay.",
+      "Louis Manché , game product owner at Relax Gaming , said: “Expanding Wilds are a mechanic that players continue to gravitate towards, and we wanted to build an experience that puts them front and centre. With CloudForge, we’ve built the game around that mechanic and given it plenty of room to drive the action.",
+      "“During free spins, progressive multipliers give each new Wild the potential to push the feature further, creating a natural sense of build-up as the round develops. It’s easy to pick up, but there’s always the anticipation that the next Wild could transform the spin.”"
+    ]
+  }
+}

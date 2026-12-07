@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-new-jersey-goes-to-supreme-court-as-nfl-pres-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-new-jersey-goes-to-supreme-court-as-nfl-pres-2026/data.json",
+  "title": "Prediction Markets Weekly Roundup: New Jersey Goes to Supreme Court as NFL Pressures Exchanges — CryptoCasinoMedia",
+  "description": "New court rulings, league scrutiny and fresh regulatory action shape another busy week for prediction markets, even as the sector continues to attract investment and expand distribution. Prediction markets navigated through another pivotal week, highlighted by",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/prediction-markets-weekly-nj-supreme-court-nfl-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-new-jersey-goes-to-supreme-court-as-nfl-pres-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Markets Weekly Roundup: New Jersey Goes to Supreme Court as NFL Pressures Exchanges",
+        "description": "New court rulings, league scrutiny and fresh regulatory action shape another busy week for prediction markets, even as the sector continues to attract investment and expand distribution. Prediction markets navigated through another pivotal week, highlighted by",
+        "datePublished": "2026-09-04T13:13:24Z",
+        "dateModified": "2026-09-04T13:13:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-new-jersey-goes-to-supreme-court-as-nfl-pres-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/prediction-markets-weekly-nj-supreme-court-nfl-.jpg?v=3",
+          "caption": "Prediction Markets Weekly Roundup: New Jersey Goes to Supreme Court as NFL Pressures Exchanges",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "New court rulings, league scrutiny and fresh regulatory action shape another busy week for prediction markets, even as the sector continues to attract investment and expand distribution. Prediction markets navigated through another pivotal week, highlighted by New Jersey taking its Kalshi fight to the U.S. Supreme Court, while the exchange removed sportsbook-style odds and certain contracts amid pressure from the CFTC and NFL. Here are the leading prediction market developments from the past week. New Jersey has asked the U.S. Supreme Court to decide whether states can apply their gambling laws to sports event contracts offered on CFTC-regulated exchanges. The petition follows conflicting appellate decisions. The Third Circuit ruled 2-1 in April that Kalshi’s sports contracts qualify as swaps and federal law preempts New Jersey’s gambling regulations. The Ninth Circuit reached the opposite conclusion in the Nevada case last week. There’s no guarantee that the Supreme Court will pick the case. Some legal analysts suggest that the highest court might wait for additional decisions from appellate courts before deciding whether to take up the matter.",
+        "dateline": "2026-09-04 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New court rulings, league scrutiny and fresh regulatory action shape another busy week for prediction markets, even as the sector continues to attract investment and expand distribution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets navigated through another pivotal week, highlighted by New Jersey taking its Kalshi fight to the U.S. Supreme Court, while the exchange removed sportsbook-style odds and certain contracts amid pressure from the CFTC and NFL."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Markets Weekly Roundup: New Jersey Goes to Supreme Court as NFL Pressures Exchanges",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-new-jersey-goes-to-supreme-court-as-nfl-pres-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1372990",
+    "slug": "prediction-markets-weekly-roundup-new-jersey-goes-to-supreme-court-as-nfl-pres-2026",
+    "title": "Prediction Markets Weekly Roundup: New Jersey Goes to Supreme Court as NFL Pressures Exchanges",
+    "publishedAt": "2026-09-04T13:13:24Z",
+    "modifiedAt": "2026-09-04T13:13:24Z",
+    "dateline": "2026-09-04 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195063/prediction-markets-weekly-nj-supreme-court-nfl-kalshi",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/prediction-markets-weekly-nj-supreme-court-nfl-.jpg?v=3",
+    "excerpt": "New court rulings, league scrutiny and fresh regulatory action shape another busy week for prediction markets, even as the sector continues to attract investment and expand distribution. Prediction markets navigated through another pivotal week, highlighted by",
+    "lede": "New court rulings, league scrutiny and fresh regulatory action shape another busy week for prediction markets, even as the sector continues to attract investment and expand distribution.",
+    "body": [
+      "New court rulings, league scrutiny and fresh regulatory action shape another busy week for prediction markets, even as the sector continues to attract investment and expand distribution.",
+      "Prediction markets navigated through another pivotal week, highlighted by New Jersey taking its Kalshi fight to the U.S. Supreme Court, while the exchange removed sportsbook-style odds and certain contracts amid pressure from the CFTC and NFL.",
+      "Here are the leading prediction market developments from the past week.",
+      "New Jersey has asked the U.S. Supreme Court to decide whether states can apply their gambling laws to sports event contracts offered on CFTC-regulated exchanges.",
+      "The petition follows conflicting appellate decisions. The Third Circuit ruled 2-1 in April that Kalshi’s sports contracts qualify as swaps and federal law preempts New Jersey’s gambling regulations. The Ninth Circuit reached the opposite conclusion in the Nevada case last week.",
+      "There’s no guarantee that the Supreme Court will pick the case. Some legal analysts suggest that the highest court might wait for additional decisions from appellate courts before deciding whether to take up the matter."
+    ]
+  }
+}

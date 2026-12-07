@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ohio-judge-denies-kalshi-injunction-creating-sixth-circuit-split-over-sports-e-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ohio-judge-denies-kalshi-injunction-creating-sixth-circuit-split-over-sports-e-2026/data.json",
+  "title": "Ohio Judge Denies Kalshi Injunction, Creating Sixth Circuit Split Over Sports Event Contracts — CryptoCasinoMedia",
+  "description": "An Ohio judge denied Kalshi’s injunction request, creating a direct split with a Tennessee ruling on whether sports-event contracts fall under federal derivatives law or state gambling regulation. A federal judge in Ohio has denied Kalshi a preliminary injunct",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/ohio-court-ruling-kalshi-117028.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ohio-judge-denies-kalshi-injunction-creating-sixth-circuit-split-over-sports-e-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ohio Judge Denies Kalshi Injunction, Creating Sixth Circuit Split Over Sports Event Contracts",
+        "description": "An Ohio judge denied Kalshi’s injunction request, creating a direct split with a Tennessee ruling on whether sports-event contracts fall under federal derivatives law or state gambling regulation. A federal judge in Ohio has denied Kalshi a preliminary injunct",
+        "datePublished": "2026-03-10T14:52:23Z",
+        "dateModified": "2026-03-10T14:52:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ohio-judge-denies-kalshi-injunction-creating-sixth-circuit-split-over-sports-e-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/ohio-court-ruling-kalshi-117028.jpg?v=3",
+          "caption": "Ohio Judge Denies Kalshi Injunction, Creating Sixth Circuit Split Over Sports Event Contracts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "An Ohio judge denied Kalshi’s injunction request, creating a direct split with a Tennessee ruling on whether sports-event contracts fall under federal derivatives law or state gambling regulation. A federal judge in Ohio has denied Kalshi a preliminary injunction against state officials, allowing Ohio to continue enforcing its sports gambling laws against the prediction market platform while the case proceeds. The ruling marks the latest development in a series of legal battles between Kalshi and state gaming regulators over whether sports-event contracts fall under federal derivatives law or state gambling regulations. Notably, the ruling creates a conflict within the Sixth Circuit , where another federal court recently sided with Kalshi in its dispute with Tennessee. The dispute began in April 2025, when the Ohio Casino Control Commission (OCCC) sent cease-and-desist letters to prediction markets platforms, including Kalshi, Robinhood, and Crypto.com. The regulator claimed the platforms violated state law by offering unlicensed betting on sports contracts. Kalshi subsequently sued the OCCC and the Attorney General’s office in October, arguing that federal law preempts Ohio’s attempt to regulate its event contracts.",
+        "dateline": "2026-03-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An Ohio judge denied Kalshi’s injunction request, creating a direct split with a Tennessee ruling on whether sports-event contracts fall under federal derivatives law or state gambling regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge in Ohio has denied Kalshi a preliminary injunction against state officials, allowing Ohio to continue enforcing its sports gambling laws against the prediction market platform while the case proceeds."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ohio Judge Denies Kalshi Injunction, Creating Sixth Circuit Split Over Sports Event Contracts",
+            "item": "https://cryptocasinomedia.com/press-releases/ohio-judge-denies-kalshi-injunction-creating-sixth-circuit-split-over-sports-e-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2420564",
+    "slug": "ohio-judge-denies-kalshi-injunction-creating-sixth-circuit-split-over-sports-e-2026",
+    "title": "Ohio Judge Denies Kalshi Injunction, Creating Sixth Circuit Split Over Sports Event Contracts",
+    "publishedAt": "2026-03-10T14:52:23Z",
+    "modifiedAt": "2026-03-10T14:52:23Z",
+    "dateline": "2026-03-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/117023/kalshi-ohio-injunction-sixth-circuit-split-jpg",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/ohio-court-ruling-kalshi-117028.jpg?v=3",
+    "excerpt": "An Ohio judge denied Kalshi’s injunction request, creating a direct split with a Tennessee ruling on whether sports-event contracts fall under federal derivatives law or state gambling regulation. A federal judge in Ohio has denied Kalshi a preliminary injunct",
+    "lede": "An Ohio judge denied Kalshi’s injunction request, creating a direct split with a Tennessee ruling on whether sports-event contracts fall under federal derivatives law or state gambling regulation.",
+    "body": [
+      "An Ohio judge denied Kalshi’s injunction request, creating a direct split with a Tennessee ruling on whether sports-event contracts fall under federal derivatives law or state gambling regulation.",
+      "A federal judge in Ohio has denied Kalshi a preliminary injunction against state officials, allowing Ohio to continue enforcing its sports gambling laws against the prediction market platform while the case proceeds.",
+      "The ruling marks the latest development in a series of legal battles between Kalshi and state gaming regulators over whether sports-event contracts fall under federal derivatives law or state gambling regulations.",
+      "Notably, the ruling creates a conflict within the Sixth Circuit , where another federal court recently sided with Kalshi in its dispute with Tennessee.",
+      "The dispute began in April 2025, when the Ohio Casino Control Commission (OCCC) sent cease-and-desist letters to prediction markets platforms, including Kalshi, Robinhood, and Crypto.com. The regulator claimed the platforms violated state law by offering unlicensed betting on sports contracts.",
+      "Kalshi subsequently sued the OCCC and the Attorney General’s office in October, arguing that federal law preempts Ohio’s attempt to regulate its event contracts."
+    ]
+  }
+}

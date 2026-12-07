@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/scrapping-aim-to-permit-risks-triggering-further-uk-gambling-reform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/scrapping-aim-to-permit-risks-triggering-further-uk-gambling-reform-2026/data.json",
+  "title": "Scrapping ‘aim to permit’ risks triggering further UK gambling reform — CryptoCasinoMedia",
+  "description": "Repealing the UK’s ‘aim to permit’ licensing principle risks messy and potentially major legislative changes for the UK’s already beleaguered retail gambling sector.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/04/ladbrokes-shop-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/scrapping-aim-to-permit-risks-triggering-further-uk-gambling-reform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Scrapping ‘aim to permit’ risks triggering further UK gambling reform",
+        "description": "Repealing the UK’s ‘aim to permit’ licensing principle risks messy and potentially major legislative changes for the UK’s already beleaguered retail gambling sector.",
+        "datePublished": "2026-08-14T15:33:01Z",
+        "dateModified": "2026-08-14T15:33:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/scrapping-aim-to-permit-risks-triggering-further-uk-gambling-reform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/04/ladbrokes-shop-2.jpg?v=3",
+          "caption": "Scrapping ‘aim to permit’ risks triggering further UK gambling reform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Experts have warned that the UK government’s recent decision to repeal the ‘aim to permit’ licensing rule for gambling premises will likely require new legislation to amend the 2005 Gambling Act, opening up the spectre of further reform. The aim to permit rule guides councils to permit licensing approval for gambling premises so long as they have demonstrated adherence to Gambling Commission policy, guidance and licensing objectives. Prime Minister Andy Burnham made the announcement on 11 August as part of a commitment to give councils more control over their high streets. Adult Gaming Centres (shops offering 24-hour access to gaming machines) are also now set to require planning permission as part of the plans. Burnham announced the move alongside new restrictions on vape shops, rhetorically lumping them in with betting shops as “dodgy businesses,” a label that has sparked industry outcry . Removing aim to permit from local authority licensing decisions, however, will not be straightforward, as the rule forms a foundational part of the UK’s 2005 Gambling Act. “A fundamental change to an underlying principle of the act (one might say the fundamental principle) would need to be changed by primary legislation,” Andrew Lyman, Gibraltar’s Gambling Commissioner and a former director at the UK Gambling Commission, tells iGB.",
+        "dateline": "2026-08-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Experts have warned that the UK government’s recent decision to repeal the ‘aim to permit’ licensing rule for gambling premises will likely require new legislation to amend the 2005 Gambling Act, opening up the spectre of further reform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The aim to permit rule guides councils to permit licensing approval for gambling premises so long as they have demonstrated adherence to Gambling Commission policy, guidance and licensing objectives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Scrapping ‘aim to permit’ risks triggering further UK gambling reform",
+            "item": "https://cryptocasinomedia.com/press-releases/scrapping-aim-to-permit-risks-triggering-further-uk-gambling-reform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52790039",
+    "slug": "scrapping-aim-to-permit-risks-triggering-further-uk-gambling-reform-2026",
+    "title": "Scrapping ‘aim to permit’ risks triggering further UK gambling reform",
+    "publishedAt": "2026-08-14T15:33:01Z",
+    "modifiedAt": "2026-08-14T15:33:01Z",
+    "dateline": "2026-08-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/aim-to-permit-risk-uk-gambling-reform/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/04/ladbrokes-shop-2.jpg?v=3",
+    "excerpt": "Repealing the UK’s ‘aim to permit’ licensing principle risks messy and potentially major legislative changes for the UK’s already beleaguered retail gambling sector.",
+    "lede": "Experts have warned that the UK government’s recent decision to repeal the ‘aim to permit’ licensing rule for gambling premises will likely require new legislation to amend the 2005 Gambling Act, opening up the spectre of further reform.",
+    "body": [
+      "Experts have warned that the UK government’s recent decision to repeal the ‘aim to permit’ licensing rule for gambling premises will likely require new legislation to amend the 2005 Gambling Act, opening up the spectre of further reform.",
+      "The aim to permit rule guides councils to permit licensing approval for gambling premises so long as they have demonstrated adherence to Gambling Commission policy, guidance and licensing objectives.",
+      "Prime Minister Andy Burnham made the announcement on 11 August as part of a commitment to give councils more control over their high streets. Adult Gaming Centres (shops offering 24-hour access to gaming machines) are also now set to require planning permission as part of the plans.",
+      "Burnham announced the move alongside new restrictions on vape shops, rhetorically lumping them in with betting shops as “dodgy businesses,” a label that has sparked industry outcry .",
+      "Removing aim to permit from local authority licensing decisions, however, will not be straightforward, as the rule forms a foundational part of the UK’s 2005 Gambling Act.",
+      "“A fundamental change to an underlying principle of the act (one might say the fundamental principle) would need to be changed by primary legislation,” Andrew Lyman, Gibraltar’s Gambling Commissioner and a former director at the UK Gambling Commission, tells iGB."
+    ]
+  }
+}

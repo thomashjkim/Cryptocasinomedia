@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/data.json",
+  "title": "Evolution’s steady Q3 performance fails to excite CEO — CryptoCasinoMedia",
+  "description": "Evolution AB has reported slight revenue growth in Q3 with Chief Executive Officer, Martin Carlesund, describing the period as “uneventful”. The Sweden-headquartered and -listed business saw net revenue increase 3.7% year-on-year to €526.1m (£440m), driven by ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Evolution.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Evolution’s steady Q3 performance fails to excite CEO",
+        "description": "Evolution AB has reported slight revenue growth in Q3 with Chief Executive Officer, Martin Carlesund, describing the period as “uneventful”. The Sweden-headquartered and -listed business saw net revenue increase 3.7% year-on-year to €526.1m (£440m), driven by ",
+        "datePublished": "2026-10-23T15:14:40Z",
+        "dateModified": "2026-10-23T15:14:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Evolution.jpg?v=3",
+          "caption": "Evolution’s steady Q3 performance fails to excite CEO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Evolution AB has reported slight revenue growth in Q3 with Chief Executive Officer, Martin Carlesund , describing the period as “uneventful”. The Sweden-headquartered and -listed business saw net revenue increase 3.7% year-on-year to €526.1m (£440m), driven by 10% growth from RNG games. Adjusted EBITDA rose 2.7% YoY to €345.9m from €336.9m, though the margin dropped from 66.4% to 65.8%. Operating profit fell by €6.3m to €290.3m in a steady quarter which closed on the major news of the Brazilian government abolishing its regulated market . Evolution temporarily closed its Brazilian studio earlier this month following the developments, but the market is not a major one for the business and growth via other Latin American markets is set to offset this negative impact later down the line. Carlesund was animated on the ongoings in Evolution’s investor call, however.",
+        "dateline": "2026-10-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evolution AB has reported slight revenue growth in Q3 with Chief Executive Officer, Martin Carlesund , describing the period as “uneventful”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Sweden-headquartered and -listed business saw net revenue increase 3.7% year-on-year to €526.1m (£440m), driven by 10% growth from RNG games."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Evolution’s steady Q3 performance fails to excite CEO",
+            "item": "https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85749376",
+    "slug": "evolutions-steady-q3-performance-fails-to-excite-ceo-2026",
+    "title": "Evolution’s steady Q3 performance fails to excite CEO",
+    "publishedAt": "2026-10-23T15:14:40Z",
+    "modifiedAt": "2026-10-23T15:14:40Z",
+    "dateline": "2026-10-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/10/23/evolution-steady-q3-results/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Evolution.jpg?v=3",
+    "excerpt": "Evolution AB has reported slight revenue growth in Q3 with Chief Executive Officer, Martin Carlesund, describing the period as “uneventful”. The Sweden-headquartered and -listed business saw net revenue increase 3.7% year-on-year to €526.1m (£440m), driven by ",
+    "lede": "Evolution AB has reported slight revenue growth in Q3 with Chief Executive Officer, Martin Carlesund , describing the period as “uneventful”.",
+    "body": [
+      "Evolution AB has reported slight revenue growth in Q3 with Chief Executive Officer, Martin Carlesund , describing the period as “uneventful”.",
+      "The Sweden-headquartered and -listed business saw net revenue increase 3.7% year-on-year to €526.1m (£440m), driven by 10% growth from RNG games.",
+      "Adjusted EBITDA rose 2.7% YoY to €345.9m from €336.9m, though the margin dropped from 66.4% to 65.8%.",
+      "Operating profit fell by €6.3m to €290.3m in a steady quarter which closed on the major news of the Brazilian government abolishing its regulated market .",
+      "Evolution temporarily closed its Brazilian studio earlier this month following the developments, but the market is not a major one for the business and growth via other Latin American markets is set to offset this negative impact later down the line.",
+      "Carlesund was animated on the ongoings in Evolution’s investor call, however."
+    ]
+  }
+}

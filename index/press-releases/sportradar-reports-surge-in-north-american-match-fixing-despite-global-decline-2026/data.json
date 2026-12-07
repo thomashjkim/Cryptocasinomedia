@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sportradar-reports-surge-in-north-american-match-fixing-despite-global-decline-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportradar-reports-surge-in-north-american-match-fixing-despite-global-decline-2026/data.json",
+  "title": "Sportradar Reports Surge in North American Match-Fixing Despite Global Decline — CryptoCasinoMedia",
+  "description": "Global match-fixing declined slightly in 2025, but North and Central America moved in the opposite direction, recording a sharp rise in suspicious betting activity that underscores a shifting threat landscape for sports integrity. A new integrity report from S",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/sportradar-suspicious-matches-regional-map-2025-110811.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sportradar-reports-surge-in-north-american-match-fixing-despite-global-decline-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sportradar Reports Surge in North American Match-Fixing Despite Global Decline",
+        "description": "Global match-fixing declined slightly in 2025, but North and Central America moved in the opposite direction, recording a sharp rise in suspicious betting activity that underscores a shifting threat landscape for sports integrity. A new integrity report from S",
+        "datePublished": "2026-02-11T17:04:50Z",
+        "dateModified": "2026-02-11T17:04:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sportradar-reports-surge-in-north-american-match-fixing-despite-global-decline-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/sportradar-suspicious-matches-regional-map-2025-110811.jpg?v=3",
+          "caption": "Sportradar Reports Surge in North American Match-Fixing Despite Global Decline",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Global match-fixing declined slightly in 2025, but North and Central America moved in the opposite direction, recording a sharp rise in suspicious betting activity that underscores a shifting threat landscape for sports integrity. A new integrity report from Sportradar shows suspicious matches worldwide fell 1% year-over-year, yet activity rose sharply in North and Central America. The company attributes the increase in North America, Central America, and Africa to a “gradual diversification of match-fixing activity beyond traditional European strongholds.” North and Central America recorded 84 suspicious matches — nearly double 2024 levels and one of the largest year-over-year increases globally. By contrast, Europe fell to 385 cases (down 66) and South America dropped to 183 (down 64), while Asia rose modestly to 351 and Africa increased to 113. Overall, Sportradar flagged 1,116 suspicious matches across 12 sports and 94 countries in 2025 while monitoring more than one million events. Several high-profile cases surfaced in the U.S. recently, underscoring how integrity risks are increasingly intersecting with regulated betting markets. A federal indictment unsealed last month revealed point-shaving in NCAA Division I men’s college basketball as recently as January 2025. Players accepted bribes to manipulate performances across dozens of games involving multiple teams.",
+        "dateline": "2026-02-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Global match-fixing declined slightly in 2025, but North and Central America moved in the opposite direction, recording a sharp rise in suspicious betting activity that underscores a shifting threat landscape for sports integrity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new integrity report from Sportradar shows suspicious matches worldwide fell 1% year-over-year, yet activity rose sharply in North and Central America. The company attributes the increase in North America, Central America, and Africa to a “gradual diversification of match-fixing activity beyond traditional European strongholds.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sportradar Reports Surge in North American Match-Fixing Despite Global Decline",
+            "item": "https://cryptocasinomedia.com/press-releases/sportradar-reports-surge-in-north-american-match-fixing-despite-global-decline-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18865638",
+    "slug": "sportradar-reports-surge-in-north-american-match-fixing-despite-global-decline-2026",
+    "title": "Sportradar Reports Surge in North American Match-Fixing Despite Global Decline",
+    "publishedAt": "2026-02-11T17:04:50Z",
+    "modifiedAt": "2026-02-11T17:04:50Z",
+    "dateline": "2026-02-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110806/sportradar-north-america-match-fixing-surge-2025-report",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/sportradar-suspicious-matches-regional-map-2025-110811.jpg?v=3",
+    "excerpt": "Global match-fixing declined slightly in 2025, but North and Central America moved in the opposite direction, recording a sharp rise in suspicious betting activity that underscores a shifting threat landscape for sports integrity. A new integrity report from S",
+    "lede": "Global match-fixing declined slightly in 2025, but North and Central America moved in the opposite direction, recording a sharp rise in suspicious betting activity that underscores a shifting threat landscape for sports integrity.",
+    "body": [
+      "Global match-fixing declined slightly in 2025, but North and Central America moved in the opposite direction, recording a sharp rise in suspicious betting activity that underscores a shifting threat landscape for sports integrity.",
+      "A new integrity report from Sportradar shows suspicious matches worldwide fell 1% year-over-year, yet activity rose sharply in North and Central America. The company attributes the increase in North America, Central America, and Africa to a “gradual diversification of match-fixing activity beyond traditional European strongholds.”",
+      "North and Central America recorded 84 suspicious matches — nearly double 2024 levels and one of the largest year-over-year increases globally. By contrast, Europe fell to 385 cases (down 66) and South America dropped to 183 (down 64), while Asia rose modestly to 351 and Africa increased to 113.",
+      "Overall, Sportradar flagged 1,116 suspicious matches across 12 sports and 94 countries in 2025 while monitoring more than one million events.",
+      "Several high-profile cases surfaced in the U.S. recently, underscoring how integrity risks are increasingly intersecting with regulated betting markets.",
+      "A federal indictment unsealed last month revealed point-shaving in NCAA Division I men’s college basketball as recently as January 2025. Players accepted bribes to manipulate performances across dozens of games involving multiple teams."
+    ]
+  }
+}

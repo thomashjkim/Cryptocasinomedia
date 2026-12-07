@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-11-billion-as-ballpark-project-amid-buyer-interest-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-11-billion-as-ballpark-project-amid-buyer-interest-2026/data.json",
+  "title": "Bally’s Could Sell $1.1 Billion A’s Ballpark Project Amid Buyer Interest — CryptoCasinoMedia",
+  "description": "Bally’s is in discussions with a potential buyer over selling the rights to its $1.1 billion development project surrounding the Athletics’ Las Vegas stadium. The casino giant is actively seeking capital to address its heavy debt of around $4.5 billion. In add",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2023/11/Ballys.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-11-billion-as-ballpark-project-amid-buyer-interest-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Could Sell $1.1 Billion A’s Ballpark Project Amid Buyer Interest",
+        "description": "Bally’s is in discussions with a potential buyer over selling the rights to its $1.1 billion development project surrounding the Athletics’ Las Vegas stadium. The casino giant is actively seeking capital to address its heavy debt of around $4.5 billion. In add",
+        "datePublished": "2026-08-19T14:21:28Z",
+        "dateModified": "2026-08-19T14:21:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-11-billion-as-ballpark-project-amid-buyer-interest-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2023/11/Ballys.jpg?v=3",
+          "caption": "Bally’s Could Sell $1.1 Billion A’s Ballpark Project Amid Buyer Interest",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bally’s is in discussions with a potential buyer over selling the rights to its $1.1 billion development project surrounding the Athletics’ Las Vegas stadium. The casino giant is actively seeking capital to address its heavy debt of around $4.5 billion . In addition to the Vegas development, it has also committed $4 billion towards the construction of its New York casino resort in the Bronx and a further $1.7 billion in a Chicago project. In its Q2 earnings , the company said it is “actively progressing the development of the retail, entertainment and dining complex” in Las Vegas. The Las Vegas Review-Journal , however, reported that a buyer has expressed interest in purchasing the development rights. The company would ideally like to secure a deal by Thursday, when the Las Vegas Stadium Authority board will host a meeting regarding the stadium’s development. Construction of the stadium began last year on the 35-acre site of the former Tropicana hotel on the Las Vegas Strip. It is slated for completion in 2028. Bally’s is also targeting 2028 to complete Phase 1 of its development, which will include a plaza with retail, entertainment, and dining options. The full project includes plans for a new casino, hotel, and 2,500-seat theater.",
+        "dateline": "2026-08-19 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s is in discussions with a potential buyer over selling the rights to its $1.1 billion development project surrounding the Athletics’ Las Vegas stadium."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The casino giant is actively seeking capital to address its heavy debt of around $4.5 billion . In addition to the Vegas development, it has also committed $4 billion towards the construction of its New York casino resort in the Bronx and a further $1.7 billion in a Chicago project."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Could Sell $1.1 Billion A’s Ballpark Project Amid Buyer Interest",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-could-sell-11-billion-as-ballpark-project-amid-buyer-interest-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44074447",
+    "slug": "ballys-could-sell-11-billion-as-ballpark-project-amid-buyer-interest-2026",
+    "title": "Bally’s Could Sell $1.1 Billion A’s Ballpark Project Amid Buyer Interest",
+    "publishedAt": "2026-08-19T14:21:28Z",
+    "modifiedAt": "2026-08-19T14:21:28Z",
+    "dateline": "2026-08-19 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/19/ballys-could-sell-1-1-billion-as-ballpark-project-amid-buyer-interest/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2023/11/Ballys.jpg?v=3",
+    "excerpt": "Bally’s is in discussions with a potential buyer over selling the rights to its $1.1 billion development project surrounding the Athletics’ Las Vegas stadium. The casino giant is actively seeking capital to address its heavy debt of around $4.5 billion. In add",
+    "lede": "Bally’s is in discussions with a potential buyer over selling the rights to its $1.1 billion development project surrounding the Athletics’ Las Vegas stadium.",
+    "body": [
+      "Bally’s is in discussions with a potential buyer over selling the rights to its $1.1 billion development project surrounding the Athletics’ Las Vegas stadium.",
+      "The casino giant is actively seeking capital to address its heavy debt of around $4.5 billion . In addition to the Vegas development, it has also committed $4 billion towards the construction of its New York casino resort in the Bronx and a further $1.7 billion in a Chicago project.",
+      "In its Q2 earnings , the company said it is “actively progressing the development of the retail, entertainment and dining complex” in Las Vegas. The Las Vegas Review-Journal , however, reported that a buyer has expressed interest in purchasing the development rights.",
+      "The company would ideally like to secure a deal by Thursday, when the Las Vegas Stadium Authority board will host a meeting regarding the stadium’s development.",
+      "Construction of the stadium began last year on the 35-acre site of the former Tropicana hotel on the Las Vegas Strip. It is slated for completion in 2028.",
+      "Bally’s is also targeting 2028 to complete Phase 1 of its development, which will include a plaza with retail, entertainment, and dining options. The full project includes plans for a new casino, hotel, and 2,500-seat theater."
+    ]
+  }
+}

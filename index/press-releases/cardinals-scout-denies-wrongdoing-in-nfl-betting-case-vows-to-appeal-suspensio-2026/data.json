@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cardinals-scout-denies-wrongdoing-in-nfl-betting-case-vows-to-appeal-suspensio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardinals-scout-denies-wrongdoing-in-nfl-betting-case-vows-to-appeal-suspensio-2026/data.json",
+  "title": "Cardinals scout denies wrongdoing in NFL betting case, vows to appeal suspension — CryptoCasinoMedia",
+  "description": "The Arizona Cardinals’ head of college scouting has vehemently denied allegations that he leaked intel on the team’s draft picks for betting purposes.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/arizona-cardinals.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cardinals-scout-denies-wrongdoing-in-nfl-betting-case-vows-to-appeal-suspensio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cardinals scout denies wrongdoing in NFL betting case, vows to appeal suspension",
+        "description": "The Arizona Cardinals’ head of college scouting has vehemently denied allegations that he leaked intel on the team’s draft picks for betting purposes.",
+        "datePublished": "2026-07-21T18:37:40Z",
+        "dateModified": "2026-07-21T18:37:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cardinals-scout-denies-wrongdoing-in-nfl-betting-case-vows-to-appeal-suspensio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/arizona-cardinals.jpg?v=3",
+          "caption": "Cardinals scout denies wrongdoing in NFL betting case, vows to appeal suspension",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Days after the National Football League issued its first sports betting suspension in approximately three years, a high-ranking official from the Arizona Cardinals has denied any wrongdoing in the case. Last Friday, the NFL announced the suspension of Ryan Gold for violating the league’s sports betting policy. During an extensive investigation, the NFL determined that Gold leaked material non-public information related to the Cardinals’ 2026 NFL Draft picks. Gold, the director of college scouting for the Cardinals, has been suspended indefinitely. But on Sunday, Mike Caspino, an attorney for Gold, denied the allegations, calling them “blatantly false”. The NFL has not released the name of the individual who apparently received the draft intel from Gold. It is unclear if the individual or anyone associated with them placed wagers based on the confidential information provided by Gold. “We have demanded an appeal, and we look forward to clearing his good name,” Caspino told ESPN. Following the release of veteran quarterback Kyler Murray, the Cardinals retooled their offense in the draft. Arizona selected Notre Dame running back Jeremiyah Love with the third overall pick, then added a potential replacement for Murray in journeyman quarterback Carson Beck. The Cardinals also bolstered their offense with offensive lineman Chase Bisontis in the second round and wide receiver Reggie Virgil in the fifth. Two days before the draft, Love had odds of +225 at BetMGM to be selected with the third pick. Only Texas Tech edge rusher David Bailey had lower odds. According to Caspino, his client had no knowledge on the exact picks the Cardinals would select. Only Cardinals owner Michael Bidwill and General Manager Monti Ossenfort were aware of the picks ahead of time, Caspino said. Love attended FanaticsFest over the weekend, but was unavailable for comment.",
+        "dateline": "2026-07-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Days after the National Football League issued its first sports betting suspension in approximately three years, a high-ranking official from the Arizona Cardinals has denied any wrongdoing in the case."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last Friday, the NFL announced the suspension of Ryan Gold for violating the league’s sports betting policy. During an extensive investigation, the NFL determined that Gold leaked material non-public information related to the Cardinals’ 2026 NFL Draft picks. Gold, the director of college scouting for the Cardinals, has been suspended indefinitely."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cardinals scout denies wrongdoing in NFL betting case, vows to appeal suspension",
+            "item": "https://cryptocasinomedia.com/press-releases/cardinals-scout-denies-wrongdoing-in-nfl-betting-case-vows-to-appeal-suspensio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26969781",
+    "slug": "cardinals-scout-denies-wrongdoing-in-nfl-betting-case-vows-to-appeal-suspensio-2026",
+    "title": "Cardinals scout denies wrongdoing in NFL betting case, vows to appeal suspension",
+    "publishedAt": "2026-07-21T18:37:40Z",
+    "modifiedAt": "2026-07-21T18:37:40Z",
+    "dateline": "2026-07-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/cardinals-vows-to-appeal-sports-betting-suspension/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/arizona-cardinals.jpg?v=3",
+    "excerpt": "The Arizona Cardinals’ head of college scouting has vehemently denied allegations that he leaked intel on the team’s draft picks for betting purposes.",
+    "lede": "Days after the National Football League issued its first sports betting suspension in approximately three years, a high-ranking official from the Arizona Cardinals has denied any wrongdoing in the case.",
+    "body": [
+      "Days after the National Football League issued its first sports betting suspension in approximately three years, a high-ranking official from the Arizona Cardinals has denied any wrongdoing in the case.",
+      "Last Friday, the NFL announced the suspension of Ryan Gold for violating the league’s sports betting policy. During an extensive investigation, the NFL determined that Gold leaked material non-public information related to the Cardinals’ 2026 NFL Draft picks. Gold, the director of college scouting for the Cardinals, has been suspended indefinitely.",
+      "But on Sunday, Mike Caspino, an attorney for Gold, denied the allegations, calling them “blatantly false”. The NFL has not released the name of the individual who apparently received the draft intel from Gold. It is unclear if the individual or anyone associated with them placed wagers based on the confidential information provided by Gold.",
+      "“We have demanded an appeal, and we look forward to clearing his good name,” Caspino told ESPN.",
+      "Following the release of veteran quarterback Kyler Murray, the Cardinals retooled their offense in the draft. Arizona selected Notre Dame running back Jeremiyah Love with the third overall pick, then added a potential replacement for Murray in journeyman quarterback Carson Beck. The Cardinals also bolstered their offense with offensive lineman Chase Bisontis in the second round and wide receiver Reggie Virgil in the fifth.",
+      "Two days before the draft, Love had odds of +225 at BetMGM to be selected with the third pick. Only Texas Tech edge rusher David Bailey had lower odds. According to Caspino, his client had no knowledge on the exact picks the Cardinals would select. Only Cardinals owner Michael Bidwill and General Manager Monti Ossenfort were aware of the picks ahead of time, Caspino said. Love attended FanaticsFest over the weekend, but was unavailable for comment."
+    ]
+  }
+}

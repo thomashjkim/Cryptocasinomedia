@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/data.json",
+  "title": "BGC’s big hitters ask for pause on UK general betting tax hike — CryptoCasinoMedia",
+  "description": "The UK’s biggest bookmakers have called for the Government to pause the planned increase in General Betting Duty (GBD) as part of its lobbying attempts against a potential Machine Games Duty (MGD) rise. A letter penned by some of the biggest members of the Bet",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/UK-bookies.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BGC’s big hitters ask for pause on UK general betting tax hike",
+        "description": "The UK’s biggest bookmakers have called for the Government to pause the planned increase in General Betting Duty (GBD) as part of its lobbying attempts against a potential Machine Games Duty (MGD) rise. A letter penned by some of the biggest members of the Bet",
+        "datePublished": "2026-10-15T13:30:00Z",
+        "dateModified": "2026-10-15T13:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/UK-bookies.jpg?v=3",
+          "caption": "BGC’s big hitters ask for pause on UK general betting tax hike",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The UK’s biggest bookmakers have called for the Government to pause the planned increase in General Betting Duty (GBD) as part of its lobbying attempts against a potential Machine Games Duty (MGD) rise . A letter penned by some of the biggest members of the Betting and Gaming Council (BGC), the UK’s gambling trade body, has gone directly to Chancellor of the Exchequer, John Healey , regarding the tax hikes. Lobbying against the rumoured MGD rise in the UK has been coming in thick and fast, but this letter also argues that the GBD increase from 15% to 25%, set to be implemented on 1 April 2027, should be paused “until the impact of tax rises already introduced has been fully assessed”. As a reminder, the already-introduced tax rises cited here will be in reference to Remote Gaming Duty (RGD) nearly doubling from 21% to 40% in April this year. The letter has been signed by the bosses of Entain, Flutter UK & Ireland, bet365, Bally’s Corporation, evoke and Betfred . Grainne Hurst , Chief Executive Officer of the BGC, said: “Our members have delivered a stark warning to the Chancellor. Further tax rises will close more businesses, cost thousands more jobs and damage British sport, while potentially leaving the Treasury worse off.”",
+        "dateline": "2026-10-15 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK’s biggest bookmakers have called for the Government to pause the planned increase in General Betting Duty (GBD) as part of its lobbying attempts against a potential Machine Games Duty (MGD) rise ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A letter penned by some of the biggest members of the Betting and Gaming Council (BGC), the UK’s gambling trade body, has gone directly to Chancellor of the Exchequer, John Healey , regarding the tax hikes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BGC’s big hitters ask for pause on UK general betting tax hike",
+            "item": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68922689",
+    "slug": "bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026",
+    "title": "BGC’s big hitters ask for pause on UK general betting tax hike",
+    "publishedAt": "2026-10-15T13:30:00Z",
+    "modifiedAt": "2026-10-15T13:30:00Z",
+    "dateline": "2026-10-15 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/15/uk-bookies-want-gbd-rise-paused/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/UK-bookies.jpg?v=3",
+    "excerpt": "The UK’s biggest bookmakers have called for the Government to pause the planned increase in General Betting Duty (GBD) as part of its lobbying attempts against a potential Machine Games Duty (MGD) rise. A letter penned by some of the biggest members of the Bet",
+    "lede": "The UK’s biggest bookmakers have called for the Government to pause the planned increase in General Betting Duty (GBD) as part of its lobbying attempts against a potential Machine Games Duty (MGD) rise .",
+    "body": [
+      "The UK’s biggest bookmakers have called for the Government to pause the planned increase in General Betting Duty (GBD) as part of its lobbying attempts against a potential Machine Games Duty (MGD) rise .",
+      "A letter penned by some of the biggest members of the Betting and Gaming Council (BGC), the UK’s gambling trade body, has gone directly to Chancellor of the Exchequer, John Healey , regarding the tax hikes.",
+      "Lobbying against the rumoured MGD rise in the UK has been coming in thick and fast, but this letter also argues that the GBD increase from 15% to 25%, set to be implemented on 1 April 2027, should be paused “until the impact of tax rises already introduced has been fully assessed”.",
+      "As a reminder, the already-introduced tax rises cited here will be in reference to Remote Gaming Duty (RGD) nearly doubling from 21% to 40% in April this year.",
+      "The letter has been signed by the bosses of Entain, Flutter UK & Ireland, bet365, Bally’s Corporation, evoke and Betfred .",
+      "Grainne Hurst , Chief Executive Officer of the BGC, said: “Our members have delivered a stark warning to the Chancellor. Further tax rises will close more businesses, cost thousands more jobs and damage British sport, while potentially leaving the Treasury worse off.”"
+    ]
+  }
+}

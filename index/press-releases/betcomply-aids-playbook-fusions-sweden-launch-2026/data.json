@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betcomply-aids-playbook-fusions-sweden-launch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betcomply-aids-playbook-fusions-sweden-launch-2026/data.json",
+  "title": "BetComply aids Playbook Fusion’s Sweden launch — CryptoCasinoMedia",
+  "description": "Regulatory consultancy BetComply has helped boutique games studio Playbook Fusion secure its Swedish permit as the developer prepares to expand into additional regulated markets. The UK-based firm supported Playbook Fusion throughout the Swedish approval proce",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Sweden-gov.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betcomply-aids-playbook-fusions-sweden-launch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetComply aids Playbook Fusion’s Sweden launch",
+        "description": "Regulatory consultancy BetComply has helped boutique games studio Playbook Fusion secure its Swedish permit as the developer prepares to expand into additional regulated markets. The UK-based firm supported Playbook Fusion throughout the Swedish approval proce",
+        "datePublished": "2026-09-09T12:30:00Z",
+        "dateModified": "2026-09-09T12:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betcomply-aids-playbook-fusions-sweden-launch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Sweden-gov.jpg?v=3",
+          "caption": "BetComply aids Playbook Fusion’s Sweden launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Regulatory consultancy BetComply has helped boutique games studio Playbook Fusion secure its Swedish permit as the developer prepares to expand into additional regulated markets. The UK-based firm supported Playbook Fusion throughout the Swedish approval process, with the developer securing approval in less than two weeks. It said Playbook Fusion’s real-money football management betting game requires a deeper level of regulatory expertise due to the nature of the product and the requirements involved in securing market approvals. BetComply will also support Playbook Fusion with regulatory approvals across a number of additional jurisdictions as the studio expands its regulated footprint. The Swedish approval follows a partnership between the companies that began last year , when BetComply supported Playbook Fusion with its UK Gambling Commission licence, MGA recognition notice and ISMS certification with eCogra for its Playbook Football product. “As we take Playbook Fusion into more regulated markets, every jurisdiction brings its own requirements and complexities,” said Steve Rogers , Founder and Chief Executive Officer of Playbook Fusion.",
+        "dateline": "2026-09-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Regulatory consultancy BetComply has helped boutique games studio Playbook Fusion secure its Swedish permit as the developer prepares to expand into additional regulated markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK-based firm supported Playbook Fusion throughout the Swedish approval process, with the developer securing approval in less than two weeks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetComply aids Playbook Fusion’s Sweden launch",
+            "item": "https://cryptocasinomedia.com/press-releases/betcomply-aids-playbook-fusions-sweden-launch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41805439",
+    "slug": "betcomply-aids-playbook-fusions-sweden-launch-2026",
+    "title": "BetComply aids Playbook Fusion’s Sweden launch",
+    "publishedAt": "2026-09-09T12:30:00Z",
+    "modifiedAt": "2026-09-09T12:30:00Z",
+    "dateline": "2026-09-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/09/betcomply-playbook-fusion/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Sweden-gov.jpg?v=3",
+    "excerpt": "Regulatory consultancy BetComply has helped boutique games studio Playbook Fusion secure its Swedish permit as the developer prepares to expand into additional regulated markets. The UK-based firm supported Playbook Fusion throughout the Swedish approval proce",
+    "lede": "Regulatory consultancy BetComply has helped boutique games studio Playbook Fusion secure its Swedish permit as the developer prepares to expand into additional regulated markets.",
+    "body": [
+      "Regulatory consultancy BetComply has helped boutique games studio Playbook Fusion secure its Swedish permit as the developer prepares to expand into additional regulated markets.",
+      "The UK-based firm supported Playbook Fusion throughout the Swedish approval process, with the developer securing approval in less than two weeks.",
+      "It said Playbook Fusion’s real-money football management betting game requires a deeper level of regulatory expertise due to the nature of the product and the requirements involved in securing market approvals.",
+      "BetComply will also support Playbook Fusion with regulatory approvals across a number of additional jurisdictions as the studio expands its regulated footprint.",
+      "The Swedish approval follows a partnership between the companies that began last year , when BetComply supported Playbook Fusion with its UK Gambling Commission licence, MGA recognition notice and ISMS certification with eCogra for its Playbook Football product.",
+      "“As we take Playbook Fusion into more regulated markets, every jurisdiction brings its own requirements and complexities,” said Steve Rogers , Founder and Chief Executive Officer of Playbook Fusion."
+    ]
+  }
+}

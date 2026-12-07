@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/beyond-swaps-and-preemption-six-arguments-in-kalshis-supreme-court-fight-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/beyond-swaps-and-preemption-six-arguments-in-kalshis-supreme-court-fight-2026/data.json",
+  "title": "Beyond Swaps and Preemption: Six Arguments in Kalshi’s Supreme Court Fight — CryptoCasinoMedia",
+  "description": "Eleven briefs backing New Jersey raise questions about exchange self-certification, traditional sportsbooks, tribal sovereignty, age restrictions and even the Supreme Court’s PASPA ruling. New Jersey’s legal fight with Kalshi has drawn 11 amicus briefs urging ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/us-supreme-court-kalshi-prediction-market-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/beyond-swaps-and-preemption-six-arguments-in-kalshis-supreme-court-fight-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Beyond Swaps and Preemption: Six Arguments in Kalshi’s Supreme Court Fight",
+        "description": "Eleven briefs backing New Jersey raise questions about exchange self-certification, traditional sportsbooks, tribal sovereignty, age restrictions and even the Supreme Court’s PASPA ruling. New Jersey’s legal fight with Kalshi has drawn 11 amicus briefs urging ",
+        "datePublished": "2026-10-16T11:22:36Z",
+        "dateModified": "2026-10-16T11:22:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/beyond-swaps-and-preemption-six-arguments-in-kalshis-supreme-court-fight-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/us-supreme-court-kalshi-prediction-market-.jpg?v=3",
+          "caption": "Beyond Swaps and Preemption: Six Arguments in Kalshi’s Supreme Court Fight",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Eleven briefs backing New Jersey raise questions about exchange self-certification, traditional sportsbooks, tribal sovereignty, age restrictions and even the Supreme Court’s PASPA ruling. New Jersey’s legal fight with Kalshi has drawn 11 amicus briefs urging the Supreme Court to take up the case. Among those weighing in are 39 states and Washington, D.C., the NFL, tribal governments, gambling regulators, former Sen. Christopher Dodd and former CFTC Chairman Gary Gensler . The central issues are whether sports-event contracts are swaps subject to federal law and whether the Commodity Exchange Act (CEA) prevents states from regulating them as gambling. The Third Circuit sided with Kalshi in the New Jersey case, while the Sixth and Ninth Circuits have ruled in favor of officials in other states. And while the Supreme Court has yet to agree to hear New Jersey’s petition, the supporting briefs raise questions that go well beyond the two main legal issues. The CFTC’s self-certification framework allows exchanges to list new contracts without prior agency approval. The CFTC can later review and prohibit them. That system has prompted several amici to question oversight and the relationship between federal and state regulatory authority. Dodd, the Casino Association of New Jersey (CANJ), and the NFL approach those questions from different perspectives. Dodd argues that an exchange’s decision to list a sports contract should not determine whether state gambling laws apply. He challenges the Third Circuit’s reliance on the CFTC’s “exclusive jurisdiction” under the CEA to preempt state regulation.",
+        "dateline": "2026-10-16 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eleven briefs backing New Jersey raise questions about exchange self-certification, traditional sportsbooks, tribal sovereignty, age restrictions and even the Supreme Court’s PASPA ruling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New Jersey’s legal fight with Kalshi has drawn 11 amicus briefs urging the Supreme Court to take up the case. Among those weighing in are 39 states and Washington, D.C., the NFL, tribal governments, gambling regulators, former Sen. Christopher Dodd and former CFTC Chairman Gary Gensler ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Beyond Swaps and Preemption: Six Arguments in Kalshi’s Supreme Court Fight",
+            "item": "https://cryptocasinomedia.com/press-releases/beyond-swaps-and-preemption-six-arguments-in-kalshis-supreme-court-fight-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58281016",
+    "slug": "beyond-swaps-and-preemption-six-arguments-in-kalshis-supreme-court-fight-2026",
+    "title": "Beyond Swaps and Preemption: Six Arguments in Kalshi’s Supreme Court Fight",
+    "publishedAt": "2026-10-16T11:22:36Z",
+    "modifiedAt": "2026-10-16T11:22:36Z",
+    "dateline": "2026-10-16 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197123/kalshi-supreme-court-amicus-briefs-six-arguments",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/us-supreme-court-kalshi-prediction-market-.jpg?v=3",
+    "excerpt": "Eleven briefs backing New Jersey raise questions about exchange self-certification, traditional sportsbooks, tribal sovereignty, age restrictions and even the Supreme Court’s PASPA ruling. New Jersey’s legal fight with Kalshi has drawn 11 amicus briefs urging ",
+    "lede": "Eleven briefs backing New Jersey raise questions about exchange self-certification, traditional sportsbooks, tribal sovereignty, age restrictions and even the Supreme Court’s PASPA ruling.",
+    "body": [
+      "Eleven briefs backing New Jersey raise questions about exchange self-certification, traditional sportsbooks, tribal sovereignty, age restrictions and even the Supreme Court’s PASPA ruling.",
+      "New Jersey’s legal fight with Kalshi has drawn 11 amicus briefs urging the Supreme Court to take up the case. Among those weighing in are 39 states and Washington, D.C., the NFL, tribal governments, gambling regulators, former Sen. Christopher Dodd and former CFTC Chairman Gary Gensler .",
+      "The central issues are whether sports-event contracts are swaps subject to federal law and whether the Commodity Exchange Act (CEA) prevents states from regulating them as gambling. The Third Circuit sided with Kalshi in the New Jersey case, while the Sixth and Ninth Circuits have ruled in favor of officials in other states.",
+      "And while the Supreme Court has yet to agree to hear New Jersey’s petition, the supporting briefs raise questions that go well beyond the two main legal issues.",
+      "The CFTC’s self-certification framework allows exchanges to list new contracts without prior agency approval. The CFTC can later review and prohibit them. That system has prompted several amici to question oversight and the relationship between federal and state regulatory authority.",
+      "Dodd, the Casino Association of New Jersey (CANJ), and the NFL approach those questions from different perspectives. Dodd argues that an exchange’s decision to list a sports contract should not determine whether state gambling laws apply. He challenges the Third Circuit’s reliance on the CFTC’s “exclusive jurisdiction” under the CEA to preempt state regulation."
+    ]
+  }
+}

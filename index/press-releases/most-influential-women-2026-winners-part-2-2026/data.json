@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/most-influential-women-2026-winners-part-2-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/most-influential-women-2026-winners-part-2-2026/data.json",
+  "title": "Most Influential Women 2026 winners: Part 2 — CryptoCasinoMedia",
+  "description": "The next three of iGB’s Most Influential Women 2026 demonstrate how three women are shaping the future of gaming through leadership and a commitment to greater diversity and inclusion.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/miw26-1920x1080-landing-2.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/most-influential-women-2026-winners-part-2-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Most Influential Women 2026 winners: Part 2",
+        "description": "The next three of iGB’s Most Influential Women 2026 demonstrate how three women are shaping the future of gaming through leadership and a commitment to greater diversity and inclusion.",
+        "datePublished": "2026-11-05T16:40:42Z",
+        "dateModified": "2026-11-05T16:40:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/most-influential-women-2026-winners-part-2-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/miw26-1920x1080-landing-2.png?v=3",
+          "caption": "Most Influential Women 2026 winners: Part 2",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Following yesterday’s introduction to the first four winners of iGB’s Most Influential Women 2026, three more inspiring figures explain how they are driving change across the sector. You can read part one of iGB’s Most Influential Women 2026 profiles here . When Cecilia Valdés took the helm of the Chilean Association of Gaming Casinos (ACCJ) in 2022, she arrived not as a lifelong insider to gambling, but as a communicator and public affairs specialist with two decades of experience. That background, as a journalist, historian and strategic communicator across public and private sectors, informs how she now approaches an industry confronting rapid technological, regulatory and social shifts. “I’m very proud and grateful to receive this recognition,” Valdés tells iGB, after being selected as one of its Most Influential Women for 2026. She believes the accolade matters because “it’s especially meaningful that the work we’re doing here in Chile is being recognised internationally”.",
+        "dateline": "2026-11-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Following yesterday’s introduction to the first four winners of iGB’s Most Influential Women 2026, three more inspiring figures explain how they are driving change across the sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When Cecilia Valdés took the helm of the Chilean Association of Gaming Casinos (ACCJ) in 2022, she arrived not as a lifelong insider to gambling, but as a communicator and public affairs specialist with two decades of experience."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Most Influential Women 2026 winners: Part 2",
+            "item": "https://cryptocasinomedia.com/press-releases/most-influential-women-2026-winners-part-2-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78429811",
+    "slug": "most-influential-women-2026-winners-part-2-2026",
+    "title": "Most Influential Women 2026 winners: Part 2",
+    "publishedAt": "2026-11-05T16:40:42Z",
+    "modifiedAt": "2026-11-05T16:40:42Z",
+    "dateline": "2026-11-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/most-influential-women-2026-winners-part-2/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/miw26-1920x1080-landing-2.png?v=3",
+    "excerpt": "The next three of iGB’s Most Influential Women 2026 demonstrate how three women are shaping the future of gaming through leadership and a commitment to greater diversity and inclusion.",
+    "lede": "Following yesterday’s introduction to the first four winners of iGB’s Most Influential Women 2026, three more inspiring figures explain how they are driving change across the sector.",
+    "body": [
+      "Following yesterday’s introduction to the first four winners of iGB’s Most Influential Women 2026, three more inspiring figures explain how they are driving change across the sector.",
+      "You can read part one of iGB’s Most Influential Women 2026 profiles here .",
+      "When Cecilia Valdés took the helm of the Chilean Association of Gaming Casinos (ACCJ) in 2022, she arrived not as a lifelong insider to gambling, but as a communicator and public affairs specialist with two decades of experience.",
+      "That background, as a journalist, historian and strategic communicator across public and private sectors, informs how she now approaches an industry confronting rapid technological, regulatory and social shifts.",
+      "“I’m very proud and grateful to receive this recognition,” Valdés tells iGB, after being selected as one of its Most Influential Women for 2026.",
+      "She believes the accolade matters because “it’s especially meaningful that the work we’re doing here in Chile is being recognised internationally”."
+    ]
+  }
+}

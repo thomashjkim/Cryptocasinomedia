@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-court-extends-kalshi-ban-signals-preliminary-injunction-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-court-extends-kalshi-ban-signals-preliminary-injunction-2026/data.json",
+  "title": "Nevada Court Extends Kalshi Ban, Signals Preliminary Injunction — CryptoCasinoMedia",
+  "description": "Nevada moves toward a long-term ban on Kalshi after a judge ruled its contracts are “indistinguishable” from sports betting. A Nevada state judge has extended the ban on Kalshi and signaled he will grant the Nevada Gaming Control Board’s (NGCB) request for a p",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/do-not-enter-sign-kalshi-nevada-152478.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-court-extends-kalshi-ban-signals-preliminary-injunction-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada Court Extends Kalshi Ban, Signals Preliminary Injunction",
+        "description": "Nevada moves toward a long-term ban on Kalshi after a judge ruled its contracts are “indistinguishable” from sports betting. A Nevada state judge has extended the ban on Kalshi and signaled he will grant the Nevada Gaming Control Board’s (NGCB) request for a p",
+        "datePublished": "2026-04-06T12:32:21Z",
+        "dateModified": "2026-04-06T12:32:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-court-extends-kalshi-ban-signals-preliminary-injunction-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/do-not-enter-sign-kalshi-nevada-152478.jpg?v=3",
+          "caption": "Nevada Court Extends Kalshi Ban, Signals Preliminary Injunction",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Nevada moves toward a long-term ban on Kalshi after a judge ruled its contracts are “indistinguishable” from sports betting. A Nevada state judge has extended the ban on Kalshi and signaled he will grant the Nevada Gaming Control Board’s (NGCB) request for a preliminary injunction, marking the most advanced court-backed restriction on prediction markets in the U.S. Nevada remains the only state with a court-enforced, active ban on a prediction market operator. Judge Jason Woodbury of the First Judicial District Court in Carson City ruled that Kalshi’s event contracts constitute gambling under Nevada law and gave the operator until May 4 to implement geofencing technology to prevent Nevada residents from accessing its platform. The April 3 ruling extends an earlier 14-day temporary restraining order (TRO) issued on March 20. The TRO banned Kalshi from offering sports, election, and entertainment-based contracts in Nevada. According to the Las Vegas Review-Journal , Woodbury indicated he will issue a preliminary injunction and another 14-day TRO while he finalizes the language. The preliminary injunction would effectively ban Kalshi from offering the contracts until the case proceeds.",
+        "dateline": "2026-04-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nevada moves toward a long-term ban on Kalshi after a judge ruled its contracts are “indistinguishable” from sports betting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Nevada state judge has extended the ban on Kalshi and signaled he will grant the Nevada Gaming Control Board’s (NGCB) request for a preliminary injunction, marking the most advanced court-backed restriction on prediction markets in the U.S."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada Court Extends Kalshi Ban, Signals Preliminary Injunction",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-court-extends-kalshi-ban-signals-preliminary-injunction-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7506970",
+    "slug": "nevada-court-extends-kalshi-ban-signals-preliminary-injunction-2026",
+    "title": "Nevada Court Extends Kalshi Ban, Signals Preliminary Injunction",
+    "publishedAt": "2026-04-06T12:32:21Z",
+    "modifiedAt": "2026-04-06T12:32:21Z",
+    "dateline": "2026-04-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/152477/nevada-kalshi-ban-extended-prediction-markets-rulin",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/do-not-enter-sign-kalshi-nevada-152478.jpg?v=3",
+    "excerpt": "Nevada moves toward a long-term ban on Kalshi after a judge ruled its contracts are “indistinguishable” from sports betting. A Nevada state judge has extended the ban on Kalshi and signaled he will grant the Nevada Gaming Control Board’s (NGCB) request for a p",
+    "lede": "Nevada moves toward a long-term ban on Kalshi after a judge ruled its contracts are “indistinguishable” from sports betting.",
+    "body": [
+      "Nevada moves toward a long-term ban on Kalshi after a judge ruled its contracts are “indistinguishable” from sports betting.",
+      "A Nevada state judge has extended the ban on Kalshi and signaled he will grant the Nevada Gaming Control Board’s (NGCB) request for a preliminary injunction, marking the most advanced court-backed restriction on prediction markets in the U.S.",
+      "Nevada remains the only state with a court-enforced, active ban on a prediction market operator.",
+      "Judge Jason Woodbury of the First Judicial District Court in Carson City ruled that Kalshi’s event contracts constitute gambling under Nevada law and gave the operator until May 4 to implement geofencing technology to prevent Nevada residents from accessing its platform.",
+      "The April 3 ruling extends an earlier 14-day temporary restraining order (TRO) issued on March 20. The TRO banned Kalshi from offering sports, election, and entertainment-based contracts in Nevada.",
+      "According to the Las Vegas Review-Journal , Woodbury indicated he will issue a preliminary injunction and another 14-day TRO while he finalizes the language. The preliminary injunction would effectively ban Kalshi from offering the contracts until the case proceeds."
+    ]
+  }
+}

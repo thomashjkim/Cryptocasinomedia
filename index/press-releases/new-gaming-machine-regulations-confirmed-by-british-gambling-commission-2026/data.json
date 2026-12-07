@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-gaming-machine-regulations-confirmed-by-british-gambling-commission-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-gaming-machine-regulations-confirmed-by-british-gambling-commission-2026/data.json",
+  "title": "New gaming machine regulations confirmed by British Gambling Commission — CryptoCasinoMedia",
+  "description": "New gaming machine regulations in Britain will be phased in over 2027 and 2028, with new machines required to feature improved access to gambling management tools.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/dbed5d8d-53fd-474b-85f6-ce0ad9ba0786.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-gaming-machine-regulations-confirmed-by-british-gambling-commission-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New gaming machine regulations confirmed by British Gambling Commission",
+        "description": "New gaming machine regulations in Britain will be phased in over 2027 and 2028, with new machines required to feature improved access to gambling management tools.",
+        "datePublished": "2026-09-30T18:48:41Z",
+        "dateModified": "2026-09-30T18:48:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-gaming-machine-regulations-confirmed-by-british-gambling-commission-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/dbed5d8d-53fd-474b-85f6-ce0ad9ba0786.jpg?v=3",
+          "caption": "New gaming machine regulations confirmed by British Gambling Commission",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "New gaming machine regulations in Britain will be phased in over 2027 and 2028, with new machines required to feature improved access to gambling management tools. UK.- The Gambling Commission has confirmed the introduction of new rules for gaming machines in Britain. The changes will come into force on June 30, 2027, following a consultation linked to the 2023 Gambling White Paper . Under the new requirements, all new Category B gaming machines will have to provide players with improved access to gambling management tools and sessional information showing how long they have been playing and their net position, detailing how much they have won or lost during a session. The same sessional information will be made more widely available to licensees across all sectors to help them meet regulatory obligations, including identifying and interacting with customers displaying signs of gambling-related harm. The updated standards will also introduce changes to game design intended to improve transparency and responsibility. These include preventing machines from celebrating outcomes where the award is less than the amount staked and banning features that allow customers to speed up play by reducing the time before a result is revealed. Similar rules were previously introduced for online slots. Category B devices are the most common type of electronic gaming machine at British betting shops, arcades and bingo halls. They can pay out up to £500, higher than the winnings allowed on Category C machines typically found in pubs. The new rules will only apply to new machines, allowing existing devices to remain in use without change. More than 1,000 responses were submitted during the Gambling Commission’s consultation on the proposed new gaming machine regulations, alongside supplementary data, consumer research and evidence reports. The regulator said feedback from operators, consumers and other stakeholders led it to revise a number of its original proposals in response to concerns about implementation costs, customer experience and the potential for unintended consequences.",
+        "dateline": "2026-09-30 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New gaming machine regulations in Britain will be phased in over 2027 and 2028, with new machines required to feature improved access to gambling management tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The Gambling Commission has confirmed the introduction of new rules for gaming machines in Britain. The changes will come into force on June 30, 2027, following a consultation linked to the 2023 Gambling White Paper ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New gaming machine regulations confirmed by British Gambling Commission",
+            "item": "https://cryptocasinomedia.com/press-releases/new-gaming-machine-regulations-confirmed-by-british-gambling-commission-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-32489492",
+    "slug": "new-gaming-machine-regulations-confirmed-by-british-gambling-commission-2026",
+    "title": "New gaming machine regulations confirmed by British Gambling Commission",
+    "publishedAt": "2026-09-30T18:48:41Z",
+    "modifiedAt": "2026-09-30T18:48:41Z",
+    "dateline": "2026-09-30 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/new-gaming-machine-regulations-confirmed-by-british-gambling-commission",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/dbed5d8d-53fd-474b-85f6-ce0ad9ba0786.jpg?v=3",
+    "excerpt": "New gaming machine regulations in Britain will be phased in over 2027 and 2028, with new machines required to feature improved access to gambling management tools.",
+    "lede": "New gaming machine regulations in Britain will be phased in over 2027 and 2028, with new machines required to feature improved access to gambling management tools.",
+    "body": [
+      "New gaming machine regulations in Britain will be phased in over 2027 and 2028, with new machines required to feature improved access to gambling management tools.",
+      "UK.- The Gambling Commission has confirmed the introduction of new rules for gaming machines in Britain. The changes will come into force on June 30, 2027, following a consultation linked to the 2023 Gambling White Paper .",
+      "Under the new requirements, all new Category B gaming machines will have to provide players with improved access to gambling management tools and sessional information showing how long they have been playing and their net position, detailing how much they have won or lost during a session. The same sessional information will be made more widely available to licensees across all sectors to help them meet regulatory obligations, including identifying and interacting with customers displaying signs of gambling-related harm.",
+      "The updated standards will also introduce changes to game design intended to improve transparency and responsibility. These include preventing machines from celebrating outcomes where the award is less than the amount staked and banning features that allow customers to speed up play by reducing the time before a result is revealed. Similar rules were previously introduced for online slots.",
+      "Category B devices are the most common type of electronic gaming machine at British betting shops, arcades and bingo halls. They can pay out up to £500, higher than the winnings allowed on Category C machines typically found in pubs. The new rules will only apply to new machines, allowing existing devices to remain in use without change.",
+      "More than 1,000 responses were submitted during the Gambling Commission’s consultation on the proposed new gaming machine regulations, alongside supplementary data, consumer research and evidence reports. The regulator said feedback from operators, consumers and other stakeholders led it to revise a number of its original proposals in response to concerns about implementation costs, customer experience and the potential for unintended consequences."
+    ]
+  }
+}

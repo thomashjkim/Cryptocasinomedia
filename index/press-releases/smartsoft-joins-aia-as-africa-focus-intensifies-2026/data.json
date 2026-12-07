@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/smartsoft-joins-aia-as-africa-focus-intensifies-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/smartsoft-joins-aia-as-africa-focus-intensifies-2026/data.json",
+  "title": "SmartSoft joins AiA as Africa focus intensifies — CryptoCasinoMedia",
+  "description": "SmartSoft has stepped up its focus on Africa, joining industry stakeholders in efforts to support responsible and sustainable gambling growth.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/gold.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/smartsoft-joins-aia-as-africa-focus-intensifies-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SmartSoft joins AiA as Africa focus intensifies",
+        "description": "SmartSoft has stepped up its focus on Africa, joining industry stakeholders in efforts to support responsible and sustainable gambling growth.",
+        "datePublished": "2026-09-16T08:31:39Z",
+        "dateModified": "2026-09-16T08:31:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/smartsoft-joins-aia-as-africa-focus-intensifies-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/gold.jpg?v=3",
+          "caption": "SmartSoft joins AiA as Africa focus intensifies",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "SmartSoft has joined the African iGaming Alliance (AiA) as a Gold Supplier Member in a strategic partnership focused on its continued development of African gambling. In an announcement on Tuesday , the parties said the agreement was “focused on supporting the continued development of sustainable, responsible and commercially viable regulated gambling markets across Africa”. SmartSoft maintains an established and growing presence in Africa, having also co-hosted the iGB L!VE Africa Summit in July. Through its membership with AiA, SmartSoft will participate in events such as regulatory discussions, strategic roundtables and research initiatives, alongside other operators and suppliers in the market. SmartSoft CEO Guram Gotsadze said the company’s decision to join the AiA reflected its growing focus on the continent and its commitment to supporting the development of regulated and sustainable gaming markets. “Africa is an important and growing part of SmartSoft’s international strategy, and joining the African iGaming Alliance represents an important step in strengthening our long-term commitment to the continent,” he commented.",
+        "dateline": "2026-09-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SmartSoft has joined the African iGaming Alliance (AiA) as a Gold Supplier Member in a strategic partnership focused on its continued development of African gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an announcement on Tuesday , the parties said the agreement was “focused on supporting the continued development of sustainable, responsible and commercially viable regulated gambling markets across Africa”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SmartSoft joins AiA as Africa focus intensifies",
+            "item": "https://cryptocasinomedia.com/press-releases/smartsoft-joins-aia-as-africa-focus-intensifies-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84069327",
+    "slug": "smartsoft-joins-aia-as-africa-focus-intensifies-2026",
+    "title": "SmartSoft joins AiA as Africa focus intensifies",
+    "publishedAt": "2026-09-16T08:31:39Z",
+    "modifiedAt": "2026-09-16T08:31:39Z",
+    "dateline": "2026-09-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/smartsoft-aia-gold-supplier-member-africa/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/gold.jpg?v=3",
+    "excerpt": "SmartSoft has stepped up its focus on Africa, joining industry stakeholders in efforts to support responsible and sustainable gambling growth.",
+    "lede": "SmartSoft has joined the African iGaming Alliance (AiA) as a Gold Supplier Member in a strategic partnership focused on its continued development of African gambling.",
+    "body": [
+      "SmartSoft has joined the African iGaming Alliance (AiA) as a Gold Supplier Member in a strategic partnership focused on its continued development of African gambling.",
+      "In an announcement on Tuesday , the parties said the agreement was “focused on supporting the continued development of sustainable, responsible and commercially viable regulated gambling markets across Africa”.",
+      "SmartSoft maintains an established and growing presence in Africa, having also co-hosted the iGB L!VE Africa Summit in July.",
+      "Through its membership with AiA, SmartSoft will participate in events such as regulatory discussions, strategic roundtables and research initiatives, alongside other operators and suppliers in the market.",
+      "SmartSoft CEO Guram Gotsadze said the company’s decision to join the AiA reflected its growing focus on the continent and its commitment to supporting the development of regulated and sustainable gaming markets.",
+      "“Africa is an important and growing part of SmartSoft’s international strategy, and joining the African iGaming Alliance represents an important step in strengthening our long-term commitment to the continent,” he commented."
+    ]
+  }
+}

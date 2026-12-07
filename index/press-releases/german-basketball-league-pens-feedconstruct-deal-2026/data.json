@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/german-basketball-league-pens-feedconstruct-deal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/german-basketball-league-pens-feedconstruct-deal-2026/data.json",
+  "title": "German basketball league pens FeedConstruct deal — CryptoCasinoMedia",
+  "description": "FeedConstruct has continued to extend its list of deals with basketball leagues, this time securing a partnership with the Damen-Basketball-Bundesliga (DBBL). The agreement sees the Armenia-headquartered business gain access to the top division of German women",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/FeedConstruct.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/german-basketball-league-pens-feedconstruct-deal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "German basketball league pens FeedConstruct deal",
+        "description": "FeedConstruct has continued to extend its list of deals with basketball leagues, this time securing a partnership with the Damen-Basketball-Bundesliga (DBBL). The agreement sees the Armenia-headquartered business gain access to the top division of German women",
+        "datePublished": "2026-11-12T08:00:00Z",
+        "dateModified": "2026-11-12T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/german-basketball-league-pens-feedconstruct-deal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/FeedConstruct.jpg?v=3",
+          "caption": "German basketball league pens FeedConstruct deal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "FeedConstruct has continued to extend its list of deals with basketball leagues, this time securing a partnership with the Damen-Basketball-Bundesliga (DBBL). The agreement sees the Armenia-headquartered business gain access to the top division of German women’s basketball. Every DBBL match of the season is covered in this multi-year deal, as it joins other basketball leagues including Nicaraguan divisions, Liga Superior de Baloncesto (LSB) and the LSB Femenil , Ecuador’s Liga Básquet Pro and Argentina’s Liga Nacional , to name but a few. “Reliable, high-quality data is becoming increasingly important in today’s sports landscape,” said Anton Hefele , Chief Executive Officer of the DBBL. “We are pleased to partner with FeedConstruct to expand the availability and accessibility of reliable data from our competition, creating new data-driven insights.” It is not just basketball where FeedConstruct has been expanding its catalogue.",
+        "dateline": "2026-11-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FeedConstruct has continued to extend its list of deals with basketball leagues, this time securing a partnership with the Damen-Basketball-Bundesliga (DBBL)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The agreement sees the Armenia-headquartered business gain access to the top division of German women’s basketball."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "German basketball league pens FeedConstruct deal",
+            "item": "https://cryptocasinomedia.com/press-releases/german-basketball-league-pens-feedconstruct-deal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96104439",
+    "slug": "german-basketball-league-pens-feedconstruct-deal-2026",
+    "title": "German basketball league pens FeedConstruct deal",
+    "publishedAt": "2026-11-12T08:00:00Z",
+    "modifiedAt": "2026-11-12T08:00:00Z",
+    "dateline": "2026-11-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/softconstruct/feedconstruct/2026/11/12/feedconstruct-german-basketball/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/FeedConstruct.jpg?v=3",
+    "excerpt": "FeedConstruct has continued to extend its list of deals with basketball leagues, this time securing a partnership with the Damen-Basketball-Bundesliga (DBBL). The agreement sees the Armenia-headquartered business gain access to the top division of German women",
+    "lede": "FeedConstruct has continued to extend its list of deals with basketball leagues, this time securing a partnership with the Damen-Basketball-Bundesliga (DBBL).",
+    "body": [
+      "FeedConstruct has continued to extend its list of deals with basketball leagues, this time securing a partnership with the Damen-Basketball-Bundesliga (DBBL).",
+      "The agreement sees the Armenia-headquartered business gain access to the top division of German women’s basketball.",
+      "Every DBBL match of the season is covered in this multi-year deal, as it joins other basketball leagues including Nicaraguan divisions, Liga Superior de Baloncesto (LSB) and the LSB Femenil , Ecuador’s Liga Básquet Pro and Argentina’s Liga Nacional , to name but a few.",
+      "“Reliable, high-quality data is becoming increasingly important in today’s sports landscape,” said Anton Hefele , Chief Executive Officer of the DBBL.",
+      "“We are pleased to partner with FeedConstruct to expand the availability and accessibility of reliable data from our competition, creating new data-driven insights.”",
+      "It is not just basketball where FeedConstruct has been expanding its catalogue."
+    ]
+  }
+}

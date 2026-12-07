@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-reveals-the-2026-sbc-hall-of-fame-class-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-reveals-the-2026-sbc-hall-of-fame-class-2026/data.json",
+  "title": "SBC reveals the 2026 SBC Hall of Fame Class — CryptoCasinoMedia",
+  "description": "SBC has announced the five individuals whose achievements and influence have earned them a place in the Hall of Fame class of 2026. The ceremony will be held on Monday, 28 September 2026, at 15:30 at Palácio Estoril Hotel in Lisbon, as part of the SBC Leaders ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Hall-of-Fame.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-reveals-the-2026-sbc-hall-of-fame-class-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC reveals the 2026 SBC Hall of Fame Class",
+        "description": "SBC has announced the five individuals whose achievements and influence have earned them a place in the Hall of Fame class of 2026. The ceremony will be held on Monday, 28 September 2026, at 15:30 at Palácio Estoril Hotel in Lisbon, as part of the SBC Leaders ",
+        "datePublished": "2026-08-28T12:40:41Z",
+        "dateModified": "2026-08-28T12:40:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-reveals-the-2026-sbc-hall-of-fame-class-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Hall-of-Fame.jpg?v=3",
+          "caption": "SBC reveals the 2026 SBC Hall of Fame Class",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC has announced the five individuals whose achievements and influence have earned them a place in the Hall of Fame class of 2026. The ceremony will be held on Monday, 28 September 2026, at 15:30 at Palácio Estoril Hotel in Lisbon, as part of the SBC Leaders Summit , an invite-only event for key industry C-levels, taking place the day before SBC Summit 2026 opens. Now marking its tenth year, the SBC Hall of Fame was launched in 2016 as the Sports Betting Hall of Fame, at a time when the industry looked very different from the one it recognises today. A decade on, this year’s induction celebrates five figures whose careers have helped shape the global betting and gaming industry as it now stands. Rasmus Sojmark , CEO & Founder at SBC, said: “When I look at this year’s five inductees, what strikes me is how much ground they cover between them. Entrepreneurship, technology, integrity, regulation, operator leadership. You don’t often get that in one room. Celebrating them in Lisbon isn’t just about five great careers. It’s a chance to recognise how far our industry has come, and the people who got us here.” This year’s inductees join a distinguished group of past honorees, including 2025 inductees Esmeralda Britton (President, Junta de Protección Social in Costa Rica), Chad Millman (Co-Founder, The Action Network), Scotty Schettler (Former Director, Race & Sports, Stardust), and Shelley White (Former CEO, Responsible Gambling Council). Among the Hall of Fame’s past inductees are some of the most recognisable figures in the industry including John Anderson (Former CEO, 888 Holdings PLC), Victor Chandler (Founder, BetVictor), Chris Christie (Former Governor, New Jersey), Denise Coates (Founder & CEO, Bet365), Fred Done (Founder, Betfred), Carsten Koerl (Founder & CEO, Sportradar), Pontus Lindwall (CEO & Founder, Betsson AB) and Norbert Teufelberger (Co-Founder, Bwin).",
+        "dateline": "2026-08-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC has announced the five individuals whose achievements and influence have earned them a place in the Hall of Fame class of 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ceremony will be held on Monday, 28 September 2026, at 15:30 at Palácio Estoril Hotel in Lisbon, as part of the SBC Leaders Summit , an invite-only event for key industry C-levels, taking place the day before SBC Summit 2026 opens."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC reveals the 2026 SBC Hall of Fame Class",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-reveals-the-2026-sbc-hall-of-fame-class-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87652100",
+    "slug": "sbc-reveals-the-2026-sbc-hall-of-fame-class-2026",
+    "title": "SBC reveals the 2026 SBC Hall of Fame Class",
+    "publishedAt": "2026-08-28T12:40:41Z",
+    "modifiedAt": "2026-08-28T12:40:41Z",
+    "dateline": "2026-08-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/08/28/sbc-hall-of-fame-class/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Hall-of-Fame.jpg?v=3",
+    "excerpt": "SBC has announced the five individuals whose achievements and influence have earned them a place in the Hall of Fame class of 2026. The ceremony will be held on Monday, 28 September 2026, at 15:30 at Palácio Estoril Hotel in Lisbon, as part of the SBC Leaders ",
+    "lede": "SBC has announced the five individuals whose achievements and influence have earned them a place in the Hall of Fame class of 2026.",
+    "body": [
+      "SBC has announced the five individuals whose achievements and influence have earned them a place in the Hall of Fame class of 2026.",
+      "The ceremony will be held on Monday, 28 September 2026, at 15:30 at Palácio Estoril Hotel in Lisbon, as part of the SBC Leaders Summit , an invite-only event for key industry C-levels, taking place the day before SBC Summit 2026 opens.",
+      "Now marking its tenth year, the SBC Hall of Fame was launched in 2016 as the Sports Betting Hall of Fame, at a time when the industry looked very different from the one it recognises today. A decade on, this year’s induction celebrates five figures whose careers have helped shape the global betting and gaming industry as it now stands.",
+      "Rasmus Sojmark , CEO & Founder at SBC, said: “When I look at this year’s five inductees, what strikes me is how much ground they cover between them. Entrepreneurship, technology, integrity, regulation, operator leadership. You don’t often get that in one room. Celebrating them in Lisbon isn’t just about five great careers. It’s a chance to recognise how far our industry has come, and the people who got us here.”",
+      "This year’s inductees join a distinguished group of past honorees, including 2025 inductees Esmeralda Britton (President, Junta de Protección Social in Costa Rica), Chad Millman (Co-Founder, The Action Network), Scotty Schettler (Former Director, Race & Sports, Stardust), and Shelley White (Former CEO, Responsible Gambling Council).",
+      "Among the Hall of Fame’s past inductees are some of the most recognisable figures in the industry including John Anderson (Former CEO, 888 Holdings PLC), Victor Chandler (Founder, BetVictor), Chris Christie (Former Governor, New Jersey), Denise Coates (Founder & CEO, Bet365), Fred Done (Founder, Betfred), Carsten Koerl (Founder & CEO, Sportradar), Pontus Lindwall (CEO & Founder, Betsson AB) and Norbert Teufelberger (Co-Founder, Bwin)."
+    ]
+  }
+}

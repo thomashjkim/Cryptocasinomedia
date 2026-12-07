@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/first-election-betting-convictions-signal-wider-uk-crackdown-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/first-election-betting-convictions-signal-wider-uk-crackdown-2026/data.json",
+  "title": "First election betting convictions signal wider UK crackdown — CryptoCasinoMedia",
+  "description": "The Gambling Commission says the landmark case is only the beginning of enforcement action linked to the 2024 election betting scandal.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/07/1130b0a4-12f2-4b5b-b14e-2e3efb1f6dc3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/first-election-betting-convictions-signal-wider-uk-crackdown-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "First election betting convictions signal wider UK crackdown",
+        "description": "The Gambling Commission says the landmark case is only the beginning of enforcement action linked to the 2024 election betting scandal.",
+        "datePublished": "2026-10-26T20:53:33Z",
+        "dateModified": "2026-10-26T20:53:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/first-election-betting-convictions-signal-wider-uk-crackdown-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/07/1130b0a4-12f2-4b5b-b14e-2e3efb1f6dc3.jpg?v=3",
+          "caption": "First election betting convictions signal wider UK crackdown",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Gambling Commission says the landmark case is only the beginning of enforcement action linked to the 2024 election betting scandal. Three former Conservative Party representatives have been sentenced after using advance knowledge of the 2024 UK General Election date to place bets on the market. The case marks a milestone for the Gambling Commission, which described it as a first-of-its-kind prosecution and said it demonstrates its commitment to protecting the integrity of betting markets. The convictions are also the first outcome in a wider investigation that continues to affect other political figures. UK.- Three former representatives of the Conservative Party have been sentenced for breaking gambling rules after using advance knowledge of the timing of the 2024 UK General Election to place bets on the market. Anthony Lee, Laura Lee and Amy Hind received suspended prison sentences , probation requirements, unpaid work orders and a 12-month ban on using online gambling applications after placing wagers linked to the election date. Investigators found that the three individuals had obtained confidential information about when the election would be called and subsequently used that knowledge to place bets. Anthony Lee , the Conservative Party’s former Director of Campaigning , stood to win approximately £15,000 after placing more than 60 bets with a combined value of £1,549. His wife, Laura Lee , who previously served as the party’s Head of International and was also a Conservative candidate at the 2024 General Election, was set to make around £5,000 from eight bets totalling £535. Amy Hind, a former Conservative Party employee who was working as an NHS business support manager, placed or attempted to place seven bets worth more than £2,300 and stood to gain about £26,000. At sentencing, Anthony Lee was given a prison term of 10 months and two weeks , suspended for 12 months, and ordered to complete 100 hours of unpaid work within the next year. Laura Lee received a sentence of four months and two weeks ‘ imprisonment, also suspended for 12 months, alongside a requirement to carry out 40 hours of unpaid work. Hind was sentenced to six months’ imprisonment, suspended for 12 months, and must complete 50 hours of unpaid work over the same period.",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission says the landmark case is only the beginning of enforcement action linked to the 2024 election betting scandal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three former Conservative Party representatives have been sentenced after using advance knowledge of the 2024 UK General Election date to place bets on the market. The case marks a milestone for the Gambling Commission, which described it as a first-of-its-kind prosecution and said it demonstrates its commitment to protecting the integrity of betting markets. The convictions are also the first outcome in a wider investigation that continues to affect other political figures."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "First election betting convictions signal wider UK crackdown",
+            "item": "https://cryptocasinomedia.com/press-releases/first-election-betting-convictions-signal-wider-uk-crackdown-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99112410",
+    "slug": "first-election-betting-convictions-signal-wider-uk-crackdown-2026",
+    "title": "First election betting convictions signal wider UK crackdown",
+    "publishedAt": "2026-10-26T20:53:33Z",
+    "modifiedAt": "2026-10-26T20:53:33Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/election-betting-convictions-gambling-commission",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/07/1130b0a4-12f2-4b5b-b14e-2e3efb1f6dc3.jpg?v=3",
+    "excerpt": "The Gambling Commission says the landmark case is only the beginning of enforcement action linked to the 2024 election betting scandal.",
+    "lede": "The Gambling Commission says the landmark case is only the beginning of enforcement action linked to the 2024 election betting scandal.",
+    "body": [
+      "The Gambling Commission says the landmark case is only the beginning of enforcement action linked to the 2024 election betting scandal.",
+      "Three former Conservative Party representatives have been sentenced after using advance knowledge of the 2024 UK General Election date to place bets on the market. The case marks a milestone for the Gambling Commission, which described it as a first-of-its-kind prosecution and said it demonstrates its commitment to protecting the integrity of betting markets. The convictions are also the first outcome in a wider investigation that continues to affect other political figures.",
+      "UK.- Three former representatives of the Conservative Party have been sentenced for breaking gambling rules after using advance knowledge of the timing of the 2024 UK General Election to place bets on the market. Anthony Lee, Laura Lee and Amy Hind received suspended prison sentences , probation requirements, unpaid work orders and a 12-month ban on using online gambling applications after placing wagers linked to the election date.",
+      "Investigators found that the three individuals had obtained confidential information about when the election would be called and subsequently used that knowledge to place bets.",
+      "Anthony Lee , the Conservative Party’s former Director of Campaigning , stood to win approximately £15,000 after placing more than 60 bets with a combined value of £1,549. His wife, Laura Lee , who previously served as the party’s Head of International and was also a Conservative candidate at the 2024 General Election, was set to make around £5,000 from eight bets totalling £535. Amy Hind, a former Conservative Party employee who was working as an NHS business support manager, placed or attempted to place seven bets worth more than £2,300 and stood to gain about £26,000.",
+      "At sentencing, Anthony Lee was given a prison term of 10 months and two weeks , suspended for 12 months, and ordered to complete 100 hours of unpaid work within the next year. Laura Lee received a sentence of four months and two weeks ‘ imprisonment, also suspended for 12 months, alongside a requirement to carry out 40 hours of unpaid work. Hind was sentenced to six months’ imprisonment, suspended for 12 months, and must complete 50 hours of unpaid work over the same period."
+    ]
+  }
+}

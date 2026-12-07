@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/q2-latam-round-up-mixed-fortunes-in-brazil-for-flutter-and-entain-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/q2-latam-round-up-mixed-fortunes-in-brazil-for-flutter-and-entain-2026/data.json",
+  "title": "Q2 LatAm round-up: Mixed fortunes in Brazil for Flutter and Entain — CryptoCasinoMedia",
+  "description": "Q2 earnings revealed mixed performances across the LatAm region. RSI posted strong growth among monthly actives, while Entain said it would not overspend in a challenging Brazil.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/pexels-zelch-30596216-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/q2-latam-round-up-mixed-fortunes-in-brazil-for-flutter-and-entain-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Q2 LatAm round-up: Mixed fortunes in Brazil for Flutter and Entain",
+        "description": "Q2 earnings revealed mixed performances across the LatAm region. RSI posted strong growth among monthly actives, while Entain said it would not overspend in a challenging Brazil.",
+        "datePublished": "2026-08-14T08:27:13Z",
+        "dateModified": "2026-08-14T08:27:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/q2-latam-round-up-mixed-fortunes-in-brazil-for-flutter-and-entain-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/pexels-zelch-30596216-scaled.jpg?v=3",
+          "caption": "Q2 LatAm round-up: Mixed fortunes in Brazil for Flutter and Entain",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "With the World Cup having started in Q2, there were encouraging quarters for online gambling operators across Latin America, including Betsson and Codere Online, but Brazil continued to prove challenging amid heightened competition and regulatory uncertainty. iGB takes a closer look at how operators performed in the LatAm region across Q2. While revenue in Brazil grew 64% year-on-year to $72 million for Flutter Entertainment in Q2 , the real story was market softness and a 14% drop in organic revenue. The 64% increase was driven by its acquisition of Betnacional, which was completed midway through Q2 2025 , hence the favourable year-on-year comparison. Despite the company making “good operational progress” in Q2, Flutter referenced overall market softness and the Brazilian government’s socio-economic measures as the main factors behind an underwhelming performance in the market. However, the company stated it still views Brazil as a “highly attractive growth market” and vowed to build a market-leading platform.",
+        "dateline": "2026-08-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With the World Cup having started in Q2, there were encouraging quarters for online gambling operators across Latin America, including Betsson and Codere Online, but Brazil continued to prove challenging amid heightened competition and regulatory uncertainty."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iGB takes a closer look at how operators performed in the LatAm region across Q2."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Q2 LatAm round-up: Mixed fortunes in Brazil for Flutter and Entain",
+            "item": "https://cryptocasinomedia.com/press-releases/q2-latam-round-up-mixed-fortunes-in-brazil-for-flutter-and-entain-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14053521",
+    "slug": "q2-latam-round-up-mixed-fortunes-in-brazil-for-flutter-and-entain-2026",
+    "title": "Q2 LatAm round-up: Mixed fortunes in Brazil for Flutter and Entain",
+    "publishedAt": "2026-08-14T08:27:13Z",
+    "modifiedAt": "2026-08-14T08:27:13Z",
+    "dateline": "2026-08-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/q2-latam-round-up-mixed-fortunes-brazil-flutter-entain/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/pexels-zelch-30596216-scaled.jpg?v=3",
+    "excerpt": "Q2 earnings revealed mixed performances across the LatAm region. RSI posted strong growth among monthly actives, while Entain said it would not overspend in a challenging Brazil.",
+    "lede": "With the World Cup having started in Q2, there were encouraging quarters for online gambling operators across Latin America, including Betsson and Codere Online, but Brazil continued to prove challenging amid heightened competition and regulatory uncertainty.",
+    "body": [
+      "With the World Cup having started in Q2, there were encouraging quarters for online gambling operators across Latin America, including Betsson and Codere Online, but Brazil continued to prove challenging amid heightened competition and regulatory uncertainty.",
+      "iGB takes a closer look at how operators performed in the LatAm region across Q2.",
+      "While revenue in Brazil grew 64% year-on-year to $72 million for Flutter Entertainment in Q2 , the real story was market softness and a 14% drop in organic revenue.",
+      "The 64% increase was driven by its acquisition of Betnacional, which was completed midway through Q2 2025 , hence the favourable year-on-year comparison.",
+      "Despite the company making “good operational progress” in Q2, Flutter referenced overall market softness and the Brazilian government’s socio-economic measures as the main factors behind an underwhelming performance in the market.",
+      "However, the company stated it still views Brazil as a “highly attractive growth market” and vowed to build a market-leading platform."
+    ]
+  }
+}

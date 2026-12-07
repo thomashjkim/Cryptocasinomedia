@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/australias-scambling-problem-starts-with-deposits-and-often-reveals-itself-at-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/australias-scambling-problem-starts-with-deposits-and-often-reveals-itself-at-2026/data.json",
+  "title": "Australia’s ‘scambling’ problem starts with deposits and often reveals itself at withdrawal — CryptoCasinoMedia",
+  "description": "Australia’s fake online gambling problem often becomes clear when a player tries to cash out.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/c7e33a18-2e3e-43a4-9b72-2ff7973f77d2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/australias-scambling-problem-starts-with-deposits-and-often-reveals-itself-at-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Australia’s ‘scambling’ problem starts with deposits and often reveals itself at withdrawal",
+        "description": "Australia’s fake online gambling problem often becomes clear when a player tries to cash out.",
+        "datePublished": "2026-09-17T11:55:52Z",
+        "dateModified": "2026-09-17T11:55:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/australias-scambling-problem-starts-with-deposits-and-often-reveals-itself-at-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/c7e33a18-2e3e-43a4-9b72-2ff7973f77d2.jpg?v=3",
+          "caption": "Australia’s ‘scambling’ problem starts with deposits and often reveals itself at withdrawal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Australia’s fake online gambling problem often becomes clear when a player tries to cash out. Australia’s scambling problem, fake online casinos designed to steal deposits rather than offer genuine gambling — generated 806 reports and A$1.6m in losses in 2025 alone, according to Scamwatch data, with regulators warning the real figure is likely far higher. The scam typically becomes visible only when a victim attempts to withdraw: the deposit works, the balance appears to grow, but the money is already gone. New legislation taking effect in January 2027 shifts the focus from blocking websites to stopping the payment flows that make scambling financially viable. The deposit works, the games work, and the account balance appears to grow. Then the player requests a withdrawal and either receives nothing or is told to send more money first. Scamwatch received 806 reports of “scambling” in 2025, up from 677 in 2024. Reported losses rose from about A$449,000 to A$1.6m over the same period. More than 45 per cent of the losses reported in 2025 came from people who identified as First Nations Australians. The National Anti-Scam Centre believes the real figure is higher. A person using what appears to be an online casino may assume the money was lost through gambling rather than stolen through a fake platform. As Focus Gaming News reported when Australia launched its scambling taskforce in July , the investigation brings together regulators, police, banks, telecommunications companies, digital platforms and community groups. It runs until December 9, with findings expected in 2027.",
+        "dateline": "2026-09-17 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Australia’s fake online gambling problem often becomes clear when a player tries to cash out."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Australia’s scambling problem, fake online casinos designed to steal deposits rather than offer genuine gambling — generated 806 reports and A$1.6m in losses in 2025 alone, according to Scamwatch data, with regulators warning the real figure is likely far higher. The scam typically becomes visible only when a victim attempts to withdraw: the deposit works, the balance appears to grow, but the money is already gone. New legislation taking effect in January 2027 shifts the focus from blocking websites to stopping the payment flows that make scambling financially viable."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Australia’s ‘scambling’ problem starts with deposits and often reveals itself at withdrawal",
+            "item": "https://cryptocasinomedia.com/press-releases/australias-scambling-problem-starts-with-deposits-and-often-reveals-itself-at-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39514258",
+    "slug": "australias-scambling-problem-starts-with-deposits-and-often-reveals-itself-at-2026",
+    "title": "Australia’s ‘scambling’ problem starts with deposits and often reveals itself at withdrawal",
+    "publishedAt": "2026-09-17T11:55:52Z",
+    "modifiedAt": "2026-09-17T11:55:52Z",
+    "dateline": "2026-09-17 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/australias-scambling-problem-starts-with-deposits-and-often-reveals-itself-at-withdrawal",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/c7e33a18-2e3e-43a4-9b72-2ff7973f77d2.jpg?v=3",
+    "excerpt": "Australia’s fake online gambling problem often becomes clear when a player tries to cash out.",
+    "lede": "Australia’s fake online gambling problem often becomes clear when a player tries to cash out.",
+    "body": [
+      "Australia’s fake online gambling problem often becomes clear when a player tries to cash out.",
+      "Australia’s scambling problem, fake online casinos designed to steal deposits rather than offer genuine gambling — generated 806 reports and A$1.6m in losses in 2025 alone, according to Scamwatch data, with regulators warning the real figure is likely far higher. The scam typically becomes visible only when a victim attempts to withdraw: the deposit works, the balance appears to grow, but the money is already gone. New legislation taking effect in January 2027 shifts the focus from blocking websites to stopping the payment flows that make scambling financially viable.",
+      "The deposit works, the games work, and the account balance appears to grow. Then the player requests a withdrawal and either receives nothing or is told to send more money first.",
+      "Scamwatch received 806 reports of “scambling” in 2025, up from 677 in 2024. Reported losses rose from about A$449,000 to A$1.6m over the same period. More than 45 per cent of the losses reported in 2025 came from people who identified as First Nations Australians.",
+      "The National Anti-Scam Centre believes the real figure is higher. A person using what appears to be an online casino may assume the money was lost through gambling rather than stolen through a fake platform.",
+      "As Focus Gaming News reported when Australia launched its scambling taskforce in July , the investigation brings together regulators, police, banks, telecommunications companies, digital platforms and community groups. It runs until December 9, with findings expected in 2027."
+    ]
+  }
+}

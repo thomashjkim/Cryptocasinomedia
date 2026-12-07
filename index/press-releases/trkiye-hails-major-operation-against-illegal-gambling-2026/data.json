@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/trkiye-hails-major-operation-against-illegal-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/trkiye-hails-major-operation-against-illegal-gambling-2026/data.json",
+  "title": "Türkiye hails major operation against illegal gambling — CryptoCasinoMedia",
+  "description": "Some 117 suspects are alleged to have operated illegal online gambling.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/e55ed27d-6edc-4b8c-9c1e-ca0cb2a0a9e8.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/trkiye-hails-major-operation-against-illegal-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Türkiye hails major operation against illegal gambling",
+        "description": "Some 117 suspects are alleged to have operated illegal online gambling.",
+        "datePublished": "2026-09-14T18:57:09Z",
+        "dateModified": "2026-09-14T18:57:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/trkiye-hails-major-operation-against-illegal-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/e55ed27d-6edc-4b8c-9c1e-ca0cb2a0a9e8.jpg?v=3",
+          "caption": "Türkiye hails major operation against illegal gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Some 117 suspects are alleged to have operated illegal online gambling. Türkiye.- The Interior Ministry has claimed a major advance against illegal gambling in Türkiye. It says raids were conducted in the provinces of Adıyaman, Konya, Manisa, Muğla, Tekirdağ, Siirt, Muş and Çorum. Financial transactions worth TL17.75bn (€316.5m) were flagged in bank accounts linked to 177 suspects. The operation was conducted through joint efforts involving cybercrime and anti-smuggling units, the Financial Crimes Investigation Board (MASAK) and local prosecutors. Authorities allege that the suspects were involved in operating unlicensed betting websites and helping channel gambling proceeds through Türkiye’s financial system. The Interior Ministry said its campaign against online illegal gambling would continue as part of efforts to stop criminal revenue entering the economy through banking networks and payment systems. Under Türkiye’s Law No. 7258 , operating gambling activities without a licence is a criminal offence. Cases involving illegal betting are frequently accompanied by money laundering and fraud allegations, increasing the potential penalties faced by those convicted. The latest enforcement action is the latest in a series of measures introduced by Türkiye during 2026 to combat illegal betting. Earlier this year, Interior Minister Mustafa Çiftçi described illegal betting as a “scourge that corrupts society” and signalled that the government would take a tougher approach to enforcement. Çiftçi argued that the expansion of digital payment systems and cryptocurrencies had helped turn illegal betting into a significant vehicle for laundering criminal funds. “Casinos, junkets, cryptocurrencies and underground banking are the most critical parts of the money laundering infrastructure that fuels international organised crime,” he said at the time. “The global gambling market will reach $205 billion in 2030.”",
+        "dateline": "2026-09-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some 117 suspects are alleged to have operated illegal online gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Türkiye.- The Interior Ministry has claimed a major advance against illegal gambling in Türkiye. It says raids were conducted in the provinces of Adıyaman, Konya, Manisa, Muğla, Tekirdağ, Siirt, Muş and Çorum. Financial transactions worth TL17.75bn (€316.5m) were flagged in bank accounts linked to 177 suspects."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Türkiye hails major operation against illegal gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/trkiye-hails-major-operation-against-illegal-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6675008",
+    "slug": "trkiye-hails-major-operation-against-illegal-gambling-2026",
+    "title": "Türkiye hails major operation against illegal gambling",
+    "publishedAt": "2026-09-14T18:57:09Z",
+    "modifiedAt": "2026-09-14T18:57:09Z",
+    "dateline": "2026-09-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/turkiye-hails-major-operation-against-illegal-gambling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/e55ed27d-6edc-4b8c-9c1e-ca0cb2a0a9e8.jpg?v=3",
+    "excerpt": "Some 117 suspects are alleged to have operated illegal online gambling.",
+    "lede": "Some 117 suspects are alleged to have operated illegal online gambling.",
+    "body": [
+      "Some 117 suspects are alleged to have operated illegal online gambling.",
+      "Türkiye.- The Interior Ministry has claimed a major advance against illegal gambling in Türkiye. It says raids were conducted in the provinces of Adıyaman, Konya, Manisa, Muğla, Tekirdağ, Siirt, Muş and Çorum. Financial transactions worth TL17.75bn (€316.5m) were flagged in bank accounts linked to 177 suspects.",
+      "The operation was conducted through joint efforts involving cybercrime and anti-smuggling units, the Financial Crimes Investigation Board (MASAK) and local prosecutors. Authorities allege that the suspects were involved in operating unlicensed betting websites and helping channel gambling proceeds through Türkiye’s financial system.",
+      "The Interior Ministry said its campaign against online illegal gambling would continue as part of efforts to stop criminal revenue entering the economy through banking networks and payment systems. Under Türkiye’s Law No. 7258 , operating gambling activities without a licence is a criminal offence. Cases involving illegal betting are frequently accompanied by money laundering and fraud allegations, increasing the potential penalties faced by those convicted.",
+      "The latest enforcement action is the latest in a series of measures introduced by Türkiye during 2026 to combat illegal betting. Earlier this year, Interior Minister Mustafa Çiftçi described illegal betting as a “scourge that corrupts society” and signalled that the government would take a tougher approach to enforcement.",
+      "Çiftçi argued that the expansion of digital payment systems and cryptocurrencies had helped turn illegal betting into a significant vehicle for laundering criminal funds. “Casinos, junkets, cryptocurrencies and underground banking are the most critical parts of the money laundering infrastructure that fuels international organised crime,” he said at the time. “The global gambling market will reach $205 billion in 2030.”"
+    ]
+  }
+}

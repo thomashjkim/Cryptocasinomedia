@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/peru-bill-proposes-fivefold-increase-in-consumption-tax-rate-to-5-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/peru-bill-proposes-fivefold-increase-in-consumption-tax-rate-to-5-2026/data.json",
+  "title": "Peru bill proposes fivefold increase in consumption tax rate to 5% — CryptoCasinoMedia",
+  "description": "Peru’s online betting sector could face a significant tax increase under a new bill citing public health and revenue-raising objectives.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2021/02/peru-2610051_1920-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/peru-bill-proposes-fivefold-increase-in-consumption-tax-rate-to-5-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Peru bill proposes fivefold increase in consumption tax rate to 5%",
+        "description": "Peru’s online betting sector could face a significant tax increase under a new bill citing public health and revenue-raising objectives.",
+        "datePublished": "2026-10-12T11:03:09Z",
+        "dateModified": "2026-10-12T11:03:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/peru-bill-proposes-fivefold-increase-in-consumption-tax-rate-to-5-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2021/02/peru-2610051_1920-scaled.jpg?v=3",
+          "caption": "Peru bill proposes fivefold increase in consumption tax rate to 5%",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A new bill in Peru has proposed the increase of the rate of the selective consumption tax (ISC) to 5% of each wager. The bill , which was proposed by the parliamentary group of the Civic Works Party, would significantly hike the rate of ISC for online bets from the current 1%. It would remain exclusively applicable to online bets, with land-based gambling spared the tax increase. The ISC would remain separate from the current 12% gaming tax on the GGR of remote gaming and sports betting operators. The same ISC rate would apply regardless of where the operator is incorporated, whether in Peru or abroad. Should the bill be successful, the law would enter into force the day after its publication in El Peruano, the official daily newspaper in Peru. The 5% tax rate would then apply from the first day of the following calendar month.",
+        "dateline": "2026-10-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new bill in Peru has proposed the increase of the rate of the selective consumption tax (ISC) to 5% of each wager."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The bill , which was proposed by the parliamentary group of the Civic Works Party, would significantly hike the rate of ISC for online bets from the current 1%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Peru bill proposes fivefold increase in consumption tax rate to 5%",
+            "item": "https://cryptocasinomedia.com/press-releases/peru-bill-proposes-fivefold-increase-in-consumption-tax-rate-to-5-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92937993",
+    "slug": "peru-bill-proposes-fivefold-increase-in-consumption-tax-rate-to-5-2026",
+    "title": "Peru bill proposes fivefold increase in consumption tax rate to 5%",
+    "publishedAt": "2026-10-12T11:03:09Z",
+    "modifiedAt": "2026-10-12T11:03:09Z",
+    "dateline": "2026-10-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/tax/peru-bill-fivefold-increase-consumption-tax-rate/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2021/02/peru-2610051_1920-scaled.jpg?v=3",
+    "excerpt": "Peru’s online betting sector could face a significant tax increase under a new bill citing public health and revenue-raising objectives.",
+    "lede": "A new bill in Peru has proposed the increase of the rate of the selective consumption tax (ISC) to 5% of each wager.",
+    "body": [
+      "A new bill in Peru has proposed the increase of the rate of the selective consumption tax (ISC) to 5% of each wager.",
+      "The bill , which was proposed by the parliamentary group of the Civic Works Party, would significantly hike the rate of ISC for online bets from the current 1%.",
+      "It would remain exclusively applicable to online bets, with land-based gambling spared the tax increase.",
+      "The ISC would remain separate from the current 12% gaming tax on the GGR of remote gaming and sports betting operators.",
+      "The same ISC rate would apply regardless of where the operator is incorporated, whether in Peru or abroad.",
+      "Should the bill be successful, the law would enter into force the day after its publication in El Peruano, the official daily newspaper in Peru. The 5% tax rate would then apply from the first day of the following calendar month."
+    ]
+  }
+}

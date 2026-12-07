@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/peter-jackson-stepping-down-from-flutter-ceo-role-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-jackson-stepping-down-from-flutter-ceo-role-2026/data.json",
+  "title": "Peter Jackson stepping down from Flutter CEO role — CryptoCasinoMedia",
+  "description": "Jackson’s departure comes amid a reduced FanDuel 2026 EBITDA guidance. Jackson will be succeeded by International CEO Dan Taylor in October.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Peter-Jackson-Flutter_1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/peter-jackson-stepping-down-from-flutter-ceo-role-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Peter Jackson stepping down from Flutter CEO role",
+        "description": "Jackson’s departure comes amid a reduced FanDuel 2026 EBITDA guidance. Jackson will be succeeded by International CEO Dan Taylor in October.",
+        "datePublished": "2026-08-05T12:49:42Z",
+        "dateModified": "2026-08-05T12:49:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/peter-jackson-stepping-down-from-flutter-ceo-role-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Peter-Jackson-Flutter_1.jpg?v=3",
+          "caption": "Peter Jackson stepping down from Flutter CEO role",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Additional reporting provided by Matt Rybaltowski Flutter CEO Peter Jackson will step down from his role at the helm on 30 September, the operator announced in its Q2 earnings report on Wednesday. Jackson’s exit comes three months after FanDuel CEO Amy Howe stepped down from the operator, marking two hugely significant staffing changes for Flutter within the last six months. Flutter International chief, and former UK and Ireland CEO Dan Taylor will take over as the group’s chief executive on 1 October. In a statement included in the Q2 results, Jackson said he believed “this is the right point in Flutter’s journey for me to hand over the leadership of the business to Dan”. He added: “In my time as CEO Flutter has changed beyond recognition, transitioning from a UK-focused Paddy Power Betfair, into the world’s leading online sports betting and iGaming operator, with market leading positions in the US and around the world. Having worked closely together for years, I am confident Dan and the leadership team will continue to build on Flutter’s success.",
+        "dateline": "2026-08-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Additional reporting provided by Matt Rybaltowski"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter CEO Peter Jackson will step down from his role at the helm on 30 September, the operator announced in its Q2 earnings report on Wednesday."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Peter Jackson stepping down from Flutter CEO role",
+            "item": "https://cryptocasinomedia.com/press-releases/peter-jackson-stepping-down-from-flutter-ceo-role-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28341996",
+    "slug": "peter-jackson-stepping-down-from-flutter-ceo-role-2026",
+    "title": "Peter Jackson stepping down from Flutter CEO role",
+    "publishedAt": "2026-08-05T12:49:42Z",
+    "modifiedAt": "2026-08-05T12:49:42Z",
+    "dateline": "2026-08-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/peter-jackson-stepping-down-from-flutter-ceo-role/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Peter-Jackson-Flutter_1.jpg?v=3",
+    "excerpt": "Jackson’s departure comes amid a reduced FanDuel 2026 EBITDA guidance. Jackson will be succeeded by International CEO Dan Taylor in October.",
+    "lede": "Additional reporting provided by Matt Rybaltowski",
+    "body": [
+      "Additional reporting provided by Matt Rybaltowski",
+      "Flutter CEO Peter Jackson will step down from his role at the helm on 30 September, the operator announced in its Q2 earnings report on Wednesday.",
+      "Jackson’s exit comes three months after FanDuel CEO Amy Howe stepped down from the operator, marking two hugely significant staffing changes for Flutter within the last six months.",
+      "Flutter International chief, and former UK and Ireland CEO Dan Taylor will take over as the group’s chief executive on 1 October.",
+      "In a statement included in the Q2 results, Jackson said he believed “this is the right point in Flutter’s journey for me to hand over the leadership of the business to Dan”.",
+      "He added: “In my time as CEO Flutter has changed beyond recognition, transitioning from a UK-focused Paddy Power Betfair, into the world’s leading online sports betting and iGaming operator, with market leading positions in the US and around the world. Having worked closely together for years, I am confident Dan and the leadership team will continue to build on Flutter’s success."
+    ]
+  }
+}

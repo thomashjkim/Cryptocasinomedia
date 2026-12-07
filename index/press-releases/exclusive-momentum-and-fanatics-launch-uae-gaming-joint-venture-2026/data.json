@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/exclusive-momentum-and-fanatics-launch-uae-gaming-joint-venture-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/exclusive-momentum-and-fanatics-launch-uae-gaming-joint-venture-2026/data.json",
+  "title": "Exclusive: Momentum and Fanatics launch UAE gaming joint venture — CryptoCasinoMedia",
+  "description": "Strategic joint venture combines Fanatics’ product and technology with Momentum’s commercial gaming licences in the UAE and existing operations in the market.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/fanatics-momentum-joint-venture.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/exclusive-momentum-and-fanatics-launch-uae-gaming-joint-venture-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Exclusive: Momentum and Fanatics launch UAE gaming joint venture",
+        "description": "Strategic joint venture combines Fanatics’ product and technology with Momentum’s commercial gaming licences in the UAE and existing operations in the market.",
+        "datePublished": "2026-06-29T09:00:09Z",
+        "dateModified": "2026-06-29T09:00:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/exclusive-momentum-and-fanatics-launch-uae-gaming-joint-venture-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/fanatics-momentum-joint-venture.png?v=3",
+          "caption": "Exclusive: Momentum and Fanatics launch UAE gaming joint venture",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Momentum Group, the United Arab Emirates’ (UAE) first gaming licensee, has established a joint venture with Fanatics to operate and grow commercial gaming activities in the market. While terms of the joint venture are not yet publicly available, all Momentum’s existing commercial gaming licences and operations will form part of the joint venture. The General Commercial Gaming Regulatory Authority (GCGRA) has already approved the change in control for these licensed entities, comprising the UAE Lottery and commercial gaming site Play971. Fanatics brings its product, technology and experience of scaling quickly in the US to the partnership. Momentum and Fanatics will now jointly invest in technology, product and customer experience, as well as develop new responsible gaming and player protection safeguards. “The UAE has built one of the world’s most carefully regulated commercial gaming markets, and this joint venture is a reflection of the confidence that brings,” Momentum group chief operating officer Scott Burton said. “Combining Momentum’s regional experience with Fanatics’ global product capability creates a partnership well placed to grow alongside this market for the long term.” Since winning the tender to operate the UAE Lottery in July 2024, Momentum Group has emerged as a serious player in the nascent UAE gaming market. The lottery, operated by its subsidiary The Game LLC, launched in December of that year.",
+        "dateline": "2026-06-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Momentum Group, the United Arab Emirates’ (UAE) first gaming licensee, has established a joint venture with Fanatics to operate and grow commercial gaming activities in the market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While terms of the joint venture are not yet publicly available, all Momentum’s existing commercial gaming licences and operations will form part of the joint venture. The General Commercial Gaming Regulatory Authority (GCGRA) has already approved the change in control for these licensed entities, comprising the UAE Lottery and commercial gaming site Play971."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Exclusive: Momentum and Fanatics launch UAE gaming joint venture",
+            "item": "https://cryptocasinomedia.com/press-releases/exclusive-momentum-and-fanatics-launch-uae-gaming-joint-venture-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83463204",
+    "slug": "exclusive-momentum-and-fanatics-launch-uae-gaming-joint-venture-2026",
+    "title": "Exclusive: Momentum and Fanatics launch UAE gaming joint venture",
+    "publishedAt": "2026-06-29T09:00:09Z",
+    "modifiedAt": "2026-06-29T09:00:09Z",
+    "dateline": "2026-06-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/fanatics-uae-gaming-joint-venture-momentum/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/fanatics-momentum-joint-venture.png?v=3",
+    "excerpt": "Strategic joint venture combines Fanatics’ product and technology with Momentum’s commercial gaming licences in the UAE and existing operations in the market.",
+    "lede": "Momentum Group, the United Arab Emirates’ (UAE) first gaming licensee, has established a joint venture with Fanatics to operate and grow commercial gaming activities in the market.",
+    "body": [
+      "Momentum Group, the United Arab Emirates’ (UAE) first gaming licensee, has established a joint venture with Fanatics to operate and grow commercial gaming activities in the market.",
+      "While terms of the joint venture are not yet publicly available, all Momentum’s existing commercial gaming licences and operations will form part of the joint venture. The General Commercial Gaming Regulatory Authority (GCGRA) has already approved the change in control for these licensed entities, comprising the UAE Lottery and commercial gaming site Play971.",
+      "Fanatics brings its product, technology and experience of scaling quickly in the US to the partnership. Momentum and Fanatics will now jointly invest in technology, product and customer experience, as well as develop new responsible gaming and player protection safeguards.",
+      "“The UAE has built one of the world’s most carefully regulated commercial gaming markets, and this joint venture is a reflection of the confidence that brings,” Momentum group chief operating officer Scott Burton said.",
+      "“Combining Momentum’s regional experience with Fanatics’ global product capability creates a partnership well placed to grow alongside this market for the long term.”",
+      "Since winning the tender to operate the UAE Lottery in July 2024, Momentum Group has emerged as a serious player in the nascent UAE gaming market. The lottery, operated by its subsidiary The Game LLC, launched in December of that year."
+    ]
+  }
+}

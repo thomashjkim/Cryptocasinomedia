@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/casino-mogul-tilman-fertitta-agrees-to-buy-caesars-for-57bn-in-transformative-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/casino-mogul-tilman-fertitta-agrees-to-buy-caesars-for-57bn-in-transformative-2026/data.json",
+  "title": "Casino mogul Tilman Fertitta agrees to buy Caesars for $5.7bn in transformative deal for Las Vegas Strip — CryptoCasinoMedia",
+  "description": "If completed, the deal will likely become one of the largest casino acquisitions in US history",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/02/vegas-caesars-night.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/casino-mogul-tilman-fertitta-agrees-to-buy-caesars-for-57bn-in-transformative-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Casino mogul Tilman Fertitta agrees to buy Caesars for $5.7bn in transformative deal for Las Vegas Strip",
+        "description": "If completed, the deal will likely become one of the largest casino acquisitions in US history",
+        "datePublished": "2026-05-28T14:03:00Z",
+        "dateModified": "2026-05-28T14:03:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/casino-mogul-tilman-fertitta-agrees-to-buy-caesars-for-57bn-in-transformative-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/02/vegas-caesars-night.jpg?v=3",
+          "caption": "Casino mogul Tilman Fertitta agrees to buy Caesars for $5.7bn in transformative deal for Las Vegas Strip",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "After weeks of intense speculation, casino mogul Tilman Fertitta has entered into a definitive agreement to acquire Caesars Entertainment for over $5.7 billion in a transformative move that could alter the landscape of the Las Vegas Strip for decades. Fertitta Entertainment, which operates more than 600 locations across 36 US states and 15 countries, will pay Caesars shareholders $31 a share in an all-cash transaction. The deal is valued at approximately $17.6 billion, including the assumption of approximately $11.9 billion of Caesars’ outstanding debt. Fertitta, one of the world’s richest billionaires , owns restaurant chain Landry’s, the Golden Nugget casino, and the NBA’s Houston Rockets, among other properties. When Fertitta was confirmed as US Ambassador to Italy in April 2025, he resigned as CEO of his hospitality empire, Landry’s Inc. The mogul had been in talks to acquire Caesars for $7 billion, the Wall Street Journal reported in March. Fertitta reportedly fought off a competing bid from billionaire Carl Icahn’s investment firm. As of 9:45 ET, Caesars traded around $29 a share in Thursday’s morning session. Following the announcement, Caesars’ shares rose 1.9% to $29.33 per share in pre-market trading. The proposed transaction is not subject to a financing condition, Caesars Entertainment wrote in Thursday’s press release. The transaction will be financed through a combination of equity contributed by Fertitta Entertainment, assumed Caesars’ debt, and new committed debt financing arranged by a group consisting of 10 banks, according to the company.",
+        "dateline": "2026-05-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After weeks of intense speculation, casino mogul Tilman Fertitta has entered into a definitive agreement to acquire Caesars Entertainment for over $5.7 billion in a transformative move that could alter the landscape of the Las Vegas Strip for decades."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fertitta Entertainment, which operates more than 600 locations across 36 US states and 15 countries, will pay Caesars shareholders $31 a share in an all-cash transaction. The deal is valued at approximately $17.6 billion, including the assumption of approximately $11.9 billion of Caesars’ outstanding debt."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Casino mogul Tilman Fertitta agrees to buy Caesars for $5.7bn in transformative deal for Las Vegas Strip",
+            "item": "https://cryptocasinomedia.com/press-releases/casino-mogul-tilman-fertitta-agrees-to-buy-caesars-for-57bn-in-transformative-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51358870",
+    "slug": "casino-mogul-tilman-fertitta-agrees-to-buy-caesars-for-57bn-in-transformative-2026",
+    "title": "Casino mogul Tilman Fertitta agrees to buy Caesars for $5.7bn in transformative deal for Las Vegas Strip",
+    "publishedAt": "2026-05-28T14:03:00Z",
+    "modifiedAt": "2026-05-28T14:03:00Z",
+    "dateline": "2026-05-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/fertitta-agrees-to-buy-caesars-may-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/02/vegas-caesars-night.jpg?v=3",
+    "excerpt": "If completed, the deal will likely become one of the largest casino acquisitions in US history",
+    "lede": "After weeks of intense speculation, casino mogul Tilman Fertitta has entered into a definitive agreement to acquire Caesars Entertainment for over $5.7 billion in a transformative move that could alter the landscape of the Las Vegas Strip for decades.",
+    "body": [
+      "After weeks of intense speculation, casino mogul Tilman Fertitta has entered into a definitive agreement to acquire Caesars Entertainment for over $5.7 billion in a transformative move that could alter the landscape of the Las Vegas Strip for decades.",
+      "Fertitta Entertainment, which operates more than 600 locations across 36 US states and 15 countries, will pay Caesars shareholders $31 a share in an all-cash transaction. The deal is valued at approximately $17.6 billion, including the assumption of approximately $11.9 billion of Caesars’ outstanding debt.",
+      "Fertitta, one of the world’s richest billionaires , owns restaurant chain Landry’s, the Golden Nugget casino, and the NBA’s Houston Rockets, among other properties. When Fertitta was confirmed as US Ambassador to Italy in April 2025, he resigned as CEO of his hospitality empire, Landry’s Inc.",
+      "The mogul had been in talks to acquire Caesars for $7 billion, the Wall Street Journal reported in March. Fertitta reportedly fought off a competing bid from billionaire Carl Icahn’s investment firm.",
+      "As of 9:45 ET, Caesars traded around $29 a share in Thursday’s morning session. Following the announcement, Caesars’ shares rose 1.9% to $29.33 per share in pre-market trading.",
+      "The proposed transaction is not subject to a financing condition, Caesars Entertainment wrote in Thursday’s press release. The transaction will be financed through a combination of equity contributed by Fertitta Entertainment, assumed Caesars’ debt, and new committed debt financing arranged by a group consisting of 10 banks, according to the company."
+    ]
+  }
+}

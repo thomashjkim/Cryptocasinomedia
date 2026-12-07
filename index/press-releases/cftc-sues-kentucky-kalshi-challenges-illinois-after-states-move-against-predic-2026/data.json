@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026/data.json",
+  "title": "CFTC Sues Kentucky, Kalshi Challenges Illinois After States Move Against Prediction Markets — CryptoCasinoMedia",
+  "description": "The filings target the states’ recently enacted measures to tax certain prediction market contracts. The Commodity Futures Trading Commission (CFTC) sued Kentucky on Monday following the state’s recent enforcement actions against Kalshi and Polymarket. Separat",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cftc-kentucky-kalshi-illinois-prediction-market-lawsuits-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC Sues Kentucky, Kalshi Challenges Illinois After States Move Against Prediction Markets",
+        "description": "The filings target the states’ recently enacted measures to tax certain prediction market contracts. The Commodity Futures Trading Commission (CFTC) sued Kentucky on Monday following the state’s recent enforcement actions against Kalshi and Polymarket. Separat",
+        "datePublished": "2026-06-24T08:38:41Z",
+        "dateModified": "2026-06-24T08:38:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cftc-kentucky-kalshi-illinois-prediction-market-lawsuits-.jpg?v=3",
+          "caption": "CFTC Sues Kentucky, Kalshi Challenges Illinois After States Move Against Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The filings target the states’ recently enacted measures to tax certain prediction market contracts. The Commodity Futures Trading Commission (CFTC) sued Kentucky on Monday following the state’s recent enforcement actions against Kalshi and Polymarket. Separately, Kalshi filed suit against Illinois after lawmakers enacted a measure that taxes and regulates sports-event contracts. Both lawsuits argue that the Commodity Exchange Act (CEA) grants the CFTC exclusive jurisdiction over event contracts traded on federally regulated designated contract markets (DCMs), preempting state gambling laws. The filings further expand the prediction market industry’s growing conflict with state regulators. Kentucky joins eight other states sued by the CFTC, but becomes the first Republican-led jurisdiction to be challenged by the agency. In its complaint, the CFTC argued that Kentucky’s recent enforcement actions and prediction market tax unlawfully interfere with federally regulated exchanges. The agency challenged lawsuits filed by Kentucky Attorney General Russell Coleman against Kalshi, Polymarket, Robinhood, Coinbase, and Webull. Those lawsuits alleged that the companies were facilitating unauthorized sports wagering and violating Kentucky consumer protection laws.",
+        "dateline": "2026-06-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The filings target the states’ recently enacted measures to tax certain prediction market contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Commodity Futures Trading Commission (CFTC) sued Kentucky on Monday following the state’s recent enforcement actions against Kalshi and Polymarket. Separately, Kalshi filed suit against Illinois after lawmakers enacted a measure that taxes and regulates sports-event contracts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC Sues Kentucky, Kalshi Challenges Illinois After States Move Against Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35195692",
+    "slug": "cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026",
+    "title": "CFTC Sues Kentucky, Kalshi Challenges Illinois After States Move Against Prediction Markets",
+    "publishedAt": "2026-06-24T08:38:41Z",
+    "modifiedAt": "2026-06-24T08:38:41Z",
+    "dateline": "2026-06-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168300/cftc-sues-kentucky-kalshi-challenges-illinois",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cftc-kentucky-kalshi-illinois-prediction-market-lawsuits-.jpg?v=3",
+    "excerpt": "The filings target the states’ recently enacted measures to tax certain prediction market contracts. The Commodity Futures Trading Commission (CFTC) sued Kentucky on Monday following the state’s recent enforcement actions against Kalshi and Polymarket. Separat",
+    "lede": "The filings target the states’ recently enacted measures to tax certain prediction market contracts.",
+    "body": [
+      "The filings target the states’ recently enacted measures to tax certain prediction market contracts.",
+      "The Commodity Futures Trading Commission (CFTC) sued Kentucky on Monday following the state’s recent enforcement actions against Kalshi and Polymarket. Separately, Kalshi filed suit against Illinois after lawmakers enacted a measure that taxes and regulates sports-event contracts.",
+      "Both lawsuits argue that the Commodity Exchange Act (CEA) grants the CFTC exclusive jurisdiction over event contracts traded on federally regulated designated contract markets (DCMs), preempting state gambling laws.",
+      "The filings further expand the prediction market industry’s growing conflict with state regulators. Kentucky joins eight other states sued by the CFTC, but becomes the first Republican-led jurisdiction to be challenged by the agency.",
+      "In its complaint, the CFTC argued that Kentucky’s recent enforcement actions and prediction market tax unlawfully interfere with federally regulated exchanges.",
+      "The agency challenged lawsuits filed by Kentucky Attorney General Russell Coleman against Kalshi, Polymarket, Robinhood, Coinbase, and Webull. Those lawsuits alleged that the companies were facilitating unauthorized sports wagering and violating Kentucky consumer protection laws."
+    ]
+  }
+}

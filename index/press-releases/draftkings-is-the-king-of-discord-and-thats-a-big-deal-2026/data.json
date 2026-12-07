@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-is-the-king-of-discord-and-thats-a-big-deal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-is-the-king-of-discord-and-thats-a-big-deal-2026/data.json",
+  "title": "DraftKings is The King of Discord, and That’s a Big Deal — CryptoCasinoMedia",
+  "description": "DraftKings has over half a million members on Discord. The market may not fully realize just how important a competitive advantage that is in the fight to convert casual sports fans into bettors. DraftKings has an ace up its sleeve that the market should be pa",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/draftkings-on-discord.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-is-the-king-of-discord-and-thats-a-big-deal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings is The King of Discord, and That’s a Big Deal",
+        "description": "DraftKings has over half a million members on Discord. The market may not fully realize just how important a competitive advantage that is in the fight to convert casual sports fans into bettors. DraftKings has an ace up its sleeve that the market should be pa",
+        "datePublished": "2026-03-04T19:39:17Z",
+        "dateModified": "2026-03-04T19:39:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-is-the-king-of-discord-and-thats-a-big-deal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/draftkings-on-discord.jpg?v=3",
+          "caption": "DraftKings is The King of Discord, and That’s a Big Deal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "DraftKings has over half a million members on Discord. The market may not fully realize just how important a competitive advantage that is in the fight to convert casual sports fans into bettors . DraftKings has an ace up its sleeve that the market should be paying more attention to. In the company’s most recent recruitment activity on LinkedIn , there are ads for Community Associates to work on its Discord server. It follows news that the company is undergoing workforce restructuring, and honing its revenue funnel to optimize conversion from social media and messaging channels could be a key priority. In a client note dated Feb. 24, Citizens analyst Jordan Bender wrote: “The company confirmed to us that it had reorganized and that has impacted roles within the company, but no further comments were made.” Research by Gambling Insider suggests the Discord-related hiring could be a significant indicator that DraftKings sees growing its engaged Discord community as a crucial weapon in its market-dominance strategy.",
+        "dateline": "2026-03-04 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings has over half a million members on Discord. The market may not fully realize just how important a competitive advantage that is in the fight to convert casual sports fans into bettors ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings has an ace up its sleeve that the market should be paying more attention to. In the company’s most recent recruitment activity on LinkedIn , there are ads for Community Associates to work on its Discord server."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings is The King of Discord, and That’s a Big Deal",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-is-the-king-of-discord-and-thats-a-big-deal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84852353",
+    "slug": "draftkings-is-the-king-of-discord-and-thats-a-big-deal-2026",
+    "title": "DraftKings is The King of Discord, and That’s a Big Deal",
+    "publishedAt": "2026-03-04T19:39:17Z",
+    "modifiedAt": "2026-03-04T19:39:17Z",
+    "dateline": "2026-03-04 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/115870/draftkings-is-king-discord-thats-big-deal",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/draftkings-on-discord.jpg?v=3",
+    "excerpt": "DraftKings has over half a million members on Discord. The market may not fully realize just how important a competitive advantage that is in the fight to convert casual sports fans into bettors. DraftKings has an ace up its sleeve that the market should be pa",
+    "lede": "DraftKings has over half a million members on Discord. The market may not fully realize just how important a competitive advantage that is in the fight to convert casual sports fans into bettors .",
+    "body": [
+      "DraftKings has over half a million members on Discord. The market may not fully realize just how important a competitive advantage that is in the fight to convert casual sports fans into bettors .",
+      "DraftKings has an ace up its sleeve that the market should be paying more attention to. In the company’s most recent recruitment activity on LinkedIn , there are ads for Community Associates to work on its Discord server.",
+      "It follows news that the company is undergoing workforce restructuring, and honing its revenue funnel to optimize conversion from social media and messaging channels could be a key priority.",
+      "In a client note dated Feb. 24, Citizens analyst Jordan Bender wrote:",
+      "“The company confirmed to us that it had reorganized and that has impacted roles within the company, but no further comments were made.”",
+      "Research by Gambling Insider suggests the Discord-related hiring could be a significant indicator that DraftKings sees growing its engaged Discord community as a crucial weapon in its market-dominance strategy."
+    ]
+  }
+}

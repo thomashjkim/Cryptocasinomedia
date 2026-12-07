@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/data.json",
+  "title": "Lottomatica strengthens Italian market position with online share gains — CryptoCasinoMedia",
+  "description": "Lottomatica has reported record online market share in Italy while preparing for a major strategic expansion through its planned merger with Cirsa.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/04/Guglielmo-Angelozzi-CEO-Lottomatica-e1778071443693.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lottomatica strengthens Italian market position with online share gains",
+        "description": "Lottomatica has reported record online market share in Italy while preparing for a major strategic expansion through its planned merger with Cirsa.",
+        "datePublished": "2026-11-03T11:16:51Z",
+        "dateModified": "2026-11-03T11:16:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/04/Guglielmo-Angelozzi-CEO-Lottomatica-e1778071443693.jpg?v=3",
+          "caption": "Lottomatica strengthens Italian market position with online share gains",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Lottomatica has reported a record high in market share of the Italian online sector as group revenue increased to €1.72 billion across the first nine months of 2026. Lottomatica’s latest results, released on Tuesday , showed the company’s online market share in Italy reached a record high of 32.4% during September. Across Q3 2026, Lottomatica’s market share averaged out at 31.7%, a 0.9% increase year-on-year, powered by 2.1% growth in its iSports market share. Its iGaming share also rose 0.6%. The operator recorded €35.2 billion in bets across the first nine months of 2026, an 8% year-on-year rise, leading to group revenue growth of 5%. GGR was also up to €3.52 billion, a 2% increase, while its adjusted EBITDA soared 8% to €665 million. Operating cash flow increased to €544.9 million, from €504 million in 9M 2025, while net financial debt stood at €2.16 billion at the end of September.",
+        "dateline": "2026-11-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lottomatica has reported a record high in market share of the Italian online sector as group revenue increased to €1.72 billion across the first nine months of 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lottomatica’s latest results, released on Tuesday , showed the company’s online market share in Italy reached a record high of 32.4% during September."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lottomatica strengthens Italian market position with online share gains",
+            "item": "https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29148396",
+    "slug": "lottomatica-strengthens-italian-market-position-with-online-share-gains-2026",
+    "title": "Lottomatica strengthens Italian market position with online share gains",
+    "publishedAt": "2026-11-03T11:16:51Z",
+    "modifiedAt": "2026-11-03T11:16:51Z",
+    "dateline": "2026-11-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/lottomatica-strengthens-italian-market-position-9m-earnings/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/04/Guglielmo-Angelozzi-CEO-Lottomatica-e1778071443693.jpg?v=3",
+    "excerpt": "Lottomatica has reported record online market share in Italy while preparing for a major strategic expansion through its planned merger with Cirsa.",
+    "lede": "Lottomatica has reported a record high in market share of the Italian online sector as group revenue increased to €1.72 billion across the first nine months of 2026.",
+    "body": [
+      "Lottomatica has reported a record high in market share of the Italian online sector as group revenue increased to €1.72 billion across the first nine months of 2026.",
+      "Lottomatica’s latest results, released on Tuesday , showed the company’s online market share in Italy reached a record high of 32.4% during September.",
+      "Across Q3 2026, Lottomatica’s market share averaged out at 31.7%, a 0.9% increase year-on-year, powered by 2.1% growth in its iSports market share. Its iGaming share also rose 0.6%.",
+      "The operator recorded €35.2 billion in bets across the first nine months of 2026, an 8% year-on-year rise, leading to group revenue growth of 5%.",
+      "GGR was also up to €3.52 billion, a 2% increase, while its adjusted EBITDA soared 8% to €665 million.",
+      "Operating cash flow increased to €544.9 million, from €504 million in 9M 2025, while net financial debt stood at €2.16 billion at the end of September."
+    ]
+  }
+}

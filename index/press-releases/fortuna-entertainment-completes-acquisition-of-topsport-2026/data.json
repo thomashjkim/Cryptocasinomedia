@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fortuna-entertainment-completes-acquisition-of-topsport-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fortuna-entertainment-completes-acquisition-of-topsport-2026/data.json",
+  "title": "Fortuna Entertainment completes acquisition of TOPsport — CryptoCasinoMedia",
+  "description": "Fortuna’s acquisition marks its entrance into the Lithuanian gambling market, which saw a growth of 16.8% in the first half of 2026 year-on-year.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/ezgif-3f28a9ffaeb4a456.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fortuna-entertainment-completes-acquisition-of-topsport-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fortuna Entertainment completes acquisition of TOPsport",
+        "description": "Fortuna’s acquisition marks its entrance into the Lithuanian gambling market, which saw a growth of 16.8% in the first half of 2026 year-on-year.",
+        "datePublished": "2026-08-17T11:09:17Z",
+        "dateModified": "2026-08-17T11:09:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fortuna-entertainment-completes-acquisition-of-topsport-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/ezgif-3f28a9ffaeb4a456.jpg?v=3",
+          "caption": "Fortuna Entertainment completes acquisition of TOPsport",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Fortuna Entertainment Group (FEG), the Czech-headquartered sports‑betting and gaming conglomerate, has finalised its acquisition of a majority stake in Lithuania’s leading sports operator TOPsport. The transaction, initially announced in March as a 70% purchase agreement, has moved to formal closing, expanding FEG’s footprint across Central and Eastern Europe. The company has positioned the acquisition as a critical step towards scaling its operations in the Baltic region. In a statement in March , group CEO Dieter John described the purchase as “a decisive step” aligned with the group’s ambitious long-term growth ambitions in markets with substantial potential. The transaction also emphasised adherence to responsible gaming and regulatory standards. FEG, holding a global G4 certification, affirmed its commitment to safe and sustainable gaming practices. TOPsport’s co-founder and strategic consultant, Gintaras Staniulis, noted the benefits of integrating with FEG, citing global scale, technological innovation and enhanced responsible gaming standards as key advantages for customers and stakeholders.",
+        "dateline": "2026-08-17 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fortuna Entertainment Group (FEG), the Czech-headquartered sports‑betting and gaming conglomerate, has finalised its acquisition of a majority stake in Lithuania’s leading sports operator TOPsport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The transaction, initially announced in March as a 70% purchase agreement, has moved to formal closing, expanding FEG’s footprint across Central and Eastern Europe."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fortuna Entertainment completes acquisition of TOPsport",
+            "item": "https://cryptocasinomedia.com/press-releases/fortuna-entertainment-completes-acquisition-of-topsport-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51370799",
+    "slug": "fortuna-entertainment-completes-acquisition-of-topsport-2026",
+    "title": "Fortuna Entertainment completes acquisition of TOPsport",
+    "publishedAt": "2026-08-17T11:09:17Z",
+    "modifiedAt": "2026-08-17T11:09:17Z",
+    "dateline": "2026-08-17 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/fortuna-entertainment-completes-acquisition-of-topsport/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/ezgif-3f28a9ffaeb4a456.jpg?v=3",
+    "excerpt": "Fortuna’s acquisition marks its entrance into the Lithuanian gambling market, which saw a growth of 16.8% in the first half of 2026 year-on-year.",
+    "lede": "Fortuna Entertainment Group (FEG), the Czech-headquartered sports‑betting and gaming conglomerate, has finalised its acquisition of a majority stake in Lithuania’s leading sports operator TOPsport.",
+    "body": [
+      "Fortuna Entertainment Group (FEG), the Czech-headquartered sports‑betting and gaming conglomerate, has finalised its acquisition of a majority stake in Lithuania’s leading sports operator TOPsport.",
+      "The transaction, initially announced in March as a 70% purchase agreement, has moved to formal closing, expanding FEG’s footprint across Central and Eastern Europe.",
+      "The company has positioned the acquisition as a critical step towards scaling its operations in the Baltic region.",
+      "In a statement in March , group CEO Dieter John described the purchase as “a decisive step” aligned with the group’s ambitious long-term growth ambitions in markets with substantial potential.",
+      "The transaction also emphasised adherence to responsible gaming and regulatory standards. FEG, holding a global G4 certification, affirmed its commitment to safe and sustainable gaming practices.",
+      "TOPsport’s co-founder and strategic consultant, Gintaras Staniulis, noted the benefits of integrating with FEG, citing global scale, technological innovation and enhanced responsible gaming standards as key advantages for customers and stakeholders."
+    ]
+  }
+}

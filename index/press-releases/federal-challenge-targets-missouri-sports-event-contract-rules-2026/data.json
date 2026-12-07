@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/federal-challenge-targets-missouri-sports-event-contract-rules-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-challenge-targets-missouri-sports-event-contract-rules-2026/data.json",
+  "title": "Federal Challenge Targets Missouri Sports-Event Contract Rules — CryptoCasinoMedia",
+  "description": "Sports event contracts are at the centre of lawsuits challenging Missouri’s 21-year age rule and 10% tax for prediction-market operators.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/pexels-5673501.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/federal-challenge-targets-missouri-sports-event-contract-rules-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Federal Challenge Targets Missouri Sports-Event Contract Rules",
+        "description": "Sports event contracts are at the centre of lawsuits challenging Missouri’s 21-year age rule and 10% tax for prediction-market operators.",
+        "datePublished": "2026-10-19T08:20:59Z",
+        "dateModified": "2026-10-19T08:20:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/federal-challenge-targets-missouri-sports-event-contract-rules-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/pexels-5673501.jpg?v=3",
+          "caption": "Federal Challenge Targets Missouri Sports-Event Contract Rules",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Missouri’s sports-wagering regime sets a minimum betting age of 21 and charges licensed operators a 10% tax on gross sports-betting receipts. Two prediction-market operators are asking federal courts to rule that those requirements do not apply to their sports event contracts. North American Derivatives Exchange , which operates Crypto.com’s OG prediction-market platform, and Ludlow Exchange , Novig’s operator, filed separate lawsuits on October 16 after a 30-day compliance period expired. Both argue that federal commodities law gives the Commodity Futures Trading Commission (CFTC) authority over their contracts, putting them outside Missouri’s gambling rules. Missouri treats sports event contracts offered to its residents as sports wagering that requires state authorisation. The companies, by contrast, say their products are traded through federally regulated markets and should be governed by the Commodity Exchange Act, which they argue pre-empts state gambling requirements. The enforcement campaign began with cease-and-desist notices dated September 16 and 17. Attorney General Catherine Hanaway’s office announced the action on September 18, giving six operators 30 days to stop offering sports contracts in Missouri or comply with state requirements, including licensing, the 21-year minimum age and the 10% tax. Hanaway’s office maintains that describing a sports bet as an event contract does not remove it from Missouri law. The state also alleged that five of the six targeted companies either allowed people under 21 to access their products or lacked sufficient safeguards against underage participation; Novig was not named in that specific allegation. The wider dispute over state authority over sports event contracts has produced differing outcomes in federal appeals courts. The Sixth and Ninth Circuits have ruled against Kalshi’s position in related cases, while the Third Circuit has sided with the company.",
+        "dateline": "2026-10-19 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Missouri’s sports-wagering regime sets a minimum betting age of 21 and charges licensed operators a 10% tax on gross sports-betting receipts. Two prediction-market operators are asking federal courts to rule that those requirements do not apply to their sports event contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "North American Derivatives Exchange , which operates Crypto.com’s OG prediction-market platform, and Ludlow Exchange , Novig’s operator, filed separate lawsuits on October 16 after a 30-day compliance period expired. Both argue that federal commodities law gives the Commodity Futures Trading Commission (CFTC) authority over their contracts, putting them outside Missouri’s gambling rules."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Federal Challenge Targets Missouri Sports-Event Contract Rules",
+            "item": "https://cryptocasinomedia.com/press-releases/federal-challenge-targets-missouri-sports-event-contract-rules-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7633978",
+    "slug": "federal-challenge-targets-missouri-sports-event-contract-rules-2026",
+    "title": "Federal Challenge Targets Missouri Sports-Event Contract Rules",
+    "publishedAt": "2026-10-19T08:20:59Z",
+    "modifiedAt": "2026-10-19T08:20:59Z",
+    "dateline": "2026-10-19 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/19/sports-event-contracts-missouri/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/pexels-5673501.jpg?v=3",
+    "excerpt": "Sports event contracts are at the centre of lawsuits challenging Missouri’s 21-year age rule and 10% tax for prediction-market operators.",
+    "lede": "Missouri’s sports-wagering regime sets a minimum betting age of 21 and charges licensed operators a 10% tax on gross sports-betting receipts. Two prediction-market operators are asking federal courts to rule that those requirements do not apply to their sports event contracts.",
+    "body": [
+      "Missouri’s sports-wagering regime sets a minimum betting age of 21 and charges licensed operators a 10% tax on gross sports-betting receipts. Two prediction-market operators are asking federal courts to rule that those requirements do not apply to their sports event contracts.",
+      "North American Derivatives Exchange , which operates Crypto.com’s OG prediction-market platform, and Ludlow Exchange , Novig’s operator, filed separate lawsuits on October 16 after a 30-day compliance period expired. Both argue that federal commodities law gives the Commodity Futures Trading Commission (CFTC) authority over their contracts, putting them outside Missouri’s gambling rules.",
+      "Missouri treats sports event contracts offered to its residents as sports wagering that requires state authorisation. The companies, by contrast, say their products are traded through federally regulated markets and should be governed by the Commodity Exchange Act, which they argue pre-empts state gambling requirements.",
+      "The enforcement campaign began with cease-and-desist notices dated September 16 and 17. Attorney General Catherine Hanaway’s office announced the action on September 18, giving six operators 30 days to stop offering sports contracts in Missouri or comply with state requirements, including licensing, the 21-year minimum age and the 10% tax.",
+      "Hanaway’s office maintains that describing a sports bet as an event contract does not remove it from Missouri law. The state also alleged that five of the six targeted companies either allowed people under 21 to access their products or lacked sufficient safeguards against underage participation; Novig was not named in that specific allegation.",
+      "The wider dispute over state authority over sports event contracts has produced differing outcomes in federal appeals courts. The Sixth and Ninth Circuits have ruled against Kalshi’s position in related cases, while the Third Circuit has sided with the company."
+    ]
+  }
+}

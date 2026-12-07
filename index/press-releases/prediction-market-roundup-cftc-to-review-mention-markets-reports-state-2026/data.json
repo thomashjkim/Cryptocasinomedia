@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-cftc-to-review-mention-markets-reports-state-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-cftc-to-review-mention-markets-reports-state-2026/data.json",
+  "title": "Prediction market roundup: CFTC to review mention markets, reports state — CryptoCasinoMedia",
+  "description": "As the CFTC moves closer to formalising rules on prediction markets, the regulator may conduct a review of the controversial products.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-cftc-to-review-mention-markets-reports-state-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: CFTC to review mention markets, reports state",
+        "description": "As the CFTC moves closer to formalising rules on prediction markets, the regulator may conduct a review of the controversial products.",
+        "datePublished": "2026-08-14T20:53:39Z",
+        "dateModified": "2026-08-14T20:53:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-cftc-to-review-mention-markets-reports-state-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+          "caption": "Prediction market roundup: CFTC to review mention markets, reports state",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "One of the more controversial offerings on prediction markets involve certain event contracts that allow users to profit if a speaker utters specific words or phrases during a closely-watched appearance. The so-called “mention markets” received added scrutiny last month when reports surfaced of a probe against a longtime White House teleprompter operator. The White House placed Gabe Perez on unpaid leave following allegations that he placed more than a dozen trades on speeches delivered by US President Donald Trump, netting around $100,000 on Kalshi. Now, the US Commodity Futures Trading Commission has launched a review on mention markets, NPR reported on 13 August. White House Press Secretary Karoline Leavitt, who announced her resignation this week, called Perez a “disgrace” for his alleged infractions. Kalshi’s surveillance team flagged a series of trades made by Perez, then froze approximately $90,000 in potential wins. The operator subsequently informed the CFTC of the suspicious trades. Trump also ordered Perez to be placed on leave, triggering a review by the federal regulator on derivatives. This year, prediction market operators have increasingly offered mention markets for broadcasts of popular sports contests. During the FIFA World Cup, for instance, operators handled millions in trading volume on the contracts. Kalshi has since pulled all sports-related mention markets. Neither the CFTC nor Kalshi have issued a statement on the potential review. In an effort to curb deficiencies associated with the self-certification of incentive programs on prediction markets, the CFTC issued new guidance on filing rules 12 August.",
+        "dateline": "2026-08-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One of the more controversial offerings on prediction markets involve certain event contracts that allow users to profit if a speaker utters specific words or phrases during a closely-watched appearance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The so-called “mention markets” received added scrutiny last month when reports surfaced of a probe against a longtime White House teleprompter operator. The White House placed Gabe Perez on unpaid leave following allegations that he placed more than a dozen trades on speeches delivered by US President Donald Trump, netting around $100,000 on Kalshi. Now, the US Commodity Futures Trading Commission has launched a review on mention markets, NPR reported on 13 August."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: CFTC to review mention markets, reports state",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-cftc-to-review-mention-markets-reports-state-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39516866",
+    "slug": "prediction-market-roundup-cftc-to-review-mention-markets-reports-state-2026",
+    "title": "Prediction market roundup: CFTC to review mention markets, reports state",
+    "publishedAt": "2026-08-14T20:53:39Z",
+    "modifiedAt": "2026-08-14T20:53:39Z",
+    "dateline": "2026-08-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-81426/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+    "excerpt": "As the CFTC moves closer to formalising rules on prediction markets, the regulator may conduct a review of the controversial products.",
+    "lede": "One of the more controversial offerings on prediction markets involve certain event contracts that allow users to profit if a speaker utters specific words or phrases during a closely-watched appearance.",
+    "body": [
+      "One of the more controversial offerings on prediction markets involve certain event contracts that allow users to profit if a speaker utters specific words or phrases during a closely-watched appearance.",
+      "The so-called “mention markets” received added scrutiny last month when reports surfaced of a probe against a longtime White House teleprompter operator. The White House placed Gabe Perez on unpaid leave following allegations that he placed more than a dozen trades on speeches delivered by US President Donald Trump, netting around $100,000 on Kalshi. Now, the US Commodity Futures Trading Commission has launched a review on mention markets, NPR reported on 13 August.",
+      "White House Press Secretary Karoline Leavitt, who announced her resignation this week, called Perez a “disgrace” for his alleged infractions. Kalshi’s surveillance team flagged a series of trades made by Perez, then froze approximately $90,000 in potential wins. The operator subsequently informed the CFTC of the suspicious trades. Trump also ordered Perez to be placed on leave, triggering a review by the federal regulator on derivatives.",
+      "This year, prediction market operators have increasingly offered mention markets for broadcasts of popular sports contests. During the FIFA World Cup, for instance, operators handled millions in trading volume on the contracts. Kalshi has since pulled all sports-related mention markets.",
+      "Neither the CFTC nor Kalshi have issued a statement on the potential review.",
+      "In an effort to curb deficiencies associated with the self-certification of incentive programs on prediction markets, the CFTC issued new guidance on filing rules 12 August."
+    ]
+  }
+}

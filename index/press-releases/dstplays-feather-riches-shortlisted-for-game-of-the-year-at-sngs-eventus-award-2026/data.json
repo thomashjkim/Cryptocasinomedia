@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstplays-feather-riches-shortlisted-for-game-of-the-year-at-sngs-eventus-award-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstplays-feather-riches-shortlisted-for-game-of-the-year-at-sngs-eventus-award-2026/data.json",
+  "title": "DSTPLAY’s Feather Riches shortlisted for Game of the Year at SNGS Eventus Awards — CryptoCasinoMedia",
+  "description": "The nomination highlights DSTPLAY’s in-house graphics, animation and sound expertise, alongside its broader casino game development portfolio.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/dstplay-1200-x-800-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstplays-feather-riches-shortlisted-for-game-of-the-year-at-sngs-eventus-award-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTPLAY’s Feather Riches shortlisted for Game of the Year at SNGS Eventus Awards",
+        "description": "The nomination highlights DSTPLAY’s in-house graphics, animation and sound expertise, alongside its broader casino game development portfolio.",
+        "datePublished": "2026-10-21T12:26:53Z",
+        "dateModified": "2026-10-21T12:26:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstplays-feather-riches-shortlisted-for-game-of-the-year-at-sngs-eventus-award-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/dstplay-1200-x-800-1.jpg?v=3",
+          "caption": "DSTPLAY’s Feather Riches shortlisted for Game of the Year at SNGS Eventus Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The nomination highlights DSTPLAY’s in-house graphics, animation and sound expertise, alongside its broader casino game development portfolio. Press release.- DSTPLAY ‘s Feather Riches has been shortlisted for the SNGS Game of the Year Award at the SNGS Eventus Awards , bringing the game’s development into focus as part of this year’s industry awards programme. The shortlist recognises Feather Riches as a title under consideration in a category celebrating casino gaming content. For DSTPLAY, the nomination highlights its continued work in developing games for the online gaming market and expanding its portfolio across different casino game formats. Game development brings together several disciplines, from concept creation and visual design to animation, sound, and technical implementation. Creating a distinctive title requires these elements to work together to deliver a cohesive gaming experience. DSTPLAY combines its creative and technical capabilities throughout the development process, with in-house expertise in graphics, animation and sound. Feather Riches forms part of DSTPLAY’s broader casino game development portfolio. The company develops games across multiple categories, including Slots, Baccarat, Poker, Blackjack and Multiplayer Fishing Games, serving the content needs of businesses operating within the online gaming ecosystem. Alongside its creative production capabilities, DSTPLAY’s development infrastructure includes an RNG engine and back-office technology. These technical foundations support its game development activities as the company continues to build and maintain its range of gaming products.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The nomination highlights DSTPLAY’s in-house graphics, animation and sound expertise, alongside its broader casino game development portfolio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DSTPLAY ‘s Feather Riches has been shortlisted for the SNGS Game of the Year Award at the SNGS Eventus Awards , bringing the game’s development into focus as part of this year’s industry awards programme."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTPLAY’s Feather Riches shortlisted for Game of the Year at SNGS Eventus Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/dstplays-feather-riches-shortlisted-for-game-of-the-year-at-sngs-eventus-award-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99049546",
+    "slug": "dstplays-feather-riches-shortlisted-for-game-of-the-year-at-sngs-eventus-award-2026",
+    "title": "DSTPLAY’s Feather Riches shortlisted for Game of the Year at SNGS Eventus Awards",
+    "publishedAt": "2026-10-21T12:26:53Z",
+    "modifiedAt": "2026-10-21T12:26:53Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstplay-feather-riches-game-year",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/dstplay-1200-x-800-1.jpg?v=3",
+    "excerpt": "The nomination highlights DSTPLAY’s in-house graphics, animation and sound expertise, alongside its broader casino game development portfolio.",
+    "lede": "The nomination highlights DSTPLAY’s in-house graphics, animation and sound expertise, alongside its broader casino game development portfolio.",
+    "body": [
+      "The nomination highlights DSTPLAY’s in-house graphics, animation and sound expertise, alongside its broader casino game development portfolio.",
+      "Press release.- DSTPLAY ‘s Feather Riches has been shortlisted for the SNGS Game of the Year Award at the SNGS Eventus Awards , bringing the game’s development into focus as part of this year’s industry awards programme.",
+      "The shortlist recognises Feather Riches as a title under consideration in a category celebrating casino gaming content. For DSTPLAY, the nomination highlights its continued work in developing games for the online gaming market and expanding its portfolio across different casino game formats.",
+      "Game development brings together several disciplines, from concept creation and visual design to animation, sound, and technical implementation. Creating a distinctive title requires these elements to work together to deliver a cohesive gaming experience. DSTPLAY combines its creative and technical capabilities throughout the development process, with in-house expertise in graphics, animation and sound.",
+      "Feather Riches forms part of DSTPLAY’s broader casino game development portfolio. The company develops games across multiple categories, including Slots, Baccarat, Poker, Blackjack and Multiplayer Fishing Games, serving the content needs of businesses operating within the online gaming ecosystem.",
+      "Alongside its creative production capabilities, DSTPLAY’s development infrastructure includes an RNG engine and back-office technology. These technical foundations support its game development activities as the company continues to build and maintain its range of gaming products."
+    ]
+  }
+}

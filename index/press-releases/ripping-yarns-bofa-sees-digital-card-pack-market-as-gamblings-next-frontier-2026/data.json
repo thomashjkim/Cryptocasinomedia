@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ripping-yarns-bofa-sees-digital-card-pack-market-as-gamblings-next-frontier-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripping-yarns-bofa-sees-digital-card-pack-market-as-gamblings-next-frontier-2026/data.json",
+  "title": "Ripping yarns: BofA sees digital card-pack market as gambling’s next frontier — CryptoCasinoMedia",
+  "description": "Digital card packs offer gambling operators a growing adjacent market, but the analysts at Bank of America have flagged inventory and regulatory risks.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/10/online-casino.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ripping-yarns-bofa-sees-digital-card-pack-market-as-gamblings-next-frontier-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ripping yarns: BofA sees digital card-pack market as gambling’s next frontier",
+        "description": "Digital card packs offer gambling operators a growing adjacent market, but the analysts at Bank of America have flagged inventory and regulatory risks.",
+        "datePublished": "2026-11-13T15:15:49Z",
+        "dateModified": "2026-11-13T15:15:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ripping-yarns-bofa-sees-digital-card-pack-market-as-gamblings-next-frontier-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/10/online-casino.jpg?v=3",
+          "caption": "Ripping yarns: BofA sees digital card-pack market as gambling’s next frontier",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The delayed expansion of regulated US online casino gaming is creating space for another generation of gambling-adjacent products, according to Bank of America. The analysts believe digital trading card “rips” could become a significant new vertical for operators seeking growth beyond sportsbooks. “The pace of true digital online casino legalisation is slower than many operators hoped,” the team wrote in a note published last week. “Innovators are filling the gaps quickly.” The BofA report places rips alongside sweepstakes, prediction markets and historical sports products as examples of businesses meeting demand beyond conventional gambling markets. “Just as prediction markets enabled nationwide access to a sports betting like product and blurred the lines between gambling and finance, we think pack rips could find a similar niche to bridge between gambling and collecting.” Digital rips reproduce the experience of opening physical trading card packs, with an additional layer of immediate pricing and liquidity. Customers buy and open packs virtually, then choose whether to sell cards back, retain them in storage or request physical delivery. The underlying collectibles range from sports cards to Pokémon. The appeal, the analysts suggest, is familiar: the possibility of finding something exceptionally valuable among more ordinary cards.",
+        "dateline": "2026-11-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The delayed expansion of regulated US online casino gaming is creating space for another generation of gambling-adjacent products, according to Bank of America. The analysts believe digital trading card “rips” could become a significant new vertical for operators seeking growth beyond sportsbooks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“The pace of true digital online casino legalisation is slower than many operators hoped,” the team wrote in a note published last week. “Innovators are filling the gaps quickly.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ripping yarns: BofA sees digital card-pack market as gambling’s next frontier",
+            "item": "https://cryptocasinomedia.com/press-releases/ripping-yarns-bofa-sees-digital-card-pack-market-as-gamblings-next-frontier-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91359672",
+    "slug": "ripping-yarns-bofa-sees-digital-card-pack-market-as-gamblings-next-frontier-2026",
+    "title": "Ripping yarns: BofA sees digital card-pack market as gambling’s next frontier",
+    "publishedAt": "2026-11-13T15:15:49Z",
+    "modifiedAt": "2026-11-13T15:15:49Z",
+    "dateline": "2026-11-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/ripping-yarns-why-sportsbooks-are-chasing-digital-trading-card-rips/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/10/online-casino.jpg?v=3",
+    "excerpt": "Digital card packs offer gambling operators a growing adjacent market, but the analysts at Bank of America have flagged inventory and regulatory risks.",
+    "lede": "The delayed expansion of regulated US online casino gaming is creating space for another generation of gambling-adjacent products, according to Bank of America. The analysts believe digital trading card “rips” could become a significant new vertical for operators seeking growth beyond sportsbooks.",
+    "body": [
+      "The delayed expansion of regulated US online casino gaming is creating space for another generation of gambling-adjacent products, according to Bank of America. The analysts believe digital trading card “rips” could become a significant new vertical for operators seeking growth beyond sportsbooks.",
+      "“The pace of true digital online casino legalisation is slower than many operators hoped,” the team wrote in a note published last week. “Innovators are filling the gaps quickly.”",
+      "The BofA report places rips alongside sweepstakes, prediction markets and historical sports products as examples of businesses meeting demand beyond conventional gambling markets.",
+      "“Just as prediction markets enabled nationwide access to a sports betting like product and blurred the lines between gambling and finance, we think pack rips could find a similar niche to bridge between gambling and collecting.”",
+      "Digital rips reproduce the experience of opening physical trading card packs, with an additional layer of immediate pricing and liquidity. Customers buy and open packs virtually, then choose whether to sell cards back, retain them in storage or request physical delivery.",
+      "The underlying collectibles range from sports cards to Pokémon. The appeal, the analysts suggest, is familiar: the possibility of finding something exceptionally valuable among more ordinary cards."
+    ]
+  }
+}

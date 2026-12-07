@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playcity-collaborates-with-kick-to-crackdown-on-illegal-gambling-ads-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playcity-collaborates-with-kick-to-crackdown-on-illegal-gambling-ads-2026/data.json",
+  "title": "PlayCity collaborates with Kick to crackdown on illegal gambling ads — CryptoCasinoMedia",
+  "description": "Ukraine’s regulator established an online complaint form for the public last month to report illegal gambling ads.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/solen-feyissa-xfnfmlnpwdo-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playcity-collaborates-with-kick-to-crackdown-on-illegal-gambling-ads-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PlayCity collaborates with Kick to crackdown on illegal gambling ads",
+        "description": "Ukraine’s regulator established an online complaint form for the public last month to report illegal gambling ads.",
+        "datePublished": "2026-06-22T14:15:37Z",
+        "dateModified": "2026-06-22T14:15:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playcity-collaborates-with-kick-to-crackdown-on-illegal-gambling-ads-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/solen-feyissa-xfnfmlnpwdo-unsplash-scaled.jpg?v=3",
+          "caption": "PlayCity collaborates with Kick to crackdown on illegal gambling ads",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "PlayCity, Ukraine’s gambling regulator, has established direct communication channels with major digital platforms, including the emerging social platform Kick in order to curb illegal gambling advertising. Kick is a live-streaming platform, founded in 2022 as a competitor to Twitch. The measure, announced on Monday , aimed to accelerate the removal of content promoting unlicensed gambling as operators and streamers increasingly leverage social media to reach Ukrainian audiences. Under the expanded enforcement framework, PlayCity would work directly with platform teams at TikTok, YouTube, Meta (Instagram/Facebook), Twitch, Viber, Google and Kick. It would enable the regulator to promptly report suspected breaches, request content verification, and seek restrictions on accounts, channels, or posts that violate Ukraine’s advertising regulations related to gambling. PlayCity reported notable early results from this proactive approach. In the past month alone, 37 social media accounts have been blocked across platforms such as TikTok, Instagram, Twitch, and Kick. These channels collectively had an audience exceeding 895,000 followers. Two Kick channels were also removed in the last week as a result of the regulator’s flagged complaints.",
+        "dateline": "2026-06-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PlayCity, Ukraine’s gambling regulator, has established direct communication channels with major digital platforms, including the emerging social platform Kick in order to curb illegal gambling advertising."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The measure, announced on Monday , aimed to accelerate the removal of content promoting unlicensed gambling as operators and streamers increasingly leverage social media to reach Ukrainian audiences."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PlayCity collaborates with Kick to crackdown on illegal gambling ads",
+            "item": "https://cryptocasinomedia.com/press-releases/playcity-collaborates-with-kick-to-crackdown-on-illegal-gambling-ads-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40476748",
+    "slug": "playcity-collaborates-with-kick-to-crackdown-on-illegal-gambling-ads-2026",
+    "title": "PlayCity collaborates with Kick to crackdown on illegal gambling ads",
+    "publishedAt": "2026-06-22T14:15:37Z",
+    "modifiedAt": "2026-06-22T14:15:37Z",
+    "dateline": "2026-06-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/playcity-collaborates-with-kick-crackdown-illegal-gambling-ads/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/solen-feyissa-xfnfmlnpwdo-unsplash-scaled.jpg?v=3",
+    "excerpt": "Ukraine’s regulator established an online complaint form for the public last month to report illegal gambling ads.",
+    "lede": "PlayCity, Ukraine’s gambling regulator, has established direct communication channels with major digital platforms, including the emerging social platform Kick in order to curb illegal gambling advertising.",
+    "body": [
+      "PlayCity, Ukraine’s gambling regulator, has established direct communication channels with major digital platforms, including the emerging social platform Kick in order to curb illegal gambling advertising.",
+      "Kick is a live-streaming platform, founded in 2022 as a competitor to Twitch.",
+      "The measure, announced on Monday , aimed to accelerate the removal of content promoting unlicensed gambling as operators and streamers increasingly leverage social media to reach Ukrainian audiences.",
+      "Under the expanded enforcement framework, PlayCity would work directly with platform teams at TikTok, YouTube, Meta (Instagram/Facebook), Twitch, Viber, Google and Kick.",
+      "It would enable the regulator to promptly report suspected breaches, request content verification, and seek restrictions on accounts, channels, or posts that violate Ukraine’s advertising regulations related to gambling.",
+      "PlayCity reported notable early results from this proactive approach. In the past month alone, 37 social media accounts have been blocked across platforms such as TikTok, Instagram, Twitch, and Kick. These channels collectively had an audience exceeding 895,000 followers. Two Kick channels were also removed in the last week as a result of the regulator’s flagged complaints."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-q4-betmgm-cash-flow-and-macau-growth-offset-a-still-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-q4-betmgm-cash-flow-and-macau-growth-offset-a-still-2026/data.json",
+  "title": "MGM Resorts International Q4: BetMGM Cash Flow and Macau Growth Offset a Still-Soft Las Vegas — CryptoCasinoMedia",
+  "description": "MGM beat fourth-quarter expectations as BetMGM began returning cash and Macau surged, helping offset continued softness on the Las Vegas Strip. MGM Resorts’ Las Vegas business remained under pressure in the fourth quarter, but the company showed it no longer n",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/mgm-grand-las-vegas-strip-exterior-109771.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-q4-betmgm-cash-flow-and-macau-growth-offset-a-still-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MGM Resorts International Q4: BetMGM Cash Flow and Macau Growth Offset a Still-Soft Las Vegas",
+        "description": "MGM beat fourth-quarter expectations as BetMGM began returning cash and Macau surged, helping offset continued softness on the Las Vegas Strip. MGM Resorts’ Las Vegas business remained under pressure in the fourth quarter, but the company showed it no longer n",
+        "datePublished": "2026-02-06T15:27:39Z",
+        "dateModified": "2026-02-06T15:27:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-q4-betmgm-cash-flow-and-macau-growth-offset-a-still-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/mgm-grand-las-vegas-strip-exterior-109771.jpg?v=3",
+          "caption": "MGM Resorts International Q4: BetMGM Cash Flow and Macau Growth Offset a Still-Soft Las Vegas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "MGM beat fourth-quarter expectations as BetMGM began returning cash and Macau surged, helping offset continued softness on the Las Vegas Strip. MGM Resorts’ Las Vegas business remained under pressure in the fourth quarter, but the company showed it no longer needs the Strip to carry the entire load. Instead, growth from BetMGM and Macau drove results, helping deliver a stronger-than-expected finish to 2025 despite ongoing domestic softness. That balance was evident on the earnings call, where executives repeatedly described Strip’s trends as “stabilizing” rather than improving. At the same time, they pointed to digital profitability and China expansion as the primary drivers of the quarter’s EBITDA growth. For investors tracking the year’s progression, Q4 felt less like a rebound and more like the payoff from a steady shift underway since mid-year: digital operations improving, BetMGM turning profitable, and international operations taking on a larger share of the earnings mix. MGM delivered a clean fourth-quarter beat, with growth across revenue, profit, and EBITDA despite continued pressure in Las Vegas. That performance beat analysts’ expectations of roughly $4.44bn revenue and ~$0.64 EPS , marking one of MGM’s stronger earnings surprises of the year.",
+        "dateline": "2026-02-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BetMGM",
+            "sameAs": "https://en.wikipedia.org/wiki/BetMGM"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MGM beat fourth-quarter expectations as BetMGM began returning cash and Macau surged, helping offset continued softness on the Las Vegas Strip."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MGM Resorts’ Las Vegas business remained under pressure in the fourth quarter, but the company showed it no longer needs the Strip to carry the entire load. Instead, growth from BetMGM and Macau drove results, helping deliver a stronger-than-expected finish to 2025 despite ongoing domestic softness."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MGM Resorts International Q4: BetMGM Cash Flow and Macau Growth Offset a Still-Soft Las Vegas",
+            "item": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-q4-betmgm-cash-flow-and-macau-growth-offset-a-still-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3368036",
+    "slug": "mgm-resorts-international-q4-betmgm-cash-flow-and-macau-growth-offset-a-still-2026",
+    "title": "MGM Resorts International Q4: BetMGM Cash Flow and Macau Growth Offset a Still-Soft Las Vegas",
+    "publishedAt": "2026-02-06T15:27:39Z",
+    "modifiedAt": "2026-02-06T15:27:39Z",
+    "dateline": "2026-02-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/109751/mgm-q4-earnings-betmgm-cash-macau-offset-vegas",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/mgm-grand-las-vegas-strip-exterior-109771.jpg?v=3",
+    "excerpt": "MGM beat fourth-quarter expectations as BetMGM began returning cash and Macau surged, helping offset continued softness on the Las Vegas Strip. MGM Resorts’ Las Vegas business remained under pressure in the fourth quarter, but the company showed it no longer n",
+    "lede": "MGM beat fourth-quarter expectations as BetMGM began returning cash and Macau surged, helping offset continued softness on the Las Vegas Strip.",
+    "body": [
+      "MGM beat fourth-quarter expectations as BetMGM began returning cash and Macau surged, helping offset continued softness on the Las Vegas Strip.",
+      "MGM Resorts’ Las Vegas business remained under pressure in the fourth quarter, but the company showed it no longer needs the Strip to carry the entire load. Instead, growth from BetMGM and Macau drove results, helping deliver a stronger-than-expected finish to 2025 despite ongoing domestic softness.",
+      "That balance was evident on the earnings call, where executives repeatedly described Strip’s trends as “stabilizing” rather than improving. At the same time, they pointed to digital profitability and China expansion as the primary drivers of the quarter’s EBITDA growth.",
+      "For investors tracking the year’s progression, Q4 felt less like a rebound and more like the payoff from a steady shift underway since mid-year: digital operations improving, BetMGM turning profitable, and international operations taking on a larger share of the earnings mix.",
+      "MGM delivered a clean fourth-quarter beat, with growth across revenue, profit, and EBITDA despite continued pressure in Las Vegas.",
+      "That performance beat analysts’ expectations of roughly $4.44bn revenue and ~$0.64 EPS , marking one of MGM’s stronger earnings surprises of the year."
+    ]
+  }
+}

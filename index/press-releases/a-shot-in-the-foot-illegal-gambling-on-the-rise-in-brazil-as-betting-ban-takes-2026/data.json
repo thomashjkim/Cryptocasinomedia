@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/a-shot-in-the-foot-illegal-gambling-on-the-rise-in-brazil-as-betting-ban-takes-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-shot-in-the-foot-illegal-gambling-on-the-rise-in-brazil-as-betting-ban-takes-2026/data.json",
+  "title": "A shot in the foot? Illegal gambling on the rise in Brazil as betting ban takes effect — CryptoCasinoMedia",
+  "description": "Brazilian betting companies may be feeling vindicated this week as statistics showing the impact of President Lula da Silva’s shock ban on online gambling flood in – though the firms involved would likely rather still be in business than feeling vindicated. In",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Rio-de-Janeiro-Brazil-e1791531429915.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/a-shot-in-the-foot-illegal-gambling-on-the-rise-in-brazil-as-betting-ban-takes-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A shot in the foot? Illegal gambling on the rise in Brazil as betting ban takes effect",
+        "description": "Brazilian betting companies may be feeling vindicated this week as statistics showing the impact of President Lula da Silva’s shock ban on online gambling flood in – though the firms involved would likely rather still be in business than feeling vindicated. In",
+        "datePublished": "2026-10-09T07:34:26Z",
+        "dateModified": "2026-10-09T07:34:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/a-shot-in-the-foot-illegal-gambling-on-the-rise-in-brazil-as-betting-ban-takes-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Rio-de-Janeiro-Brazil-e1791531429915.jpg?v=3",
+          "caption": "A shot in the foot? Illegal gambling on the rise in Brazil as betting ban takes effect",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Brazilian betting companies may be feeling vindicated this week as statistics showing the impact of President Lula da Silva ’s shock ban on online gambling flood in – though the firms involved would likely rather still be in business than feeling vindicated. In the two weeks since Lula announced his ban on online gambling, the announcement coming nine days ahead of the first round of the presidential election, data suggests that the unlicensed and illegal markets have gained both confidence and customers. According to BetLegal , which is maintained by the National Association of Games and Lottery (ANJL), 575 unauthorised betting sites were identified on Saturday 26 September, the day Lula confirmed the ban. This was 244 more than the 311 registered the day before, marking an increase of 74% in 24 hours. More recent data from Blask , meanwhile, suggests that Brazilians are slowly starting to use offshore .com platforms while withdrawing funds from legally held accounts in-line with the government’s time frame. Despite this, some major legal operators are still hopeful that the outright ban will be avoided as it faces debate in the Supreme Court, the Congress, and among voters as Brazilians prepare for the run-off vote on 25 October. “We’re hoping the process will find a different outcome,” said Albert Simehnson , Deputy Chief Executive Officer at Super Technologies , the company behind one of Brazil’s top betting brands, Superbet , at the SBC Summit in Lisbon last week.",
+        "dateline": "2026-10-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazilian betting companies may be feeling vindicated this week as statistics showing the impact of President Lula da Silva ’s shock ban on online gambling flood in – though the firms involved would likely rather still be in business than feeling vindicated."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the two weeks since Lula announced his ban on online gambling, the announcement coming nine days ahead of the first round of the presidential election, data suggests that the unlicensed and illegal markets have gained both confidence and customers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A shot in the foot? Illegal gambling on the rise in Brazil as betting ban takes effect",
+            "item": "https://cryptocasinomedia.com/press-releases/a-shot-in-the-foot-illegal-gambling-on-the-rise-in-brazil-as-betting-ban-takes-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5467404",
+    "slug": "a-shot-in-the-foot-illegal-gambling-on-the-rise-in-brazil-as-betting-ban-takes-2026",
+    "title": "A shot in the foot? Illegal gambling on the rise in Brazil as betting ban takes effect",
+    "publishedAt": "2026-10-09T07:34:26Z",
+    "modifiedAt": "2026-10-09T07:34:26Z",
+    "dateline": "2026-10-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/10/09/brazil-illegal-gambling-data/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Rio-de-Janeiro-Brazil-e1791531429915.jpg?v=3",
+    "excerpt": "Brazilian betting companies may be feeling vindicated this week as statistics showing the impact of President Lula da Silva’s shock ban on online gambling flood in – though the firms involved would likely rather still be in business than feeling vindicated. In",
+    "lede": "Brazilian betting companies may be feeling vindicated this week as statistics showing the impact of President Lula da Silva ’s shock ban on online gambling flood in – though the firms involved would likely rather still be in business than feeling vindicated.",
+    "body": [
+      "Brazilian betting companies may be feeling vindicated this week as statistics showing the impact of President Lula da Silva ’s shock ban on online gambling flood in – though the firms involved would likely rather still be in business than feeling vindicated.",
+      "In the two weeks since Lula announced his ban on online gambling, the announcement coming nine days ahead of the first round of the presidential election, data suggests that the unlicensed and illegal markets have gained both confidence and customers.",
+      "According to BetLegal , which is maintained by the National Association of Games and Lottery (ANJL), 575 unauthorised betting sites were identified on Saturday 26 September, the day Lula confirmed the ban. This was 244 more than the 311 registered the day before, marking an increase of 74% in 24 hours.",
+      "More recent data from Blask , meanwhile, suggests that Brazilians are slowly starting to use offshore .com platforms while withdrawing funds from legally held accounts in-line with the government’s time frame.",
+      "Despite this, some major legal operators are still hopeful that the outright ban will be avoided as it faces debate in the Supreme Court, the Congress, and among voters as Brazilians prepare for the run-off vote on 25 October.",
+      "“We’re hoping the process will find a different outcome,” said Albert Simehnson , Deputy Chief Executive Officer at Super Technologies , the company behind one of Brazil’s top betting brands, Superbet , at the SBC Summit in Lisbon last week."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/industry-stakeholders-join-forces-for-first-africa-safer-gambling-week-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/industry-stakeholders-join-forces-for-first-africa-safer-gambling-week-2026/data.json",
+  "title": "Industry stakeholders join forces for first Africa Safer Gambling Week — CryptoCasinoMedia",
+  "description": "Africa’s gambling sector is stepping up its focus on player protection with the launch of a continent-wide safer gambling initiative.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/aia-asgw-main-date-x-scaled-e1788797119582.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/industry-stakeholders-join-forces-for-first-africa-safer-gambling-week-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Industry stakeholders join forces for first Africa Safer Gambling Week",
+        "description": "Africa’s gambling sector is stepping up its focus on player protection with the launch of a continent-wide safer gambling initiative.",
+        "datePublished": "2026-09-08T08:19:20Z",
+        "dateModified": "2026-09-08T08:19:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/industry-stakeholders-join-forces-for-first-africa-safer-gambling-week-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/aia-asgw-main-date-x-scaled-e1788797119582.jpg?v=3",
+          "caption": "Industry stakeholders join forces for first Africa Safer Gambling Week",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The African iGaming Alliance (AiA) has launched the maiden Africa Safer Gambling Week, aimed at promoting player protection across the continent. Starting on Monday, the initiative brings together stakeholders in Africa, including regulators and industry associations. The Africa Safer Gambling Week will be held annually. The initiative is based around a core objective of ensuring the growth of the gambling sector in Africa runs alongside “effective consumer protection, responsible gambling practices and greater public awareness”. Under the campaign banner #PlaySafeAfrica, each day of this week will focus on a specific aspect of safer gambling. These include responsible gambling, personal limits and the prevention of underage gambling. The week will feature a coordinated programme of engagement between regulators and the industry, as well as public education and digital awareness activities. Peter Kesitilwe, CEO of the AiA, said the industry’s growth must be matched by a stronger focus on player protection, highlighting the need for greater collaboration between regulators and operators.",
+        "dateline": "2026-09-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The African iGaming Alliance (AiA) has launched the maiden Africa Safer Gambling Week, aimed at promoting player protection across the continent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Starting on Monday, the initiative brings together stakeholders in Africa, including regulators and industry associations. The Africa Safer Gambling Week will be held annually."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Industry stakeholders join forces for first Africa Safer Gambling Week",
+            "item": "https://cryptocasinomedia.com/press-releases/industry-stakeholders-join-forces-for-first-africa-safer-gambling-week-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74584375",
+    "slug": "industry-stakeholders-join-forces-for-first-africa-safer-gambling-week-2026",
+    "title": "Industry stakeholders join forces for first Africa Safer Gambling Week",
+    "publishedAt": "2026-09-08T08:19:20Z",
+    "modifiedAt": "2026-09-08T08:19:20Z",
+    "dateline": "2026-09-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/responsible-gambling/industry-stakeholders-aia-africa-safer-gambling-week/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/aia-asgw-main-date-x-scaled-e1788797119582.jpg?v=3",
+    "excerpt": "Africa’s gambling sector is stepping up its focus on player protection with the launch of a continent-wide safer gambling initiative.",
+    "lede": "The African iGaming Alliance (AiA) has launched the maiden Africa Safer Gambling Week, aimed at promoting player protection across the continent.",
+    "body": [
+      "The African iGaming Alliance (AiA) has launched the maiden Africa Safer Gambling Week, aimed at promoting player protection across the continent.",
+      "Starting on Monday, the initiative brings together stakeholders in Africa, including regulators and industry associations. The Africa Safer Gambling Week will be held annually.",
+      "The initiative is based around a core objective of ensuring the growth of the gambling sector in Africa runs alongside “effective consumer protection, responsible gambling practices and greater public awareness”.",
+      "Under the campaign banner #PlaySafeAfrica, each day of this week will focus on a specific aspect of safer gambling. These include responsible gambling, personal limits and the prevention of underage gambling.",
+      "The week will feature a coordinated programme of engagement between regulators and the industry, as well as public education and digital awareness activities.",
+      "Peter Kesitilwe, CEO of the AiA, said the industry’s growth must be matched by a stronger focus on player protection, highlighting the need for greater collaboration between regulators and operators."
+    ]
+  }
+}

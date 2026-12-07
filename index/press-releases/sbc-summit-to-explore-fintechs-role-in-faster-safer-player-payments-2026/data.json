@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-to-explore-fintechs-role-in-faster-safer-player-payments-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-to-explore-fintechs-role-in-faster-safer-player-payments-2026/data.json",
+  "title": "SBC Summit to explore fintech’s role in faster, safer player payments — CryptoCasinoMedia",
+  "description": "SBC Summit will place the technologies transforming payments, compliance and player experiences under the spotlight with a dedicated Fintech conference track, taking place on Tuesday, 29 September. Bringing together operators, payment providers, fintech specia",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Summit-fintech-track.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-to-explore-fintechs-role-in-faster-safer-player-payments-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit to explore fintech’s role in faster, safer player payments",
+        "description": "SBC Summit will place the technologies transforming payments, compliance and player experiences under the spotlight with a dedicated Fintech conference track, taking place on Tuesday, 29 September. Bringing together operators, payment providers, fintech specia",
+        "datePublished": "2026-07-09T09:39:57Z",
+        "dateModified": "2026-07-09T09:39:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-to-explore-fintechs-role-in-faster-safer-player-payments-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Summit-fintech-track.jpg?v=3",
+          "caption": "SBC Summit to explore fintech’s role in faster, safer player payments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "SBC Summit will place the technologies transforming payments, compliance and player experiences under the spotlight with a dedicated Fintech conference track, taking place on Tuesday, 29 September. Bringing together operators, payment providers, fintech specialists and compliance experts, the track will explore how businesses can modernise payment infrastructure, navigate evolving regulation, strengthen fraud prevention, improve digital identity and verification, and leverage fintech to support responsible gambling. The Fintech track forms part of the dedicated Payment Expert Summit stage , alongside specialist tracks on AML & Compliance (Wednesday, 30 September) and Crypto & Blockchain (Thursday, 1 October). “Fintech is now influencing almost every stage of the player journey, from how players are onboarded and verified to how operators manage compliance, prevent fraud and support responsible gambling,” said Rasmus Sojmark , Founder and CEO of SBC. “As these technologies continue to evolve, operators have an opportunity to deliver experiences that are faster, more seamless and more secure, while strengthening compliance and player protection. “The Fintech track brings together the operators, payment providers and technology specialists driving that transformation, offering practical insights delegates can apply within their own businesses.”",
+        "dateline": "2026-07-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit will place the technologies transforming payments, compliance and player experiences under the spotlight with a dedicated Fintech conference track, taking place on Tuesday, 29 September."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bringing together operators, payment providers, fintech specialists and compliance experts, the track will explore how businesses can modernise payment infrastructure, navigate evolving regulation, strengthen fraud prevention, improve digital identity and verification, and leverage fintech to support responsible gambling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit to explore fintech’s role in faster, safer player payments",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-to-explore-fintechs-role-in-faster-safer-player-payments-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77329741",
+    "slug": "sbc-summit-to-explore-fintechs-role-in-faster-safer-player-payments-2026",
+    "title": "SBC Summit to explore fintech’s role in faster, safer player payments",
+    "publishedAt": "2026-07-09T09:39:57Z",
+    "modifiedAt": "2026-07-09T09:39:57Z",
+    "dateline": "2026-07-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/latestnews/2026/07/09/sbc-summit-fintech/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Summit-fintech-track.jpg?v=3",
+    "excerpt": "SBC Summit will place the technologies transforming payments, compliance and player experiences under the spotlight with a dedicated Fintech conference track, taking place on Tuesday, 29 September. Bringing together operators, payment providers, fintech specia",
+    "lede": "SBC Summit will place the technologies transforming payments, compliance and player experiences under the spotlight with a dedicated Fintech conference track, taking place on Tuesday, 29 September.",
+    "body": [
+      "SBC Summit will place the technologies transforming payments, compliance and player experiences under the spotlight with a dedicated Fintech conference track, taking place on Tuesday, 29 September.",
+      "Bringing together operators, payment providers, fintech specialists and compliance experts, the track will explore how businesses can modernise payment infrastructure, navigate evolving regulation, strengthen fraud prevention, improve digital identity and verification, and leverage fintech to support responsible gambling.",
+      "The Fintech track forms part of the dedicated Payment Expert Summit stage , alongside specialist tracks on AML & Compliance (Wednesday, 30 September) and Crypto & Blockchain (Thursday, 1 October).",
+      "“Fintech is now influencing almost every stage of the player journey, from how players are onboarded and verified to how operators manage compliance, prevent fraud and support responsible gambling,” said Rasmus Sojmark , Founder and CEO of SBC.",
+      "“As these technologies continue to evolve, operators have an opportunity to deliver experiences that are faster, more seamless and more secure, while strengthening compliance and player protection.",
+      "“The Fintech track brings together the operators, payment providers and technology specialists driving that transformation, offering practical insights delegates can apply within their own businesses.”"
+    ]
+  }
+}

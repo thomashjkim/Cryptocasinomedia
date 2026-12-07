@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iconic21-launches-gravity-poker-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iconic21-launches-gravity-poker-2026/data.json",
+  "title": "ICONIC21 launches Gravity Poker — CryptoCasinoMedia",
+  "description": "The new addition to ICONIC21’s flagship Gravity Series combines Texas Hold’em poker with dynamic multipliers of up to 1,000x and side-bet rewards.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/ICONIC21-Gravity-Poker.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iconic21-launches-gravity-poker-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ICONIC21 launches Gravity Poker",
+        "description": "The new addition to ICONIC21’s flagship Gravity Series combines Texas Hold’em poker with dynamic multipliers of up to 1,000x and side-bet rewards.",
+        "datePublished": "2026-10-22T10:53:56Z",
+        "dateModified": "2026-10-22T10:53:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iconic21-launches-gravity-poker-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/ICONIC21-Gravity-Poker.jpg?v=3",
+          "caption": "ICONIC21 launches Gravity Poker",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The new addition to ICONIC21’s flagship Gravity Series combines Texas Hold’em poker with dynamic multipliers of up to 1,000x and side-bet rewards. Press release.- ICONIC21 has launched Gravity Poker , a new live casino title that combines the familiar structure of Texas Hold’em with random multipliers and side-bet mechanics designed to increase entertainment. The game pits players directly against the dealer rather than one another. Each participant receives two hole cards and aims to build the strongest five-card poker hand using five community cards and two hole cards. After the flop is dealt, players choose either to continue with a Call bet or fold, creating a straightforward decision point while retaining the strategic appeal of poker. Gravity Poker introduces two optional side bets, AA+ and The Pocket , which are settled independently of the main game. AA+ rewards players based on the strength of their Hole and Flop cards. The Pocket focuses solely on the first two hole cards, offering payouts for combinations including pairs, blackjack and other qualifying hands. The Pocket creates an additional layer of anticipation from the very start of each round, rewarding qualifying combinations such as pairs and blackjack. By turning the opening deal into a standalone winning opportunity, the feature adds instant excitement and gives players another way to capitalise on a strong hand before the main game unfolds. A key feature of the game is its random multiplier system. Before each round, a qualifying side-bet outcome is selected and assigned a multiplier ranging from 10x to 1,000x . Players holding the highlighted winning combination receive the boosted payout if that outcome wins in the game, creating the possibility of significant returns from a single hand.",
+        "dateline": "2026-10-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new addition to ICONIC21’s flagship Gravity Series combines Texas Hold’em poker with dynamic multipliers of up to 1,000x and side-bet rewards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- ICONIC21 has launched Gravity Poker , a new live casino title that combines the familiar structure of Texas Hold’em with random multipliers and side-bet mechanics designed to increase entertainment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ICONIC21 launches Gravity Poker",
+            "item": "https://cryptocasinomedia.com/press-releases/iconic21-launches-gravity-poker-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86475901",
+    "slug": "iconic21-launches-gravity-poker-2026",
+    "title": "ICONIC21 launches Gravity Poker",
+    "publishedAt": "2026-10-22T10:53:56Z",
+    "modifiedAt": "2026-10-22T10:53:56Z",
+    "dateline": "2026-10-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/gravity-poker-iconic21-live-casino",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/ICONIC21-Gravity-Poker.jpg?v=3",
+    "excerpt": "The new addition to ICONIC21’s flagship Gravity Series combines Texas Hold’em poker with dynamic multipliers of up to 1,000x and side-bet rewards.",
+    "lede": "The new addition to ICONIC21’s flagship Gravity Series combines Texas Hold’em poker with dynamic multipliers of up to 1,000x and side-bet rewards.",
+    "body": [
+      "The new addition to ICONIC21’s flagship Gravity Series combines Texas Hold’em poker with dynamic multipliers of up to 1,000x and side-bet rewards.",
+      "Press release.- ICONIC21 has launched Gravity Poker , a new live casino title that combines the familiar structure of Texas Hold’em with random multipliers and side-bet mechanics designed to increase entertainment.",
+      "The game pits players directly against the dealer rather than one another. Each participant receives two hole cards and aims to build the strongest five-card poker hand using five community cards and two hole cards. After the flop is dealt, players choose either to continue with a Call bet or fold, creating a straightforward decision point while retaining the strategic appeal of poker.",
+      "Gravity Poker introduces two optional side bets, AA+ and The Pocket , which are settled independently of the main game. AA+ rewards players based on the strength of their Hole and Flop cards. The Pocket focuses solely on the first two hole cards, offering payouts for combinations including pairs, blackjack and other qualifying hands.",
+      "The Pocket creates an additional layer of anticipation from the very start of each round, rewarding qualifying combinations such as pairs and blackjack. By turning the opening deal into a standalone winning opportunity, the feature adds instant excitement and gives players another way to capitalise on a strong hand before the main game unfolds.",
+      "A key feature of the game is its random multiplier system. Before each round, a qualifying side-bet outcome is selected and assigned a multiplier ranging from 10x to 1,000x . Players holding the highlighted winning combination receive the boosted payout if that outcome wins in the game, creating the possibility of significant returns from a single hand."
+    ]
+  }
+}

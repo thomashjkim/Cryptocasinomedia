@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evers-signs-wisconsin-online-sports-betting-bill-into-law-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evers-signs-wisconsin-online-sports-betting-bill-into-law-2026/data.json",
+  "title": "Evers Signs Wisconsin Online Sports Betting Bill Into Law — CryptoCasinoMedia",
+  "description": "Governor previously expressed concerns about equity among state’s tribal nations Wisconsin will soon join 32 other states and the District of Columbia in allowing online sports betting statewide after Gov. Tony Evers signed Assembly Bill 601 into law Thursday.",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Evers_Bill1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evers-signs-wisconsin-online-sports-betting-bill-into-law-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Evers Signs Wisconsin Online Sports Betting Bill Into Law",
+        "description": "Governor previously expressed concerns about equity among state’s tribal nations Wisconsin will soon join 32 other states and the District of Columbia in allowing online sports betting statewide after Gov. Tony Evers signed Assembly Bill 601 into law Thursday.",
+        "datePublished": "2026-04-09T21:36:43Z",
+        "dateModified": "2026-04-09T21:36:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evers-signs-wisconsin-online-sports-betting-bill-into-law-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Evers_Bill1200.jpg?v=3",
+          "caption": "Evers Signs Wisconsin Online Sports Betting Bill Into Law",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Governor previously expressed concerns about equity among state’s tribal nations Wisconsin will soon join 32 other states and the District of Columbia in allowing online sports betting statewide after Gov. Tony Evers signed Assembly Bill 601 into law Thursday. The bill allows Wisconsin’s tribal nations to offer online sports betting. Anyone aged 21 or older in Kenosha to Superior will be able to access a wagering app that’s connected to a gaming server located on one of the 11 federally recognized tribes based in the state. His decision comes after the Democratic state executive had a week to consider the bill. The Wisconsin leader had expressed concerns about tribal unity and equity before announcing his decision. This bill means a broader collection of Tribal Nations in Wisconsin could reap the benefits of increased gaming revenues,” he said in a two-page statement. “Statewide mobile events or sports wagering could present an opportunity to help level the playing field to ensure every Tribal Nation in Wisconsin can benefit from the increased revenues. This is important.” When exactly online wagering will go live in Wisconsin remains to be seen. Tribes will need to rework their gaming compacts with the state, and the U.S. Department of the Interior must approve them as well.",
+        "dateline": "2026-04-09 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Governor previously expressed concerns about equity among state’s tribal nations"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wisconsin will soon join 32 other states and the District of Columbia in allowing online sports betting statewide after Gov. Tony Evers signed Assembly Bill 601 into law Thursday."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Evers Signs Wisconsin Online Sports Betting Bill Into Law",
+            "item": "https://cryptocasinomedia.com/press-releases/evers-signs-wisconsin-online-sports-betting-bill-into-law-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85240110",
+    "slug": "evers-signs-wisconsin-online-sports-betting-bill-into-law-2026",
+    "title": "Evers Signs Wisconsin Online Sports Betting Bill Into Law",
+    "publishedAt": "2026-04-09T21:36:43Z",
+    "modifiedAt": "2026-04-09T21:36:43Z",
+    "dateline": "2026-04-09 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/153320/wisconsin-online-sports-betting-bill-signed-into-law",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Evers_Bill1200.jpg?v=3",
+    "excerpt": "Governor previously expressed concerns about equity among state’s tribal nations Wisconsin will soon join 32 other states and the District of Columbia in allowing online sports betting statewide after Gov. Tony Evers signed Assembly Bill 601 into law Thursday.",
+    "lede": "Governor previously expressed concerns about equity among state’s tribal nations",
+    "body": [
+      "Governor previously expressed concerns about equity among state’s tribal nations",
+      "Wisconsin will soon join 32 other states and the District of Columbia in allowing online sports betting statewide after Gov. Tony Evers signed Assembly Bill 601 into law Thursday.",
+      "The bill allows Wisconsin’s tribal nations to offer online sports betting. Anyone aged 21 or older in Kenosha to Superior will be able to access a wagering app that’s connected to a gaming server located on one of the 11 federally recognized tribes based in the state.",
+      "His decision comes after the Democratic state executive had a week to consider the bill. The Wisconsin leader had expressed concerns about tribal unity and equity before announcing his decision.",
+      "This bill means a broader collection of Tribal Nations in Wisconsin could reap the benefits of increased gaming revenues,” he said in a two-page statement. “Statewide mobile events or sports wagering could present an opportunity to help level the playing field to ensure every Tribal Nation in Wisconsin can benefit from the increased revenues. This is important.”",
+      "When exactly online wagering will go live in Wisconsin remains to be seen. Tribes will need to rework their gaming compacts with the state, and the U.S. Department of the Interior must approve them as well."
+    ]
+  }
+}

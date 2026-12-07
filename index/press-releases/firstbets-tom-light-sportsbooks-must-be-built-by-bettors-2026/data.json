@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/data.json",
+  "title": "FIRST.bet’s Tom Light: sportsbooks must be built by bettors — CryptoCasinoMedia",
+  "description": "The last two years have been a whirlwind for Tom Light. Following success with SBTech, he launched FIRST.bet. Since then, he has rarely looked back. The sportsbook provider has quickly cemented itself as one of the leading providers of sportsbook solutions acr",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FIRST.bet’s Tom Light: sportsbooks must be built by bettors",
+        "description": "The last two years have been a whirlwind for Tom Light. Following success with SBTech, he launched FIRST.bet. Since then, he has rarely looked back. The sportsbook provider has quickly cemented itself as one of the leading providers of sportsbook solutions acr",
+        "datePublished": "2026-10-21T09:30:00Z",
+        "dateModified": "2026-10-21T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+          "caption": "FIRST.bet’s Tom Light: sportsbooks must be built by bettors",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The last two years have been a whirlwind for Tom Light . Following success with SBTech , he launched FIRST.bet . Since then, he has rarely looked back. The sportsbook provider has quickly cemented itself as one of the leading providers of sportsbook solutions across Latin America and Brazil , and now has its sights set on Europe and Africa. SBC News paid a visit to FIRST.bet ’s stand at SBC Summit 2026 to chat with Light about the development of the company in its first two years, how the product portfolio has positioned it as a go-to partner for many, and what the coming years look like for FIRST.bet. Most B2B companies begin by analysing the competition, finding a niche and aggressively filling the gap. While FIRST.bet has certainly gone down that path since launching, Light explained that it differentiated itself from others early on. He noted that he doesn’t look up to other B2B providers, but instead draws inspiration from some of the biggest B2C operators in the world like DraftKings, Betano and bet365. That’s why, Light said, it was crucial that former DraftKings SVP and former SBTech colleague Ian Bradley joined FIRST.bet as co-CEO .",
+        "dateline": "2026-10-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The last two years have been a whirlwind for Tom Light . Following success with SBTech , he launched FIRST.bet . Since then, he has rarely looked back."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The sportsbook provider has quickly cemented itself as one of the leading providers of sportsbook solutions across Latin America and Brazil , and now has its sights set on Europe and Africa."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FIRST.bet’s Tom Light: sportsbooks must be built by bettors",
+            "item": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-570934",
+    "slug": "firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026",
+    "title": "FIRST.bet’s Tom Light: sportsbooks must be built by bettors",
+    "publishedAt": "2026-10-21T09:30:00Z",
+    "modifiedAt": "2026-10-21T09:30:00Z",
+    "dateline": "2026-10-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/10/21/first-bet-tom-light-sportsbook-interview/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+    "excerpt": "The last two years have been a whirlwind for Tom Light. Following success with SBTech, he launched FIRST.bet. Since then, he has rarely looked back. The sportsbook provider has quickly cemented itself as one of the leading providers of sportsbook solutions acr",
+    "lede": "The last two years have been a whirlwind for Tom Light . Following success with SBTech , he launched FIRST.bet . Since then, he has rarely looked back.",
+    "body": [
+      "The last two years have been a whirlwind for Tom Light . Following success with SBTech , he launched FIRST.bet . Since then, he has rarely looked back.",
+      "The sportsbook provider has quickly cemented itself as one of the leading providers of sportsbook solutions across Latin America and Brazil , and now has its sights set on Europe and Africa.",
+      "SBC News paid a visit to FIRST.bet ’s stand at SBC Summit 2026 to chat with Light about the development of the company in its first two years, how the product portfolio has positioned it as a go-to partner for many, and what the coming years look like for FIRST.bet.",
+      "Most B2B companies begin by analysing the competition, finding a niche and aggressively filling the gap. While FIRST.bet has certainly gone down that path since launching, Light explained that it differentiated itself from others early on.",
+      "He noted that he doesn’t look up to other B2B providers, but instead draws inspiration from some of the biggest B2C operators in the world like DraftKings, Betano and bet365.",
+      "That’s why, Light said, it was crucial that former DraftKings SVP and former SBTech colleague Ian Bradley joined FIRST.bet as co-CEO ."
+    ]
+  }
+}

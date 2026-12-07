@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/churchill-downs-casino-sues-to-block-maine-igaming-monopoly-law-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/churchill-downs-casino-sues-to-block-maine-igaming-monopoly-law-2026/data.json",
+  "title": "Churchill Downs Casino Sues to Block Maine iGaming ‘Monopoly’ Law — CryptoCasinoMedia",
+  "description": "Two weeks after becoming law, Maine’s statute granting iGaming rights to tribal nations faces a legal challenge from a commercial casino located in the Pine Tree State. The Oxford Casino Hotel filed a lawsuit against the state late last week in U.S. District C",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Flag-of-Maine.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/churchill-downs-casino-sues-to-block-maine-igaming-monopoly-law-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Churchill Downs Casino Sues to Block Maine iGaming ‘Monopoly’ Law",
+        "description": "Two weeks after becoming law, Maine’s statute granting iGaming rights to tribal nations faces a legal challenge from a commercial casino located in the Pine Tree State. The Oxford Casino Hotel filed a lawsuit against the state late last week in U.S. District C",
+        "datePublished": "2026-01-28T01:50:08Z",
+        "dateModified": "2026-01-28T01:50:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/churchill-downs-casino-sues-to-block-maine-igaming-monopoly-law-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Flag-of-Maine.jpg?v=3",
+          "caption": "Churchill Downs Casino Sues to Block Maine iGaming ‘Monopoly’ Law",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Two weeks after becoming law, Maine’s statute granting iGaming rights to tribal nations faces a legal challenge from a commercial casino located in the Pine Tree State. The Oxford Casino Hotel filed a lawsuit against the state late last week in U.S. District Court . It wants to block Maine from enforcing LD 1164 , a bill state legislators passed last year and Gov. Janet Mills allowed to become law without her signature on Jan. 11. Called “An Act to Create Economic Opportunity for the Wabanaki Nations,” the Maine law allows each of the four recognized tribes to offer online gaming. In the 19-page complaint, the Oxford Casino called LD 1164 “The Monopoly Law” and said it violates both the state and U.S. constitutions. If allowed to stand, the Maine iGaming law will cause harm to both the casinio and state . The suit noted Maine received $40 million in taxes from the casino last year. The complaint also cites a study by The Innovation Group that found brick-and-mortar casinos saw their revenues drop by 16% in states with iGaming . Based on that report, the suit alleges that will lead to nearly 380 lost jobs, $22 million in lost wages, and a total economic impact of $60 million to the state’s economy . Promoting iGaming through race-based preferences deals a gut-wrenching blow to Maine businesses like Oxford Casino that have heavily invested in the State and its people,” the lawsuit states.",
+        "dateline": "2026-01-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two weeks after becoming law, Maine’s statute granting iGaming rights to tribal nations faces a legal challenge from a commercial casino located in the Pine Tree State."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Oxford Casino Hotel filed a lawsuit against the state late last week in U.S. District Court . It wants to block Maine from enforcing LD 1164 , a bill state legislators passed last year and Gov. Janet Mills allowed to become law without her signature on Jan. 11."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Churchill Downs Casino Sues to Block Maine iGaming ‘Monopoly’ Law",
+            "item": "https://cryptocasinomedia.com/press-releases/churchill-downs-casino-sues-to-block-maine-igaming-monopoly-law-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62714667",
+    "slug": "churchill-downs-casino-sues-to-block-maine-igaming-monopoly-law-2026",
+    "title": "Churchill Downs Casino Sues to Block Maine iGaming ‘Monopoly’ Law",
+    "publishedAt": "2026-01-28T01:50:08Z",
+    "modifiedAt": "2026-01-28T01:50:08Z",
+    "dateline": "2026-01-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/106978/churchill-downs-casino-sues-to-block-maine-igaming-monopoly-law",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Flag-of-Maine.jpg?v=3",
+    "excerpt": "Two weeks after becoming law, Maine’s statute granting iGaming rights to tribal nations faces a legal challenge from a commercial casino located in the Pine Tree State. The Oxford Casino Hotel filed a lawsuit against the state late last week in U.S. District C",
+    "lede": "Two weeks after becoming law, Maine’s statute granting iGaming rights to tribal nations faces a legal challenge from a commercial casino located in the Pine Tree State.",
+    "body": [
+      "Two weeks after becoming law, Maine’s statute granting iGaming rights to tribal nations faces a legal challenge from a commercial casino located in the Pine Tree State.",
+      "The Oxford Casino Hotel filed a lawsuit against the state late last week in U.S. District Court . It wants to block Maine from enforcing LD 1164 , a bill state legislators passed last year and Gov. Janet Mills allowed to become law without her signature on Jan. 11.",
+      "Called “An Act to Create Economic Opportunity for the Wabanaki Nations,” the Maine law allows each of the four recognized tribes to offer online gaming.",
+      "In the 19-page complaint, the Oxford Casino called LD 1164 “The Monopoly Law” and said it violates both the state and U.S. constitutions. If allowed to stand, the Maine iGaming law will cause harm to both the casinio and state . The suit noted Maine received $40 million in taxes from the casino last year.",
+      "The complaint also cites a study by The Innovation Group that found brick-and-mortar casinos saw their revenues drop by 16% in states with iGaming . Based on that report, the suit alleges that will lead to nearly 380 lost jobs, $22 million in lost wages, and a total economic impact of $60 million to the state’s economy .",
+      "Promoting iGaming through race-based preferences deals a gut-wrenching blow to Maine businesses like Oxford Casino that have heavily invested in the State and its people,” the lawsuit states."
+    ]
+  }
+}

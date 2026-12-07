@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/data.json",
+  "title": "Arizona tribal casinos contribute $47.6m to state funds in Q1 — CryptoCasinoMedia",
+  "description": "Tribal gaming contributions to the Arizona Benefits Fund increased 2.9 per cent year over year.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/48f80ee4-e331-4bc8-8d59-025059e8ef2b.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Arizona tribal casinos contribute $47.6m to state funds in Q1",
+        "description": "Tribal gaming contributions to the Arizona Benefits Fund increased 2.9 per cent year over year.",
+        "datePublished": "2026-09-22T15:13:00Z",
+        "dateModified": "2026-09-22T15:13:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/48f80ee4-e331-4bc8-8d59-025059e8ef2b.jpg?v=3",
+          "caption": "Arizona tribal casinos contribute $47.6m to state funds in Q1",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Tribal gaming contributions to the Arizona Benefits Fund increased 2.9 per cent year over year. U.S.- The Arizona Department of Gaming (ADG) has reported that tribal gaming in Arizona generated $47.6m in contributions to state funds during the first quarter of Fiscal Year 2027 . That’s a rise of 2.9 per cent from the same period a year earlier. The Arizona Benefits Fund receives 88 per cent of tribal gaming contributions. During the quarter, US$ 23.7m went to education while trauma and emergency services were allocated $11.9m. The ADG received $4.3m for operating costs, while the Arizona Wildlife Conservation Fund and Tourism Fund each received $3.4m. A further $951,828 was allocated to problem gambling education, treatment and prevention. The remaining 12 per cent of tribal gaming contributions is distributed by tribes to cities, towns and counties of their choice. These funds support community services and public safety programs for local governments. The state currently has 26 Class III casinos , which are regulated by the ADG in partnership with Arizona tribes. See also: IGT appoints Adam Chibib as chief financial officer",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tribal gaming contributions to the Arizona Benefits Fund increased 2.9 per cent year over year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Arizona Department of Gaming (ADG) has reported that tribal gaming in Arizona generated $47.6m in contributions to state funds during the first quarter of Fiscal Year 2027 . That’s a rise of 2.9 per cent from the same period a year earlier."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Arizona tribal casinos contribute $47.6m to state funds in Q1",
+            "item": "https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86834650",
+    "slug": "arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026",
+    "title": "Arizona tribal casinos contribute $47.6m to state funds in Q1",
+    "publishedAt": "2026-09-22T15:13:00Z",
+    "modifiedAt": "2026-09-22T15:13:00Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/arizona-tribal-casinos-contribute-us-47-6-m-to-state-funds-in-q1-fy2027",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/48f80ee4-e331-4bc8-8d59-025059e8ef2b.jpg?v=3",
+    "excerpt": "Tribal gaming contributions to the Arizona Benefits Fund increased 2.9 per cent year over year.",
+    "lede": "Tribal gaming contributions to the Arizona Benefits Fund increased 2.9 per cent year over year.",
+    "body": [
+      "Tribal gaming contributions to the Arizona Benefits Fund increased 2.9 per cent year over year.",
+      "U.S.- The Arizona Department of Gaming (ADG) has reported that tribal gaming in Arizona generated $47.6m in contributions to state funds during the first quarter of Fiscal Year 2027 . That’s a rise of 2.9 per cent from the same period a year earlier.",
+      "The Arizona Benefits Fund receives 88 per cent of tribal gaming contributions. During the quarter, US$ 23.7m went to education while trauma and emergency services were allocated $11.9m. The ADG received $4.3m for operating costs, while the Arizona Wildlife Conservation Fund and Tourism Fund each received $3.4m. A further $951,828 was allocated to problem gambling education, treatment and prevention.",
+      "The remaining 12 per cent of tribal gaming contributions is distributed by tribes to cities, towns and counties of their choice. These funds support community services and public safety programs for local governments. The state currently has 26 Class III casinos , which are regulated by the ADG in partnership with Arizona tribes.",
+      "See also: IGT appoints Adam Chibib as chief financial officer"
+    ]
+  }
+}

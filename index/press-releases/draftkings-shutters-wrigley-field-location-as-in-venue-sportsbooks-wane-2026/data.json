@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-shutters-wrigley-field-location-as-in-venue-sportsbooks-wane-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-shutters-wrigley-field-location-as-in-venue-sportsbooks-wane-2026/data.json",
+  "title": "DraftKings Shutters Wrigley Field Location as In-Venue Sportsbooks Wane — CryptoCasinoMedia",
+  "description": "Never able to gain traction as a retail sportsbook in the digital age, DraftKings’ Wrigleyville location has closed for good. The era of the in-venue sportsbook (if there ever really was one) drew closer to an end on Monday with DraftKings announcing it would ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/draftkings-sportsbook-wrigley-brant-james-1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-shutters-wrigley-field-location-as-in-venue-sportsbooks-wane-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings Shutters Wrigley Field Location as In-Venue Sportsbooks Wane",
+        "description": "Never able to gain traction as a retail sportsbook in the digital age, DraftKings’ Wrigleyville location has closed for good. The era of the in-venue sportsbook (if there ever really was one) drew closer to an end on Monday with DraftKings announcing it would ",
+        "datePublished": "2026-05-18T18:03:25Z",
+        "dateModified": "2026-05-18T18:03:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-shutters-wrigley-field-location-as-in-venue-sportsbooks-wane-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/draftkings-sportsbook-wrigley-brant-james-1200.jpg?v=3",
+          "caption": "DraftKings Shutters Wrigley Field Location as In-Venue Sportsbooks Wane",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Never able to gain traction as a retail sportsbook in the digital age, DraftKings’ Wrigleyville location has closed for good. The era of the in-venue sportsbook (if there ever really was one) drew closer to an end on Monday with DraftKings announcing it would close its unprofitable outlet attached to Wrigley Field . The news was first reported by The Chicago Tribune . Launched two years ago, the green-slathered DraftKings space at the northwest corner of Addison Street and Sheffield Avenue was a perfectly serviceable sports pub with copious televisions and grub by the plateful, but it never succeeded as a sportsbook, with just a few kiosks and ticket writers available. Even then, they were sparsely used, thanks largely to legal sports betting being available in Illinois on mobile phones. Sports betting operators pay an effective tax rate as high as about 50% in Illinois. The state levies a progressive tax of 20-40% on gambling revenues plus a per wager tax of 25 cents on the first 20 million wagers and 50 cents thereafter, and the city of Chicago layers a 10.25% tax on net revenue. There were not enough wings and pretzels on the North Side to make the place worth it. “While we are proud of what we have built alongside the Chicago Cubs , we are taking a more focused approach to where we invest in the state. The cost of operating in Illinois, including its high tax structure, makes it more difficult to justify continued investment in a standalone retail sportsbook. We remain committed to serving our mobile sportsbook customers.”",
+        "dateline": "2026-05-18 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never able to gain traction as a retail sportsbook in the digital age, DraftKings’ Wrigleyville location has closed for good."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The era of the in-venue sportsbook (if there ever really was one) drew closer to an end on Monday with DraftKings announcing it would close its unprofitable outlet attached to Wrigley Field ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings Shutters Wrigley Field Location as In-Venue Sportsbooks Wane",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-shutters-wrigley-field-location-as-in-venue-sportsbooks-wane-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14491490",
+    "slug": "draftkings-shutters-wrigley-field-location-as-in-venue-sportsbooks-wane-2026",
+    "title": "DraftKings Shutters Wrigley Field Location as In-Venue Sportsbooks Wane",
+    "publishedAt": "2026-05-18T18:03:25Z",
+    "modifiedAt": "2026-05-18T18:03:25Z",
+    "dateline": "2026-05-18 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/160653/draftkings-shutters-wrigley-field-location-as-in-venue-sportsbooks-wane",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/draftkings-sportsbook-wrigley-brant-james-1200.jpg?v=3",
+    "excerpt": "Never able to gain traction as a retail sportsbook in the digital age, DraftKings’ Wrigleyville location has closed for good. The era of the in-venue sportsbook (if there ever really was one) drew closer to an end on Monday with DraftKings announcing it would ",
+    "lede": "Never able to gain traction as a retail sportsbook in the digital age, DraftKings’ Wrigleyville location has closed for good.",
+    "body": [
+      "Never able to gain traction as a retail sportsbook in the digital age, DraftKings’ Wrigleyville location has closed for good.",
+      "The era of the in-venue sportsbook (if there ever really was one) drew closer to an end on Monday with DraftKings announcing it would close its unprofitable outlet attached to Wrigley Field .",
+      "The news was first reported by The Chicago Tribune .",
+      "Launched two years ago, the green-slathered DraftKings space at the northwest corner of Addison Street and Sheffield Avenue was a perfectly serviceable sports pub with copious televisions and grub by the plateful, but it never succeeded as a sportsbook, with just a few kiosks and ticket writers available. Even then, they were sparsely used, thanks largely to legal sports betting being available in Illinois on mobile phones.",
+      "Sports betting operators pay an effective tax rate as high as about 50% in Illinois. The state levies a progressive tax of 20-40% on gambling revenues plus a per wager tax of 25 cents on the first 20 million wagers and 50 cents thereafter, and the city of Chicago layers a 10.25% tax on net revenue. There were not enough wings and pretzels on the North Side to make the place worth it.",
+      "“While we are proud of what we have built alongside the Chicago Cubs , we are taking a more focused approach to where we invest in the state. The cost of operating in Illinois, including its high tax structure, makes it more difficult to justify continued investment in a standalone retail sportsbook. We remain committed to serving our mobile sportsbook customers.”"
+    ]
+  }
+}

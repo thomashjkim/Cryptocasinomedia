@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/more-than-two-dozen-prediction-market-bills-reflect-congressional-attention-no-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/more-than-two-dozen-prediction-market-bills-reflect-congressional-attention-no-2026/data.json",
+  "title": "More Than Two Dozen Prediction Market Bills Reflect Congressional Attention Not Agreement, Law Experts Say — CryptoCasinoMedia",
+  "description": "Federal lawmakers have introduced an abundance of prediction market bills. Experts say the proposals reflect growing attention to the industry rather than a consensus on regulation. Congress has introduced more than 25 prediction market bills during the curren",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/us-capitol-prediction-market-bills-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/more-than-two-dozen-prediction-market-bills-reflect-congressional-attention-no-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "More Than Two Dozen Prediction Market Bills Reflect Congressional Attention Not Agreement, Law Experts Say",
+        "description": "Federal lawmakers have introduced an abundance of prediction market bills. Experts say the proposals reflect growing attention to the industry rather than a consensus on regulation. Congress has introduced more than 25 prediction market bills during the curren",
+        "datePublished": "2026-06-26T15:02:00Z",
+        "dateModified": "2026-06-26T15:02:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/more-than-two-dozen-prediction-market-bills-reflect-congressional-attention-no-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/us-capitol-prediction-market-bills-.jpg?v=3",
+          "caption": "More Than Two Dozen Prediction Market Bills Reflect Congressional Attention Not Agreement, Law Experts Say",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Federal lawmakers have introduced an abundance of prediction market bills. Experts say the proposals reflect growing attention to the industry rather than a consensus on regulation. Congress has introduced more than 25 prediction market bills during the current session, yet lawmakers remain far from agreeing on how the industry should be regulated. The proposals range from outright bans on sports-event contracts to measures targeting insider trading, restricting trading by public officials, strengthening consumer protections, and establishing broader federal regulatory frameworks. Despite the high number of proposals , only one bill has advanced beyond introduction. Earlier this week, the House Appropriations Committee voted 5-4 to advance the Stop Lawmakers From Predicting Act. At first glance, the volume of legislation suggests Congress is building momentum toward federal regulation. However, according to Joshua Huder , congressional scholar and senior fellow at the Government Affairs Institute at Georgetown University, and gambling law expert and author I. Nelson Rose , the picture is more complicated. Rather than signaling consensus on prediction market regulation, the bills reflect two parallel developments: lawmakers increasingly believe the growing sector requires congressional attention, but they remain divided over how prediction markets should be classified and regulated.",
+        "dateline": "2026-06-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Federal lawmakers have introduced an abundance of prediction market bills. Experts say the proposals reflect growing attention to the industry rather than a consensus on regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Congress has introduced more than 25 prediction market bills during the current session, yet lawmakers remain far from agreeing on how the industry should be regulated."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "More Than Two Dozen Prediction Market Bills Reflect Congressional Attention Not Agreement, Law Experts Say",
+            "item": "https://cryptocasinomedia.com/press-releases/more-than-two-dozen-prediction-market-bills-reflect-congressional-attention-no-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43012878",
+    "slug": "more-than-two-dozen-prediction-market-bills-reflect-congressional-attention-no-2026",
+    "title": "More Than Two Dozen Prediction Market Bills Reflect Congressional Attention Not Agreement, Law Experts Say",
+    "publishedAt": "2026-06-26T15:02:00Z",
+    "modifiedAt": "2026-06-26T15:02:00Z",
+    "dateline": "2026-06-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168680/why-congress-introduced-more-than-25-prediction-market-bills",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/us-capitol-prediction-market-bills-.jpg?v=3",
+    "excerpt": "Federal lawmakers have introduced an abundance of prediction market bills. Experts say the proposals reflect growing attention to the industry rather than a consensus on regulation. Congress has introduced more than 25 prediction market bills during the curren",
+    "lede": "Federal lawmakers have introduced an abundance of prediction market bills. Experts say the proposals reflect growing attention to the industry rather than a consensus on regulation.",
+    "body": [
+      "Federal lawmakers have introduced an abundance of prediction market bills. Experts say the proposals reflect growing attention to the industry rather than a consensus on regulation.",
+      "Congress has introduced more than 25 prediction market bills during the current session, yet lawmakers remain far from agreeing on how the industry should be regulated.",
+      "The proposals range from outright bans on sports-event contracts to measures targeting insider trading, restricting trading by public officials, strengthening consumer protections, and establishing broader federal regulatory frameworks.",
+      "Despite the high number of proposals , only one bill has advanced beyond introduction. Earlier this week, the House Appropriations Committee voted 5-4 to advance the Stop Lawmakers From Predicting Act.",
+      "At first glance, the volume of legislation suggests Congress is building momentum toward federal regulation. However, according to Joshua Huder , congressional scholar and senior fellow at the Government Affairs Institute at Georgetown University, and gambling law expert and author I. Nelson Rose , the picture is more complicated.",
+      "Rather than signaling consensus on prediction market regulation, the bills reflect two parallel developments: lawmakers increasingly believe the growing sector requires congressional attention, but they remain divided over how prediction markets should be classified and regulated."
+    ]
+  }
+}

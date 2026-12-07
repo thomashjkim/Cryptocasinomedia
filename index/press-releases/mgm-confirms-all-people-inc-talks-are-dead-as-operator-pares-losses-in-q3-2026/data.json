@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mgm-confirms-all-people-inc-talks-are-dead-as-operator-pares-losses-in-q3-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgm-confirms-all-people-inc-talks-are-dead-as-operator-pares-losses-in-q3-2026/data.json",
+  "title": "MGM confirms all People Inc talks are dead as operator pares losses in Q3 — CryptoCasinoMedia",
+  "description": "MGM is forging ahead as an independent company, although its stock continues to decline amid Las Vegas malaise.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/06/mgm.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mgm-confirms-all-people-inc-talks-are-dead-as-operator-pares-losses-in-q3-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MGM confirms all People Inc talks are dead as operator pares losses in Q3",
+        "description": "MGM is forging ahead as an independent company, although its stock continues to decline amid Las Vegas malaise.",
+        "datePublished": "2026-10-29T00:05:49Z",
+        "dateModified": "2026-10-29T00:05:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgm-confirms-all-people-inc-talks-are-dead-as-operator-pares-losses-in-q3-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/06/mgm.jpg?v=3",
+          "caption": "MGM confirms all People Inc talks are dead as operator pares losses in Q3",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The biggest and most emphatic takeaway from MGM Resorts’ third-quarter results and conference call on Wednesday is that takeover talks between MGM and its largest shareholder, Barry Diller’s People Inc, are over, and neither company is considering acquiring the other. MGM received a blockbuster offer from People on 1 June to buy out the 74% of shares it doesn’t already own at $48.30 per share, which the operator spent months considering. Ultimately, People rescinded the offer on 23 September and reports emerged afterward that MGM could acquire People instead. That is no longer a possibility, MGM CEO Bill Hornbuckle told analysts. “We’re going to refocus on our business, the dialogue back and forth between us and People on you-buy-us, we-buy-you… we’re done, and that’s our position and that’s People’s position,” he said. On Wednesday, prior to the call, MGM announced that the two sides had agreed to an amended voting agreement. People agreed not to exceed 29.9% ownership of MGM and pledged to vote all of its shares “in accordance with the board’s recommendation in connection with a change of control transaction”, per a release . In exchange, MGM agreed “not to take defensive measures or actions designed to be adverse” to People and Diller. In Q3, MGM posted $4.2 billion in group revenue, a 1% decrease year-over-year, while group adjusted EBITDA slid 20% YoY to $403 million. The operator pared its net losses from $285 million a year ago to $17 million in the current quarter, and losses per share also shortened from $1.05 last year to $0.07 this year. MGM stock lost 2.5% in trading on Wednesday and closed at $27.27. After the takeover speculation sent shares over $50 in June, they have steadily declined since. Overall, MGM is down 25% this year and 42% over the last five.",
+        "dateline": "2026-10-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The biggest and most emphatic takeaway from MGM Resorts’ third-quarter results and conference call on Wednesday is that takeover talks between MGM and its largest shareholder, Barry Diller’s People Inc, are over, and neither company is considering acquiring the other."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MGM received a blockbuster offer from People on 1 June to buy out the 74% of shares it doesn’t already own at $48.30 per share, which the operator spent months considering. Ultimately, People rescinded the offer on 23 September and reports emerged afterward that MGM could acquire People instead. That is no longer a possibility, MGM CEO Bill Hornbuckle told analysts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MGM confirms all People Inc talks are dead as operator pares losses in Q3",
+            "item": "https://cryptocasinomedia.com/press-releases/mgm-confirms-all-people-inc-talks-are-dead-as-operator-pares-losses-in-q3-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71103268",
+    "slug": "mgm-confirms-all-people-inc-talks-are-dead-as-operator-pares-losses-in-q3-2026",
+    "title": "MGM confirms all People Inc talks are dead as operator pares losses in Q3",
+    "publishedAt": "2026-10-29T00:05:49Z",
+    "modifiedAt": "2026-10-29T00:05:49Z",
+    "dateline": "2026-10-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/mgm-pares-losses-in-q3-2026/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/06/mgm.jpg?v=3",
+    "excerpt": "MGM is forging ahead as an independent company, although its stock continues to decline amid Las Vegas malaise.",
+    "lede": "The biggest and most emphatic takeaway from MGM Resorts’ third-quarter results and conference call on Wednesday is that takeover talks between MGM and its largest shareholder, Barry Diller’s People Inc, are over, and neither company is considering acquiring the other.",
+    "body": [
+      "The biggest and most emphatic takeaway from MGM Resorts’ third-quarter results and conference call on Wednesday is that takeover talks between MGM and its largest shareholder, Barry Diller’s People Inc, are over, and neither company is considering acquiring the other.",
+      "MGM received a blockbuster offer from People on 1 June to buy out the 74% of shares it doesn’t already own at $48.30 per share, which the operator spent months considering. Ultimately, People rescinded the offer on 23 September and reports emerged afterward that MGM could acquire People instead. That is no longer a possibility, MGM CEO Bill Hornbuckle told analysts.",
+      "“We’re going to refocus on our business, the dialogue back and forth between us and People on you-buy-us, we-buy-you… we’re done, and that’s our position and that’s People’s position,” he said.",
+      "On Wednesday, prior to the call, MGM announced that the two sides had agreed to an amended voting agreement. People agreed not to exceed 29.9% ownership of MGM and pledged to vote all of its shares “in accordance with the board’s recommendation in connection with a change of control transaction”, per a release . In exchange, MGM agreed “not to take defensive measures or actions designed to be adverse” to People and Diller.",
+      "In Q3, MGM posted $4.2 billion in group revenue, a 1% decrease year-over-year, while group adjusted EBITDA slid 20% YoY to $403 million. The operator pared its net losses from $285 million a year ago to $17 million in the current quarter, and losses per share also shortened from $1.05 last year to $0.07 this year.",
+      "MGM stock lost 2.5% in trading on Wednesday and closed at $27.27. After the takeover speculation sent shares over $50 in June, they have steadily declined since. Overall, MGM is down 25% this year and 42% over the last five."
+    ]
+  }
+}

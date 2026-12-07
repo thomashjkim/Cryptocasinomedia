@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/data.json",
+  "title": "Berlin takes charge of German gambling oversight as regulations up for review — CryptoCasinoMedia",
+  "description": "A new Chairman of the Administrative Board of the German gambling regulator, the GGL, has been appointed ahead of a landmark review of the country’s gambling framework. From 1 July, Christian Hochgrebe assumed the rotating chairmanship of the Administrative Bo",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Berlin-landscape.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Berlin takes charge of German gambling oversight as regulations up for review",
+        "description": "A new Chairman of the Administrative Board of the German gambling regulator, the GGL, has been appointed ahead of a landmark review of the country’s gambling framework. From 1 July, Christian Hochgrebe assumed the rotating chairmanship of the Administrative Bo",
+        "datePublished": "2026-07-03T07:00:00Z",
+        "dateModified": "2026-07-03T07:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Berlin-landscape.jpg?v=3",
+          "caption": "Berlin takes charge of German gambling oversight as regulations up for review",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A new Chairman of the Administrative Board of the German gambling regulator, the GGL , has been appointed ahead of a landmark review of the country’s gambling framework . From 1 July, Christian Hochgrebe assumed the rotating chairmanship of the Administrative Board, succeeding Sandro Kirchner , who served during the previous term. The annual transition reflects Germany’s constitutional model, under which gambling regulation remains the responsibility of the Länder (states) rather than the federal government. Consequently, the chairmanship of the GGL Administrative Board rotates each year between representatives of the federal states, ensuring the regulator’s strategic direction reflects Germany’s cooperative system of state governance. Hochgrebe assumes the role as the GGL prepares for the statutory review of the I nterstate Treaty on Gambling (GlüStV 2021), the first comprehensive assessment of the framework since it entered into force in 2021. The review is expected to examine whether the treaty’s provisions on gambling advertising, deposit limits, customer protection obligations and wider responsible gambling measures remain fit for purpose after five years of implementation.",
+        "dateline": "2026-07-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new Chairman of the Administrative Board of the German gambling regulator, the GGL , has been appointed ahead of a landmark review of the country’s gambling framework ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From 1 July, Christian Hochgrebe assumed the rotating chairmanship of the Administrative Board, succeeding Sandro Kirchner , who served during the previous term."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Berlin takes charge of German gambling oversight as regulations up for review",
+            "item": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81638684",
+    "slug": "berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026",
+    "title": "Berlin takes charge of German gambling oversight as regulations up for review",
+    "publishedAt": "2026-07-03T07:00:00Z",
+    "modifiedAt": "2026-07-03T07:00:00Z",
+    "dateline": "2026-07-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/07/03/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Berlin-landscape.jpg?v=3",
+    "excerpt": "A new Chairman of the Administrative Board of the German gambling regulator, the GGL, has been appointed ahead of a landmark review of the country’s gambling framework. From 1 July, Christian Hochgrebe assumed the rotating chairmanship of the Administrative Bo",
+    "lede": "A new Chairman of the Administrative Board of the German gambling regulator, the GGL , has been appointed ahead of a landmark review of the country’s gambling framework .",
+    "body": [
+      "A new Chairman of the Administrative Board of the German gambling regulator, the GGL , has been appointed ahead of a landmark review of the country’s gambling framework .",
+      "From 1 July, Christian Hochgrebe assumed the rotating chairmanship of the Administrative Board, succeeding Sandro Kirchner , who served during the previous term.",
+      "The annual transition reflects Germany’s constitutional model, under which gambling regulation remains the responsibility of the Länder (states) rather than the federal government.",
+      "Consequently, the chairmanship of the GGL Administrative Board rotates each year between representatives of the federal states, ensuring the regulator’s strategic direction reflects Germany’s cooperative system of state governance.",
+      "Hochgrebe assumes the role as the GGL prepares for the statutory review of the I nterstate Treaty on Gambling (GlüStV 2021), the first comprehensive assessment of the framework since it entered into force in 2021.",
+      "The review is expected to examine whether the treaty’s provisions on gambling advertising, deposit limits, customer protection obligations and wider responsible gambling measures remain fit for purpose after five years of implementation."
+    ]
+  }
+}

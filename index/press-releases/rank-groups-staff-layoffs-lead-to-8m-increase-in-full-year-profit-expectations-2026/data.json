@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/rank-groups-staff-layoffs-lead-to-8m-increase-in-full-year-profit-expectations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/rank-groups-staff-layoffs-lead-to-8m-increase-in-full-year-profit-expectations-2026/data.json",
+  "title": "Rank Group’s staff layoffs lead to £8m increase in full-year profit expectations — CryptoCasinoMedia",
+  "description": "The Rank Group expects to report full-year underlying operating profit of at least £76m, ahead of analyst expectations, after group net gaming revenue (NGR) increased 6% to £834.1m. The operator’s latest trading update covers the 12 months to 30 June 2026, wit",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/job-losses.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/rank-groups-staff-layoffs-lead-to-8m-increase-in-full-year-profit-expectations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Rank Group’s staff layoffs lead to £8m increase in full-year profit expectations",
+        "description": "The Rank Group expects to report full-year underlying operating profit of at least £76m, ahead of analyst expectations, after group net gaming revenue (NGR) increased 6% to £834.1m. The operator’s latest trading update covers the 12 months to 30 June 2026, wit",
+        "datePublished": "2026-07-14T09:56:09Z",
+        "dateModified": "2026-07-14T09:56:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/rank-groups-staff-layoffs-lead-to-8m-increase-in-full-year-profit-expectations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/job-losses.jpg?v=3",
+          "caption": "Rank Group’s staff layoffs lead to £8m increase in full-year profit expectations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The Rank Group expects to report full-year underlying operating profit of at least £76m, ahead of analyst expectations, after group net gaming revenue (NGR) increased 6% to £834.1m. The operator’s latest trading update covers the 12 months to 30 June 2026, with company-compiled analyst consensus previously placing underlying operating profit at £68.2m . It’s not all positive news for the business which owns Grosvenor , Enracha and Mecca , though, as it confirmed that growth was in some part due to job cuts. “The decision to protect performance marketing and customer incentives, whilst making significant savings in above the line marketing spend, supplier costs and headcount reductions, has helped to secure strong revenue performance and robust profit delivery in Q4,” the group confirmed. The LSE -listed FTSE 250 constituent also expects to recognise a £5m provision relating to a proposed regulatory settlement with the Gambling Commission over historical compliance failings at Grosvenor Casinos. It submitted a settlement proposal on 20 May, including a £5m payment in lieu of a financial penalty, one which Rank Group said the Commission is “minded to accept” the proposal, with a finalisation letter still pending.",
+        "dateline": "2026-07-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Rank Group expects to report full-year underlying operating profit of at least £76m, ahead of analyst expectations, after group net gaming revenue (NGR) increased 6% to £834.1m."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The operator’s latest trading update covers the 12 months to 30 June 2026, with company-compiled analyst consensus previously placing underlying operating profit at £68.2m ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Rank Group’s staff layoffs lead to £8m increase in full-year profit expectations",
+            "item": "https://cryptocasinomedia.com/press-releases/rank-groups-staff-layoffs-lead-to-8m-increase-in-full-year-profit-expectations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-19872674",
+    "slug": "rank-groups-staff-layoffs-lead-to-8m-increase-in-full-year-profit-expectations-2026",
+    "title": "Rank Group’s staff layoffs lead to £8m increase in full-year profit expectations",
+    "publishedAt": "2026-07-14T09:56:09Z",
+    "modifiedAt": "2026-07-14T09:56:09Z",
+    "dateline": "2026-07-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/07/14/rank-group-ups-profit-expectations/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/job-losses.jpg?v=3",
+    "excerpt": "The Rank Group expects to report full-year underlying operating profit of at least £76m, ahead of analyst expectations, after group net gaming revenue (NGR) increased 6% to £834.1m. The operator’s latest trading update covers the 12 months to 30 June 2026, wit",
+    "lede": "The Rank Group expects to report full-year underlying operating profit of at least £76m, ahead of analyst expectations, after group net gaming revenue (NGR) increased 6% to £834.1m.",
+    "body": [
+      "The Rank Group expects to report full-year underlying operating profit of at least £76m, ahead of analyst expectations, after group net gaming revenue (NGR) increased 6% to £834.1m.",
+      "The operator’s latest trading update covers the 12 months to 30 June 2026, with company-compiled analyst consensus previously placing underlying operating profit at £68.2m .",
+      "It’s not all positive news for the business which owns Grosvenor , Enracha and Mecca , though, as it confirmed that growth was in some part due to job cuts.",
+      "“The decision to protect performance marketing and customer incentives, whilst making significant savings in above the line marketing spend, supplier costs and headcount reductions, has helped to secure strong revenue performance and robust profit delivery in Q4,” the group confirmed.",
+      "The LSE -listed FTSE 250 constituent also expects to recognise a £5m provision relating to a proposed regulatory settlement with the Gambling Commission over historical compliance failings at Grosvenor Casinos.",
+      "It submitted a settlement proposal on 20 May, including a £5m payment in lieu of a financial penalty, one which Rank Group said the Commission is “minded to accept” the proposal, with a finalisation letter still pending."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/third-of-finns-support-payment-blocks-against-illegal-gambling-survey-reveals-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/third-of-finns-support-payment-blocks-against-illegal-gambling-survey-reveals-2026/data.json",
+  "title": "Third of Finns support payment blocks against illegal gambling, survey reveals — CryptoCasinoMedia",
+  "description": "The survey also reported uneven public awareness of the upcoming reforms to the Finnish gambling market which will see Veikkaus lose its online monopoly.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-tima-miroshnichenko-5198284-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/third-of-finns-support-payment-blocks-against-illegal-gambling-survey-reveals-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Third of Finns support payment blocks against illegal gambling, survey reveals",
+        "description": "The survey also reported uneven public awareness of the upcoming reforms to the Finnish gambling market which will see Veikkaus lose its online monopoly.",
+        "datePublished": "2026-05-22T10:34:41Z",
+        "dateModified": "2026-05-22T10:34:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/third-of-finns-support-payment-blocks-against-illegal-gambling-survey-reveals-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-tima-miroshnichenko-5198284-scaled.jpg?v=3",
+          "caption": "Third of Finns support payment blocks against illegal gambling, survey reveals",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "A survey of 1,000 Finnish residents has found that blocking payments to unlicensed gambling sites is widely regarded as the most effective single tool to combat illegal gambling. Commissioned by affiliate site Turtlebet and conducted by Bilendi in April 2026, the survey questioned a nationally representative sample of Finns aged 18 to 65 about their views on the forthcoming overhaul of Finland’s gambling system. Participants were asked about strategies to fight unlicensed operators and whether overseas gambling offers are enticing players away from licensed domestic platform, Veikkaus. Finland is preparing for a complete overhaul of its gambling market . The country is moving away from its longstanding monopoly model operated by Veikkaus towards a licensing framework that will open parts of the market to private operators. Under the reform package, companies will be able to apply for licences from 2026 ahead of the regulated market launch scheduled for 1 July 2027. The poll also highlighted uneven public awareness of these reforms. The survey, conducted across Finland with respondents balanced by sex, age and region, found that 67% of participants were aware that gambling legislation changes are imminent. Awareness was notably higher among men (80%) compared to women (54%) and increased with age, rising to 71% among those aged 50-65. This was versus 63% of younger adults aged 18-34.",
+        "dateline": "2026-05-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A survey of 1,000 Finnish residents has found that blocking payments to unlicensed gambling sites is widely regarded as the most effective single tool to combat illegal gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commissioned by affiliate site Turtlebet and conducted by Bilendi in April 2026, the survey questioned a nationally representative sample of Finns aged 18 to 65 about their views on the forthcoming overhaul of Finland’s gambling system."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Third of Finns support payment blocks against illegal gambling, survey reveals",
+            "item": "https://cryptocasinomedia.com/press-releases/third-of-finns-support-payment-blocks-against-illegal-gambling-survey-reveals-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-13531652",
+    "slug": "third-of-finns-support-payment-blocks-against-illegal-gambling-survey-reveals-2026",
+    "title": "Third of Finns support payment blocks against illegal gambling, survey reveals",
+    "publishedAt": "2026-05-22T10:34:41Z",
+    "modifiedAt": "2026-05-22T10:34:41Z",
+    "dateline": "2026-05-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/third-of-finns-support-payment-blocks-against-illegal-gambling/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-tima-miroshnichenko-5198284-scaled.jpg?v=3",
+    "excerpt": "The survey also reported uneven public awareness of the upcoming reforms to the Finnish gambling market which will see Veikkaus lose its online monopoly.",
+    "lede": "A survey of 1,000 Finnish residents has found that blocking payments to unlicensed gambling sites is widely regarded as the most effective single tool to combat illegal gambling.",
+    "body": [
+      "A survey of 1,000 Finnish residents has found that blocking payments to unlicensed gambling sites is widely regarded as the most effective single tool to combat illegal gambling.",
+      "Commissioned by affiliate site Turtlebet and conducted by Bilendi in April 2026, the survey questioned a nationally representative sample of Finns aged 18 to 65 about their views on the forthcoming overhaul of Finland’s gambling system.",
+      "Participants were asked about strategies to fight unlicensed operators and whether overseas gambling offers are enticing players away from licensed domestic platform, Veikkaus.",
+      "Finland is preparing for a complete overhaul of its gambling market . The country is moving away from its longstanding monopoly model operated by Veikkaus towards a licensing framework that will open parts of the market to private operators.",
+      "Under the reform package, companies will be able to apply for licences from 2026 ahead of the regulated market launch scheduled for 1 July 2027. The poll also highlighted uneven public awareness of these reforms.",
+      "The survey, conducted across Finland with respondents balanced by sex, age and region, found that 67% of participants were aware that gambling legislation changes are imminent. Awareness was notably higher among men (80%) compared to women (54%) and increased with age, rising to 71% among those aged 50-65. This was versus 63% of younger adults aged 18-34."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italys-gambling-regulator-set-to-oversee-esports-halls-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italys-gambling-regulator-set-to-oversee-esports-halls-2026/data.json",
+  "title": "Italy’s gambling regulator set to oversee esports halls — CryptoCasinoMedia",
+  "description": "Italy’s 2027 budget bill would bring LAN gaming venues under ADM’s supervision and tax them per gaming station. The games industry is calling for the measure to be withdrawn.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/02/italy-gc32b38032_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italys-gambling-regulator-set-to-oversee-esports-halls-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy’s gambling regulator set to oversee esports halls",
+        "description": "Italy’s 2027 budget bill would bring LAN gaming venues under ADM’s supervision and tax them per gaming station. The games industry is calling for the measure to be withdrawn.",
+        "datePublished": "2026-11-09T09:27:10Z",
+        "dateModified": "2026-11-09T09:27:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italys-gambling-regulator-set-to-oversee-esports-halls-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/02/italy-gc32b38032_1280.jpg?v=3",
+          "caption": "Italy’s gambling regulator set to oversee esports halls",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Italy’s 2027 budget bill would extend the reach of gambling regulator ADM into esports, bringing LAN gaming halls under a licensing and tax regime modelled on the one it applies to betting and slots. The measure, Article 25 of the bill, has drawn opposition from IIDEA, the association representing Italy’s video game industry. It has asked the government to withdraw the provision, arguing the costs are disproportionate for a sector still in its growth phase. LAN halls, also known as gaming centres or esports arenas, are venues where customers pay by the hour to play networked video games, often in local tournaments. They offer no cash prizes, and the bill explicitly bans betting on their premises. Common in parts of Asia, they remain a niche business in Europe. Under the bill, halls would need ADM authorisation and a minimum of 20 gaming stations. Each station would be taxed on a deemed annual income of €15,000, or €25,000 for large simulators, at an 8% entertainment tax rate. That equates to roughly €1,200 per PC a year , regardless of actual revenue. Operators would also pay authorisation fees of €200 per device and €1,000 per hall, and have to retain activity logs for at least five years, Gli Stati Generali reports . The provision sits alongside the bill’s main gambling measures, including the higher levy on slots and VLTs and the extension of betting and machine concessions to 2029. The government’s technical report assumes there will be 2,300 halls by 2028, roughly one for every town with more than 5,000 inhabitants. On that basis, it estimates the tax could raise about €55.2m a year from 2028, plus more than €10m in fees.",
+        "dateline": "2026-11-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy’s 2027 budget bill would extend the reach of gambling regulator ADM into esports, bringing LAN gaming halls under a licensing and tax regime modelled on the one it applies to betting and slots. The measure, Article 25 of the bill, has drawn opposition from IIDEA, the association representing Italy’s video game industry. It has asked the government to withdraw the provision, arguing the costs are disproportionate for a sector still in its growth phase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LAN halls, also known as gaming centres or esports arenas, are venues where customers pay by the hour to play networked video games, often in local tournaments. They offer no cash prizes, and the bill explicitly bans betting on their premises. Common in parts of Asia, they remain a niche business in Europe."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy’s gambling regulator set to oversee esports halls",
+            "item": "https://cryptocasinomedia.com/press-releases/italys-gambling-regulator-set-to-oversee-esports-halls-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12681253",
+    "slug": "italys-gambling-regulator-set-to-oversee-esports-halls-2026",
+    "title": "Italy’s gambling regulator set to oversee esports halls",
+    "publishedAt": "2026-11-09T09:27:10Z",
+    "modifiedAt": "2026-11-09T09:27:10Z",
+    "dateline": "2026-11-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/esports/italys-gambling-regulator-set-to-oversee-esports-halls/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/02/italy-gc32b38032_1280.jpg?v=3",
+    "excerpt": "Italy’s 2027 budget bill would bring LAN gaming venues under ADM’s supervision and tax them per gaming station. The games industry is calling for the measure to be withdrawn.",
+    "lede": "Italy’s 2027 budget bill would extend the reach of gambling regulator ADM into esports, bringing LAN gaming halls under a licensing and tax regime modelled on the one it applies to betting and slots. The measure, Article 25 of the bill, has drawn opposition from IIDEA, the association representing Italy’s video game industry. It has asked the government to withdraw the provision, arguing the costs are disproportionate for a sector still in its growth phase.",
+    "body": [
+      "Italy’s 2027 budget bill would extend the reach of gambling regulator ADM into esports, bringing LAN gaming halls under a licensing and tax regime modelled on the one it applies to betting and slots. The measure, Article 25 of the bill, has drawn opposition from IIDEA, the association representing Italy’s video game industry. It has asked the government to withdraw the provision, arguing the costs are disproportionate for a sector still in its growth phase.",
+      "LAN halls, also known as gaming centres or esports arenas, are venues where customers pay by the hour to play networked video games, often in local tournaments. They offer no cash prizes, and the bill explicitly bans betting on their premises. Common in parts of Asia, they remain a niche business in Europe.",
+      "Under the bill, halls would need ADM authorisation and a minimum of 20 gaming stations. Each station would be taxed on a deemed annual income of €15,000, or €25,000 for large simulators, at an 8% entertainment tax rate. That equates to roughly €1,200 per PC a year , regardless of actual revenue.",
+      "Operators would also pay authorisation fees of €200 per device and €1,000 per hall, and have to retain activity logs for at least five years, Gli Stati Generali reports .",
+      "The provision sits alongside the bill’s main gambling measures, including the higher levy on slots and VLTs and the extension of betting and machine concessions to 2029.",
+      "The government’s technical report assumes there will be 2,300 halls by 2028, roughly one for every town with more than 5,000 inhabitants. On that basis, it estimates the tax could raise about €55.2m a year from 2028, plus more than €10m in fees."
+    ]
+  }
+}

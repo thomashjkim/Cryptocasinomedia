@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/data.json",
+  "title": "Entain and Stake among bidders to progress in New Zealand licence bid — CryptoCasinoMedia",
+  "description": "Betway has also been granted the right to bid for three possible iGaming licences in New Zealand, alongside land-based incumbent SkyCity.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/New-Zealand-2_1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain and Stake among bidders to progress in New Zealand licence bid",
+        "description": "Betway has also been granted the right to bid for three possible iGaming licences in New Zealand, alongside land-based incumbent SkyCity.",
+        "datePublished": "2026-10-13T16:19:32Z",
+        "dateModified": "2026-10-13T16:19:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/New-Zealand-2_1.jpg?v=3",
+          "caption": "Entain and Stake among bidders to progress in New Zealand licence bid",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Eleven operators have secured the right to apply for online casino licences in New Zealand following an expression of interest auction, the market’s Department of Internal Affairs confirmed on Tuesday . The auction, which ended with a final price of NZ$15 million (US$8.42 million) per licence, involved 32 bidders competing over 10 rounds for 15 available licences. The auction granted 15 “rights to apply” to 11 successful participants. Some firms secured multiple rights, allowing them to submit separate licence applications. The successful applicants were: An ascending clock auction format was employed, whereby licence prices incrementally increased and bidders declared their continued interest at each step. The auction concluded when the number of willing bidders matched the 15 licences on offer. This format was designed to be transparent. Despite each licence costing a final price of $15 million, an operator winning the right to apply does not guarantee it will receive a formal licence to operate an online gambling site. Each successful bidder must now undergo a thorough application and regulatory assessment process before licences can be formally awarded.",
+        "dateline": "2026-10-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eleven operators have secured the right to apply for online casino licences in New Zealand following an expression of interest auction, the market’s Department of Internal Affairs confirmed on Tuesday ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The auction, which ended with a final price of NZ$15 million (US$8.42 million) per licence, involved 32 bidders competing over 10 rounds for 15 available licences."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain and Stake among bidders to progress in New Zealand licence bid",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64761743",
+    "slug": "entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026",
+    "title": "Entain and Stake among bidders to progress in New Zealand licence bid",
+    "publishedAt": "2026-10-13T16:19:32Z",
+    "modifiedAt": "2026-10-13T16:19:32Z",
+    "dateline": "2026-10-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/entain-and-stake-among-bidders-progress-new-zealand-licence-bid/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/New-Zealand-2_1.jpg?v=3",
+    "excerpt": "Betway has also been granted the right to bid for three possible iGaming licences in New Zealand, alongside land-based incumbent SkyCity.",
+    "lede": "Eleven operators have secured the right to apply for online casino licences in New Zealand following an expression of interest auction, the market’s Department of Internal Affairs confirmed on Tuesday .",
+    "body": [
+      "Eleven operators have secured the right to apply for online casino licences in New Zealand following an expression of interest auction, the market’s Department of Internal Affairs confirmed on Tuesday .",
+      "The auction, which ended with a final price of NZ$15 million (US$8.42 million) per licence, involved 32 bidders competing over 10 rounds for 15 available licences.",
+      "The auction granted 15 “rights to apply” to 11 successful participants. Some firms secured multiple rights, allowing them to submit separate licence applications. The successful applicants were:",
+      "An ascending clock auction format was employed, whereby licence prices incrementally increased and bidders declared their continued interest at each step.",
+      "The auction concluded when the number of willing bidders matched the 15 licences on offer. This format was designed to be transparent.",
+      "Despite each licence costing a final price of $15 million, an operator winning the right to apply does not guarantee it will receive a formal licence to operate an online gambling site. Each successful bidder must now undergo a thorough application and regulatory assessment process before licences can be formally awarded."
+    ]
+  }
+}

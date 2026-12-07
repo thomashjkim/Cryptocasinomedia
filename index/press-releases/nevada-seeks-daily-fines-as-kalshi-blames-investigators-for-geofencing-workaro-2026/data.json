@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/data.json",
+  "title": "Nevada Seeks Daily Fines as Kalshi Blames Investigators for Geofencing Workaround — CryptoCasinoMedia",
+  "description": "Kalshi says Nevada investigators misrepresented their residence and “actively worked to circumvent” restrictions that blocked them from trading after the Aug. 12 deadline. Prediction market platform Kalshi has accused Nevada gaming regulators of breaking feder",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/kalshi-nevada-geofencing-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada Seeks Daily Fines as Kalshi Blames Investigators for Geofencing Workaround",
+        "description": "Kalshi says Nevada investigators misrepresented their residence and “actively worked to circumvent” restrictions that blocked them from trading after the Aug. 12 deadline. Prediction market platform Kalshi has accused Nevada gaming regulators of breaking feder",
+        "datePublished": "2026-08-17T13:57:30Z",
+        "dateModified": "2026-08-17T13:57:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/kalshi-nevada-geofencing-.jpg?v=3",
+          "caption": "Nevada Seeks Daily Fines as Kalshi Blames Investigators for Geofencing Workaround",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kalshi says Nevada investigators misrepresented their residence and “actively worked to circumvent” restrictions that blocked them from trading after the Aug. 12 deadline. Prediction market platform Kalshi has accused Nevada gaming regulators of breaking federal law, as the two sides trade blows over whether the company properly geofenced the state by a court-ordered deadline. The latest filing came on Aug. 14, when the Nevada Gaming Control Board (NGCB) told a state court in Carson City that Kalshi had failed to comply with a judge’s order to stop offering event contracts relating to sports, entertainment, and elections in the state by an Aug. 12 deadline. The board asked the First Judicial District Court to impose daily penalties of $120,000 plus the state’s legal fees. It argued that the company “has profited enormously from its continued violation of Nevada law.” According to the filing, board investigators placed nine separate trades on Kalshi’s mobile app while connected to cell networks inside Nevada a day after the deadline. State prosecutors say the court’s order should have prevented investigators from placing any of those trades. Kalshi sent a letter to the NGCB saying Nevada investigators could only place the trades because “they had violated federal law by misrepresenting their residence to Kalshi, and, in at least one instance, actively worked to circumvent the Kalshi restrictions that blocked the investigator from trading.”",
+        "dateline": "2026-08-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi says Nevada investigators misrepresented their residence and “actively worked to circumvent” restrictions that blocked them from trading after the Aug. 12 deadline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction market platform Kalshi has accused Nevada gaming regulators of breaking federal law, as the two sides trade blows over whether the company properly geofenced the state by a court-ordered deadline."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada Seeks Daily Fines as Kalshi Blames Investigators for Geofencing Workaround",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67905078",
+    "slug": "nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026",
+    "title": "Nevada Seeks Daily Fines as Kalshi Blames Investigators for Geofencing Workaround",
+    "publishedAt": "2026-08-17T13:57:30Z",
+    "modifiedAt": "2026-08-17T13:57:30Z",
+    "dateline": "2026-08-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/187578/kalshi-nevada-geofencing-dispute",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/kalshi-nevada-geofencing-.jpg?v=3",
+    "excerpt": "Kalshi says Nevada investigators misrepresented their residence and “actively worked to circumvent” restrictions that blocked them from trading after the Aug. 12 deadline. Prediction market platform Kalshi has accused Nevada gaming regulators of breaking feder",
+    "lede": "Kalshi says Nevada investigators misrepresented their residence and “actively worked to circumvent” restrictions that blocked them from trading after the Aug. 12 deadline.",
+    "body": [
+      "Kalshi says Nevada investigators misrepresented their residence and “actively worked to circumvent” restrictions that blocked them from trading after the Aug. 12 deadline.",
+      "Prediction market platform Kalshi has accused Nevada gaming regulators of breaking federal law, as the two sides trade blows over whether the company properly geofenced the state by a court-ordered deadline.",
+      "The latest filing came on Aug. 14, when the Nevada Gaming Control Board (NGCB) told a state court in Carson City that Kalshi had failed to comply with a judge’s order to stop offering event contracts relating to sports, entertainment, and elections in the state by an Aug. 12 deadline.",
+      "The board asked the First Judicial District Court to impose daily penalties of $120,000 plus the state’s legal fees. It argued that the company “has profited enormously from its continued violation of Nevada law.”",
+      "According to the filing, board investigators placed nine separate trades on Kalshi’s mobile app while connected to cell networks inside Nevada a day after the deadline. State prosecutors say the court’s order should have prevented investigators from placing any of those trades.",
+      "Kalshi sent a letter to the NGCB saying Nevada investigators could only place the trades because “they had violated federal law by misrepresenting their residence to Kalshi, and, in at least one instance, actively worked to circumvent the Kalshi restrictions that blocked the investigator from trading.”"
+    ]
+  }
+}

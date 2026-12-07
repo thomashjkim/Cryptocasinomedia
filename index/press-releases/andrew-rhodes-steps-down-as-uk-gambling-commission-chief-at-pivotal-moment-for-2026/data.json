@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-steps-down-as-uk-gambling-commission-chief-at-pivotal-moment-for-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-steps-down-as-uk-gambling-commission-chief-at-pivotal-moment-for-2026/data.json",
+  "title": "Andrew Rhodes Steps Down as UK Gambling Commission Chief at Pivotal Moment for Industry — CryptoCasinoMedia",
+  "description": "Andrew Rhodes will step down as chief executive of the UK Gambling Commission on April 30. The UK Gambling Commission (UKGC) has announced that chief executive Andrew Rhodes will step down, with April 30 set as his final day. The regulator said in a Feb. 9 sta",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/uk-parliament-westminster-gambling-regulation-110550.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-steps-down-as-uk-gambling-commission-chief-at-pivotal-moment-for-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Andrew Rhodes Steps Down as UK Gambling Commission Chief at Pivotal Moment for Industry",
+        "description": "Andrew Rhodes will step down as chief executive of the UK Gambling Commission on April 30. The UK Gambling Commission (UKGC) has announced that chief executive Andrew Rhodes will step down, with April 30 set as his final day. The regulator said in a Feb. 9 sta",
+        "datePublished": "2026-02-10T15:45:52Z",
+        "dateModified": "2026-02-10T15:45:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-steps-down-as-uk-gambling-commission-chief-at-pivotal-moment-for-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/uk-parliament-westminster-gambling-regulation-110550.jpg?v=3",
+          "caption": "Andrew Rhodes Steps Down as UK Gambling Commission Chief at Pivotal Moment for Industry",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Andrew Rhodes will step down as chief executive of the UK Gambling Commission on April 30. The UK Gambling Commission (UKGC) has announced that chief executive Andrew Rhodes will step down, with April 30 set as his final day. The regulator said in a Feb. 9 statement that Rhodes’ next role will be revealed “in due course.” Rhodes joined the Commission as interim chief executive in June 2019 and secured the permanent position the following year. Reflecting on his tenure, he said it was a “privilege” to lead the regulator through “such an important period of change.” In a LinkedIn post, he added that his time at the UKGC had “never, ever been dull.” UKGC Interim Chair Charles Counsell praised Rhodes for providing “outstanding leadership” and said he leaves behind a “strong legacy.” The UKGC will soon begin its search for an interim chief executive. Until then, Deputy Chief Executive Sarah Gardner will step into the role. Rhodes’ tenure coincided with the most sweeping overhaul of the UK’s gambling regulations in years. The Gambling Act Review white paper , published in April 2023, introduced sweeping reforms. These included strict affordability assessments, a £5 ($6.84) online slot stake limit for players aged 24+, a £2 ($2.73) cap on online slot stakes for players aged 18-24, and tighter rules around welcome offers.",
+        "dateline": "2026-02-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Andrew Rhodes will step down as chief executive of the UK Gambling Commission on April 30."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Gambling Commission (UKGC) has announced that chief executive Andrew Rhodes will step down, with April 30 set as his final day. The regulator said in a Feb. 9 statement that Rhodes’ next role will be revealed “in due course.” Rhodes joined the Commission as interim chief executive in June 2019 and secured the permanent position the following year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Andrew Rhodes Steps Down as UK Gambling Commission Chief at Pivotal Moment for Industry",
+            "item": "https://cryptocasinomedia.com/press-releases/andrew-rhodes-steps-down-as-uk-gambling-commission-chief-at-pivotal-moment-for-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17491350",
+    "slug": "andrew-rhodes-steps-down-as-uk-gambling-commission-chief-at-pivotal-moment-for-2026",
+    "title": "Andrew Rhodes Steps Down as UK Gambling Commission Chief at Pivotal Moment for Industry",
+    "publishedAt": "2026-02-10T15:45:52Z",
+    "modifiedAt": "2026-02-10T15:45:52Z",
+    "dateline": "2026-02-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110531/ukgc-andrew-rhodes-steps-down-chief-executive",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/uk-parliament-westminster-gambling-regulation-110550.jpg?v=3",
+    "excerpt": "Andrew Rhodes will step down as chief executive of the UK Gambling Commission on April 30. The UK Gambling Commission (UKGC) has announced that chief executive Andrew Rhodes will step down, with April 30 set as his final day. The regulator said in a Feb. 9 sta",
+    "lede": "Andrew Rhodes will step down as chief executive of the UK Gambling Commission on April 30.",
+    "body": [
+      "Andrew Rhodes will step down as chief executive of the UK Gambling Commission on April 30.",
+      "The UK Gambling Commission (UKGC) has announced that chief executive Andrew Rhodes will step down, with April 30 set as his final day. The regulator said in a Feb. 9 statement that Rhodes’ next role will be revealed “in due course.” Rhodes joined the Commission as interim chief executive in June 2019 and secured the permanent position the following year.",
+      "Reflecting on his tenure, he said it was a “privilege” to lead the regulator through “such an important period of change.” In a LinkedIn post, he added that his time at the UKGC had “never, ever been dull.” UKGC Interim Chair Charles Counsell praised Rhodes for providing “outstanding leadership” and said he leaves behind a “strong legacy.”",
+      "The UKGC will soon begin its search for an interim chief executive. Until then, Deputy Chief Executive Sarah Gardner will step into the role.",
+      "Rhodes’ tenure coincided with the most sweeping overhaul of the UK’s gambling regulations in years. The Gambling Act Review white paper , published in April 2023, introduced sweeping reforms.",
+      "These included strict affordability assessments, a £5 ($6.84) online slot stake limit for players aged 24+, a £2 ($2.73) cap on online slot stakes for players aged 18-24, and tighter rules around welcome offers."
+    ]
+  }
+}

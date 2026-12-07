@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/meet-the-eegs-advisory-board-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/meet-the-eegs-advisory-board-2026/data.json",
+  "title": "Meet the EEGS advisory board — CryptoCasinoMedia",
+  "description": "The Eastern European Gaming Summit has appointed Pieter Remmers, James Illingworth, Quirino Mancini, and Joseph Borg to its advisory board ahead of EEGS 2026 in Sofia this November.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/EEGS-Board.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/meet-the-eegs-advisory-board-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Meet the EEGS advisory board",
+        "description": "The Eastern European Gaming Summit has appointed Pieter Remmers, James Illingworth, Quirino Mancini, and Joseph Borg to its advisory board ahead of EEGS 2026 in Sofia this November.",
+        "datePublished": "2026-09-10T08:48:02Z",
+        "dateModified": "2026-09-10T08:48:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/meet-the-eegs-advisory-board-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/EEGS-Board.jpg?v=3",
+          "caption": "Meet the EEGS advisory board",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The Eastern European Gaming Summit has appointed Pieter Remmers, James Illingworth, Quirino Mancini, and Joseph Borg to its advisory board ahead of EEGS 2026 in Sofia this November. Press release.- EEGS brings together leading global experts and visionaries shaping the future of the gaming industry. The EEGS said: “We are proud to introduce the second group of distinguished leaders joining the EEGS Advisory Board: ⚬ James Illingworth – Vice President Sales EMEA, GLI Europe ⚬ Quirino Mancini – Partner, Tonucci & Partners “Stay tuned as we prepare for EEGS 2026 on November 25–26 at Inter Expo Centre, Sofia.”",
+        "dateline": "2026-09-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Eastern European Gaming Summit has appointed Pieter Remmers, James Illingworth, Quirino Mancini, and Joseph Borg to its advisory board ahead of EEGS 2026 in Sofia this November."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- EEGS brings together leading global experts and visionaries shaping the future of the gaming industry."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Meet the EEGS advisory board",
+            "item": "https://cryptocasinomedia.com/press-releases/meet-the-eegs-advisory-board-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44318118",
+    "slug": "meet-the-eegs-advisory-board-2026",
+    "title": "Meet the EEGS advisory board",
+    "publishedAt": "2026-09-10T08:48:02Z",
+    "modifiedAt": "2026-09-10T08:48:02Z",
+    "dateline": "2026-09-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/meet-the-eegs-advisory-board",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/EEGS-Board.jpg?v=3",
+    "excerpt": "The Eastern European Gaming Summit has appointed Pieter Remmers, James Illingworth, Quirino Mancini, and Joseph Borg to its advisory board ahead of EEGS 2026 in Sofia this November.",
+    "lede": "The Eastern European Gaming Summit has appointed Pieter Remmers, James Illingworth, Quirino Mancini, and Joseph Borg to its advisory board ahead of EEGS 2026 in Sofia this November.",
+    "body": [
+      "The Eastern European Gaming Summit has appointed Pieter Remmers, James Illingworth, Quirino Mancini, and Joseph Borg to its advisory board ahead of EEGS 2026 in Sofia this November.",
+      "Press release.- EEGS brings together leading global experts and visionaries shaping the future of the gaming industry.",
+      "The EEGS said: “We are proud to introduce the second group of distinguished leaders joining the EEGS Advisory Board:",
+      "⚬ James Illingworth – Vice President Sales EMEA, GLI Europe",
+      "⚬ Quirino Mancini – Partner, Tonucci & Partners",
+      "“Stay tuned as we prepare for EEGS 2026 on November 25–26 at Inter Expo Centre, Sofia.”"
+    ]
+  }
+}

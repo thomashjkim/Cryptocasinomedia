@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pragmatic-play-unveils-star-studded-q4-content-lineup-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pragmatic-play-unveils-star-studded-q4-content-lineup-2026/data.json",
+  "title": "Pragmatic Play unveils star-studded Q4 content lineup — CryptoCasinoMedia",
+  "description": "Pragmatic Play has unveiled its roadmap for Q4 2026, showcasing new slot titles, arcade offerings, and live casino formats, including a hosting collaboration with global superstar Kevin Hart.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Pragmatic-Play-Sugar-Megarush-EN.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pragmatic-play-unveils-star-studded-q4-content-lineup-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pragmatic Play unveils star-studded Q4 content lineup",
+        "description": "Pragmatic Play has unveiled its roadmap for Q4 2026, showcasing new slot titles, arcade offerings, and live casino formats, including a hosting collaboration with global superstar Kevin Hart.",
+        "datePublished": "2026-09-24T09:58:00Z",
+        "dateModified": "2026-09-24T09:58:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pragmatic-play-unveils-star-studded-q4-content-lineup-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Pragmatic-Play-Sugar-Megarush-EN.jpg?v=3",
+          "caption": "Pragmatic Play unveils star-studded Q4 content lineup",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Pragmatic Play has unveiled its roadmap for Q4 2026, showcasing new slot titles, arcade offerings, and live casino formats, including a hosting collaboration with global superstar Kevin Hart. Press release.- Pragmatic Play is braced for a major final quarter of 2026 as it unveils an expansive upcoming roadmap across slots and live casino ahead of SBC Summit Lisbon . With a blend of major releases, new formats and an exclusive collaboration, the supplier’s upcoming content slate will see some of its most recognisable brands return in new iterations, alongside fresh concepts designed to further diversify its multi-product portfolio. Leading the roadmap and bound to be a huge focal point at the conference in Lisbon will be Gates of Olympus 2500 , a new mega release from Pragmatic Play’s iconic, award-winning slots series. Launching on 28 September with multipliers of up to 2,500x, a range of free spin modes, and 25,000x win potential, it’s sure to be a big hit with fans of the famous franchise. Other releases on the roadmap include Sugar Megarush , set to launch in November, and Sweet Bonanza Xmas 2500, which will bring the popular candy-themed series back for the festive season. The latter follows the recent Sweet Bonanza 2500, which introduced a fresh take on the beloved franchise with enhanced multiplier features. The supplier will also continue to expand its POP collection , with Sweet Bonanza POP, Zeus vs Hades POP and Starlight Princess POP joining the portfolio. Launched in July, Pragmatic Play POP titles are designed around straightforward gameplay, casual appeal and fast-paced action.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pragmatic Play has unveiled its roadmap for Q4 2026, showcasing new slot titles, arcade offerings, and live casino formats, including a hosting collaboration with global superstar Kevin Hart."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Pragmatic Play is braced for a major final quarter of 2026 as it unveils an expansive upcoming roadmap across slots and live casino ahead of SBC Summit Lisbon ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pragmatic Play unveils star-studded Q4 content lineup",
+            "item": "https://cryptocasinomedia.com/press-releases/pragmatic-play-unveils-star-studded-q4-content-lineup-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69940057",
+    "slug": "pragmatic-play-unveils-star-studded-q4-content-lineup-2026",
+    "title": "Pragmatic Play unveils star-studded Q4 content lineup",
+    "publishedAt": "2026-09-24T09:58:00Z",
+    "modifiedAt": "2026-09-24T09:58:00Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pragmatic-play-unveils-star-studded-q4-content-lineup",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Pragmatic-Play-Sugar-Megarush-EN.jpg?v=3",
+    "excerpt": "Pragmatic Play has unveiled its roadmap for Q4 2026, showcasing new slot titles, arcade offerings, and live casino formats, including a hosting collaboration with global superstar Kevin Hart.",
+    "lede": "Pragmatic Play has unveiled its roadmap for Q4 2026, showcasing new slot titles, arcade offerings, and live casino formats, including a hosting collaboration with global superstar Kevin Hart.",
+    "body": [
+      "Pragmatic Play has unveiled its roadmap for Q4 2026, showcasing new slot titles, arcade offerings, and live casino formats, including a hosting collaboration with global superstar Kevin Hart.",
+      "Press release.- Pragmatic Play is braced for a major final quarter of 2026 as it unveils an expansive upcoming roadmap across slots and live casino ahead of SBC Summit Lisbon .",
+      "With a blend of major releases, new formats and an exclusive collaboration, the supplier’s upcoming content slate will see some of its most recognisable brands return in new iterations, alongside fresh concepts designed to further diversify its multi-product portfolio.",
+      "Leading the roadmap and bound to be a huge focal point at the conference in Lisbon will be Gates of Olympus 2500 , a new mega release from Pragmatic Play’s iconic, award-winning slots series. Launching on 28 September with multipliers of up to 2,500x, a range of free spin modes, and 25,000x win potential, it’s sure to be a big hit with fans of the famous franchise.",
+      "Other releases on the roadmap include Sugar Megarush , set to launch in November, and Sweet Bonanza Xmas 2500, which will bring the popular candy-themed series back for the festive season. The latter follows the recent Sweet Bonanza 2500, which introduced a fresh take on the beloved franchise with enhanced multiplier features.",
+      "The supplier will also continue to expand its POP collection , with Sweet Bonanza POP, Zeus vs Hades POP and Starlight Princess POP joining the portfolio. Launched in July, Pragmatic Play POP titles are designed around straightforward gameplay, casual appeal and fast-paced action."
+    ]
+  }
+}

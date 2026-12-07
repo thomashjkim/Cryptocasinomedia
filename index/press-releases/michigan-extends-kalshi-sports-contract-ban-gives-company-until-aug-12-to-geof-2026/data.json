@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michigan-extends-kalshi-sports-contract-ban-gives-company-until-aug-12-to-geof-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-extends-kalshi-sports-contract-ban-gives-company-until-aug-12-to-geof-2026/data.json",
+  "title": "Michigan Extends Kalshi Sports Contract Ban, Gives Company Until Aug. 12 to Geofence State — CryptoCasinoMedia",
+  "description": "A Michigan judge gave Kalshi 30 days to implement a geofencing technology before imposing $500,000 daily fines. A Michigan judge has extended a temporary restraining order requiring Kalshi to stop offering sports-event contracts in the state and has given the ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/michigan-stadium-kalshi-geofencing-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michigan-extends-kalshi-sports-contract-ban-gives-company-until-aug-12-to-geof-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michigan Extends Kalshi Sports Contract Ban, Gives Company Until Aug. 12 to Geofence State",
+        "description": "A Michigan judge gave Kalshi 30 days to implement a geofencing technology before imposing $500,000 daily fines. A Michigan judge has extended a temporary restraining order requiring Kalshi to stop offering sports-event contracts in the state and has given the ",
+        "datePublished": "2026-07-14T09:35:44Z",
+        "dateModified": "2026-07-14T09:35:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michigan-extends-kalshi-sports-contract-ban-gives-company-until-aug-12-to-geof-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/michigan-stadium-kalshi-geofencing-.jpg?v=3",
+          "caption": "Michigan Extends Kalshi Sports Contract Ban, Gives Company Until Aug. 12 to Geofence State",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A Michigan judge gave Kalshi 30 days to implement a geofencing technology before imposing $500,000 daily fines. A Michigan judge has extended a temporary restraining order requiring Kalshi to stop offering sports-event contracts in the state and has given the prediction market until Aug. 12 to implement geofencing technology. Judge Rosemarie Aquilina ruled Monday that the ban on Kalshi’s sports event contracts will remain in effect. At the same time, the company must deploy geolocation controls to prevent Michigan users from accessing them, according to InGame . Under the order, Kalshi has until Aug. 12 to implement geofencing. If the company fails to comply without a court extension, it will face fines of $500,000 per day beginning Aug. 13. The extension follows Aquilina’s June 29 order temporarily barring Kalshi from offering sports-event contracts in Michigan. She required the company to implement geofencing measures or face daily fines of $120,000. The court later granted Kalshi’s emergency request to pause the geofencing requirement while considering the company’s arguments that implementing the technology would be technically complex and potentially conflict with federal commodities regulations. Currently, Kalshi blocks users based on their sign-up registration address.",
+        "dateline": "2026-07-14 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Michigan judge gave Kalshi 30 days to implement a geofencing technology before imposing $500,000 daily fines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Michigan judge has extended a temporary restraining order requiring Kalshi to stop offering sports-event contracts in the state and has given the prediction market until Aug. 12 to implement geofencing technology."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michigan Extends Kalshi Sports Contract Ban, Gives Company Until Aug. 12 to Geofence State",
+            "item": "https://cryptocasinomedia.com/press-releases/michigan-extends-kalshi-sports-contract-ban-gives-company-until-aug-12-to-geof-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49234974",
+    "slug": "michigan-extends-kalshi-sports-contract-ban-gives-company-until-aug-12-to-geof-2026",
+    "title": "Michigan Extends Kalshi Sports Contract Ban, Gives Company Until Aug. 12 to Geofence State",
+    "publishedAt": "2026-07-14T09:35:44Z",
+    "modifiedAt": "2026-07-14T09:35:44Z",
+    "dateline": "2026-07-14 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/174528/michigan-extends-kalshi-sports-contract-ban-aug-12-geofencing-deadline",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/michigan-stadium-kalshi-geofencing-.jpg?v=3",
+    "excerpt": "A Michigan judge gave Kalshi 30 days to implement a geofencing technology before imposing $500,000 daily fines. A Michigan judge has extended a temporary restraining order requiring Kalshi to stop offering sports-event contracts in the state and has given the ",
+    "lede": "A Michigan judge gave Kalshi 30 days to implement a geofencing technology before imposing $500,000 daily fines.",
+    "body": [
+      "A Michigan judge gave Kalshi 30 days to implement a geofencing technology before imposing $500,000 daily fines.",
+      "A Michigan judge has extended a temporary restraining order requiring Kalshi to stop offering sports-event contracts in the state and has given the prediction market until Aug. 12 to implement geofencing technology.",
+      "Judge Rosemarie Aquilina ruled Monday that the ban on Kalshi’s sports event contracts will remain in effect. At the same time, the company must deploy geolocation controls to prevent Michigan users from accessing them, according to InGame .",
+      "Under the order, Kalshi has until Aug. 12 to implement geofencing. If the company fails to comply without a court extension, it will face fines of $500,000 per day beginning Aug. 13. The extension follows Aquilina’s June 29 order temporarily barring Kalshi from offering sports-event contracts in Michigan. She required the company to implement geofencing measures or face daily fines of $120,000.",
+      "The court later granted Kalshi’s emergency request to pause the geofencing requirement while considering the company’s arguments that implementing the technology would be technically complex and potentially conflict with federal commodities regulations.",
+      "Currently, Kalshi blocks users based on their sign-up registration address."
+    ]
+  }
+}

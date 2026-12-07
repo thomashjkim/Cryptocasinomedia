@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-soldier-charged-in-polymarket-insider-trading-case-tied-to-maduro-capture-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-soldier-charged-in-polymarket-insider-trading-case-tied-to-maduro-capture-2026/data.json",
+  "title": "US Soldier Charged in Polymarket Insider Trading Case Tied to Maduro Capture — CryptoCasinoMedia",
+  "description": "A U.S. Army soldier has been charged with insider trading after allegedly using classified information on a Maduro capture operation to profit over $400,000 on Polymarket. Federal prosecutors have charged a U.S. Army Special Forces soldier, Gannon Ken Van Dyke",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/insider-trading-handcuffs-156206.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-soldier-charged-in-polymarket-insider-trading-case-tied-to-maduro-capture-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US Soldier Charged in Polymarket Insider Trading Case Tied to Maduro Capture",
+        "description": "A U.S. Army soldier has been charged with insider trading after allegedly using classified information on a Maduro capture operation to profit over $400,000 on Polymarket. Federal prosecutors have charged a U.S. Army Special Forces soldier, Gannon Ken Van Dyke",
+        "datePublished": "2026-04-24T13:32:25Z",
+        "dateModified": "2026-04-24T13:32:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-soldier-charged-in-polymarket-insider-trading-case-tied-to-maduro-capture-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/insider-trading-handcuffs-156206.jpg?v=3",
+          "caption": "US Soldier Charged in Polymarket Insider Trading Case Tied to Maduro Capture",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A U.S. Army soldier has been charged with insider trading after allegedly using classified information on a Maduro capture operation to profit over $400,000 on Polymarket. Federal prosecutors have charged a U.S. Army Special Forces soldier, Gannon Ken Van Dyke, with insider trading tied to the use of classified information about the capture of former Venezuelan President Nicolás Maduro to profit on the prediction market platform Polymarket. Prosecutors allege that Van Dyke profited more than $400,000 by wagering on Maduro-related event contracts while he was involved in planning the underlying military operation. According to the U.S. Attorney’s Office for the Southern District of New York, Van Dyke “used sensitive classified information to make wagers on Polymarket” tied to “Operation Absolute Resolve,” the U.S. mission that resulted in the capture of Maduro. Prediction markets are not a haven for using misappropriated confidential or classified information for personal gain.” The defendant allegedly violated the trust placed in him by the United States Government… all to turn a profit. That is clear insider trading and is illegal under federal law.”",
+        "dateline": "2026-04-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A U.S. Army soldier has been charged with insider trading after allegedly using classified information on a Maduro capture operation to profit over $400,000 on Polymarket."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Federal prosecutors have charged a U.S. Army Special Forces soldier, Gannon Ken Van Dyke, with insider trading tied to the use of classified information about the capture of former Venezuelan President Nicolás Maduro to profit on the prediction market platform Polymarket."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US Soldier Charged in Polymarket Insider Trading Case Tied to Maduro Capture",
+            "item": "https://cryptocasinomedia.com/press-releases/us-soldier-charged-in-polymarket-insider-trading-case-tied-to-maduro-capture-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81675783",
+    "slug": "us-soldier-charged-in-polymarket-insider-trading-case-tied-to-maduro-capture-2026",
+    "title": "US Soldier Charged in Polymarket Insider Trading Case Tied to Maduro Capture",
+    "publishedAt": "2026-04-24T13:32:25Z",
+    "modifiedAt": "2026-04-24T13:32:25Z",
+    "dateline": "2026-04-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/156202/us-soldier-polymarket-insider-trading-maduro",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/insider-trading-handcuffs-156206.jpg?v=3",
+    "excerpt": "A U.S. Army soldier has been charged with insider trading after allegedly using classified information on a Maduro capture operation to profit over $400,000 on Polymarket. Federal prosecutors have charged a U.S. Army Special Forces soldier, Gannon Ken Van Dyke",
+    "lede": "A U.S. Army soldier has been charged with insider trading after allegedly using classified information on a Maduro capture operation to profit over $400,000 on Polymarket.",
+    "body": [
+      "A U.S. Army soldier has been charged with insider trading after allegedly using classified information on a Maduro capture operation to profit over $400,000 on Polymarket.",
+      "Federal prosecutors have charged a U.S. Army Special Forces soldier, Gannon Ken Van Dyke, with insider trading tied to the use of classified information about the capture of former Venezuelan President Nicolás Maduro to profit on the prediction market platform Polymarket.",
+      "Prosecutors allege that Van Dyke profited more than $400,000 by wagering on Maduro-related event contracts while he was involved in planning the underlying military operation.",
+      "According to the U.S. Attorney’s Office for the Southern District of New York, Van Dyke “used sensitive classified information to make wagers on Polymarket” tied to “Operation Absolute Resolve,” the U.S. mission that resulted in the capture of Maduro.",
+      "Prediction markets are not a haven for using misappropriated confidential or classified information for personal gain.”",
+      "The defendant allegedly violated the trust placed in him by the United States Government… all to turn a profit. That is clear insider trading and is illegal under federal law.”"
+    ]
+  }
+}

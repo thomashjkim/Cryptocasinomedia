@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-casinos-generate-1019m-in-august-gaming-revenue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-casinos-generate-1019m-in-august-gaming-revenue-2026/data.json",
+  "title": "Massachusetts casinos generate $101.9m in August gaming revenue — CryptoCasinoMedia",
+  "description": "Sports betting operators generated more than $47m in taxable revenue.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/0bc7b4ad-f832-42da-a04e-bf803a62f6f6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-casinos-generate-1019m-in-august-gaming-revenue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts casinos generate $101.9m in August gaming revenue",
+        "description": "Sports betting operators generated more than $47m in taxable revenue.",
+        "datePublished": "2026-09-22T14:40:33Z",
+        "dateModified": "2026-09-22T14:40:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-casinos-generate-1019m-in-august-gaming-revenue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/0bc7b4ad-f832-42da-a04e-bf803a62f6f6.jpg?v=3",
+          "caption": "Massachusetts casinos generate $101.9m in August gaming revenue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sports betting operators generated more than $47m in taxable revenue. U.S.- Massachusetts’ three casinos generated $101.9m in gross gaming revenue (GGR) in August , up from $95.7m in July. Encore Boston Harbor led with $62.8m, followed by MGM Springfield with $23.8m and Plainridge Park with $15.1m, according to the Massachusetts Gaming Commission (MGC). The state recorded $47m in taxable sports wagering revenue from seven mobile operators and three retail sportsbooks. DraftKings posted the highest August handle at US$ 275.1m, generating $22.8m in taxable revenue. FanDuel followed with US$ 144.4 m in settled wagers, while Fanatics took $62.2m in wagers, BetMGM $48.8m and Caesars $18.2m. Encore’s retail sportsbook took $2.1m in settled wagers, Plainridge Park US$2.04m and MGM Springfield US$ 600,791. Mobile operators are taxed at 20 per cent of sports wagering revenue, while the three casinos pay 15 per cent on retail sports betting revenue. For casino gaming, Plainridge Park is taxed at 49 per cent of GGR, compared with 25 per cent for MGM Springfield and Encore Boston Harbor.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sports betting operators generated more than $47m in taxable revenue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Massachusetts’ three casinos generated $101.9m in gross gaming revenue (GGR) in August , up from $95.7m in July. Encore Boston Harbor led with $62.8m, followed by MGM Springfield with $23.8m and Plainridge Park with $15.1m, according to the Massachusetts Gaming Commission (MGC)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts casinos generate $101.9m in August gaming revenue",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-casinos-generate-1019m-in-august-gaming-revenue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39113969",
+    "slug": "massachusetts-casinos-generate-1019m-in-august-gaming-revenue-2026",
+    "title": "Massachusetts casinos generate $101.9m in August gaming revenue",
+    "publishedAt": "2026-09-22T14:40:33Z",
+    "modifiedAt": "2026-09-22T14:40:33Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/massachusetts-casinos-generate-us-101-9-m-in-august-gaming-revenue",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/0bc7b4ad-f832-42da-a04e-bf803a62f6f6.jpg?v=3",
+    "excerpt": "Sports betting operators generated more than $47m in taxable revenue.",
+    "lede": "Sports betting operators generated more than $47m in taxable revenue.",
+    "body": [
+      "Sports betting operators generated more than $47m in taxable revenue.",
+      "U.S.- Massachusetts’ three casinos generated $101.9m in gross gaming revenue (GGR) in August , up from $95.7m in July. Encore Boston Harbor led with $62.8m, followed by MGM Springfield with $23.8m and Plainridge Park with $15.1m, according to the Massachusetts Gaming Commission (MGC).",
+      "The state recorded $47m in taxable sports wagering revenue from seven mobile operators and three retail sportsbooks.",
+      "DraftKings posted the highest August handle at US$ 275.1m, generating $22.8m in taxable revenue. FanDuel followed with US$ 144.4 m in settled wagers, while Fanatics took $62.2m in wagers, BetMGM $48.8m and Caesars $18.2m.",
+      "Encore’s retail sportsbook took $2.1m in settled wagers, Plainridge Park US$2.04m and MGM Springfield US$ 600,791.",
+      "Mobile operators are taxed at 20 per cent of sports wagering revenue, while the three casinos pay 15 per cent on retail sports betting revenue. For casino gaming, Plainridge Park is taxed at 49 per cent of GGR, compared with 25 per cent for MGM Springfield and Encore Boston Harbor."
+    ]
+  }
+}

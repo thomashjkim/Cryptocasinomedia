@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/data.json",
+  "title": "DGOJ pledges an almost €1m research fund to study gambling-related harm — CryptoCasinoMedia",
+  "description": "Announcement comes days after the DGOJ launched a public consultation around proposed amendments to the Gambling Regulation Act.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/cht-gsml-dspkrjyp644-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DGOJ pledges an almost €1m research fund to study gambling-related harm",
+        "description": "Announcement comes days after the DGOJ launched a public consultation around proposed amendments to the Gambling Regulation Act.",
+        "datePublished": "2026-05-21T11:03:23Z",
+        "dateModified": "2026-05-21T11:03:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/cht-gsml-dspkrjyp644-unsplash-scaled.jpg?v=3",
+          "caption": "DGOJ pledges an almost €1m research fund to study gambling-related harm",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Spanish Ministry of Social Rights, Consumer Affairs and Agenda 2030 has announced a competitive grant programme with a total budget of €950,620. This is dedicated to funding research on the prevention, effects and risks associated with gambling activities. The call for proposals, published as an extract in the official government bulletin – Boletín Oficial del Estado (BOE) – will be administered by the Directorate General for the Regulation of Gambling (DGOJ). Applications are being invited from a broad range of institutions engaged in research. Eligible entities include public and private universities, health institutions, non-profit organisations and development centres. Applicants are required to demonstrate an established research remit related to gambling studies. The DGOJ has increasingly prioritised gambling harm research as part of its regulatory agenda, particularly around younger demographics and the convergence between gaming and gambling mechanics.",
+        "dateline": "2026-05-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Spanish Ministry of Social Rights, Consumer Affairs and Agenda 2030 has announced a competitive grant programme with a total budget of €950,620."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This is dedicated to funding research on the prevention, effects and risks associated with gambling activities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DGOJ pledges an almost €1m research fund to study gambling-related harm",
+            "item": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76958650",
+    "slug": "dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026",
+    "title": "DGOJ pledges an almost €1m research fund to study gambling-related harm",
+    "publishedAt": "2026-05-21T11:03:23Z",
+    "modifiedAt": "2026-05-21T11:03:23Z",
+    "dateline": "2026-05-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/dgoj-launches-research-fund-study-gambling-related-harm/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/cht-gsml-dspkrjyp644-unsplash-scaled.jpg?v=3",
+    "excerpt": "Announcement comes days after the DGOJ launched a public consultation around proposed amendments to the Gambling Regulation Act.",
+    "lede": "The Spanish Ministry of Social Rights, Consumer Affairs and Agenda 2030 has announced a competitive grant programme with a total budget of €950,620.",
+    "body": [
+      "The Spanish Ministry of Social Rights, Consumer Affairs and Agenda 2030 has announced a competitive grant programme with a total budget of €950,620.",
+      "This is dedicated to funding research on the prevention, effects and risks associated with gambling activities.",
+      "The call for proposals, published as an extract in the official government bulletin – Boletín Oficial del Estado (BOE) – will be administered by the Directorate General for the Regulation of Gambling (DGOJ).",
+      "Applications are being invited from a broad range of institutions engaged in research. Eligible entities include public and private universities, health institutions, non-profit organisations and development centres.",
+      "Applicants are required to demonstrate an established research remit related to gambling studies.",
+      "The DGOJ has increasingly prioritised gambling harm research as part of its regulatory agenda, particularly around younger demographics and the convergence between gaming and gambling mechanics."
+    ]
+  }
+}

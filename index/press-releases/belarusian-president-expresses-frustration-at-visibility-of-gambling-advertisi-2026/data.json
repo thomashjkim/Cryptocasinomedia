@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/belarusian-president-expresses-frustration-at-visibility-of-gambling-advertisi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/belarusian-president-expresses-frustration-at-visibility-of-gambling-advertisi-2026/data.json",
+  "title": "Belarusian president expresses frustration at visibility of gambling advertising — CryptoCasinoMedia",
+  "description": "Alexander Lukashenko has called for another review of the sector.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/ad176653-d7ab-45b6-ae10-b462bfc7448b.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/belarusian-president-expresses-frustration-at-visibility-of-gambling-advertisi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Belarusian president expresses frustration at visibility of gambling advertising",
+        "description": "Alexander Lukashenko has called for another review of the sector.",
+        "datePublished": "2026-09-11T18:28:54Z",
+        "dateModified": "2026-09-11T18:28:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/belarusian-president-expresses-frustration-at-visibility-of-gambling-advertisi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/ad176653-d7ab-45b6-ae10-b462bfc7448b.jpg?v=3",
+          "caption": "Belarusian president expresses frustration at visibility of gambling advertising",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Alexander Lukashenko has called for another review of the sector. Belarus.- The Belarusian President Alexander Lukashenko has reportedly called for another review of the country’s gambling advertising rules amid public animosity towards its visibility. According to the Belarusian Telegraph Agency (Belta), the state-controlled news agency, Lukashenko expressed frustration during a discussion on the issue of gambling advertising, singling out a heavily marketed game from Maxline that involves spinning a goose. “Whatever you call them – ‘spin the goose’ – you have put these ads everywhere,” he said. “It has even got to the point, apparently, that my family is supposed to be behind it. My family… I am harassed over this every day. They are at me to pay attention. Look at what’s going on: the whole country is spinning that goose. Dmitry Nikolaevich, take this seriously.” Dmitry Nikolaevich Krutoy is Lukashenko’s chief of staff. He reportedly responded by insisting that the market operates within existing rules, stating: “Everything is regulated, Comrade President.” However, Lukashenko argued that regulation was not addressing public concerns. “It may be regulated, but the country has turned into a casino ,” he said. “This Fonbets [a bookmaker operating in Belarus ] and the rest.” The president also directed remarks to Vasily Gerasimov , chairman of the State Control Committee, referring to previous regulatory interventions against gambling operators.",
+        "dateline": "2026-09-11 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alexander Lukashenko has called for another review of the sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Belarus.- The Belarusian President Alexander Lukashenko has reportedly called for another review of the country’s gambling advertising rules amid public animosity towards its visibility. According to the Belarusian Telegraph Agency (Belta), the state-controlled news agency, Lukashenko expressed frustration during a discussion on the issue of gambling advertising, singling out a heavily marketed game from Maxline that involves spinning a goose."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Belarusian president expresses frustration at visibility of gambling advertising",
+            "item": "https://cryptocasinomedia.com/press-releases/belarusian-president-expresses-frustration-at-visibility-of-gambling-advertisi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88734817",
+    "slug": "belarusian-president-expresses-frustration-at-visibility-of-gambling-advertisi-2026",
+    "title": "Belarusian president expresses frustration at visibility of gambling advertising",
+    "publishedAt": "2026-09-11T18:28:54Z",
+    "modifiedAt": "2026-09-11T18:28:54Z",
+    "dateline": "2026-09-11 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/belarusian-president-expresses-frustration-at-visibility-of-gambling-advertising",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/ad176653-d7ab-45b6-ae10-b462bfc7448b.jpg?v=3",
+    "excerpt": "Alexander Lukashenko has called for another review of the sector.",
+    "lede": "Alexander Lukashenko has called for another review of the sector.",
+    "body": [
+      "Alexander Lukashenko has called for another review of the sector.",
+      "Belarus.- The Belarusian President Alexander Lukashenko has reportedly called for another review of the country’s gambling advertising rules amid public animosity towards its visibility. According to the Belarusian Telegraph Agency (Belta), the state-controlled news agency, Lukashenko expressed frustration during a discussion on the issue of gambling advertising, singling out a heavily marketed game from Maxline that involves spinning a goose.",
+      "“Whatever you call them – ‘spin the goose’ – you have put these ads everywhere,” he said. “It has even got to the point, apparently, that my family is supposed to be behind it. My family… I am harassed over this every day. They are at me to pay attention. Look at what’s going on: the whole country is spinning that goose. Dmitry Nikolaevich, take this seriously.”",
+      "Dmitry Nikolaevich Krutoy is Lukashenko’s chief of staff. He reportedly responded by insisting that the market operates within existing rules, stating: “Everything is regulated, Comrade President.”",
+      "However, Lukashenko argued that regulation was not addressing public concerns. “It may be regulated, but the country has turned into a casino ,” he said. “This Fonbets [a bookmaker operating in Belarus ] and the rest.”",
+      "The president also directed remarks to Vasily Gerasimov , chairman of the State Control Committee, referring to previous regulatory interventions against gambling operators."
+    ]
+  }
+}

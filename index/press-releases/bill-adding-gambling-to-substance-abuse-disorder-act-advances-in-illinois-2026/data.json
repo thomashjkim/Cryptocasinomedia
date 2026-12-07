@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bill-adding-gambling-to-substance-abuse-disorder-act-advances-in-illinois-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bill-adding-gambling-to-substance-abuse-disorder-act-advances-in-illinois-2026/data.json",
+  "title": "Bill Adding Gambling to Substance Abuse Disorder Act Advances in Illinois — CryptoCasinoMedia",
+  "description": "A bill making its way through the Illinois legislature aims to ease access to help for problem gamblers. An amended Senate bill that would expand Illinois’ Substance Abuse Disorder (SAD) Act to include gambling disorder has passed the Senate Executive Committe",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/busy-downtown-chicago-street-at-dusk.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bill-adding-gambling-to-substance-abuse-disorder-act-advances-in-illinois-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bill Adding Gambling to Substance Abuse Disorder Act Advances in Illinois",
+        "description": "A bill making its way through the Illinois legislature aims to ease access to help for problem gamblers. An amended Senate bill that would expand Illinois’ Substance Abuse Disorder (SAD) Act to include gambling disorder has passed the Senate Executive Committe",
+        "datePublished": "2026-02-20T12:58:34Z",
+        "dateModified": "2026-02-20T12:58:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bill-adding-gambling-to-substance-abuse-disorder-act-advances-in-illinois-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/busy-downtown-chicago-street-at-dusk.jpg?v=3",
+          "caption": "Bill Adding Gambling to Substance Abuse Disorder Act Advances in Illinois",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "A bill making its way through the Illinois legislature aims to ease access to help for problem gamblers. An amended Senate bill that would expand Illinois’ Substance Abuse Disorder (SAD) Act to include gambling disorder has passed the Senate Executive Committee with an 8-0 vote and heads to a second reading. If it becomes law, Senate Bill 2749 , which Sen. Julie Morrison introduced on Jan. 13, would fold gambling disorders into the state’s Substance Abuse Disorder Act. As a result, problem gambling would become a state-defined public health issue, making it easier for those negatively impacted by gambling to get help. In a notice posted online , Morrison said gambling disorders have long affected people and families across Illinois, leading to devastation and a lower quality of life. By providing support and resources to those affected by gambling disorders, we are ensuring that our neighbors can continue to thrive in our communities and do not have to endure their battle alone.” According to Illinois’ Department of Human Services (DHS), roughly 3.8% of Illinoisan adults have a gambling problem. Another 7.7% are at risk of developing one.",
+        "dateline": "2026-02-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A bill making its way through the Illinois legislature aims to ease access to help for problem gamblers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An amended Senate bill that would expand Illinois’ Substance Abuse Disorder (SAD) Act to include gambling disorder has passed the Senate Executive Committee with an 8-0 vote and heads to a second reading."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bill Adding Gambling to Substance Abuse Disorder Act Advances in Illinois",
+            "item": "https://cryptocasinomedia.com/press-releases/bill-adding-gambling-to-substance-abuse-disorder-act-advances-in-illinois-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12785588",
+    "slug": "bill-adding-gambling-to-substance-abuse-disorder-act-advances-in-illinois-2026",
+    "title": "Bill Adding Gambling to Substance Abuse Disorder Act Advances in Illinois",
+    "publishedAt": "2026-02-20T12:58:34Z",
+    "modifiedAt": "2026-02-20T12:58:34Z",
+    "dateline": "2026-02-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/113370/illinois-bill-gambling-substance-abuse-disorder-act-advances",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/busy-downtown-chicago-street-at-dusk.jpg?v=3",
+    "excerpt": "A bill making its way through the Illinois legislature aims to ease access to help for problem gamblers. An amended Senate bill that would expand Illinois’ Substance Abuse Disorder (SAD) Act to include gambling disorder has passed the Senate Executive Committe",
+    "lede": "A bill making its way through the Illinois legislature aims to ease access to help for problem gamblers.",
+    "body": [
+      "A bill making its way through the Illinois legislature aims to ease access to help for problem gamblers.",
+      "An amended Senate bill that would expand Illinois’ Substance Abuse Disorder (SAD) Act to include gambling disorder has passed the Senate Executive Committee with an 8-0 vote and heads to a second reading.",
+      "If it becomes law, Senate Bill 2749 , which Sen. Julie Morrison introduced on Jan. 13, would fold gambling disorders into the state’s Substance Abuse Disorder Act. As a result, problem gambling would become a state-defined public health issue, making it easier for those negatively impacted by gambling to get help.",
+      "In a notice posted online , Morrison said gambling disorders have long affected people and families across Illinois, leading to devastation and a lower quality of life.",
+      "By providing support and resources to those affected by gambling disorders, we are ensuring that our neighbors can continue to thrive in our communities and do not have to endure their battle alone.”",
+      "According to Illinois’ Department of Human Services (DHS), roughly 3.8% of Illinoisan adults have a gambling problem. Another 7.7% are at risk of developing one."
+    ]
+  }
+}

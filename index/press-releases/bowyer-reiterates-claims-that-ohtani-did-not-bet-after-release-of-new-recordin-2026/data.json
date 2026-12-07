@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bowyer-reiterates-claims-that-ohtani-did-not-bet-after-release-of-new-recordin-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bowyer-reiterates-claims-that-ohtani-did-not-bet-after-release-of-new-recordin-2026/data.json",
+  "title": "Bowyer reiterates claims that Ohtani did not bet after release of new recordings from Ippei interview — CryptoCasinoMedia",
+  "description": "Close observers of the case waited nearly 30 months for expanded audio of a key interview – after the release, the ex-bookie is even more confident that the star did not wager with him.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/matt-bowyer-court-feat.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bowyer-reiterates-claims-that-ohtani-did-not-bet-after-release-of-new-recordin-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bowyer reiterates claims that Ohtani did not bet after release of new recordings from Ippei interview",
+        "description": "Close observers of the case waited nearly 30 months for expanded audio of a key interview – after the release, the ex-bookie is even more confident that the star did not wager with him.",
+        "datePublished": "2026-07-30T21:55:05Z",
+        "dateModified": "2026-07-30T21:55:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bowyer-reiterates-claims-that-ohtani-did-not-bet-after-release-of-new-recordin-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/matt-bowyer-court-feat.jpg?v=3",
+          "caption": "Bowyer reiterates claims that Ohtani did not bet after release of new recordings from Ippei interview",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Minutes after Matt Bowyer opened an interactive chat with his Instagram followers Tuesday, Shohei Ohtani laced a low slider nearly 440 feet for a leadoff home run – his 23rd of the season. Ohtani’s left-centre blast was his 132nd homer since he joined the Los Angeles Dodgers in 2024, the most by any Major League Baseball player in that timeframe. Marvelling at Ohtani’s wunderkind talents, Bowyer informed viewers that he is hoping to attend a Dodgers game this season, the former bookie’s first since his release from prison this spring . Speaking to reporters through interpreter Will Ireton, the replacement for former translator Ippei Mizuhara, Ohtani conceded that his return to the mound will be delayed. Despite a biceps injury, Ohtani remains the overwhelming favourite for National League MVP, as he bids to become the first player since Barry Bonds to earn league MVPs in four consecutive seasons. It is the type of accolade Dodgers fans envisioned when Ohtani kicked off his “Big Blue” career at the 2024 MLB Korea Series, roughly 6,000 miles from Chavez Ravine. Remarkably, Ohtani’s play has improved since the watershed event on 20 March 2024 that altered the course of his, Bowyer’s and Mizuhara’s lives immeasurably. On that day (Seoul time), Mizuhara told ESPN that Ohtani sent millions to accounts controlled by Bowyer to cover a portion of the interpreter’s gambling debts. Hours later, Mizuhara recanted the story as Ohtani’s camp claimed he was the victim of a massive embezzlement. The incident received renewed attention this week as ESPN released new audio of the initial interview with Mizuhara. Bowyer, for his part, reiterated his prior views that he does not believe Ohtani wagered with his illegal sportsbook. “He did nothing wrong, I don’t believe he gambled,” Bowyer said on Instagram on Tuesday.",
+        "dateline": "2026-07-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Minutes after Matt Bowyer opened an interactive chat with his Instagram followers Tuesday, Shohei Ohtani laced a low slider nearly 440 feet for a leadoff home run – his 23rd of the season."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ohtani’s left-centre blast was his 132nd homer since he joined the Los Angeles Dodgers in 2024, the most by any Major League Baseball player in that timeframe. Marvelling at Ohtani’s wunderkind talents, Bowyer informed viewers that he is hoping to attend a Dodgers game this season, the former bookie’s first since his release from prison this spring ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bowyer reiterates claims that Ohtani did not bet after release of new recordings from Ippei interview",
+            "item": "https://cryptocasinomedia.com/press-releases/bowyer-reiterates-claims-that-ohtani-did-not-bet-after-release-of-new-recordin-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2006775",
+    "slug": "bowyer-reiterates-claims-that-ohtani-did-not-bet-after-release-of-new-recordin-2026",
+    "title": "Bowyer reiterates claims that Ohtani did not bet after release of new recordings from Ippei interview",
+    "publishedAt": "2026-07-30T21:55:05Z",
+    "modifiedAt": "2026-07-30T21:55:05Z",
+    "dateline": "2026-07-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/bowyer-response-espn-new-audio-ippei-interview/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/matt-bowyer-court-feat.jpg?v=3",
+    "excerpt": "Close observers of the case waited nearly 30 months for expanded audio of a key interview – after the release, the ex-bookie is even more confident that the star did not wager with him.",
+    "lede": "Minutes after Matt Bowyer opened an interactive chat with his Instagram followers Tuesday, Shohei Ohtani laced a low slider nearly 440 feet for a leadoff home run – his 23rd of the season.",
+    "body": [
+      "Minutes after Matt Bowyer opened an interactive chat with his Instagram followers Tuesday, Shohei Ohtani laced a low slider nearly 440 feet for a leadoff home run – his 23rd of the season.",
+      "Ohtani’s left-centre blast was his 132nd homer since he joined the Los Angeles Dodgers in 2024, the most by any Major League Baseball player in that timeframe. Marvelling at Ohtani’s wunderkind talents, Bowyer informed viewers that he is hoping to attend a Dodgers game this season, the former bookie’s first since his release from prison this spring .",
+      "Speaking to reporters through interpreter Will Ireton, the replacement for former translator Ippei Mizuhara, Ohtani conceded that his return to the mound will be delayed. Despite a biceps injury, Ohtani remains the overwhelming favourite for National League MVP, as he bids to become the first player since Barry Bonds to earn league MVPs in four consecutive seasons. It is the type of accolade Dodgers fans envisioned when Ohtani kicked off his “Big Blue” career at the 2024 MLB Korea Series, roughly 6,000 miles from Chavez Ravine.",
+      "Remarkably, Ohtani’s play has improved since the watershed event on 20 March 2024 that altered the course of his, Bowyer’s and Mizuhara’s lives immeasurably. On that day (Seoul time), Mizuhara told ESPN that Ohtani sent millions to accounts controlled by Bowyer to cover a portion of the interpreter’s gambling debts. Hours later, Mizuhara recanted the story as Ohtani’s camp claimed he was the victim of a massive embezzlement.",
+      "The incident received renewed attention this week as ESPN released new audio of the initial interview with Mizuhara. Bowyer, for his part, reiterated his prior views that he does not believe Ohtani wagered with his illegal sportsbook.",
+      "“He did nothing wrong, I don’t believe he gambled,” Bowyer said on Instagram on Tuesday."
+    ]
+  }
+}

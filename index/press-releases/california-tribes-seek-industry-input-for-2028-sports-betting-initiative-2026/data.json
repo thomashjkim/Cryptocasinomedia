@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/california-tribes-seek-industry-input-for-2028-sports-betting-initiative-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/california-tribes-seek-industry-input-for-2028-sports-betting-initiative-2026/data.json",
+  "title": "California tribes seek industry input for 2028 sports betting initiative — CryptoCasinoMedia",
+  "description": "CNIGA is consulting commercial operators and vendors as it develops a potential 2028 ballot initiative for online sports betting.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/0d6448d4-bb21-461a-a674-91da9f821a28.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/california-tribes-seek-industry-input-for-2028-sports-betting-initiative-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "California tribes seek industry input for 2028 sports betting initiative",
+        "description": "CNIGA is consulting commercial operators and vendors as it develops a potential 2028 ballot initiative for online sports betting.",
+        "datePublished": "2026-09-22T12:58:31Z",
+        "dateModified": "2026-09-22T12:58:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/california-tribes-seek-industry-input-for-2028-sports-betting-initiative-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/0d6448d4-bb21-461a-a674-91da9f821a28.jpg?v=3",
+          "caption": "California tribes seek industry input for 2028 sports betting initiative",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "CNIGA is consulting commercial operators and vendors as it develops a potential 2028 ballot initiative for online sports betting. U.S.-The California Nations Indian Gaming Association (CNIGA) has begun discussions with selected commercial sportsbook operators and vendors as it develops a potential 2028 ballot initiative for online sports betting . Its Request for Information (RFI), issued June 3 with submissions due July 1, was reviewed during July and August, although CNIGA has not disclosed which or how many companies were selected. More than 50 of California’s 109 tribes belong to CNIGA, including Graton Rancheria, Morongo, Pechanga and the Yuhaaviatam of San Manuel Nation. The RFI establishes seven principles: tribal ownership and leadership, protection of sovereignty and gaming exclusivity, benefits for all tribes, priority funding for Revenue Sharing Trust Fund-eligible tribes, an Indian Gaming Regulatory Act (IGRA) framework and protection against igaming. Under the presumed IGRA model, tribes would own betting licences and operating partners would pay 60 per cent of revenue to tribes . The RFI also calls for bets to be considered placed where the receiving server is physically located, with servers required to be on Indian land, while IGRA partnerships would need National Indian Gaming Commission approval. CNIGA is considering three structures: a single exclusive white-label operator; multiple platforms using tribal-facing brands with commercial companies providing back-end services; or multiple platforms allowing tribal, commercial and co-branded operators. The document excludes igaming , while allowing potential commercial partners to provide technology and other services. Tribes would pay the state 10 per cent to 25 per cent of net gaming revenue and retain ownership of their data.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CNIGA is consulting commercial operators and vendors as it develops a potential 2028 ballot initiative for online sports betting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.-The California Nations Indian Gaming Association (CNIGA) has begun discussions with selected commercial sportsbook operators and vendors as it develops a potential 2028 ballot initiative for online sports betting . Its Request for Information (RFI), issued June 3 with submissions due July 1, was reviewed during July and August, although CNIGA has not disclosed which or how many companies were selected."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "California tribes seek industry input for 2028 sports betting initiative",
+            "item": "https://cryptocasinomedia.com/press-releases/california-tribes-seek-industry-input-for-2028-sports-betting-initiative-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78367512",
+    "slug": "california-tribes-seek-industry-input-for-2028-sports-betting-initiative-2026",
+    "title": "California tribes seek industry input for 2028 sports betting initiative",
+    "publishedAt": "2026-09-22T12:58:31Z",
+    "modifiedAt": "2026-09-22T12:58:31Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/california-tribes-seek-industry-input-for-2028-sports-betting-initiative",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/0d6448d4-bb21-461a-a674-91da9f821a28.jpg?v=3",
+    "excerpt": "CNIGA is consulting commercial operators and vendors as it develops a potential 2028 ballot initiative for online sports betting.",
+    "lede": "CNIGA is consulting commercial operators and vendors as it develops a potential 2028 ballot initiative for online sports betting.",
+    "body": [
+      "CNIGA is consulting commercial operators and vendors as it develops a potential 2028 ballot initiative for online sports betting.",
+      "U.S.-The California Nations Indian Gaming Association (CNIGA) has begun discussions with selected commercial sportsbook operators and vendors as it develops a potential 2028 ballot initiative for online sports betting . Its Request for Information (RFI), issued June 3 with submissions due July 1, was reviewed during July and August, although CNIGA has not disclosed which or how many companies were selected.",
+      "More than 50 of California’s 109 tribes belong to CNIGA, including Graton Rancheria, Morongo, Pechanga and the Yuhaaviatam of San Manuel Nation. The RFI establishes seven principles: tribal ownership and leadership, protection of sovereignty and gaming exclusivity, benefits for all tribes, priority funding for Revenue Sharing Trust Fund-eligible tribes, an Indian Gaming Regulatory Act (IGRA) framework and protection against igaming.",
+      "Under the presumed IGRA model, tribes would own betting licences and operating partners would pay 60 per cent of revenue to tribes . The RFI also calls for bets to be considered placed where the receiving server is physically located, with servers required to be on Indian land, while IGRA partnerships would need National Indian Gaming Commission approval.",
+      "CNIGA is considering three structures: a single exclusive white-label operator; multiple platforms using tribal-facing brands with commercial companies providing back-end services; or multiple platforms allowing tribal, commercial and co-branded operators.",
+      "The document excludes igaming , while allowing potential commercial partners to provide technology and other services. Tribes would pay the state 10 per cent to 25 per cent of net gaming revenue and retain ownership of their data."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-big-four-andy-burnham-cabinet-choices-for-the-uk-betting-industry-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-big-four-andy-burnham-cabinet-choices-for-the-uk-betting-industry-2026/data.json",
+  "title": "The big four Andy Burnham cabinet choices for the UK betting industry — CryptoCasinoMedia",
+  "description": "The UK has a new Prime Minister, Andy Burnham, who took over from Keir Starmer in the country’s top political job on the afternoon of Monday, 20 July, 2026. As is the fashion with a new PM, the Labour MP for Makerfield and former Greater Manchester Mayor was q",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/No-10-Downing-Street.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-big-four-andy-burnham-cabinet-choices-for-the-uk-betting-industry-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The big four Andy Burnham cabinet choices for the UK betting industry",
+        "description": "The UK has a new Prime Minister, Andy Burnham, who took over from Keir Starmer in the country’s top political job on the afternoon of Monday, 20 July, 2026. As is the fashion with a new PM, the Labour MP for Makerfield and former Greater Manchester Mayor was q",
+        "datePublished": "2026-07-22T07:00:00Z",
+        "dateModified": "2026-07-22T07:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-big-four-andy-burnham-cabinet-choices-for-the-uk-betting-industry-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/No-10-Downing-Street.jpg?v=3",
+          "caption": "The big four Andy Burnham cabinet choices for the UK betting industry",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The UK has a new Prime Minister, Andy Burnham , who took over from Keir Starmer in the country’s top political job on the afternoon of Monday, 20 July, 2026. As is the fashion with a new PM, the Labour MP for Makerfield and former Greater Manchester Mayor was quick to get about appointing senior roles in the UK cabinet. And while gambling will likely not be a top priority for Burnham nor his Cabinet, at least not yet with far bigger fish to fry, the industry and those associated with it should familiarise themselves with some key figures in the UK’s latest administration. Lisa Nandy , MP for Wigan and a former Labour party leadership contender, has been kept on as the Secretary in charge of the Department of Culture, Media and Sport (DCMS) . It was previously anticipated that she would move onto another role. As DCMS Secretary, Nandy is easily the most important politician for the gambling space – perhaps only matched in importance in 2026 by the Chancellor of the Exchequer given the significance of last year’s budget to the gambling space. The role of Chancellor has switched from Rachel Reeves , whose November 2025 budget increased Remote Gaming Duty (RGD) on online gaming from 21% to 40% , to John Healey MP , the former Defence Secretary under ex-PM Keir Starmer .",
+        "dateline": "2026-07-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK has a new Prime Minister, Andy Burnham , who took over from Keir Starmer in the country’s top political job on the afternoon of Monday, 20 July, 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As is the fashion with a new PM, the Labour MP for Makerfield and former Greater Manchester Mayor was quick to get about appointing senior roles in the UK cabinet."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The big four Andy Burnham cabinet choices for the UK betting industry",
+            "item": "https://cryptocasinomedia.com/press-releases/the-big-four-andy-burnham-cabinet-choices-for-the-uk-betting-industry-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55719069",
+    "slug": "the-big-four-andy-burnham-cabinet-choices-for-the-uk-betting-industry-2026",
+    "title": "The big four Andy Burnham cabinet choices for the UK betting industry",
+    "publishedAt": "2026-07-22T07:00:00Z",
+    "modifiedAt": "2026-07-22T07:00:00Z",
+    "dateline": "2026-07-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/07/22/andy-burnham-betting-cabinet-choices/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/No-10-Downing-Street.jpg?v=3",
+    "excerpt": "The UK has a new Prime Minister, Andy Burnham, who took over from Keir Starmer in the country’s top political job on the afternoon of Monday, 20 July, 2026. As is the fashion with a new PM, the Labour MP for Makerfield and former Greater Manchester Mayor was q",
+    "lede": "The UK has a new Prime Minister, Andy Burnham , who took over from Keir Starmer in the country’s top political job on the afternoon of Monday, 20 July, 2026.",
+    "body": [
+      "The UK has a new Prime Minister, Andy Burnham , who took over from Keir Starmer in the country’s top political job on the afternoon of Monday, 20 July, 2026.",
+      "As is the fashion with a new PM, the Labour MP for Makerfield and former Greater Manchester Mayor was quick to get about appointing senior roles in the UK cabinet.",
+      "And while gambling will likely not be a top priority for Burnham nor his Cabinet, at least not yet with far bigger fish to fry, the industry and those associated with it should familiarise themselves with some key figures in the UK’s latest administration.",
+      "Lisa Nandy , MP for Wigan and a former Labour party leadership contender, has been kept on as the Secretary in charge of the Department of Culture, Media and Sport (DCMS) . It was previously anticipated that she would move onto another role.",
+      "As DCMS Secretary, Nandy is easily the most important politician for the gambling space – perhaps only matched in importance in 2026 by the Chancellor of the Exchequer given the significance of last year’s budget to the gambling space.",
+      "The role of Chancellor has switched from Rachel Reeves , whose November 2025 budget increased Remote Gaming Duty (RGD) on online gaming from 21% to 40% , to John Healey MP , the former Defence Secretary under ex-PM Keir Starmer ."
+    ]
+  }
+}

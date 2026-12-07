@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illegal-gambling-ads-hijack-scottish-border-council-website-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illegal-gambling-ads-hijack-scottish-border-council-website-2026/data.json",
+  "title": "Illegal gambling ads hijack Scottish Border Council website — CryptoCasinoMedia",
+  "description": "Reports from the BBC suggest that the Scottish Border Council’s website had been temporarily displaying illegal gambling ads as a result of an outdated backlog system. The local authority reportedly acted swiftly to correct the issue after being notified by th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/hacker.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illegal-gambling-ads-hijack-scottish-border-council-website-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illegal gambling ads hijack Scottish Border Council website",
+        "description": "Reports from the BBC suggest that the Scottish Border Council’s website had been temporarily displaying illegal gambling ads as a result of an outdated backlog system. The local authority reportedly acted swiftly to correct the issue after being notified by th",
+        "datePublished": "2026-08-24T10:00:00Z",
+        "dateModified": "2026-08-24T10:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illegal-gambling-ads-hijack-scottish-border-council-website-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/hacker.jpg?v=3",
+          "caption": "Illegal gambling ads hijack Scottish Border Council website",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Reports from the BBC suggest that the Scottish Border Council ’s website had been temporarily displaying illegal gambling ads as a result of an outdated backlog system. The local authority reportedly acted swiftly to correct the issue after being notified by the BBC about the display of black market websites, which affected 16 of the 69 community council webpage listings. At a further glance, 15 of those 16 webpages used to be built and hosted by now-defunct website directory Online Borders, the BBC noted , which was later hijacked to display links to offshore gambling websites. The links remained on the Scottish Border Council’s webpage until they were flagged down by the BBC, which subsequently prompted the Council to ask local authorities to ensure that their pages are up-to-date. Consulting with a cyber security expert, the BBC added that hijacking specific domains can often be a strategy to target certain groups of people. In this case, it was most likely people from the local community who would’ve seen a list of illegal gambling websites appearing to be recommended from within that same community. This is not the first such case. Earlier in June, the Old Catton Parish Council was also a victim of a similar act, unknowingly displaying an ad for an Indonesian online slots casino.",
+        "dateline": "2026-08-24 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reports from the BBC suggest that the Scottish Border Council ’s website had been temporarily displaying illegal gambling ads as a result of an outdated backlog system."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The local authority reportedly acted swiftly to correct the issue after being notified by the BBC about the display of black market websites, which affected 16 of the 69 community council webpage listings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illegal gambling ads hijack Scottish Border Council website",
+            "item": "https://cryptocasinomedia.com/press-releases/illegal-gambling-ads-hijack-scottish-border-council-website-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46616622",
+    "slug": "illegal-gambling-ads-hijack-scottish-border-council-website-2026",
+    "title": "Illegal gambling ads hijack Scottish Border Council website",
+    "publishedAt": "2026-08-24T10:00:00Z",
+    "modifiedAt": "2026-08-24T10:00:00Z",
+    "dateline": "2026-08-24 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/08/24/scottish-gambling-ads/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/hacker.jpg?v=3",
+    "excerpt": "Reports from the BBC suggest that the Scottish Border Council’s website had been temporarily displaying illegal gambling ads as a result of an outdated backlog system. The local authority reportedly acted swiftly to correct the issue after being notified by th",
+    "lede": "Reports from the BBC suggest that the Scottish Border Council ’s website had been temporarily displaying illegal gambling ads as a result of an outdated backlog system.",
+    "body": [
+      "Reports from the BBC suggest that the Scottish Border Council ’s website had been temporarily displaying illegal gambling ads as a result of an outdated backlog system.",
+      "The local authority reportedly acted swiftly to correct the issue after being notified by the BBC about the display of black market websites, which affected 16 of the 69 community council webpage listings.",
+      "At a further glance, 15 of those 16 webpages used to be built and hosted by now-defunct website directory Online Borders, the BBC noted , which was later hijacked to display links to offshore gambling websites.",
+      "The links remained on the Scottish Border Council’s webpage until they were flagged down by the BBC, which subsequently prompted the Council to ask local authorities to ensure that their pages are up-to-date.",
+      "Consulting with a cyber security expert, the BBC added that hijacking specific domains can often be a strategy to target certain groups of people. In this case, it was most likely people from the local community who would’ve seen a list of illegal gambling websites appearing to be recommended from within that same community.",
+      "This is not the first such case. Earlier in June, the Old Catton Parish Council was also a victim of a similar act, unknowingly displaying an ad for an Indonesian online slots casino."
+    ]
+  }
+}

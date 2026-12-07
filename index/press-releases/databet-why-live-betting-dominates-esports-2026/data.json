@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/databet-why-live-betting-dominates-esports-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/databet-why-live-betting-dominates-esports-2026/data.json",
+  "title": "DATA.BET: why live betting dominates esports — CryptoCasinoMedia",
+  "description": "The Esports World Cup 2026 put the spotlight firmly on live betting, according to DATA.BET, a prominent sportsbook solutions technology company. Taking place between 6 July-23 August 2026, the Esports World Cup was watched by over 850 million people with suppo",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/esports--e1788259444486.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/databet-why-live-betting-dominates-esports-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DATA.BET: why live betting dominates esports",
+        "description": "The Esports World Cup 2026 put the spotlight firmly on live betting, according to DATA.BET, a prominent sportsbook solutions technology company. Taking place between 6 July-23 August 2026, the Esports World Cup was watched by over 850 million people with suppo",
+        "datePublished": "2026-09-01T10:44:22Z",
+        "dateModified": "2026-09-01T10:44:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/databet-why-live-betting-dominates-esports-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/esports--e1788259444486.jpg?v=3",
+          "caption": "DATA.BET: why live betting dominates esports",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Esports World Cup 2026 put the spotlight firmly on live betting, according to DATA.BET , a prominent sportsbook solutions technology company. Taking place between 6 July-23 August 2026, the Esports World Cup was watched by over 850 million people with support from more than 5,000 streamers, according to the event itself. This volume translated, as expected, into betting activity. Esports betting is a huge industry globally, and according to Cyprus-based DATA.BET, by far the most popular type of bets during events like the Esports World Cup are live bets. The firm found that 291% of bets were placed pre-match, with a whopping 70.9% live. The event which saw the most live betting was Dota 2 with 87.7% of bets placed during the match, with the highest pre-match rate being held by Counter Strike 2 at 29.1%. DATA.BET attributed this to the tendency for sports matches to “carry far more in-play variables than sports”, leading to live betting donating. Dota 2 and League of Legends are particularly prone to this due to “disciplines, draft and hero selection” reshaping gameplay before a match even starts, with players waiting for key information before placing a bet.",
+        "dateline": "2026-09-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Esports World Cup 2026 put the spotlight firmly on live betting, according to DATA.BET , a prominent sportsbook solutions technology company."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place between 6 July-23 August 2026, the Esports World Cup was watched by over 850 million people with support from more than 5,000 streamers, according to the event itself."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DATA.BET: why live betting dominates esports",
+            "item": "https://cryptocasinomedia.com/press-releases/databet-why-live-betting-dominates-esports-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26985495",
+    "slug": "databet-why-live-betting-dominates-esports-2026",
+    "title": "DATA.BET: why live betting dominates esports",
+    "publishedAt": "2026-09-01T10:44:22Z",
+    "modifiedAt": "2026-09-01T10:44:22Z",
+    "dateline": "2026-09-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/esports-fantasy/2026/09/01/data-bet-esports/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/esports--e1788259444486.jpg?v=3",
+    "excerpt": "The Esports World Cup 2026 put the spotlight firmly on live betting, according to DATA.BET, a prominent sportsbook solutions technology company. Taking place between 6 July-23 August 2026, the Esports World Cup was watched by over 850 million people with suppo",
+    "lede": "The Esports World Cup 2026 put the spotlight firmly on live betting, according to DATA.BET , a prominent sportsbook solutions technology company.",
+    "body": [
+      "The Esports World Cup 2026 put the spotlight firmly on live betting, according to DATA.BET , a prominent sportsbook solutions technology company.",
+      "Taking place between 6 July-23 August 2026, the Esports World Cup was watched by over 850 million people with support from more than 5,000 streamers, according to the event itself.",
+      "This volume translated, as expected, into betting activity. Esports betting is a huge industry globally, and according to Cyprus-based DATA.BET, by far the most popular type of bets during events like the Esports World Cup are live bets.",
+      "The firm found that 291% of bets were placed pre-match, with a whopping 70.9% live. The event which saw the most live betting was Dota 2 with 87.7% of bets placed during the match, with the highest pre-match rate being held by Counter Strike 2 at 29.1%.",
+      "DATA.BET attributed this to the tendency for sports matches to “carry far more in-play variables than sports”, leading to live betting donating.",
+      "Dota 2 and League of Legends are particularly prone to this due to “disciplines, draft and hero selection” reshaping gameplay before a match even starts, with players waiting for key information before placing a bet."
+    ]
+  }
+}

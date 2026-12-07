@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/data.json",
+  "title": "Beshear Vetoes Bill Updating Kentucky Sports Betting, Gaming Laws — CryptoCasinoMedia",
+  "description": "Democratic leader objects to language removing gubernatorial review, approval of gaming regulations Kentucky Gov. Andy Beshear on Monday afternoon vetoed a wide-ranging bill that would update numerous gambling and horse racing laws that the state’s legislature",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Beshear_racing_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Beshear Vetoes Bill Updating Kentucky Sports Betting, Gaming Laws",
+        "description": "Democratic leader objects to language removing gubernatorial review, approval of gaming regulations Kentucky Gov. Andy Beshear on Monday afternoon vetoed a wide-ranging bill that would update numerous gambling and horse racing laws that the state’s legislature",
+        "datePublished": "2026-04-14T04:50:39Z",
+        "dateModified": "2026-04-14T04:50:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Beshear_racing_1200.jpg?v=3",
+          "caption": "Beshear Vetoes Bill Updating Kentucky Sports Betting, Gaming Laws",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Democratic leader objects to language removing gubernatorial review, approval of gaming regulations Kentucky Gov. Andy Beshear on Monday afternoon vetoed a wide-ranging bill that would update numerous gambling and horse racing laws that the state’s legislature passed a couple weeks ago. However, in his veto note on House Bill 904, Beshear mentioned none of those changes in why he sent the bill back to lawmakers. Instead, he focused on a provision that would allow Kentucky Horse Racing and Gaming Corp. and the Kentucky Lottery Corp. to file both routine and emergency regulations without a governor’s review and approval. Authorizing an agency to file an emergency regulation in this manner would prevent the Governor from carrying out his constitutional duties and allow boards and agencies to impose rules on Kentuckians without executive oversight, including boards whose decisions impact public safety,” he wrote. So, the veto has nothing to do with sports betting, fantasy sports, prediction markets, racing or charitable gaming. It’s about a fight over the governor’s powers , which has defined the Democratic executive’s two terms in office, dating back to the COVID-19 pandemic. Monday was the final day for Beshear to act on legislation sent to him by March 31. Beshear’s office sent a press release shortly before 4 pm ET Monday, highlighting several bills the governor either signed into law, let become law without his signature, or vetoed.",
+        "dateline": "2026-04-14 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Democratic leader objects to language removing gubernatorial review, approval of gaming regulations"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kentucky Gov. Andy Beshear on Monday afternoon vetoed a wide-ranging bill that would update numerous gambling and horse racing laws that the state’s legislature passed a couple weeks ago."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Beshear Vetoes Bill Updating Kentucky Sports Betting, Gaming Laws",
+            "item": "https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60751359",
+    "slug": "beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026",
+    "title": "Beshear Vetoes Bill Updating Kentucky Sports Betting, Gaming Laws",
+    "publishedAt": "2026-04-14T04:50:39Z",
+    "modifiedAt": "2026-04-14T04:50:39Z",
+    "dateline": "2026-04-14 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/153671/beshear-vetoes-bill-updating-kentucky-sports-betting-prediction-market-laws",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Beshear_racing_1200.jpg?v=3",
+    "excerpt": "Democratic leader objects to language removing gubernatorial review, approval of gaming regulations Kentucky Gov. Andy Beshear on Monday afternoon vetoed a wide-ranging bill that would update numerous gambling and horse racing laws that the state’s legislature",
+    "lede": "Democratic leader objects to language removing gubernatorial review, approval of gaming regulations",
+    "body": [
+      "Democratic leader objects to language removing gubernatorial review, approval of gaming regulations",
+      "Kentucky Gov. Andy Beshear on Monday afternoon vetoed a wide-ranging bill that would update numerous gambling and horse racing laws that the state’s legislature passed a couple weeks ago.",
+      "However, in his veto note on House Bill 904, Beshear mentioned none of those changes in why he sent the bill back to lawmakers. Instead, he focused on a provision that would allow Kentucky Horse Racing and Gaming Corp. and the Kentucky Lottery Corp. to file both routine and emergency regulations without a governor’s review and approval.",
+      "Authorizing an agency to file an emergency regulation in this manner would prevent the Governor from carrying out his constitutional duties and allow boards and agencies to impose rules on Kentuckians without executive oversight, including boards whose decisions impact public safety,” he wrote.",
+      "So, the veto has nothing to do with sports betting, fantasy sports, prediction markets, racing or charitable gaming. It’s about a fight over the governor’s powers , which has defined the Democratic executive’s two terms in office, dating back to the COVID-19 pandemic.",
+      "Monday was the final day for Beshear to act on legislation sent to him by March 31. Beshear’s office sent a press release shortly before 4 pm ET Monday, highlighting several bills the governor either signed into law, let become law without his signature, or vetoed."
+    ]
+  }
+}

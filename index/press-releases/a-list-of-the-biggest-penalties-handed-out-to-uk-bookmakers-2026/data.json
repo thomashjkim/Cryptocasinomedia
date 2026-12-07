@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/a-list-of-the-biggest-penalties-handed-out-to-uk-bookmakers-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-list-of-the-biggest-penalties-handed-out-to-uk-bookmakers-2026/data.json",
+  "title": "A list of the biggest penalties handed out to UK bookmakers — CryptoCasinoMedia",
+  "description": "The UK gambling sector has faced growing regulatory scrutiny in recent years, with the Gambling Commission tightening its oversight of licensing duties and regulatory compliance. Financial penalties remain a prominent lever to hold operators accountable for th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/List.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/a-list-of-the-biggest-penalties-handed-out-to-uk-bookmakers-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A list of the biggest penalties handed out to UK bookmakers",
+        "description": "The UK gambling sector has faced growing regulatory scrutiny in recent years, with the Gambling Commission tightening its oversight of licensing duties and regulatory compliance. Financial penalties remain a prominent lever to hold operators accountable for th",
+        "datePublished": "2026-09-29T09:30:00Z",
+        "dateModified": "2026-09-29T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/a-list-of-the-biggest-penalties-handed-out-to-uk-bookmakers-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/List.jpg?v=3",
+          "caption": "A list of the biggest penalties handed out to UK bookmakers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The UK gambling sector has faced growing regulatory scrutiny in recent years, with the Gambling Commission tightening its oversight of licensing duties and regulatory compliance. Financial penalties remain a prominent lever to hold operators accountable for their actions. SBC News examines some of the biggest gambling penalties issued in the UK, highlighting the operators involved and what led to the imposed penalties that are continuing to shape the UK’s regulatory landscape. In 2023, the William Hill Group got hit with regulatory penalties on three different fronts, related to anti-money laundering and social responsibility failures. WHG (International) Limited, operator of William Hill Online, had to settle for £12.5m with the Commission, making up the largest share of the total amount. Online casino Mr Green came in second with a £3.7m penalty, while William Hill Organisation Ltd was reprimanded with £3m. In certain instances, customers were able to spend thousands in under half an hour without any player protection or KYC mechanisms kicking in. Elsewhere, bettors who were self-excluded from Mr Green were still able to bet with William Hill. Increases in credit limits were also granted prior to the passing of the mandatory 24-hour cooling off period from the time of the request.",
+        "dateline": "2026-09-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK gambling sector has faced growing regulatory scrutiny in recent years, with the Gambling Commission tightening its oversight of licensing duties and regulatory compliance. Financial penalties remain a prominent lever to hold operators accountable for their actions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC News examines some of the biggest gambling penalties issued in the UK, highlighting the operators involved and what led to the imposed penalties that are continuing to shape the UK’s regulatory landscape."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A list of the biggest penalties handed out to UK bookmakers",
+            "item": "https://cryptocasinomedia.com/press-releases/a-list-of-the-biggest-penalties-handed-out-to-uk-bookmakers-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84704406",
+    "slug": "a-list-of-the-biggest-penalties-handed-out-to-uk-bookmakers-2026",
+    "title": "A list of the biggest penalties handed out to UK bookmakers",
+    "publishedAt": "2026-09-29T09:30:00Z",
+    "modifiedAt": "2026-09-29T09:30:00Z",
+    "dateline": "2026-09-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/09/29/uk-gambling-penalties/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/List.jpg?v=3",
+    "excerpt": "The UK gambling sector has faced growing regulatory scrutiny in recent years, with the Gambling Commission tightening its oversight of licensing duties and regulatory compliance. Financial penalties remain a prominent lever to hold operators accountable for th",
+    "lede": "The UK gambling sector has faced growing regulatory scrutiny in recent years, with the Gambling Commission tightening its oversight of licensing duties and regulatory compliance. Financial penalties remain a prominent lever to hold operators accountable for their actions.",
+    "body": [
+      "The UK gambling sector has faced growing regulatory scrutiny in recent years, with the Gambling Commission tightening its oversight of licensing duties and regulatory compliance. Financial penalties remain a prominent lever to hold operators accountable for their actions.",
+      "SBC News examines some of the biggest gambling penalties issued in the UK, highlighting the operators involved and what led to the imposed penalties that are continuing to shape the UK’s regulatory landscape.",
+      "In 2023, the William Hill Group got hit with regulatory penalties on three different fronts, related to anti-money laundering and social responsibility failures.",
+      "WHG (International) Limited, operator of William Hill Online, had to settle for £12.5m with the Commission, making up the largest share of the total amount. Online casino Mr Green came in second with a £3.7m penalty, while William Hill Organisation Ltd was reprimanded with £3m.",
+      "In certain instances, customers were able to spend thousands in under half an hour without any player protection or KYC mechanisms kicking in. Elsewhere, bettors who were self-excluded from Mr Green were still able to bet with William Hill.",
+      "Increases in credit limits were also granted prior to the passing of the mandatory 24-hour cooling off period from the time of the request."
+    ]
+  }
+}

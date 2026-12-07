@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sizekhaya-takes-south-africas-r180-billion-lottery-licence-as-court-battle-loo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sizekhaya-takes-south-africas-r180-billion-lottery-licence-as-court-battle-loo-2026/data.json",
+  "title": "Sizekhaya takes South Africa’s R180 billion lottery licence as court battle looms — CryptoCasinoMedia",
+  "description": "Sizekhaya Holdings has begun operating one of the world’s larger national lotteries under an eight-year contract widely reported to be worth around R180 billion ($10.9 billion) – a politically charged award now at the centre of a High Court battle that won’t b",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-ubuntu-images-140938303-11514758-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sizekhaya-takes-south-africas-r180-billion-lottery-licence-as-court-battle-loo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sizekhaya takes South Africa’s R180 billion lottery licence as court battle looms",
+        "description": "Sizekhaya Holdings has begun operating one of the world’s larger national lotteries under an eight-year contract widely reported to be worth around R180 billion ($10.9 billion) – a politically charged award now at the centre of a High Court battle that won’t b",
+        "datePublished": "2026-06-25T09:58:24Z",
+        "dateModified": "2026-06-25T09:58:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sizekhaya-takes-south-africas-r180-billion-lottery-licence-as-court-battle-loo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-ubuntu-images-140938303-11514758-scaled.jpg?v=3",
+          "caption": "Sizekhaya takes South Africa’s R180 billion lottery licence as court battle looms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sizekhaya took over the South African National Lottery on 1 June 2026, ending Ithuba Holdings’ 11‑year run and marking the first change of operator since 2015. The transition came with R130 million jackpots, live televised draws returning to e.tv and more than 5,500 new retail terminals activated across the country. It also came with unresolved litigation that could yet see the award revisited. The eighth licence – the fourth issued under the Lotteries Act 57 of 1997 – runs for eight years and is widely described as a R180 billion contract, based on projected ticket sales over the term. Under the licence terms, 34% of revenue flows to the National Lottery Distribution Trust Fund (NLDTF), which funds charities, sport, arts and community infrastructure. The National Lotteries Commission (NLC) says the lottery has channelled more than R31 billion to good causes since its inception in 2000. Ithuba alone contributed R1.83 billion to the NLDTF in the 2024 financial year, on ticket sales of R7.28 billion – figures that make this handover one of the more consequential commercial transitions in the public economy. The Sizekhaya consortium is led by KwaZulu‑Natal businessman Moses Tembe, who chairs the company, and AmaZulu FC owner Sandile Zungu. Goldrush Holdings owns 40% of the operator, while the state‑backed National Empowerment Fund holds 20% and Tembe‑linked Bellamont Gaming about 7% through a vehicle co‑directed with Khumo Bogatsu, the twin sister of Deputy President Paul Mashatile’s wife. Sizekhaya’s lottery platform is supplied by Genlot, the Shenzhen‑based company behind China’s national lottery.",
+        "dateline": "2026-06-25 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sizekhaya took over the South African National Lottery on 1 June 2026, ending Ithuba Holdings’ 11‑year run and marking the first change of operator since 2015."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The transition came with R130 million jackpots, live televised draws returning to e.tv and more than 5,500 new retail terminals activated across the country. It also came with unresolved litigation that could yet see the award revisited."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sizekhaya takes South Africa’s R180 billion lottery licence as court battle looms",
+            "item": "https://cryptocasinomedia.com/press-releases/sizekhaya-takes-south-africas-r180-billion-lottery-licence-as-court-battle-loo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34141184",
+    "slug": "sizekhaya-takes-south-africas-r180-billion-lottery-licence-as-court-battle-loo-2026",
+    "title": "Sizekhaya takes South Africa’s R180 billion lottery licence as court battle looms",
+    "publishedAt": "2026-06-25T09:58:24Z",
+    "modifiedAt": "2026-06-25T09:58:24Z",
+    "dateline": "2026-06-25 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/lottery/sizekhaya-south-africa-lottery-licence-court-battle-looms/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-ubuntu-images-140938303-11514758-scaled.jpg?v=3",
+    "excerpt": "Sizekhaya Holdings has begun operating one of the world’s larger national lotteries under an eight-year contract widely reported to be worth around R180 billion ($10.9 billion) – a politically charged award now at the centre of a High Court battle that won’t b",
+    "lede": "Sizekhaya took over the South African National Lottery on 1 June 2026, ending Ithuba Holdings’ 11‑year run and marking the first change of operator since 2015.",
+    "body": [
+      "Sizekhaya took over the South African National Lottery on 1 June 2026, ending Ithuba Holdings’ 11‑year run and marking the first change of operator since 2015.",
+      "The transition came with R130 million jackpots, live televised draws returning to e.tv and more than 5,500 new retail terminals activated across the country. It also came with unresolved litigation that could yet see the award revisited.",
+      "The eighth licence – the fourth issued under the Lotteries Act 57 of 1997 – runs for eight years and is widely described as a R180 billion contract, based on projected ticket sales over the term. Under the licence terms, 34% of revenue flows to the National Lottery Distribution Trust Fund (NLDTF), which funds charities, sport, arts and community infrastructure.",
+      "The National Lotteries Commission (NLC) says the lottery has channelled more than R31 billion to good causes since its inception in 2000. Ithuba alone contributed R1.83 billion to the NLDTF in the 2024 financial year, on ticket sales of R7.28 billion – figures that make this handover one of the more consequential commercial transitions in the public economy.",
+      "The Sizekhaya consortium is led by KwaZulu‑Natal businessman Moses Tembe, who chairs the company, and AmaZulu FC owner Sandile Zungu.",
+      "Goldrush Holdings owns 40% of the operator, while the state‑backed National Empowerment Fund holds 20% and Tembe‑linked Bellamont Gaming about 7% through a vehicle co‑directed with Khumo Bogatsu, the twin sister of Deputy President Paul Mashatile’s wife. Sizekhaya’s lottery platform is supplied by Genlot, the Shenzhen‑based company behind China’s national lottery."
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-boosted-after-polymarket-and-kalshi-deals-but-firm-swings-i-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-boosted-after-polymarket-and-kalshi-deals-but-firm-swings-i-2026/data.json",
+  "title": "Sportradar revenue boosted after Polymarket and Kalshi deals but firm swings into the red — CryptoCasinoMedia",
+  "description": "Sportradar has reported 19% year-on-year revenue growth to €378m (£324m) for Q2 2026 after the SportTech firm entered into strategic, multi-year agreements with prediction markets giants Polymarket and Kalshi. Adjusted EBITDA also saw a 19% YoY increase to €76",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Sportradar.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-boosted-after-polymarket-and-kalshi-deals-but-firm-swings-i-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sportradar revenue boosted after Polymarket and Kalshi deals but firm swings into the red",
+        "description": "Sportradar has reported 19% year-on-year revenue growth to €378m (£324m) for Q2 2026 after the SportTech firm entered into strategic, multi-year agreements with prediction markets giants Polymarket and Kalshi. Adjusted EBITDA also saw a 19% YoY increase to €76",
+        "datePublished": "2026-08-03T13:59:40Z",
+        "dateModified": "2026-08-03T13:59:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-boosted-after-polymarket-and-kalshi-deals-but-firm-swings-i-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Sportradar.jpg?v=3",
+          "caption": "Sportradar revenue boosted after Polymarket and Kalshi deals but firm swings into the red",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sportradar has reported 19% year-on-year revenue growth to €378m (£324m) for Q2 2026 after the SportTech firm entered into strategic, multi-year agreements with prediction markets giants Polymarket and Kalshi . Adjusted EBITDA also saw a 19% YoY increase to €76m (Q2 2025: €64m), but strikingly, the Switzerland-headquartered, US-listed firm did end the quarter with a €4m loss. This represented a €53m decline from the €49m profit which the business made in Q2 2025. Sportradar attributed its shortfallings in the profit department towards a €9m loss in unrealised foreign currency losses, which were mainly tied to US dollar-denominated sports rights. It also cited severance costs related to cost efficiency initiatives. It has now reduced its 2026 expectations on the back of the results, despite the huge YoY upturn in revenue and adjusted EBITDA. The firm did, however, find success via an extension of its exclusive global distribution agreement with The All England Club for official data and audiovisual betting rights for Wimbledon .",
+        "dateline": "2026-08-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportradar has reported 19% year-on-year revenue growth to €378m (£324m) for Q2 2026 after the SportTech firm entered into strategic, multi-year agreements with prediction markets giants Polymarket and Kalshi ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Adjusted EBITDA also saw a 19% YoY increase to €76m (Q2 2025: €64m), but strikingly, the Switzerland-headquartered, US-listed firm did end the quarter with a €4m loss."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sportradar revenue boosted after Polymarket and Kalshi deals but firm swings into the red",
+            "item": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-boosted-after-polymarket-and-kalshi-deals-but-firm-swings-i-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33493687",
+    "slug": "sportradar-revenue-boosted-after-polymarket-and-kalshi-deals-but-firm-swings-i-2026",
+    "title": "Sportradar revenue boosted after Polymarket and Kalshi deals but firm swings into the red",
+    "publishedAt": "2026-08-03T13:59:40Z",
+    "modifiedAt": "2026-08-03T13:59:40Z",
+    "dateline": "2026-08-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/08/03/sportradar-q2-2026-results/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Sportradar.jpg?v=3",
+    "excerpt": "Sportradar has reported 19% year-on-year revenue growth to €378m (£324m) for Q2 2026 after the SportTech firm entered into strategic, multi-year agreements with prediction markets giants Polymarket and Kalshi. Adjusted EBITDA also saw a 19% YoY increase to €76",
+    "lede": "Sportradar has reported 19% year-on-year revenue growth to €378m (£324m) for Q2 2026 after the SportTech firm entered into strategic, multi-year agreements with prediction markets giants Polymarket and Kalshi .",
+    "body": [
+      "Sportradar has reported 19% year-on-year revenue growth to €378m (£324m) for Q2 2026 after the SportTech firm entered into strategic, multi-year agreements with prediction markets giants Polymarket and Kalshi .",
+      "Adjusted EBITDA also saw a 19% YoY increase to €76m (Q2 2025: €64m), but strikingly, the Switzerland-headquartered, US-listed firm did end the quarter with a €4m loss.",
+      "This represented a €53m decline from the €49m profit which the business made in Q2 2025.",
+      "Sportradar attributed its shortfallings in the profit department towards a €9m loss in unrealised foreign currency losses, which were mainly tied to US dollar-denominated sports rights. It also cited severance costs related to cost efficiency initiatives.",
+      "It has now reduced its 2026 expectations on the back of the results, despite the huge YoY upturn in revenue and adjusted EBITDA.",
+      "The firm did, however, find success via an extension of its exclusive global distribution agreement with The All England Club for official data and audiovisual betting rights for Wimbledon ."
+    ]
+  }
+}

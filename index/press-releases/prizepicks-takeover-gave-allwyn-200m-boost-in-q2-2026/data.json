@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prizepicks-takeover-gave-allwyn-200m-boost-in-q2-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prizepicks-takeover-gave-allwyn-200m-boost-in-q2-2026/data.json",
+  "title": "PrizePicks takeover gave Allwyn €200m boost in Q2 2026 — CryptoCasinoMedia",
+  "description": "Allwyn’s product priorities were flipped around during the second quarter of the year; sports and gaming products proved the key growth drivers for the company. Last year’s acquisition of a majority stake PrizePicks is proving particularly beneficial for Allwy",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/An-NFL-game-e1787819542666.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prizepicks-takeover-gave-allwyn-200m-boost-in-q2-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PrizePicks takeover gave Allwyn €200m boost in Q2 2026",
+        "description": "Allwyn’s product priorities were flipped around during the second quarter of the year; sports and gaming products proved the key growth drivers for the company. Last year’s acquisition of a majority stake PrizePicks is proving particularly beneficial for Allwy",
+        "datePublished": "2026-08-27T08:30:37Z",
+        "dateModified": "2026-08-27T08:30:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prizepicks-takeover-gave-allwyn-200m-boost-in-q2-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/An-NFL-game-e1787819542666.jpg?v=3",
+          "caption": "PrizePicks takeover gave Allwyn €200m boost in Q2 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Allwyn ’s product priorities were flipped around during the second quarter of the year; sports and gaming products proved the key growth drivers for the company. Last year’s acquisition of a majority stake PrizePicks is proving particularly beneficial for Allwyn, adding €231m (£198m) in extra revenue from daily fantasy sports (DFS) operations that wasn’t present in Q2 2025. Although the takeover did contribute to an increase in gross debt, this was more than offset by revenue growth across gaming, sports betting and DFS operations and across its continental European, UK and North American markets. Allwyn’s preliminary results, published this morning, show group-wide revenue growth of an impressive 27% to €1.2bn (Q2 2025: €979m). This was accompanied by a 29% increase in EBITDA to €458m (€355m) and a 35% increase in profits after tax to €239m (€177m). Robert Chvatal , Allwyn’s Chief Executive Officer, said that the results reflect “the strength of our strategy and our success in executing it”, specifically citing PrizePicks’ contribution and “sustained momentum” in Continental Europe. Continental Europe remains the biggest revenue generating region for Allwyn. This is where the group has its strongest heritage, being domiciled in Switzerland, listed on the Athens Euronexxt , and majority owned by the Czech investment group KKCG .",
+        "dateline": "2026-08-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allwyn ’s product priorities were flipped around during the second quarter of the year; sports and gaming products proved the key growth drivers for the company."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last year’s acquisition of a majority stake PrizePicks is proving particularly beneficial for Allwyn, adding €231m (£198m) in extra revenue from daily fantasy sports (DFS) operations that wasn’t present in Q2 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PrizePicks takeover gave Allwyn €200m boost in Q2 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/prizepicks-takeover-gave-allwyn-200m-boost-in-q2-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66077134",
+    "slug": "prizepicks-takeover-gave-allwyn-200m-boost-in-q2-2026",
+    "title": "PrizePicks takeover gave Allwyn €200m boost in Q2 2026",
+    "publishedAt": "2026-08-27T08:30:37Z",
+    "modifiedAt": "2026-08-27T08:30:37Z",
+    "dateline": "2026-08-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/27/allwyn-prizepicks-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/An-NFL-game-e1787819542666.jpg?v=3",
+    "excerpt": "Allwyn’s product priorities were flipped around during the second quarter of the year; sports and gaming products proved the key growth drivers for the company. Last year’s acquisition of a majority stake PrizePicks is proving particularly beneficial for Allwy",
+    "lede": "Allwyn ’s product priorities were flipped around during the second quarter of the year; sports and gaming products proved the key growth drivers for the company.",
+    "body": [
+      "Allwyn ’s product priorities were flipped around during the second quarter of the year; sports and gaming products proved the key growth drivers for the company.",
+      "Last year’s acquisition of a majority stake PrizePicks is proving particularly beneficial for Allwyn, adding €231m (£198m) in extra revenue from daily fantasy sports (DFS) operations that wasn’t present in Q2 2025.",
+      "Although the takeover did contribute to an increase in gross debt, this was more than offset by revenue growth across gaming, sports betting and DFS operations and across its continental European, UK and North American markets.",
+      "Allwyn’s preliminary results, published this morning, show group-wide revenue growth of an impressive 27% to €1.2bn (Q2 2025: €979m). This was accompanied by a 29% increase in EBITDA to €458m (€355m) and a 35% increase in profits after tax to €239m (€177m).",
+      "Robert Chvatal , Allwyn’s Chief Executive Officer, said that the results reflect “the strength of our strategy and our success in executing it”, specifically citing PrizePicks’ contribution and “sustained momentum” in Continental Europe.",
+      "Continental Europe remains the biggest revenue generating region for Allwyn. This is where the group has its strongest heritage, being domiciled in Switzerland, listed on the Athens Euronexxt , and majority owned by the Czech investment group KKCG ."
+    ]
+  }
+}

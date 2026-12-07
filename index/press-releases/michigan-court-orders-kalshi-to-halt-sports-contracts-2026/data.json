@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michigan-court-orders-kalshi-to-halt-sports-contracts-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-court-orders-kalshi-to-halt-sports-contracts-2026/data.json",
+  "title": "Michigan court orders Kalshi to halt sports contracts — CryptoCasinoMedia",
+  "description": "A preliminary injunction requires the prediction market to block Michigan users from accessing its sports-related contracts.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/a6e7af7f-9112-4c8e-a034-b29a39901946.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michigan-court-orders-kalshi-to-halt-sports-contracts-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michigan court orders Kalshi to halt sports contracts",
+        "description": "A preliminary injunction requires the prediction market to block Michigan users from accessing its sports-related contracts.",
+        "datePublished": "2026-09-03T13:17:32Z",
+        "dateModified": "2026-09-03T13:17:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michigan-court-orders-kalshi-to-halt-sports-contracts-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/a6e7af7f-9112-4c8e-a034-b29a39901946.jpg?v=3",
+          "caption": "Michigan court orders Kalshi to halt sports contracts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A preliminary injunction requires the prediction market to block Michigan users from accessing its sports-related contracts. US.- Michigan Attorney General Dana Nessel has secured a preliminary injunction against Kalshi, requiring the prediction platform to stop offering sports-related contracts in the state. The order also requires Kalshi to implement geofencing to prevent Michigan users from accessing the disputed contracts, with violations potentially carrying a $ 500,000 daily fine. Nessel welcomed the ruling and accused Kalshi of attempting to circumvent Michigan’s gambling regulations. “Kalshi long attempted to pass itself off as a legitimate gaming operation in our state, and I am relieved that this order further protects Michigan residents from its predatory, unlicensed practices,” she said. Michigan has regulated online sports wagering since 2021, requiring operators to obtain approval from the Michigan Gaming Control Board. Nessel’s case argues that Kalshi’s sports contracts constitute wagering because customers can stake money on the outcome of sporting events, while Kalshi maintains that its products are federally regulated financial instruments outside state authority. The injunction follows a temporary restraining order obtained by Nessel in June that prevented Kalshi from operating or marketing its sports contracts in Michigan. Kalshi unsuccessfully sought to move the case to the US District Court for the Western District of Michigan, but the lawsuit remained in Ingham County Circuit Court after Nessel opposed the transfer. The Michigan case is part of a broader conflict between prediction market platforms and state regulators over sports contracts. States argue that operators should comply with the licensing, taxation and consumer protection requirements imposed on sportsbooks, while prediction platforms claim federal recognition.",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A preliminary injunction requires the prediction market to block Michigan users from accessing its sports-related contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Michigan Attorney General Dana Nessel has secured a preliminary injunction against Kalshi, requiring the prediction platform to stop offering sports-related contracts in the state. The order also requires Kalshi to implement geofencing to prevent Michigan users from accessing the disputed contracts, with violations potentially carrying a $ 500,000 daily fine."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michigan court orders Kalshi to halt sports contracts",
+            "item": "https://cryptocasinomedia.com/press-releases/michigan-court-orders-kalshi-to-halt-sports-contracts-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53483277",
+    "slug": "michigan-court-orders-kalshi-to-halt-sports-contracts-2026",
+    "title": "Michigan court orders Kalshi to halt sports contracts",
+    "publishedAt": "2026-09-03T13:17:32Z",
+    "modifiedAt": "2026-09-03T13:17:32Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/michigan-court-orders-kalshi-to-halt-sports-contracts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/a6e7af7f-9112-4c8e-a034-b29a39901946.jpg?v=3",
+    "excerpt": "A preliminary injunction requires the prediction market to block Michigan users from accessing its sports-related contracts.",
+    "lede": "A preliminary injunction requires the prediction market to block Michigan users from accessing its sports-related contracts.",
+    "body": [
+      "A preliminary injunction requires the prediction market to block Michigan users from accessing its sports-related contracts.",
+      "US.- Michigan Attorney General Dana Nessel has secured a preliminary injunction against Kalshi, requiring the prediction platform to stop offering sports-related contracts in the state. The order also requires Kalshi to implement geofencing to prevent Michigan users from accessing the disputed contracts, with violations potentially carrying a $ 500,000 daily fine.",
+      "Nessel welcomed the ruling and accused Kalshi of attempting to circumvent Michigan’s gambling regulations. “Kalshi long attempted to pass itself off as a legitimate gaming operation in our state, and I am relieved that this order further protects Michigan residents from its predatory, unlicensed practices,” she said.",
+      "Michigan has regulated online sports wagering since 2021, requiring operators to obtain approval from the Michigan Gaming Control Board. Nessel’s case argues that Kalshi’s sports contracts constitute wagering because customers can stake money on the outcome of sporting events, while Kalshi maintains that its products are federally regulated financial instruments outside state authority.",
+      "The injunction follows a temporary restraining order obtained by Nessel in June that prevented Kalshi from operating or marketing its sports contracts in Michigan. Kalshi unsuccessfully sought to move the case to the US District Court for the Western District of Michigan, but the lawsuit remained in Ingham County Circuit Court after Nessel opposed the transfer.",
+      "The Michigan case is part of a broader conflict between prediction market platforms and state regulators over sports contracts. States argue that operators should comply with the licensing, taxation and consumer protection requirements imposed on sportsbooks, while prediction platforms claim federal recognition."
+    ]
+  }
+}

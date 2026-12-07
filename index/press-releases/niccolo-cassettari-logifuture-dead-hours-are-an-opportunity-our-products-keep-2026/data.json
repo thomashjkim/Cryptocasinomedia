@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/niccolo-cassettari-logifuture-dead-hours-are-an-opportunity-our-products-keep-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/niccolo-cassettari-logifuture-dead-hours-are-an-opportunity-our-products-keep-2026/data.json",
+  "title": "Niccolo Cassettari, Logifuture: “Dead hours are an opportunity; our products keep the turnover running 24/7” — CryptoCasinoMedia",
+  "description": "Niccolo Cassettari, CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, virtual sports innovation and its strategy of developing products beyond conventional igaming offerings.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Logifuture-exclusive-interview.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/niccolo-cassettari-logifuture-dead-hours-are-an-opportunity-our-products-keep-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Niccolo Cassettari, Logifuture: “Dead hours are an opportunity; our products keep the turnover running 24/7”",
+        "description": "Niccolo Cassettari, CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, virtual sports innovation and its strategy of developing products beyond conventional igaming offerings.",
+        "datePublished": "2026-09-14T15:42:15Z",
+        "dateModified": "2026-09-14T15:42:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/niccolo-cassettari-logifuture-dead-hours-are-an-opportunity-our-products-keep-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Logifuture-exclusive-interview.jpg?v=3",
+          "caption": "Niccolo Cassettari, Logifuture: “Dead hours are an opportunity; our products keep the turnover running 24/7”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Niccolo Cassettari, CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, virtual sports innovation and its strategy of developing products beyond conventional igaming offerings. Exclusive interview.- With virtual sports, instant betting and mobile-first casino products, Logifuture is taking an unconventional approach to solving some of the engagement challenges facing operators across increasingly competitive markets. In this exclusive interview with Focus Gaming News, Niccolo Cassettari , CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, explaining how player behaviour and operator feedback shape its approach to localisation and product development. He also explores Zoom Sport , the company’s 24/7 virtual sports feed, and its role in filling the gaps between real sporting events. Ahead of SBC Summit Lisbon and SiGMA Rome , Cassettari looks at Logifuture’s partnerships with tier-one operators, its plans for LatAm and the next stage of development for a company that has deliberately prioritised unconventional products over “me-too” solutions. Logifuture has been expanding into new territories recently, with Africa and Italy as key markets. What’s driving that geographic focus, and what does each of those markets offer that others don’t? Africa was our starting point — deepest operational experience, which is what let us move fast into Italy, a market we already understood well. This isn’t top-down expansion for the sake of it — it’s organic growth driven by product feedback. We have a broad portfolio, from virtual sports to casino games you won’t find anywhere else, and we adapt every one of them to the geography it lands in.",
+        "dateline": "2026-09-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Niccolo Cassettari, CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, virtual sports innovation and its strategy of developing products beyond conventional igaming offerings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Exclusive interview.- With virtual sports, instant betting and mobile-first casino products, Logifuture is taking an unconventional approach to solving some of the engagement challenges facing operators across increasingly competitive markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Niccolo Cassettari, Logifuture: “Dead hours are an opportunity; our products keep the turnover running 24/7”",
+            "item": "https://cryptocasinomedia.com/press-releases/niccolo-cassettari-logifuture-dead-hours-are-an-opportunity-our-products-keep-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96690336",
+    "slug": "niccolo-cassettari-logifuture-dead-hours-are-an-opportunity-our-products-keep-2026",
+    "title": "Niccolo Cassettari, Logifuture: “Dead hours are an opportunity; our products keep the turnover running 24/7”",
+    "publishedAt": "2026-09-14T15:42:15Z",
+    "modifiedAt": "2026-09-14T15:42:15Z",
+    "dateline": "2026-09-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/niccolo-cassettari-logifuture-unconventional-products-dont-get-an-immediate-reaction-the-market-needs-time-to-catch-up",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Logifuture-exclusive-interview.jpg?v=3",
+    "excerpt": "Niccolo Cassettari, CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, virtual sports innovation and its strategy of developing products beyond conventional igaming offerings.",
+    "lede": "Niccolo Cassettari, CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, virtual sports innovation and its strategy of developing products beyond conventional igaming offerings.",
+    "body": [
+      "Niccolo Cassettari, CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, virtual sports innovation and its strategy of developing products beyond conventional igaming offerings.",
+      "Exclusive interview.- With virtual sports, instant betting and mobile-first casino products, Logifuture is taking an unconventional approach to solving some of the engagement challenges facing operators across increasingly competitive markets.",
+      "In this exclusive interview with Focus Gaming News, Niccolo Cassettari , CBDO at Logifuture, discusses the company’s expansion across Africa and Italy, explaining how player behaviour and operator feedback shape its approach to localisation and product development. He also explores Zoom Sport , the company’s 24/7 virtual sports feed, and its role in filling the gaps between real sporting events.",
+      "Ahead of SBC Summit Lisbon and SiGMA Rome , Cassettari looks at Logifuture’s partnerships with tier-one operators, its plans for LatAm and the next stage of development for a company that has deliberately prioritised unconventional products over “me-too” solutions.",
+      "Logifuture has been expanding into new territories recently, with Africa and Italy as key markets. What’s driving that geographic focus, and what does each of those markets offer that others don’t?",
+      "Africa was our starting point — deepest operational experience, which is what let us move fast into Italy, a market we already understood well. This isn’t top-down expansion for the sake of it — it’s organic growth driven by product feedback. We have a broad portfolio, from virtual sports to casino games you won’t find anywhere else, and we adapt every one of them to the geography it lands in."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/data.json",
+  "title": "Entain and AUSTRAC both said to lack expertise in court case — CryptoCasinoMedia",
+  "description": "A Federal Court judge who handed The Star Entertainment a AU$260m penalty earlier this week has raised concerns over experts’ reports in the Entain vs AUSTRAC case. Reports from the Australian Financial Review state that Federal Court Justice Cameron Moore has",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/court-case.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain and AUSTRAC both said to lack expertise in court case",
+        "description": "A Federal Court judge who handed The Star Entertainment a AU$260m penalty earlier this week has raised concerns over experts’ reports in the Entain vs AUSTRAC case. Reports from the Australian Financial Review state that Federal Court Justice Cameron Moore has",
+        "datePublished": "2026-10-30T09:30:00Z",
+        "dateModified": "2026-10-30T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/court-case.jpg?v=3",
+          "caption": "Entain and AUSTRAC both said to lack expertise in court case",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A Federal Court judge who handed The Star Entertainment a AU$260m penalty earlier this week has raised concerns over experts’ reports in the Entain vs AUSTRAC case. Reports from the Australian Financial Review state that Federal Court Justice Cameron Moore has criticised experts on both sides of the argument for relying too heavily on what was and was not included in an internal corporate document. For context, Entain and financial regulator AUSTRAC are set to go to trial next month after the latter alleged that the former allowed 17 high-risk customers to spend over $152m without proper background checks. In response, UK-headquartered and -listed Entain, which runs the Ladbrokes and Neds brands in Australia, has since reportedly introduced new anti-money laundering (AML) and counter-terrorism financing (CTF) measures. The latest development in the case saw Justice Moore accuse AUSTRAC’s expert of not providing real expertise, but rather simply looking at an internal document – this being’s Entain’s risk register. Justice Moore added that after looking at the document, AUSTRAC’s expert then pointed out which topics were missing and declared that Entain’s assessment was not reasonable.",
+        "dateline": "2026-10-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Federal Court judge who handed The Star Entertainment a AU$260m penalty earlier this week has raised concerns over experts’ reports in the Entain vs AUSTRAC case."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reports from the Australian Financial Review state that Federal Court Justice Cameron Moore has criticised experts on both sides of the argument for relying too heavily on what was and was not included in an internal corporate document."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain and AUSTRAC both said to lack expertise in court case",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85195501",
+    "slug": "entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026",
+    "title": "Entain and AUSTRAC both said to lack expertise in court case",
+    "publishedAt": "2026-10-30T09:30:00Z",
+    "modifiedAt": "2026-10-30T09:30:00Z",
+    "dateline": "2026-10-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/10/30/entain-austrac-court-case/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/court-case.jpg?v=3",
+    "excerpt": "A Federal Court judge who handed The Star Entertainment a AU$260m penalty earlier this week has raised concerns over experts’ reports in the Entain vs AUSTRAC case. Reports from the Australian Financial Review state that Federal Court Justice Cameron Moore has",
+    "lede": "A Federal Court judge who handed The Star Entertainment a AU$260m penalty earlier this week has raised concerns over experts’ reports in the Entain vs AUSTRAC case.",
+    "body": [
+      "A Federal Court judge who handed The Star Entertainment a AU$260m penalty earlier this week has raised concerns over experts’ reports in the Entain vs AUSTRAC case.",
+      "Reports from the Australian Financial Review state that Federal Court Justice Cameron Moore has criticised experts on both sides of the argument for relying too heavily on what was and was not included in an internal corporate document.",
+      "For context, Entain and financial regulator AUSTRAC are set to go to trial next month after the latter alleged that the former allowed 17 high-risk customers to spend over $152m without proper background checks.",
+      "In response, UK-headquartered and -listed Entain, which runs the Ladbrokes and Neds brands in Australia, has since reportedly introduced new anti-money laundering (AML) and counter-terrorism financing (CTF) measures.",
+      "The latest development in the case saw Justice Moore accuse AUSTRAC’s expert of not providing real expertise, but rather simply looking at an internal document – this being’s Entain’s risk register.",
+      "Justice Moore added that after looking at the document, AUSTRAC’s expert then pointed out which topics were missing and declared that Entain’s assessment was not reasonable."
+    ]
+  }
+}

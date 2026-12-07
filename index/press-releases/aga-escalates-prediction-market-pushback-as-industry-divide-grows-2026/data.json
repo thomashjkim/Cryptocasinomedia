@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/aga-escalates-prediction-market-pushback-as-industry-divide-grows-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/aga-escalates-prediction-market-pushback-as-industry-divide-grows-2026/data.json",
+  "title": "AGA Escalates Prediction Market Pushback as Industry Divide Grows — CryptoCasinoMedia",
+  "description": "The AGA’s latest reports framed prediction markets as a growing threat to regulated gaming, while major sportsbook operators continue distancing themselves from the trade group. The American Gaming Association (AGA) is increasingly escalating its campaign agai",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/race-and-sports-book-prediction-159961.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/aga-escalates-prediction-market-pushback-as-industry-divide-grows-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "AGA Escalates Prediction Market Pushback as Industry Divide Grows",
+        "description": "The AGA’s latest reports framed prediction markets as a growing threat to regulated gaming, while major sportsbook operators continue distancing themselves from the trade group. The American Gaming Association (AGA) is increasingly escalating its campaign agai",
+        "datePublished": "2026-05-13T13:59:55Z",
+        "dateModified": "2026-05-13T13:59:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/aga-escalates-prediction-market-pushback-as-industry-divide-grows-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/race-and-sports-book-prediction-159961.jpg?v=3",
+          "caption": "AGA Escalates Prediction Market Pushback as Industry Divide Grows",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The AGA’s latest reports framed prediction markets as a growing threat to regulated gaming, while major sportsbook operators continue distancing themselves from the trade group. The American Gaming Association (AGA) is increasingly escalating its campaign against sports prediction markets, using both its annual State of the States report and a recent executive survey to frame event contracts as a growing threat to the regulated gaming industry. Notably, the AGA’s increasingly vocal anti-prediction-market stance comes even as several major sportsbook operators continue entering the sector. The latest escalation came in the AGA’s newly released State of the States 2026 report, where the organization repeatedly positioned prediction markets alongside sweepstakes casinos, offshore sportsbooks, and illegal gaming operations. We mobilized the industry and our partners to address the growing threat of prediction markets offering sports betting outside of established state and tribal gaming law.” This fight goes to the heart of the American gaming framework: consumer protections, responsible gaming standards, and the fair distribution of tax revenue depend on a clear, state-regulated system.”",
+        "dateline": "2026-05-13 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "AGA",
+            "sameAs": "https://en.wikipedia.org/wiki/American_Gaming_Association"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The AGA’s latest reports framed prediction markets as a growing threat to regulated gaming, while major sportsbook operators continue distancing themselves from the trade group."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The American Gaming Association (AGA) is increasingly escalating its campaign against sports prediction markets, using both its annual State of the States report and a recent executive survey to frame event contracts as a growing threat to the regulated gaming industry."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AGA Escalates Prediction Market Pushback as Industry Divide Grows",
+            "item": "https://cryptocasinomedia.com/press-releases/aga-escalates-prediction-market-pushback-as-industry-divide-grows-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37515450",
+    "slug": "aga-escalates-prediction-market-pushback-as-industry-divide-grows-2026",
+    "title": "AGA Escalates Prediction Market Pushback as Industry Divide Grows",
+    "publishedAt": "2026-05-13T13:59:55Z",
+    "modifiedAt": "2026-05-13T13:59:55Z",
+    "dateline": "2026-05-13 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/159946/aga-prediction-market-fight-industry-rift-sportsbooks",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/race-and-sports-book-prediction-159961.jpg?v=3",
+    "excerpt": "The AGA’s latest reports framed prediction markets as a growing threat to regulated gaming, while major sportsbook operators continue distancing themselves from the trade group. The American Gaming Association (AGA) is increasingly escalating its campaign agai",
+    "lede": "The AGA’s latest reports framed prediction markets as a growing threat to regulated gaming, while major sportsbook operators continue distancing themselves from the trade group.",
+    "body": [
+      "The AGA’s latest reports framed prediction markets as a growing threat to regulated gaming, while major sportsbook operators continue distancing themselves from the trade group.",
+      "The American Gaming Association (AGA) is increasingly escalating its campaign against sports prediction markets, using both its annual State of the States report and a recent executive survey to frame event contracts as a growing threat to the regulated gaming industry.",
+      "Notably, the AGA’s increasingly vocal anti-prediction-market stance comes even as several major sportsbook operators continue entering the sector.",
+      "The latest escalation came in the AGA’s newly released State of the States 2026 report, where the organization repeatedly positioned prediction markets alongside sweepstakes casinos, offshore sportsbooks, and illegal gaming operations.",
+      "We mobilized the industry and our partners to address the growing threat of prediction markets offering sports betting outside of established state and tribal gaming law.”",
+      "This fight goes to the heart of the American gaming framework: consumer protections, responsible gaming standards, and the fair distribution of tax revenue depend on a clear, state-regulated system.”"
+    ]
+  }
+}

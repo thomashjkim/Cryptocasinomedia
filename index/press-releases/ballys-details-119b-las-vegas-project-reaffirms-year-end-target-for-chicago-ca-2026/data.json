@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-details-119b-las-vegas-project-reaffirms-year-end-target-for-chicago-ca-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-details-119b-las-vegas-project-reaffirms-year-end-target-for-chicago-ca-2026/data.json",
+  "title": "Bally’s Details $1.19B Las Vegas Project, Reaffirms Year-End Target for Chicago Casino — CryptoCasinoMedia",
+  "description": "Bally’s Corp. has provided updates on two of its major U.S. casino developments, disclosing long-awaited cost and permit details for its Las Vegas project while reaffirming that its delayed Chicago casino resort remains on track for completion by the end of th",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/former-ballys-flamingo-las-vegas-site-105486.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-details-119b-las-vegas-project-reaffirms-year-end-target-for-chicago-ca-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Details $1.19B Las Vegas Project, Reaffirms Year-End Target for Chicago Casino",
+        "description": "Bally’s Corp. has provided updates on two of its major U.S. casino developments, disclosing long-awaited cost and permit details for its Las Vegas project while reaffirming that its delayed Chicago casino resort remains on track for completion by the end of th",
+        "datePublished": "2026-01-23T09:49:37Z",
+        "dateModified": "2026-01-23T09:49:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-details-119b-las-vegas-project-reaffirms-year-end-target-for-chicago-ca-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/former-ballys-flamingo-las-vegas-site-105486.jpg?v=3",
+          "caption": "Bally’s Details $1.19B Las Vegas Project, Reaffirms Year-End Target for Chicago Casino",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bally’s Corp. has provided updates on two of its major U.S. casino developments, disclosing long-awaited cost and permit details for its Las Vegas project while reaffirming that its delayed Chicago casino resort remains on track for completion by the end of the year. According to a Clark County filing submitted on December 29, and referenced by the Las Vegas Review-Journal , Bally’s mixed-use project next to the Athletics Las Vegas ballpark will cost $1.19 billion. The application outlines intentions to develop the site in phases and anticipates project completion by December 2030 . The phased design and construction package lists 13 permit applications . The project will include a hotel, casino, retail and dining spaces, a 2,500-seat theater, and parking and supporting infrastructure. Bally’s first permits were filed in December 2025 for shared infrastructure serving both the resort and the adjacent Athletics ballpark . Those applications include a central utility plant valued at $175 million and a southeast parking garage and ramp valued at $150 million. In 2026, Bally’s plans to advance podium and theater construction . That includes a shared accessway, theater foundations and superstructure, and northwest podium foundations and shell. Those permits range from $10 million to $70 million. The approvals are targeted on a rolling basis between April and November 2026. Construction expands in 2027 with the northwest podium build-out , followed by southwest podium foundations and hotel tower foundations. The permit approvals are scheduled between August 2027 and February 2028.",
+        "dateline": "2026-01-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s Corp. has provided updates on two of its major U.S. casino developments, disclosing long-awaited cost and permit details for its Las Vegas project while reaffirming that its delayed Chicago casino resort remains on track for completion by the end of the year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to a Clark County filing submitted on December 29, and referenced by the Las Vegas Review-Journal , Bally’s mixed-use project next to the Athletics Las Vegas ballpark will cost $1.19 billion."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Details $1.19B Las Vegas Project, Reaffirms Year-End Target for Chicago Casino",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-details-119b-las-vegas-project-reaffirms-year-end-target-for-chicago-ca-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43116895",
+    "slug": "ballys-details-119b-las-vegas-project-reaffirms-year-end-target-for-chicago-ca-2026",
+    "title": "Bally’s Details $1.19B Las Vegas Project, Reaffirms Year-End Target for Chicago Casino",
+    "publishedAt": "2026-01-23T09:49:37Z",
+    "modifiedAt": "2026-01-23T09:49:37Z",
+    "dateline": "2026-01-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/105477/ballys-las-vegas-cost-timeline-chicago-casino-update",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/former-ballys-flamingo-las-vegas-site-105486.jpg?v=3",
+    "excerpt": "Bally’s Corp. has provided updates on two of its major U.S. casino developments, disclosing long-awaited cost and permit details for its Las Vegas project while reaffirming that its delayed Chicago casino resort remains on track for completion by the end of th",
+    "lede": "Bally’s Corp. has provided updates on two of its major U.S. casino developments, disclosing long-awaited cost and permit details for its Las Vegas project while reaffirming that its delayed Chicago casino resort remains on track for completion by the end of the year.",
+    "body": [
+      "Bally’s Corp. has provided updates on two of its major U.S. casino developments, disclosing long-awaited cost and permit details for its Las Vegas project while reaffirming that its delayed Chicago casino resort remains on track for completion by the end of the year.",
+      "According to a Clark County filing submitted on December 29, and referenced by the Las Vegas Review-Journal , Bally’s mixed-use project next to the Athletics Las Vegas ballpark will cost $1.19 billion.",
+      "The application outlines intentions to develop the site in phases and anticipates project completion by December 2030 . The phased design and construction package lists 13 permit applications . The project will include a hotel, casino, retail and dining spaces, a 2,500-seat theater, and parking and supporting infrastructure.",
+      "Bally’s first permits were filed in December 2025 for shared infrastructure serving both the resort and the adjacent Athletics ballpark . Those applications include a central utility plant valued at $175 million and a southeast parking garage and ramp valued at $150 million.",
+      "In 2026, Bally’s plans to advance podium and theater construction . That includes a shared accessway, theater foundations and superstructure, and northwest podium foundations and shell. Those permits range from $10 million to $70 million. The approvals are targeted on a rolling basis between April and November 2026.",
+      "Construction expands in 2027 with the northwest podium build-out , followed by southwest podium foundations and hotel tower foundations. The permit approvals are scheduled between August 2027 and February 2028."
+    ]
+  }
+}

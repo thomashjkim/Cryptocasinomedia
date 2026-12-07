@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ex-betsson-cto-to-spearhead-allwyns-digital-transformation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ex-betsson-cto-to-spearhead-allwyns-digital-transformation-2026/data.json",
+  "title": "Ex-Betsson CTO to spearhead Allwyn’s digital transformation — CryptoCasinoMedia",
+  "description": "The former Chief Technology Officer of Betsson Group has taken on the same role at Allwyn. The Swiss-based multinational lottery company has hired Fredrik Ögren in the c-level role, where he will work closely with the Chief Executive Officer of Allwyn Digital,",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Fredrik-Ogren-png-e1791287053511.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ex-betsson-cto-to-spearhead-allwyns-digital-transformation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ex-Betsson CTO to spearhead Allwyn’s digital transformation",
+        "description": "The former Chief Technology Officer of Betsson Group has taken on the same role at Allwyn. The Swiss-based multinational lottery company has hired Fredrik Ögren in the c-level role, where he will work closely with the Chief Executive Officer of Allwyn Digital,",
+        "datePublished": "2026-10-06T11:46:42Z",
+        "dateModified": "2026-10-06T11:46:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ex-betsson-cto-to-spearhead-allwyns-digital-transformation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Fredrik-Ogren-png-e1791287053511.jpg?v=3",
+          "caption": "Ex-Betsson CTO to spearhead Allwyn’s digital transformation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The former Chief Technology Officer of Betsson Group has taken on the same role at Allwyn . The Swiss-based multinational lottery company has hired Fredrik Ögren in the c-level role, where he will work closely with the Chief Executive Officer of Allwyn Digital , Kresimir Spajic . Digitisation has become a top priority for Allwyn, leading to the creation of Allwyn Digital, headed up by former Betfred USA CEO Spajic, in September 2025. Ögren has been tasked with leveraging his experience in driving digital technology transformations at large companies to drive Allwyn’s own digital ambitions. This will include working closely with teams heading up Allwyn’s various markets – from Greece to the UK, Austria to the US – and use technological expertise to support product development. “I am thrilled to be joining Allwyn at such an exciting stage in its growth journey,” said Ögren.",
+        "dateline": "2026-10-06 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The former Chief Technology Officer of Betsson Group has taken on the same role at Allwyn ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Swiss-based multinational lottery company has hired Fredrik Ögren in the c-level role, where he will work closely with the Chief Executive Officer of Allwyn Digital , Kresimir Spajic ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ex-Betsson CTO to spearhead Allwyn’s digital transformation",
+            "item": "https://cryptocasinomedia.com/press-releases/ex-betsson-cto-to-spearhead-allwyns-digital-transformation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5573532",
+    "slug": "ex-betsson-cto-to-spearhead-allwyns-digital-transformation-2026",
+    "title": "Ex-Betsson CTO to spearhead Allwyn’s digital transformation",
+    "publishedAt": "2026-10-06T11:46:42Z",
+    "modifiedAt": "2026-10-06T11:46:42Z",
+    "dateline": "2026-10-06 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/10/06/allwyn-betsson-cto-digital/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Fredrik-Ogren-png-e1791287053511.jpg?v=3",
+    "excerpt": "The former Chief Technology Officer of Betsson Group has taken on the same role at Allwyn. The Swiss-based multinational lottery company has hired Fredrik Ögren in the c-level role, where he will work closely with the Chief Executive Officer of Allwyn Digital,",
+    "lede": "The former Chief Technology Officer of Betsson Group has taken on the same role at Allwyn .",
+    "body": [
+      "The former Chief Technology Officer of Betsson Group has taken on the same role at Allwyn .",
+      "The Swiss-based multinational lottery company has hired Fredrik Ögren in the c-level role, where he will work closely with the Chief Executive Officer of Allwyn Digital , Kresimir Spajic .",
+      "Digitisation has become a top priority for Allwyn, leading to the creation of Allwyn Digital, headed up by former Betfred USA CEO Spajic, in September 2025.",
+      "Ögren has been tasked with leveraging his experience in driving digital technology transformations at large companies to drive Allwyn’s own digital ambitions.",
+      "This will include working closely with teams heading up Allwyn’s various markets – from Greece to the UK, Austria to the US – and use technological expertise to support product development.",
+      "“I am thrilled to be joining Allwyn at such an exciting stage in its growth journey,” said Ögren."
+    ]
+  }
+}

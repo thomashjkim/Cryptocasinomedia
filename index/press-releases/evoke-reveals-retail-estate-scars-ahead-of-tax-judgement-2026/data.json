@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evoke-reveals-retail-estate-scars-ahead-of-tax-judgement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-reveals-retail-estate-scars-ahead-of-tax-judgement-2026/data.json",
+  "title": "evoke reveals retail estate scars ahead of tax judgement — CryptoCasinoMedia",
+  "description": "Soon-to-be-acquired evoke PLC has taken the chance to urge the UK government against further tax rises in its Q3 results. The business, which has accepted an offer of a takeover from Bally’s Intralot, reported group revenue of £406m for the period – 7% down ye",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/closed-William-Hill-shop.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evoke-reveals-retail-estate-scars-ahead-of-tax-judgement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "evoke reveals retail estate scars ahead of tax judgement",
+        "description": "Soon-to-be-acquired evoke PLC has taken the chance to urge the UK government against further tax rises in its Q3 results. The business, which has accepted an offer of a takeover from Bally’s Intralot, reported group revenue of £406m for the period – 7% down ye",
+        "datePublished": "2026-10-23T09:00:00Z",
+        "dateModified": "2026-10-23T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evoke-reveals-retail-estate-scars-ahead-of-tax-judgement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/closed-William-Hill-shop.jpg?v=3",
+          "caption": "evoke reveals retail estate scars ahead of tax judgement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Soon-to-be-acquired evoke PLC has taken the chance to urge the UK government against further tax rises in its Q3 results. The business, which has accepted an offer of a takeover from Bally’s Intralot , reported group revenue of £406m for the period – 7% down year-on-year (or 2% on a like-for-like constant currency). Corporate accounts are under a period of consolidation as evoke has around 270 fewer of its William Hill retail shops than it did this time last year. The company excluded this impact from these results. A decision was made on 31 March – the day before the increase in Remote Gaming Duty (RGD) from 21% to 40% was implemented – to close approximately 200 of these following a thorough company review . The firm attributed the downturn in performance to “customer friendly sports results in the beginning of the football season” which led to a 1-2 percentage point decline to YoY revenue growth. Per Widerström , Chief Executive Officer of evoke, said that, despite evoke’s resilience, already-implemented tax increases are beginning to take their toll on the embattled business.",
+        "dateline": "2026-10-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Soon-to-be-acquired evoke PLC has taken the chance to urge the UK government against further tax rises in its Q3 results."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The business, which has accepted an offer of a takeover from Bally’s Intralot , reported group revenue of £406m for the period – 7% down year-on-year (or 2% on a like-for-like constant currency)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "evoke reveals retail estate scars ahead of tax judgement",
+            "item": "https://cryptocasinomedia.com/press-releases/evoke-reveals-retail-estate-scars-ahead-of-tax-judgement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-10789626",
+    "slug": "evoke-reveals-retail-estate-scars-ahead-of-tax-judgement-2026",
+    "title": "evoke reveals retail estate scars ahead of tax judgement",
+    "publishedAt": "2026-10-23T09:00:00Z",
+    "modifiedAt": "2026-10-23T09:00:00Z",
+    "dateline": "2026-10-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/23/evoke-q3-tax-warning/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/closed-William-Hill-shop.jpg?v=3",
+    "excerpt": "Soon-to-be-acquired evoke PLC has taken the chance to urge the UK government against further tax rises in its Q3 results. The business, which has accepted an offer of a takeover from Bally’s Intralot, reported group revenue of £406m for the period – 7% down ye",
+    "lede": "Soon-to-be-acquired evoke PLC has taken the chance to urge the UK government against further tax rises in its Q3 results.",
+    "body": [
+      "Soon-to-be-acquired evoke PLC has taken the chance to urge the UK government against further tax rises in its Q3 results.",
+      "The business, which has accepted an offer of a takeover from Bally’s Intralot , reported group revenue of £406m for the period – 7% down year-on-year (or 2% on a like-for-like constant currency).",
+      "Corporate accounts are under a period of consolidation as evoke has around 270 fewer of its William Hill retail shops than it did this time last year. The company excluded this impact from these results.",
+      "A decision was made on 31 March – the day before the increase in Remote Gaming Duty (RGD) from 21% to 40% was implemented – to close approximately 200 of these following a thorough company review .",
+      "The firm attributed the downturn in performance to “customer friendly sports results in the beginning of the football season” which led to a 1-2 percentage point decline to YoY revenue growth.",
+      "Per Widerström , Chief Executive Officer of evoke, said that, despite evoke’s resilience, already-implemented tax increases are beginning to take their toll on the embattled business."
+    ]
+  }
+}

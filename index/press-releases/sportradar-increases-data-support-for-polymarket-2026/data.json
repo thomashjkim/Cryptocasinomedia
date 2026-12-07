@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sportradar-increases-data-support-for-polymarket-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportradar-increases-data-support-for-polymarket-2026/data.json",
+  "title": "Sportradar increases data support for Polymarket — CryptoCasinoMedia",
+  "description": "Sportstech and data firm Sportradar has expanded its agreement with predictions market platform Polymarket to include premium data, streaming and integrity services from more than 20 sports leagues. Through the contractual expansion, Polymarket can now supply ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Polymarket.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sportradar-increases-data-support-for-polymarket-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sportradar increases data support for Polymarket",
+        "description": "Sportstech and data firm Sportradar has expanded its agreement with predictions market platform Polymarket to include premium data, streaming and integrity services from more than 20 sports leagues. Through the contractual expansion, Polymarket can now supply ",
+        "datePublished": "2026-08-27T14:00:00Z",
+        "dateModified": "2026-08-27T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sportradar-increases-data-support-for-polymarket-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Polymarket.jpg?v=3",
+          "caption": "Sportradar increases data support for Polymarket",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sportstech and data firm Sportradar has expanded its agreement with predictions market platform Polymarket to include premium data, streaming and integrity services from more than 20 sports leagues. Through the contractual expansion, Polymarket can now supply its US customer base with extended access to a number of high-profile global sports competitions, such as the Bundesliga, European basketball, tennis Grand Slams, and more. This is in addition to the already existing contract between Sportradar and Polymarket, which includes the ATP Tour , Major League Baseball (MLB), National Hockey League (NHL), Major League Soccer (MLS), and Ultimate Fighting Championship (UFC). Carsten Koerl , Chief Executive Officer of Sportradar, said: “We are pleased to deepen our partnership with Polymarket extending our data and solutions across a significantly broader portfolio of sports. “Prediction markets represent a compelling adjacent growth opportunity and Sportradar is cementing its role as the foundational infrastructure powering this ecosystem. “We look forward to expanding on this foundation with Polymarket as the category continues to develop.”",
+        "dateline": "2026-08-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportstech and data firm Sportradar has expanded its agreement with predictions market platform Polymarket to include premium data, streaming and integrity services from more than 20 sports leagues."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through the contractual expansion, Polymarket can now supply its US customer base with extended access to a number of high-profile global sports competitions, such as the Bundesliga, European basketball, tennis Grand Slams, and more."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sportradar increases data support for Polymarket",
+            "item": "https://cryptocasinomedia.com/press-releases/sportradar-increases-data-support-for-polymarket-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31484950",
+    "slug": "sportradar-increases-data-support-for-polymarket-2026",
+    "title": "Sportradar increases data support for Polymarket",
+    "publishedAt": "2026-08-27T14:00:00Z",
+    "modifiedAt": "2026-08-27T14:00:00Z",
+    "dateline": "2026-08-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/27/sportradar-polymarket-data/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Polymarket.jpg?v=3",
+    "excerpt": "Sportstech and data firm Sportradar has expanded its agreement with predictions market platform Polymarket to include premium data, streaming and integrity services from more than 20 sports leagues. Through the contractual expansion, Polymarket can now supply ",
+    "lede": "Sportstech and data firm Sportradar has expanded its agreement with predictions market platform Polymarket to include premium data, streaming and integrity services from more than 20 sports leagues.",
+    "body": [
+      "Sportstech and data firm Sportradar has expanded its agreement with predictions market platform Polymarket to include premium data, streaming and integrity services from more than 20 sports leagues.",
+      "Through the contractual expansion, Polymarket can now supply its US customer base with extended access to a number of high-profile global sports competitions, such as the Bundesliga, European basketball, tennis Grand Slams, and more.",
+      "This is in addition to the already existing contract between Sportradar and Polymarket, which includes the ATP Tour , Major League Baseball (MLB), National Hockey League (NHL), Major League Soccer (MLS), and Ultimate Fighting Championship (UFC).",
+      "Carsten Koerl , Chief Executive Officer of Sportradar, said: “We are pleased to deepen our partnership with Polymarket extending our data and solutions across a significantly broader portfolio of sports.",
+      "“Prediction markets represent a compelling adjacent growth opportunity and Sportradar is cementing its role as the foundational infrastructure powering this ecosystem.",
+      "“We look forward to expanding on this foundation with Polymarket as the category continues to develop.”"
+    ]
+  }
+}

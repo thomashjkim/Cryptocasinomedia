@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pragmatic-play-ignites-reel-rivalries-in-eastern-fury-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pragmatic-play-ignites-reel-rivalries-in-eastern-fury-2026/data.json",
+  "title": "Pragmatic Play ignites reel rivalries in Eastern Fury — CryptoCasinoMedia",
+  "description": "Pragmatic Play has launched Eastern Fury, a new slot featuring expanding wilds, multipliers up to 100x, and a super free spins feature with boosted multiplier values.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/PRAGMATIC-PLAY-EASTERN-FURY-EN.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pragmatic-play-ignites-reel-rivalries-in-eastern-fury-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pragmatic Play ignites reel rivalries in Eastern Fury",
+        "description": "Pragmatic Play has launched Eastern Fury, a new slot featuring expanding wilds, multipliers up to 100x, and a super free spins feature with boosted multiplier values.",
+        "datePublished": "2026-08-27T10:16:22Z",
+        "dateModified": "2026-08-27T10:16:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pragmatic-play-ignites-reel-rivalries-in-eastern-fury-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/PRAGMATIC-PLAY-EASTERN-FURY-EN.jpg?v=3",
+          "caption": "Pragmatic Play ignites reel rivalries in Eastern Fury",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Pragmatic Play has launched Eastern Fury, a new slot featuring expanding wilds, multipliers up to 100x, and a super free spins feature with boosted multiplier values. Press release.- Pragmatic Play has launched Eastern Fury , a gritty new slot where rival gangs battle for control through expanding wilds, escalating multipliers and intense bonus gameplay. Set across a 5×5 grid , expanding wilds can appear on reel five in both the base game and bonus game, covering the entire reel and carrying one of two competing multipliers ranging from 2x to 100x. During the base game, if no winning combination is formed, the wild remains in position and triggers a respin, with further expanding wilds landing on reels four and three until a respin results in a win. Landing 3-5 scatters activates the bonus game, awarding 10, 15 or 20 free spins depending on the number of scatters collected. All expanded wilds and their multipliers remain sticky throughout the feature, landing in order from right to left and creating opportunities for increasingly powerful combinations. Players can also unlock Super Free Spins when one of the triggering symbols lands as a super scatter, boosting the minimum expanding wild multiplier value to 10x for even greater win potential.",
+        "dateline": "2026-08-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What wagering terms and redemption rules govern the promotional incentives outlined in this update?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pragmatic Play has launched Eastern Fury, a new slot featuring expanding wilds, multipliers up to 100x, and a super free spins feature with boosted multiplier values."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Pragmatic Play has launched Eastern Fury , a gritty new slot where rival gangs battle for control through expanding wilds, escalating multipliers and intense bonus gameplay."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pragmatic Play ignites reel rivalries in Eastern Fury",
+            "item": "https://cryptocasinomedia.com/press-releases/pragmatic-play-ignites-reel-rivalries-in-eastern-fury-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-13368915",
+    "slug": "pragmatic-play-ignites-reel-rivalries-in-eastern-fury-2026",
+    "title": "Pragmatic Play ignites reel rivalries in Eastern Fury",
+    "publishedAt": "2026-08-27T10:16:22Z",
+    "modifiedAt": "2026-08-27T10:16:22Z",
+    "dateline": "2026-08-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pragmatic-play-ignites-reel-rivalries-in-eastern-fury",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/PRAGMATIC-PLAY-EASTERN-FURY-EN.jpg?v=3",
+    "excerpt": "Pragmatic Play has launched Eastern Fury, a new slot featuring expanding wilds, multipliers up to 100x, and a super free spins feature with boosted multiplier values.",
+    "lede": "Pragmatic Play has launched Eastern Fury, a new slot featuring expanding wilds, multipliers up to 100x, and a super free spins feature with boosted multiplier values.",
+    "body": [
+      "Pragmatic Play has launched Eastern Fury, a new slot featuring expanding wilds, multipliers up to 100x, and a super free spins feature with boosted multiplier values.",
+      "Press release.- Pragmatic Play has launched Eastern Fury , a gritty new slot where rival gangs battle for control through expanding wilds, escalating multipliers and intense bonus gameplay.",
+      "Set across a 5×5 grid , expanding wilds can appear on reel five in both the base game and bonus game, covering the entire reel and carrying one of two competing multipliers ranging from 2x to 100x.",
+      "During the base game, if no winning combination is formed, the wild remains in position and triggers a respin, with further expanding wilds landing on reels four and three until a respin results in a win.",
+      "Landing 3-5 scatters activates the bonus game, awarding 10, 15 or 20 free spins depending on the number of scatters collected. All expanded wilds and their multipliers remain sticky throughout the feature, landing in order from right to left and creating opportunities for increasingly powerful combinations.",
+      "Players can also unlock Super Free Spins when one of the triggering symbols lands as a super scatter, boosting the minimum expanding wild multiplier value to 10x for even greater win potential."
+    ]
+  }
+}

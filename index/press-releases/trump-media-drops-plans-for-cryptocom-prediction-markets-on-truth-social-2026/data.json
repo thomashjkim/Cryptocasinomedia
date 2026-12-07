@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/data.json",
+  "title": "Trump Media Drops Plans for Crypto.com Prediction Markets on Truth Social — CryptoCasinoMedia",
+  "description": "Trump Media and Crypto.com have scaled back their partnership, ending plans to integrate prediction markets into Truth Social. Trump Media has also canceled an agreement to purchase billions of dollars’ worth of Cronos (CRO) tokens. “After analyzing these prop",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/07/Trump.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Trump Media Drops Plans for Crypto.com Prediction Markets on Truth Social",
+        "description": "Trump Media and Crypto.com have scaled back their partnership, ending plans to integrate prediction markets into Truth Social. Trump Media has also canceled an agreement to purchase billions of dollars’ worth of Cronos (CRO) tokens. “After analyzing these prop",
+        "datePublished": "2026-08-10T13:24:04Z",
+        "dateModified": "2026-08-10T13:24:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/07/Trump.jpg?v=3",
+          "caption": "Trump Media Drops Plans for Crypto.com Prediction Markets on Truth Social",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Trump Media and Crypto.com have scaled back their partnership, ending plans to integrate prediction markets into Truth Social. Trump Media has also canceled an agreement to purchase billions of dollars’ worth of Cronos ( CRO ) tokens. “After analyzing these proposed ETFs and DAT from every angle, we’ve reached the same conclusion: moving forward under current market conditions doesn’t make sense,” Kris Marszalek , CEO of Crypto.com, said in a statement to Bloomberg . “We will continue to pursue other ETF opportunities. As for the CRO committed to the DAT, we’ll find a better way to allocate these resources in order to drive revenue, increase demand, and grow the value of the ecosystem.” When Trump Media announced plans to buy the CRO token in August last year, the price skyrocketed to $0.33. It has now fallen to $0.047, a decline of over 85%. Trump Media had already canceled plans to launch a standalone prediction market platform, Truth Predict , as part of the Crypto.com partnership. When announcing plans to launch Truth Predict last year, Devin Nunes, Chairman & CEO of Trump Media, commented, “We are thrilled to become the world’s first publicly traded social media platform to offer our users access to prediction markets.”",
+        "dateline": "2026-08-10 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trump Media and Crypto.com have scaled back their partnership, ending plans to integrate prediction markets into Truth Social. Trump Media has also canceled an agreement to purchase billions of dollars’ worth of Cronos ( CRO ) tokens."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“After analyzing these proposed ETFs and DAT from every angle, we’ve reached the same conclusion: moving forward under current market conditions doesn’t make sense,” Kris Marszalek , CEO of Crypto.com, said in a statement to Bloomberg ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Trump Media Drops Plans for Crypto.com Prediction Markets on Truth Social",
+            "item": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52708390",
+    "slug": "trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026",
+    "title": "Trump Media Drops Plans for Crypto.com Prediction Markets on Truth Social",
+    "publishedAt": "2026-08-10T13:24:04Z",
+    "modifiedAt": "2026-08-10T13:24:04Z",
+    "dateline": "2026-08-10 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/10/trump-media-drops-plans-for-crypto-com-prediction-markets-on-truth-social/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/07/Trump.jpg?v=3",
+    "excerpt": "Trump Media and Crypto.com have scaled back their partnership, ending plans to integrate prediction markets into Truth Social. Trump Media has also canceled an agreement to purchase billions of dollars’ worth of Cronos (CRO) tokens. “After analyzing these prop",
+    "lede": "Trump Media and Crypto.com have scaled back their partnership, ending plans to integrate prediction markets into Truth Social. Trump Media has also canceled an agreement to purchase billions of dollars’ worth of Cronos ( CRO ) tokens.",
+    "body": [
+      "Trump Media and Crypto.com have scaled back their partnership, ending plans to integrate prediction markets into Truth Social. Trump Media has also canceled an agreement to purchase billions of dollars’ worth of Cronos ( CRO ) tokens.",
+      "“After analyzing these proposed ETFs and DAT from every angle, we’ve reached the same conclusion: moving forward under current market conditions doesn’t make sense,” Kris Marszalek , CEO of Crypto.com, said in a statement to Bloomberg .",
+      "“We will continue to pursue other ETF opportunities. As for the CRO committed to the DAT, we’ll find a better way to allocate these resources in order to drive revenue, increase demand, and grow the value of the ecosystem.”",
+      "When Trump Media announced plans to buy the CRO token in August last year, the price skyrocketed to $0.33. It has now fallen to $0.047, a decline of over 85%.",
+      "Trump Media had already canceled plans to launch a standalone prediction market platform, Truth Predict , as part of the Crypto.com partnership.",
+      "When announcing plans to launch Truth Predict last year, Devin Nunes, Chairman & CEO of Trump Media, commented, “We are thrilled to become the world’s first publicly traded social media platform to offer our users access to prediction markets.”"
+    ]
+  }
+}

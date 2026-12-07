@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/no-luck-fate-or-rituals-allowed-in-gambling-ads-warns-new-zealand-legislation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/no-luck-fate-or-rituals-allowed-in-gambling-ads-warns-new-zealand-legislation-2026/data.json",
+  "title": "No luck, fate or rituals allowed in gambling ads warns New Zealand legislation guidance — CryptoCasinoMedia",
+  "description": "Strict rules around appealing to minors and personal endorsements are banned from iGaming ads in New Zealand, new guidance has reported.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/glenn-carstens-peters-eoqhsffbhrk-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/no-luck-fate-or-rituals-allowed-in-gambling-ads-warns-new-zealand-legislation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "No luck, fate or rituals allowed in gambling ads warns New Zealand legislation guidance",
+        "description": "Strict rules around appealing to minors and personal endorsements are banned from iGaming ads in New Zealand, new guidance has reported.",
+        "datePublished": "2026-07-31T16:06:49Z",
+        "dateModified": "2026-07-31T16:06:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/no-luck-fate-or-rituals-allowed-in-gambling-ads-warns-new-zealand-legislation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/glenn-carstens-peters-eoqhsffbhrk-unsplash-scaled.jpg?v=3",
+          "caption": "No luck, fate or rituals allowed in gambling ads warns New Zealand legislation guidance",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "New Zealand’s Department of Internal Affairs (DIA) has released comprehensive new guidance on gambling advertising for licensed online casino operators, including strict rules around not appealing to those under 18. The guidance issued this week , accompanied the full Online Gambling Regulations 2026 , released in June. New Zealand is targeting a 2027 launch for licensed iGaming, with the regulator currently accepting expressions of interest for online licences from interested parties. Plans to liberalise iGaming were first announced in 2024 . According to the guidance advertisers must assess likely audience demographics and avoid any placement where minors could constitute more than 20% of possible viewers. Ads will be prohibited from being placed near schools, youth events, platforms popular with under-18 users and many social media or livestream channels. Formats that appeal to minors, such as cartoons, mascots and youth culture music will all be prohibited from featuring in gambling marketing.",
+        "dateline": "2026-07-31 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New Zealand’s Department of Internal Affairs (DIA) has released comprehensive new guidance on gambling advertising for licensed online casino operators, including strict rules around not appealing to those under 18."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The guidance issued this week , accompanied the full Online Gambling Regulations 2026 , released in June."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "No luck, fate or rituals allowed in gambling ads warns New Zealand legislation guidance",
+            "item": "https://cryptocasinomedia.com/press-releases/no-luck-fate-or-rituals-allowed-in-gambling-ads-warns-new-zealand-legislation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29702894",
+    "slug": "no-luck-fate-or-rituals-allowed-in-gambling-ads-warns-new-zealand-legislation-2026",
+    "title": "No luck, fate or rituals allowed in gambling ads warns New Zealand legislation guidance",
+    "publishedAt": "2026-07-31T16:06:49Z",
+    "modifiedAt": "2026-07-31T16:06:49Z",
+    "dateline": "2026-07-31 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/no-luck-fate-rituals-in-gambling-ads-new-zealand-legislation-guidance/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/glenn-carstens-peters-eoqhsffbhrk-unsplash-scaled.jpg?v=3",
+    "excerpt": "Strict rules around appealing to minors and personal endorsements are banned from iGaming ads in New Zealand, new guidance has reported.",
+    "lede": "New Zealand’s Department of Internal Affairs (DIA) has released comprehensive new guidance on gambling advertising for licensed online casino operators, including strict rules around not appealing to those under 18.",
+    "body": [
+      "New Zealand’s Department of Internal Affairs (DIA) has released comprehensive new guidance on gambling advertising for licensed online casino operators, including strict rules around not appealing to those under 18.",
+      "The guidance issued this week , accompanied the full Online Gambling Regulations 2026 , released in June.",
+      "New Zealand is targeting a 2027 launch for licensed iGaming, with the regulator currently accepting expressions of interest for online licences from interested parties. Plans to liberalise iGaming were first announced in 2024 .",
+      "According to the guidance advertisers must assess likely audience demographics and avoid any placement where minors could constitute more than 20% of possible viewers.",
+      "Ads will be prohibited from being placed near schools, youth events, platforms popular with under-18 users and many social media or livestream channels.",
+      "Formats that appeal to minors, such as cartoons, mascots and youth culture music will all be prohibited from featuring in gambling marketing."
+    ]
+  }
+}

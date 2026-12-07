@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-fires-amy-howe-kalshis-valuation-skyrockets-in-this-weeks-bingos-busts-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-fires-amy-howe-kalshis-valuation-skyrockets-in-this-weeks-bingos-busts-2026/data.json",
+  "title": "Flutter Fires Amy Howe, Kalshi’s Valuation Skyrockets in This Week’s Bingos & Busts — CryptoCasinoMedia",
+  "description": "Amy Howe’s ouster and Kalshi’s latest injection of capital lead the week’s gambling industry news. This week in gambling saw the head of the leading sportsbook dismissed, another ballooning of a top prediction market’s valuation, and anti-climactic news for ho",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-fires-amy-howe-kalshis-valuation-skyrockets-in-this-weeks-bingos-busts-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter Fires Amy Howe, Kalshi’s Valuation Skyrockets in This Week’s Bingos & Busts",
+        "description": "Amy Howe’s ouster and Kalshi’s latest injection of capital lead the week’s gambling industry news. This week in gambling saw the head of the leading sportsbook dismissed, another ballooning of a top prediction market’s valuation, and anti-climactic news for ho",
+        "datePublished": "2026-05-08T13:28:56Z",
+        "dateModified": "2026-05-08T13:28:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-fires-amy-howe-kalshis-valuation-skyrockets-in-this-weeks-bingos-busts-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+          "caption": "Flutter Fires Amy Howe, Kalshi’s Valuation Skyrockets in This Week’s Bingos & Busts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Amy Howe’s ouster and Kalshi’s latest injection of capital lead the week’s gambling industry news. This week in gambling saw the head of the leading sportsbook dismissed, another ballooning of a top prediction market’s valuation, and anti-climactic news for horse racing fans. Here’s our take on some headlines that surfaced around the industry. Firing your top executive is rarely a sign that things are going well, and as sportsbook growth slows, pressure from prediction markets mounts and its stock price craters, Flutter has shown FanDuel CEO Amy Howe the door . President Christian Genetski takes over for Howe, who made as graceful an exit as possible after a remarkable five-year run. The parent company promises better days ahead, readying an improved sportsbook product for the World Cup and NFL while getting involved on the market-making side of prediction markets , but it’s clear its US-facing brand is in a state of transition. Love ‘em or hate ‘em, there’s no denying Kalshi is a financial juggernaut, announcing on Thursday a $1 billion funding round that values the company at $22 billion. Each of Kalshi ’s three capital raises over the last seven months have been at double its previous valuation, and, on paper at least, the prediction market operator has grown tenfold in less than a year. The legal future of prediction markets is cloudy, and with sports accounting for ∼85% of trading volume on the site and parlays claiming an increasingly larger share of the business, there are still plenty of doubters. Clearly, though, bulls abound. The Wall Street Journal dropped a report early this week confirming something we already knew: the vast majority of users lose money on prediction markets and the winners are a concentrated few. Per the report, 67% of profits on Polymarket go to 0.1% of accounts, and Kalshi handed its own numbers to the WSJ showing there was one profitable trader per 2.9 users over the past month. While Kalshi pushes the narrative that its users’ profitability compares favorably to that of day traders, options traders and sports bettors, to many industry observers, prediction markets are still just thinly-disguised gambling sites.",
+        "dateline": "2026-05-08 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Amy Howe’s ouster and Kalshi’s latest injection of capital lead the week’s gambling industry news."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This week in gambling saw the head of the leading sportsbook dismissed, another ballooning of a top prediction market’s valuation, and anti-climactic news for horse racing fans."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter Fires Amy Howe, Kalshi’s Valuation Skyrockets in This Week’s Bingos & Busts",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-fires-amy-howe-kalshis-valuation-skyrockets-in-this-weeks-bingos-busts-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2928924",
+    "slug": "flutter-fires-amy-howe-kalshis-valuation-skyrockets-in-this-weeks-bingos-busts-2026",
+    "title": "Flutter Fires Amy Howe, Kalshi’s Valuation Skyrockets in This Week’s Bingos & Busts",
+    "publishedAt": "2026-05-08T13:28:56Z",
+    "modifiedAt": "2026-05-08T13:28:56Z",
+    "dateline": "2026-05-08 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/159273/flutter-fires-amy-howe-kalshi-valuation-gambling-industry-news",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+    "excerpt": "Amy Howe’s ouster and Kalshi’s latest injection of capital lead the week’s gambling industry news. This week in gambling saw the head of the leading sportsbook dismissed, another ballooning of a top prediction market’s valuation, and anti-climactic news for ho",
+    "lede": "Amy Howe’s ouster and Kalshi’s latest injection of capital lead the week’s gambling industry news.",
+    "body": [
+      "Amy Howe’s ouster and Kalshi’s latest injection of capital lead the week’s gambling industry news.",
+      "This week in gambling saw the head of the leading sportsbook dismissed, another ballooning of a top prediction market’s valuation, and anti-climactic news for horse racing fans.",
+      "Here’s our take on some headlines that surfaced around the industry.",
+      "Firing your top executive is rarely a sign that things are going well, and as sportsbook growth slows, pressure from prediction markets mounts and its stock price craters, Flutter has shown FanDuel CEO Amy Howe the door . President Christian Genetski takes over for Howe, who made as graceful an exit as possible after a remarkable five-year run. The parent company promises better days ahead, readying an improved sportsbook product for the World Cup and NFL while getting involved on the market-making side of prediction markets , but it’s clear its US-facing brand is in a state of transition.",
+      "Love ‘em or hate ‘em, there’s no denying Kalshi is a financial juggernaut, announcing on Thursday a $1 billion funding round that values the company at $22 billion. Each of Kalshi ’s three capital raises over the last seven months have been at double its previous valuation, and, on paper at least, the prediction market operator has grown tenfold in less than a year. The legal future of prediction markets is cloudy, and with sports accounting for ∼85% of trading volume on the site and parlays claiming an increasingly larger share of the business, there are still plenty of doubters. Clearly, though, bulls abound.",
+      "The Wall Street Journal dropped a report early this week confirming something we already knew: the vast majority of users lose money on prediction markets and the winners are a concentrated few. Per the report, 67% of profits on Polymarket go to 0.1% of accounts, and Kalshi handed its own numbers to the WSJ showing there was one profitable trader per 2.9 users over the past month. While Kalshi pushes the narrative that its users’ profitability compares favorably to that of day traders, options traders and sports bettors, to many industry observers, prediction markets are still just thinly-disguised gambling sites."
+    ]
+  }
+}

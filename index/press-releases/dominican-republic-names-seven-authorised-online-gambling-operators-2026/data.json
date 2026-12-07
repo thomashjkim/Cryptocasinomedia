@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dominican-republic-names-seven-authorised-online-gambling-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dominican-republic-names-seven-authorised-online-gambling-operators-2026/data.json",
+  "title": "Dominican Republic names seven authorised online gambling operators — CryptoCasinoMedia",
+  "description": "The Dominican Republic’s gambling regulator has identified seven authorised online operators and warned that approximately 81 operators lack state permission, as it develops licensing rules under the country’s new gambling framework.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/pexels-leorossatti-2646066-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dominican-republic-names-seven-authorised-online-gambling-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dominican Republic names seven authorised online gambling operators",
+        "description": "The Dominican Republic’s gambling regulator has identified seven authorised online operators and warned that approximately 81 operators lack state permission, as it develops licensing rules under the country’s new gambling framework.",
+        "datePublished": "2026-11-09T07:30:01Z",
+        "dateModified": "2026-11-09T07:30:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dominican-republic-names-seven-authorised-online-gambling-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/pexels-leorossatti-2646066-scaled.jpg?v=3",
+          "caption": "Dominican Republic names seven authorised online gambling operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Directorate General of Gambling (Dirección General de Juegos de Azar -DGJA), headed by Teófilo “Quico” Tabar, issued the clarification as the country implements Law 86-26, which reorganises gambling regulation and supervision. In a statement sent to El Nuevo Diario , the regulator named Game Technology International, Betcris Banca de Apuesta, Juancito Sport, Gogo Sport, Orobet, Breeze Management and Drbets as authorised companies. Their associated platforms are Superbets, Betcris, Juancito Sport, Gogo Banca, Orobet, vip987.do and Appuesta. The announcement identifies businesses already recognised as authorised, rather than awarding seven new licences under the legislation. The DGJA said it was examining gambling activities and coordinating with other state bodies to assess possible infringements and determine the appropriate legal or administrative response. It also invited members of the public and media to provide information about unauthorised gambling operations. The clarification gives players and businesses a reference point for distinguishing recognised operators from services operating without state permission. The DGJA separately addressed requirements for new virtual-game licences. The Council of Gambling (Consejo de Juegos de Azar) has yet to hold its first meeting, leaving a resolution setting licensing fees, requirements and operating conditions awaiting approval.",
+        "dateline": "2026-11-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Directorate General of Gambling (Dirección General de Juegos de Azar -DGJA), headed by Teófilo “Quico” Tabar, issued the clarification as the country implements Law 86-26, which reorganises gambling regulation and supervision."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a statement sent to El Nuevo Diario , the regulator named Game Technology International, Betcris Banca de Apuesta, Juancito Sport, Gogo Sport, Orobet, Breeze Management and Drbets as authorised companies."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dominican Republic names seven authorised online gambling operators",
+            "item": "https://cryptocasinomedia.com/press-releases/dominican-republic-names-seven-authorised-online-gambling-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46646189",
+    "slug": "dominican-republic-names-seven-authorised-online-gambling-operators-2026",
+    "title": "Dominican Republic names seven authorised online gambling operators",
+    "publishedAt": "2026-11-09T07:30:01Z",
+    "modifiedAt": "2026-11-09T07:30:01Z",
+    "dateline": "2026-11-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/dominican-republic-seven-authorised-online-gambling-operators/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/pexels-leorossatti-2646066-scaled.jpg?v=3",
+    "excerpt": "The Dominican Republic’s gambling regulator has identified seven authorised online operators and warned that approximately 81 operators lack state permission, as it develops licensing rules under the country’s new gambling framework.",
+    "lede": "The Directorate General of Gambling (Dirección General de Juegos de Azar -DGJA), headed by Teófilo “Quico” Tabar, issued the clarification as the country implements Law 86-26, which reorganises gambling regulation and supervision.",
+    "body": [
+      "The Directorate General of Gambling (Dirección General de Juegos de Azar -DGJA), headed by Teófilo “Quico” Tabar, issued the clarification as the country implements Law 86-26, which reorganises gambling regulation and supervision.",
+      "In a statement sent to El Nuevo Diario , the regulator named Game Technology International, Betcris Banca de Apuesta, Juancito Sport, Gogo Sport, Orobet, Breeze Management and Drbets as authorised companies.",
+      "Their associated platforms are Superbets, Betcris, Juancito Sport, Gogo Banca, Orobet, vip987.do and Appuesta. The announcement identifies businesses already recognised as authorised, rather than awarding seven new licences under the legislation.",
+      "The DGJA said it was examining gambling activities and coordinating with other state bodies to assess possible infringements and determine the appropriate legal or administrative response. It also invited members of the public and media to provide information about unauthorised gambling operations.",
+      "The clarification gives players and businesses a reference point for distinguishing recognised operators from services operating without state permission.",
+      "The DGJA separately addressed requirements for new virtual-game licences. The Council of Gambling (Consejo de Juegos de Azar) has yet to hold its first meeting, leaving a resolution setting licensing fees, requirements and operating conditions awaiting approval."
+    ]
+  }
+}

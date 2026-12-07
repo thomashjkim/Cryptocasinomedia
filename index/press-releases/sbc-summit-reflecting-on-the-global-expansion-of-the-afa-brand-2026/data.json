@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-reflecting-on-the-global-expansion-of-the-afa-brand-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-reflecting-on-the-global-expansion-of-the-afa-brand-2026/data.json",
+  "title": "SBC Summit: Reflecting on the global expansion of the AFA brand — CryptoCasinoMedia",
+  "description": "During the SBC Summit 2026, Leandro Petersen, former Chief Marketing Officer of the Argentine Football Association (AFA), spoke with Argentine football legend, ex-goalkeeper Sergio Goycochea, about the international expansion of sports brands and the process u",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/AFA.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-reflecting-on-the-global-expansion-of-the-afa-brand-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit: Reflecting on the global expansion of the AFA brand",
+        "description": "During the SBC Summit 2026, Leandro Petersen, former Chief Marketing Officer of the Argentine Football Association (AFA), spoke with Argentine football legend, ex-goalkeeper Sergio Goycochea, about the international expansion of sports brands and the process u",
+        "datePublished": "2026-10-01T14:10:16Z",
+        "dateModified": "2026-10-01T14:10:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-reflecting-on-the-global-expansion-of-the-afa-brand-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/AFA.jpg?v=3",
+          "caption": "SBC Summit: Reflecting on the global expansion of the AFA brand",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "During the SBC Summit 2026 , Leandro Petersen , former Chief Marketing Officer of the Argentine Football Association (AFA), spoke with Argentine football legend, ex-goalkeeper Sergio Goycochea, about the international expansion of sports brands and the process undertaken by the AFA since 2017. Lucia Gando, Editor of SBC Noticias, reports. At the panel titled “The Global Expansion of the AFA Brand,” held on the Super Stage at the MEO Arena, Petersen reflected on the trends in the sports marketing industry, opportunities arising in various markets, and the importance of understanding the needs of athletes, companies, federations, and audiences. With over 20 years of experience in sports and marketing, Petersen noted that a key factor in working with international sports brands is understanding the specific characteristics of each region. He explained that cultural differences require strategies to be adapted to each market. In this regard, he maintained that accumulated knowledge is one of the primary contributions an agency can offer to the industry’s various stakeholders. “That is the added value we can bring—the know-how—to companies, athletes, executives, federations, and the public, who are, after all, the most important element,” he stated.",
+        "dateline": "2026-10-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During the SBC Summit 2026 , Leandro Petersen , former Chief Marketing Officer of the Argentine Football Association (AFA), spoke with Argentine football legend, ex-goalkeeper Sergio Goycochea, about the international expansion of sports brands and the process undertaken by the AFA since 2017."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At the panel titled “The Global Expansion of the AFA Brand,” held on the Super Stage at the MEO Arena, Petersen reflected on the trends in the sports marketing industry, opportunities arising in various markets, and the importance of understanding the needs of athletes, companies, federations, and audiences."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit: Reflecting on the global expansion of the AFA brand",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-reflecting-on-the-global-expansion-of-the-afa-brand-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34051968",
+    "slug": "sbc-summit-reflecting-on-the-global-expansion-of-the-afa-brand-2026",
+    "title": "SBC Summit: Reflecting on the global expansion of the AFA brand",
+    "publishedAt": "2026-10-01T14:10:16Z",
+    "modifiedAt": "2026-10-01T14:10:16Z",
+    "dateline": "2026-10-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/10/01/afa-marketing-expansion/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/AFA.jpg?v=3",
+    "excerpt": "During the SBC Summit 2026, Leandro Petersen, former Chief Marketing Officer of the Argentine Football Association (AFA), spoke with Argentine football legend, ex-goalkeeper Sergio Goycochea, about the international expansion of sports brands and the process u",
+    "lede": "During the SBC Summit 2026 , Leandro Petersen , former Chief Marketing Officer of the Argentine Football Association (AFA), spoke with Argentine football legend, ex-goalkeeper Sergio Goycochea, about the international expansion of sports brands and the process undertaken by the AFA since 2017.",
+    "body": [
+      "During the SBC Summit 2026 , Leandro Petersen , former Chief Marketing Officer of the Argentine Football Association (AFA), spoke with Argentine football legend, ex-goalkeeper Sergio Goycochea, about the international expansion of sports brands and the process undertaken by the AFA since 2017.",
+      "Lucia Gando, Editor of SBC Noticias, reports.",
+      "At the panel titled “The Global Expansion of the AFA Brand,” held on the Super Stage at the MEO Arena, Petersen reflected on the trends in the sports marketing industry, opportunities arising in various markets, and the importance of understanding the needs of athletes, companies, federations, and audiences.",
+      "With over 20 years of experience in sports and marketing, Petersen noted that a key factor in working with international sports brands is understanding the specific characteristics of each region. He explained that cultural differences require strategies to be adapted to each market.",
+      "In this regard, he maintained that accumulated knowledge is one of the primary contributions an agency can offer to the industry’s various stakeholders.",
+      "“That is the added value we can bring—the know-how—to companies, athletes, executives, federations, and the public, who are, after all, the most important element,” he stated."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ukgc-targets-withdrawal-delays-in-900000-ll-europe-penalty-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ukgc-targets-withdrawal-delays-in-900000-ll-europe-penalty-2026/data.json",
+  "title": "UKGC targets withdrawal delays in £900,000 L&L Europe penalty — CryptoCasinoMedia",
+  "description": "The case highlights growing regulatory scrutiny of player payout practices alongside AML and safer gambling compliance.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/bce3cac5-5161-4362-bdee-a34a56bd1b17.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ukgc-targets-withdrawal-delays-in-900000-ll-europe-penalty-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UKGC targets withdrawal delays in £900,000 L&L Europe penalty",
+        "description": "The case highlights growing regulatory scrutiny of player payout practices alongside AML and safer gambling compliance.",
+        "datePublished": "2026-10-23T20:10:58Z",
+        "dateModified": "2026-10-23T20:10:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ukgc-targets-withdrawal-delays-in-900000-ll-europe-penalty-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/bce3cac5-5161-4362-bdee-a34a56bd1b17.jpg?v=3",
+          "caption": "UKGC targets withdrawal delays in £900,000 L&L Europe penalty",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The case highlights growing regulatory scrutiny of player payout practices alongside AML and safer gambling compliance. The UK Gambling Commission has imposed a £900,000 regulatory settlement on L&L Europe Limited after identifying failures in withdrawal processing, anti-money laundering controls and safer gambling measures across its online casino operations. The case is significant because it puts consumer withdrawal practices at the centre of regulatory enforcement, signalling that operators face increasing scrutiny not only for financial crime controls but also for how fairly they treat customers seeking to access their funds. UK.- UK.- The British Gambling Commission has announced a £900,000 penalty agreement with an online gambling business for a series of regulatory failures, including unnecessarily delaying consumer withdrawals. L & L Europe Limited , which runs seven websites including allbritishcasino.com, casinocasino.com and hypercasino.com, will pay the money as part of a regulatory settlement with the regulator.. Withdrawal-related breaches included employing a term and condition which stated that customers were only permitted to request one withdrawal at a time and could not request a further withdrawal until the original one l had been authorised. According to the Gambling Commission, this is unfair within the meaning of the Consumer Rights Act 2015. The regulator also found that the operator’s policy of manually reviewing every fifth or tenth withdrawal for some people led to customers being required to provide additional information prior to withdrawals being processed. Gambling Commission requirements state that a request by a customer to withdraw funds from their account must not result in a requirement for additional information to be supplied as a condition of withdrawal if the licensee could have reasonably requested that information earlier. The Gambling Commission’s investigation also revealed anti-money laundering and social responsibility failings. The former included inappropriate controls to identify risks associated with money laundering and terrorist financing largely based on financial thresholds and sampling at set thresholds, rather than based on risk factors and customer risk profiles.",
+        "dateline": "2026-10-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The case highlights growing regulatory scrutiny of player payout practices alongside AML and safer gambling compliance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Gambling Commission has imposed a £900,000 regulatory settlement on L&L Europe Limited after identifying failures in withdrawal processing, anti-money laundering controls and safer gambling measures across its online casino operations. The case is significant because it puts consumer withdrawal practices at the centre of regulatory enforcement, signalling that operators face increasing scrutiny not only for financial crime controls but also for how fairly they treat customers seeking to access their funds."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UKGC targets withdrawal delays in £900,000 L&L Europe penalty",
+            "item": "https://cryptocasinomedia.com/press-releases/ukgc-targets-withdrawal-delays-in-900000-ll-europe-penalty-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81833465",
+    "slug": "ukgc-targets-withdrawal-delays-in-900000-ll-europe-penalty-2026",
+    "title": "UKGC targets withdrawal delays in £900,000 L&L Europe penalty",
+    "publishedAt": "2026-10-23T20:10:58Z",
+    "modifiedAt": "2026-10-23T20:10:58Z",
+    "dateline": "2026-10-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ll-europe-withdrawal-delays-penalty",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/bce3cac5-5161-4362-bdee-a34a56bd1b17.jpg?v=3",
+    "excerpt": "The case highlights growing regulatory scrutiny of player payout practices alongside AML and safer gambling compliance.",
+    "lede": "The case highlights growing regulatory scrutiny of player payout practices alongside AML and safer gambling compliance.",
+    "body": [
+      "The case highlights growing regulatory scrutiny of player payout practices alongside AML and safer gambling compliance.",
+      "The UK Gambling Commission has imposed a £900,000 regulatory settlement on L&L Europe Limited after identifying failures in withdrawal processing, anti-money laundering controls and safer gambling measures across its online casino operations. The case is significant because it puts consumer withdrawal practices at the centre of regulatory enforcement, signalling that operators face increasing scrutiny not only for financial crime controls but also for how fairly they treat customers seeking to access their funds.",
+      "UK.- UK.- The British Gambling Commission has announced a £900,000 penalty agreement with an online gambling business for a series of regulatory failures, including unnecessarily delaying consumer withdrawals. L & L Europe Limited , which runs seven websites including allbritishcasino.com, casinocasino.com and hypercasino.com, will pay the money as part of a regulatory settlement with the regulator..",
+      "Withdrawal-related breaches included employing a term and condition which stated that customers were only permitted to request one withdrawal at a time and could not request a further withdrawal until the original one l had been authorised. According to the Gambling Commission, this is unfair within the meaning of the Consumer Rights Act 2015.",
+      "The regulator also found that the operator’s policy of manually reviewing every fifth or tenth withdrawal for some people led to customers being required to provide additional information prior to withdrawals being processed. Gambling Commission requirements state that a request by a customer to withdraw funds from their account must not result in a requirement for additional information to be supplied as a condition of withdrawal if the licensee could have reasonably requested that information earlier.",
+      "The Gambling Commission’s investigation also revealed anti-money laundering and social responsibility failings. The former included inappropriate controls to identify risks associated with money laundering and terrorist financing largely based on financial thresholds and sampling at set thresholds, rather than based on risk factors and customer risk profiles."
+    ]
+  }
+}

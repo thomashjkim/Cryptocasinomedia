@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gaming-hall-sector-confidence-plummets-amid-government-criticism-and-calls-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gaming-hall-sector-confidence-plummets-amid-government-criticism-and-calls-2026/data.json",
+  "title": "UK gaming hall sector confidence plummets amid government criticism and calls for machine game duty increase — CryptoCasinoMedia",
+  "description": "A survey of British gaming hall operators found major concerns for the future of the sector.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/8f4e7b38-409f-4ac3-87e4-246186fb67fe.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gaming-hall-sector-confidence-plummets-amid-government-criticism-and-calls-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK gaming hall sector confidence plummets amid government criticism and calls for machine game duty increase",
+        "description": "A survey of British gaming hall operators found major concerns for the future of the sector.",
+        "datePublished": "2026-08-28T16:14:43Z",
+        "dateModified": "2026-08-28T16:14:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gaming-hall-sector-confidence-plummets-amid-government-criticism-and-calls-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/8f4e7b38-409f-4ac3-87e4-246186fb67fe.jpg?v=3",
+          "caption": "UK gaming hall sector confidence plummets amid government criticism and calls for machine game duty increase",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "A survey of British gaming hall operators found major concerns for the future of the sector. UK.- The UK gaming and amusement sector is facing a barrage of challenges at the moment amid negative government comments on the sector, plans to axe the aim to permit rule and now Gordon Brown’s support for a rise in Machine Games Duty . The UK gaming and amusement hall trade body Bacta has now warned that confidence in the future of the industry and support for the Labour government have “tanked” according to the responses of its latest Pulse Survey of industry members. Conducted over seven days between August 7 and 14 , the attitudinal survey of Bacta members reveals a sector that’s “hugely disillusioned with the government, massively concerned by the prospect of a potential increase in MGD and whose confidence in the future of the industry is shot”, the association warns. When asked if they were more or less confident about the future, 96 per cent of respondents confirmed they were less optimistic than they were prior to the July 2024 general election with 4 per cent stating they were uncertain. In June, the Social Market Foundation (SMF), an influential think tank, proposed an increase in Machine Games Duty (MGD) on Category B slot machines to 40 per cent . That would bring them level with the new tax rate on online slots. Category B devices, which can pay out up to £500, are the most common type of electronic gaming machine in UK betting shops, arcades and bingo halls. They are currently subject to a MGD of just 5 per cent on stakes up to 20p, 20 per cent on stakes up to £5, and 25 per cent on stakes above £5. For context, this is the same think tank that last year proposed a rise in Remote Gaming Duty from 21 to 50 per cent. The government eventually announced a rise to 40 per cent in the Autumn Budget, with the change coming into effect in April of this year. A rise in General Betting Duty from 15 to 25 per cent for online betting will follow in April 2027. In Bacta’s survey, every respondent expressed concern at the impact a hike in the rate of MGD would have on their business with 96 per cent expressing extreme concern and 4 per cent stating they were ‘somewhat’ concerned. The worry was also apparent in voting intentions . The poll found that if Prime Minister Andy Burnham called a snap General Election, only 4 per cent of Bacta members would vote for Labour, while the same amount would spoil their ballot.",
+        "dateline": "2026-08-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A survey of British gaming hall operators found major concerns for the future of the sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The UK gaming and amusement sector is facing a barrage of challenges at the moment amid negative government comments on the sector, plans to axe the aim to permit rule and now Gordon Brown’s support for a rise in Machine Games Duty . The UK gaming and amusement hall trade body Bacta has now warned that confidence in the future of the industry and support for the Labour government have “tanked” according to the responses of its latest Pulse Survey of industry members."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK gaming hall sector confidence plummets amid government criticism and calls for machine game duty increase",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gaming-hall-sector-confidence-plummets-amid-government-criticism-and-calls-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94005032",
+    "slug": "uk-gaming-hall-sector-confidence-plummets-amid-government-criticism-and-calls-2026",
+    "title": "UK gaming hall sector confidence plummets amid government criticism and calls for machine game duty increase",
+    "publishedAt": "2026-08-28T16:14:43Z",
+    "modifiedAt": "2026-08-28T16:14:43Z",
+    "dateline": "2026-08-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/uk-gaming-hall-sector-confidence-plummets-amid-government-criticism-and-calls-for-machine-game-duty-increase",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/8f4e7b38-409f-4ac3-87e4-246186fb67fe.jpg?v=3",
+    "excerpt": "A survey of British gaming hall operators found major concerns for the future of the sector.",
+    "lede": "A survey of British gaming hall operators found major concerns for the future of the sector.",
+    "body": [
+      "A survey of British gaming hall operators found major concerns for the future of the sector.",
+      "UK.- The UK gaming and amusement sector is facing a barrage of challenges at the moment amid negative government comments on the sector, plans to axe the aim to permit rule and now Gordon Brown’s support for a rise in Machine Games Duty . The UK gaming and amusement hall trade body Bacta has now warned that confidence in the future of the industry and support for the Labour government have “tanked” according to the responses of its latest Pulse Survey of industry members.",
+      "Conducted over seven days between August 7 and 14 , the attitudinal survey of Bacta members reveals a sector that’s “hugely disillusioned with the government, massively concerned by the prospect of a potential increase in MGD and whose confidence in the future of the industry is shot”, the association warns. When asked if they were more or less confident about the future, 96 per cent of respondents confirmed they were less optimistic than they were prior to the July 2024 general election with 4 per cent stating they were uncertain.",
+      "In June, the Social Market Foundation (SMF), an influential think tank, proposed an increase in Machine Games Duty (MGD) on Category B slot machines to 40 per cent . That would bring them level with the new tax rate on online slots. Category B devices, which can pay out up to £500, are the most common type of electronic gaming machine in UK betting shops, arcades and bingo halls. They are currently subject to a MGD of just 5 per cent on stakes up to 20p, 20 per cent on stakes up to £5, and 25 per cent on stakes above £5.",
+      "For context, this is the same think tank that last year proposed a rise in Remote Gaming Duty from 21 to 50 per cent. The government eventually announced a rise to 40 per cent in the Autumn Budget, with the change coming into effect in April of this year. A rise in General Betting Duty from 15 to 25 per cent for online betting will follow in April 2027.",
+      "In Bacta’s survey, every respondent expressed concern at the impact a hike in the rate of MGD would have on their business with 96 per cent expressing extreme concern and 4 per cent stating they were ‘somewhat’ concerned. The worry was also apparent in voting intentions . The poll found that if Prime Minister Andy Burnham called a snap General Election, only 4 per cent of Bacta members would vote for Labour, while the same amount would spoil their ballot."
+    ]
+  }
+}

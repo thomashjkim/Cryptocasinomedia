@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/data.json",
+  "title": "Paddy Power co-founder Stewart Kenny blasts “familiar scaremongering” over proposed rise in Machine Games Duty — CryptoCasinoMedia",
+  "description": "Kenny has become an advocate for higher taxes on the gambling sector, encouraging the Irish government to follow the UK’s lead with a significant hike for online casinos.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/4c592427-f7ae-4e9a-8240-1b42bac52ae0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Paddy Power co-founder Stewart Kenny blasts “familiar scaremongering” over proposed rise in Machine Games Duty",
+        "description": "Kenny has become an advocate for higher taxes on the gambling sector, encouraging the Irish government to follow the UK’s lead with a significant hike for online casinos.",
+        "datePublished": "2026-09-24T19:22:54Z",
+        "dateModified": "2026-09-24T19:22:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/4c592427-f7ae-4e9a-8240-1b42bac52ae0.jpg?v=3",
+          "caption": "Paddy Power co-founder Stewart Kenny blasts “familiar scaremongering” over proposed rise in Machine Games Duty",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kenny has become an advocate for higher taxes on the gambling sector, encouraging the Irish government to follow the UK’s lead with a significant hike for online casinos. UK.- Proposed hikes in gambling taxes have exposed a distinct difference of opinion between the founders of two of the country’s biggest betting brands. Paddy Power co-founder Stewart Kenny has dismissed recent warnings from Betfred founder Fred Done about the impact of the proposed rise in Machine Games Duty in Britain , arguing that the industry has a long history of overstating the consequences of regulatory change. The exchange comes amid debate over UK Treasury proposals that could double machine gaming duty to up to 40 per cent. Done recently warned that such a move would have severe consequences for the betting shop sector, claiming that high street bookmakers could be “dead” by 2030 if the plans go ahead. According to Done, Betfred would be forced to close 495 betting shops , resulting in the loss of 2,575 jobs and a reduction of £67m in tax revenues, within a year. He also said the company had already responded to uncertainty by ending its decade-long sponsorship of rugby league’s Super League. He said gaming machines generate around half of Betfred’s shop profits, making additional taxation difficult to absorb and sponsorship activity “unaffordable”. Kenny, however, rejected the claims, describing them as “familiar scaremongering”. In a letter to the Financial Times, he admitted that it was a tactic he previously used himself. “When I represented bookmakers, I used the same script whenever tax was about to rise,” Kenny said. “We also heard it before curbs were introduced on fixed-odds betting terminals; the predicted devastation did not follow.”",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenny has become an advocate for higher taxes on the gambling sector, encouraging the Irish government to follow the UK’s lead with a significant hike for online casinos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Proposed hikes in gambling taxes have exposed a distinct difference of opinion between the founders of two of the country’s biggest betting brands. Paddy Power co-founder Stewart Kenny has dismissed recent warnings from Betfred founder Fred Done about the impact of the proposed rise in Machine Games Duty in Britain , arguing that the industry has a long history of overstating the consequences of regulatory change."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Paddy Power co-founder Stewart Kenny blasts “familiar scaremongering” over proposed rise in Machine Games Duty",
+            "item": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81775735",
+    "slug": "paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026",
+    "title": "Paddy Power co-founder Stewart Kenny blasts “familiar scaremongering” over proposed rise in Machine Games Duty",
+    "publishedAt": "2026-09-24T19:22:54Z",
+    "modifiedAt": "2026-09-24T19:22:54Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/paddy-power-co-founder-stewart-kenny-blasts-uk-gambling-sectors-familiar-scaremongering-over-proposed-tax-rise",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/4c592427-f7ae-4e9a-8240-1b42bac52ae0.jpg?v=3",
+    "excerpt": "Kenny has become an advocate for higher taxes on the gambling sector, encouraging the Irish government to follow the UK’s lead with a significant hike for online casinos.",
+    "lede": "Kenny has become an advocate for higher taxes on the gambling sector, encouraging the Irish government to follow the UK’s lead with a significant hike for online casinos.",
+    "body": [
+      "Kenny has become an advocate for higher taxes on the gambling sector, encouraging the Irish government to follow the UK’s lead with a significant hike for online casinos.",
+      "UK.- Proposed hikes in gambling taxes have exposed a distinct difference of opinion between the founders of two of the country’s biggest betting brands. Paddy Power co-founder Stewart Kenny has dismissed recent warnings from Betfred founder Fred Done about the impact of the proposed rise in Machine Games Duty in Britain , arguing that the industry has a long history of overstating the consequences of regulatory change.",
+      "The exchange comes amid debate over UK Treasury proposals that could double machine gaming duty to up to 40 per cent. Done recently warned that such a move would have severe consequences for the betting shop sector, claiming that high street bookmakers could be “dead” by 2030 if the plans go ahead.",
+      "According to Done, Betfred would be forced to close 495 betting shops , resulting in the loss of 2,575 jobs and a reduction of £67m in tax revenues, within a year. He also said the company had already responded to uncertainty by ending its decade-long sponsorship of rugby league’s Super League. He said gaming machines generate around half of Betfred’s shop profits, making additional taxation difficult to absorb and sponsorship activity “unaffordable”.",
+      "Kenny, however, rejected the claims, describing them as “familiar scaremongering”. In a letter to the Financial Times, he admitted that it was a tactic he previously used himself.",
+      "“When I represented bookmakers, I used the same script whenever tax was about to rise,” Kenny said. “We also heard it before curbs were introduced on fixed-odds betting terminals; the predicted devastation did not follow.”"
+    ]
+  }
+}

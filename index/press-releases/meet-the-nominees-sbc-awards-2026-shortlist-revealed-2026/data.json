@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/meet-the-nominees-sbc-awards-2026-shortlist-revealed-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/meet-the-nominees-sbc-awards-2026-shortlist-revealed-2026/data.json",
+  "title": "Meet the nominees: SBC Awards 2026 shortlist revealed — CryptoCasinoMedia",
+  "description": "SBC has officially announced the shortlisted nominees for the 13th edition of the SBC Awards, set to take place at Lisbon’s MEO Arena on Thursday, 1 October, bringing down the curtain on SBC Summit 2026. Bringing together 1,200 industry professionals, the cere",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Awards-2026-shortlist.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/meet-the-nominees-sbc-awards-2026-shortlist-revealed-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Meet the nominees: SBC Awards 2026 shortlist revealed",
+        "description": "SBC has officially announced the shortlisted nominees for the 13th edition of the SBC Awards, set to take place at Lisbon’s MEO Arena on Thursday, 1 October, bringing down the curtain on SBC Summit 2026. Bringing together 1,200 industry professionals, the cere",
+        "datePublished": "2026-07-24T11:16:26Z",
+        "dateModified": "2026-07-24T11:16:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/meet-the-nominees-sbc-awards-2026-shortlist-revealed-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Awards-2026-shortlist.jpg?v=3",
+          "caption": "Meet the nominees: SBC Awards 2026 shortlist revealed",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC has officially announced the shortlisted nominees for the 13th edition of the SBC Awards , set to take place at Lisbon’s MEO Arena on Thursday, 1 October, bringing down the curtain on SBC Summit 2026. Bringing together 1,200 industry professionals, the ceremony will present 38 awards recognising outstanding achievements across the global betting and gaming industry, spanning operators, suppliers, payments, compliance, marketing, platforms and data. Leading this year’s shortlist in nominations is Kanggiten , securing nine nominations across the evening, followed closely by Betsson Group and Sportradar , with seven nominations apiece. Other notable nominees include Kaizen Gaming, securing six nominations, whilst BetConstruct AI, Evoplay, GR8 TECH, Playtech and Soft2Bet have each received five nominations. Rasmus Sojmark, CEO and Founder of SBC, said: “Making the SBC Awards shortlist is never easy, but it’s also one of my favourite moments in the entire process. “It truly shines a light on the incredible work happening across our industry, whether it’s household names returning to defend their titles or newcomers enjoying a breakthrough year. That mix is what makes the SBC Awards so special. We can’t wait to welcome everyone to the MEO Arena and celebrate these.”",
+        "dateline": "2026-07-24 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC has officially announced the shortlisted nominees for the 13th edition of the SBC Awards , set to take place at Lisbon’s MEO Arena on Thursday, 1 October, bringing down the curtain on SBC Summit 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bringing together 1,200 industry professionals, the ceremony will present 38 awards recognising outstanding achievements across the global betting and gaming industry, spanning operators, suppliers, payments, compliance, marketing, platforms and data."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Meet the nominees: SBC Awards 2026 shortlist revealed",
+            "item": "https://cryptocasinomedia.com/press-releases/meet-the-nominees-sbc-awards-2026-shortlist-revealed-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1866089",
+    "slug": "meet-the-nominees-sbc-awards-2026-shortlist-revealed-2026",
+    "title": "Meet the nominees: SBC Awards 2026 shortlist revealed",
+    "publishedAt": "2026-07-24T11:16:26Z",
+    "modifiedAt": "2026-07-24T11:16:26Z",
+    "dateline": "2026-07-24 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/07/24/sbc-awards-2026-shortlist/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Awards-2026-shortlist.jpg?v=3",
+    "excerpt": "SBC has officially announced the shortlisted nominees for the 13th edition of the SBC Awards, set to take place at Lisbon’s MEO Arena on Thursday, 1 October, bringing down the curtain on SBC Summit 2026. Bringing together 1,200 industry professionals, the cere",
+    "lede": "SBC has officially announced the shortlisted nominees for the 13th edition of the SBC Awards , set to take place at Lisbon’s MEO Arena on Thursday, 1 October, bringing down the curtain on SBC Summit 2026.",
+    "body": [
+      "SBC has officially announced the shortlisted nominees for the 13th edition of the SBC Awards , set to take place at Lisbon’s MEO Arena on Thursday, 1 October, bringing down the curtain on SBC Summit 2026.",
+      "Bringing together 1,200 industry professionals, the ceremony will present 38 awards recognising outstanding achievements across the global betting and gaming industry, spanning operators, suppliers, payments, compliance, marketing, platforms and data.",
+      "Leading this year’s shortlist in nominations is Kanggiten , securing nine nominations across the evening, followed closely by Betsson Group and Sportradar , with seven nominations apiece.",
+      "Other notable nominees include Kaizen Gaming, securing six nominations, whilst BetConstruct AI, Evoplay, GR8 TECH, Playtech and Soft2Bet have each received five nominations.",
+      "Rasmus Sojmark, CEO and Founder of SBC, said: “Making the SBC Awards shortlist is never easy, but it’s also one of my favourite moments in the entire process.",
+      "“It truly shines a light on the incredible work happening across our industry, whether it’s household names returning to defend their titles or newcomers enjoying a breakthrough year. That mix is what makes the SBC Awards so special. We can’t wait to welcome everyone to the MEO Arena and celebrate these.”"
+    ]
+  }
+}

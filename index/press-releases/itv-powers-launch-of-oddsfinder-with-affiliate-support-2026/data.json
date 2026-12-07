@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/itv-powers-launch-of-oddsfinder-with-affiliate-support-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/itv-powers-launch-of-oddsfinder-with-affiliate-support-2026/data.json",
+  "title": "ITV powers launch of OddsFinder with affiliate support — CryptoCasinoMedia",
+  "description": "ITV is ready to promote the full-scale launch of its OddsFinder platform and app to UK audiences across multiple verticals. The UK terrestrial broadcaster announced the launch of its new odds-comparison service this summer, initially targeting horse racing aud",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2021/06/shutterstock_1317024497.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/itv-powers-launch-of-oddsfinder-with-affiliate-support-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ITV powers launch of OddsFinder with affiliate support",
+        "description": "ITV is ready to promote the full-scale launch of its OddsFinder platform and app to UK audiences across multiple verticals. The UK terrestrial broadcaster announced the launch of its new odds-comparison service this summer, initially targeting horse racing aud",
+        "datePublished": "2026-08-13T12:31:08Z",
+        "dateModified": "2026-08-13T12:31:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/itv-powers-launch-of-oddsfinder-with-affiliate-support-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2021/06/shutterstock_1317024497.jpg?v=3",
+          "caption": "ITV powers launch of OddsFinder with affiliate support",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "ITV is ready to promote the full-scale launch of its OddsFinder platform and app to UK audiences across multiple verticals. The UK terrestrial broadcaster announced the launch of its new odds-comparison service this summer, initially targeting horse racing audiences during its coverage of Glorious Goodwood. Developed in association with the Belfast-studio of Funteron , ITV OddsFinder allows audiences to compare real-time prices offered by leading UK bookmakers. The platform and app will initially display odds for each race broadcast on ITV Racing, allowing users to identify the best available price before clicking through to a licensed bookmaker to place a bet. Odds are continuously updated through Funteron’s comparison infrastructure, which aggregates live pricing from a network of UK-licensed bookmakers. Importantly, OddsFinder does not accept bets or hold customer funds, with ITV positioning the service as a discovery and comparison platform rather than a sportsbook.",
+        "dateline": "2026-08-13 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ITV is ready to promote the full-scale launch of its OddsFinder platform and app to UK audiences across multiple verticals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK terrestrial broadcaster announced the launch of its new odds-comparison service this summer, initially targeting horse racing audiences during its coverage of Glorious Goodwood."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ITV powers launch of OddsFinder with affiliate support",
+            "item": "https://cryptocasinomedia.com/press-releases/itv-powers-launch-of-oddsfinder-with-affiliate-support-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28675415",
+    "slug": "itv-powers-launch-of-oddsfinder-with-affiliate-support-2026",
+    "title": "ITV powers launch of OddsFinder with affiliate support",
+    "publishedAt": "2026-08-13T12:31:08Z",
+    "modifiedAt": "2026-08-13T12:31:08Z",
+    "dateline": "2026-08-13 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/08/13/itv-affili8-oddsfinder/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2021/06/shutterstock_1317024497.jpg?v=3",
+    "excerpt": "ITV is ready to promote the full-scale launch of its OddsFinder platform and app to UK audiences across multiple verticals. The UK terrestrial broadcaster announced the launch of its new odds-comparison service this summer, initially targeting horse racing aud",
+    "lede": "ITV is ready to promote the full-scale launch of its OddsFinder platform and app to UK audiences across multiple verticals.",
+    "body": [
+      "ITV is ready to promote the full-scale launch of its OddsFinder platform and app to UK audiences across multiple verticals.",
+      "The UK terrestrial broadcaster announced the launch of its new odds-comparison service this summer, initially targeting horse racing audiences during its coverage of Glorious Goodwood.",
+      "Developed in association with the Belfast-studio of Funteron , ITV OddsFinder allows audiences to compare real-time prices offered by leading UK bookmakers.",
+      "The platform and app will initially display odds for each race broadcast on ITV Racing, allowing users to identify the best available price before clicking through to a licensed bookmaker to place a bet.",
+      "Odds are continuously updated through Funteron’s comparison infrastructure, which aggregates live pricing from a network of UK-licensed bookmakers.",
+      "Importantly, OddsFinder does not accept bets or hold customer funds, with ITV positioning the service as a discovery and comparison platform rather than a sportsbook."
+    ]
+  }
+}

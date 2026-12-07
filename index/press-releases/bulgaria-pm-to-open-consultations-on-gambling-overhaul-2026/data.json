@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bulgaria-pm-to-open-consultations-on-gambling-overhaul-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bulgaria-pm-to-open-consultations-on-gambling-overhaul-2026/data.json",
+  "title": "Bulgaria PM to open consultations on gambling overhaul — CryptoCasinoMedia",
+  "description": "Bulgaria’s ruling party is preparing to launch a public consultation on amendments to the Gambling Act, which will see more restrictions being placed on advertising. Speaking at the latest Council of Ministers meeting, Prime Minister Roumen Radev informed the ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Radev.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bulgaria-pm-to-open-consultations-on-gambling-overhaul-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bulgaria PM to open consultations on gambling overhaul",
+        "description": "Bulgaria’s ruling party is preparing to launch a public consultation on amendments to the Gambling Act, which will see more restrictions being placed on advertising. Speaking at the latest Council of Ministers meeting, Prime Minister Roumen Radev informed the ",
+        "datePublished": "2026-09-23T13:53:23Z",
+        "dateModified": "2026-09-23T13:53:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bulgaria-pm-to-open-consultations-on-gambling-overhaul-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Radev.jpg?v=3",
+          "caption": "Bulgaria PM to open consultations on gambling overhaul",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bulgaria’s ruling party is preparing to launch a public consultation on amendments to the Gambling Act, which will see more restrictions being placed on advertising. Speaking at the latest Council of Ministers meeting, Prime Minister Roumen Radev informed the media that the texts will be published today (23 September), which will include a “practically full ban of gambling promotions”. This somewhat contradicts a statement made days earlier by MP Stefan Belchev , who is a member of Radev’s Progressive Bulgaria party and Chair of the Economic Policy Committee. He reportedly told the Bulgarian National Television that the measures being drafted are more likely to bring further advertising restrictions than introduce a blanket ban. Regardless, the exact scope of the restrictions will be made known once the texts are published for consultation. “We want to introduce a new, far stricter model for regulatory control over the sector,” Radev was quoted as saying by the Bulgarian Telegraph Agency (BTA). “The goal is more transparency, fairer taxation and most importantly, minimisation of gambling harm. “The first major change will focus on advertising. We don’t want gambling to be present in the everyday life of Bulgarian citizens. We don’t want aggressive marketing, which reaches young people and children.”",
+        "dateline": "2026-09-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bulgaria’s ruling party is preparing to launch a public consultation on amendments to the Gambling Act, which will see more restrictions being placed on advertising."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking at the latest Council of Ministers meeting, Prime Minister Roumen Radev informed the media that the texts will be published today (23 September), which will include a “practically full ban of gambling promotions”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bulgaria PM to open consultations on gambling overhaul",
+            "item": "https://cryptocasinomedia.com/press-releases/bulgaria-pm-to-open-consultations-on-gambling-overhaul-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96132006",
+    "slug": "bulgaria-pm-to-open-consultations-on-gambling-overhaul-2026",
+    "title": "Bulgaria PM to open consultations on gambling overhaul",
+    "publishedAt": "2026-09-23T13:53:23Z",
+    "modifiedAt": "2026-09-23T13:53:23Z",
+    "dateline": "2026-09-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/23/bulgaria-advertising/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Radev.jpg?v=3",
+    "excerpt": "Bulgaria’s ruling party is preparing to launch a public consultation on amendments to the Gambling Act, which will see more restrictions being placed on advertising. Speaking at the latest Council of Ministers meeting, Prime Minister Roumen Radev informed the ",
+    "lede": "Bulgaria’s ruling party is preparing to launch a public consultation on amendments to the Gambling Act, which will see more restrictions being placed on advertising.",
+    "body": [
+      "Bulgaria’s ruling party is preparing to launch a public consultation on amendments to the Gambling Act, which will see more restrictions being placed on advertising.",
+      "Speaking at the latest Council of Ministers meeting, Prime Minister Roumen Radev informed the media that the texts will be published today (23 September), which will include a “practically full ban of gambling promotions”.",
+      "This somewhat contradicts a statement made days earlier by MP Stefan Belchev , who is a member of Radev’s Progressive Bulgaria party and Chair of the Economic Policy Committee.",
+      "He reportedly told the Bulgarian National Television that the measures being drafted are more likely to bring further advertising restrictions than introduce a blanket ban. Regardless, the exact scope of the restrictions will be made known once the texts are published for consultation.",
+      "“We want to introduce a new, far stricter model for regulatory control over the sector,” Radev was quoted as saying by the Bulgarian Telegraph Agency (BTA). “The goal is more transparency, fairer taxation and most importantly, minimisation of gambling harm.",
+      "“The first major change will focus on advertising. We don’t want gambling to be present in the everyday life of Bulgarian citizens. We don’t want aggressive marketing, which reaches young people and children.”"
+    ]
+  }
+}

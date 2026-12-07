@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/data.json",
+  "title": "Booming Games releases Regal Coins Hold and Win — CryptoCasinoMedia",
+  "description": "Boasting a 3×3 grid with 5 fixed paylines, the game offers a maximum win potential of 5,000x",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/PR_2_1200x800_Regal-Coins-Hold-and-Win.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Booming Games releases Regal Coins Hold and Win",
+        "description": "Boasting a 3×3 grid with 5 fixed paylines, the game offers a maximum win potential of 5,000x",
+        "datePublished": "2026-09-10T14:00:09Z",
+        "dateModified": "2026-09-10T14:00:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/PR_2_1200x800_Regal-Coins-Hold-and-Win.jpg?v=3",
+          "caption": "Booming Games releases Regal Coins Hold and Win",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Boasting a 3×3 grid with 5 fixed paylines, the game offers a maximum win potential of 5,000x Press release.- Booming Games has today (September 10) launched Regal Coins Hold and Win , a new slot game where stacked wilds, coin fountain bursts and Hold and Win features combine to deliver a majestic gameplay experience. It boasts a 3×3 grid with 5 fixed paylines and a maximum win potential of 5,000x. In the base game, gold and silver coins are collected by the Royal Coin, which can trigger the Hold and Win or Super Hold and Win features at any time. The Coin Fountain feature, where coins rain down over the reels, activates randomly during the base game and may trigger Hold and Win or Super Hold and Win. Elsewhere, Wilds can stack up on reel 2 for increased wins. Three or more silver coins will trigger the Hold and Win feature , where the grid expands to 5×3 and three free respins are awarded, offering a greater chance of landing coins. Triggering symbols are held in place while all other symbol positions respin. Any additional coins and prize pots that land are held, resetting the spin counter to three. The 1,000x Grand Prize is awarded when all positions on the grid are filled with coins and prize pots. The Super Hold and Win feature is triggered when silver coins land on reels 1 and 2, and golden coin lands on reel 3. Super Hold and Win follows the same format as the Hold and Win feature, but activates a 2x multiplier on all coin values. The Major coin holds a value of 500x the bet amount . At any time during the base game, players can activate the Boost+ feature, increasing both the bet amount by 1.5x and the chance of triggering the bonus features.",
+        "dateline": "2026-09-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Boasting a 3×3 grid with 5 fixed paylines, the game offers a maximum win potential of 5,000x"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Booming Games has today (September 10) launched Regal Coins Hold and Win , a new slot game where stacked wilds, coin fountain bursts and Hold and Win features combine to deliver a majestic gameplay experience. It boasts a 3×3 grid with 5 fixed paylines and a maximum win potential of 5,000x."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Booming Games releases Regal Coins Hold and Win",
+            "item": "https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49652436",
+    "slug": "booming-games-releases-regal-coins-hold-and-win-2026",
+    "title": "Booming Games releases Regal Coins Hold and Win",
+    "publishedAt": "2026-09-10T14:00:09Z",
+    "modifiedAt": "2026-09-10T14:00:09Z",
+    "dateline": "2026-09-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/booming-games-releases-regal-coins-hold-and-win",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/PR_2_1200x800_Regal-Coins-Hold-and-Win.jpg?v=3",
+    "excerpt": "Boasting a 3×3 grid with 5 fixed paylines, the game offers a maximum win potential of 5,000x",
+    "lede": "Boasting a 3×3 grid with 5 fixed paylines, the game offers a maximum win potential of 5,000x",
+    "body": [
+      "Boasting a 3×3 grid with 5 fixed paylines, the game offers a maximum win potential of 5,000x",
+      "Press release.- Booming Games has today (September 10) launched Regal Coins Hold and Win , a new slot game where stacked wilds, coin fountain bursts and Hold and Win features combine to deliver a majestic gameplay experience. It boasts a 3×3 grid with 5 fixed paylines and a maximum win potential of 5,000x.",
+      "In the base game, gold and silver coins are collected by the Royal Coin, which can trigger the Hold and Win or Super Hold and Win features at any time. The Coin Fountain feature, where coins rain down over the reels, activates randomly during the base game and may trigger Hold and Win or Super Hold and Win. Elsewhere, Wilds can stack up on reel 2 for increased wins.",
+      "Three or more silver coins will trigger the Hold and Win feature , where the grid expands to 5×3 and three free respins are awarded, offering a greater chance of landing coins. Triggering symbols are held in place while all other symbol positions respin. Any additional coins and prize pots that land are held, resetting the spin counter to three. The 1,000x Grand Prize is awarded when all positions on the grid are filled with coins and prize pots.",
+      "The Super Hold and Win feature is triggered when silver coins land on reels 1 and 2, and golden coin lands on reel 3. Super Hold and Win follows the same format as the Hold and Win feature, but activates a 2x multiplier on all coin values. The Major coin holds a value of 500x the bet amount .",
+      "At any time during the base game, players can activate the Boost+ feature, increasing both the bet amount by 1.5x and the chance of triggering the bonus features."
+    ]
+  }
+}

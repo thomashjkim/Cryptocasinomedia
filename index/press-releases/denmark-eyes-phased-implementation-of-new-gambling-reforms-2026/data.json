@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/denmark-eyes-phased-implementation-of-new-gambling-reforms-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/denmark-eyes-phased-implementation-of-new-gambling-reforms-2026/data.json",
+  "title": "Denmark eyes phased implementation of new gambling reforms — CryptoCasinoMedia",
+  "description": "The proposed new gambling regulations in Denmark will be debated in parliament this month ahead of a planned rollout in 2027.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/08e9dba6-0c2c-454c-9f7a-e9c5f8f68b52.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/denmark-eyes-phased-implementation-of-new-gambling-reforms-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Denmark eyes phased implementation of new gambling reforms",
+        "description": "The proposed new gambling regulations in Denmark will be debated in parliament this month ahead of a planned rollout in 2027.",
+        "datePublished": "2026-10-12T11:17:35Z",
+        "dateModified": "2026-10-12T11:17:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/denmark-eyes-phased-implementation-of-new-gambling-reforms-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/08e9dba6-0c2c-454c-9f7a-e9c5f8f68b52.jpg?v=3",
+          "caption": "Denmark eyes phased implementation of new gambling reforms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The proposed new gambling regulations in Denmark will be debated in parliament this month ahead of a planned rollout in 2027. Denmark.- Proposals to reform gambling regulations in Denmark are scheduled for a first parliamentary reading and debate on October 22, 2026. The resubmission of a bill from last year proposes new restrictions on gambling advertising , stronger player protection requirements and enhanced enforcement powers for the gambling regulator Spillemyndigheden . The measures, which were introduced by Tax and Growth Minister Jakob Engel-Schmidt, are slated for a phased introduction between January and October of 2027. A central element of the reform package is the introduction of a formal duty of care for gambling operators. Licensed companies would be required to actively monitor customer behaviour and intervene when signs of problem gambling are identified. Operators would also be obliged to document their responsible gambling procedures, ensure staff and business partners receive appropriate safer gambling training, and regularly assess the effectiveness of their responsible gambling systems and controls. In terms of marketing rules , advertisements would no longer be permitted to portray gambling as a form of entertainment, suggest it could transform a person’s life, feature individuals under the age of 25, or contain content designed to appeal to those under 18. The bill would also introduce a whistle-to-whistle advertising ban during live sporting events. Gambling promotions would be prohibited from appearing in the 10 minutes before and after a live sports broadcast. Outdoor gambling advertising would face further limits, including a ban on public transport advertising and a requirement to remain at least 200 metres away from schools, universities and other educational institutions.",
+        "dateline": "2026-10-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposed new gambling regulations in Denmark will be debated in parliament this month ahead of a planned rollout in 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Denmark.- Proposals to reform gambling regulations in Denmark are scheduled for a first parliamentary reading and debate on October 22, 2026. The resubmission of a bill from last year proposes new restrictions on gambling advertising , stronger player protection requirements and enhanced enforcement powers for the gambling regulator Spillemyndigheden ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Denmark eyes phased implementation of new gambling reforms",
+            "item": "https://cryptocasinomedia.com/press-releases/denmark-eyes-phased-implementation-of-new-gambling-reforms-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37256434",
+    "slug": "denmark-eyes-phased-implementation-of-new-gambling-reforms-2026",
+    "title": "Denmark eyes phased implementation of new gambling reforms",
+    "publishedAt": "2026-10-12T11:17:35Z",
+    "modifiedAt": "2026-10-12T11:17:35Z",
+    "dateline": "2026-10-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/denmark-eyes-phased-implementation-of-new-gambling-reforms",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/08e9dba6-0c2c-454c-9f7a-e9c5f8f68b52.jpg?v=3",
+    "excerpt": "The proposed new gambling regulations in Denmark will be debated in parliament this month ahead of a planned rollout in 2027.",
+    "lede": "The proposed new gambling regulations in Denmark will be debated in parliament this month ahead of a planned rollout in 2027.",
+    "body": [
+      "The proposed new gambling regulations in Denmark will be debated in parliament this month ahead of a planned rollout in 2027.",
+      "Denmark.- Proposals to reform gambling regulations in Denmark are scheduled for a first parliamentary reading and debate on October 22, 2026. The resubmission of a bill from last year proposes new restrictions on gambling advertising , stronger player protection requirements and enhanced enforcement powers for the gambling regulator Spillemyndigheden .",
+      "The measures, which were introduced by Tax and Growth Minister Jakob Engel-Schmidt, are slated for a phased introduction between January and October of 2027.",
+      "A central element of the reform package is the introduction of a formal duty of care for gambling operators. Licensed companies would be required to actively monitor customer behaviour and intervene when signs of problem gambling are identified. Operators would also be obliged to document their responsible gambling procedures, ensure staff and business partners receive appropriate safer gambling training, and regularly assess the effectiveness of their responsible gambling systems and controls.",
+      "In terms of marketing rules , advertisements would no longer be permitted to portray gambling as a form of entertainment, suggest it could transform a person’s life, feature individuals under the age of 25, or contain content designed to appeal to those under 18.",
+      "The bill would also introduce a whistle-to-whistle advertising ban during live sporting events. Gambling promotions would be prohibited from appearing in the 10 minutes before and after a live sports broadcast. Outdoor gambling advertising would face further limits, including a ban on public transport advertising and a requirement to remain at least 200 metres away from schools, universities and other educational institutions."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/judge-blocks-illinois-from-acting-against-kalshi-contracts-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/judge-blocks-illinois-from-acting-against-kalshi-contracts-2026/data.json",
+  "title": "Judge blocks Illinois from acting against Kalshi contracts — CryptoCasinoMedia",
+  "description": "The decision contrasts with recent rulings in Ohio and Tennessee, where appeals courts found states could enforce their gambling laws against Kalshi.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/40baf2bf-fd4b-419b-8bca-f3db97f8d0f2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/judge-blocks-illinois-from-acting-against-kalshi-contracts-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Judge blocks Illinois from acting against Kalshi contracts",
+        "description": "The decision contrasts with recent rulings in Ohio and Tennessee, where appeals courts found states could enforce their gambling laws against Kalshi.",
+        "datePublished": "2026-10-06T13:49:15Z",
+        "dateModified": "2026-10-06T13:49:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/judge-blocks-illinois-from-acting-against-kalshi-contracts-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/40baf2bf-fd4b-419b-8bca-f3db97f8d0f2.jpg?v=3",
+          "caption": "Judge blocks Illinois from acting against Kalshi contracts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The decision contrasts with recent rulings in Ohio and Tennessee, where appeals courts found states could enforce their gambling laws against Kalshi. U.S.- A federal judge has temporarily prevented Illinois from enforcing several new restrictions against Kalshi . Judge Martha Pacold determined that Kalshi’s sports contracts are presumably covered by federal commodities law, while declining to stop a separate state fee imposed on prediction market transactions. Pacold found that the contracts are likely to be considered as swaps under the Commodity Exchange Act (CEA) . As Kalshi operates as a federally designated contract market, the judge concluded that the CEA likely gives the Commodity Futures Trading Commission (CFTC) exclusive authority over these products, limiting Illinois’ ability to impose its own rules. The court rejected the idea that contracts linked to sporting events automatically fall outside federal commodities regulation because they resemble gambling. The injunction does not cover Illinois’ introduction of a transaction fee for prediction markets. The state introduced a 1.75 per cent fee on the first five million exchange wagers during a fiscal year and 3.5 per cent on additional wagers . Pacold said the fee raises a different legal question from direct regulation of Kalshi’s contracts. While a tax could potentially interfere with a federally regulated market if it becomes sufficiently restrictive, the court said there was not enough evidence at this stage to determine that the Illinois fee interferes with federal law.",
+        "dateline": "2026-10-06 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The decision contrasts with recent rulings in Ohio and Tennessee, where appeals courts found states could enforce their gambling laws against Kalshi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- A federal judge has temporarily prevented Illinois from enforcing several new restrictions against Kalshi . Judge Martha Pacold determined that Kalshi’s sports contracts are presumably covered by federal commodities law, while declining to stop a separate state fee imposed on prediction market transactions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Judge blocks Illinois from acting against Kalshi contracts",
+            "item": "https://cryptocasinomedia.com/press-releases/judge-blocks-illinois-from-acting-against-kalshi-contracts-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62577548",
+    "slug": "judge-blocks-illinois-from-acting-against-kalshi-contracts-2026",
+    "title": "Judge blocks Illinois from acting against Kalshi contracts",
+    "publishedAt": "2026-10-06T13:49:15Z",
+    "modifiedAt": "2026-10-06T13:49:15Z",
+    "dateline": "2026-10-06 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/illinois-kalshi-injunction-ruling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/40baf2bf-fd4b-419b-8bca-f3db97f8d0f2.jpg?v=3",
+    "excerpt": "The decision contrasts with recent rulings in Ohio and Tennessee, where appeals courts found states could enforce their gambling laws against Kalshi.",
+    "lede": "The decision contrasts with recent rulings in Ohio and Tennessee, where appeals courts found states could enforce their gambling laws against Kalshi.",
+    "body": [
+      "The decision contrasts with recent rulings in Ohio and Tennessee, where appeals courts found states could enforce their gambling laws against Kalshi.",
+      "U.S.- A federal judge has temporarily prevented Illinois from enforcing several new restrictions against Kalshi . Judge Martha Pacold determined that Kalshi’s sports contracts are presumably covered by federal commodities law, while declining to stop a separate state fee imposed on prediction market transactions.",
+      "Pacold found that the contracts are likely to be considered as swaps under the Commodity Exchange Act (CEA) . As Kalshi operates as a federally designated contract market, the judge concluded that the CEA likely gives the Commodity Futures Trading Commission (CFTC) exclusive authority over these products, limiting Illinois’ ability to impose its own rules.",
+      "The court rejected the idea that contracts linked to sporting events automatically fall outside federal commodities regulation because they resemble gambling.",
+      "The injunction does not cover Illinois’ introduction of a transaction fee for prediction markets. The state introduced a 1.75 per cent fee on the first five million exchange wagers during a fiscal year and 3.5 per cent on additional wagers .",
+      "Pacold said the fee raises a different legal question from direct regulation of Kalshi’s contracts. While a tax could potentially interfere with a federally regulated market if it becomes sufficiently restrictive, the court said there was not enough evidence at this stage to determine that the Illinois fee interferes with federal law."
+    ]
+  }
+}

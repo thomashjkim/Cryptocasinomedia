@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gaming-stocks-hold-their-ground-even-as-broader-markets-come-off-highs-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-stocks-hold-their-ground-even-as-broader-markets-come-off-highs-2026/data.json",
+  "title": "Gaming Stocks Hold Their Ground Even as Broader Markets Come Off Highs — CryptoCasinoMedia",
+  "description": "The Roundhill Sports Betting & iGaming ETF, which invests in a basket of gaming companies, closed in the green last week even as the S&P 500 Index fell 1.4%. BETZ has outperformed the broader markets for two consecutive weeks but is still underperforming year-",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/05/Wall-Street-Sign.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gaming-stocks-hold-their-ground-even-as-broader-markets-come-off-highs-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gaming Stocks Hold Their Ground Even as Broader Markets Come Off Highs",
+        "description": "The Roundhill Sports Betting & iGaming ETF, which invests in a basket of gaming companies, closed in the green last week even as the S&P 500 Index fell 1.4%. BETZ has outperformed the broader markets for two consecutive weeks but is still underperforming year-",
+        "datePublished": "2026-08-24T12:58:01Z",
+        "dateModified": "2026-08-24T12:58:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gaming-stocks-hold-their-ground-even-as-broader-markets-come-off-highs-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/05/Wall-Street-Sign.webp?v=3",
+          "caption": "Gaming Stocks Hold Their Ground Even as Broader Markets Come Off Highs",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Roundhill Sports Betting & iGaming ETF, which invests in a basket of gaming companies, closed in the green last week even as the S&P 500 Index fell 1.4%. BETZ has outperformed the broader markets for two consecutive weeks but is still underperforming year-to-date (YTD). Robinhood Markets and Evolution Ab were among the major gainers last week, while Bally’s Corporation and Corsair Gaming were the major losers. Robinhood stock rose over 13% last week, which helped it narrow its YTD losses to under 4.5%. The rise had little to do with the company’s burgeoning prediction-markets business and was largely due to optimism about its cryptocurrency-trading segment. At a crypto summit hosted at the White House , President Donald Trump advocated for the passage of the federal Clarity Act to establish a standardized, predictable regulatory framework for digital assets. Investor sentiment was further boosted by news around the SEC’s proposed “Regulation Crypto Assets” framework. The proposed rules aim to create a national framework to preempt fragmented state securities laws for tokenized contracts, paving the way for Robinhood to expand its tokenization and 24-hour trading products. Cryptocurrency trading has been a weak link in Robinhood’s overall business over the last few quarters, and there are signs of a revival in digital assets following the White House’s intervention. Coinbase stock also added over a quarter to its market cap last week amid the rise in bitcoin, which surged towards $80,000 and had its best week in three years.",
+        "dateline": "2026-08-24 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Roundhill Sports Betting & iGaming ETF, which invests in a basket of gaming companies, closed in the green last week even as the S&P 500 Index fell 1.4%. BETZ has outperformed the broader markets for two consecutive weeks but is still underperforming year-to-date (YTD)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Robinhood Markets and Evolution Ab were among the major gainers last week, while Bally’s Corporation and Corsair Gaming were the major losers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gaming Stocks Hold Their Ground Even as Broader Markets Come Off Highs",
+            "item": "https://cryptocasinomedia.com/press-releases/gaming-stocks-hold-their-ground-even-as-broader-markets-come-off-highs-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-21752223",
+    "slug": "gaming-stocks-hold-their-ground-even-as-broader-markets-come-off-highs-2026",
+    "title": "Gaming Stocks Hold Their Ground Even as Broader Markets Come Off Highs",
+    "publishedAt": "2026-08-24T12:58:01Z",
+    "modifiedAt": "2026-08-24T12:58:01Z",
+    "dateline": "2026-08-24 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/24/gaming-stocks-hold-their-ground-even-as-broader-markets-come-off-highs/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/05/Wall-Street-Sign.webp?v=3",
+    "excerpt": "The Roundhill Sports Betting & iGaming ETF, which invests in a basket of gaming companies, closed in the green last week even as the S&P 500 Index fell 1.4%. BETZ has outperformed the broader markets for two consecutive weeks but is still underperforming year-",
+    "lede": "The Roundhill Sports Betting & iGaming ETF, which invests in a basket of gaming companies, closed in the green last week even as the S&P 500 Index fell 1.4%. BETZ has outperformed the broader markets for two consecutive weeks but is still underperforming year-to-date (YTD).",
+    "body": [
+      "The Roundhill Sports Betting & iGaming ETF, which invests in a basket of gaming companies, closed in the green last week even as the S&P 500 Index fell 1.4%. BETZ has outperformed the broader markets for two consecutive weeks but is still underperforming year-to-date (YTD).",
+      "Robinhood Markets and Evolution Ab were among the major gainers last week, while Bally’s Corporation and Corsair Gaming were the major losers.",
+      "Robinhood stock rose over 13% last week, which helped it narrow its YTD losses to under 4.5%. The rise had little to do with the company’s burgeoning prediction-markets business and was largely due to optimism about its cryptocurrency-trading segment.",
+      "At a crypto summit hosted at the White House , President Donald Trump advocated for the passage of the federal Clarity Act to establish a standardized, predictable regulatory framework for digital assets.",
+      "Investor sentiment was further boosted by news around the SEC’s proposed “Regulation Crypto Assets” framework. The proposed rules aim to create a national framework to preempt fragmented state securities laws for tokenized contracts, paving the way for Robinhood to expand its tokenization and 24-hour trading products.",
+      "Cryptocurrency trading has been a weak link in Robinhood’s overall business over the last few quarters, and there are signs of a revival in digital assets following the White House’s intervention. Coinbase stock also added over a quarter to its market cap last week amid the rise in bitcoin, which surged towards $80,000 and had its best week in three years."
+    ]
+  }
+}

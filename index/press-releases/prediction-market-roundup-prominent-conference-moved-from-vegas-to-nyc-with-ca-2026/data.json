@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-prominent-conference-moved-from-vegas-to-nyc-with-ca-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-prominent-conference-moved-from-vegas-to-nyc-with-ca-2026/data.json",
+  "title": "Prediction Market roundup: Prominent conference moved from Vegas to NYC with cause unknown — CryptoCasinoMedia",
+  "description": "A major conference is moving out of Vegas after The Aria reportedly cancelled its contract; Minnesota passes bill banning prediction markets.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/las-vegas-aria.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-prominent-conference-moved-from-vegas-to-nyc-with-ca-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Market roundup: Prominent conference moved from Vegas to NYC with cause unknown",
+        "description": "A major conference is moving out of Vegas after The Aria reportedly cancelled its contract; Minnesota passes bill banning prediction markets.",
+        "datePublished": "2026-05-15T21:39:46Z",
+        "dateModified": "2026-05-15T21:39:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-prominent-conference-moved-from-vegas-to-nyc-with-ca-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/las-vegas-aria.jpg?v=3",
+          "caption": "Prediction Market roundup: Prominent conference moved from Vegas to NYC with cause unknown",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Since prediction-market litigation ramped up in the second half of 2025, the Nevada casino industry has been among the most strident critics of the new asset class. The longstanding battle escalated this week when a Las Vegas Strip hotel cancelled a prediction market conference scheduled for this fall. Predict Summit signed a contract on 30 April to hold the Predict 2026 conference at the Aria Meetings & Convention Center. The hotel, which is owned by MGM Resorts, apparently cancelled the event three days later, according to various media reports. With the venue no longer available, Predict 2026 moved the conference to New York, another state that has filed a wave of litigation against prediction-market operators. Predict Summit has already hosted events in Sin City this year, including one held in April at a non-casino property. Following the cancellation, the organisers claimed the hotel received pressure from Nevada regulators to cancel the conference. The Nevada Gaming Control Board, in response, disputed the claim, telling CoinDesk that it “did not direct, request, or otherwise pressure any licensee or venue to cancel or decline to host any recent or upcoming event or conference, as has been suggested”. Predict 2026 has not disclosed the location in New York. It is still unclear why the Aria decided to cancel the event. Over the last year, MGM Resorts CEO Bill Hornbuckle has urged state regulators to crack down on prediction-market expansion. When reached by iGB, an MGM Resorts spokesman declined comment.",
+        "dateline": "2026-05-15 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since prediction-market litigation ramped up in the second half of 2025, the Nevada casino industry has been among the most strident critics of the new asset class. The longstanding battle escalated this week when a Las Vegas Strip hotel cancelled a prediction market conference scheduled for this fall."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Predict Summit signed a contract on 30 April to hold the Predict 2026 conference at the Aria Meetings & Convention Center. The hotel, which is owned by MGM Resorts, apparently cancelled the event three days later, according to various media reports."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Market roundup: Prominent conference moved from Vegas to NYC with cause unknown",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-prominent-conference-moved-from-vegas-to-nyc-with-ca-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18740224",
+    "slug": "prediction-market-roundup-prominent-conference-moved-from-vegas-to-nyc-with-ca-2026",
+    "title": "Prediction Market roundup: Prominent conference moved from Vegas to NYC with cause unknown",
+    "publishedAt": "2026-05-15T21:39:46Z",
+    "modifiedAt": "2026-05-15T21:39:46Z",
+    "dateline": "2026-05-15 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-51526/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/las-vegas-aria.jpg?v=3",
+    "excerpt": "A major conference is moving out of Vegas after The Aria reportedly cancelled its contract; Minnesota passes bill banning prediction markets.",
+    "lede": "Since prediction-market litigation ramped up in the second half of 2025, the Nevada casino industry has been among the most strident critics of the new asset class. The longstanding battle escalated this week when a Las Vegas Strip hotel cancelled a prediction market conference scheduled for this fall.",
+    "body": [
+      "Since prediction-market litigation ramped up in the second half of 2025, the Nevada casino industry has been among the most strident critics of the new asset class. The longstanding battle escalated this week when a Las Vegas Strip hotel cancelled a prediction market conference scheduled for this fall.",
+      "Predict Summit signed a contract on 30 April to hold the Predict 2026 conference at the Aria Meetings & Convention Center. The hotel, which is owned by MGM Resorts, apparently cancelled the event three days later, according to various media reports.",
+      "With the venue no longer available, Predict 2026 moved the conference to New York, another state that has filed a wave of litigation against prediction-market operators. Predict Summit has already hosted events in Sin City this year, including one held in April at a non-casino property. Following the cancellation, the organisers claimed the hotel received pressure from Nevada regulators to cancel the conference.",
+      "The Nevada Gaming Control Board, in response, disputed the claim, telling CoinDesk that it “did not direct, request, or otherwise pressure any licensee or venue to cancel or decline to host any recent or upcoming event or conference, as has been suggested”. Predict 2026 has not disclosed the location in New York.",
+      "It is still unclear why the Aria decided to cancel the event. Over the last year, MGM Resorts CEO Bill Hornbuckle has urged state regulators to crack down on prediction-market expansion.",
+      "When reached by iGB, an MGM Resorts spokesman declined comment."
+    ]
+  }
+}

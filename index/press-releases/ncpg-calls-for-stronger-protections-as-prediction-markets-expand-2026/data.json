@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ncpg-calls-for-stronger-protections-as-prediction-markets-expand-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ncpg-calls-for-stronger-protections-as-prediction-markets-expand-2026/data.json",
+  "title": "NCPG calls for stronger protections as prediction markets expand — CryptoCasinoMedia",
+  "description": "The National Council says the rapid expansion of prediction markets is creating gambling-related risks for consumers, particularly younger users.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/3eef873b-ad37-4b6b-a729-4f0cbff93248.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ncpg-calls-for-stronger-protections-as-prediction-markets-expand-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NCPG calls for stronger protections as prediction markets expand",
+        "description": "The National Council says the rapid expansion of prediction markets is creating gambling-related risks for consumers, particularly younger users.",
+        "datePublished": "2026-09-23T12:00:36Z",
+        "dateModified": "2026-09-23T12:00:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ncpg-calls-for-stronger-protections-as-prediction-markets-expand-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/3eef873b-ad37-4b6b-a729-4f0cbff93248.jpg?v=3",
+          "caption": "NCPG calls for stronger protections as prediction markets expand",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The National Council says the rapid expansion of prediction markets is creating gambling-related risks for consumers, particularly younger users. U.S.- The National Council on Problem Gambling (NCPG) has called for stronger consumer protections as prediction markets expand across the US, saying the products can expose users to risks associated with traditional gambling. Board President Derek Longmeier issued a statement saying that the organisation is not taking a position on whether prediction markets should be legal, but wants measures to reduce gambling-related harm. “Regardless of how prediction markets are currently legally defined, NCPG believes it is functionally gambling and can expose consumers to many of the same risks and harms associated with traditional gambling,” Longmeier said. The organisation cited a recent Harris Poll conducted on its behalf, which found that 85 per cent of Americans believe people can develop unhealthy or addictive behaviours through prediction market platforms. Another 84 per cent said the platforms should receive consumer protections similar to those applied to gambling. Longmeier said the NCPG has seen financial, emotional and relationship consequences associated with prediction markets. The NCPG said it is seeking engagement with prediction market operators, gambling companies, sports leagues, financial-services organisations, regulators and consumer advocates to develop protections. Among the measures it identified are responsible-engagement tools, self-exclusion programmes, age verification, clear risk disclosures and direct access to support services. The group said the need for safeguards is particularly urgent as prediction market platforms reach younger Americans. “NCPG will continue to follow the evidence, speak honestly about gambling-related harm and advocate for safeguards,” he said.",
+        "dateline": "2026-09-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The National Council says the rapid expansion of prediction markets is creating gambling-related risks for consumers, particularly younger users."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The National Council on Problem Gambling (NCPG) has called for stronger consumer protections as prediction markets expand across the US, saying the products can expose users to risks associated with traditional gambling. Board President Derek Longmeier issued a statement saying that the organisation is not taking a position on whether prediction markets should be legal, but wants measures to reduce gambling-related harm."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NCPG calls for stronger protections as prediction markets expand",
+            "item": "https://cryptocasinomedia.com/press-releases/ncpg-calls-for-stronger-protections-as-prediction-markets-expand-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44921366",
+    "slug": "ncpg-calls-for-stronger-protections-as-prediction-markets-expand-2026",
+    "title": "NCPG calls for stronger protections as prediction markets expand",
+    "publishedAt": "2026-09-23T12:00:36Z",
+    "modifiedAt": "2026-09-23T12:00:36Z",
+    "dateline": "2026-09-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ncpg-calls-for-stronger-protections-as-prediction-markets-expand",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/3eef873b-ad37-4b6b-a729-4f0cbff93248.jpg?v=3",
+    "excerpt": "The National Council says the rapid expansion of prediction markets is creating gambling-related risks for consumers, particularly younger users.",
+    "lede": "The National Council says the rapid expansion of prediction markets is creating gambling-related risks for consumers, particularly younger users.",
+    "body": [
+      "The National Council says the rapid expansion of prediction markets is creating gambling-related risks for consumers, particularly younger users.",
+      "U.S.- The National Council on Problem Gambling (NCPG) has called for stronger consumer protections as prediction markets expand across the US, saying the products can expose users to risks associated with traditional gambling. Board President Derek Longmeier issued a statement saying that the organisation is not taking a position on whether prediction markets should be legal, but wants measures to reduce gambling-related harm.",
+      "“Regardless of how prediction markets are currently legally defined, NCPG believes it is functionally gambling and can expose consumers to many of the same risks and harms associated with traditional gambling,” Longmeier said.",
+      "The organisation cited a recent Harris Poll conducted on its behalf, which found that 85 per cent of Americans believe people can develop unhealthy or addictive behaviours through prediction market platforms. Another 84 per cent said the platforms should receive consumer protections similar to those applied to gambling.",
+      "Longmeier said the NCPG has seen financial, emotional and relationship consequences associated with prediction markets. The NCPG said it is seeking engagement with prediction market operators, gambling companies, sports leagues, financial-services organisations, regulators and consumer advocates to develop protections. Among the measures it identified are responsible-engagement tools, self-exclusion programmes, age verification, clear risk disclosures and direct access to support services.",
+      "The group said the need for safeguards is particularly urgent as prediction market platforms reach younger Americans. “NCPG will continue to follow the evidence, speak honestly about gambling-related harm and advocate for safeguards,” he said."
+    ]
+  }
+}

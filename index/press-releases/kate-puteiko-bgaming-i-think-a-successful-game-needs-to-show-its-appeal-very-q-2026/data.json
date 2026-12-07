@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kate-puteiko-bgaming-i-think-a-successful-game-needs-to-show-its-appeal-very-q-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kate-puteiko-bgaming-i-think-a-successful-game-needs-to-show-its-appeal-very-q-2026/data.json",
+  "title": "Kate Puteiko, BGaming: “I think a successful game needs to show its appeal very quickly” — CryptoCasinoMedia",
+  "description": "Kate Puteiko, CMO at BGaming, reveals details about the company’s upcoming attendance at SBC Summit Lisbon and talks about the “Three Game Worlds” concept.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/BGaming-Kate-Puteiko-CMO-at-BGaming.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kate-puteiko-bgaming-i-think-a-successful-game-needs-to-show-its-appeal-very-q-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kate Puteiko, BGaming: “I think a successful game needs to show its appeal very quickly”",
+        "description": "Kate Puteiko, CMO at BGaming, reveals details about the company’s upcoming attendance at SBC Summit Lisbon and talks about the “Three Game Worlds” concept.",
+        "datePublished": "2026-09-22T06:20:11Z",
+        "dateModified": "2026-09-22T06:20:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kate-puteiko-bgaming-i-think-a-successful-game-needs-to-show-its-appeal-very-q-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/BGaming-Kate-Puteiko-CMO-at-BGaming.jpg?v=3",
+          "caption": "Kate Puteiko, BGaming: “I think a successful game needs to show its appeal very quickly”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Kate Puteiko, CMO at BGaming, reveals details about the company’s upcoming attendance at SBC Summit Lisbon and talks about the “Three Game Worlds” concept. Exclusive interview.- With the igaming market increasingly saturated with new releases, game studios face a different challenge: capturing players’ attention and giving them a reason to return. BGaming is addressing that challenge through a portfolio strategy built around three distinct game worlds : Casual, Entertainment and Classic. At SBC Summit Lisbon, the studio will showcase the Three Game Worlds concept through dedicated zones focused on Burning Chilli X , Merge Up and Aviamasters 2 , while sharing partner success stories that demonstrate the different roles each category can play. From acquisition and organic reach to retention and long-term player value, BGaming is positioning its portfolio around the needs of the wider player journey rather than individual game releases. In this exclusive interview with Focus Gaming News, Kate Puteiko , CMO at BGaming, explains the thinking behind the Three Game Worlds strategy and the results supporting it, while discussing how the studio is using creator and sports collaborations to build stronger connections with audiences. She also explores what successful casino games will need to offer beyond mechanics and mathematics as competition for player attention continues to intensify. With SBC Summit Lisbon bringing together such a broad international audience, what are BGaming’s main priorities for the event, and how will the Three Game Worlds concept shape your conversations with operators and partners? We want partners to leave Lisbon with a clear understanding of the idea behind BGaming’s Three Game Worlds concept. We’ll share our partners’ success stories showing how these worlds come together as one growth engine : Casual supports acquisition, Entertainment drives organic reach and engagement, and Classic focuses on retention and long-term player value.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kate Puteiko, CMO at BGaming, reveals details about the company’s upcoming attendance at SBC Summit Lisbon and talks about the “Three Game Worlds” concept."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Exclusive interview.- With the igaming market increasingly saturated with new releases, game studios face a different challenge: capturing players’ attention and giving them a reason to return. BGaming is addressing that challenge through a portfolio strategy built around three distinct game worlds : Casual, Entertainment and Classic."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kate Puteiko, BGaming: “I think a successful game needs to show its appeal very quickly”",
+            "item": "https://cryptocasinomedia.com/press-releases/kate-puteiko-bgaming-i-think-a-successful-game-needs-to-show-its-appeal-very-q-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15759024",
+    "slug": "kate-puteiko-bgaming-i-think-a-successful-game-needs-to-show-its-appeal-very-q-2026",
+    "title": "Kate Puteiko, BGaming: “I think a successful game needs to show its appeal very quickly”",
+    "publishedAt": "2026-09-22T06:20:11Z",
+    "modifiedAt": "2026-09-22T06:20:11Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/kate-puteiko-bgaming-i-think-a-successful-game-needs-to-show-its-appeal-very-quickly",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/BGaming-Kate-Puteiko-CMO-at-BGaming.jpg?v=3",
+    "excerpt": "Kate Puteiko, CMO at BGaming, reveals details about the company’s upcoming attendance at SBC Summit Lisbon and talks about the “Three Game Worlds” concept.",
+    "lede": "Kate Puteiko, CMO at BGaming, reveals details about the company’s upcoming attendance at SBC Summit Lisbon and talks about the “Three Game Worlds” concept.",
+    "body": [
+      "Kate Puteiko, CMO at BGaming, reveals details about the company’s upcoming attendance at SBC Summit Lisbon and talks about the “Three Game Worlds” concept.",
+      "Exclusive interview.- With the igaming market increasingly saturated with new releases, game studios face a different challenge: capturing players’ attention and giving them a reason to return. BGaming is addressing that challenge through a portfolio strategy built around three distinct game worlds : Casual, Entertainment and Classic.",
+      "At SBC Summit Lisbon, the studio will showcase the Three Game Worlds concept through dedicated zones focused on Burning Chilli X , Merge Up and Aviamasters 2 , while sharing partner success stories that demonstrate the different roles each category can play. From acquisition and organic reach to retention and long-term player value, BGaming is positioning its portfolio around the needs of the wider player journey rather than individual game releases.",
+      "In this exclusive interview with Focus Gaming News, Kate Puteiko , CMO at BGaming, explains the thinking behind the Three Game Worlds strategy and the results supporting it, while discussing how the studio is using creator and sports collaborations to build stronger connections with audiences. She also explores what successful casino games will need to offer beyond mechanics and mathematics as competition for player attention continues to intensify.",
+      "With SBC Summit Lisbon bringing together such a broad international audience, what are BGaming’s main priorities for the event, and how will the Three Game Worlds concept shape your conversations with operators and partners?",
+      "We want partners to leave Lisbon with a clear understanding of the idea behind BGaming’s Three Game Worlds concept. We’ll share our partners’ success stories showing how these worlds come together as one growth engine : Casual supports acquisition, Entertainment drives organic reach and engagement, and Classic focuses on retention and long-term player value."
+    ]
+  }
+}

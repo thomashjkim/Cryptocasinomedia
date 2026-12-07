@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-igb-and-ice-partner-to-advance-technology-dialogue-in-igaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-igb-and-ice-partner-to-advance-technology-dialogue-in-igaming-2026/data.json",
+  "title": "Softswiss, iGB and ICE partner to advance technology dialogue in iGaming — CryptoCasinoMedia",
+  "description": "Tech Race Summit will feature engineering leaders from global cloud providers, infrastructure companies and high-load technology businesses. WorldGaming will gain access to these experts through the partnerships.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/tech-race-summit-670x380-1.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-igb-and-ice-partner-to-advance-technology-dialogue-in-igaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Softswiss, iGB and ICE partner to advance technology dialogue in iGaming",
+        "description": "Tech Race Summit will feature engineering leaders from global cloud providers, infrastructure companies and high-load technology businesses. WorldGaming will gain access to these experts through the partnerships.",
+        "datePublished": "2026-07-20T13:00:00Z",
+        "dateModified": "2026-07-20T13:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-igb-and-ice-partner-to-advance-technology-dialogue-in-igaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/tech-race-summit-670x380-1.png?v=3",
+          "caption": "Softswiss, iGB and ICE partner to advance technology dialogue in iGaming",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "iGB and ICE have partnered with Softswiss on the launch of its Tech Race Summit 2026, a dedicated event which will champion engineering and technology discussions in iGaming and bring together experts from tech giants to discuss their work on the systems that power modern digital businesses. Tech Race Summit will take place on 10 September 2026 in Warsaw, Poland. It will bring together leaders from cloud infrastructure, distributed systems, cybersecurity, observability and AI adoption giants, including AWS, Google, Oracle, Cloudflare, Fastly, Gcore and ScyllaDB. Through the partnership, WorldGaming will support Tech Race Summit as its media partner, providing a platform for the sector to engage futher in the discussions initiated as part of the event. The discussions will then continue at ICE 2027. The event programme will focuses on technical decision-making, real-world engineering experience and the future of digital infrastructure. Despite a wealth of industry events each year, there has been a lack of opportunity for stakeholders to discuss the technology issues being faced by all high-load industries, from an engineering perspective. Margaret Dunn, portfolio director WorldGaming (formerly Clarion), said: “Technology is becoming one of the defining forces in iGaming, yet dedicated engineering discussions have remained relatively rare. As we will be focusing on this topic at ICE 2027, we are pleased to support Tech Race Summit 2026. “Encouraging knowledge sharing across the industry is something we see as an important responsibility, and we believe these conversations will benefit the entire sector,” Dunn added.",
+        "dateline": "2026-07-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iGB and ICE have partnered with Softswiss on the launch of its Tech Race Summit 2026, a dedicated event which will champion engineering and technology discussions in iGaming and bring together experts from tech giants to discuss their work on the systems that power modern digital businesses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tech Race Summit will take place on 10 September 2026 in Warsaw, Poland. It will bring together leaders from cloud infrastructure, distributed systems, cybersecurity, observability and AI adoption giants, including AWS, Google, Oracle, Cloudflare, Fastly, Gcore and ScyllaDB."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Softswiss, iGB and ICE partner to advance technology dialogue in iGaming",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-igb-and-ice-partner-to-advance-technology-dialogue-in-igaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52881865",
+    "slug": "softswiss-igb-and-ice-partner-to-advance-technology-dialogue-in-igaming-2026",
+    "title": "Softswiss, iGB and ICE partner to advance technology dialogue in iGaming",
+    "publishedAt": "2026-07-20T13:00:00Z",
+    "modifiedAt": "2026-07-20T13:00:00Z",
+    "dateline": "2026-07-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/tech-innovation/softswiss-igb-ice-partner-advance-technology-dialogue-igaming/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/tech-race-summit-670x380-1.png?v=3",
+    "excerpt": "Tech Race Summit will feature engineering leaders from global cloud providers, infrastructure companies and high-load technology businesses. WorldGaming will gain access to these experts through the partnerships.",
+    "lede": "iGB and ICE have partnered with Softswiss on the launch of its Tech Race Summit 2026, a dedicated event which will champion engineering and technology discussions in iGaming and bring together experts from tech giants to discuss their work on the systems that power modern digital businesses.",
+    "body": [
+      "iGB and ICE have partnered with Softswiss on the launch of its Tech Race Summit 2026, a dedicated event which will champion engineering and technology discussions in iGaming and bring together experts from tech giants to discuss their work on the systems that power modern digital businesses.",
+      "Tech Race Summit will take place on 10 September 2026 in Warsaw, Poland. It will bring together leaders from cloud infrastructure, distributed systems, cybersecurity, observability and AI adoption giants, including AWS, Google, Oracle, Cloudflare, Fastly, Gcore and ScyllaDB.",
+      "Through the partnership, WorldGaming will support Tech Race Summit as its media partner, providing a platform for the sector to engage futher in the discussions initiated as part of the event. The discussions will then continue at ICE 2027.",
+      "The event programme will focuses on technical decision-making, real-world engineering experience and the future of digital infrastructure. Despite a wealth of industry events each year, there has been a lack of opportunity for stakeholders to discuss the technology issues being faced by all high-load industries, from an engineering perspective.",
+      "Margaret Dunn, portfolio director WorldGaming (formerly Clarion), said: “Technology is becoming one of the defining forces in iGaming, yet dedicated engineering discussions have remained relatively rare. As we will be focusing on this topic at ICE 2027, we are pleased to support Tech Race Summit 2026.",
+      "“Encouraging knowledge sharing across the industry is something we see as an important responsibility, and we believe these conversations will benefit the entire sector,” Dunn added."
+    ]
+  }
+}

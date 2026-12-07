@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/chile-casino-revenue-falls-as-illegal-gambling-surges-in-2025-accj-reports-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/chile-casino-revenue-falls-as-illegal-gambling-surges-in-2025-accj-reports-2026/data.json",
+  "title": "Chile casino revenue falls as illegal gambling surges in 2025, ACCJ reports — CryptoCasinoMedia",
+  "description": "The report also included findings from a recent study that 26% of young people reported placing online bets within the previous 12 months.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-maycon-alves-2777821-36555072-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/chile-casino-revenue-falls-as-illegal-gambling-surges-in-2025-accj-reports-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chile casino revenue falls as illegal gambling surges in 2025, ACCJ reports",
+        "description": "The report also included findings from a recent study that 26% of young people reported placing online bets within the previous 12 months.",
+        "datePublished": "2026-05-20T10:27:20Z",
+        "dateModified": "2026-05-20T10:27:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/chile-casino-revenue-falls-as-illegal-gambling-surges-in-2025-accj-reports-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-maycon-alves-2777821-36555072-scaled.jpg?v=3",
+          "caption": "Chile casino revenue falls as illegal gambling surges in 2025, ACCJ reports",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Asociación Chilena de Casinos y Juegos (ACCJ) trade body intensified calls for tougher regulation and enforcement measures targeting illegal gambling activities in its 2025 report, which was published on Monday . The association’s stance follows mounting pressure across Chile’s regulated land-based casinos. The country’s land-based gross gaming revenue fell in 2025 to CLP509.8 billion ($597.5 million), down 4.5% year-on-year. Total tax collection also decreased by 4.7% to CLP214 million. Chile was home to 25 operating casinos in 2025, with 22 licensed under Law 19.995 and three municipal venues undergoing regulatory transition. Despite the stable number of establishments, the industry’s economic indicators revealed concerning trends: These figures reinforced the ACCJ’s claims that the regulated market is losing ground to unauthorised operators. The year also saw increased normalisation of unauthorised online gambling platforms operating beyond Chilean regulatory oversight.",
+        "dateline": "2026-05-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Asociación Chilena de Casinos y Juegos (ACCJ) trade body intensified calls for tougher regulation and enforcement measures targeting illegal gambling activities in its 2025 report, which was published on Monday ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The association’s stance follows mounting pressure across Chile’s regulated land-based casinos. The country’s land-based gross gaming revenue fell in 2025 to CLP509.8 billion ($597.5 million), down 4.5% year-on-year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chile casino revenue falls as illegal gambling surges in 2025, ACCJ reports",
+            "item": "https://cryptocasinomedia.com/press-releases/chile-casino-revenue-falls-as-illegal-gambling-surges-in-2025-accj-reports-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45497599",
+    "slug": "chile-casino-revenue-falls-as-illegal-gambling-surges-in-2025-accj-reports-2026",
+    "title": "Chile casino revenue falls as illegal gambling surges in 2025, ACCJ reports",
+    "publishedAt": "2026-05-20T10:27:20Z",
+    "modifiedAt": "2026-05-20T10:27:20Z",
+    "dateline": "2026-05-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/chile-revenue-falls-illegal-gambling-surges-2025-accj-casino-report/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-maycon-alves-2777821-36555072-scaled.jpg?v=3",
+    "excerpt": "The report also included findings from a recent study that 26% of young people reported placing online bets within the previous 12 months.",
+    "lede": "The Asociación Chilena de Casinos y Juegos (ACCJ) trade body intensified calls for tougher regulation and enforcement measures targeting illegal gambling activities in its 2025 report, which was published on Monday .",
+    "body": [
+      "The Asociación Chilena de Casinos y Juegos (ACCJ) trade body intensified calls for tougher regulation and enforcement measures targeting illegal gambling activities in its 2025 report, which was published on Monday .",
+      "The association’s stance follows mounting pressure across Chile’s regulated land-based casinos. The country’s land-based gross gaming revenue fell in 2025 to CLP509.8 billion ($597.5 million), down 4.5% year-on-year.",
+      "Total tax collection also decreased by 4.7% to CLP214 million.",
+      "Chile was home to 25 operating casinos in 2025, with 22 licensed under Law 19.995 and three municipal venues undergoing regulatory transition.",
+      "Despite the stable number of establishments, the industry’s economic indicators revealed concerning trends:",
+      "These figures reinforced the ACCJ’s claims that the regulated market is losing ground to unauthorised operators. The year also saw increased normalisation of unauthorised online gambling platforms operating beyond Chilean regulatory oversight."
+    ]
+  }
+}

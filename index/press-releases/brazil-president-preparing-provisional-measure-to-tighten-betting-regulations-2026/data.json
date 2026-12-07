@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-president-preparing-provisional-measure-to-tighten-betting-regulations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-president-preparing-provisional-measure-to-tighten-betting-regulations-2026/data.json",
+  "title": "Brazil president preparing provisional measure to tighten betting regulations — CryptoCasinoMedia",
+  "description": "Using household debt and gambling addiction as a backdrop, the president is appealing to the more conservative segment of society in an attempt to win votes and secure re-election.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-president-preparing-provisional-measure-to-tighten-betting-regulations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil president preparing provisional measure to tighten betting regulations",
+        "description": "Using household debt and gambling addiction as a backdrop, the president is appealing to the more conservative segment of society in an attempt to win votes and secure re-election.",
+        "datePublished": "2026-09-09T09:28:37Z",
+        "dateModified": "2026-09-09T09:28:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-president-preparing-provisional-measure-to-tighten-betting-regulations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula.jpg?v=3",
+          "caption": "Brazil president preparing provisional measure to tighten betting regulations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Brazil’s President Luiz Inácio Lula da Silva is expected to send a provisional measure to Congress this week to tighten the regulations for betting in Brazil. According to CNN Brazil , the government is considering expanding restrictions on betting advertising and banning online casino games. The idea would be to maintain only sports betting. The decision to use a provisional measure means the restrictions can take effect immediately, less than a month before the elections. This is the clearest indication yet that the sector is being used for electoral purposes to try and secure Lula’s re-election. The drafting of the text is reportedly in the hands of the Civil House, with some believing that it serves an electoral purpose, meaning Lula potentially riding the wave of criticism against the sector. The Brazil betting industry has faced increasing scrutiny of late over claims that families are falling into debt because of gambling. The president is not seeking to introduce the measures through a full bill, as the legislative process in Congress could reduce their immediate political impact ahead of the elections.",
+        "dateline": "2026-09-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil’s President Luiz Inácio Lula da Silva is expected to send a provisional measure to Congress this week to tighten the regulations for betting in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to CNN Brazil , the government is considering expanding restrictions on betting advertising and banning online casino games. The idea would be to maintain only sports betting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil president preparing provisional measure to tighten betting regulations",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-president-preparing-provisional-measure-to-tighten-betting-regulations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22125226",
+    "slug": "brazil-president-preparing-provisional-measure-to-tighten-betting-regulations-2026",
+    "title": "Brazil president preparing provisional measure to tighten betting regulations",
+    "publishedAt": "2026-09-09T09:28:37Z",
+    "modifiedAt": "2026-09-09T09:28:37Z",
+    "dateline": "2026-09-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/brazil-president-provisional-measure-tighten-betting-regulations/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/lula.jpg?v=3",
+    "excerpt": "Using household debt and gambling addiction as a backdrop, the president is appealing to the more conservative segment of society in an attempt to win votes and secure re-election.",
+    "lede": "Brazil’s President Luiz Inácio Lula da Silva is expected to send a provisional measure to Congress this week to tighten the regulations for betting in Brazil.",
+    "body": [
+      "Brazil’s President Luiz Inácio Lula da Silva is expected to send a provisional measure to Congress this week to tighten the regulations for betting in Brazil.",
+      "According to CNN Brazil , the government is considering expanding restrictions on betting advertising and banning online casino games. The idea would be to maintain only sports betting.",
+      "The decision to use a provisional measure means the restrictions can take effect immediately, less than a month before the elections. This is the clearest indication yet that the sector is being used for electoral purposes to try and secure Lula’s re-election.",
+      "The drafting of the text is reportedly in the hands of the Civil House, with some believing that it serves an electoral purpose, meaning Lula potentially riding the wave of criticism against the sector.",
+      "The Brazil betting industry has faced increasing scrutiny of late over claims that families are falling into debt because of gambling.",
+      "The president is not seeking to introduce the measures through a full bill, as the legislative process in Congress could reduce their immediate political impact ahead of the elections."
+    ]
+  }
+}

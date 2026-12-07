@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/strong-rise-in-uk-gambling-tax-collections-casts-doubt-on-industry-arguments-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/strong-rise-in-uk-gambling-tax-collections-casts-doubt-on-industry-arguments-2026/data.json",
+  "title": "Strong rise in UK gambling tax collections casts doubt on industry arguments — CryptoCasinoMedia",
+  "description": "British Remote Gaming Duty was up 22 per cent year-on-year for the first three months after the rate hike.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/3be16aef-8022-48c9-a1d3-9e8bf1ae8b27.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/strong-rise-in-uk-gambling-tax-collections-casts-doubt-on-industry-arguments-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Strong rise in UK gambling tax collections casts doubt on industry arguments",
+        "description": "British Remote Gaming Duty was up 22 per cent year-on-year for the first three months after the rate hike.",
+        "datePublished": "2026-10-05T16:22:47Z",
+        "dateModified": "2026-10-05T16:22:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/strong-rise-in-uk-gambling-tax-collections-casts-doubt-on-industry-arguments-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/3be16aef-8022-48c9-a1d3-9e8bf1ae8b27.jpg?v=3",
+          "caption": "Strong rise in UK gambling tax collections casts doubt on industry arguments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "British Remote Gaming Duty was up 22 per cent year-on-year for the first three months after the rate hike. UK.- HM Revenue and Customs (HMRC) has released the first figures on UK gambling tax collections following the rise in Remote Gaming Duty (RGD) in April . The provisional HMRC figures for April to June show £1.93bn in total betting and gaming duty receipts between April and July 2026, an increase of 19 per cent year-on-year. RGD represented half of the total , while General Betting Duty (GBD), which is set to rise to 25 per cent for online betting from April 2027, accounted for a further 16.6 per cent. For April to June, RGD is estimated to have reached £376m. That’s 22 per cent more (£67m) than in the same period of 2025. Total UK betting and gaming receipts between April and June stood at £985m, only 0.3 per cent higher year-on-year. In other categories, GBD receipts fell 14 per cent to £161m, while Lottery Duty receipts slipped 15 per cent to £225m and Machine Games Duty increased 5 per cent to £162m and Gaming Duty rose 2 per cent to £58m. The RGD rate was hiked from 21 per cent to 40 per cent from April. It’s been suggested that the first preliminary figures present a challenge to one of the industry’s central arguments against higher gambling taxes as it lobbies against a proposal to double Machine Games Duty (MGD) in this year’s Autumn Budget. The industry had suggested that a higher tax rate could actually reduce tax collection by pushing more players to the black market. That’s what happened in the Netherlands when gambling tax was raised last year. However, it seems the same effect hasn’t appeared in the UK, at least for now. Critics of the sector could take that up as more evidence to suggest the industry is over-egging the potential impact of any rise in MGD.",
+        "dateline": "2026-10-05 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "British Remote Gaming Duty was up 22 per cent year-on-year for the first three months after the rate hike."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- HM Revenue and Customs (HMRC) has released the first figures on UK gambling tax collections following the rise in Remote Gaming Duty (RGD) in April . The provisional HMRC figures for April to June show £1.93bn in total betting and gaming duty receipts between April and July 2026, an increase of 19 per cent year-on-year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Strong rise in UK gambling tax collections casts doubt on industry arguments",
+            "item": "https://cryptocasinomedia.com/press-releases/strong-rise-in-uk-gambling-tax-collections-casts-doubt-on-industry-arguments-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73763822",
+    "slug": "strong-rise-in-uk-gambling-tax-collections-casts-doubt-on-industry-arguments-2026",
+    "title": "Strong rise in UK gambling tax collections casts doubt on industry arguments",
+    "publishedAt": "2026-10-05T16:22:47Z",
+    "modifiedAt": "2026-10-05T16:22:47Z",
+    "dateline": "2026-10-05 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/uk-gambling-tax-figures-rise-casting-doubt-on-industry-arguments",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/3be16aef-8022-48c9-a1d3-9e8bf1ae8b27.jpg?v=3",
+    "excerpt": "British Remote Gaming Duty was up 22 per cent year-on-year for the first three months after the rate hike.",
+    "lede": "British Remote Gaming Duty was up 22 per cent year-on-year for the first three months after the rate hike.",
+    "body": [
+      "British Remote Gaming Duty was up 22 per cent year-on-year for the first three months after the rate hike.",
+      "UK.- HM Revenue and Customs (HMRC) has released the first figures on UK gambling tax collections following the rise in Remote Gaming Duty (RGD) in April . The provisional HMRC figures for April to June show £1.93bn in total betting and gaming duty receipts between April and July 2026, an increase of 19 per cent year-on-year.",
+      "RGD represented half of the total , while General Betting Duty (GBD), which is set to rise to 25 per cent for online betting from April 2027, accounted for a further 16.6 per cent. For April to June, RGD is estimated to have reached £376m. That’s 22 per cent more (£67m) than in the same period of 2025.",
+      "Total UK betting and gaming receipts between April and June stood at £985m, only 0.3 per cent higher year-on-year. In other categories, GBD receipts fell 14 per cent to £161m, while Lottery Duty receipts slipped 15 per cent to £225m and Machine Games Duty increased 5 per cent to £162m and Gaming Duty rose 2 per cent to £58m.",
+      "The RGD rate was hiked from 21 per cent to 40 per cent from April. It’s been suggested that the first preliminary figures present a challenge to one of the industry’s central arguments against higher gambling taxes as it lobbies against a proposal to double Machine Games Duty (MGD) in this year’s Autumn Budget. The industry had suggested that a higher tax rate could actually reduce tax collection by pushing more players to the black market.",
+      "That’s what happened in the Netherlands when gambling tax was raised last year. However, it seems the same effect hasn’t appeared in the UK, at least for now. Critics of the sector could take that up as more evidence to suggest the industry is over-egging the potential impact of any rise in MGD."
+    ]
+  }
+}

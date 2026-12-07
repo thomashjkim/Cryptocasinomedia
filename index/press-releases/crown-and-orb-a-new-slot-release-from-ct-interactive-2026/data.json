@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/crown-and-orb-a-new-slot-release-from-ct-interactive-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-and-orb-a-new-slot-release-from-ct-interactive-2026/data.json",
+  "title": "Crown and Orb: A new slot release from CT Interactive — CryptoCasinoMedia",
+  "description": "CT Interactive has launched Crown and Orb, a royal-themed online slot featuring a five-by-three reel layout, King Orb scatters, and a maximum win potential of 5,000 times the bet.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-Crown-and-Orb.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/crown-and-orb-a-new-slot-release-from-ct-interactive-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Crown and Orb: A new slot release from CT Interactive",
+        "description": "CT Interactive has launched Crown and Orb, a royal-themed online slot featuring a five-by-three reel layout, King Orb scatters, and a maximum win potential of 5,000 times the bet.",
+        "datePublished": "2026-09-15T13:20:08Z",
+        "dateModified": "2026-09-15T13:20:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/crown-and-orb-a-new-slot-release-from-ct-interactive-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-Crown-and-Orb.jpg?v=3",
+          "caption": "Crown and Orb: A new slot release from CT Interactive",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "CT Interactive has launched Crown and Orb, a royal-themed online slot featuring a five-by-three reel layout, King Orb scatters, and a maximum win potential of 5,000 times the bet. Press release.- CT Interactive announces the launch of its latest title, Crown and Orb , an engaging online slot that combines accessible gameplay with a refined visual presentation inspired by royal treasures, legendary figures, and timeless tales. Built on a 5×3 reel layout, Crown and Orb delivers a smooth and accessible gameplay experience, with a polished design and seamless compatibility across desktop and mobile devices. The game features straightforward mechanics complemented by special features, creating an entertaining experience for both casual players and dedicated slot fans. With an RTP of 96.30 per cent , a volatility rating of *** , and a maximum win potential of up to 5,000x the total bet, Crown and Orb offers players an engaging reel experience with substantial prize potential. Crown and Orb features a distinctive collection of symbols, including the King, 10, J, Q, K, A, and Crown . These are accompanied by the special King Orb Scatter , adding an extra element to the gameplay. Crown scatter: Landing 3, 4, or 5 King Orb Scatter symbols awards a win.",
+        "dateline": "2026-09-15 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CT Interactive has launched Crown and Orb, a royal-themed online slot featuring a five-by-three reel layout, King Orb scatters, and a maximum win potential of 5,000 times the bet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- CT Interactive announces the launch of its latest title, Crown and Orb , an engaging online slot that combines accessible gameplay with a refined visual presentation inspired by royal treasures, legendary figures, and timeless tales."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Crown and Orb: A new slot release from CT Interactive",
+            "item": "https://cryptocasinomedia.com/press-releases/crown-and-orb-a-new-slot-release-from-ct-interactive-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76525432",
+    "slug": "crown-and-orb-a-new-slot-release-from-ct-interactive-2026",
+    "title": "Crown and Orb: A new slot release from CT Interactive",
+    "publishedAt": "2026-09-15T13:20:08Z",
+    "modifiedAt": "2026-09-15T13:20:08Z",
+    "dateline": "2026-09-15 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/crown-and-orb-a-new-slot-release-from-ct-interactive",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-Crown-and-Orb.jpg?v=3",
+    "excerpt": "CT Interactive has launched Crown and Orb, a royal-themed online slot featuring a five-by-three reel layout, King Orb scatters, and a maximum win potential of 5,000 times the bet.",
+    "lede": "CT Interactive has launched Crown and Orb, a royal-themed online slot featuring a five-by-three reel layout, King Orb scatters, and a maximum win potential of 5,000 times the bet.",
+    "body": [
+      "CT Interactive has launched Crown and Orb, a royal-themed online slot featuring a five-by-three reel layout, King Orb scatters, and a maximum win potential of 5,000 times the bet.",
+      "Press release.- CT Interactive announces the launch of its latest title, Crown and Orb , an engaging online slot that combines accessible gameplay with a refined visual presentation inspired by royal treasures, legendary figures, and timeless tales.",
+      "Built on a 5×3 reel layout, Crown and Orb delivers a smooth and accessible gameplay experience, with a polished design and seamless compatibility across desktop and mobile devices. The game features straightforward mechanics complemented by special features, creating an entertaining experience for both casual players and dedicated slot fans.",
+      "With an RTP of 96.30 per cent , a volatility rating of *** , and a maximum win potential of up to 5,000x the total bet, Crown and Orb offers players an engaging reel experience with substantial prize potential.",
+      "Crown and Orb features a distinctive collection of symbols, including the King, 10, J, Q, K, A, and Crown . These are accompanied by the special King Orb Scatter , adding an extra element to the gameplay.",
+      "Crown scatter: Landing 3, 4, or 5 King Orb Scatter symbols awards a win."
+    ]
+  }
+}

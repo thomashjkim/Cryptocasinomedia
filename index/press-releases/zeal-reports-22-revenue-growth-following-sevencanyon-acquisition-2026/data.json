@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/zeal-reports-22-revenue-growth-following-sevencanyon-acquisition-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/zeal-reports-22-revenue-growth-following-sevencanyon-acquisition-2026/data.json",
+  "title": "Zeal reports 22% revenue growth following SevenCanyon acquisition — CryptoCasinoMedia",
+  "description": "The acquisition of a 96.5% stake in operator SevenCanyon led to €10.5 million of revenue over the first nine months of 2026.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/2rmf99j-zeal-network-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/zeal-reports-22-revenue-growth-following-sevencanyon-acquisition-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Zeal reports 22% revenue growth following SevenCanyon acquisition",
+        "description": "The acquisition of a 96.5% stake in operator SevenCanyon led to €10.5 million of revenue over the first nine months of 2026.",
+        "datePublished": "2026-11-04T10:10:38Z",
+        "dateModified": "2026-11-04T10:10:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/zeal-reports-22-revenue-growth-following-sevencanyon-acquisition-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/2rmf99j-zeal-network-scaled.jpg?v=3",
+          "caption": "Zeal reports 22% revenue growth following SevenCanyon acquisition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "German lottery brokerage Zeal Network SE reported a 22% increase in group revenue for the first nine months of 2026, to €198.8 million ($223.8 million), as its lottery business grew and it began consolidating UK prize-draw operator SevenCanyon. This was up from €162.6 million in the same period of 2025. Group EBITDA rose 9% to €58.7 million, despite one-off merger and acquisition costs that the company described as “mid-single-digit millions of euros”. Zeal acquired the remaining 96.5% of SevenCanyon on 9 July and included the business in its results for the first time in the third quarter. SevenCanyon contributed €10.5 million in revenue over the nine-month period. Revenue in Zeal’s “Others” segment increased 241% year on year to €15.8 million; the segment recorded EBITDA of €2.6 million, of which €1.4 million came from SevenCanyon. Chief executive Dr Stefan Tweraser said the broader business mix was supporting growth and reducing the company’s exposure to jackpot cycles.",
+        "dateline": "2026-11-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "German lottery brokerage Zeal Network SE reported a 22% increase in group revenue for the first nine months of 2026, to €198.8 million ($223.8 million), as its lottery business grew and it began consolidating UK prize-draw operator SevenCanyon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group EBITDA rose 9% to €58.7 million, despite one-off merger and acquisition costs that the company described as “mid-single-digit millions of euros”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Zeal reports 22% revenue growth following SevenCanyon acquisition",
+            "item": "https://cryptocasinomedia.com/press-releases/zeal-reports-22-revenue-growth-following-sevencanyon-acquisition-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52669299",
+    "slug": "zeal-reports-22-revenue-growth-following-sevencanyon-acquisition-2026",
+    "title": "Zeal reports 22% revenue growth following SevenCanyon acquisition",
+    "publishedAt": "2026-11-04T10:10:38Z",
+    "modifiedAt": "2026-11-04T10:10:38Z",
+    "dateline": "2026-11-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/zeal-reports-22-revenue-growth-sevencanyon-acquisition/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/2rmf99j-zeal-network-scaled.jpg?v=3",
+    "excerpt": "The acquisition of a 96.5% stake in operator SevenCanyon led to €10.5 million of revenue over the first nine months of 2026.",
+    "lede": "German lottery brokerage Zeal Network SE reported a 22% increase in group revenue for the first nine months of 2026, to €198.8 million ($223.8 million), as its lottery business grew and it began consolidating UK prize-draw operator SevenCanyon.",
+    "body": [
+      "German lottery brokerage Zeal Network SE reported a 22% increase in group revenue for the first nine months of 2026, to €198.8 million ($223.8 million), as its lottery business grew and it began consolidating UK prize-draw operator SevenCanyon.",
+      "This was up from €162.6 million in the same period of 2025.",
+      "Group EBITDA rose 9% to €58.7 million, despite one-off merger and acquisition costs that the company described as “mid-single-digit millions of euros”.",
+      "Zeal acquired the remaining 96.5% of SevenCanyon on 9 July and included the business in its results for the first time in the third quarter.",
+      "SevenCanyon contributed €10.5 million in revenue over the nine-month period. Revenue in Zeal’s “Others” segment increased 241% year on year to €15.8 million; the segment recorded EBITDA of €2.6 million, of which €1.4 million came from SevenCanyon.",
+      "Chief executive Dr Stefan Tweraser said the broader business mix was supporting growth and reducing the company’s exposure to jackpot cycles."
+    ]
+  }
+}

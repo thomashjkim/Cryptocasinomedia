@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/grai-urges-parents-to-identify-early-signs-of-underage-gambling-in-latest-camp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/grai-urges-parents-to-identify-early-signs-of-underage-gambling-in-latest-camp-2026/data.json",
+  "title": "GRAI urges parents to identify early signs of underage gambling in latest campaign — CryptoCasinoMedia",
+  "description": "The action follows research in Ireland that found that children who gambled were twice as likely to develop gambling-related problems as adults.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/vitaly-gariev-xv27hozzyk8-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/grai-urges-parents-to-identify-early-signs-of-underage-gambling-in-latest-camp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GRAI urges parents to identify early signs of underage gambling in latest campaign",
+        "description": "The action follows research in Ireland that found that children who gambled were twice as likely to develop gambling-related problems as adults.",
+        "datePublished": "2026-07-14T11:00:19Z",
+        "dateModified": "2026-07-14T11:00:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/grai-urges-parents-to-identify-early-signs-of-underage-gambling-in-latest-camp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/vitaly-gariev-xv27hozzyk8-unsplash-scaled.jpg?v=3",
+          "caption": "GRAI urges parents to identify early signs of underage gambling in latest campaign",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Gambling Regulatory Authority of Ireland (GRAI) has initiated a national campaign aimed at helping parents and guardians recognise and respond to underage gambling. Announced on Monday , the campaign combined newly developed online guidance, created in partnership with the Health Service Executive (HSE) Addiction Services, with a multimedia public-awareness drive. The messaging will be disseminated through video-on-demand services, radio, digital audio networks and social media platforms. The GRAI stated the campaign materials are designed to equip families with the knowledge needed to identify early warning signs of gambling. It should provide advice for initiating open conversations with children about gambling risks, and direct parents towards available support resources if intervention is necessary. The campaign followed research commissioned by the GRAI from the Economic and Social Research Institute (ESRI), which revealed that children who gamble are twice as likely to develop gambling-related problems in adulthood. The research found that 64% of adults in the survey reported gambling before they turned 18. Betting as a minor saw an 83%-87% increase in the likelihood of developing a gambling problem in later life.",
+        "dateline": "2026-07-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Regulatory Authority of Ireland (GRAI) has initiated a national campaign aimed at helping parents and guardians recognise and respond to underage gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Announced on Monday , the campaign combined newly developed online guidance, created in partnership with the Health Service Executive (HSE) Addiction Services, with a multimedia public-awareness drive."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GRAI urges parents to identify early signs of underage gambling in latest campaign",
+            "item": "https://cryptocasinomedia.com/press-releases/grai-urges-parents-to-identify-early-signs-of-underage-gambling-in-latest-camp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47943247",
+    "slug": "grai-urges-parents-to-identify-early-signs-of-underage-gambling-in-latest-camp-2026",
+    "title": "GRAI urges parents to identify early signs of underage gambling in latest campaign",
+    "publishedAt": "2026-07-14T11:00:19Z",
+    "modifiedAt": "2026-07-14T11:00:19Z",
+    "dateline": "2026-07-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/grai-national-campaign-combat-underage-gambling-ireland/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/vitaly-gariev-xv27hozzyk8-unsplash-scaled.jpg?v=3",
+    "excerpt": "The action follows research in Ireland that found that children who gambled were twice as likely to develop gambling-related problems as adults.",
+    "lede": "The Gambling Regulatory Authority of Ireland (GRAI) has initiated a national campaign aimed at helping parents and guardians recognise and respond to underage gambling.",
+    "body": [
+      "The Gambling Regulatory Authority of Ireland (GRAI) has initiated a national campaign aimed at helping parents and guardians recognise and respond to underage gambling.",
+      "Announced on Monday , the campaign combined newly developed online guidance, created in partnership with the Health Service Executive (HSE) Addiction Services, with a multimedia public-awareness drive.",
+      "The messaging will be disseminated through video-on-demand services, radio, digital audio networks and social media platforms.",
+      "The GRAI stated the campaign materials are designed to equip families with the knowledge needed to identify early warning signs of gambling. It should provide advice for initiating open conversations with children about gambling risks, and direct parents towards available support resources if intervention is necessary.",
+      "The campaign followed research commissioned by the GRAI from the Economic and Social Research Institute (ESRI), which revealed that children who gamble are twice as likely to develop gambling-related problems in adulthood.",
+      "The research found that 64% of adults in the survey reported gambling before they turned 18. Betting as a minor saw an 83%-87% increase in the likelihood of developing a gambling problem in later life."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wynn-resorts-confirms-september-2027-opening-for-al-marjan-island-resort-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wynn-resorts-confirms-september-2027-opening-for-al-marjan-island-resort-2026/data.json",
+  "title": "Wynn Resorts confirms September 2027 opening for Al Marjan Island Resort — CryptoCasinoMedia",
+  "description": "Speaking to analysts on Tuesday Wynn Resorts CEO Craig Billings said it had increased the resort’s budget by an estimated $600 million, with half attributed to the conflict in Iran.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/05/Wynn-Al-Marjan-Island-wide-shot-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wynn-resorts-confirms-september-2027-opening-for-al-marjan-island-resort-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wynn Resorts confirms September 2027 opening for Al Marjan Island Resort",
+        "description": "Speaking to analysts on Tuesday Wynn Resorts CEO Craig Billings said it had increased the resort’s budget by an estimated $600 million, with half attributed to the conflict in Iran.",
+        "datePublished": "2026-08-05T10:36:47Z",
+        "dateModified": "2026-08-05T10:36:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wynn-resorts-confirms-september-2027-opening-for-al-marjan-island-resort-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/05/Wynn-Al-Marjan-Island-wide-shot-scaled.jpg?v=3",
+          "caption": "Wynn Resorts confirms September 2027 opening for Al Marjan Island Resort",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "During its Q2 earnings call Wynn Resorts said it had pushed back the opening date of its Al Marjan Island in Ras Al Khaimah to September 2027. Initially the integrated resort was primed for a March 2027 launch , but delays caused by ongoing conflict in the Middle East saw work suspended for some time in February, after US and Israeli forces attacked Iran. The conflict has seen operations at Dubai International Airport reduced, and has resulted in disrupted shipping channels in the Strait of Hormuz, causing bottlenecks affecting supply deliveries and driving up costs. This confirmation was made public , also highlighting increased capital contributions and a project budget revision driven by supply-chain difficulties. In an analyst note following the operator’s earnings call Deutsche Bank said it viewed the confirmation of a concrete opening date for the IR as “a positive step”. Analysts said they remained bullish on the development over the long term. “We believe the market will react well to having an official opening date for the UAE and will start to anticipate the opening at some point,” Deutsche Bank’s Steven Pizzella said.",
+        "dateline": "2026-08-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During its Q2 earnings call Wynn Resorts said it had pushed back the opening date of its Al Marjan Island in Ras Al Khaimah to September 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Initially the integrated resort was primed for a March 2027 launch , but delays caused by ongoing conflict in the Middle East saw work suspended for some time in February, after US and Israeli forces attacked Iran."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wynn Resorts confirms September 2027 opening for Al Marjan Island Resort",
+            "item": "https://cryptocasinomedia.com/press-releases/wynn-resorts-confirms-september-2027-opening-for-al-marjan-island-resort-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3879261",
+    "slug": "wynn-resorts-confirms-september-2027-opening-for-al-marjan-island-resort-2026",
+    "title": "Wynn Resorts confirms September 2027 opening for Al Marjan Island Resort",
+    "publishedAt": "2026-08-05T10:36:47Z",
+    "modifiedAt": "2026-08-05T10:36:47Z",
+    "dateline": "2026-08-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/wynn-resorts-confirms-september-2027-opening-al-marjan-island-resort/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/05/Wynn-Al-Marjan-Island-wide-shot-scaled.jpg?v=3",
+    "excerpt": "Speaking to analysts on Tuesday Wynn Resorts CEO Craig Billings said it had increased the resort’s budget by an estimated $600 million, with half attributed to the conflict in Iran.",
+    "lede": "During its Q2 earnings call Wynn Resorts said it had pushed back the opening date of its Al Marjan Island in Ras Al Khaimah to September 2027.",
+    "body": [
+      "During its Q2 earnings call Wynn Resorts said it had pushed back the opening date of its Al Marjan Island in Ras Al Khaimah to September 2027.",
+      "Initially the integrated resort was primed for a March 2027 launch , but delays caused by ongoing conflict in the Middle East saw work suspended for some time in February, after US and Israeli forces attacked Iran.",
+      "The conflict has seen operations at Dubai International Airport reduced, and has resulted in disrupted shipping channels in the Strait of Hormuz, causing bottlenecks affecting supply deliveries and driving up costs.",
+      "This confirmation was made public , also highlighting increased capital contributions and a project budget revision driven by supply-chain difficulties.",
+      "In an analyst note following the operator’s earnings call Deutsche Bank said it viewed the confirmation of a concrete opening date for the IR as “a positive step”. Analysts said they remained bullish on the development over the long term.",
+      "“We believe the market will react well to having an official opening date for the UAE and will start to anticipate the opening at some point,” Deutsche Bank’s Steven Pizzella said."
+    ]
+  }
+}

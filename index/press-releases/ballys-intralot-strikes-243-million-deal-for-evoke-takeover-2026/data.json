@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/data.json",
+  "title": "Bally’s Intralot strikes £243 million deal for Evoke takeover — CryptoCasinoMedia",
+  "description": "After months of exploring strategic options, struggling operator Evoke has agreed to an all-share takeover by Bally’s Intralot.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/10/wh-retail-betting-slip-027_5-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Intralot strikes £243 million deal for Evoke takeover",
+        "description": "After months of exploring strategic options, struggling operator Evoke has agreed to an all-share takeover by Bally’s Intralot.",
+        "datePublished": "2026-06-05T08:37:11Z",
+        "dateModified": "2026-06-05T08:37:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/10/wh-retail-betting-slip-027_5-1.jpg?v=3",
+          "caption": "Bally’s Intralot strikes £243 million deal for Evoke takeover",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Bally’s Intralot has agreed a deal worth approximately £243.1 million to acquire Evoke, the owner of brands such as William Hill and 888. On Friday, the two companies announced an agreement of an all-share acquisition for the entire ordinary share capital of Evoke, which has been considering a sale since it initiated a strategic review in December last year. Under the agreement, Evoke shareholders will receive 0.537 new Bally’s Intralot shares for each Evoke share, with a limited cash alternative also available. The offer values Evoke at 52p per share. Evoke’s directors intend to unanimously recommend that the company’s shareholders vote in favour of the deal, which will form a “geographically diversified gaming champion with operations across six core markets”. Subject to approvals, the acquisition is set to be completed in either Q4 2026 or Q1 2027. Evoke chairman Mark Summerfield stated the agreed terms represent the “most attractive and deliverable outcome” for shareholders, saying: “The combination will create one of the world’s leading online betting and gaming groups with superior scale, exceptional brands, increased diversification and a platform for strong growth through enhanced capabilities.",
+        "dateline": "2026-06-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s Intralot has agreed a deal worth approximately £243.1 million to acquire Evoke, the owner of brands such as William Hill and 888."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, the two companies announced an agreement of an all-share acquisition for the entire ordinary share capital of Evoke, which has been considering a sale since it initiated a strategic review in December last year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Intralot strikes £243 million deal for Evoke takeover",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46405135",
+    "slug": "ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026",
+    "title": "Bally’s Intralot strikes £243 million deal for Evoke takeover",
+    "publishedAt": "2026-06-05T08:37:11Z",
+    "modifiedAt": "2026-06-05T08:37:11Z",
+    "dateline": "2026-06-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/ballys-intralot-strikes-243-million-deal-for-evoke-takeover/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/10/wh-retail-betting-slip-027_5-1.jpg?v=3",
+    "excerpt": "After months of exploring strategic options, struggling operator Evoke has agreed to an all-share takeover by Bally’s Intralot.",
+    "lede": "Bally’s Intralot has agreed a deal worth approximately £243.1 million to acquire Evoke, the owner of brands such as William Hill and 888.",
+    "body": [
+      "Bally’s Intralot has agreed a deal worth approximately £243.1 million to acquire Evoke, the owner of brands such as William Hill and 888.",
+      "On Friday, the two companies announced an agreement of an all-share acquisition for the entire ordinary share capital of Evoke, which has been considering a sale since it initiated a strategic review in December last year.",
+      "Under the agreement, Evoke shareholders will receive 0.537 new Bally’s Intralot shares for each Evoke share, with a limited cash alternative also available. The offer values Evoke at 52p per share.",
+      "Evoke’s directors intend to unanimously recommend that the company’s shareholders vote in favour of the deal, which will form a “geographically diversified gaming champion with operations across six core markets”.",
+      "Subject to approvals, the acquisition is set to be completed in either Q4 2026 or Q1 2027.",
+      "Evoke chairman Mark Summerfield stated the agreed terms represent the “most attractive and deliverable outcome” for shareholders, saying: “The combination will create one of the world’s leading online betting and gaming groups with superior scale, exceptional brands, increased diversification and a platform for strong growth through enhanced capabilities."
+    ]
+  }
+}

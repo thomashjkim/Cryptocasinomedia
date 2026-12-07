@@ -1,0 +1,168 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/data.json",
+  "title": "Instawin by Galaxsys — CryptoCasinoMedia",
+  "description": "Instawin combines fast-paced swipe mechanics with postcard-style betting outcomes, where Heart Badges unlock bonus reveals and every interaction keeps the action flowing in a dynamic, social-inspired experience.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/instawin-igb.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Instawin by Galaxsys",
+        "description": "Instawin combines fast-paced swipe mechanics with postcard-style betting outcomes, where Heart Badges unlock bonus reveals and every interaction keeps the action flowing in a dynamic, social-inspired experience.",
+        "datePublished": "2026-06-02T13:02:50Z",
+        "dateModified": "2026-06-02T13:02:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/instawin-igb.jpg?v=3",
+          "caption": "Instawin by Galaxsys",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Instawin is a fast-paced game built around a swipe-based feed inspired by social media scrolling. Each swipe represents a new betting event, instantly revealing a postcard with the outcome. Players swipe up or down to uncover results that clearly indicate wins or losses. Swipe-Based Betting Mechanic A feed-style interface where each swipe acts as a separate betting event, instantly revealing the outcome through a postcard format. Each result is presented as a visual postcard with distinct emotional states, clearly differentiating wins and losses through design and labeling. Heart Badge Progression Heart badges may randomly appear after any swipe, building toward a 10-step progression that triggers the bonus game. Sequential Bonus Reveal Mechanic. The bonus game reveals 10 postcards one by one, each contributing to the total win, with real-time accumulation displayed on screen. Manual Bonus Flow Control appear desaturated with a “No Win” indication. The game delivers instant results in a continuous, dynamic flow.",
+        "dateline": "2026-06-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instawin is a fast-paced game built around a swipe-based feed inspired by social media scrolling. Each swipe represents a new betting event, instantly revealing a postcard with the outcome. Players swipe up or down to uncover results that clearly indicate wins or losses. Swipe-Based Betting Mechanic A feed-style interface where each swipe acts as a separate betting event, instantly revealing the outcome through a postcard format."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each result is presented as a visual postcard with distinct emotional states, clearly differentiating wins and losses through design and labeling. Heart Badge Progression Heart badges may randomly appear after any swipe, building toward a 10-step progression that triggers the bonus game. Sequential Bonus Reveal Mechanic."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Instawin by Galaxsys",
+            "item": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65127470",
+    "slug": "instawin-by-galaxsys-2026",
+    "title": "Instawin by Galaxsys",
+    "publishedAt": "2026-06-02T13:02:50Z",
+    "modifiedAt": "2026-06-02T13:02:50Z",
+    "dateline": "2026-06-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/slots/instawin-by-galaxsys/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/instawin-igb.jpg?v=3",
+    "excerpt": "Instawin combines fast-paced swipe mechanics with postcard-style betting outcomes, where Heart Badges unlock bonus reveals and every interaction keeps the action flowing in a dynamic, social-inspired experience.",
+    "lede": "Instawin is a fast-paced game built around a swipe-based feed inspired by social media scrolling. Each swipe represents a new betting event, instantly revealing a postcard with the outcome. Players swipe up or down to uncover results that clearly indicate wins or losses. Swipe-Based Betting Mechanic A feed-style interface where each swipe acts as a separate betting event, instantly revealing the outcome through a postcard format.",
+    "body": [
+      "Instawin is a fast-paced game built around a swipe-based feed inspired by social media scrolling. Each swipe represents a new betting event, instantly revealing a postcard with the outcome. Players swipe up or down to uncover results that clearly indicate wins or losses. Swipe-Based Betting Mechanic A feed-style interface where each swipe acts as a separate betting event, instantly revealing the outcome through a postcard format.",
+      "Each result is presented as a visual postcard with distinct emotional states, clearly differentiating wins and losses through design and labeling. Heart Badge Progression Heart badges may randomly appear after any swipe, building toward a 10-step progression that triggers the bonus game. Sequential Bonus Reveal Mechanic.",
+      "The bonus game reveals 10 postcards one by one, each contributing to the total win, with real-time accumulation displayed on screen. Manual Bonus Flow Control appear desaturated with a “No Win” indication. The game delivers instant results in a continuous, dynamic flow."
+    ]
+  }
+}

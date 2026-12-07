@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sportos-built-by-you-powered-by-firstbet-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportos-built-by-you-powered-by-firstbet-2026/data.json",
+  "title": "SportOS: Built by You, powered by FIRST.bet — CryptoCasinoMedia",
+  "description": "Tom Light, Founder and CEO at FIRST.bet introduces SportOS, a new sportsbook platform that aims to give operators greater control over the user experience. The new solution aligns with Light’s vision for the future of sportsbook, which focuses on the end of th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sportos-built-by-you-powered-by-firstbet-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SportOS: Built by You, powered by FIRST.bet",
+        "description": "Tom Light, Founder and CEO at FIRST.bet introduces SportOS, a new sportsbook platform that aims to give operators greater control over the user experience. The new solution aligns with Light’s vision for the future of sportsbook, which focuses on the end of th",
+        "datePublished": "2026-09-24T09:30:00Z",
+        "dateModified": "2026-09-24T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sportos-built-by-you-powered-by-firstbet-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+          "caption": "SportOS: Built by You, powered by FIRST.bet",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tom Light, Founder and CEO at FIRST.bet introduces SportOS, a new sportsbook platform that aims to give operators greater control over the user experience. The new solution aligns with Light’s vision for the future of sportsbook, which focuses on the end of the copy-paste era of technology. A sportsbook operator can own its brand and player relationship while having limited control over the experience it puts in front of those players. For a CEO or CPO, that is a product decision worth examining, not just a technical arrangement. The tension becomes clear when an operator wants to change something specific to its market. A different route to a competition or a change to the bet slip can become a request competing with the priorities of other customers on the same platform. That does not make the supplier obstructive. A shared frontend has to serve several businesses, and its roadmap will naturally favour changes that work across them. For some operators, this is a sensible choice. They want a supplier to provide and maintain the player experience, and they accept the limits of a shared product rather than take on that responsibility themselves. The difficulty starts when an operator’s strategy depends on doing something the shared experience was not designed to support. A business that wants to compete through its product needs to understand which decisions it can actually make and execute.",
+        "dateline": "2026-09-24 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tom Light, Founder and CEO at FIRST.bet introduces SportOS, a new sportsbook platform that aims to give operators greater control over the user experience. The new solution aligns with Light’s vision for the future of sportsbook, which focuses on the end of the copy-paste era of technology."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A sportsbook operator can own its brand and player relationship while having limited control over the experience it puts in front of those players. For a CEO or CPO, that is a product decision worth examining, not just a technical arrangement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SportOS: Built by You, powered by FIRST.bet",
+            "item": "https://cryptocasinomedia.com/press-releases/sportos-built-by-you-powered-by-firstbet-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37165037",
+    "slug": "sportos-built-by-you-powered-by-firstbet-2026",
+    "title": "SportOS: Built by You, powered by FIRST.bet",
+    "publishedAt": "2026-09-24T09:30:00Z",
+    "modifiedAt": "2026-09-24T09:30:00Z",
+    "dateline": "2026-09-24 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/09/24/sportos-built-powered-first-bet/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+    "excerpt": "Tom Light, Founder and CEO at FIRST.bet introduces SportOS, a new sportsbook platform that aims to give operators greater control over the user experience. The new solution aligns with Light’s vision for the future of sportsbook, which focuses on the end of th",
+    "lede": "Tom Light, Founder and CEO at FIRST.bet introduces SportOS, a new sportsbook platform that aims to give operators greater control over the user experience. The new solution aligns with Light’s vision for the future of sportsbook, which focuses on the end of the copy-paste era of technology.",
+    "body": [
+      "Tom Light, Founder and CEO at FIRST.bet introduces SportOS, a new sportsbook platform that aims to give operators greater control over the user experience. The new solution aligns with Light’s vision for the future of sportsbook, which focuses on the end of the copy-paste era of technology.",
+      "A sportsbook operator can own its brand and player relationship while having limited control over the experience it puts in front of those players. For a CEO or CPO, that is a product decision worth examining, not just a technical arrangement.",
+      "The tension becomes clear when an operator wants to change something specific to its market. A different route to a competition or a change to the bet slip can become a request competing with the priorities of other customers on the same platform.",
+      "That does not make the supplier obstructive. A shared frontend has to serve several businesses, and its roadmap will naturally favour changes that work across them.",
+      "For some operators, this is a sensible choice. They want a supplier to provide and maintain the player experience, and they accept the limits of a shared product rather than take on that responsibility themselves.",
+      "The difficulty starts when an operator’s strategy depends on doing something the shared experience was not designed to support. A business that wants to compete through its product needs to understand which decisions it can actually make and execute."
+    ]
+  }
+}

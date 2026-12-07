@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ct-interactive-secures-certification-for-25-additional-games-in-greece-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-interactive-secures-certification-for-25-additional-games-in-greece-2026/data.json",
+  "title": "CT Interactive secures certification for 25 additional games in Greece — CryptoCasinoMedia",
+  "description": "The latest batch adds 15 Diamond Tree Jackpot titles, 10 Hot Luck Jackpot games and a Buy Bonus mechanic to the supplier’s Greek offering.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-25-newly-certified-games-in-Greece.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ct-interactive-secures-certification-for-25-additional-games-in-greece-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CT Interactive secures certification for 25 additional games in Greece",
+        "description": "The latest batch adds 15 Diamond Tree Jackpot titles, 10 Hot Luck Jackpot games and a Buy Bonus mechanic to the supplier’s Greek offering.",
+        "datePublished": "2026-09-28T11:24:35Z",
+        "dateModified": "2026-09-28T11:24:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ct-interactive-secures-certification-for-25-additional-games-in-greece-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-25-newly-certified-games-in-Greece.jpg?v=3",
+          "caption": "CT Interactive secures certification for 25 additional games in Greece",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The latest batch adds 15 Diamond Tree Jackpot titles, 10 Hot Luck Jackpot games and a Buy Bonus mechanic to the supplier’s Greek offering. Press release.- CT Interactive has expanded its certified games portfolio in Greece by 25 titles, lifting its total approved offering in the regulated market to 55 games and bringing its new Diamond Tree Jackpot system to Greek operators. The latest certification mix adds 15 Diamond Tree-linked slots, 10 Hot Luck Jackpot-compatible titles and a game with a Buy Bonus mechanic, giving licensed operators a broader set of proven content to deploy for player retention and revenue growth. Among the highlights of the latest certification are Win Storm DELUXE, Lucky Clover 20, 40 Hell’s Cherries, Nice Nice Penguin, and Hell’s Sevens . These titles have already demonstrated strong results across other regulated markets, generating high player retention and consistently solid performance indicators. Their established appeal and reliable commercial performance make them valuable additions to operator portfolios targeting the Greek audience. Martin Ivanov , chief operating officer at CT Interactive shared: “Certifying 25 additional games in Greece is an important step in our regulated-market growth. With 55 approved titles, including 15 linked to Diamond Tree Jackpot, we are offering operators a stronger and more competitive portfolio.” A key element of the certification is the inclusion of 15 titles linked to Diamond Tree Jackpot , CT Interactive’s new multigame and multicurrency progressive jackpot concept. Supporting multiple currencies and featuring three progressive jackpot levels, the solution has been developed to provide an immersive and rewarding gaming experience while addressing the commercial requirements of modern operators.",
+        "dateline": "2026-09-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The latest batch adds 15 Diamond Tree Jackpot titles, 10 Hot Luck Jackpot games and a Buy Bonus mechanic to the supplier’s Greek offering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- CT Interactive has expanded its certified games portfolio in Greece by 25 titles, lifting its total approved offering in the regulated market to 55 games and bringing its new Diamond Tree Jackpot system to Greek operators. The latest certification mix adds 15 Diamond Tree-linked slots, 10 Hot Luck Jackpot-compatible titles and a game with a Buy Bonus mechanic, giving licensed operators a broader set of proven content to deploy for player retention and revenue growth."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CT Interactive secures certification for 25 additional games in Greece",
+            "item": "https://cryptocasinomedia.com/press-releases/ct-interactive-secures-certification-for-25-additional-games-in-greece-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26953224",
+    "slug": "ct-interactive-secures-certification-for-25-additional-games-in-greece-2026",
+    "title": "CT Interactive secures certification for 25 additional games in Greece",
+    "publishedAt": "2026-09-28T11:24:35Z",
+    "modifiedAt": "2026-09-28T11:24:35Z",
+    "dateline": "2026-09-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ct-interactive-greece-55-certified-games",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-25-newly-certified-games-in-Greece.jpg?v=3",
+    "excerpt": "The latest batch adds 15 Diamond Tree Jackpot titles, 10 Hot Luck Jackpot games and a Buy Bonus mechanic to the supplier’s Greek offering.",
+    "lede": "The latest batch adds 15 Diamond Tree Jackpot titles, 10 Hot Luck Jackpot games and a Buy Bonus mechanic to the supplier’s Greek offering.",
+    "body": [
+      "The latest batch adds 15 Diamond Tree Jackpot titles, 10 Hot Luck Jackpot games and a Buy Bonus mechanic to the supplier’s Greek offering.",
+      "Press release.- CT Interactive has expanded its certified games portfolio in Greece by 25 titles, lifting its total approved offering in the regulated market to 55 games and bringing its new Diamond Tree Jackpot system to Greek operators. The latest certification mix adds 15 Diamond Tree-linked slots, 10 Hot Luck Jackpot-compatible titles and a game with a Buy Bonus mechanic, giving licensed operators a broader set of proven content to deploy for player retention and revenue growth.",
+      "Among the highlights of the latest certification are Win Storm DELUXE, Lucky Clover 20, 40 Hell’s Cherries, Nice Nice Penguin, and Hell’s Sevens . These titles have already demonstrated strong results across other regulated markets, generating high player retention and consistently solid performance indicators. Their established appeal and reliable commercial performance make them valuable additions to operator portfolios targeting the Greek audience.",
+      "Martin Ivanov , chief operating officer at CT Interactive shared:",
+      "“Certifying 25 additional games in Greece is an important step in our regulated-market growth. With 55 approved titles, including 15 linked to Diamond Tree Jackpot, we are offering operators a stronger and more competitive portfolio.”",
+      "A key element of the certification is the inclusion of 15 titles linked to Diamond Tree Jackpot , CT Interactive’s new multigame and multicurrency progressive jackpot concept. Supporting multiple currencies and featuring three progressive jackpot levels, the solution has been developed to provide an immersive and rewarding gaming experience while addressing the commercial requirements of modern operators."
+    ]
+  }
+}

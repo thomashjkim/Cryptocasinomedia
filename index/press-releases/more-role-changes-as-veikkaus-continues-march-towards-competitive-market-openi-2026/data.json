@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/more-role-changes-as-veikkaus-continues-march-towards-competitive-market-openi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/more-role-changes-as-veikkaus-continues-march-towards-competitive-market-openi-2026/data.json",
+  "title": "More role changes as Veikkaus continues march towards competitive market opening — CryptoCasinoMedia",
+  "description": "The state-owned operator also reported a 1% increase in sales revenue for the first half of 2026 compared to the same period of 2025.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/09/veikkaus_1600x0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/more-role-changes-as-veikkaus-continues-march-towards-competitive-market-openi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "More role changes as Veikkaus continues march towards competitive market opening",
+        "description": "The state-owned operator also reported a 1% increase in sales revenue for the first half of 2026 compared to the same period of 2025.",
+        "datePublished": "2026-09-04T09:16:23Z",
+        "dateModified": "2026-09-04T09:16:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/more-role-changes-as-veikkaus-continues-march-towards-competitive-market-openi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/09/veikkaus_1600x0.jpg?v=3",
+          "caption": "More role changes as Veikkaus continues march towards competitive market opening",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Veikkaus, Finland’s state-owned gambling operator, has continued to restructure its internal organisation in preparation for the country’s newly liberalised gambling market, which will open on 1 July 2027. The reshuffle aims to strengthen the company’s competitive capabilities amid evolving market conditions. The latest round of changes, announced on Wednesday , includes 15 existing roles being terminating, and 17 new positions established. These will impact several of its units, including the Data & AI department, two business units and finance teams. Negotiations around terminations and the newly established roles are expected to last approximately three weeks. These internal changes form part of wider organisational shifts following Veikkaus’ May 2026 decision to establish two subsidiaries: one dedicated to exclusive operations and another for the newly competitive, licence-based market. Veikkaus has submitted licence applications as a private entity, joining around 50 other companies that had applied to join the upcoming market by the end of June .",
+        "dateline": "2026-09-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Veikkaus, Finland’s state-owned gambling operator, has continued to restructure its internal organisation in preparation for the country’s newly liberalised gambling market, which will open on 1 July 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The reshuffle aims to strengthen the company’s competitive capabilities amid evolving market conditions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "More role changes as Veikkaus continues march towards competitive market opening",
+            "item": "https://cryptocasinomedia.com/press-releases/more-role-changes-as-veikkaus-continues-march-towards-competitive-market-openi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22118212",
+    "slug": "more-role-changes-as-veikkaus-continues-march-towards-competitive-market-openi-2026",
+    "title": "More role changes as Veikkaus continues march towards competitive market opening",
+    "publishedAt": "2026-09-04T09:16:23Z",
+    "modifiedAt": "2026-09-04T09:16:23Z",
+    "dateline": "2026-09-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/veikkaus-restructures-finnish-gambling-market-opening/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/09/veikkaus_1600x0.jpg?v=3",
+    "excerpt": "The state-owned operator also reported a 1% increase in sales revenue for the first half of 2026 compared to the same period of 2025.",
+    "lede": "Veikkaus, Finland’s state-owned gambling operator, has continued to restructure its internal organisation in preparation for the country’s newly liberalised gambling market, which will open on 1 July 2027.",
+    "body": [
+      "Veikkaus, Finland’s state-owned gambling operator, has continued to restructure its internal organisation in preparation for the country’s newly liberalised gambling market, which will open on 1 July 2027.",
+      "The reshuffle aims to strengthen the company’s competitive capabilities amid evolving market conditions.",
+      "The latest round of changes, announced on Wednesday , includes 15 existing roles being terminating, and 17 new positions established. These will impact several of its units, including the Data & AI department, two business units and finance teams.",
+      "Negotiations around terminations and the newly established roles are expected to last approximately three weeks.",
+      "These internal changes form part of wider organisational shifts following Veikkaus’ May 2026 decision to establish two subsidiaries: one dedicated to exclusive operations and another for the newly competitive, licence-based market.",
+      "Veikkaus has submitted licence applications as a private entity, joining around 50 other companies that had applied to join the upcoming market by the end of June ."
+    ]
+  }
+}

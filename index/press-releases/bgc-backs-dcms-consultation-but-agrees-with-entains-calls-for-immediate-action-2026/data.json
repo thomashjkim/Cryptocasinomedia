@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/data.json",
+  "title": "BGC backs DCMS consultation but agrees with Entain’s calls for immediate action — CryptoCasinoMedia",
+  "description": "The Betting and Gaming Council (BGC) has welcomed the beginning of the Department for Culture, Media and Sport’s (DCMS) consultation on proposals to ban sponsorship and advertising arrangements involving illegal gambling operators. However, it has also agreed ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Betting-and-Gaming-Council-BGC.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BGC backs DCMS consultation but agrees with Entain’s calls for immediate action",
+        "description": "The Betting and Gaming Council (BGC) has welcomed the beginning of the Department for Culture, Media and Sport’s (DCMS) consultation on proposals to ban sponsorship and advertising arrangements involving illegal gambling operators. However, it has also agreed ",
+        "datePublished": "2026-07-16T09:33:27Z",
+        "dateModified": "2026-07-16T09:33:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Betting-and-Gaming-Council-BGC.jpg?v=3",
+          "caption": "BGC backs DCMS consultation but agrees with Entain’s calls for immediate action",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Betting and Gaming Council (BGC) has welcomed the beginning of the Department for Culture, Media and Sport ’s (DCMS) consultation on proposals to ban sponsorship and advertising arrangements involving illegal gambling operators. However, it has also agreed with Entain ’s assessment that “the Government should now act without delay to protect consumers”. The consultation follows concerns from the BGC and others around unlicensed operators using sponsorship deals, particularly in football, to raise their profile among British consumers despite being blocked from legally offering gambling services in the UK. A number of clubs that competed in the 2025/26 Premier League had front-of-shirt deals with operators that have not been granted a license from the UK’s Gambling Commission . Announcing the consultation, Gambling Minister Baroness Twycross said the government intends to introduce “a ban on unlicensed gambling sponsorship and advertising that will target any physical forms or manifestations of advertising or sponsorship”. She added that, within sport, the ban would cover “kit and equipment sponsorships, pitchside billboards, tournament programmes, venue infrastructure, and the naming of events, leagues and venues,” while also extending to non-sporting sectors “to avoid other sectors replacing sport as an alternative vehicle for unlicensed sponsorship”.",
+        "dateline": "2026-07-16 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Betting and Gaming Council (BGC) has welcomed the beginning of the Department for Culture, Media and Sport ’s (DCMS) consultation on proposals to ban sponsorship and advertising arrangements involving illegal gambling operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "However, it has also agreed with Entain ’s assessment that “the Government should now act without delay to protect consumers”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BGC backs DCMS consultation but agrees with Entain’s calls for immediate action",
+            "item": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51112238",
+    "slug": "bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026",
+    "title": "BGC backs DCMS consultation but agrees with Entain’s calls for immediate action",
+    "publishedAt": "2026-07-16T09:33:27Z",
+    "modifiedAt": "2026-07-16T09:33:27Z",
+    "dateline": "2026-07-16 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/16/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Betting-and-Gaming-Council-BGC.jpg?v=3",
+    "excerpt": "The Betting and Gaming Council (BGC) has welcomed the beginning of the Department for Culture, Media and Sport’s (DCMS) consultation on proposals to ban sponsorship and advertising arrangements involving illegal gambling operators. However, it has also agreed ",
+    "lede": "The Betting and Gaming Council (BGC) has welcomed the beginning of the Department for Culture, Media and Sport ’s (DCMS) consultation on proposals to ban sponsorship and advertising arrangements involving illegal gambling operators.",
+    "body": [
+      "The Betting and Gaming Council (BGC) has welcomed the beginning of the Department for Culture, Media and Sport ’s (DCMS) consultation on proposals to ban sponsorship and advertising arrangements involving illegal gambling operators.",
+      "However, it has also agreed with Entain ’s assessment that “the Government should now act without delay to protect consumers”.",
+      "The consultation follows concerns from the BGC and others around unlicensed operators using sponsorship deals, particularly in football, to raise their profile among British consumers despite being blocked from legally offering gambling services in the UK.",
+      "A number of clubs that competed in the 2025/26 Premier League had front-of-shirt deals with operators that have not been granted a license from the UK’s Gambling Commission .",
+      "Announcing the consultation, Gambling Minister Baroness Twycross said the government intends to introduce “a ban on unlicensed gambling sponsorship and advertising that will target any physical forms or manifestations of advertising or sponsorship”.",
+      "She added that, within sport, the ban would cover “kit and equipment sponsorships, pitchside billboards, tournament programmes, venue infrastructure, and the naming of events, leagues and venues,” while also extending to non-sporting sectors “to avoid other sectors replacing sport as an alternative vehicle for unlicensed sponsorship”."
+    ]
+  }
+}

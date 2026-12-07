@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/federal-judge-sends-nevadas-case-against-kalshi-back-to-state-court-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-judge-sends-nevadas-case-against-kalshi-back-to-state-court-2026/data.json",
+  "title": "Federal Judge Sends Nevada’s Case Against Kalshi Back to State Court — CryptoCasinoMedia",
+  "description": "A federal judge has sent Nevada’s enforcement case against Kalshi back to state court, clearing the way for state regulators to pursue an injunction. A federal judge has sent Nevada’s enforcement action against Kalshi back to state court, rejecting the company",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/federal-judge-nevada-kalshi-state-court-115559.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/federal-judge-sends-nevadas-case-against-kalshi-back-to-state-court-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Federal Judge Sends Nevada’s Case Against Kalshi Back to State Court",
+        "description": "A federal judge has sent Nevada’s enforcement case against Kalshi back to state court, clearing the way for state regulators to pursue an injunction. A federal judge has sent Nevada’s enforcement action against Kalshi back to state court, rejecting the company",
+        "datePublished": "2026-03-03T09:55:17Z",
+        "dateModified": "2026-03-03T09:55:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/federal-judge-sends-nevadas-case-against-kalshi-back-to-state-court-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/federal-judge-nevada-kalshi-state-court-115559.jpg?v=3",
+          "caption": "Federal Judge Sends Nevada’s Case Against Kalshi Back to State Court",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A federal judge has sent Nevada’s enforcement case against Kalshi back to state court, clearing the way for state regulators to pursue an injunction. A federal judge has sent Nevada’s enforcement action against Kalshi back to state court, rejecting the company’s arguments for federal jurisdiction. The ruling allows gaming regulators to seek an injunction against Kalshi. In a March 2 order, U.S. District Judge Miranda M. Du granted the Nevada Gaming Control Board’s (NGCB) motion to remand, finding that the case arises under state law and that the federal court “lacks subject matter jurisdiction.” The ruling sends the case back to Nevada’s First Judicial District Court in Carson City, where the state alleges the prediction market platform is operating without a Nevada gaming license, which “harms the State and the public every day.” The dispute began in March 2025, when the NGCB sent Kalshi a cease-and-desist letter stating that it could not accept wagers from persons in Nevada without a gaming license. Kalshi did not comply. It instead filed suit in federal court seeking a preliminary injunction to block enforcement. Chief Judge Andrew Gordon initially granted and later dissolved that injunction, finding that the Board showed that Kalshi was unlikely to succeed on the merits.",
+        "dateline": "2026-03-03 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge has sent Nevada’s enforcement case against Kalshi back to state court, clearing the way for state regulators to pursue an injunction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge has sent Nevada’s enforcement action against Kalshi back to state court, rejecting the company’s arguments for federal jurisdiction. The ruling allows gaming regulators to seek an injunction against Kalshi."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Federal Judge Sends Nevada’s Case Against Kalshi Back to State Court",
+            "item": "https://cryptocasinomedia.com/press-releases/federal-judge-sends-nevadas-case-against-kalshi-back-to-state-court-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37385012",
+    "slug": "federal-judge-sends-nevadas-case-against-kalshi-back-to-state-court-2026",
+    "title": "Federal Judge Sends Nevada’s Case Against Kalshi Back to State Court",
+    "publishedAt": "2026-03-03T09:55:17Z",
+    "modifiedAt": "2026-03-03T09:55:17Z",
+    "dateline": "2026-03-03 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/115545/federal-judge-nevada-kalshi-case-state-court-remand",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/federal-judge-nevada-kalshi-state-court-115559.jpg?v=3",
+    "excerpt": "A federal judge has sent Nevada’s enforcement case against Kalshi back to state court, clearing the way for state regulators to pursue an injunction. A federal judge has sent Nevada’s enforcement action against Kalshi back to state court, rejecting the company",
+    "lede": "A federal judge has sent Nevada’s enforcement case against Kalshi back to state court, clearing the way for state regulators to pursue an injunction.",
+    "body": [
+      "A federal judge has sent Nevada’s enforcement case against Kalshi back to state court, clearing the way for state regulators to pursue an injunction.",
+      "A federal judge has sent Nevada’s enforcement action against Kalshi back to state court, rejecting the company’s arguments for federal jurisdiction. The ruling allows gaming regulators to seek an injunction against Kalshi.",
+      "In a March 2 order, U.S. District Judge Miranda M. Du granted the Nevada Gaming Control Board’s (NGCB) motion to remand, finding that the case arises under state law and that the federal court “lacks subject matter jurisdiction.”",
+      "The ruling sends the case back to Nevada’s First Judicial District Court in Carson City, where the state alleges the prediction market platform is operating without a Nevada gaming license, which “harms the State and the public every day.”",
+      "The dispute began in March 2025, when the NGCB sent Kalshi a cease-and-desist letter stating that it could not accept wagers from persons in Nevada without a gaming license.",
+      "Kalshi did not comply. It instead filed suit in federal court seeking a preliminary injunction to block enforcement. Chief Judge Andrew Gordon initially granted and later dissolved that injunction, finding that the Board showed that Kalshi was unlikely to succeed on the merits."
+    ]
+  }
+}

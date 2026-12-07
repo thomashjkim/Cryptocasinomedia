@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/exceptional-growth-in-americas-supports-playtech-h1-growth-sun-bingo-business-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/exceptional-growth-in-americas-supports-playtech-h1-growth-sun-bingo-business-2026/data.json",
+  "title": "‘Exceptional growth’ in Americas supports Playtech H1 growth, Sun Bingo business impacts B2C revenue — CryptoCasinoMedia",
+  "description": "US and Canada revenue for Playtech grew 161% in H1, supporting broader growth for the company’s B2B business. Weizer told analysts that although it was increasing regulated revenue, it would continue to support markets that had not yet been regulated.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/08/Playtech2023-MOR1-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/exceptional-growth-in-americas-supports-playtech-h1-growth-sun-bingo-business-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "‘Exceptional growth’ in Americas supports Playtech H1 growth, Sun Bingo business impacts B2C revenue",
+        "description": "US and Canada revenue for Playtech grew 161% in H1, supporting broader growth for the company’s B2B business. Weizer told analysts that although it was increasing regulated revenue, it would continue to support markets that had not yet been regulated.",
+        "datePublished": "2026-09-10T10:40:33Z",
+        "dateModified": "2026-09-10T10:40:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/exceptional-growth-in-americas-supports-playtech-h1-growth-sun-bingo-business-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/08/Playtech2023-MOR1-scaled.jpg?v=3",
+          "caption": "‘Exceptional growth’ in Americas supports Playtech H1 growth, Sun Bingo business impacts B2C revenue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Playtech on Thursday reported a 10% revenue increase year-on-year in H1 to €425.1 million , driven by what it described as “exceptional growth” for its B2B business in North America. Revenue from the US and Canada increased 161% year-on-year (or 176% in constant currency) to €56.9 million. This was due to its partnership with Hard Rock Bet in Florida, and the strength of its games powered by Past Motor Racing (PMR). These are expected to normalise in subsequent quarters. North America continues to be a strong and prominent region for Playtech. US general manager Jonathan Doubilet told iGB’s sister publication GGB in June that it had exceeded its expectations in the region. Latin America revenue also continued to grow during the six-month period – up 29% to €100 million – driven by customer acquisition from the World Cup in both Mexico and Colombia. The company cited a 100% uplift in Mexico’s average audience versus the 2022 World Cup, which had led to “excellent new customer acquisition” during the tournament.",
+        "dateline": "2026-09-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Playtech on Thursday reported a 10% revenue increase year-on-year in H1 to €425.1 million , driven by what it described as “exceptional growth” for its B2B business in North America."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Revenue from the US and Canada increased 161% year-on-year (or 176% in constant currency) to €56.9 million."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "‘Exceptional growth’ in Americas supports Playtech H1 growth, Sun Bingo business impacts B2C revenue",
+            "item": "https://cryptocasinomedia.com/press-releases/exceptional-growth-in-americas-supports-playtech-h1-growth-sun-bingo-business-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-30965181",
+    "slug": "exceptional-growth-in-americas-supports-playtech-h1-growth-sun-bingo-business-2026",
+    "title": "‘Exceptional growth’ in Americas supports Playtech H1 growth, Sun Bingo business impacts B2C revenue",
+    "publishedAt": "2026-09-10T10:40:33Z",
+    "modifiedAt": "2026-09-10T10:40:33Z",
+    "dateline": "2026-09-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/half-year-results/exceptional-growth-in-americas-supports-playtech-h1-growth-sun-bingo-business-impacts-b2c-revenue/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/08/Playtech2023-MOR1-scaled.jpg?v=3",
+    "excerpt": "US and Canada revenue for Playtech grew 161% in H1, supporting broader growth for the company’s B2B business. Weizer told analysts that although it was increasing regulated revenue, it would continue to support markets that had not yet been regulated.",
+    "lede": "Playtech on Thursday reported a 10% revenue increase year-on-year in H1 to €425.1 million , driven by what it described as “exceptional growth” for its B2B business in North America.",
+    "body": [
+      "Playtech on Thursday reported a 10% revenue increase year-on-year in H1 to €425.1 million , driven by what it described as “exceptional growth” for its B2B business in North America.",
+      "Revenue from the US and Canada increased 161% year-on-year (or 176% in constant currency) to €56.9 million.",
+      "This was due to its partnership with Hard Rock Bet in Florida, and the strength of its games powered by Past Motor Racing (PMR). These are expected to normalise in subsequent quarters.",
+      "North America continues to be a strong and prominent region for Playtech. US general manager Jonathan Doubilet told iGB’s sister publication GGB in June that it had exceeded its expectations in the region.",
+      "Latin America revenue also continued to grow during the six-month period – up 29% to €100 million – driven by customer acquisition from the World Cup in both Mexico and Colombia.",
+      "The company cited a 100% uplift in Mexico’s average audience versus the 2022 World Cup, which had led to “excellent new customer acquisition” during the tournament."
+    ]
+  }
+}

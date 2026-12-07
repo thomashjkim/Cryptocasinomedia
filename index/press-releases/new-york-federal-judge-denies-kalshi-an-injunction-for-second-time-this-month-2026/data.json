@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/data.json",
+  "title": "New York Federal Judge Denies Kalshi an Injunction for Second Time This Month — CryptoCasinoMedia",
+  "description": "Ruling comes hours after a Minnesota federal judge agreed to block temporarily a state law banning prediction markets. A federal judge in Manhattan on Monday denied Kalshi’s request for an emergency injunction in its case against New York state officials, whic",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/sergeitokmakov-gavel-7533897_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New York Federal Judge Denies Kalshi an Injunction for Second Time This Month",
+        "description": "Ruling comes hours after a Minnesota federal judge agreed to block temporarily a state law banning prediction markets. A federal judge in Manhattan on Monday denied Kalshi’s request for an emergency injunction in its case against New York state officials, whic",
+        "datePublished": "2026-07-28T03:35:06Z",
+        "dateModified": "2026-07-28T03:35:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/sergeitokmakov-gavel-7533897_1280.jpg?v=3",
+          "caption": "New York Federal Judge Denies Kalshi an Injunction for Second Time This Month",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ruling comes hours after a Minnesota federal judge agreed to block temporarily a state law banning prediction markets . A federal judge in Manhattan on Monday denied Kalshi’s request for an emergency injunction in its case against New York state officials, which would have prevented state gaming regulators from taking action against the federally-regulated prediction market for offering contracts on sports events in the Empire State. It marks the second time in three weeks that U.S. District Judge Analisa Torres turned down the New York-based company’s motion for an injunction. Kalshi filed its second motion on July 15, asking for the reprieve while it appealed to the U.S. Second Circuit Court of Appeals for relief. While the New York State Gaming Commission , whose officials are the listed defendants, opposed Kalshi’s efforts, it agreed to refrain from taking any action until this Thursday so the plaintiff could seek an injunction. In her three-page order, Torres said Kalshi used its initial filing essentially to explain why its motion to the appeals court would succeed. She added that the prediction market operator regulated by the U.S. Commodity Futures Trading Commission asked for “something even more ‘drastic’ than a routine injunction pending appeal – it seeks the very injunctive relief that (this) court already denied.” Torres added that her opinion did not change from the order she made on July 9.",
+        "dateline": "2026-07-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ruling comes hours after a Minnesota federal judge agreed to block temporarily a state law banning prediction markets ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge in Manhattan on Monday denied Kalshi’s request for an emergency injunction in its case against New York state officials, which would have prevented state gaming regulators from taking action against the federally-regulated prediction market for offering contracts on sports events in the Empire State."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New York Federal Judge Denies Kalshi an Injunction for Second Time This Month",
+            "item": "https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14052130",
+    "slug": "new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026",
+    "title": "New York Federal Judge Denies Kalshi an Injunction for Second Time This Month",
+    "publishedAt": "2026-07-28T03:35:06Z",
+    "modifiedAt": "2026-07-28T03:35:06Z",
+    "dateline": "2026-07-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/178933/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/sergeitokmakov-gavel-7533897_1280.jpg?v=3",
+    "excerpt": "Ruling comes hours after a Minnesota federal judge agreed to block temporarily a state law banning prediction markets. A federal judge in Manhattan on Monday denied Kalshi’s request for an emergency injunction in its case against New York state officials, whic",
+    "lede": "Ruling comes hours after a Minnesota federal judge agreed to block temporarily a state law banning prediction markets .",
+    "body": [
+      "Ruling comes hours after a Minnesota federal judge agreed to block temporarily a state law banning prediction markets .",
+      "A federal judge in Manhattan on Monday denied Kalshi’s request for an emergency injunction in its case against New York state officials, which would have prevented state gaming regulators from taking action against the federally-regulated prediction market for offering contracts on sports events in the Empire State.",
+      "It marks the second time in three weeks that U.S. District Judge Analisa Torres turned down the New York-based company’s motion for an injunction. Kalshi filed its second motion on July 15, asking for the reprieve while it appealed to the U.S. Second Circuit Court of Appeals for relief.",
+      "While the New York State Gaming Commission , whose officials are the listed defendants, opposed Kalshi’s efforts, it agreed to refrain from taking any action until this Thursday so the plaintiff could seek an injunction.",
+      "In her three-page order, Torres said Kalshi used its initial filing essentially to explain why its motion to the appeals court would succeed. She added that the prediction market operator regulated by the U.S. Commodity Futures Trading Commission asked for “something even more ‘drastic’ than a routine injunction pending appeal – it seeks the very injunctive relief that (this) court already denied.”",
+      "Torres added that her opinion did not change from the order she made on July 9."
+    ]
+  }
+}

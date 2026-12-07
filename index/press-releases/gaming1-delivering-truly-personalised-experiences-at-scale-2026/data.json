@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gaming1-delivering-truly-personalised-experiences-at-scale-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming1-delivering-truly-personalised-experiences-at-scale-2026/data.json",
+  "title": "Gaming1: delivering truly personalised experiences at scale — CryptoCasinoMedia",
+  "description": "Amid a rising tide of competition from a plethora of angles, the race is well and truly on in the battle to capture the attention of players within such a fast moving world. In the context of the gambling industry, it is those that develop a more personalised ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Christophe-Boniver-Gaming1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gaming1-delivering-truly-personalised-experiences-at-scale-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gaming1: delivering truly personalised experiences at scale",
+        "description": "Amid a rising tide of competition from a plethora of angles, the race is well and truly on in the battle to capture the attention of players within such a fast moving world. In the context of the gambling industry, it is those that develop a more personalised ",
+        "datePublished": "2026-07-02T09:00:00Z",
+        "dateModified": "2026-07-02T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gaming1-delivering-truly-personalised-experiences-at-scale-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Christophe-Boniver-Gaming1.jpg?v=3",
+          "caption": "Gaming1: delivering truly personalised experiences at scale",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Amid a rising tide of competition from a plethora of angles, the race is well and truly on in the battle to capture the attention of players within such a fast moving world. In the context of the gambling industry, it is those that develop a more personalised and engaging experience that will soar above the rest. Gone are the days when value is simply derived from the sheer volume of content. That is the belief of Gaming1 CTO, Christophe Boniver , who elaborates on the strategies and pipeline that lies ahead as the company looks to gain additional ground across core markets. Staying at the forefront is both a structural commitment and a cultural one. On the structural side, we deliberately invest more in engineering talent than most of our peers in the gambling industry (not just in numbers), but in seniority and specialisation. We run internal communities of practice around emerging topics like AI, where engineers from across the organisation challenge each other and knowledge spreads much faster that way than through traditional top-down training. On the cultural side, we actively expose ourselves to the best. Events like LeadDev and KubeCon – flagship engineering conferences attended by the most advanced technology companies in the world – are not just networking for us.",
+        "dateline": "2026-07-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Amid a rising tide of competition from a plethora of angles, the race is well and truly on in the battle to capture the attention of players within such a fast moving world."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the context of the gambling industry, it is those that develop a more personalised and engaging experience that will soar above the rest. Gone are the days when value is simply derived from the sheer volume of content."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gaming1: delivering truly personalised experiences at scale",
+            "item": "https://cryptocasinomedia.com/press-releases/gaming1-delivering-truly-personalised-experiences-at-scale-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81270283",
+    "slug": "gaming1-delivering-truly-personalised-experiences-at-scale-2026",
+    "title": "Gaming1: delivering truly personalised experiences at scale",
+    "publishedAt": "2026-07-02T09:00:00Z",
+    "modifiedAt": "2026-07-02T09:00:00Z",
+    "dateline": "2026-07-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/07/02/gaming1-personalised-experiences/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Christophe-Boniver-Gaming1.jpg?v=3",
+    "excerpt": "Amid a rising tide of competition from a plethora of angles, the race is well and truly on in the battle to capture the attention of players within such a fast moving world. In the context of the gambling industry, it is those that develop a more personalised ",
+    "lede": "Amid a rising tide of competition from a plethora of angles, the race is well and truly on in the battle to capture the attention of players within such a fast moving world.",
+    "body": [
+      "Amid a rising tide of competition from a plethora of angles, the race is well and truly on in the battle to capture the attention of players within such a fast moving world.",
+      "In the context of the gambling industry, it is those that develop a more personalised and engaging experience that will soar above the rest. Gone are the days when value is simply derived from the sheer volume of content.",
+      "That is the belief of Gaming1 CTO, Christophe Boniver , who elaborates on the strategies and pipeline that lies ahead as the company looks to gain additional ground across core markets.",
+      "Staying at the forefront is both a structural commitment and a cultural one. On the structural side, we deliberately invest more in engineering talent than most of our peers in the gambling industry (not just in numbers), but in seniority and specialisation.",
+      "We run internal communities of practice around emerging topics like AI, where engineers from across the organisation challenge each other and knowledge spreads much faster that way than through traditional top-down training.",
+      "On the cultural side, we actively expose ourselves to the best. Events like LeadDev and KubeCon – flagship engineering conferences attended by the most advanced technology companies in the world – are not just networking for us."
+    ]
+  }
+}

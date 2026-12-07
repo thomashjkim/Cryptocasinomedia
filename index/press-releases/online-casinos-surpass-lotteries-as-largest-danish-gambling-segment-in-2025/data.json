@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/online-casinos-surpass-lotteries-as-largest-danish-gambling-segment-in-2025/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/online-casinos-surpass-lotteries-as-largest-danish-gambling-segment-in-2025/data.json",
+  "title": "Online casinos surpass lotteries as largest Danish gambling segment in 2025 — CryptoCasinoMedia",
+  "description": "The gross gaming revenue of online casinos stood at 38% of the market, more than double the figure since 2012.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/markus-winkler-qdrwx3hltpk-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/online-casinos-surpass-lotteries-as-largest-danish-gambling-segment-in-2025/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Online casinos surpass lotteries as largest Danish gambling segment in 2025",
+        "description": "The gross gaming revenue of online casinos stood at 38% of the market, more than double the figure since 2012.",
+        "datePublished": "2026-06-30T11:27:37Z",
+        "dateModified": "2026-06-30T11:27:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/online-casinos-surpass-lotteries-as-largest-danish-gambling-segment-in-2025/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/markus-winkler-qdrwx3hltpk-unsplash-scaled.jpg?v=3",
+          "caption": "Online casinos surpass lotteries as largest Danish gambling segment in 2025",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Online casinos have overtaken lotteries as the largest segment of the Danish gambling sector in 2025, according to the latest annual market review published by the Danish Gambling Authority (Spillemyndigheden). The report Spilmarkedet i tal 2025 , published on Monday, highlighted this shift for the first time since the partial liberalisation of Denmark’s gambling market in 2012. In terms of methodology, Spillemyndigheden adjusted gross gambling revenue figures to 2026 price levels and aligned them with Denmark’s GDP measures. This has led to discrepancies when comparing 2025 data with previous reports. The authority deferred the publication of the updated channelisation report until later in 2026, pending further data verification. As a result, estimates of unlicensed online market activity were excluded from the report. The total gross gambling revenue for the Danish market in 2025 amounted to DKK11.5 billion ($1.75 billion), marking a slight decline of 1% (DKK116 million) compared with 2024. When adjusted for inflation and economic growth to 2026 price and GDP levels, the total revenue is 4.9% below the 2012 baseline.",
+        "dateline": "2026-06-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Online casinos have overtaken lotteries as the largest segment of the Danish gambling sector in 2025, according to the latest annual market review published by the Danish Gambling Authority (Spillemyndigheden)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The report Spilmarkedet i tal 2025 , published on Monday, highlighted this shift for the first time since the partial liberalisation of Denmark’s gambling market in 2012."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Online casinos surpass lotteries as largest Danish gambling segment in 2025",
+            "item": "https://cryptocasinomedia.com/press-releases/online-casinos-surpass-lotteries-as-largest-danish-gambling-segment-in-2025/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66691612",
+    "slug": "online-casinos-surpass-lotteries-as-largest-danish-gambling-segment-in-2025",
+    "title": "Online casinos surpass lotteries as largest Danish gambling segment in 2025",
+    "publishedAt": "2026-06-30T11:27:37Z",
+    "modifiedAt": "2026-06-30T11:27:37Z",
+    "dateline": "2026-06-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/online-casinos-lotteries-largest-danish-gambling-segment-2025/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/markus-winkler-qdrwx3hltpk-unsplash-scaled.jpg?v=3",
+    "excerpt": "The gross gaming revenue of online casinos stood at 38% of the market, more than double the figure since 2012.",
+    "lede": "Online casinos have overtaken lotteries as the largest segment of the Danish gambling sector in 2025, according to the latest annual market review published by the Danish Gambling Authority (Spillemyndigheden).",
+    "body": [
+      "Online casinos have overtaken lotteries as the largest segment of the Danish gambling sector in 2025, according to the latest annual market review published by the Danish Gambling Authority (Spillemyndigheden).",
+      "The report Spilmarkedet i tal 2025 , published on Monday, highlighted this shift for the first time since the partial liberalisation of Denmark’s gambling market in 2012.",
+      "In terms of methodology, Spillemyndigheden adjusted gross gambling revenue figures to 2026 price levels and aligned them with Denmark’s GDP measures. This has led to discrepancies when comparing 2025 data with previous reports.",
+      "The authority deferred the publication of the updated channelisation report until later in 2026, pending further data verification.",
+      "As a result, estimates of unlicensed online market activity were excluded from the report.",
+      "The total gross gambling revenue for the Danish market in 2025 amounted to DKK11.5 billion ($1.75 billion), marking a slight decline of 1% (DKK116 million) compared with 2024. When adjusted for inflation and economic growth to 2026 price and GDP levels, the total revenue is 4.9% below the 2012 baseline."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ireland-india-cases-highlight-how-prediction-market-integrity-concerns-are-exp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ireland-india-cases-highlight-how-prediction-market-integrity-concerns-are-exp-2026/data.json",
+  "title": "Ireland, India Cases Highlight How Prediction Market Integrity Concerns Are Expanding Globally — CryptoCasinoMedia",
+  "description": "Recent developments in Ireland and India have intensified scrutiny around prediction market integrity, market manipulation, and cross-border enforcement. Irish Finance Minister Simon Harris called prediction markets a “wild, wild west” this week as authorities",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/polymarket-india-cricket-prediction-162100.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ireland-india-cases-highlight-how-prediction-market-integrity-concerns-are-exp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ireland, India Cases Highlight How Prediction Market Integrity Concerns Are Expanding Globally",
+        "description": "Recent developments in Ireland and India have intensified scrutiny around prediction market integrity, market manipulation, and cross-border enforcement. Irish Finance Minister Simon Harris called prediction markets a “wild, wild west” this week as authorities",
+        "datePublished": "2026-05-21T14:02:32Z",
+        "dateModified": "2026-05-21T14:02:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ireland-india-cases-highlight-how-prediction-market-integrity-concerns-are-exp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/polymarket-india-cricket-prediction-162100.jpg?v=3",
+          "caption": "Ireland, India Cases Highlight How Prediction Market Integrity Concerns Are Expanding Globally",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Recent developments in Ireland and India have intensified scrutiny around prediction market integrity, market manipulation, and cross-border enforcement. Irish Finance Minister Simon Harris called prediction markets a “wild, wild west” this week as authorities in Ireland and India intensified scrutiny of platforms such as Polymarket and Kalshi. The developments highlight the growing global concerns surrounding the emerging sector. While prediction market operators such as Kalshi and Polymarket currently operate within a federally regulated framework in the U.S. under Commodity Futures Trading Commission (CFTC) oversight (a structure currently at the center of multiple legal disputes with state regulators), many international jurisdictions lack a comparable regulatory system for prediction markets. As a result, governments outside the U.S. have increasingly approached prediction markets through existing gambling and financial enforcement frameworks. At the same time, developments in India have highlighted how crypto-based platforms can continue operating across borders even after restrictions are imposed. Earlier this week, Harris instructed officials to conduct a “deep dive” into suspicious betting activity on the Dublin Central by-election on Polymarket. According to The Irish Times , accounts engaged in “highly suspicious betting behavior” placed a series of wagers on candidate Gerry “The Monk” Hutch to lose the election.",
+        "dateline": "2026-05-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recent developments in Ireland and India have intensified scrutiny around prediction market integrity, market manipulation, and cross-border enforcement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Irish Finance Minister Simon Harris called prediction markets a “wild, wild west” this week as authorities in Ireland and India intensified scrutiny of platforms such as Polymarket and Kalshi. The developments highlight the growing global concerns surrounding the emerging sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ireland, India Cases Highlight How Prediction Market Integrity Concerns Are Expanding Globally",
+            "item": "https://cryptocasinomedia.com/press-releases/ireland-india-cases-highlight-how-prediction-market-integrity-concerns-are-exp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68743437",
+    "slug": "ireland-india-cases-highlight-how-prediction-market-integrity-concerns-are-exp-2026",
+    "title": "Ireland, India Cases Highlight How Prediction Market Integrity Concerns Are Expanding Globally",
+    "publishedAt": "2026-05-21T14:02:32Z",
+    "modifiedAt": "2026-05-21T14:02:32Z",
+    "dateline": "2026-05-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/162093/ireland-india-prediction-market-scrutiny-polymarket-kalshi",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/polymarket-india-cricket-prediction-162100.jpg?v=3",
+    "excerpt": "Recent developments in Ireland and India have intensified scrutiny around prediction market integrity, market manipulation, and cross-border enforcement. Irish Finance Minister Simon Harris called prediction markets a “wild, wild west” this week as authorities",
+    "lede": "Recent developments in Ireland and India have intensified scrutiny around prediction market integrity, market manipulation, and cross-border enforcement.",
+    "body": [
+      "Recent developments in Ireland and India have intensified scrutiny around prediction market integrity, market manipulation, and cross-border enforcement.",
+      "Irish Finance Minister Simon Harris called prediction markets a “wild, wild west” this week as authorities in Ireland and India intensified scrutiny of platforms such as Polymarket and Kalshi. The developments highlight the growing global concerns surrounding the emerging sector.",
+      "While prediction market operators such as Kalshi and Polymarket currently operate within a federally regulated framework in the U.S. under Commodity Futures Trading Commission (CFTC) oversight (a structure currently at the center of multiple legal disputes with state regulators), many international jurisdictions lack a comparable regulatory system for prediction markets.",
+      "As a result, governments outside the U.S. have increasingly approached prediction markets through existing gambling and financial enforcement frameworks. At the same time, developments in India have highlighted how crypto-based platforms can continue operating across borders even after restrictions are imposed.",
+      "Earlier this week, Harris instructed officials to conduct a “deep dive” into suspicious betting activity on the Dublin Central by-election on Polymarket.",
+      "According to The Irish Times , accounts engaged in “highly suspicious betting behavior” placed a series of wagers on candidate Gerry “The Monk” Hutch to lose the election."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/data.json",
+  "title": "Brazil federal court overturns CDA Gaming injunction due to ‘regulatory instability’ — CryptoCasinoMedia",
+  "description": "Brazil’s latest legal battle over betting regulation has taken another turn, with CDA Gaming losing its temporary right to operate.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Brazil-2_1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil federal court overturns CDA Gaming injunction due to ‘regulatory instability’",
+        "description": "Brazil’s latest legal battle over betting regulation has taken another turn, with CDA Gaming losing its temporary right to operate.",
+        "datePublished": "2026-11-09T10:47:00Z",
+        "dateModified": "2026-11-09T10:47:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Brazil-2_1.jpg?v=3",
+          "caption": "Brazil federal court overturns CDA Gaming injunction due to ‘regulatory instability’",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Friday, the president of the Federal Regional Court of the 3rd Region (TRF3), Luís Antônio Johonsom di Salvo, suspended the injunction that had allowed CDA Gaming to operate with its three brands in Brazil. The AGU appealed against the decision of Judge Adriana Pileggi, who suspended the effects of MP 1.394/2026 , which prohibited betting in the country. In ruling in favour of CDA Gaming’s request, the judge acknowledged that the termination of licences within such a short timeframe caused harm to those authorised companies. She referred to the disregard for the “constitutional principles of legal certainty, reasonableness and proportionality”. In his ruling, the president of the TRF-3 referred to a previous case, involving Stake, which was granted the right to temporarily resume operations by Judge Pileggi, before Johonsom di Salvio overturned the decision. “As already stated in the previous decision, the issue of the ‘bets’ in light of the provisional measure is sub judice before the Supreme Federal Court, and it would be inconvenient for public order for lower courts to anticipate their understandings,” stated Johonsom di Salvo.",
+        "dateline": "2026-11-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, the president of the Federal Regional Court of the 3rd Region (TRF3), Luís Antônio Johonsom di Salvo, suspended the injunction that had allowed CDA Gaming to operate with its three brands in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The AGU appealed against the decision of Judge Adriana Pileggi, who suspended the effects of MP 1.394/2026 , which prohibited betting in the country."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil federal court overturns CDA Gaming injunction due to ‘regulatory instability’",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91767998",
+    "slug": "brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026",
+    "title": "Brazil federal court overturns CDA Gaming injunction due to ‘regulatory instability’",
+    "publishedAt": "2026-11-09T10:47:00Z",
+    "modifiedAt": "2026-11-09T10:47:00Z",
+    "dateline": "2026-11-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazil-federal-court-overturns-cda-gaming-injunction/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Brazil-2_1.jpg?v=3",
+    "excerpt": "Brazil’s latest legal battle over betting regulation has taken another turn, with CDA Gaming losing its temporary right to operate.",
+    "lede": "On Friday, the president of the Federal Regional Court of the 3rd Region (TRF3), Luís Antônio Johonsom di Salvo, suspended the injunction that had allowed CDA Gaming to operate with its three brands in Brazil.",
+    "body": [
+      "On Friday, the president of the Federal Regional Court of the 3rd Region (TRF3), Luís Antônio Johonsom di Salvo, suspended the injunction that had allowed CDA Gaming to operate with its three brands in Brazil.",
+      "The AGU appealed against the decision of Judge Adriana Pileggi, who suspended the effects of MP 1.394/2026 , which prohibited betting in the country.",
+      "In ruling in favour of CDA Gaming’s request, the judge acknowledged that the termination of licences within such a short timeframe caused harm to those authorised companies.",
+      "She referred to the disregard for the “constitutional principles of legal certainty, reasonableness and proportionality”.",
+      "In his ruling, the president of the TRF-3 referred to a previous case, involving Stake, which was granted the right to temporarily resume operations by Judge Pileggi, before Johonsom di Salvio overturned the decision.",
+      "“As already stated in the previous decision, the issue of the ‘bets’ in light of the provisional measure is sub judice before the Supreme Federal Court, and it would be inconvenient for public order for lower courts to anticipate their understandings,” stated Johonsom di Salvo."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/florida-illegal-gambling-raids-surge-as-tougher-penalties-fall-short-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-illegal-gambling-raids-surge-as-tougher-penalties-fall-short-2026/data.json",
+  "title": "Florida Illegal Gambling Raids Surge as Tougher Penalties Fall Short — CryptoCasinoMedia",
+  "description": "Florida’s illegal gambling crackdown is intensifying as regulators confirm some operators continue to resurface after raids and local governments add new enforcement tools. Manatee County commissioners unanimously approved a new ordinance Tuesday targeting una",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/florida-illegal-gambling-slot-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/florida-illegal-gambling-raids-surge-as-tougher-penalties-fall-short-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Florida Illegal Gambling Raids Surge as Tougher Penalties Fall Short",
+        "description": "Florida’s illegal gambling crackdown is intensifying as regulators confirm some operators continue to resurface after raids and local governments add new enforcement tools. Manatee County commissioners unanimously approved a new ordinance Tuesday targeting una",
+        "datePublished": "2026-09-23T12:48:39Z",
+        "dateModified": "2026-09-23T12:48:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/florida-illegal-gambling-raids-surge-as-tougher-penalties-fall-short-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/florida-illegal-gambling-slot-.jpg?v=3",
+          "caption": "Florida Illegal Gambling Raids Surge as Tougher Penalties Fall Short",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Florida’s illegal gambling crackdown is intensifying as regulators confirm some operators continue to resurface after raids and local governments add new enforcement tools. Manatee County commissioners unanimously approved a new ordinance Tuesday targeting unauthorized simulated gambling devices, adding another local enforcement tool as Florida intensifies its crackdown on illegal gambling operations. The measure comes amid repeated enforcement actions across Southwest Florida. It also highlights a problem at the center of the state’s wider crackdown: some illegal gambling operators close after raids only to relocate or resume operations elsewhere. In comments to Gambling Insider , the Florida Gaming Control Commission (FGCC) confirmed that pattern remains a significant challenge and said stronger criminal penalties remain a central legislative priority. The commission also said it continues to engage lawmakers and stakeholders ahead of the 2027 session. Lawmakers came close to strengthening the law this year but failed to pass a broader gambling package before the session ended. The scale of Florida’s crackdown increased significantly in 2025. FGCC said it seized 6,725 illegal slot machines and $14.47 million during the year. That represented more than five times the 1,287 machines seized in 2024, while confiscated funds more than doubled from $7.11 million.",
+        "dateline": "2026-09-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Florida",
+            "sameAs": "https://en.wikipedia.org/wiki/Florida"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Florida’s illegal gambling crackdown is intensifying as regulators confirm some operators continue to resurface after raids and local governments add new enforcement tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Manatee County commissioners unanimously approved a new ordinance Tuesday targeting unauthorized simulated gambling devices, adding another local enforcement tool as Florida intensifies its crackdown on illegal gambling operations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Florida Illegal Gambling Raids Surge as Tougher Penalties Fall Short",
+            "item": "https://cryptocasinomedia.com/press-releases/florida-illegal-gambling-raids-surge-as-tougher-penalties-fall-short-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16514328",
+    "slug": "florida-illegal-gambling-raids-surge-as-tougher-penalties-fall-short-2026",
+    "title": "Florida Illegal Gambling Raids Surge as Tougher Penalties Fall Short",
+    "publishedAt": "2026-09-23T12:48:39Z",
+    "modifiedAt": "2026-09-23T12:48:39Z",
+    "dateline": "2026-09-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195838/florida-illegal-gambling-raids-tougher-penalties",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/florida-illegal-gambling-slot-.jpg?v=3",
+    "excerpt": "Florida’s illegal gambling crackdown is intensifying as regulators confirm some operators continue to resurface after raids and local governments add new enforcement tools. Manatee County commissioners unanimously approved a new ordinance Tuesday targeting una",
+    "lede": "Florida’s illegal gambling crackdown is intensifying as regulators confirm some operators continue to resurface after raids and local governments add new enforcement tools.",
+    "body": [
+      "Florida’s illegal gambling crackdown is intensifying as regulators confirm some operators continue to resurface after raids and local governments add new enforcement tools.",
+      "Manatee County commissioners unanimously approved a new ordinance Tuesday targeting unauthorized simulated gambling devices, adding another local enforcement tool as Florida intensifies its crackdown on illegal gambling operations.",
+      "The measure comes amid repeated enforcement actions across Southwest Florida. It also highlights a problem at the center of the state’s wider crackdown: some illegal gambling operators close after raids only to relocate or resume operations elsewhere.",
+      "In comments to Gambling Insider , the Florida Gaming Control Commission (FGCC) confirmed that pattern remains a significant challenge and said stronger criminal penalties remain a central legislative priority. The commission also said it continues to engage lawmakers and stakeholders ahead of the 2027 session.",
+      "Lawmakers came close to strengthening the law this year but failed to pass a broader gambling package before the session ended.",
+      "The scale of Florida’s crackdown increased significantly in 2025. FGCC said it seized 6,725 illegal slot machines and $14.47 million during the year. That represented more than five times the 1,287 machines seized in 2024, while confiscated funds more than doubled from $7.11 million."
+    ]
+  }
+}

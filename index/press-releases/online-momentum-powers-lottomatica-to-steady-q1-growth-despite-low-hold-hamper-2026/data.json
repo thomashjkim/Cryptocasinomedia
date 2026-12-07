@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/online-momentum-powers-lottomatica-to-steady-q1-growth-despite-low-hold-hamper-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/online-momentum-powers-lottomatica-to-steady-q1-growth-despite-low-hold-hamper-2026/data.json",
+  "title": "Online momentum powers Lottomatica to steady Q1 growth despite low hold hampering betting segment — CryptoCasinoMedia",
+  "description": "Lottomatica’s betting segment was hindered by unfavourable sports results during Q1, with revenue down despite a significant increase in sports bets received.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/04/Guglielmo-Angelozzi-CEO-Lottomatica-e1778071443693.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/online-momentum-powers-lottomatica-to-steady-q1-growth-despite-low-hold-hamper-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Online momentum powers Lottomatica to steady Q1 growth despite low hold hampering betting segment",
+        "description": "Lottomatica’s betting segment was hindered by unfavourable sports results during Q1, with revenue down despite a significant increase in sports bets received.",
+        "datePublished": "2026-05-06T13:10:37Z",
+        "dateModified": "2026-05-06T13:10:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/online-momentum-powers-lottomatica-to-steady-q1-growth-despite-low-hold-hamper-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/04/Guglielmo-Angelozzi-CEO-Lottomatica-e1778071443693.jpg?v=3",
+          "caption": "Online momentum powers Lottomatica to steady Q1 growth despite low hold hampering betting segment",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Continued momentum in Lottomatica’s online business led the company to slight increases in GGR during Q1, despite low hold causing a year-on-year revenue decline in its betting segment. On Wednesday Lottomatica announced its Q1 earnings for the three-month period ending 31 March, displaying year-on-year GGR growth of 2% to €1.25 million. Revenue edged up 3% to €602 million, while adjusted EBITDA reached €236 million for the quarter, a 7% rise. Lottomatica’s Q1 revenue and EBITDA growth was powered by double-digit growth from its online segment, which posted revenue of €264.7 million, a 10% increase. Lottomatica’s online growth helped to offset flat performance from its gaming segment and a 5% decline in revenue from sports betting. Sports betting revenue fell to €142.4 million from the €150.4 million generated in the same quarter last year.",
+        "dateline": "2026-05-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Continued momentum in Lottomatica’s online business led the company to slight increases in GGR during Q1, despite low hold causing a year-on-year revenue decline in its betting segment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Wednesday Lottomatica announced its Q1 earnings for the three-month period ending 31 March, displaying year-on-year GGR growth of 2% to €1.25 million."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Online momentum powers Lottomatica to steady Q1 growth despite low hold hampering betting segment",
+            "item": "https://cryptocasinomedia.com/press-releases/online-momentum-powers-lottomatica-to-steady-q1-growth-despite-low-hold-hamper-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-54716855",
+    "slug": "online-momentum-powers-lottomatica-to-steady-q1-growth-despite-low-hold-hamper-2026",
+    "title": "Online momentum powers Lottomatica to steady Q1 growth despite low hold hampering betting segment",
+    "publishedAt": "2026-05-06T13:10:37Z",
+    "modifiedAt": "2026-05-06T13:10:37Z",
+    "dateline": "2026-05-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/online-momentum-lottomatica-steady-q1-growth/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/04/Guglielmo-Angelozzi-CEO-Lottomatica-e1778071443693.jpg?v=3",
+    "excerpt": "Lottomatica’s betting segment was hindered by unfavourable sports results during Q1, with revenue down despite a significant increase in sports bets received.",
+    "lede": "Continued momentum in Lottomatica’s online business led the company to slight increases in GGR during Q1, despite low hold causing a year-on-year revenue decline in its betting segment.",
+    "body": [
+      "Continued momentum in Lottomatica’s online business led the company to slight increases in GGR during Q1, despite low hold causing a year-on-year revenue decline in its betting segment.",
+      "On Wednesday Lottomatica announced its Q1 earnings for the three-month period ending 31 March, displaying year-on-year GGR growth of 2% to €1.25 million.",
+      "Revenue edged up 3% to €602 million, while adjusted EBITDA reached €236 million for the quarter, a 7% rise.",
+      "Lottomatica’s Q1 revenue and EBITDA growth was powered by double-digit growth from its online segment, which posted revenue of €264.7 million, a 10% increase.",
+      "Lottomatica’s online growth helped to offset flat performance from its gaming segment and a 5% decline in revenue from sports betting.",
+      "Sports betting revenue fell to €142.4 million from the €150.4 million generated in the same quarter last year."
+    ]
+  }
+}

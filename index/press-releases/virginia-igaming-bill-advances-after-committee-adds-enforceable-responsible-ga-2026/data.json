@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/virginia-igaming-bill-advances-after-committee-adds-enforceable-responsible-ga-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/virginia-igaming-bill-advances-after-committee-adds-enforceable-responsible-ga-2026/data.json",
+  "title": "Virginia iGaming Bill Advances After Committee Adds Enforceable Responsible Gaming Controls — CryptoCasinoMedia",
+  "description": "Virginia lawmakers advanced an amended online casino (iGaming) legalization bill after adopting statutory responsible-gaming requirements that one committee member said exceed those adopted by other states. Senate Bill 118, sponsored by Sen. Mamie Locke, clear",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/virginia-state-capitol-105881.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/virginia-igaming-bill-advances-after-committee-adds-enforceable-responsible-ga-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Virginia iGaming Bill Advances After Committee Adds Enforceable Responsible Gaming Controls",
+        "description": "Virginia lawmakers advanced an amended online casino (iGaming) legalization bill after adopting statutory responsible-gaming requirements that one committee member said exceed those adopted by other states. Senate Bill 118, sponsored by Sen. Mamie Locke, clear",
+        "datePublished": "2026-01-29T08:45:18Z",
+        "dateModified": "2026-01-29T08:45:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/virginia-igaming-bill-advances-after-committee-adds-enforceable-responsible-ga-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/virginia-state-capitol-105881.jpg?v=3",
+          "caption": "Virginia iGaming Bill Advances After Committee Adds Enforceable Responsible Gaming Controls",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Virginia lawmakers advanced an amended online casino (iGaming) legalization bill after adopting statutory responsible-gaming requirements that one committee member said exceed those adopted by other states. Senate Bill 118 , sponsored by Sen. Mamie Locke, cleared the Senate General Laws and Technology Committee following the adoption of a committee substitute that significantly expanded statutory problem gambling controls. Last week, the gaming subcommittee voted down the bill , with lawmakers citing concerns about player protections and enforcement. During the meeting, Sen. Jeremy McPike said the growth of unregulated gambling was key in his support for advancing the bill. “Indeed, the illegal market is incredibly predatory and must be reined in,” McPike said. He added that he believes legalization is “the best way to eradicate that.”",
+        "dateline": "2026-01-29 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Virginia lawmakers advanced an amended online casino (iGaming) legalization bill after adopting statutory responsible-gaming requirements that one committee member said exceed those adopted by other states."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Senate Bill 118 , sponsored by Sen. Mamie Locke, cleared the Senate General Laws and Technology Committee following the adoption of a committee substitute that significantly expanded statutory problem gambling controls."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Virginia iGaming Bill Advances After Committee Adds Enforceable Responsible Gaming Controls",
+            "item": "https://cryptocasinomedia.com/press-releases/virginia-igaming-bill-advances-after-committee-adds-enforceable-responsible-ga-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38773747",
+    "slug": "virginia-igaming-bill-advances-after-committee-adds-enforceable-responsible-ga-2026",
+    "title": "Virginia iGaming Bill Advances After Committee Adds Enforceable Responsible Gaming Controls",
+    "publishedAt": "2026-01-29T08:45:18Z",
+    "modifiedAt": "2026-01-29T08:45:18Z",
+    "dateline": "2026-01-29 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/107361/virginia-igaming-bill-advances-responsible-gaming-rewrite",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/virginia-state-capitol-105881.jpg?v=3",
+    "excerpt": "Virginia lawmakers advanced an amended online casino (iGaming) legalization bill after adopting statutory responsible-gaming requirements that one committee member said exceed those adopted by other states. Senate Bill 118, sponsored by Sen. Mamie Locke, clear",
+    "lede": "Virginia lawmakers advanced an amended online casino (iGaming) legalization bill after adopting statutory responsible-gaming requirements that one committee member said exceed those adopted by other states.",
+    "body": [
+      "Virginia lawmakers advanced an amended online casino (iGaming) legalization bill after adopting statutory responsible-gaming requirements that one committee member said exceed those adopted by other states.",
+      "Senate Bill 118 , sponsored by Sen. Mamie Locke, cleared the Senate General Laws and Technology Committee following the adoption of a committee substitute that significantly expanded statutory problem gambling controls.",
+      "Last week, the gaming subcommittee voted down the bill , with lawmakers citing concerns about player protections and enforcement.",
+      "During the meeting, Sen. Jeremy McPike said the growth of unregulated gambling was key in his support for advancing the bill.",
+      "“Indeed, the illegal market is incredibly predatory and must be reined in,” McPike said.",
+      "He added that he believes legalization is “the best way to eradicate that.”"
+    ]
+  }
+}

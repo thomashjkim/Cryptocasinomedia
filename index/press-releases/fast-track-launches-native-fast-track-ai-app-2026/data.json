@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fast-track-launches-native-fast-track-ai-app-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fast-track-launches-native-fast-track-ai-app-2026/data.json",
+  "title": "Fast Track launches native Fast Track AI app — CryptoCasinoMedia",
+  "description": "The native iPhone app gives existing Fast Track partners access to real-time data, campaign tools and commercial decisions directly from their phones.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Fast-track-Pocket-CRM.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fast-track-launches-native-fast-track-ai-app-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fast Track launches native Fast Track AI app",
+        "description": "The native iPhone app gives existing Fast Track partners access to real-time data, campaign tools and commercial decisions directly from their phones.",
+        "datePublished": "2026-09-25T11:06:46Z",
+        "dateModified": "2026-09-25T11:06:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fast-track-launches-native-fast-track-ai-app-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Fast-track-Pocket-CRM.jpg?v=3",
+          "caption": "Fast Track launches native Fast Track AI app",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The native iPhone app gives existing Fast Track partners access to real-time data, campaign tools and commercial decisions directly from their phones. Press release.- Fast Track has released a native Fast Track AI app for iPhone, available now on the App Store. The app extends Fast Track AI beyond the desktop, allowing users to stay connected to their business, understand what is happening and make commercial decisions wherever they are. Fast Track AI has seen strong adoption since launching in 2025. Building on that momentum, going fully native makes the experience even more powerful: always available, able to keep working beyond an active browser session and designed around the way people use their phones throughout the day. The full capabilities of Fast Track AI are available in the app. Users can ask how a market performed over the weekend, see how the site is performing, understand what a player is doing or check the performance of a specific campaign. They can also design and build campaigns, make changes to existing work and approve actions directly from their phone. Commercial questions and decisions that once waited for a report, a meeting or a return to the desk can now be answered and acted on in the moment. Patrik Potocki , CTO of Fast Track, said: “Fast Track AI on a phone has to meet the same standard as the platform itself: the same real-time data, the same permissions and the same audit trail. We built it as a native app rather than a wrapper around the web product, so it is fast, secure and feels like it belongs on the phone.” Simon Lidzén , co-founder and CEO of Fast Track, said: “What excites me most is that this makes Fast Track AI relevant to more people, in more parts of their work. It becomes easier to bring AI into the decisions you make throughout the day, whether that is understanding performance, exploring what is happening in the business or actually getting work done. The more accessible Fast Track AI becomes, the more problems it can help solve, and I think we are only beginning to see the potential of that.”",
+        "dateline": "2026-09-25 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The native iPhone app gives existing Fast Track partners access to real-time data, campaign tools and commercial decisions directly from their phones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Fast Track has released a native Fast Track AI app for iPhone, available now on the App Store. The app extends Fast Track AI beyond the desktop, allowing users to stay connected to their business, understand what is happening and make commercial decisions wherever they are."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fast Track launches native Fast Track AI app",
+            "item": "https://cryptocasinomedia.com/press-releases/fast-track-launches-native-fast-track-ai-app-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18838190",
+    "slug": "fast-track-launches-native-fast-track-ai-app-2026",
+    "title": "Fast Track launches native Fast Track AI app",
+    "publishedAt": "2026-09-25T11:06:46Z",
+    "modifiedAt": "2026-09-25T11:06:46Z",
+    "dateline": "2026-09-25 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/fast-track-ai-iphone-app",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Fast-track-Pocket-CRM.jpg?v=3",
+    "excerpt": "The native iPhone app gives existing Fast Track partners access to real-time data, campaign tools and commercial decisions directly from their phones.",
+    "lede": "The native iPhone app gives existing Fast Track partners access to real-time data, campaign tools and commercial decisions directly from their phones.",
+    "body": [
+      "The native iPhone app gives existing Fast Track partners access to real-time data, campaign tools and commercial decisions directly from their phones.",
+      "Press release.- Fast Track has released a native Fast Track AI app for iPhone, available now on the App Store. The app extends Fast Track AI beyond the desktop, allowing users to stay connected to their business, understand what is happening and make commercial decisions wherever they are.",
+      "Fast Track AI has seen strong adoption since launching in 2025. Building on that momentum, going fully native makes the experience even more powerful: always available, able to keep working beyond an active browser session and designed around the way people use their phones throughout the day.",
+      "The full capabilities of Fast Track AI are available in the app. Users can ask how a market performed over the weekend, see how the site is performing, understand what a player is doing or check the performance of a specific campaign. They can also design and build campaigns, make changes to existing work and approve actions directly from their phone. Commercial questions and decisions that once waited for a report, a meeting or a return to the desk can now be answered and acted on in the moment.",
+      "Patrik Potocki , CTO of Fast Track, said: “Fast Track AI on a phone has to meet the same standard as the platform itself: the same real-time data, the same permissions and the same audit trail. We built it as a native app rather than a wrapper around the web product, so it is fast, secure and feels like it belongs on the phone.”",
+      "Simon Lidzén , co-founder and CEO of Fast Track, said: “What excites me most is that this makes Fast Track AI relevant to more people, in more parts of their work. It becomes easier to bring AI into the decisions you make throughout the day, whether that is understanding performance, exploring what is happening in the business or actually getting work done. The more accessible Fast Track AI becomes, the more problems it can help solve, and I think we are only beginning to see the potential of that.”"
+    ]
+  }
+}

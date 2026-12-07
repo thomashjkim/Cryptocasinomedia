@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/one-bonus-game-more-ways-to-play-how-gamzix-approached-3-pot-mechanics-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/one-bonus-game-more-ways-to-play-how-gamzix-approached-3-pot-mechanics-2026/data.json",
+  "title": "One bonus game, more ways to play: How Gamzix approached 3-Pot mechanics — CryptoCasinoMedia",
+  "description": "In the following article, Daria Danchuk, Deputy Head of Account Management at Gamzix, explores the company’s approach to 3-Pot mechanics and how its latest title combines player anticipation, thematic design, and flexibility for operators.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Gamzix-One-Bonus-Game-More-Ways-to-Play.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/one-bonus-game-more-ways-to-play-how-gamzix-approached-3-pot-mechanics-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "One bonus game, more ways to play: How Gamzix approached 3-Pot mechanics",
+        "description": "In the following article, Daria Danchuk, Deputy Head of Account Management at Gamzix, explores the company’s approach to 3-Pot mechanics and how its latest title combines player anticipation, thematic design, and flexibility for operators.",
+        "datePublished": "2026-09-22T09:49:21Z",
+        "dateModified": "2026-09-22T09:49:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/one-bonus-game-more-ways-to-play-how-gamzix-approached-3-pot-mechanics-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Gamzix-One-Bonus-Game-More-Ways-to-Play.jpg?v=3",
+          "caption": "One bonus game, more ways to play: How Gamzix approached 3-Pot mechanics",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "In the following article, Daria Danchuk, Deputy Head of Account Management at Gamzix, explores the company’s approach to 3-Pot mechanics and how its latest title combines player anticipation, thematic design, and flexibility for operators. Gamzix has introduced the 3-Pot mechanic to its portfolio for the first time with 3 Fortune Pouches: Triple Wins, launched on September 16, 2026. The format expands the possibilities within a single Bonus Game through different feature combinations, while giving operators greater flexibility in configuration and positioning. Opinion.- Popular mechanics usually work for a simple reason: players know what to expect. 3-Pot is a clear example. It gives one Bonus Game more than one way to develop. With 3 Fortune Pouches: Triple Wins , launched on September 16, 2026, we added the format to the Gamzix portfolio for the first time. The appeal of 3-Pot is that players have several reward objectives to follow at the same time, while the mechanic itself stays easy to understand. Each pot has a clear role, so from the start the player knows what to watch for and what each one can add to the Bonus Game. That changes the expectation around the bonus. The player is not only waiting for it to trigger, but also watching how it may be enhanced. One feature can change the play area, another can add a jackpot element, while another can bring a multiplier. When two or three come together, the same Bonus Game can develop in different ways.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the following article, Daria Danchuk, Deputy Head of Account Management at Gamzix, explores the company’s approach to 3-Pot mechanics and how its latest title combines player anticipation, thematic design, and flexibility for operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gamzix has introduced the 3-Pot mechanic to its portfolio for the first time with 3 Fortune Pouches: Triple Wins, launched on September 16, 2026. The format expands the possibilities within a single Bonus Game through different feature combinations, while giving operators greater flexibility in configuration and positioning."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "One bonus game, more ways to play: How Gamzix approached 3-Pot mechanics",
+            "item": "https://cryptocasinomedia.com/press-releases/one-bonus-game-more-ways-to-play-how-gamzix-approached-3-pot-mechanics-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82482214",
+    "slug": "one-bonus-game-more-ways-to-play-how-gamzix-approached-3-pot-mechanics-2026",
+    "title": "One bonus game, more ways to play: How Gamzix approached 3-Pot mechanics",
+    "publishedAt": "2026-09-22T09:49:21Z",
+    "modifiedAt": "2026-09-22T09:49:21Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/gamzix-3-pot-bonus-games",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Gamzix-One-Bonus-Game-More-Ways-to-Play.jpg?v=3",
+    "excerpt": "In the following article, Daria Danchuk, Deputy Head of Account Management at Gamzix, explores the company’s approach to 3-Pot mechanics and how its latest title combines player anticipation, thematic design, and flexibility for operators.",
+    "lede": "In the following article, Daria Danchuk, Deputy Head of Account Management at Gamzix, explores the company’s approach to 3-Pot mechanics and how its latest title combines player anticipation, thematic design, and flexibility for operators.",
+    "body": [
+      "In the following article, Daria Danchuk, Deputy Head of Account Management at Gamzix, explores the company’s approach to 3-Pot mechanics and how its latest title combines player anticipation, thematic design, and flexibility for operators.",
+      "Gamzix has introduced the 3-Pot mechanic to its portfolio for the first time with 3 Fortune Pouches: Triple Wins, launched on September 16, 2026. The format expands the possibilities within a single Bonus Game through different feature combinations, while giving operators greater flexibility in configuration and positioning.",
+      "Opinion.- Popular mechanics usually work for a simple reason: players know what to expect.",
+      "3-Pot is a clear example. It gives one Bonus Game more than one way to develop. With 3 Fortune Pouches: Triple Wins , launched on September 16, 2026, we added the format to the Gamzix portfolio for the first time.",
+      "The appeal of 3-Pot is that players have several reward objectives to follow at the same time, while the mechanic itself stays easy to understand. Each pot has a clear role, so from the start the player knows what to watch for and what each one can add to the Bonus Game.",
+      "That changes the expectation around the bonus. The player is not only waiting for it to trigger, but also watching how it may be enhanced. One feature can change the play area, another can add a jackpot element, while another can bring a multiplier. When two or three come together, the same Bonus Game can develop in different ways."
+    ]
+  }
+}

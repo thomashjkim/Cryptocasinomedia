@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-cuts-fy26-guidance-as-brazil-exit-and-sports-results-hit-q3-earnings-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-cuts-fy26-guidance-as-brazil-exit-and-sports-results-hit-q3-earnings-2026/data.json",
+  "title": "Flutter cuts FY26 guidance as Brazil exit and sports results hit Q3 earnings — CryptoCasinoMedia",
+  "description": "Despite a modest increase in quarterly revenue, Flutter’s adjusted EBITDA fell 25%, prompting a reduction in its annual financial forecasts.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/flutter-logo-detail.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-cuts-fy26-guidance-as-brazil-exit-and-sports-results-hit-q3-earnings-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter cuts FY26 guidance as Brazil exit and sports results hit Q3 earnings",
+        "description": "Despite a modest increase in quarterly revenue, Flutter’s adjusted EBITDA fell 25%, prompting a reduction in its annual financial forecasts.",
+        "datePublished": "2026-11-04T14:29:07Z",
+        "dateModified": "2026-11-04T14:29:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-cuts-fy26-guidance-as-brazil-exit-and-sports-results-hit-q3-earnings-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/flutter-logo-detail.jpg?v=3",
+          "caption": "Flutter cuts FY26 guidance as Brazil exit and sports results hit Q3 earnings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The impacts of unfavourable sports results and the ban on betting in Brazil have led Flutter Entertainment to reduce its FY2026 guidance. In its Q3 results released on Wednesday , Flutter posted a net loss of $1.15 billion during the three months ending 30 September. Despite revenue edging up 2% to $3.87 billion, $873 million in non-cash impairment charges relating to its Brazilian business led to a loss significantly higher than the $789 million posted in Q3 2025. With Brazil’s regulated market shut down by President Lula in late September, $537 million of Flutter’s post-tax impairment charge was attributable to its 56% stake in Flutter Brazil, a business formed last year in a deal that saw the Paddy Power owner pay $356 million to Betnacional owner NSX Group. In response to the ban, Flutter closed its Betfair business in Brazil, with Betnacional now its sole brand in the market. Flutter’s adjusted EBITDA fell 25% during Q3 to $360 million, and the company has opted to reduce its guidance to reflect the Brazil market shutdown, as well as unfavourable sports results in its US and International segments.",
+        "dateline": "2026-11-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The impacts of unfavourable sports results and the ban on betting in Brazil have led Flutter Entertainment to reduce its FY2026 guidance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In its Q3 results released on Wednesday , Flutter posted a net loss of $1.15 billion during the three months ending 30 September."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter cuts FY26 guidance as Brazil exit and sports results hit Q3 earnings",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-cuts-fy26-guidance-as-brazil-exit-and-sports-results-hit-q3-earnings-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53499865",
+    "slug": "flutter-cuts-fy26-guidance-as-brazil-exit-and-sports-results-hit-q3-earnings-2026",
+    "title": "Flutter cuts FY26 guidance as Brazil exit and sports results hit Q3 earnings",
+    "publishedAt": "2026-11-04T14:29:07Z",
+    "modifiedAt": "2026-11-04T14:29:07Z",
+    "dateline": "2026-11-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/flutter-cuts-fy26-guidance-brazil-exit-sports-results-hit-q3-earnings/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/flutter-logo-detail.jpg?v=3",
+    "excerpt": "Despite a modest increase in quarterly revenue, Flutter’s adjusted EBITDA fell 25%, prompting a reduction in its annual financial forecasts.",
+    "lede": "The impacts of unfavourable sports results and the ban on betting in Brazil have led Flutter Entertainment to reduce its FY2026 guidance.",
+    "body": [
+      "The impacts of unfavourable sports results and the ban on betting in Brazil have led Flutter Entertainment to reduce its FY2026 guidance.",
+      "In its Q3 results released on Wednesday , Flutter posted a net loss of $1.15 billion during the three months ending 30 September.",
+      "Despite revenue edging up 2% to $3.87 billion, $873 million in non-cash impairment charges relating to its Brazilian business led to a loss significantly higher than the $789 million posted in Q3 2025.",
+      "With Brazil’s regulated market shut down by President Lula in late September, $537 million of Flutter’s post-tax impairment charge was attributable to its 56% stake in Flutter Brazil, a business formed last year in a deal that saw the Paddy Power owner pay $356 million to Betnacional owner NSX Group.",
+      "In response to the ban, Flutter closed its Betfair business in Brazil, with Betnacional now its sole brand in the market.",
+      "Flutter’s adjusted EBITDA fell 25% during Q3 to $360 million, and the company has opted to reduce its guidance to reflect the Brazil market shutdown, as well as unfavourable sports results in its US and International segments."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nba-banned-and-awaiting-sentencing-jontay-porter-signs-usbl-contract-with-seat-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nba-banned-and-awaiting-sentencing-jontay-porter-signs-usbl-contract-with-seat-2026/data.json",
+  "title": "NBA-Banned and Awaiting Sentencing: Jontay Porter Signs USBL Contract with Seattle SuperHawks — CryptoCasinoMedia",
+  "description": "Jontay Porter, who is banned from the NBA for manipulating prop bets and awaiting federal sentencing, has signed a pro contract with the relaunched USBL. Former Toronto Raptors forward Jontay Porter — banned from the NBA for gambling violations and currently a",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/toronto-raptors-arena-game-crowd-nba-114413.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nba-banned-and-awaiting-sentencing-jontay-porter-signs-usbl-contract-with-seat-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NBA-Banned and Awaiting Sentencing: Jontay Porter Signs USBL Contract with Seattle SuperHawks",
+        "description": "Jontay Porter, who is banned from the NBA for manipulating prop bets and awaiting federal sentencing, has signed a pro contract with the relaunched USBL. Former Toronto Raptors forward Jontay Porter — banned from the NBA for gambling violations and currently a",
+        "datePublished": "2026-02-26T09:58:21Z",
+        "dateModified": "2026-02-26T09:58:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nba-banned-and-awaiting-sentencing-jontay-porter-signs-usbl-contract-with-seat-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/toronto-raptors-arena-game-crowd-nba-114413.jpg?v=3",
+          "caption": "NBA-Banned and Awaiting Sentencing: Jontay Porter Signs USBL Contract with Seattle SuperHawks",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Jontay Porter, who is banned from the NBA for manipulating prop bets and awaiting federal sentencing, has signed a pro contract with the relaunched USBL. Former Toronto Raptors forward Jontay Porter — banned from the NBA for gambling violations and currently awaiting federal sentencing — has signed a professional contract with the Seattle SuperHawks in the United States Basketball League (USBL). The SuperHawks, a member of the newly relaunched USBL, announced Porter’s signing on Feb. 25 . If he plays, it will be his first professional appearance since the NBA banned him for life in 2024 for betting on NBA games and manipulating his in-game participation to influence prop bets. In 2024, an NBA investigation concluded that Porter violated the league’s gambling rules. He allegedly placed at least 13 bets through an associate on NBA games and shared insider information with bettors. According to federal prosecutors, Porter left early from two Raptors games during the 2023–24 season so that a sports betting ring could cash prop bets tied to his performance statistics. In July 2024, Porter pleaded guilty to one count of conspiracy to commit wire fraud. The charge constitutes a felony carrying a maximum sentence of 20 years in prison, though he’s expected to get 3-4 years. He currently awaits sentencing.",
+        "dateline": "2026-02-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jontay Porter, who is banned from the NBA for manipulating prop bets and awaiting federal sentencing, has signed a pro contract with the relaunched USBL."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Former Toronto Raptors forward Jontay Porter — banned from the NBA for gambling violations and currently awaiting federal sentencing — has signed a professional contract with the Seattle SuperHawks in the United States Basketball League (USBL)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NBA-Banned and Awaiting Sentencing: Jontay Porter Signs USBL Contract with Seattle SuperHawks",
+            "item": "https://cryptocasinomedia.com/press-releases/nba-banned-and-awaiting-sentencing-jontay-porter-signs-usbl-contract-with-seat-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11803155",
+    "slug": "nba-banned-and-awaiting-sentencing-jontay-porter-signs-usbl-contract-with-seat-2026",
+    "title": "NBA-Banned and Awaiting Sentencing: Jontay Porter Signs USBL Contract with Seattle SuperHawks",
+    "publishedAt": "2026-02-26T09:58:21Z",
+    "modifiedAt": "2026-02-26T09:58:21Z",
+    "dateline": "2026-02-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114400/jontay-porter-usbl-contract-nba-gambling-ban",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/toronto-raptors-arena-game-crowd-nba-114413.jpg?v=3",
+    "excerpt": "Jontay Porter, who is banned from the NBA for manipulating prop bets and awaiting federal sentencing, has signed a pro contract with the relaunched USBL. Former Toronto Raptors forward Jontay Porter — banned from the NBA for gambling violations and currently a",
+    "lede": "Jontay Porter, who is banned from the NBA for manipulating prop bets and awaiting federal sentencing, has signed a pro contract with the relaunched USBL.",
+    "body": [
+      "Jontay Porter, who is banned from the NBA for manipulating prop bets and awaiting federal sentencing, has signed a pro contract with the relaunched USBL.",
+      "Former Toronto Raptors forward Jontay Porter — banned from the NBA for gambling violations and currently awaiting federal sentencing — has signed a professional contract with the Seattle SuperHawks in the United States Basketball League (USBL).",
+      "The SuperHawks, a member of the newly relaunched USBL, announced Porter’s signing on Feb. 25 . If he plays, it will be his first professional appearance since the NBA banned him for life in 2024 for betting on NBA games and manipulating his in-game participation to influence prop bets.",
+      "In 2024, an NBA investigation concluded that Porter violated the league’s gambling rules. He allegedly placed at least 13 bets through an associate on NBA games and shared insider information with bettors.",
+      "According to federal prosecutors, Porter left early from two Raptors games during the 2023–24 season so that a sports betting ring could cash prop bets tied to his performance statistics.",
+      "In July 2024, Porter pleaded guilty to one count of conspiracy to commit wire fraud. The charge constitutes a felony carrying a maximum sentence of 20 years in prison, though he’s expected to get 3-4 years. He currently awaits sentencing."
+    ]
+  }
+}

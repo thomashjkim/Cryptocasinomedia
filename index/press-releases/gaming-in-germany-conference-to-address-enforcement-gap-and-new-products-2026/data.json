@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-conference-to-address-enforcement-gap-and-new-products-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-conference-to-address-enforcement-gap-and-new-products-2026/data.json",
+  "title": "Gaming in Germany Conference to address enforcement gap and new products — CryptoCasinoMedia",
+  "description": "The Berlin event will examine the State Gambling Treaty review, potential new products, offshore competition and questions over GGL’s enforcement powers.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Gaming-in-Germany-CONFERENCE-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-conference-to-address-enforcement-gap-and-new-products-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gaming in Germany Conference to address enforcement gap and new products",
+        "description": "The Berlin event will examine the State Gambling Treaty review, potential new products, offshore competition and questions over GGL’s enforcement powers.",
+        "datePublished": "2026-11-02T09:48:16Z",
+        "dateModified": "2026-11-02T09:48:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-conference-to-address-enforcement-gap-and-new-products-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Gaming-in-Germany-CONFERENCE-2026.jpg?v=3",
+          "caption": "Gaming in Germany Conference to address enforcement gap and new products",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Berlin event will examine the State Gambling Treaty review, potential new products, offshore competition and questions over GGL’s enforcement powers. Press release.- The 2026 Gaming in Germany Conference , which takes place Tuesday, November 10 in Berlin, has announced its full agenda and speaker lineup. This year’s event will focus on several key topics for the German market: Since all key stakeholders in Germany’s regulated igaming market will be present in Berlin, this event is not to be missed! The following sessions may be particularly relevant for everyone who is looking to keep abreast of the latest developments in the regulated German igaming market: Alexander Müller, member of the executive board, FDP",
+        "dateline": "2026-11-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Berlin event will examine the State Gambling Treaty review, potential new products, offshore competition and questions over GGL’s enforcement powers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- The 2026 Gaming in Germany Conference , which takes place Tuesday, November 10 in Berlin, has announced its full agenda and speaker lineup."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gaming in Germany Conference to address enforcement gap and new products",
+            "item": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-conference-to-address-enforcement-gap-and-new-products-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91173614",
+    "slug": "gaming-in-germany-conference-to-address-enforcement-gap-and-new-products-2026",
+    "title": "Gaming in Germany Conference to address enforcement gap and new products",
+    "publishedAt": "2026-11-02T09:48:16Z",
+    "modifiedAt": "2026-11-02T09:48:16Z",
+    "dateline": "2026-11-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/gaming-in-germany-conference-2026-agenda",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Gaming-in-Germany-CONFERENCE-2026.jpg?v=3",
+    "excerpt": "The Berlin event will examine the State Gambling Treaty review, potential new products, offshore competition and questions over GGL’s enforcement powers.",
+    "lede": "The Berlin event will examine the State Gambling Treaty review, potential new products, offshore competition and questions over GGL’s enforcement powers.",
+    "body": [
+      "The Berlin event will examine the State Gambling Treaty review, potential new products, offshore competition and questions over GGL’s enforcement powers.",
+      "Press release.- The 2026 Gaming in Germany Conference , which takes place Tuesday, November 10 in Berlin, has announced its full agenda and speaker lineup.",
+      "This year’s event will focus on several key topics for the German market:",
+      "Since all key stakeholders in Germany’s regulated igaming market will be present in Berlin, this event is not to be missed!",
+      "The following sessions may be particularly relevant for everyone who is looking to keep abreast of the latest developments in the regulated German igaming market:",
+      "Alexander Müller, member of the executive board, FDP"
+    ]
+  }
+}

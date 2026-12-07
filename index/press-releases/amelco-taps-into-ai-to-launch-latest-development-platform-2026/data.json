@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/amelco-taps-into-ai-to-launch-latest-development-platform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/amelco-taps-into-ai-to-launch-latest-development-platform-2026/data.json",
+  "title": "Amelco taps into AI to launch latest development platform — CryptoCasinoMedia",
+  "description": "Platform provider Amelco has launched Amplify – an AI-powered development platform designed to give operators greater control over their technology and product development. The platform connects the London-headquartered firm’s regulated sportsbook, iGaming, pl",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Amelco.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/amelco-taps-into-ai-to-launch-latest-development-platform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Amelco taps into AI to launch latest development platform",
+        "description": "Platform provider Amelco has launched Amplify – an AI-powered development platform designed to give operators greater control over their technology and product development. The platform connects the London-headquartered firm’s regulated sportsbook, iGaming, pl",
+        "datePublished": "2026-10-14T10:39:49Z",
+        "dateModified": "2026-10-14T10:39:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/amelco-taps-into-ai-to-launch-latest-development-platform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Amelco.jpg?v=3",
+          "caption": "Amelco taps into AI to launch latest development platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Platform provider Amelco has launched Amplify – an AI-powered development platform designed to give operators greater control over their technology and product development. The platform connects the London-headquartered firm’s regulated sportsbook, iGaming, player account management (PAM) and wallet systems with AI development tools. In turn, this allows for operators’ in-house teams to deploy customised features without relying on traditional white-label software roadmaps. Amplify aims to address the choice facing operators between investing millions of pounds and several years in building proprietary technology or adopting off-the-shelf platforms that can limit customisation and product differentiation. Alongside development tools, Amplify provides an operational hub covering automated sports trading, casino personalisation and real-time monitoring of business performance, payments, fraud detection and responsible gambling. Operators can also integrate Amelco’s sportsbook, PAM, wallet and casino aggregation modules into their own front ends, with the aim of reducing dependence on traditional supplier arrangements.",
+        "dateline": "2026-10-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Platform provider Amelco has launched Amplify – an AI-powered development platform designed to give operators greater control over their technology and product development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The platform connects the London-headquartered firm’s regulated sportsbook, iGaming, player account management (PAM) and wallet systems with AI development tools."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Amelco taps into AI to launch latest development platform",
+            "item": "https://cryptocasinomedia.com/press-releases/amelco-taps-into-ai-to-launch-latest-development-platform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46225580",
+    "slug": "amelco-taps-into-ai-to-launch-latest-development-platform-2026",
+    "title": "Amelco taps into AI to launch latest development platform",
+    "publishedAt": "2026-10-14T10:39:49Z",
+    "modifiedAt": "2026-10-14T10:39:49Z",
+    "dateline": "2026-10-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/10/14/amelco-launches-amplify/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Amelco.jpg?v=3",
+    "excerpt": "Platform provider Amelco has launched Amplify – an AI-powered development platform designed to give operators greater control over their technology and product development. The platform connects the London-headquartered firm’s regulated sportsbook, iGaming, pl",
+    "lede": "Platform provider Amelco has launched Amplify – an AI-powered development platform designed to give operators greater control over their technology and product development.",
+    "body": [
+      "Platform provider Amelco has launched Amplify – an AI-powered development platform designed to give operators greater control over their technology and product development.",
+      "The platform connects the London-headquartered firm’s regulated sportsbook, iGaming, player account management (PAM) and wallet systems with AI development tools.",
+      "In turn, this allows for operators’ in-house teams to deploy customised features without relying on traditional white-label software roadmaps.",
+      "Amplify aims to address the choice facing operators between investing millions of pounds and several years in building proprietary technology or adopting off-the-shelf platforms that can limit customisation and product differentiation.",
+      "Alongside development tools, Amplify provides an operational hub covering automated sports trading, casino personalisation and real-time monitoring of business performance, payments, fraud detection and responsible gambling.",
+      "Operators can also integrate Amelco’s sportsbook, PAM, wallet and casino aggregation modules into their own front ends, with the aim of reducing dependence on traditional supplier arrangements."
+    ]
+  }
+}

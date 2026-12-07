@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-sports-event-contracts-for-new-dkex-platform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-sports-event-contracts-for-new-dkex-platform-2026/data.json",
+  "title": "DraftKings Self-Certifies Sports Event Contracts for New DKeX Platform — CryptoCasinoMedia",
+  "description": "DraftKings has self-certified several sports event contract products with the CFTC, while revealing the name of its in-house platform. DraftKings-owned Railbird Exchange has self-certified its first six sports event contracts with the Commodity Futures Trading",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/draftkings-dkex-platform-163177.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-sports-event-contracts-for-new-dkex-platform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings Self-Certifies Sports Event Contracts for New DKeX Platform",
+        "description": "DraftKings has self-certified several sports event contract products with the CFTC, while revealing the name of its in-house platform. DraftKings-owned Railbird Exchange has self-certified its first six sports event contracts with the Commodity Futures Trading",
+        "datePublished": "2026-05-27T12:26:52Z",
+        "dateModified": "2026-05-27T12:26:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-sports-event-contracts-for-new-dkex-platform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/draftkings-dkex-platform-163177.jpg?v=3",
+          "caption": "DraftKings Self-Certifies Sports Event Contracts for New DKeX Platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "DraftKings has self-certified several sports event contract products with the CFTC, while revealing the name of its in-house platform. DraftKings-owned Railbird Exchange has self-certified its first six sports event contracts with the Commodity Futures Trading Commission (CFTC), marking the first public reference to the “DKeX” branding for DraftKings’ in-house exchange platform. The filings were submitted on May 22, with the contracts scheduled to be initially listed on May 27. Among the products self-certified were: DraftKings acquired Railbird in October 2025 as part of its broader push into federally regulated prediction markets. Railbird operates as a CFTC-registered designated contract market (DCM), allowing DraftKings to list and operate contracts directly through its own exchange infrastructure rather than relying on third-party exchanges. The contracts mirror some of the most popular bet types offered by traditional sportsbooks, including moneylines, spreads, player props, and live microbetting markets.",
+        "dateline": "2026-05-27 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings has self-certified several sports event contract products with the CFTC, while revealing the name of its in-house platform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings-owned Railbird Exchange has self-certified its first six sports event contracts with the Commodity Futures Trading Commission (CFTC), marking the first public reference to the “DKeX” branding for DraftKings’ in-house exchange platform."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings Self-Certifies Sports Event Contracts for New DKeX Platform",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-sports-event-contracts-for-new-dkex-platform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70063646",
+    "slug": "draftkings-self-certifies-sports-event-contracts-for-new-dkex-platform-2026",
+    "title": "DraftKings Self-Certifies Sports Event Contracts for New DKeX Platform",
+    "publishedAt": "2026-05-27T12:26:52Z",
+    "modifiedAt": "2026-05-27T12:26:52Z",
+    "dateline": "2026-05-27 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/163174/draftkings-self-certifies-sports-event-contracts-dkex-platform",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/draftkings-dkex-platform-163177.jpg?v=3",
+    "excerpt": "DraftKings has self-certified several sports event contract products with the CFTC, while revealing the name of its in-house platform. DraftKings-owned Railbird Exchange has self-certified its first six sports event contracts with the Commodity Futures Trading",
+    "lede": "DraftKings has self-certified several sports event contract products with the CFTC, while revealing the name of its in-house platform.",
+    "body": [
+      "DraftKings has self-certified several sports event contract products with the CFTC, while revealing the name of its in-house platform.",
+      "DraftKings-owned Railbird Exchange has self-certified its first six sports event contracts with the Commodity Futures Trading Commission (CFTC), marking the first public reference to the “DKeX” branding for DraftKings’ in-house exchange platform.",
+      "The filings were submitted on May 22, with the contracts scheduled to be initially listed on May 27. Among the products self-certified were:",
+      "DraftKings acquired Railbird in October 2025 as part of its broader push into federally regulated prediction markets.",
+      "Railbird operates as a CFTC-registered designated contract market (DCM), allowing DraftKings to list and operate contracts directly through its own exchange infrastructure rather than relying on third-party exchanges.",
+      "The contracts mirror some of the most popular bet types offered by traditional sportsbooks, including moneylines, spreads, player props, and live microbetting markets."
+    ]
+  }
+}

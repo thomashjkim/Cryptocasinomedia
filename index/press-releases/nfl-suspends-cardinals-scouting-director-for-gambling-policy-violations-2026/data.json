@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nfl-suspends-cardinals-scouting-director-for-gambling-policy-violations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nfl-suspends-cardinals-scouting-director-for-gambling-policy-violations-2026/data.json",
+  "title": "NFL Suspends Cardinals Scouting Director for Gambling Policy Violations — CryptoCasinoMedia",
+  "description": "League says Gold bet on games, provided inside information on draft picks The NFL on Friday issued an indefinite suspension to a member of the Arizona Cardinals’ front office after the league learned he violated its rules on sports betting. According to the As",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/NFL_logo_1200_cropped.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nfl-suspends-cardinals-scouting-director-for-gambling-policy-violations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NFL Suspends Cardinals Scouting Director for Gambling Policy Violations",
+        "description": "League says Gold bet on games, provided inside information on draft picks The NFL on Friday issued an indefinite suspension to a member of the Arizona Cardinals’ front office after the league learned he violated its rules on sports betting. According to the As",
+        "datePublished": "2026-07-17T23:45:02Z",
+        "dateModified": "2026-07-17T23:45:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nfl-suspends-cardinals-scouting-director-for-gambling-policy-violations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/NFL_logo_1200_cropped.jpg?v=3",
+          "caption": "NFL Suspends Cardinals Scouting Director for Gambling Policy Violations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "League says Gold bet on games, provided inside information on draft picks The NFL on Friday issued an indefinite suspension to a member of the Arizona Cardinals’ front office after the league learned he violated its rules on sports betting. According to the Associated Press , Ryan Gold , the team’s director of college scouting, supplied inside information regarding the team’s picks prior to them being announced during the April draft. In addition, Gold also made parlay wagers on both NFL and college football. The league’s policy on gambling forbids all NFL personnel from wagering on any aspect of the league’s activities. Additionally, all employees, excluding players, cannot bet on any other professional, collegiate, international, or amateur sport. “Although there is no reason to believe the integrity of any NFL game was affected, the League takes any violation of the gambling policy with the utmost seriousness,” the league said in a statement. Sports betting is legal in 40 states and the District of Columbia. Of the states that license sportsbooks, about 30 of them permit wagering on the draft. However, some states limit the types of wagers available or require bettors to make their wagers prior to the draft starting.",
+        "dateline": "2026-07-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "League says Gold bet on games, provided inside information on draft picks"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NFL on Friday issued an indefinite suspension to a member of the Arizona Cardinals’ front office after the league learned he violated its rules on sports betting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NFL Suspends Cardinals Scouting Director for Gambling Policy Violations",
+            "item": "https://cryptocasinomedia.com/press-releases/nfl-suspends-cardinals-scouting-director-for-gambling-policy-violations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88921306",
+    "slug": "nfl-suspends-cardinals-scouting-director-for-gambling-policy-violations-2026",
+    "title": "NFL Suspends Cardinals Scouting Director for Gambling Policy Violations",
+    "publishedAt": "2026-07-17T23:45:02Z",
+    "modifiedAt": "2026-07-17T23:45:02Z",
+    "dateline": "2026-07-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/175613/nfl-suspends-cardinals-scouting-director-for-gambling-policy-violations",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/NFL_logo_1200_cropped.jpg?v=3",
+    "excerpt": "League says Gold bet on games, provided inside information on draft picks The NFL on Friday issued an indefinite suspension to a member of the Arizona Cardinals’ front office after the league learned he violated its rules on sports betting. According to the As",
+    "lede": "League says Gold bet on games, provided inside information on draft picks",
+    "body": [
+      "League says Gold bet on games, provided inside information on draft picks",
+      "The NFL on Friday issued an indefinite suspension to a member of the Arizona Cardinals’ front office after the league learned he violated its rules on sports betting.",
+      "According to the Associated Press , Ryan Gold , the team’s director of college scouting, supplied inside information regarding the team’s picks prior to them being announced during the April draft. In addition, Gold also made parlay wagers on both NFL and college football.",
+      "The league’s policy on gambling forbids all NFL personnel from wagering on any aspect of the league’s activities. Additionally, all employees, excluding players, cannot bet on any other professional, collegiate, international, or amateur sport.",
+      "“Although there is no reason to believe the integrity of any NFL game was affected, the League takes any violation of the gambling policy with the utmost seriousness,” the league said in a statement.",
+      "Sports betting is legal in 40 states and the District of Columbia. Of the states that license sportsbooks, about 30 of them permit wagering on the draft. However, some states limit the types of wagers available or require bettors to make their wagers prior to the draft starting."
+    ]
+  }
+}

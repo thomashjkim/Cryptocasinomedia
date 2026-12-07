@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-gaming-revenue-hits-brl6-billion-in-h1-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-gaming-revenue-hits-brl6-billion-in-h1-2026/data.json",
+  "title": "Brazil gaming revenue hits BRL6 billion in H1 — CryptoCasinoMedia",
+  "description": "The Federal Revenue Service reported that Brazilian iGaming generated an 86% increase on the amount that went into public coffers during the same period last year.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/raphael-nogueira-cerddu-jwkw-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-gaming-revenue-hits-brl6-billion-in-h1-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil gaming revenue hits BRL6 billion in H1",
+        "description": "The Federal Revenue Service reported that Brazilian iGaming generated an 86% increase on the amount that went into public coffers during the same period last year.",
+        "datePublished": "2026-07-03T09:48:22Z",
+        "dateModified": "2026-07-03T09:48:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-gaming-revenue-hits-brl6-billion-in-h1-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/raphael-nogueira-cerddu-jwkw-unsplash-scaled.jpg?v=3",
+          "caption": "Brazil gaming revenue hits BRL6 billion in H1",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The sports betting and online gaming sector continues to grow. Brazil generated BRL5.89 billion ($1.18 billion) in betting revenue from January through May 2026. During the same period in 2025 the sector generated BRL3.169 billion ($634 million). Compared to last year, growth was 85.88%. This result underscores the importance of this industry to the economy and places a great responsibility on the government. Given the executive branch’s frequent criticism of betting sites, it is up to policymakers to take this sector seriously. Tax revenue could be doubled if the government were able to bring clandestine websites into the legal framework. Or at least effectively block all illegal operations. This would encourage bettors to use licensed betting sites. The data was released by tax auditors Claudemir Malaquias and Marcelo Gomide during a presentation attended by Revenue Secretary Robinson Barreirinhas. Throughout 2025, Brazil collected BRL9.95 billion ($1.99 billion) from betting. With the results from the first five months of 2026, revenue has already exceeded the full-year figures by 60%. If the current monthly average holds, Brazil could end the year with total revenue exceeding BRL14 billion ($2.8 billion). These figures are likely to rise further, given that the World Cup is currently in a phase of high engagement among Brazilians. From the start of the tournament through 25 June, bettors had already transferred nearly BRL510 million ($102 million) to these platforms. These figures come from Klavi, a data intelligence company.",
+        "dateline": "2026-07-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The sports betting and online gaming sector continues to grow. Brazil generated BRL5.89 billion ($1.18 billion) in betting revenue from January through May 2026. During the same period in 2025 the sector generated BRL3.169 billion ($634 million). Compared to last year, growth was 85.88%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This result underscores the importance of this industry to the economy and places a great responsibility on the government. Given the executive branch’s frequent criticism of betting sites, it is up to policymakers to take this sector seriously."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil gaming revenue hits BRL6 billion in H1",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-gaming-revenue-hits-brl6-billion-in-h1-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67236797",
+    "slug": "brazil-gaming-revenue-hits-brl6-billion-in-h1-2026",
+    "title": "Brazil gaming revenue hits BRL6 billion in H1",
+    "publishedAt": "2026-07-03T09:48:22Z",
+    "modifiedAt": "2026-07-03T09:48:22Z",
+    "dateline": "2026-07-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/brazil-gaming-revenue-hits-brl6-billion-in-h1/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/raphael-nogueira-cerddu-jwkw-unsplash-scaled.jpg?v=3",
+    "excerpt": "The Federal Revenue Service reported that Brazilian iGaming generated an 86% increase on the amount that went into public coffers during the same period last year.",
+    "lede": "The sports betting and online gaming sector continues to grow. Brazil generated BRL5.89 billion ($1.18 billion) in betting revenue from January through May 2026. During the same period in 2025 the sector generated BRL3.169 billion ($634 million). Compared to last year, growth was 85.88%.",
+    "body": [
+      "The sports betting and online gaming sector continues to grow. Brazil generated BRL5.89 billion ($1.18 billion) in betting revenue from January through May 2026. During the same period in 2025 the sector generated BRL3.169 billion ($634 million). Compared to last year, growth was 85.88%.",
+      "This result underscores the importance of this industry to the economy and places a great responsibility on the government. Given the executive branch’s frequent criticism of betting sites, it is up to policymakers to take this sector seriously.",
+      "Tax revenue could be doubled if the government were able to bring clandestine websites into the legal framework. Or at least effectively block all illegal operations. This would encourage bettors to use licensed betting sites.",
+      "The data was released by tax auditors Claudemir Malaquias and Marcelo Gomide during a presentation attended by Revenue Secretary Robinson Barreirinhas.",
+      "Throughout 2025, Brazil collected BRL9.95 billion ($1.99 billion) from betting. With the results from the first five months of 2026, revenue has already exceeded the full-year figures by 60%.",
+      "If the current monthly average holds, Brazil could end the year with total revenue exceeding BRL14 billion ($2.8 billion). These figures are likely to rise further, given that the World Cup is currently in a phase of high engagement among Brazilians. From the start of the tournament through 25 June, bettors had already transferred nearly BRL510 million ($102 million) to these platforms. These figures come from Klavi, a data intelligence company."
+    ]
+  }
+}

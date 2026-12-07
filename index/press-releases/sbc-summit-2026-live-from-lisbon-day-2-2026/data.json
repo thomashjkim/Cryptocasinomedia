@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-live-from-lisbon-day-2-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-live-from-lisbon-day-2-2026/data.json",
+  "title": "SBC Summit 2026: live from Lisbon Day 2 — CryptoCasinoMedia",
+  "description": "The SBC News team are live on the ground for the second day of the SBC Summit. Stay tuned to this blog for the latest updates from the SBC News team on the ground at Lisbon – Ted Orme-Claye, Patrick Killeen and Ted Menmuir – as well as our colleagues at iGamin",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/entrance-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-live-from-lisbon-day-2-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit 2026: live from Lisbon Day 2",
+        "description": "The SBC News team are live on the ground for the second day of the SBC Summit. Stay tuned to this blog for the latest updates from the SBC News team on the ground at Lisbon – Ted Orme-Claye, Patrick Killeen and Ted Menmuir – as well as our colleagues at iGamin",
+        "datePublished": "2026-09-30T15:29:00Z",
+        "dateModified": "2026-09-30T15:29:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-live-from-lisbon-day-2-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/entrance-2.jpg?v=3",
+          "caption": "SBC Summit 2026: live from Lisbon Day 2",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The SBC News team are live on the ground for the second day of the SBC Summit. Stay tuned to this blog for the latest updates from the SBC News team on the ground at Lisbon – Ted Orme-Claye , Patrick Killeen and Ted Menmuir – as well as our colleagues at iGaming Expert . And that’s the end of our coverage of day two of the SBC Summit 2026. Come back to tomorrow for live coverage of the thrid and final day. Kirsi Lagus , Chief Product Officer of Veikkaus , says that lottery operators must propose the customer journey above all else if they want to be successful in the modern, digital ecosystem. “If you are not already building the customer journeys, you are already too late,” she says. “My advice to anybody would be instead of focusing on products, focus on customer journeys. That will be the key to success, putting the customers first.” Lotteries across the world are having to adjust their operations to the demands of the modern digital age. Veikkaus has been particularly enthusiastic about this, and the firm has even entered the B2B realm of the IGaming industry via its Fennica subsidiary.",
+        "dateline": "2026-09-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The SBC News team are live on the ground for the second day of the SBC Summit. Stay tuned to this blog for the latest updates from the SBC News team on the ground at Lisbon – Ted Orme-Claye , Patrick Killeen and Ted Menmuir – as well as our colleagues at iGaming Expert ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "And that’s the end of our coverage of day two of the SBC Summit 2026. Come back to tomorrow for live coverage of the thrid and final day."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit 2026: live from Lisbon Day 2",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-2026-live-from-lisbon-day-2-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14497905",
+    "slug": "sbc-summit-2026-live-from-lisbon-day-2-2026",
+    "title": "SBC Summit 2026: live from Lisbon Day 2",
+    "publishedAt": "2026-09-30T15:29:00Z",
+    "modifiedAt": "2026-09-30T15:29:00Z",
+    "dateline": "2026-09-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/2026/09/30/sbc-summit-lisbon-portugal/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/entrance-2.jpg?v=3",
+    "excerpt": "The SBC News team are live on the ground for the second day of the SBC Summit. Stay tuned to this blog for the latest updates from the SBC News team on the ground at Lisbon – Ted Orme-Claye, Patrick Killeen and Ted Menmuir – as well as our colleagues at iGamin",
+    "lede": "The SBC News team are live on the ground for the second day of the SBC Summit. Stay tuned to this blog for the latest updates from the SBC News team on the ground at Lisbon – Ted Orme-Claye , Patrick Killeen and Ted Menmuir – as well as our colleagues at iGaming Expert .",
+    "body": [
+      "The SBC News team are live on the ground for the second day of the SBC Summit. Stay tuned to this blog for the latest updates from the SBC News team on the ground at Lisbon – Ted Orme-Claye , Patrick Killeen and Ted Menmuir – as well as our colleagues at iGaming Expert .",
+      "And that’s the end of our coverage of day two of the SBC Summit 2026. Come back to tomorrow for live coverage of the thrid and final day.",
+      "Kirsi Lagus , Chief Product Officer of Veikkaus , says that lottery operators must propose the customer journey above all else if they want to be successful in the modern, digital ecosystem.",
+      "“If you are not already building the customer journeys, you are already too late,” she says.",
+      "“My advice to anybody would be instead of focusing on products, focus on customer journeys. That will be the key to success, putting the customers first.”",
+      "Lotteries across the world are having to adjust their operations to the demands of the modern digital age. Veikkaus has been particularly enthusiastic about this, and the firm has even entered the B2B realm of the IGaming industry via its Fennica subsidiary."
+    ]
+  }
+}

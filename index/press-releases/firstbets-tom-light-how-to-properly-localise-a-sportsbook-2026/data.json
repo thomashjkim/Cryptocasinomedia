@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-how-to-properly-localise-a-sportsbook-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-how-to-properly-localise-a-sportsbook-2026/data.json",
+  "title": "FIRST.bet’s Tom Light: how to properly localise a sportsbook — CryptoCasinoMedia",
+  "description": "Tom Light, CEO at FIRST.bet, explores localisation in the sportsbook sector, explains why not everyone is localising properly, and looks at what FIRST.bet’s operations in LatAm can teach operators about effectively reaching local audiences. Localisation is one",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-how-to-properly-localise-a-sportsbook-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FIRST.bet’s Tom Light: how to properly localise a sportsbook",
+        "description": "Tom Light, CEO at FIRST.bet, explores localisation in the sportsbook sector, explains why not everyone is localising properly, and looks at what FIRST.bet’s operations in LatAm can teach operators about effectively reaching local audiences. Localisation is one",
+        "datePublished": "2026-09-07T10:35:22Z",
+        "dateModified": "2026-09-07T10:35:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-how-to-properly-localise-a-sportsbook-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+          "caption": "FIRST.bet’s Tom Light: how to properly localise a sportsbook",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tom Light, CEO at FIRST.bet , explores localisation in the sportsbook sector, explains why not everyone is localising properly, and looks at what FIRST.bet’s operations in LatAm can teach operators about effectively reaching local audiences. Localisation is one of the most overused words in iGaming. Everybody says it matters. Everybody claims to do it. But in practice, a lot of the industry still treats localisation as surface work. Translate the product, adjust the homepage, add local payments, change a few campaigns, and call it market-ready. That is not localisation. That is adaptation at the edges. Real localisation goes much deeper than that. It shapes how the sportsbook behaves in the market, not just how it looks. It affects what players see first, how quickly they understand the product, which sports and markets feel relevant, how live betting flows, how promotions are framed, how the front end responds to local habits, and how much of the experience actually feels natural rather than imported.",
+        "dateline": "2026-09-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tom Light, CEO at FIRST.bet , explores localisation in the sportsbook sector, explains why not everyone is localising properly, and looks at what FIRST.bet’s operations in LatAm can teach operators about effectively reaching local audiences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Everybody says it matters. Everybody claims to do it. But in practice, a lot of the industry still treats localisation as surface work. Translate the product, adjust the homepage, add local payments, change a few campaigns, and call it market-ready."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FIRST.bet’s Tom Light: how to properly localise a sportsbook",
+            "item": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-how-to-properly-localise-a-sportsbook-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15394141",
+    "slug": "firstbets-tom-light-how-to-properly-localise-a-sportsbook-2026",
+    "title": "FIRST.bet’s Tom Light: how to properly localise a sportsbook",
+    "publishedAt": "2026-09-07T10:35:22Z",
+    "modifiedAt": "2026-09-07T10:35:22Z",
+    "dateline": "2026-09-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/09/07/first-bet-tom-light-localise-sportsbook/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+    "excerpt": "Tom Light, CEO at FIRST.bet, explores localisation in the sportsbook sector, explains why not everyone is localising properly, and looks at what FIRST.bet’s operations in LatAm can teach operators about effectively reaching local audiences. Localisation is one",
+    "lede": "Tom Light, CEO at FIRST.bet , explores localisation in the sportsbook sector, explains why not everyone is localising properly, and looks at what FIRST.bet’s operations in LatAm can teach operators about effectively reaching local audiences.",
+    "body": [
+      "Tom Light, CEO at FIRST.bet , explores localisation in the sportsbook sector, explains why not everyone is localising properly, and looks at what FIRST.bet’s operations in LatAm can teach operators about effectively reaching local audiences.",
+      "Localisation is one of the most overused words in iGaming.",
+      "Everybody says it matters. Everybody claims to do it. But in practice, a lot of the industry still treats localisation as surface work. Translate the product, adjust the homepage, add local payments, change a few campaigns, and call it market-ready.",
+      "That is not localisation. That is adaptation at the edges.",
+      "Real localisation goes much deeper than that.",
+      "It shapes how the sportsbook behaves in the market, not just how it looks. It affects what players see first, how quickly they understand the product, which sports and markets feel relevant, how live betting flows, how promotions are framed, how the front end responds to local habits, and how much of the experience actually feels natural rather than imported."
+    ]
+  }
+}

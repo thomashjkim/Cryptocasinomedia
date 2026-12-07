@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-privacy-security-paradox-architecting-risk-engines-for-high-risk-digital-p-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-privacy-security-paradox-architecting-risk-engines-for-high-risk-digital-p-2026/data.json",
+  "title": "The privacy-security paradox: Architecting risk engines for high-risk digital platforms, according to Frogo — CryptoCasinoMedia",
+  "description": "Volodymyr Todurov, CEO at Frogo, examines how privacy-first risk engines can combat fraud without increasing data exposure.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Frogo-Solving-the-privacy-security-paradoz-in-risk-engineering.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-privacy-security-paradox-architecting-risk-engines-for-high-risk-digital-p-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The privacy-security paradox: Architecting risk engines for high-risk digital platforms, according to Frogo",
+        "description": "Volodymyr Todurov, CEO at Frogo, examines how privacy-first risk engines can combat fraud without increasing data exposure.",
+        "datePublished": "2026-09-25T06:41:39Z",
+        "dateModified": "2026-09-25T06:41:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-privacy-security-paradox-architecting-risk-engines-for-high-risk-digital-p-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Frogo-Solving-the-privacy-security-paradoz-in-risk-engineering.jpg?v=3",
+          "caption": "The privacy-security paradox: Architecting risk engines for high-risk digital platforms, according to Frogo",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Volodymyr Todurov, CEO at Frogo, examines how privacy-first risk engines can combat fraud without increasing data exposure. Opinion.- As high-risk digital platforms – from cross-border FinTechs to global Web3 marketplaces – scale, risk engineering teams face an inherent dilemma. To catch sophisticated fraudsters before margins are eroded, risk engines demand rich, low-latency operational data. Yet, as regulatory frameworks tighten around global data governance, every byte of collected personal data becomes a major liability. For years, the industry relied on a brute-force approach to risk mitigation: collect as much user data as possible, centralise it and run broad heuristic queries. Today, that playbook is broken. Modern fraud vectors execute post-identity verification (post-KYC) using automated tooling, proxy networks and anti-detect environments. Simultaneously, data privacy laws impose heavy penalties on invasive tracking. High-volume platforms are no longer just asking if a risk engine works. They are asking: Where does our operational data actually land, who holds the decryption keys and how is our intelligence isolated from external noise and group-level exposure? Solving this requires shifting the architecture of fraud detection – moving away from identity scraping and towards privacy-first device telemetry and strict structural cloud isolation. When a risk vendor scoops up raw user profiles or unhashed identifiers, the platform essentially surrenders its core asset and inherits the vendor’s vulnerability surface.",
+        "dateline": "2026-09-25 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Volodymyr Todurov, CEO at Frogo, examines how privacy-first risk engines can combat fraud without increasing data exposure."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Opinion.- As high-risk digital platforms – from cross-border FinTechs to global Web3 marketplaces – scale, risk engineering teams face an inherent dilemma. To catch sophisticated fraudsters before margins are eroded, risk engines demand rich, low-latency operational data. Yet, as regulatory frameworks tighten around global data governance, every byte of collected personal data becomes a major liability."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The privacy-security paradox: Architecting risk engines for high-risk digital platforms, according to Frogo",
+            "item": "https://cryptocasinomedia.com/press-releases/the-privacy-security-paradox-architecting-risk-engines-for-high-risk-digital-p-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68425799",
+    "slug": "the-privacy-security-paradox-architecting-risk-engines-for-high-risk-digital-p-2026",
+    "title": "The privacy-security paradox: Architecting risk engines for high-risk digital platforms, according to Frogo",
+    "publishedAt": "2026-09-25T06:41:39Z",
+    "modifiedAt": "2026-09-25T06:41:39Z",
+    "dateline": "2026-09-25 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/privacy-first-fraud-detection-risk-engines",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Frogo-Solving-the-privacy-security-paradoz-in-risk-engineering.jpg?v=3",
+    "excerpt": "Volodymyr Todurov, CEO at Frogo, examines how privacy-first risk engines can combat fraud without increasing data exposure.",
+    "lede": "Volodymyr Todurov, CEO at Frogo, examines how privacy-first risk engines can combat fraud without increasing data exposure.",
+    "body": [
+      "Volodymyr Todurov, CEO at Frogo, examines how privacy-first risk engines can combat fraud without increasing data exposure.",
+      "Opinion.- As high-risk digital platforms – from cross-border FinTechs to global Web3 marketplaces – scale, risk engineering teams face an inherent dilemma. To catch sophisticated fraudsters before margins are eroded, risk engines demand rich, low-latency operational data. Yet, as regulatory frameworks tighten around global data governance, every byte of collected personal data becomes a major liability.",
+      "For years, the industry relied on a brute-force approach to risk mitigation: collect as much user data as possible, centralise it and run broad heuristic queries. Today, that playbook is broken. Modern fraud vectors execute post-identity verification (post-KYC) using automated tooling, proxy networks and anti-detect environments. Simultaneously, data privacy laws impose heavy penalties on invasive tracking.",
+      "High-volume platforms are no longer just asking if a risk engine works. They are asking: Where does our operational data actually land, who holds the decryption keys and how is our intelligence isolated from external noise and group-level exposure?",
+      "Solving this requires shifting the architecture of fraud detection – moving away from identity scraping and towards privacy-first device telemetry and strict structural cloud isolation.",
+      "When a risk vendor scoops up raw user profiles or unhashed identifiers, the platform essentially surrenders its core asset and inherits the vendor’s vulnerability surface."
+    ]
+  }
+}

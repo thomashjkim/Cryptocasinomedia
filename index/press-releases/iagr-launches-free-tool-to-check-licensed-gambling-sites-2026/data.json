@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iagr-launches-free-tool-to-check-licensed-gambling-sites-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iagr-launches-free-tool-to-check-licensed-gambling-sites-2026/data.json",
+  "title": "IAGR launches free tool to check licensed gambling sites — CryptoCasinoMedia",
+  "description": "The launch will coincide with IAGR’s first Illegal Gambling Awareness Week.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/a0bdc59d-607c-4544-8ff0-818d14acd83d.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iagr-launches-free-tool-to-check-licensed-gambling-sites-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "IAGR launches free tool to check licensed gambling sites",
+        "description": "The launch will coincide with IAGR’s first Illegal Gambling Awareness Week.",
+        "datePublished": "2026-10-28T00:00:56Z",
+        "dateModified": "2026-10-28T00:00:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iagr-launches-free-tool-to-check-licensed-gambling-sites-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/a0bdc59d-607c-4544-8ff0-818d14acd83d.jpg?v=3",
+          "caption": "IAGR launches free tool to check licensed gambling sites",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The launch will coincide with IAGR’s first Illegal Gambling Awareness Week. The International Association of Gaming Regulators (IAGR) will hold its first Illegal Gambling Awareness Week from November 9 to 13 2026, bringing together regulators to raise awareness of the risks associated with unlicensed online gambling. Announced during a briefing at IAGR’s Annual Conference in Lima, the initiative will coordinate consumer communications across member jurisdictions. The aim is to encourage players to verify whether a gambling website is licensed in the jurisdiction where a player intends to play. R&R Partners , an independent marketing and communications agency, has developed the initiative’s creative concept and materials. A package will be available to IAGR members on November 6 with 30-second and 15-second videos, social media content, a draft press release and talking points in English and Spanish . Participating regulators will be able to adapt the materials with their own branding, publish content throughout the campaign week, issue local announcements and arrange media interviews. Consumer protection bodies and responsible gambling organisations are also being encouraged to take part. “By coordinating our consumer communications, we can help more people understand why local licensing matters and where to find reliable information before they engage with an operator,” said IAGR President Ben Haden . The campaign includes the launch of CheckBeforeYouPlay.org , a free online tool from Sharp Vision, a Paris-based regulatory technology company that helps gambling regulators monitor markets and identify unlicensed operators. Launching on November 9, the tool will allow users to enter a gambling website’s URL and check available licensing information across participating IAGR member jurisdictions. It will draw on regulatory records and other verified public sources.",
+        "dateline": "2026-10-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The launch will coincide with IAGR’s first Illegal Gambling Awareness Week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The International Association of Gaming Regulators (IAGR) will hold its first Illegal Gambling Awareness Week from November 9 to 13 2026, bringing together regulators to raise awareness of the risks associated with unlicensed online gambling. Announced during a briefing at IAGR’s Annual Conference in Lima, the initiative will coordinate consumer communications across member jurisdictions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "IAGR launches free tool to check licensed gambling sites",
+            "item": "https://cryptocasinomedia.com/press-releases/iagr-launches-free-tool-to-check-licensed-gambling-sites-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45159175",
+    "slug": "iagr-launches-free-tool-to-check-licensed-gambling-sites-2026",
+    "title": "IAGR launches free tool to check licensed gambling sites",
+    "publishedAt": "2026-10-28T00:00:56Z",
+    "modifiedAt": "2026-10-28T00:00:56Z",
+    "dateline": "2026-10-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/iagr-illegal-gambling-awareness-week",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/a0bdc59d-607c-4544-8ff0-818d14acd83d.jpg?v=3",
+    "excerpt": "The launch will coincide with IAGR’s first Illegal Gambling Awareness Week.",
+    "lede": "The launch will coincide with IAGR’s first Illegal Gambling Awareness Week.",
+    "body": [
+      "The launch will coincide with IAGR’s first Illegal Gambling Awareness Week.",
+      "The International Association of Gaming Regulators (IAGR) will hold its first Illegal Gambling Awareness Week from November 9 to 13 2026, bringing together regulators to raise awareness of the risks associated with unlicensed online gambling. Announced during a briefing at IAGR’s Annual Conference in Lima, the initiative will coordinate consumer communications across member jurisdictions.",
+      "The aim is to encourage players to verify whether a gambling website is licensed in the jurisdiction where a player intends to play. R&R Partners , an independent marketing and communications agency, has developed the initiative’s creative concept and materials. A package will be available to IAGR members on November 6 with 30-second and 15-second videos, social media content, a draft press release and talking points in English and Spanish .",
+      "Participating regulators will be able to adapt the materials with their own branding, publish content throughout the campaign week, issue local announcements and arrange media interviews. Consumer protection bodies and responsible gambling organisations are also being encouraged to take part.",
+      "“By coordinating our consumer communications, we can help more people understand why local licensing matters and where to find reliable information before they engage with an operator,” said IAGR President Ben Haden .",
+      "The campaign includes the launch of CheckBeforeYouPlay.org , a free online tool from Sharp Vision, a Paris-based regulatory technology company that helps gambling regulators monitor markets and identify unlicensed operators. Launching on November 9, the tool will allow users to enter a gambling website’s URL and check available licensing information across participating IAGR member jurisdictions. It will draw on regulatory records and other verified public sources."
+    ]
+  }
+}

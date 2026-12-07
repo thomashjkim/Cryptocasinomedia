@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nba-signs-mou-with-cftc-and-partners-with-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nba-signs-mou-with-cftc-and-partners-with-prediction-markets-2026/data.json",
+  "title": "NBA signs MOU with CFTC and partners with prediction markets — CryptoCasinoMedia",
+  "description": "A week into the 2026-27 season, the NBA is getting off the sidelines with regard to prediction markets.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Basketball_0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nba-signs-mou-with-cftc-and-partners-with-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NBA signs MOU with CFTC and partners with prediction markets",
+        "description": "A week into the 2026-27 season, the NBA is getting off the sidelines with regard to prediction markets.",
+        "datePublished": "2026-10-26T22:35:14Z",
+        "dateModified": "2026-10-26T22:35:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nba-signs-mou-with-cftc-and-partners-with-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Basketball_0.jpg?v=3",
+          "caption": "NBA signs MOU with CFTC and partners with prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The NBA has become the latest major US sports league to make a foray into prediction markets, according to a Monday release that announced a memorandum of understanding with the Commodity Futures Trading Commission and named Kalshi and Polymarket as the league’s “Preferred Prediction Market Exchanges”. Integrity protections for NBA-related contract markets were a key concern for the league, which kicked off its 82nd season last week. The partnerships with Kalshi and Polymarket establish “significant integrity protections”, including “limitations on permissible markets, affirmative prohibitions on trading NBA event contracts by league and team personnel, and information-sharing obligations relating to investigations and suspicious trading”, the NBA’s statement said. As preferred partners, Kalshi and Polymarket will receive access to NBA IP, marketing rights in the US and official data feeds from Sportradar, the league’s data distribution partner. Notably, the NBA also said it is expanding its existing partnership with DraftKings “to include prediction markets and nationwide promotion”. Expanded partnerships with the NBA’s other existing sports betting partners are expected to be announced “in the coming weeks”, the release said. These expanded partnerships will include additional prediction-specific integrity obligations that are consistent with the league’s “latest sports betting restrictions”, which is a reference to a series of betting market prohibitions that the NBA outlined for its sports betting partners prior to the start of the season. Scott Kaufman-Ross, the NBA’s head of media distribution and partnerships, said in a statement that protecting league integrity was its “top priority”. Forging prediction market partnerships and establishing the MOU with the CFTC were important steps in “establishing a framework that creates new opportunities to engage our fans”, he said. Over the last year, several major US leagues and events have joined forces with prediction market operators. Polymarket is partnered with MLB, the UFC and MLS, while Kalshi and Polymarket share partnerships with the NHL and now the NBA. Monday is a rare “sports equinox”, in which all four major leagues – NFL, NBA, MLB and NHL – are active on the same day.",
+        "dateline": "2026-10-26 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NBA has become the latest major US sports league to make a foray into prediction markets, according to a Monday release that announced a memorandum of understanding with the Commodity Futures Trading Commission and named Kalshi and Polymarket as the league’s “Preferred Prediction Market Exchanges”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Integrity protections for NBA-related contract markets were a key concern for the league, which kicked off its 82nd season last week. The partnerships with Kalshi and Polymarket establish “significant integrity protections”, including “limitations on permissible markets, affirmative prohibitions on trading NBA event contracts by league and team personnel, and information-sharing obligations relating to investigations and suspicious trading”, the NBA’s statement said."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NBA signs MOU with CFTC and partners with prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/nba-signs-mou-with-cftc-and-partners-with-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22089872",
+    "slug": "nba-signs-mou-with-cftc-and-partners-with-prediction-markets-2026",
+    "title": "NBA signs MOU with CFTC and partners with prediction markets",
+    "publishedAt": "2026-10-26T22:35:14Z",
+    "modifiedAt": "2026-10-26T22:35:14Z",
+    "dateline": "2026-10-26 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/nba-prediction-markets-cftc-deal-october-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Basketball_0.jpg?v=3",
+    "excerpt": "A week into the 2026-27 season, the NBA is getting off the sidelines with regard to prediction markets.",
+    "lede": "The NBA has become the latest major US sports league to make a foray into prediction markets, according to a Monday release that announced a memorandum of understanding with the Commodity Futures Trading Commission and named Kalshi and Polymarket as the league’s “Preferred Prediction Market Exchanges”.",
+    "body": [
+      "The NBA has become the latest major US sports league to make a foray into prediction markets, according to a Monday release that announced a memorandum of understanding with the Commodity Futures Trading Commission and named Kalshi and Polymarket as the league’s “Preferred Prediction Market Exchanges”.",
+      "Integrity protections for NBA-related contract markets were a key concern for the league, which kicked off its 82nd season last week. The partnerships with Kalshi and Polymarket establish “significant integrity protections”, including “limitations on permissible markets, affirmative prohibitions on trading NBA event contracts by league and team personnel, and information-sharing obligations relating to investigations and suspicious trading”, the NBA’s statement said.",
+      "As preferred partners, Kalshi and Polymarket will receive access to NBA IP, marketing rights in the US and official data feeds from Sportradar, the league’s data distribution partner. Notably, the NBA also said it is expanding its existing partnership with DraftKings “to include prediction markets and nationwide promotion”. Expanded partnerships with the NBA’s other existing sports betting partners are expected to be announced “in the coming weeks”, the release said.",
+      "These expanded partnerships will include additional prediction-specific integrity obligations that are consistent with the league’s “latest sports betting restrictions”, which is a reference to a series of betting market prohibitions that the NBA outlined for its sports betting partners prior to the start of the season.",
+      "Scott Kaufman-Ross, the NBA’s head of media distribution and partnerships, said in a statement that protecting league integrity was its “top priority”. Forging prediction market partnerships and establishing the MOU with the CFTC were important steps in “establishing a framework that creates new opportunities to engage our fans”, he said.",
+      "Over the last year, several major US leagues and events have joined forces with prediction market operators. Polymarket is partnered with MLB, the UFC and MLS, while Kalshi and Polymarket share partnerships with the NHL and now the NBA. Monday is a rare “sports equinox”, in which all four major leagues – NFL, NBA, MLB and NHL – are active on the same day."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/meet-the-invisible-sportsbook-powering-the-prediction-market-boom-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/meet-the-invisible-sportsbook-powering-the-prediction-market-boom-2026/data.json",
+  "title": "Meet the invisible sportsbook powering the prediction market boom — CryptoCasinoMedia",
+  "description": "Prediction exchanges promise peer-to-peer markets, but professional firms are increasingly responsible for pricing the bets, supplying the liquidity and taking the other side of retail trades.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/bernard-marantelli-colossus-bets-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/meet-the-invisible-sportsbook-powering-the-prediction-market-boom-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Meet the invisible sportsbook powering the prediction market boom",
+        "description": "Prediction exchanges promise peer-to-peer markets, but professional firms are increasingly responsible for pricing the bets, supplying the liquidity and taking the other side of retail trades.",
+        "datePublished": "2026-09-02T10:30:42Z",
+        "dateModified": "2026-09-02T10:30:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/meet-the-invisible-sportsbook-powering-the-prediction-market-boom-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/bernard-marantelli-colossus-bets-scaled.jpg?v=3",
+          "caption": "Meet the invisible sportsbook powering the prediction market boom",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Strip away the language of contracts, order books and event trading and Bernard Marantelli has a blunt description of what is happening inside US sports prediction markets. “Kalshi is a sportsbook that’s just not allowed to have an in-house risk team,” says the founder of White Swan Data, one of the specialist firms now making markets on prediction exchanges. The difference is all about the risk function. A sportsbook employs traders to price bets and manage its exposure. An exchange provides an API through which firms compete to quote prices and supply liquidity. “Here’s an API. Bernard and 88 other people can market-make all these request-for-quotes (RFQs),” Marantelli says. “Some people might come in and just do esports because they’re esports experts. Others do everything. Some focus on same-game parlays. But it’s a sportsbook.” The institutional layer is largely invisible to customers presented with a P2P proposition. Retail users may technically trade against one another, but the depth required by a mass-market product cannot be supplied by occasional customers alone. Professional firms must be prepared to quote continuously and commit substantial capital. Marantelli says the London-based White Swan is a significant market maker on several secondary exchanges, accounting for as much as 40% of activity on some platforms. Its particular focus is the RFQ, parlay market. “Just better margins,” he says of that decision. “I think it’s more defendable. It’s the area that fewer people can do well. So I think it’s more defendable margin, more ability to get long-term contracts and beneficial positions.”",
+        "dateline": "2026-09-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Strip away the language of contracts, order books and event trading and Bernard Marantelli has a blunt description of what is happening inside US sports prediction markets. “Kalshi is a sportsbook that’s just not allowed to have an in-house risk team,” says the founder of White Swan Data, one of the specialist firms now making markets on prediction exchanges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The difference is all about the risk function. A sportsbook employs traders to price bets and manage its exposure. An exchange provides an API through which firms compete to quote prices and supply liquidity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Meet the invisible sportsbook powering the prediction market boom",
+            "item": "https://cryptocasinomedia.com/press-releases/meet-the-invisible-sportsbook-powering-the-prediction-market-boom-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16493440",
+    "slug": "meet-the-invisible-sportsbook-powering-the-prediction-market-boom-2026",
+    "title": "Meet the invisible sportsbook powering the prediction market boom",
+    "publishedAt": "2026-09-02T10:30:42Z",
+    "modifiedAt": "2026-09-02T10:30:42Z",
+    "dateline": "2026-09-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/meet-sportsboo-white-swan-prediction-market/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/bernard-marantelli-colossus-bets-scaled.jpg?v=3",
+    "excerpt": "Prediction exchanges promise peer-to-peer markets, but professional firms are increasingly responsible for pricing the bets, supplying the liquidity and taking the other side of retail trades.",
+    "lede": "Strip away the language of contracts, order books and event trading and Bernard Marantelli has a blunt description of what is happening inside US sports prediction markets. “Kalshi is a sportsbook that’s just not allowed to have an in-house risk team,” says the founder of White Swan Data, one of the specialist firms now making markets on prediction exchanges.",
+    "body": [
+      "Strip away the language of contracts, order books and event trading and Bernard Marantelli has a blunt description of what is happening inside US sports prediction markets. “Kalshi is a sportsbook that’s just not allowed to have an in-house risk team,” says the founder of White Swan Data, one of the specialist firms now making markets on prediction exchanges.",
+      "The difference is all about the risk function. A sportsbook employs traders to price bets and manage its exposure. An exchange provides an API through which firms compete to quote prices and supply liquidity.",
+      "“Here’s an API. Bernard and 88 other people can market-make all these request-for-quotes (RFQs),” Marantelli says. “Some people might come in and just do esports because they’re esports experts. Others do everything. Some focus on same-game parlays. But it’s a sportsbook.”",
+      "The institutional layer is largely invisible to customers presented with a P2P proposition. Retail users may technically trade against one another, but the depth required by a mass-market product cannot be supplied by occasional customers alone. Professional firms must be prepared to quote continuously and commit substantial capital.",
+      "Marantelli says the London-based White Swan is a significant market maker on several secondary exchanges, accounting for as much as 40% of activity on some platforms. Its particular focus is the RFQ, parlay market.",
+      "“Just better margins,” he says of that decision. “I think it’s more defendable. It’s the area that fewer people can do well. So I think it’s more defendable margin, more ability to get long-term contracts and beneficial positions.”"
+    ]
+  }
+}

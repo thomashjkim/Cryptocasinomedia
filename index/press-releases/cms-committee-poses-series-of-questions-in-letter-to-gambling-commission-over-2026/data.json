@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cms-committee-poses-series-of-questions-in-letter-to-gambling-commission-over-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cms-committee-poses-series-of-questions-in-letter-to-gambling-commission-over-2026/data.json",
+  "title": "CMS Committee poses series of questions in letter to Gambling Commission over FRAs decision — CryptoCasinoMedia",
+  "description": "The Culture, Media and Sport (CMS) Committee has written to the Gambling Commission regarding the latter’s decision to go ahead with Financial Risk Assessments (FRAs). It is the latest in a series of unwinding events which have followed the Commission’s FRA re",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/writing-letter.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cms-committee-poses-series-of-questions-in-letter-to-gambling-commission-over-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CMS Committee poses series of questions in letter to Gambling Commission over FRAs decision",
+        "description": "The Culture, Media and Sport (CMS) Committee has written to the Gambling Commission regarding the latter’s decision to go ahead with Financial Risk Assessments (FRAs). It is the latest in a series of unwinding events which have followed the Commission’s FRA re",
+        "datePublished": "2026-07-10T15:48:06Z",
+        "dateModified": "2026-07-10T15:48:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cms-committee-poses-series-of-questions-in-letter-to-gambling-commission-over-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/writing-letter.jpg?v=3",
+          "caption": "CMS Committee poses series of questions in letter to Gambling Commission over FRAs decision",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Culture, Media and Sport (CMS) Committee has written to the Gambling Commission regarding the latter’s decision to go ahead with Financial Risk Assessments (FRAs) . It is the latest in a series of unwinding events which have followed the Commission’s FRA revelations on Tuesday morning. The Commission and Department of Culture, Media and Sport (DCMS) have both faced criticism from horse racing representatives and from Conservative MPs for not taking the issue to parliament. CMS Committee Chair, Dame Caroline Dinenage MP , set out five key questions in a letter addressed to Sarah Gardner , Acting Chief Executive Officer of the Gambling Commission. 1. Will the Commission publish the full dataset, evidence base and methodology that informed its decision to proceed with Financial Risk Assessments and to determine the proposed thresholds? 2. The Commission has stated that Financial Risk Assessments should reduce the need for document checks for most consumers. Can you provide an estimate of whether these changes will result in more or fewer recreational bettors being asked to provide documents or other financial information, compared with existing arrangements?",
+        "dateline": "2026-07-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Culture, Media and Sport (CMS) Committee has written to the Gambling Commission regarding the latter’s decision to go ahead with Financial Risk Assessments (FRAs) ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the latest in a series of unwinding events which have followed the Commission’s FRA revelations on Tuesday morning."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CMS Committee poses series of questions in letter to Gambling Commission over FRAs decision",
+            "item": "https://cryptocasinomedia.com/press-releases/cms-committee-poses-series-of-questions-in-letter-to-gambling-commission-over-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62786437",
+    "slug": "cms-committee-poses-series-of-questions-in-letter-to-gambling-commission-over-2026",
+    "title": "CMS Committee poses series of questions in letter to Gambling Commission over FRAs decision",
+    "publishedAt": "2026-07-10T15:48:06Z",
+    "modifiedAt": "2026-07-10T15:48:06Z",
+    "dateline": "2026-07-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/07/10/cms-committee-questions-gambling-commissions-fras/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/writing-letter.jpg?v=3",
+    "excerpt": "The Culture, Media and Sport (CMS) Committee has written to the Gambling Commission regarding the latter’s decision to go ahead with Financial Risk Assessments (FRAs). It is the latest in a series of unwinding events which have followed the Commission’s FRA re",
+    "lede": "The Culture, Media and Sport (CMS) Committee has written to the Gambling Commission regarding the latter’s decision to go ahead with Financial Risk Assessments (FRAs) .",
+    "body": [
+      "The Culture, Media and Sport (CMS) Committee has written to the Gambling Commission regarding the latter’s decision to go ahead with Financial Risk Assessments (FRAs) .",
+      "It is the latest in a series of unwinding events which have followed the Commission’s FRA revelations on Tuesday morning.",
+      "The Commission and Department of Culture, Media and Sport (DCMS) have both faced criticism from horse racing representatives and from Conservative MPs for not taking the issue to parliament.",
+      "CMS Committee Chair, Dame Caroline Dinenage MP , set out five key questions in a letter addressed to Sarah Gardner , Acting Chief Executive Officer of the Gambling Commission.",
+      "1. Will the Commission publish the full dataset, evidence base and methodology that informed its decision to proceed with Financial Risk Assessments and to determine the proposed thresholds?",
+      "2. The Commission has stated that Financial Risk Assessments should reduce the need for document checks for most consumers. Can you provide an estimate of whether these changes will result in more or fewer recreational bettors being asked to provide documents or other financial information, compared with existing arrangements?"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-tech-providers-behind-the-prediction-markets-boom-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-tech-providers-behind-the-prediction-markets-boom-2026/data.json",
+  "title": "The tech providers behind the prediction markets boom — CryptoCasinoMedia",
+  "description": "As prediction markets scale, a fast-growing infrastructure industry is supplying the data, liquidity and technology needed to keep contracts trading. But there are still notable gaps in the systems.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/12/tennis-5782695_1920.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-tech-providers-behind-the-prediction-markets-boom-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The tech providers behind the prediction markets boom",
+        "description": "As prediction markets scale, a fast-growing infrastructure industry is supplying the data, liquidity and technology needed to keep contracts trading. But there are still notable gaps in the systems.",
+        "datePublished": "2026-09-18T09:17:04Z",
+        "dateModified": "2026-09-18T09:17:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-tech-providers-behind-the-prediction-markets-boom-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/12/tennis-5782695_1920.jpg?v=3",
+          "caption": "The tech providers behind the prediction markets boom",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The consumer battle in prediction markets is increasingly visible. Kalshi, Polymarket and newer entrants are expanding their sports products, while DraftKings, Flutter, Robinhood and a host of others are investing in exchanges, distribution and market-making capabilities. In fact, behind those brands, a whole new sector is taking shape. Data and streaming suppliers, specialist market makers and technology companies are quickly invading the space. The investment banking and capital markets firm Jefferies said in a September report that sports had become prediction markets’ “most important liquidity driver”, with combo and parlay-style contracts accounting for an increasing share of activity. But the analysts cautioned that prediction markets are scale businesses with relatively low revenue yields, leaving their economics dependent on sustained liquidity, engagement and trading activity. James Monk, founder of sports data and streaming provider Catalist Sports, has witnessed that dependence directly. Catalist supplies ITF tennis data to Kalshi and Polymarket and has an exclusive US sports-streaming agreement with Kalshi. The company must also provide data to the firms making markets on those events. “If we just sold the data to Kalshi in order to list the markets but no one was coming in and placing liquidity, there’s no point in them listing the markets,” Monk said. “We also need to supply the data to the market makers to inform their models.”",
+        "dateline": "2026-09-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The consumer battle in prediction markets is increasingly visible. Kalshi, Polymarket and newer entrants are expanding their sports products, while DraftKings, Flutter, Robinhood and a host of others are investing in exchanges, distribution and market-making capabilities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In fact, behind those brands, a whole new sector is taking shape. Data and streaming suppliers, specialist market makers and technology companies are quickly invading the space."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The tech providers behind the prediction markets boom",
+            "item": "https://cryptocasinomedia.com/press-releases/the-tech-providers-behind-the-prediction-markets-boom-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76684225",
+    "slug": "the-tech-providers-behind-the-prediction-markets-boom-2026",
+    "title": "The tech providers behind the prediction markets boom",
+    "publishedAt": "2026-09-18T09:17:04Z",
+    "modifiedAt": "2026-09-18T09:17:04Z",
+    "dateline": "2026-09-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/tech-providers-powering-prediction-markets/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/12/tennis-5782695_1920.jpg?v=3",
+    "excerpt": "As prediction markets scale, a fast-growing infrastructure industry is supplying the data, liquidity and technology needed to keep contracts trading. But there are still notable gaps in the systems.",
+    "lede": "The consumer battle in prediction markets is increasingly visible. Kalshi, Polymarket and newer entrants are expanding their sports products, while DraftKings, Flutter, Robinhood and a host of others are investing in exchanges, distribution and market-making capabilities.",
+    "body": [
+      "The consumer battle in prediction markets is increasingly visible. Kalshi, Polymarket and newer entrants are expanding their sports products, while DraftKings, Flutter, Robinhood and a host of others are investing in exchanges, distribution and market-making capabilities.",
+      "In fact, behind those brands, a whole new sector is taking shape. Data and streaming suppliers, specialist market makers and technology companies are quickly invading the space.",
+      "The investment banking and capital markets firm Jefferies said in a September report that sports had become prediction markets’ “most important liquidity driver”, with combo and parlay-style contracts accounting for an increasing share of activity. But the analysts cautioned that prediction markets are scale businesses with relatively low revenue yields, leaving their economics dependent on sustained liquidity, engagement and trading activity.",
+      "James Monk, founder of sports data and streaming provider Catalist Sports, has witnessed that dependence directly. Catalist supplies ITF tennis data to Kalshi and Polymarket and has an exclusive US sports-streaming agreement with Kalshi.",
+      "The company must also provide data to the firms making markets on those events.",
+      "“If we just sold the data to Kalshi in order to list the markets but no one was coming in and placing liquidity, there’s no point in them listing the markets,” Monk said. “We also need to supply the data to the market makers to inform their models.”"
+    ]
+  }
+}

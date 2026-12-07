@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-script-to-headline-sbc-summit-2026-opening-night-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-script-to-headline-sbc-summit-2026-opening-night-2026/data.json",
+  "title": "The Script to headline SBC Summit 2026 opening night — CryptoCasinoMedia",
+  "description": "SBC Summit 2026’s evening programme will open with a headline performance from multi-platinum-selling band The Script, marking one of the largest artist bookings in the event’s history. With six UK number one albums, 14 billion streams and five million album s",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-The-Script.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-script-to-headline-sbc-summit-2026-opening-night-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Script to headline SBC Summit 2026 opening night",
+        "description": "SBC Summit 2026’s evening programme will open with a headline performance from multi-platinum-selling band The Script, marking one of the largest artist bookings in the event’s history. With six UK number one albums, 14 billion streams and five million album s",
+        "datePublished": "2026-08-25T08:50:29Z",
+        "dateModified": "2026-08-25T08:50:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-script-to-headline-sbc-summit-2026-opening-night-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-The-Script.jpg?v=3",
+          "caption": "The Script to headline SBC Summit 2026 opening night",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "SBC Summit 2026 ’s evening programme will open with a headline performance from multi-platinum-selling band The Script , marking one of the largest artist bookings in the event’s history. With six UK number one albums, 14 billion streams and five million album sales worldwide, the band will bring more than two decades of global hits to Lisbon as thousands of industry professionals gather to kick off the week. The Script will take to the stage on Tuesday, 29 September , at Lisbon’s Pavilhão Carlos Lopes, headlining the SBC Summit Opening Party . The Irish band is best known for hits including “The Man Who Can’t Be Moved,” “Breakeven,” “For the First Time” and “Hall of Fame.” The Opening Party is powered by 1xBet . The SBC Summit Opening Party has become a signature part of the SBC Summit experience, bringing attendees together on the first evening of the event for complimentary drinks, live entertainment and networking. “We couldn’t be prouder to welcome The Script to headline our Opening Party,” said Rasmus Sojmark , Founder and CEO of SBC. “Their songs are instantly recognisable to people all over the world, but what makes them the perfect fit for this stage is their universal appeal. They transcend genres in exactly the same way SBC Summit transcends borders, bringing together every corner of our industry. I can’t think of a better way to bring this global community together on night one.”",
+        "dateline": "2026-08-25 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit 2026 ’s evening programme will open with a headline performance from multi-platinum-selling band The Script , marking one of the largest artist bookings in the event’s history."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With six UK number one albums, 14 billion streams and five million album sales worldwide, the band will bring more than two decades of global hits to Lisbon as thousands of industry professionals gather to kick off the week."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Script to headline SBC Summit 2026 opening night",
+            "item": "https://cryptocasinomedia.com/press-releases/the-script-to-headline-sbc-summit-2026-opening-night-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57109770",
+    "slug": "the-script-to-headline-sbc-summit-2026-opening-night-2026",
+    "title": "The Script to headline SBC Summit 2026 opening night",
+    "publishedAt": "2026-08-25T08:50:29Z",
+    "modifiedAt": "2026-08-25T08:50:29Z",
+    "dateline": "2026-08-25 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/08/25/the-script-sbc-summit/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-The-Script.jpg?v=3",
+    "excerpt": "SBC Summit 2026’s evening programme will open with a headline performance from multi-platinum-selling band The Script, marking one of the largest artist bookings in the event’s history. With six UK number one albums, 14 billion streams and five million album s",
+    "lede": "SBC Summit 2026 ’s evening programme will open with a headline performance from multi-platinum-selling band The Script , marking one of the largest artist bookings in the event’s history.",
+    "body": [
+      "SBC Summit 2026 ’s evening programme will open with a headline performance from multi-platinum-selling band The Script , marking one of the largest artist bookings in the event’s history.",
+      "With six UK number one albums, 14 billion streams and five million album sales worldwide, the band will bring more than two decades of global hits to Lisbon as thousands of industry professionals gather to kick off the week.",
+      "The Script will take to the stage on Tuesday, 29 September , at Lisbon’s Pavilhão Carlos Lopes, headlining the SBC Summit Opening Party . The Irish band is best known for hits including “The Man Who Can’t Be Moved,” “Breakeven,” “For the First Time” and “Hall of Fame.” The Opening Party is powered by 1xBet .",
+      "The SBC Summit Opening Party has become a signature part of the SBC Summit experience, bringing attendees together on the first evening of the event for complimentary drinks, live entertainment and networking.",
+      "“We couldn’t be prouder to welcome The Script to headline our Opening Party,” said Rasmus Sojmark , Founder and CEO of SBC.",
+      "“Their songs are instantly recognisable to people all over the world, but what makes them the perfect fit for this stage is their universal appeal. They transcend genres in exactly the same way SBC Summit transcends borders, bringing together every corner of our industry. I can’t think of a better way to bring this global community together on night one.”"
+    ]
+  }
+}

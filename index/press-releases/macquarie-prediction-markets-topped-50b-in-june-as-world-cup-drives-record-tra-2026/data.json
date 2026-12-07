@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/macquarie-prediction-markets-topped-50b-in-june-as-world-cup-drives-record-tra-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/macquarie-prediction-markets-topped-50b-in-june-as-world-cup-drives-record-tra-2026/data.json",
+  "title": "Macquarie: Prediction Markets Topped $50B in June as World Cup Drives Record Trading — CryptoCasinoMedia",
+  "description": "A new Macquarie report estimates Kalshi accounted for roughly two-thirds of prediction market trading in June as the FIFA World Cup accelerated mainstream adoption. Prediction markets generated more than $50 billion in trading volume during June, according to ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/fifa-world-cup-ball-prediction-markets-june-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/macquarie-prediction-markets-topped-50b-in-june-as-world-cup-drives-record-tra-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Macquarie: Prediction Markets Topped $50B in June as World Cup Drives Record Trading",
+        "description": "A new Macquarie report estimates Kalshi accounted for roughly two-thirds of prediction market trading in June as the FIFA World Cup accelerated mainstream adoption. Prediction markets generated more than $50 billion in trading volume during June, according to ",
+        "datePublished": "2026-07-08T13:11:22Z",
+        "dateModified": "2026-07-08T13:11:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/macquarie-prediction-markets-topped-50b-in-june-as-world-cup-drives-record-tra-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/fifa-world-cup-ball-prediction-markets-june-.jpg?v=3",
+          "caption": "Macquarie: Prediction Markets Topped $50B in June as World Cup Drives Record Trading",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A new Macquarie report estimates Kalshi accounted for roughly two-thirds of prediction market trading in June as the FIFA World Cup accelerated mainstream adoption. Prediction markets generated more than $50 billion in trading volume during June, according to a new report from Macquarie Equity Research. The figures mark another record month for the sector as FIFA World Cup trading accelerated and strategic partnerships expanded across the industry. Kalshi remained the clear market leader. The platform generated approximately $33 billion in monthly volume, accounting for 65% of the trading volume. Notably, Kalshi increased its market share from an estimated 57% in May. June’s activity implies a prediction market industry operating at an annualized rate of more than $500 billion. Macquarie said the surge further reinforces sports as the leading use case for prediction markets, accounting for roughly half of all activity on the platforms. The report’s findings build on Macquarie’s earlier estimate that the 2026 FIFA World Cup would generate more than $50 billion in global wagering activity , making it the largest betting event in history. That forecast excluded prediction market activity. Analysts said June’s unprecedented trading volumes were largely driven by World Cup activity. They highlighted the increasingly mainstream role prediction markets are playing in sports-related speculation.",
+        "dateline": "2026-07-08 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new Macquarie report estimates Kalshi accounted for roughly two-thirds of prediction market trading in June as the FIFA World Cup accelerated mainstream adoption."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets generated more than $50 billion in trading volume during June, according to a new report from Macquarie Equity Research. The figures mark another record month for the sector as FIFA World Cup trading accelerated and strategic partnerships expanded across the industry."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Macquarie: Prediction Markets Topped $50B in June as World Cup Drives Record Trading",
+            "item": "https://cryptocasinomedia.com/press-releases/macquarie-prediction-markets-topped-50b-in-june-as-world-cup-drives-record-tra-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89482371",
+    "slug": "macquarie-prediction-markets-topped-50b-in-june-as-world-cup-drives-record-tra-2026",
+    "title": "Macquarie: Prediction Markets Topped $50B in June as World Cup Drives Record Trading",
+    "publishedAt": "2026-07-08T13:11:22Z",
+    "modifiedAt": "2026-07-08T13:11:22Z",
+    "dateline": "2026-07-08 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/172659/prediction-markets-50b-trading-volume-june",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/fifa-world-cup-ball-prediction-markets-june-.jpg?v=3",
+    "excerpt": "A new Macquarie report estimates Kalshi accounted for roughly two-thirds of prediction market trading in June as the FIFA World Cup accelerated mainstream adoption. Prediction markets generated more than $50 billion in trading volume during June, according to ",
+    "lede": "A new Macquarie report estimates Kalshi accounted for roughly two-thirds of prediction market trading in June as the FIFA World Cup accelerated mainstream adoption.",
+    "body": [
+      "A new Macquarie report estimates Kalshi accounted for roughly two-thirds of prediction market trading in June as the FIFA World Cup accelerated mainstream adoption.",
+      "Prediction markets generated more than $50 billion in trading volume during June, according to a new report from Macquarie Equity Research. The figures mark another record month for the sector as FIFA World Cup trading accelerated and strategic partnerships expanded across the industry.",
+      "Kalshi remained the clear market leader. The platform generated approximately $33 billion in monthly volume, accounting for 65% of the trading volume. Notably, Kalshi increased its market share from an estimated 57% in May. June’s activity implies a prediction market industry operating at an annualized rate of more than $500 billion.",
+      "Macquarie said the surge further reinforces sports as the leading use case for prediction markets, accounting for roughly half of all activity on the platforms.",
+      "The report’s findings build on Macquarie’s earlier estimate that the 2026 FIFA World Cup would generate more than $50 billion in global wagering activity , making it the largest betting event in history. That forecast excluded prediction market activity.",
+      "Analysts said June’s unprecedented trading volumes were largely driven by World Cup activity. They highlighted the increasingly mainstream role prediction markets are playing in sports-related speculation."
+    ]
+  }
+}

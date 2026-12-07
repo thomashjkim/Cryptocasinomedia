@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/data.json",
+  "title": "The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions — CryptoCasinoMedia",
+  "description": "A federal judge blocked Kalshi sports contracts on two California tribes’ lands. Meanwhile, the CFTC ordered exchanges to remove geographic restrictions, and DraftKings ramps up prediction market spending. A federal judge has granted two California tribes an i",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/san-francisco-federal-courthouse-kalshi-tribal-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions",
+        "description": "A federal judge blocked Kalshi sports contracts on two California tribes’ lands. Meanwhile, the CFTC ordered exchanges to remove geographic restrictions, and DraftKings ramps up prediction market spending. A federal judge has granted two California tribes an i",
+        "datePublished": "2026-11-06T10:12:51Z",
+        "dateModified": "2026-11-06T10:12:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/san-francisco-federal-courthouse-kalshi-tribal-.jpg?v=3",
+          "caption": "The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A federal judge blocked Kalshi sports contracts on two California tribes’ lands. Meanwhile, the CFTC ordered exchanges to remove geographic restrictions, and DraftKings ramps up prediction market spending. A federal judge has granted two California tribes an injunction against Kalshi, barring the platform from offering sports event contracts on the tribes’ lands. The ruling marks a significant development in the fight between tribal gaming interests and prediction markets. At the same time, the Commodity Futures Trading Commission (CFTC) issued guidance requiring prediction markets to offer impartial national access despite recent court rulings. Elsewhere, DraftKings, Penn Entertainment and Genius Sports reported third-quarter earnings while Massachusetts regulators are examining proxy wagers linked to Bill Simmons. U.S. District Judge Jacqueline Scott Corley granted the preliminary injunction on Wednesday after a Ninth Circuit Court of Appeals ruling found that the tribes were likely to succeed on their claim that Kalshi’s sports contracts constitute Class III gaming under the Indian Gaming Regulatory Act (IGRA). The appeals court rejected Kalshi’s argument that federal commodities law displaced IGRA’s application to sports contracts traded on tribal lands and sent the case back to the district court to consider the remaining preliminary injunction factors. The order prohibits Kalshi from offering sports contracts on the Blue Lake Rancheria and Chicken Ranch Rancheria of Me-Wuk Indians’ lands. The latest ruling reverses Corley’s November 2025 decision to deny the tribes’ request for a preliminary injunction. At that time, the judge ruled that their IGRA claims were unlikely to succeed.",
+        "dateline": "2026-11-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge blocked Kalshi sports contracts on two California tribes’ lands. Meanwhile, the CFTC ordered exchanges to remove geographic restrictions, and DraftKings ramps up prediction market spending."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge has granted two California tribes an injunction against Kalshi, barring the platform from offering sports event contracts on the tribes’ lands. The ruling marks a significant development in the fight between tribal gaming interests and prediction markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53567478",
+    "slug": "the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026",
+    "title": "The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions",
+    "publishedAt": "2026-11-06T10:12:51Z",
+    "modifiedAt": "2026-11-06T10:12:51Z",
+    "dateline": "2026-11-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/202429/california-tribes-kalshi-injunction-cftc-geofencing",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/san-francisco-federal-courthouse-kalshi-tribal-.jpg?v=3",
+    "excerpt": "A federal judge blocked Kalshi sports contracts on two California tribes’ lands. Meanwhile, the CFTC ordered exchanges to remove geographic restrictions, and DraftKings ramps up prediction market spending. A federal judge has granted two California tribes an i",
+    "lede": "A federal judge blocked Kalshi sports contracts on two California tribes’ lands. Meanwhile, the CFTC ordered exchanges to remove geographic restrictions, and DraftKings ramps up prediction market spending.",
+    "body": [
+      "A federal judge blocked Kalshi sports contracts on two California tribes’ lands. Meanwhile, the CFTC ordered exchanges to remove geographic restrictions, and DraftKings ramps up prediction market spending.",
+      "A federal judge has granted two California tribes an injunction against Kalshi, barring the platform from offering sports event contracts on the tribes’ lands. The ruling marks a significant development in the fight between tribal gaming interests and prediction markets.",
+      "At the same time, the Commodity Futures Trading Commission (CFTC) issued guidance requiring prediction markets to offer impartial national access despite recent court rulings. Elsewhere, DraftKings, Penn Entertainment and Genius Sports reported third-quarter earnings while Massachusetts regulators are examining proxy wagers linked to Bill Simmons.",
+      "U.S. District Judge Jacqueline Scott Corley granted the preliminary injunction on Wednesday after a Ninth Circuit Court of Appeals ruling found that the tribes were likely to succeed on their claim that Kalshi’s sports contracts constitute Class III gaming under the Indian Gaming Regulatory Act (IGRA).",
+      "The appeals court rejected Kalshi’s argument that federal commodities law displaced IGRA’s application to sports contracts traded on tribal lands and sent the case back to the district court to consider the remaining preliminary injunction factors.",
+      "The order prohibits Kalshi from offering sports contracts on the Blue Lake Rancheria and Chicken Ranch Rancheria of Me-Wuk Indians’ lands. The latest ruling reverses Corley’s November 2025 decision to deny the tribes’ request for a preliminary injunction. At that time, the judge ruled that their IGRA claims were unlikely to succeed."
+    ]
+  }
+}

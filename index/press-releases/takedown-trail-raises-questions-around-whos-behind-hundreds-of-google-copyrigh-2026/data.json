@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/takedown-trail-raises-questions-around-whos-behind-hundreds-of-google-copyrigh-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/takedown-trail-raises-questions-around-whos-behind-hundreds-of-google-copyrigh-2026/data.json",
+  "title": "Takedown trail raises questions around who’s behind hundreds of Google copyright complaints — CryptoCasinoMedia",
+  "description": "1xBet and Sportradar have both strongly denied any involvement in a series of copyright complaints targeting online coverage of their relationship. An Active8Insights investigation points to a sender operating under the name Alex Gramm.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/1xbet-general-pr-image.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/takedown-trail-raises-questions-around-whos-behind-hundreds-of-google-copyrigh-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Takedown trail raises questions around who’s behind hundreds of Google copyright complaints",
+        "description": "1xBet and Sportradar have both strongly denied any involvement in a series of copyright complaints targeting online coverage of their relationship. An Active8Insights investigation points to a sender operating under the name Alex Gramm.",
+        "datePublished": "2026-08-25T10:55:19Z",
+        "dateModified": "2026-08-25T10:55:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/takedown-trail-raises-questions-around-whos-behind-hundreds-of-google-copyrigh-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/1xbet-general-pr-image.jpg?v=3",
+          "caption": "Takedown trail raises questions around who’s behind hundreds of Google copyright complaints",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A curious email from Google has led to a fresh allegation in an increasingly complicated dispute over Sportradar, the sports-data company whose shares plunged after short sellers accused it of profiting from illegal gambling in April this year. The new claim comes from Active8Insights, a specialist publication and data provider covering activist short selling. In its investigation, Betting on a Takedown , Active8Insights claimed it uncovered evidence that an obscure web and SEO contractor has been filing large numbers of copyright complaints – DMCA notices – in an apparent effort to make reporting about global operator 1xBet harder to find online, while also burying links between it and Sportradar. But as both parties have denied any involvement in the filings to iGB, questions remain around who is behind the stream of takedown notices sent to a handful of online publications. Active8Insights traced the complaint through Google’s notice system and the Lumen Database, which archives takedown requests, and says it found a much wider pattern. “We randomly got pulled into this situation,” an Active8Insights spokesperson told iGB.",
+        "dateline": "2026-08-25 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A curious email from Google has led to a fresh allegation in an increasingly complicated dispute over Sportradar, the sports-data company whose shares plunged after short sellers accused it of profiting from illegal gambling in April this year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new claim comes from Active8Insights, a specialist publication and data provider covering activist short selling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Takedown trail raises questions around who’s behind hundreds of Google copyright complaints",
+            "item": "https://cryptocasinomedia.com/press-releases/takedown-trail-raises-questions-around-whos-behind-hundreds-of-google-copyrigh-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17956151",
+    "slug": "takedown-trail-raises-questions-around-whos-behind-hundreds-of-google-copyrigh-2026",
+    "title": "Takedown trail raises questions around who’s behind hundreds of Google copyright complaints",
+    "publishedAt": "2026-08-25T10:55:19Z",
+    "modifiedAt": "2026-08-25T10:55:19Z",
+    "dateline": "2026-08-25 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/1xbet-and-sportradar-deny-filing-google-copyright-claims/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/1xbet-general-pr-image.jpg?v=3",
+    "excerpt": "1xBet and Sportradar have both strongly denied any involvement in a series of copyright complaints targeting online coverage of their relationship. An Active8Insights investigation points to a sender operating under the name Alex Gramm.",
+    "lede": "A curious email from Google has led to a fresh allegation in an increasingly complicated dispute over Sportradar, the sports-data company whose shares plunged after short sellers accused it of profiting from illegal gambling in April this year.",
+    "body": [
+      "A curious email from Google has led to a fresh allegation in an increasingly complicated dispute over Sportradar, the sports-data company whose shares plunged after short sellers accused it of profiting from illegal gambling in April this year.",
+      "The new claim comes from Active8Insights, a specialist publication and data provider covering activist short selling.",
+      "In its investigation, Betting on a Takedown , Active8Insights claimed it uncovered evidence that an obscure web and SEO contractor has been filing large numbers of copyright complaints – DMCA notices – in an apparent effort to make reporting about global operator 1xBet harder to find online, while also burying links between it and Sportradar.",
+      "But as both parties have denied any involvement in the filings to iGB, questions remain around who is behind the stream of takedown notices sent to a handful of online publications.",
+      "Active8Insights traced the complaint through Google’s notice system and the Lumen Database, which archives takedown requests, and says it found a much wider pattern.",
+      "“We randomly got pulled into this situation,” an Active8Insights spokesperson told iGB."
+    ]
+  }
+}

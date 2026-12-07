@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bacta-you-cannot-protect-consumers-by-weakening-the-regulated-market-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bacta-you-cannot-protect-consumers-by-weakening-the-regulated-market-2026/data.json",
+  "title": "Bacta: “You cannot protect consumers by weakening the regulated market” — CryptoCasinoMedia",
+  "description": "In an exclusive op-ed for SBC News, Allaster Gair, Director of Communications at UK low-stake gambling trade body Bacta, responds to PM Andy Burnham’s recent comments about Adult Gaming Centres (AGCs) being used as a funding source to support other high-street",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Adobe-Express-file-6a72eb498a579.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bacta-you-cannot-protect-consumers-by-weakening-the-regulated-market-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bacta: “You cannot protect consumers by weakening the regulated market”",
+        "description": "In an exclusive op-ed for SBC News, Allaster Gair, Director of Communications at UK low-stake gambling trade body Bacta, responds to PM Andy Burnham’s recent comments about Adult Gaming Centres (AGCs) being used as a funding source to support other high-street",
+        "datePublished": "2026-08-05T08:00:00Z",
+        "dateModified": "2026-08-05T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bacta-you-cannot-protect-consumers-by-weakening-the-regulated-market-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Adobe-Express-file-6a72eb498a579.jpg?v=3",
+          "caption": "Bacta: “You cannot protect consumers by weakening the regulated market”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In an exclusive op-ed for SBC News, Allaster Gair , Director of Communications at UK low-stake gambling trade body Bacta, responds to PM Andy Burnham ’s recent comments about Adult Gaming Centres (AGCs) being used as a funding source to support other high-street businesses . The recent raid on two illegal gambling dens in Doncaster should serve as a warning to policymakers. A joint operation involving the Gambling Commission , South Yorkshire Police, Immigration Enforcement and Doncaster Council resulted in eight arrests. Officers seized almost £9,000 and discovered poker tables, slot machines and account books at two unlicensed premises. The authorities deserve credit for taking decisive action. But the case exposes an uncomfortable truth. Illegal gambling is already taking place in British communities, beyond the safeguards and scrutiny imposed on licensed operators. That should be remembered whenever decisions are made about the future of the regulated land-based sector. Making it increasingly difficult for legitimate operators to remain viable does not remove demand for gambling. It risks leaving greater space for precisely the kind of unlicensed activity uncovered in Doncaster.",
+        "dateline": "2026-08-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an exclusive op-ed for SBC News, Allaster Gair , Director of Communications at UK low-stake gambling trade body Bacta, responds to PM Andy Burnham ’s recent comments about Adult Gaming Centres (AGCs) being used as a funding source to support other high-street businesses ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The recent raid on two illegal gambling dens in Doncaster should serve as a warning to policymakers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bacta: “You cannot protect consumers by weakening the regulated market”",
+            "item": "https://cryptocasinomedia.com/press-releases/bacta-you-cannot-protect-consumers-by-weakening-the-regulated-market-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2629886",
+    "slug": "bacta-you-cannot-protect-consumers-by-weakening-the-regulated-market-2026",
+    "title": "Bacta: “You cannot protect consumers by weakening the regulated market”",
+    "publishedAt": "2026-08-05T08:00:00Z",
+    "modifiedAt": "2026-08-05T08:00:00Z",
+    "dateline": "2026-08-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/08/05/bacta-uk-agc/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Adobe-Express-file-6a72eb498a579.jpg?v=3",
+    "excerpt": "In an exclusive op-ed for SBC News, Allaster Gair, Director of Communications at UK low-stake gambling trade body Bacta, responds to PM Andy Burnham’s recent comments about Adult Gaming Centres (AGCs) being used as a funding source to support other high-street",
+    "lede": "In an exclusive op-ed for SBC News, Allaster Gair , Director of Communications at UK low-stake gambling trade body Bacta, responds to PM Andy Burnham ’s recent comments about Adult Gaming Centres (AGCs) being used as a funding source to support other high-street businesses .",
+    "body": [
+      "In an exclusive op-ed for SBC News, Allaster Gair , Director of Communications at UK low-stake gambling trade body Bacta, responds to PM Andy Burnham ’s recent comments about Adult Gaming Centres (AGCs) being used as a funding source to support other high-street businesses .",
+      "The recent raid on two illegal gambling dens in Doncaster should serve as a warning to policymakers.",
+      "A joint operation involving the Gambling Commission , South Yorkshire Police, Immigration Enforcement and Doncaster Council resulted in eight arrests. Officers seized almost £9,000 and discovered poker tables, slot machines and account books at two unlicensed premises.",
+      "The authorities deserve credit for taking decisive action. But the case exposes an uncomfortable truth. Illegal gambling is already taking place in British communities, beyond the safeguards and scrutiny imposed on licensed operators.",
+      "That should be remembered whenever decisions are made about the future of the regulated land-based sector.",
+      "Making it increasingly difficult for legitimate operators to remain viable does not remove demand for gambling. It risks leaving greater space for precisely the kind of unlicensed activity uncovered in Doncaster."
+    ]
+  }
+}

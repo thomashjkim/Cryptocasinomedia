@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/south-africas-lottery-operator-falls-short-of-sales-forecast-as-tau-weighs-app-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-africas-lottery-operator-falls-short-of-sales-forecast-as-tau-weighs-app-2026/data.json",
+  "title": "South Africa’s lottery operator falls short of sales forecast as Tau weighs appeal — CryptoCasinoMedia",
+  "description": "South Africa’s trade minister, Parks Tau, has told MPs he has yet to decide whether to appeal against a court ruling that overturned his decision to award the national lottery licence to Sizekhaya Holdings. At the same hearing, the regulator said Sizekhaya’s t",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/12/south-africa-ga657306af_1920.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/south-africas-lottery-operator-falls-short-of-sales-forecast-as-tau-weighs-app-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "South Africa’s lottery operator falls short of sales forecast as Tau weighs appeal",
+        "description": "South Africa’s trade minister, Parks Tau, has told MPs he has yet to decide whether to appeal against a court ruling that overturned his decision to award the national lottery licence to Sizekhaya Holdings. At the same hearing, the regulator said Sizekhaya’s t",
+        "datePublished": "2026-11-13T09:03:39Z",
+        "dateModified": "2026-11-13T09:03:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/south-africas-lottery-operator-falls-short-of-sales-forecast-as-tau-weighs-app-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/12/south-africa-ga657306af_1920.jpg?v=3",
+          "caption": "South Africa’s lottery operator falls short of sales forecast as Tau weighs appeal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "South Africa’s trade minister, Parks Tau, has told MPs he has yet to decide whether to appeal against a court ruling that overturned his decision to award the national lottery licence to Sizekhaya Holdings. At the same hearing, the regulator said Sizekhaya’s ticket sales were well below its bid forecast. Tau appeared before Parliament’s Portfolio Committee on Trade, Industry and Competition on 10 November, eight days after the ruling. According to EWN , Tau told the committee: “The matter is currently under consideration in the department. We have to define what the way forward is, taking into account the rulings of the court.” The National Lotteries Commission (NLC), which regulates the lottery, said Sizekhaya was underperforming. “They had anticipated to generate around R3.5 billion in ticket sales,” NLC executive manager Tintswalo Nkuna said. She put actual sales at R2.1bn, which she said was 39% short of the bid. Sales were also 21.7% below the revised 2026–27 forecast. However, Nkuna said the NLC had expected a dip because players are often wary of a new operator.",
+        "dateline": "2026-11-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "South Africa’s trade minister, Parks Tau, has told MPs he has yet to decide whether to appeal against a court ruling that overturned his decision to award the national lottery licence to Sizekhaya Holdings. At the same hearing, the regulator said Sizekhaya’s ticket sales were well below its bid forecast."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tau appeared before Parliament’s Portfolio Committee on Trade, Industry and Competition on 10 November, eight days after the ruling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "South Africa’s lottery operator falls short of sales forecast as Tau weighs appeal",
+            "item": "https://cryptocasinomedia.com/press-releases/south-africas-lottery-operator-falls-short-of-sales-forecast-as-tau-weighs-app-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37578375",
+    "slug": "south-africas-lottery-operator-falls-short-of-sales-forecast-as-tau-weighs-app-2026",
+    "title": "South Africa’s lottery operator falls short of sales forecast as Tau weighs appeal",
+    "publishedAt": "2026-11-13T09:03:39Z",
+    "modifiedAt": "2026-11-13T09:03:39Z",
+    "dateline": "2026-11-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/lottery/south-africa-sizekhaya-lottery-sales-tau-appeal/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/12/south-africa-ga657306af_1920.jpg?v=3",
+    "excerpt": "South Africa’s trade minister, Parks Tau, has told MPs he has yet to decide whether to appeal against a court ruling that overturned his decision to award the national lottery licence to Sizekhaya Holdings. At the same hearing, the regulator said Sizekhaya’s t",
+    "lede": "South Africa’s trade minister, Parks Tau, has told MPs he has yet to decide whether to appeal against a court ruling that overturned his decision to award the national lottery licence to Sizekhaya Holdings. At the same hearing, the regulator said Sizekhaya’s ticket sales were well below its bid forecast.",
+    "body": [
+      "South Africa’s trade minister, Parks Tau, has told MPs he has yet to decide whether to appeal against a court ruling that overturned his decision to award the national lottery licence to Sizekhaya Holdings. At the same hearing, the regulator said Sizekhaya’s ticket sales were well below its bid forecast.",
+      "Tau appeared before Parliament’s Portfolio Committee on Trade, Industry and Competition on 10 November, eight days after the ruling.",
+      "According to EWN , Tau told the committee: “The matter is currently under consideration in the department. We have to define what the way forward is, taking into account the rulings of the court.”",
+      "The National Lotteries Commission (NLC), which regulates the lottery, said Sizekhaya was underperforming.",
+      "“They had anticipated to generate around R3.5 billion in ticket sales,” NLC executive manager Tintswalo Nkuna said. She put actual sales at R2.1bn, which she said was 39% short of the bid.",
+      "Sales were also 21.7% below the revised 2026–27 forecast. However, Nkuna said the NLC had expected a dip because players are often wary of a new operator."
+    ]
+  }
+}

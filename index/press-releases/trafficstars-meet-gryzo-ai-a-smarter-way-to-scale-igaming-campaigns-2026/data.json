@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/trafficstars-meet-gryzo-ai-a-smarter-way-to-scale-igaming-campaigns-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/trafficstars-meet-gryzo-ai-a-smarter-way-to-scale-igaming-campaigns-2026/data.json",
+  "title": "TrafficStars: meet Gryzo AI – a smarter way to scale iGaming campaigns — CryptoCasinoMedia",
+  "description": "Alexey Sparivak, Head of Media Buying at TrafficStars, explains how the network’s new AI assistant, Gryzo AI, helps media buyers work up to 10x faster. As many traffic sources become harder to scale under stricter advertising policies and rising costs, more me",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/TrafficStars-Gryzo-AI.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/trafficstars-meet-gryzo-ai-a-smarter-way-to-scale-igaming-campaigns-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TrafficStars: meet Gryzo AI – a smarter way to scale iGaming campaigns",
+        "description": "Alexey Sparivak, Head of Media Buying at TrafficStars, explains how the network’s new AI assistant, Gryzo AI, helps media buyers work up to 10x faster. As many traffic sources become harder to scale under stricter advertising policies and rising costs, more me",
+        "datePublished": "2026-10-30T10:00:00Z",
+        "dateModified": "2026-10-30T10:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/trafficstars-meet-gryzo-ai-a-smarter-way-to-scale-igaming-campaigns-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/TrafficStars-Gryzo-AI.jpg?v=3",
+          "caption": "TrafficStars: meet Gryzo AI – a smarter way to scale iGaming campaigns",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Alexey Sparivak, Head of Media Buying at TrafficStars, explains how the network’s new AI assistant, Gryzo AI, helps media buyers work up to 10x faster. As many traffic sources become harder to scale under stricter advertising policies and rising costs, more media buying teams are looking for alternative channels to keep growing. TrafficStars offers one of these alternatives: stable, scalable traffic that casino advertisers can grow with — now supported by Gryzo AI, an AI assistant built into the platform that makes every media buyer up to 10x faster and more efficient. With 11 years in the market, TrafficStars is a global, multi-vertical advertising network providing access to high-volume traffic across 200+ GEOs. Its strong video-streaming inventory performs across iGaming, nutra, AI, adult and other verticals, and together with multiple ad formats and flexible buying options, it gives advertisers additional opportunities to reach relevant audiences and scale beyond conventional acquisition channels. Getting started with any new traffic source involves the same steps: configuring campaigns, setting up tracking, analysing performance and optimising buying strategies. Gryzo AI is designed to take much of that work off the media buyer’s plate.",
+        "dateline": "2026-10-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alexey Sparivak, Head of Media Buying at TrafficStars, explains how the network’s new AI assistant, Gryzo AI, helps media buyers work up to 10x faster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As many traffic sources become harder to scale under stricter advertising policies and rising costs, more media buying teams are looking for alternative channels to keep growing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TrafficStars: meet Gryzo AI – a smarter way to scale iGaming campaigns",
+            "item": "https://cryptocasinomedia.com/press-releases/trafficstars-meet-gryzo-ai-a-smarter-way-to-scale-igaming-campaigns-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73263700",
+    "slug": "trafficstars-meet-gryzo-ai-a-smarter-way-to-scale-igaming-campaigns-2026",
+    "title": "TrafficStars: meet Gryzo AI – a smarter way to scale iGaming campaigns",
+    "publishedAt": "2026-10-30T10:00:00Z",
+    "modifiedAt": "2026-10-30T10:00:00Z",
+    "dateline": "2026-10-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/10/30/trafficstars-ai-igaming/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/TrafficStars-Gryzo-AI.jpg?v=3",
+    "excerpt": "Alexey Sparivak, Head of Media Buying at TrafficStars, explains how the network’s new AI assistant, Gryzo AI, helps media buyers work up to 10x faster. As many traffic sources become harder to scale under stricter advertising policies and rising costs, more me",
+    "lede": "Alexey Sparivak, Head of Media Buying at TrafficStars, explains how the network’s new AI assistant, Gryzo AI, helps media buyers work up to 10x faster.",
+    "body": [
+      "Alexey Sparivak, Head of Media Buying at TrafficStars, explains how the network’s new AI assistant, Gryzo AI, helps media buyers work up to 10x faster.",
+      "As many traffic sources become harder to scale under stricter advertising policies and rising costs, more media buying teams are looking for alternative channels to keep growing.",
+      "TrafficStars offers one of these alternatives: stable, scalable traffic that casino advertisers can grow with — now supported by Gryzo AI, an AI assistant built into the platform that makes every media buyer up to 10x faster and more efficient.",
+      "With 11 years in the market, TrafficStars is a global, multi-vertical advertising network providing access to high-volume traffic across 200+ GEOs.",
+      "Its strong video-streaming inventory performs across iGaming, nutra, AI, adult and other verticals, and together with multiple ad formats and flexible buying options, it gives advertisers additional opportunities to reach relevant audiences and scale beyond conventional acquisition channels.",
+      "Getting started with any new traffic source involves the same steps: configuring campaigns, setting up tracking, analysing performance and optimising buying strategies. Gryzo AI is designed to take much of that work off the media buyer’s plate."
+    ]
+  }
+}

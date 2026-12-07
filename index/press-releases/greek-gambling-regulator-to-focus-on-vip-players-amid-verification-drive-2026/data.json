@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/greek-gambling-regulator-to-focus-on-vip-players-amid-verification-drive-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/greek-gambling-regulator-to-focus-on-vip-players-amid-verification-drive-2026/data.json",
+  "title": "Greek gambling regulator to focus on VIP players amid verification drive — CryptoCasinoMedia",
+  "description": "The EEEP has requested information from operators about how high-value players are registered, retained and incentivised.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2020/01/greece.jpeg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/greek-gambling-regulator-to-focus-on-vip-players-amid-verification-drive-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Greek gambling regulator to focus on VIP players amid verification drive",
+        "description": "The EEEP has requested information from operators about how high-value players are registered, retained and incentivised.",
+        "datePublished": "2026-10-13T15:17:25Z",
+        "dateModified": "2026-10-13T15:17:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/greek-gambling-regulator-to-focus-on-vip-players-amid-verification-drive-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2020/01/greece.jpeg?v=3",
+          "caption": "Greek gambling regulator to focus on VIP players amid verification drive",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The EEEP has requested information from operators about how high-value players are registered, retained and incentivised. Greece.- The Greek gambling regulator is reportedly considering reforms to player verification procedures as it seeks to strengthen oversight of the country’s fast-growing online betting and gaming sector. The Hellenic Gaming Commission (EEEP) aims to address perceived weaknesses in existing registration processes that can allow individuals to create multiple accounts under different identities across various gambling platforms. A central element of the proposed reforms is the creation of a unified player verification framework . At present, online gambling operators are responsible for verifying customers individually, but regulators are said to believe this fragmented approach no longer provides sufficient safeguards for the Greek market. The preferred solution is understood to involve the creation of a single point of verification for all players, potentially using the Greek government’s e-Gov platform. While the system already supports licensing applications for affiliates and other key gambling industry participants, it has not yet been expanded into a universal identity-verification mechanism for consumers. The move follows the abandonment of an earlier proposal that would have used the country’s banking sector as a central certification hub. That initiative did not proceed after the General Secretariat for Information Systems determined there was no legal basis to support such a framework. As discussed during a recent meeting hosted by the regulator, the initiative forms part of a review of customer identification standards and comes alongside increased regulatory attention on VIP and high-value customers. The regulator is said to be examining areas including retention strategies, bonus programmes and hospitality arrangements offered to high-value players.",
+        "dateline": "2026-10-13 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The EEEP has requested information from operators about how high-value players are registered, retained and incentivised."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Greece.- The Greek gambling regulator is reportedly considering reforms to player verification procedures as it seeks to strengthen oversight of the country’s fast-growing online betting and gaming sector. The Hellenic Gaming Commission (EEEP) aims to address perceived weaknesses in existing registration processes that can allow individuals to create multiple accounts under different identities across various gambling platforms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Greek gambling regulator to focus on VIP players amid verification drive",
+            "item": "https://cryptocasinomedia.com/press-releases/greek-gambling-regulator-to-focus-on-vip-players-amid-verification-drive-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6794083",
+    "slug": "greek-gambling-regulator-to-focus-on-vip-players-amid-verification-drive-2026",
+    "title": "Greek gambling regulator to focus on VIP players amid verification drive",
+    "publishedAt": "2026-10-13T15:17:25Z",
+    "modifiedAt": "2026-10-13T15:17:25Z",
+    "dateline": "2026-10-13 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/greek-gambling-regulator-to-focus-on-vip-players-in-verification-drive",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2020/01/greece.jpeg?v=3",
+    "excerpt": "The EEEP has requested information from operators about how high-value players are registered, retained and incentivised.",
+    "lede": "The EEEP has requested information from operators about how high-value players are registered, retained and incentivised.",
+    "body": [
+      "The EEEP has requested information from operators about how high-value players are registered, retained and incentivised.",
+      "Greece.- The Greek gambling regulator is reportedly considering reforms to player verification procedures as it seeks to strengthen oversight of the country’s fast-growing online betting and gaming sector. The Hellenic Gaming Commission (EEEP) aims to address perceived weaknesses in existing registration processes that can allow individuals to create multiple accounts under different identities across various gambling platforms.",
+      "A central element of the proposed reforms is the creation of a unified player verification framework . At present, online gambling operators are responsible for verifying customers individually, but regulators are said to believe this fragmented approach no longer provides sufficient safeguards for the Greek market.",
+      "The preferred solution is understood to involve the creation of a single point of verification for all players, potentially using the Greek government’s e-Gov platform. While the system already supports licensing applications for affiliates and other key gambling industry participants, it has not yet been expanded into a universal identity-verification mechanism for consumers.",
+      "The move follows the abandonment of an earlier proposal that would have used the country’s banking sector as a central certification hub. That initiative did not proceed after the General Secretariat for Information Systems determined there was no legal basis to support such a framework.",
+      "As discussed during a recent meeting hosted by the regulator, the initiative forms part of a review of customer identification standards and comes alongside increased regulatory attention on VIP and high-value customers. The regulator is said to be examining areas including retention strategies, bonus programmes and hospitality arrangements offered to high-value players."
+    ]
+  }
+}

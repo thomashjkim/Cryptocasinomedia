@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ksa-files-reports-against-thousands-of-illegal-gambling-ads-on-meta-sites-in-a-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ksa-files-reports-against-thousands-of-illegal-gambling-ads-on-meta-sites-in-a-2026/data.json",
+  "title": "KSA files reports against thousands of illegal gambling ads on Meta sites in April — CryptoCasinoMedia",
+  "description": "The update follows a report that found that Meta was non-compliant with KSA’s underage gambling ad regulations.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/07/facebook-meta-logos.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ksa-files-reports-against-thousands-of-illegal-gambling-ads-on-meta-sites-in-a-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KSA files reports against thousands of illegal gambling ads on Meta sites in April",
+        "description": "The update follows a report that found that Meta was non-compliant with KSA’s underage gambling ad regulations.",
+        "datePublished": "2026-05-07T11:22:33Z",
+        "dateModified": "2026-05-07T11:22:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ksa-files-reports-against-thousands-of-illegal-gambling-ads-on-meta-sites-in-a-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/07/facebook-meta-logos.jpg?v=3",
+          "caption": "KSA files reports against thousands of illegal gambling ads on Meta sites in April",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Dutch Gambling Authority (KSA) has intensified its crackdown on unlicensed online gambling advertisements, filing over 4,600 reports with Meta in April alone concerning illicit gambling promotions found on Facebook and Instagram. The KSA reiterated in an update on Thursday that combating illegal online gambling remained a key priority for the regulator. Central to its enforcement strategy is addressing the promotional activities of offshore or unlicensed gambling operators. According to the regulator, these entities frequently appropriated the names and logos of prominent Dutch athletes and established brands to falsely bolster their legitimacy. Such practices are said to complicate consumers’ ability to discern whether an online gambling site holds a necessary Dutch licence and therefore player protection measures. “Advertising on social media reaches large numbers of people,” the KSA warned. It emphasised the importance of intensifying efforts to ensure illegal advertisements are promptly removed. The recent surge in reports to Meta is part of an ongoing, collaborative initiative convened by the KSA, involving public authorities, platform representatives and private sector companies.",
+        "dateline": "2026-05-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Dutch Gambling Authority (KSA) has intensified its crackdown on unlicensed online gambling advertisements, filing over 4,600 reports with Meta in April alone concerning illicit gambling promotions found on Facebook and Instagram."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The KSA reiterated in an update on Thursday that combating illegal online gambling remained a key priority for the regulator. Central to its enforcement strategy is addressing the promotional activities of offshore or unlicensed gambling operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KSA files reports against thousands of illegal gambling ads on Meta sites in April",
+            "item": "https://cryptocasinomedia.com/press-releases/ksa-files-reports-against-thousands-of-illegal-gambling-ads-on-meta-sites-in-a-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73076490",
+    "slug": "ksa-files-reports-against-thousands-of-illegal-gambling-ads-on-meta-sites-in-a-2026",
+    "title": "KSA files reports against thousands of illegal gambling ads on Meta sites in April",
+    "publishedAt": "2026-05-07T11:22:33Z",
+    "modifiedAt": "2026-05-07T11:22:33Z",
+    "dateline": "2026-05-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/ksa-files-thousands-reports-illegal-gambling-ads-meta-april/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/07/facebook-meta-logos.jpg?v=3",
+    "excerpt": "The update follows a report that found that Meta was non-compliant with KSA’s underage gambling ad regulations.",
+    "lede": "The Dutch Gambling Authority (KSA) has intensified its crackdown on unlicensed online gambling advertisements, filing over 4,600 reports with Meta in April alone concerning illicit gambling promotions found on Facebook and Instagram.",
+    "body": [
+      "The Dutch Gambling Authority (KSA) has intensified its crackdown on unlicensed online gambling advertisements, filing over 4,600 reports with Meta in April alone concerning illicit gambling promotions found on Facebook and Instagram.",
+      "The KSA reiterated in an update on Thursday that combating illegal online gambling remained a key priority for the regulator. Central to its enforcement strategy is addressing the promotional activities of offshore or unlicensed gambling operators.",
+      "According to the regulator, these entities frequently appropriated the names and logos of prominent Dutch athletes and established brands to falsely bolster their legitimacy.",
+      "Such practices are said to complicate consumers’ ability to discern whether an online gambling site holds a necessary Dutch licence and therefore player protection measures.",
+      "“Advertising on social media reaches large numbers of people,” the KSA warned. It emphasised the importance of intensifying efforts to ensure illegal advertisements are promptly removed.",
+      "The recent surge in reports to Meta is part of an ongoing, collaborative initiative convened by the KSA, involving public authorities, platform representatives and private sector companies."
+    ]
+  }
+}

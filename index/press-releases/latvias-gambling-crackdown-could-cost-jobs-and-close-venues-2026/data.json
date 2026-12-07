@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/latvias-gambling-crackdown-could-cost-jobs-and-close-venues-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/latvias-gambling-crackdown-could-cost-jobs-and-close-venues-2026/data.json",
+  "title": "Latvia’s gambling crackdown could cost jobs and close venues — CryptoCasinoMedia",
+  "description": "Industry groups warn that proposed player protection measures could have significant economic consequences for operators and local communities.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/05/shutterstock_344620688s.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/latvias-gambling-crackdown-could-cost-jobs-and-close-venues-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Latvia’s gambling crackdown could cost jobs and close venues",
+        "description": "Industry groups warn that proposed player protection measures could have significant economic consequences for operators and local communities.",
+        "datePublished": "2026-10-26T20:43:14Z",
+        "dateModified": "2026-10-26T20:43:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/latvias-gambling-crackdown-could-cost-jobs-and-close-venues-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/05/shutterstock_344620688s.jpg?v=3",
+          "caption": "Latvia’s gambling crackdown could cost jobs and close venues",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Industry groups warn that proposed player protection measures could have significant economic consequences for operators and local communities. Latvia is considering a package of gambling restrictions that would tighten age limits, impose new operating controls and expand player monitoring requirements across the sector. While policymakers argue the measures would strengthen consumer protection and oversight, the proposals have sparked concerns from industry groups that they could damage licensed operators and drive more activity towards unregulated gambling sites. Latvia.- The Latvian parliament’s Budget and Finance Committee has backed proposed amendments to the country’s Gambling and Lotteries Law. The proposed changes would raise the minimum age for gambling from 18 to 21 , introduce mandatory shutdown periods for gaming venues and place limits on the amount of time customers can spend gambling online. The committee has recommended that the legislation proceed to its first reading in parliament. However, the decision on whether to continue the process will fall to the incoming 15th Saeima, which takes office on November 3 . The package remains a work in progress, with lawmakers acknowledging that elements of the bill, first submitted in 2024 , may need updating to reflect developments in the gambling sector. No target date has yet been set for implementation. Among the most significant proposals is an increase in the legal gambling age to 21 for both retail and online gambling , while lottery products would be available from the age of 18. Neighbouring Lithuania and Estonia already impose an age limit of 21 for casinos but not for other gambling products.",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Industry groups warn that proposed player protection measures could have significant economic consequences for operators and local communities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Latvia is considering a package of gambling restrictions that would tighten age limits, impose new operating controls and expand player monitoring requirements across the sector. While policymakers argue the measures would strengthen consumer protection and oversight, the proposals have sparked concerns from industry groups that they could damage licensed operators and drive more activity towards unregulated gambling sites."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Latvia’s gambling crackdown could cost jobs and close venues",
+            "item": "https://cryptocasinomedia.com/press-releases/latvias-gambling-crackdown-could-cost-jobs-and-close-venues-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78353596",
+    "slug": "latvias-gambling-crackdown-could-cost-jobs-and-close-venues-2026",
+    "title": "Latvia’s gambling crackdown could cost jobs and close venues",
+    "publishedAt": "2026-10-26T20:43:14Z",
+    "modifiedAt": "2026-10-26T20:43:14Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/latvia-gambling-reforms-gaming-halls",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/05/shutterstock_344620688s.jpg?v=3",
+    "excerpt": "Industry groups warn that proposed player protection measures could have significant economic consequences for operators and local communities.",
+    "lede": "Industry groups warn that proposed player protection measures could have significant economic consequences for operators and local communities.",
+    "body": [
+      "Industry groups warn that proposed player protection measures could have significant economic consequences for operators and local communities.",
+      "Latvia is considering a package of gambling restrictions that would tighten age limits, impose new operating controls and expand player monitoring requirements across the sector. While policymakers argue the measures would strengthen consumer protection and oversight, the proposals have sparked concerns from industry groups that they could damage licensed operators and drive more activity towards unregulated gambling sites.",
+      "Latvia.- The Latvian parliament’s Budget and Finance Committee has backed proposed amendments to the country’s Gambling and Lotteries Law. The proposed changes would raise the minimum age for gambling from 18 to 21 , introduce mandatory shutdown periods for gaming venues and place limits on the amount of time customers can spend gambling online.",
+      "The committee has recommended that the legislation proceed to its first reading in parliament. However, the decision on whether to continue the process will fall to the incoming 15th Saeima, which takes office on November 3 .",
+      "The package remains a work in progress, with lawmakers acknowledging that elements of the bill, first submitted in 2024 , may need updating to reflect developments in the gambling sector. No target date has yet been set for implementation.",
+      "Among the most significant proposals is an increase in the legal gambling age to 21 for both retail and online gambling , while lottery products would be available from the age of 18. Neighbouring Lithuania and Estonia already impose an age limit of 21 for casinos but not for other gambling products."
+    ]
+  }
+}

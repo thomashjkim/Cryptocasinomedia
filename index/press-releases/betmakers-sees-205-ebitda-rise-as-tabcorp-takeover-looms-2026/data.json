@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/data.json",
+  "title": "BetMakers sees 205% EBITDA rise as Tabcorp takeover looms — CryptoCasinoMedia",
+  "description": "Australia-based, horse racing-focused company BetMakers experienced an 8.8% year-on-year revenue jump for FY26 as the company brought in AU$92.6m (£49m). The firm finds itself in somewhat of a turbulent era as it navigates a proposed takeover deal from Tabcorp",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Australia-horse-racing.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetMakers sees 205% EBITDA rise as Tabcorp takeover looms",
+        "description": "Australia-based, horse racing-focused company BetMakers experienced an 8.8% year-on-year revenue jump for FY26 as the company brought in AU$92.6m (£49m). The firm finds itself in somewhat of a turbulent era as it navigates a proposed takeover deal from Tabcorp",
+        "datePublished": "2026-09-02T12:00:00Z",
+        "dateModified": "2026-09-02T12:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Australia-horse-racing.jpg?v=3",
+          "caption": "BetMakers sees 205% EBITDA rise as Tabcorp takeover looms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Australia-based, horse racing-focused company BetMakers experienced an 8.8% year-on-year revenue jump for FY26 as the company brought in AU$92.6m (£49m). The firm finds itself in somewhat of a turbulent era as it navigates a proposed takeover deal from Tabcorp and a home market which has come under a whole host of political and public scrutiny . Nonetheless, BetMakers still found success as adjusted EBITDA soared by over 200% YoY from $4.6m to $14.1m, marking a $46m improvement over the last three years. The firm attributed the growth towards disciplined cost management and technology-led growth as it cut its net loss after tax from $25.3m to $5.2m. Adjusted gross margin improved to 66.9% from 64.1% in FY25, meaning that BetMakers is well on its way to reaching its long-term goal of 70%. “Over the last 12 months, the company has continued to deliver against the operating turnaround that we set in place several years ago,” said BetMakers’ Chairman, Matt Davey .",
+        "dateline": "2026-09-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Australia-based, horse racing-focused company BetMakers experienced an 8.8% year-on-year revenue jump for FY26 as the company brought in AU$92.6m (£49m)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The firm finds itself in somewhat of a turbulent era as it navigates a proposed takeover deal from Tabcorp and a home market which has come under a whole host of political and public scrutiny ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetMakers sees 205% EBITDA rise as Tabcorp takeover looms",
+            "item": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79094169",
+    "slug": "betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026",
+    "title": "BetMakers sees 205% EBITDA rise as Tabcorp takeover looms",
+    "publishedAt": "2026-09-02T12:00:00Z",
+    "modifiedAt": "2026-09-02T12:00:00Z",
+    "dateline": "2026-09-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/09/02/betmakers-200-ebitda-rise/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Australia-horse-racing.jpg?v=3",
+    "excerpt": "Australia-based, horse racing-focused company BetMakers experienced an 8.8% year-on-year revenue jump for FY26 as the company brought in AU$92.6m (£49m). The firm finds itself in somewhat of a turbulent era as it navigates a proposed takeover deal from Tabcorp",
+    "lede": "Australia-based, horse racing-focused company BetMakers experienced an 8.8% year-on-year revenue jump for FY26 as the company brought in AU$92.6m (£49m).",
+    "body": [
+      "Australia-based, horse racing-focused company BetMakers experienced an 8.8% year-on-year revenue jump for FY26 as the company brought in AU$92.6m (£49m).",
+      "The firm finds itself in somewhat of a turbulent era as it navigates a proposed takeover deal from Tabcorp and a home market which has come under a whole host of political and public scrutiny .",
+      "Nonetheless, BetMakers still found success as adjusted EBITDA soared by over 200% YoY from $4.6m to $14.1m, marking a $46m improvement over the last three years.",
+      "The firm attributed the growth towards disciplined cost management and technology-led growth as it cut its net loss after tax from $25.3m to $5.2m.",
+      "Adjusted gross margin improved to 66.9% from 64.1% in FY25, meaning that BetMakers is well on its way to reaching its long-term goal of 70%.",
+      "“Over the last 12 months, the company has continued to deliver against the operating turnaround that we set in place several years ago,” said BetMakers’ Chairman, Matt Davey ."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-industry-urged-to-tackle-reputation-and-champion-career-opportunit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-industry-urged-to-tackle-reputation-and-champion-career-opportunit-2026/data.json",
+  "title": "UK gambling industry urged to tackle reputation and champion career opportunities — CryptoCasinoMedia",
+  "description": "Industry representatives say more apprenticeships and a better public image would show the sector’s value to jobs and local economies.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/image-10.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gambling-industry-urged-to-tackle-reputation-and-champion-career-opportunit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK gambling industry urged to tackle reputation and champion career opportunities",
+        "description": "Industry representatives say more apprenticeships and a better public image would show the sector’s value to jobs and local economies.",
+        "datePublished": "2026-11-12T13:42:58Z",
+        "dateModified": "2026-11-12T13:42:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gambling-industry-urged-to-tackle-reputation-and-champion-career-opportunit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/image-10.jpg?v=3",
+          "caption": "UK gambling industry urged to tackle reputation and champion career opportunities",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "UK gambling industry representatives have called for greater investment in apprenticeships and a stronger public case for the sector’s contribution to employment. Speaking at a panel discussion at the Hippodrome Casino on Wednesday, representatives from the Betting and Gaming Council (BGC), Bacta and the Gambling Business Group (GBG) warned that failure to address reputational concerns could leave businesses facing further government intervention. The discussion was part of a wider Better Change initiative to promote the implementation of apprenticeships across the industry in the lead up to Safer Gambling Week. Speakers said the sector needed to make a stronger case for its contribution to employment and local economies. They also acknowledged that the industry had not acted early enough to address some concerns. Robert Gibb, commercial executive director at Bacta, said land-based businesses were under particular pressure because they had limited ability to pass rising costs on to customers. He cited an increase in gaming duty for adult gaming centres (AGCs) and uncertainty over their treatment under business-rates relief, both of which were outlined within the 2026 Budget. “Our stakes, our price to play, our revenue is fixed by the government,” Gibb said. “So we can’t pass that cost on.”",
+        "dateline": "2026-11-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK gambling industry representatives have called for greater investment in apprenticeships and a stronger public case for the sector’s contribution to employment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking at a panel discussion at the Hippodrome Casino on Wednesday, representatives from the Betting and Gaming Council (BGC), Bacta and the Gambling Business Group (GBG) warned that failure to address reputational concerns could leave businesses facing further government intervention."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK gambling industry urged to tackle reputation and champion career opportunities",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gambling-industry-urged-to-tackle-reputation-and-champion-career-opportunit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38289829",
+    "slug": "uk-gambling-industry-urged-to-tackle-reputation-and-champion-career-opportunit-2026",
+    "title": "UK gambling industry urged to tackle reputation and champion career opportunities",
+    "publishedAt": "2026-11-12T13:42:58Z",
+    "modifiedAt": "2026-11-12T13:42:58Z",
+    "dateline": "2026-11-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/uk-gambling-industry-urged-to-tackle-reputation-and-champion-career-opportunities/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/image-10.jpg?v=3",
+    "excerpt": "Industry representatives say more apprenticeships and a better public image would show the sector’s value to jobs and local economies.",
+    "lede": "UK gambling industry representatives have called for greater investment in apprenticeships and a stronger public case for the sector’s contribution to employment.",
+    "body": [
+      "UK gambling industry representatives have called for greater investment in apprenticeships and a stronger public case for the sector’s contribution to employment.",
+      "Speaking at a panel discussion at the Hippodrome Casino on Wednesday, representatives from the Betting and Gaming Council (BGC), Bacta and the Gambling Business Group (GBG) warned that failure to address reputational concerns could leave businesses facing further government intervention.",
+      "The discussion was part of a wider Better Change initiative to promote the implementation of apprenticeships across the industry in the lead up to Safer Gambling Week.",
+      "Speakers said the sector needed to make a stronger case for its contribution to employment and local economies. They also acknowledged that the industry had not acted early enough to address some concerns.",
+      "Robert Gibb, commercial executive director at Bacta, said land-based businesses were under particular pressure because they had limited ability to pass rising costs on to customers. He cited an increase in gaming duty for adult gaming centres (AGCs) and uncertainty over their treatment under business-rates relief, both of which were outlined within the 2026 Budget.",
+      "“Our stakes, our price to play, our revenue is fixed by the government,” Gibb said. “So we can’t pass that cost on.”"
+    ]
+  }
+}

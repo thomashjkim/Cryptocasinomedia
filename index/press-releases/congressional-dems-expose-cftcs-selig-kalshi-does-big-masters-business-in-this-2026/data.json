@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/congressional-dems-expose-cftcs-selig-kalshi-does-big-masters-business-in-this-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/congressional-dems-expose-cftcs-selig-kalshi-does-big-masters-business-in-this-2026/data.json",
+  "title": "Congressional Dems Expose CFTC’s Selig, Kalshi Does Big Masters Business in This Week’s Bingos & Busts — CryptoCasinoMedia",
+  "description": "Politicians made their voices heard around the gambling industry this week. While increasing trading volume is a clear indication of prediction markets’ momentum, legal and legislative pressure threatens to halt the growth. These opposing dynamics highlight to",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/congressional-dems-expose-cftcs-selig-kalshi-does-big-masters-business-in-this-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Congressional Dems Expose CFTC’s Selig, Kalshi Does Big Masters Business in This Week’s Bingos & Busts",
+        "description": "Politicians made their voices heard around the gambling industry this week. While increasing trading volume is a clear indication of prediction markets’ momentum, legal and legislative pressure threatens to halt the growth. These opposing dynamics highlight to",
+        "datePublished": "2026-04-17T15:44:32Z",
+        "dateModified": "2026-04-17T15:44:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/congressional-dems-expose-cftcs-selig-kalshi-does-big-masters-business-in-this-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+          "caption": "Congressional Dems Expose CFTC’s Selig, Kalshi Does Big Masters Business in This Week’s Bingos & Busts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Politicians made their voices heard around the gambling industry this week. While increasing trading volume is a clear indication of prediction markets’ momentum, legal and legislative pressure threatens to halt the growth. These opposing dynamics highlight today’s Bingos & Busts, our weekly recap of gambling industry headlines. CFTC Chair Mike Selig faced a predictably partisan House Agriculture Committee on Thursday, as Republicans lobbed softballs and Democrats pressed him on the understaffed and unbalanced agency’s position on war-related markets, insider trading, Trump’s family ties to Kalshi and Polymarket, and whether event contracts are just gambling by a different name. “Companies try to hide behind federal law and call it innovation. It’s not innovation, it’s a bet,” remarked California Rep. Jim Costa . While meaningful change rarely comes out of these Congressional hearings, Selig – who responded repeatedly with platitudes such as “we take this very seriously” and the CFTC regulates under “broad definitions” of commodities and swaps – will at least be looking over his shoulder as the midterm elections approach. Need to raise more tax revenue? Increase levies on betting. Simple enough . At least that’s the mentality of some public officials. This week, Rahm Emanuel , a longshot 2028 presidential candidate, proposed a 10% federal tax on gambling operators and prediction markets to raise $30-50 billion annually to fund US innovation. In Ohio, state Sen. Bill Blessing introduced a bill to slap a 2% fee on all sports bets. A similar per-wager tax in neighboring Illinois isn’t shaking out so well, as the impact on consumers of such hasty decisions tends to be overlooked. As Rory McIlroy claimed his second straight Green Jacket, The Masters generated $545 million of trading volume on Kalshi , $460.3 million on the market for who would win the tournament. Since the $1 billion traded on Super Bowl Sunday was spread across multiple markets, the golf tournament is considered by industry observers as the most-bet sporting event in the company’s history. While trading volume on a prediction market isn’t equatable to betting handle at a sportsbook, the half-billion-plus figure is a testament to the surging popularity of exchanges and why they appear to be a great fit with the live betting appeal of golf.",
+        "dateline": "2026-04-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Politicians made their voices heard around the gambling industry this week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While increasing trading volume is a clear indication of prediction markets’ momentum, legal and legislative pressure threatens to halt the growth."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Congressional Dems Expose CFTC’s Selig, Kalshi Does Big Masters Business in This Week’s Bingos & Busts",
+            "item": "https://cryptocasinomedia.com/press-releases/congressional-dems-expose-cftcs-selig-kalshi-does-big-masters-business-in-this-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50587092",
+    "slug": "congressional-dems-expose-cftcs-selig-kalshi-does-big-masters-business-in-this-2026",
+    "title": "Congressional Dems Expose CFTC’s Selig, Kalshi Does Big Masters Business in This Week’s Bingos & Busts",
+    "publishedAt": "2026-04-17T15:44:32Z",
+    "modifiedAt": "2026-04-17T15:44:32Z",
+    "dateline": "2026-04-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/154899/congressional-democrats-cftc-selig-kalshi-masters",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Bingos_Busts_JPG.jpg?v=3",
+    "excerpt": "Politicians made their voices heard around the gambling industry this week. While increasing trading volume is a clear indication of prediction markets’ momentum, legal and legislative pressure threatens to halt the growth. These opposing dynamics highlight to",
+    "lede": "Politicians made their voices heard around the gambling industry this week.",
+    "body": [
+      "Politicians made their voices heard around the gambling industry this week.",
+      "While increasing trading volume is a clear indication of prediction markets’ momentum, legal and legislative pressure threatens to halt the growth.",
+      "These opposing dynamics highlight today’s Bingos & Busts, our weekly recap of gambling industry headlines.",
+      "CFTC Chair Mike Selig faced a predictably partisan House Agriculture Committee on Thursday, as Republicans lobbed softballs and Democrats pressed him on the understaffed and unbalanced agency’s position on war-related markets, insider trading, Trump’s family ties to Kalshi and Polymarket, and whether event contracts are just gambling by a different name. “Companies try to hide behind federal law and call it innovation. It’s not innovation, it’s a bet,” remarked California Rep. Jim Costa . While meaningful change rarely comes out of these Congressional hearings, Selig – who responded repeatedly with platitudes such as “we take this very seriously” and the CFTC regulates under “broad definitions” of commodities and swaps – will at least be looking over his shoulder as the midterm elections approach.",
+      "Need to raise more tax revenue? Increase levies on betting. Simple enough . At least that’s the mentality of some public officials. This week, Rahm Emanuel , a longshot 2028 presidential candidate, proposed a 10% federal tax on gambling operators and prediction markets to raise $30-50 billion annually to fund US innovation. In Ohio, state Sen. Bill Blessing introduced a bill to slap a 2% fee on all sports bets. A similar per-wager tax in neighboring Illinois isn’t shaking out so well, as the impact on consumers of such hasty decisions tends to be overlooked.",
+      "As Rory McIlroy claimed his second straight Green Jacket, The Masters generated $545 million of trading volume on Kalshi , $460.3 million on the market for who would win the tournament. Since the $1 billion traded on Super Bowl Sunday was spread across multiple markets, the golf tournament is considered by industry observers as the most-bet sporting event in the company’s history. While trading volume on a prediction market isn’t equatable to betting handle at a sportsbook, the half-billion-plus figure is a testament to the surging popularity of exchanges and why they appear to be a great fit with the live betting appeal of golf."
+    ]
+  }
+}

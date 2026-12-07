@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/laliga-sticks-with-luckia-as-safe-responsible-betting-partner-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/laliga-sticks-with-luckia-as-safe-responsible-betting-partner-2026/data.json",
+  "title": "LaLiga sticks with Luckia as safe & responsible betting partner — CryptoCasinoMedia",
+  "description": "Luckia has extended its status as a principal partner of LaLiga, continuing a relationship established in 2024 to promote its brand and safer gambling across Spain’s top tier of professional football. The partnership extension through to 2029 was announced on ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Luckia_Liga.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/laliga-sticks-with-luckia-as-safe-responsible-betting-partner-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "LaLiga sticks with Luckia as safe & responsible betting partner",
+        "description": "Luckia has extended its status as a principal partner of LaLiga, continuing a relationship established in 2024 to promote its brand and safer gambling across Spain’s top tier of professional football. The partnership extension through to 2029 was announced on ",
+        "datePublished": "2026-09-14T08:20:04Z",
+        "dateModified": "2026-09-14T08:20:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/laliga-sticks-with-luckia-as-safe-responsible-betting-partner-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Luckia_Liga.jpg?v=3",
+          "caption": "LaLiga sticks with Luckia as safe & responsible betting partner",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Luckia has extended its status as a principal partner of LaLiga, continuing a relationship established in 2024 to promote its brand and safer gambling across Spain’s top tier of professional football. The partnership extension through to 2029 was announced on Friday at a press conference in A Coruña, the home city of Grupo EGASA, the leisure and hospitality group that owns Luckia. The event was attended by LaLiga President Javier Tebas, Luckia President José González and the operator’s Vice President, Alfredo González. Former Spain international and 2010 World Cup winner Joan Capdevila also participated as the face of Luckia’s first campaign teaser for 2026. For EGASA, the LaLiga partnership has served as a foundation for strengthening Luckia’s profile in its home market since the agreement was first signed in 2024. The renewal carries further strategic importance as EGASA’s leadership confirmed during the first half of 2026 that it is evaluating expansion opportunities across Latin America . LaLiga’s significant following in Spanish-speaking markets provides Luckia with a recognised platform through which it can support its international ambitions. José González described the extension as an important step for the operator, underlining the commercial value delivered by the partnership during its opening two years.",
+        "dateline": "2026-09-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Luckia has extended its status as a principal partner of LaLiga, continuing a relationship established in 2024 to promote its brand and safer gambling across Spain’s top tier of professional football."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The partnership extension through to 2029 was announced on Friday at a press conference in A Coruña, the home city of Grupo EGASA, the leisure and hospitality group that owns Luckia."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "LaLiga sticks with Luckia as safe & responsible betting partner",
+            "item": "https://cryptocasinomedia.com/press-releases/laliga-sticks-with-luckia-as-safe-responsible-betting-partner-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8763961",
+    "slug": "laliga-sticks-with-luckia-as-safe-responsible-betting-partner-2026",
+    "title": "LaLiga sticks with Luckia as safe & responsible betting partner",
+    "publishedAt": "2026-09-14T08:20:04Z",
+    "modifiedAt": "2026-09-14T08:20:04Z",
+    "dateline": "2026-09-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sport-business/football/2026/09/14/laliga-luckia-2029/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Luckia_Liga.jpg?v=3",
+    "excerpt": "Luckia has extended its status as a principal partner of LaLiga, continuing a relationship established in 2024 to promote its brand and safer gambling across Spain’s top tier of professional football. The partnership extension through to 2029 was announced on ",
+    "lede": "Luckia has extended its status as a principal partner of LaLiga, continuing a relationship established in 2024 to promote its brand and safer gambling across Spain’s top tier of professional football.",
+    "body": [
+      "Luckia has extended its status as a principal partner of LaLiga, continuing a relationship established in 2024 to promote its brand and safer gambling across Spain’s top tier of professional football.",
+      "The partnership extension through to 2029 was announced on Friday at a press conference in A Coruña, the home city of Grupo EGASA, the leisure and hospitality group that owns Luckia.",
+      "The event was attended by LaLiga President Javier Tebas, Luckia President José González and the operator’s Vice President, Alfredo González. Former Spain international and 2010 World Cup winner Joan Capdevila also participated as the face of Luckia’s first campaign teaser for 2026.",
+      "For EGASA, the LaLiga partnership has served as a foundation for strengthening Luckia’s profile in its home market since the agreement was first signed in 2024.",
+      "The renewal carries further strategic importance as EGASA’s leadership confirmed during the first half of 2026 that it is evaluating expansion opportunities across Latin America . LaLiga’s significant following in Spanish-speaking markets provides Luckia with a recognised platform through which it can support its international ambitions.",
+      "José González described the extension as an important step for the operator, underlining the commercial value delivered by the partnership during its opening two years."
+    ]
+  }
+}

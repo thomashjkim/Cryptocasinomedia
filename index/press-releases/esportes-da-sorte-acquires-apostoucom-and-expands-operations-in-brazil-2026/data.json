@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/esportes-da-sorte-acquires-apostoucom-and-expands-operations-in-brazil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/esportes-da-sorte-acquires-apostoucom-and-expands-operations-in-brazil-2026/data.json",
+  "title": "Esportes da Sorte acquires Apostou.com and expands operations in Brazil — CryptoCasinoMedia",
+  "description": "A group is taking control of BETBR Loterias, which also operates the B1BET and BRBET platforms. Mergers are on the rise in the world’s fifth-largest betting market.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/11/person-holding-a-brazilian-flag.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/esportes-da-sorte-acquires-apostoucom-and-expands-operations-in-brazil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Esportes da Sorte acquires Apostou.com and expands operations in Brazil",
+        "description": "A group is taking control of BETBR Loterias, which also operates the B1BET and BRBET platforms. Mergers are on the rise in the world’s fifth-largest betting market.",
+        "datePublished": "2026-07-01T13:20:01Z",
+        "dateModified": "2026-07-01T13:20:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/esportes-da-sorte-acquires-apostoucom-and-expands-operations-in-brazil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/11/person-holding-a-brazilian-flag.jpg?v=3",
+          "caption": "Esportes da Sorte acquires Apostou.com and expands operations in Brazil",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Esportes da Sorte Group has acquired Apostou.com, the operator of BETBR Loterias – a company licensed by the Secretariat of Lotteris and Betting (SPA) with a strong foothold in Brazil and a significant physical presence in the state of Paraná. The acquisition also includes the operator’s other two brands, B1BET and BRBET. This move strengthens Esportes da Sorte’s presence in the world’s fifth-largest betting market and expands the group’s commitment to the regulated sector. Given the growth of the Brazilian betting market, such M&A moves were already on the radar of the entire ecosystem. In the first five months of 2026 alone, Brazil generated nearly BRL6 billion ($1.2 billion) in revenue from regulated operations. This figure stems from a 12% levy on betting operators’ gross gaming revenue (GGR), combined with corporate taxes (IRPJ, CSLL, PIS and Cofins). This has sparked interest among major operators in acquiring smaller brands. In addition to the Esportes da Sorte brand, the group operates Lottu and Onabet. Earlier in 2024, prior to securing its federal licence from the SPA , the company acquired a controlling stake in ST Soft Desenvolvimento de Programas de Computadores Ltda. That company owned another brand also named Apostou, which had been accredited by Loterj since 2023. Esportes Gaming Brasil has held a definitive licence from the Secretariat of Prizes and Betting since 2025. Currently, two of its three brands rank among the top 10 betting operators in the country. According to Blask’s rankings for the first quarter of 2026, Esportes da Sorte holds sixth place, while Onabet ranks 10th. Betano remains at the top of the list, followed by Bet365.",
+        "dateline": "2026-07-01 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Esportes da Sorte Group has acquired Apostou.com, the operator of BETBR Loterias – a company licensed by the Secretariat of Lotteris and Betting (SPA) with a strong foothold in Brazil and a significant physical presence in the state of Paraná."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The acquisition also includes the operator’s other two brands, B1BET and BRBET. This move strengthens Esportes da Sorte’s presence in the world’s fifth-largest betting market and expands the group’s commitment to the regulated sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Esportes da Sorte acquires Apostou.com and expands operations in Brazil",
+            "item": "https://cryptocasinomedia.com/press-releases/esportes-da-sorte-acquires-apostoucom-and-expands-operations-in-brazil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34524568",
+    "slug": "esportes-da-sorte-acquires-apostoucom-and-expands-operations-in-brazil-2026",
+    "title": "Esportes da Sorte acquires Apostou.com and expands operations in Brazil",
+    "publishedAt": "2026-07-01T13:20:01Z",
+    "modifiedAt": "2026-07-01T13:20:01Z",
+    "dateline": "2026-07-01 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/esportes-de-sorte-acquires-apoustou-com-in-brazil/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/11/person-holding-a-brazilian-flag.jpg?v=3",
+    "excerpt": "A group is taking control of BETBR Loterias, which also operates the B1BET and BRBET platforms. Mergers are on the rise in the world’s fifth-largest betting market.",
+    "lede": "The Esportes da Sorte Group has acquired Apostou.com, the operator of BETBR Loterias – a company licensed by the Secretariat of Lotteris and Betting (SPA) with a strong foothold in Brazil and a significant physical presence in the state of Paraná.",
+    "body": [
+      "The Esportes da Sorte Group has acquired Apostou.com, the operator of BETBR Loterias – a company licensed by the Secretariat of Lotteris and Betting (SPA) with a strong foothold in Brazil and a significant physical presence in the state of Paraná.",
+      "The acquisition also includes the operator’s other two brands, B1BET and BRBET. This move strengthens Esportes da Sorte’s presence in the world’s fifth-largest betting market and expands the group’s commitment to the regulated sector.",
+      "Given the growth of the Brazilian betting market, such M&A moves were already on the radar of the entire ecosystem. In the first five months of 2026 alone, Brazil generated nearly BRL6 billion ($1.2 billion) in revenue from regulated operations.",
+      "This figure stems from a 12% levy on betting operators’ gross gaming revenue (GGR), combined with corporate taxes (IRPJ, CSLL, PIS and Cofins). This has sparked interest among major operators in acquiring smaller brands.",
+      "In addition to the Esportes da Sorte brand, the group operates Lottu and Onabet. Earlier in 2024, prior to securing its federal licence from the SPA , the company acquired a controlling stake in ST Soft Desenvolvimento de Programas de Computadores Ltda. That company owned another brand also named Apostou, which had been accredited by Loterj since 2023.",
+      "Esportes Gaming Brasil has held a definitive licence from the Secretariat of Prizes and Betting since 2025. Currently, two of its three brands rank among the top 10 betting operators in the country. According to Blask’s rankings for the first quarter of 2026, Esportes da Sorte holds sixth place, while Onabet ranks 10th. Betano remains at the top of the list, followed by Bet365."
+    ]
+  }
+}

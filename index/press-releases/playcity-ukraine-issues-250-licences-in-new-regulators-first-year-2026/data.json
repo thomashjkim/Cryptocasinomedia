@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-issues-250-licences-in-new-regulators-first-year-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-issues-250-licences-in-new-regulators-first-year-2026/data.json",
+  "title": "PlayCity Ukraine issues 250 licences in new regulator’s first year — CryptoCasinoMedia",
+  "description": "The report marks PlayCity’s inaugural year, following its takeover of predecessor KRAIL.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/eric-rothermel-foko4dpxamq-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-issues-250-licences-in-new-regulators-first-year-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PlayCity Ukraine issues 250 licences in new regulator’s first year",
+        "description": "The report marks PlayCity’s inaugural year, following its takeover of predecessor KRAIL.",
+        "datePublished": "2026-06-03T11:23:19Z",
+        "dateModified": "2026-06-03T11:23:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-issues-250-licences-in-new-regulators-first-year-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/eric-rothermel-foko4dpxamq-unsplash-scaled.jpg?v=3",
+          "caption": "PlayCity Ukraine issues 250 licences in new regulator’s first year",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Ukraine’s gambling regulator PlayCity, in cooperation with the Ministry of Digital Transformation, has completed its inaugural year of operations, reporting progress in licensing, tax collection and enforcement measures. The report , published on Monday, marks the first since PlayCity replaced KRAIL as the country’s gambling regulator. Over the past year, PlayCity said it had issued a total of 250 licences, generating over ₴569 million ($12.8 million) in fees paid directly into the state budget. The breakdown of these licences includes 11 issued to gambling operators, three to lottery operators and 213 to suppliers of gaming equipment. Licence fees from the three lottery operators alone contributed approximately ₴72 million ($1.62 million). This is notable as, previously, the lottery market had been suspended for more than a decade. Tax revenues from licensed lottery operators exceeded ₴74 million in the first quarter of 2026 alone. Meanwhile, tax revenues from gambling organisers reached an estimated ₴14 billion, complemented by around ₴2 billion collected in personal income tax related to the gambling sector.",
+        "dateline": "2026-06-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ukraine’s gambling regulator PlayCity, in cooperation with the Ministry of Digital Transformation, has completed its inaugural year of operations, reporting progress in licensing, tax collection and enforcement measures."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The report , published on Monday, marks the first since PlayCity replaced KRAIL as the country’s gambling regulator."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PlayCity Ukraine issues 250 licences in new regulator’s first year",
+            "item": "https://cryptocasinomedia.com/press-releases/playcity-ukraine-issues-250-licences-in-new-regulators-first-year-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-61793025",
+    "slug": "playcity-ukraine-issues-250-licences-in-new-regulators-first-year-2026",
+    "title": "PlayCity Ukraine issues 250 licences in new regulator’s first year",
+    "publishedAt": "2026-06-03T11:23:19Z",
+    "modifiedAt": "2026-06-03T11:23:19Z",
+    "dateline": "2026-06-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/playcity-ukraine-250-licences-first-year/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/eric-rothermel-foko4dpxamq-unsplash-scaled.jpg?v=3",
+    "excerpt": "The report marks PlayCity’s inaugural year, following its takeover of predecessor KRAIL.",
+    "lede": "Ukraine’s gambling regulator PlayCity, in cooperation with the Ministry of Digital Transformation, has completed its inaugural year of operations, reporting progress in licensing, tax collection and enforcement measures.",
+    "body": [
+      "Ukraine’s gambling regulator PlayCity, in cooperation with the Ministry of Digital Transformation, has completed its inaugural year of operations, reporting progress in licensing, tax collection and enforcement measures.",
+      "The report , published on Monday, marks the first since PlayCity replaced KRAIL as the country’s gambling regulator.",
+      "Over the past year, PlayCity said it had issued a total of 250 licences, generating over ₴569 million ($12.8 million) in fees paid directly into the state budget.",
+      "The breakdown of these licences includes 11 issued to gambling operators, three to lottery operators and 213 to suppliers of gaming equipment.",
+      "Licence fees from the three lottery operators alone contributed approximately ₴72 million ($1.62 million). This is notable as, previously, the lottery market had been suspended for more than a decade. Tax revenues from licensed lottery operators exceeded ₴74 million in the first quarter of 2026 alone.",
+      "Meanwhile, tax revenues from gambling organisers reached an estimated ₴14 billion, complemented by around ₴2 billion collected in personal income tax related to the gambling sector."
+    ]
+  }
+}

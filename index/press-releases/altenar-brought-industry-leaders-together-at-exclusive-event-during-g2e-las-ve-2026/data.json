@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/data.json",
+  "title": "Altenar brought industry leaders together at exclusive event during G2E Las Vegas — CryptoCasinoMedia",
+  "description": "The private gathering featured professional streetball player Grayson Boucher as the supplier reinforces its focus on North America.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Las_Vegas_Cover_1200х800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Altenar brought industry leaders together at exclusive event during G2E Las Vegas",
+        "description": "The private gathering featured professional streetball player Grayson Boucher as the supplier reinforces its focus on North America.",
+        "datePublished": "2026-10-09T10:52:44Z",
+        "dateModified": "2026-10-09T10:52:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Las_Vegas_Cover_1200х800.jpg?v=3",
+          "caption": "Altenar brought industry leaders together at exclusive event during G2E Las Vegas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The private gathering featured professional streetball player Grayson Boucher as the supplier reinforces its focus on North America. Press release.- Altenar brought together industry leaders, operators and key stakeholders for an exclusive networking event during G2E Las Vegas 2026 , creating an additional opportunity for guests to connect and exchange perspectives. Held alongside Altenar’s participation at G2E Las Vegas, which attracted 25,000 gaming professionals this year, the private event brought together industry leaders, operators and key stakeholders for an evening of networking, meaningful conversations and industry connections. With the US and Canadian markets continuing to evolve, opportunities to meet in a more informal setting are becoming increasingly valuable for industry professionals. The evening featured special guest Grayson Boucher , better known as renowned American professional streetball player ‘The Professor’, who brought a distinctive sports element to the event and connected with guests. Vagelis Bairlis , head of sales operations at Altenar, said: “Events like this are an important part of how we build strong relationships across the industry. The North American market is developing quickly, and bringing people together to share ideas, experiences and perspectives is incredibly valuable. We were pleased to welcome so many industry leaders and make the evening an opportunity to connect.”",
+        "dateline": "2026-10-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The private gathering featured professional streetball player Grayson Boucher as the supplier reinforces its focus on North America."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Altenar brought together industry leaders, operators and key stakeholders for an exclusive networking event during G2E Las Vegas 2026 , creating an additional opportunity for guests to connect and exchange perspectives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Altenar brought industry leaders together at exclusive event during G2E Las Vegas",
+            "item": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38119585",
+    "slug": "altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026",
+    "title": "Altenar brought industry leaders together at exclusive event during G2E Las Vegas",
+    "publishedAt": "2026-10-09T10:52:44Z",
+    "modifiedAt": "2026-10-09T10:52:44Z",
+    "dateline": "2026-10-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/altenar-g2e-las-vegas-networking",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Las_Vegas_Cover_1200х800.jpg?v=3",
+    "excerpt": "The private gathering featured professional streetball player Grayson Boucher as the supplier reinforces its focus on North America.",
+    "lede": "The private gathering featured professional streetball player Grayson Boucher as the supplier reinforces its focus on North America.",
+    "body": [
+      "The private gathering featured professional streetball player Grayson Boucher as the supplier reinforces its focus on North America.",
+      "Press release.- Altenar brought together industry leaders, operators and key stakeholders for an exclusive networking event during G2E Las Vegas 2026 , creating an additional opportunity for guests to connect and exchange perspectives.",
+      "Held alongside Altenar’s participation at G2E Las Vegas, which attracted 25,000 gaming professionals this year, the private event brought together industry leaders, operators and key stakeholders for an evening of networking, meaningful conversations and industry connections.",
+      "With the US and Canadian markets continuing to evolve, opportunities to meet in a more informal setting are becoming increasingly valuable for industry professionals.",
+      "The evening featured special guest Grayson Boucher , better known as renowned American professional streetball player ‘The Professor’, who brought a distinctive sports element to the event and connected with guests.",
+      "Vagelis Bairlis , head of sales operations at Altenar, said: “Events like this are an important part of how we build strong relationships across the industry. The North American market is developing quickly, and bringing people together to share ideas, experiences and perspectives is incredibly valuable. We were pleased to welcome so many industry leaders and make the evening an opportunity to connect.”"
+    ]
+  }
+}

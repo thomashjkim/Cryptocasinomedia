@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/carlos-lima-named-new-executive-president-of-the-ibjr-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/carlos-lima-named-new-executive-president-of-the-ibjr-2026/data.json",
+  "title": "Carlos Lima named new executive president of the IBJR — CryptoCasinoMedia",
+  "description": "The executive arrives at the IBJR with a mission to strengthen the regulated market as an instrument for consumer protection, sector integrity and economic development.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/ibjr-president.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/carlos-lima-named-new-executive-president-of-the-ibjr-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Carlos Lima named new executive president of the IBJR",
+        "description": "The executive arrives at the IBJR with a mission to strengthen the regulated market as an instrument for consumer protection, sector integrity and economic development.",
+        "datePublished": "2026-06-09T08:31:05Z",
+        "dateModified": "2026-06-09T08:31:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/carlos-lima-named-new-executive-president-of-the-ibjr-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/ibjr-president.jpg?v=3",
+          "caption": "Carlos Lima named new executive president of the IBJR",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Brazilian Institute for Responsible Gaming (IBJR) has announced the appointment of Carlos Lima as its new executive president. With extensive experience in government relations, advocacy and public policy development, the executive takes the helm of the organisation at a crucial moment for the consolidation of the regulated fixed-odds betting and online gaming market in Brazil. At the helm of the Institute, Lima’s mission will be to strengthen technical and institutional dialogue with the federal government, Congress, regulatory bodies and civil society. The goal is to contribute to improving the regulated environment and enhance the value of authorised companies that operate in accordance with Brazilian law. “The maturation of the betting market in Brazil requires actions guided by data, transparency, governance and legal certainty,” said Lima. “A regulated environment is the main tool to guarantee consumer protection, the integrity of the activity and the sustainable development of the sector.” According to the new president, the regulation represents a fundamental milestone in distinguishing authorised and regulated operations from clandestine platforms that operate outside the law. “Regulation should be understood as a seal of safety for the consumer,” Lima said. “It establishes clear rules, protection mechanisms, responsible gaming policies and compliance obligations that do not exist in the illegal market. Strengthening the regulated market means protecting Brazilian citizens and creating conditions for investments, jobs and tax revenue to remain in the country.”",
+        "dateline": "2026-06-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Brazilian Institute for Responsible Gaming (IBJR) has announced the appointment of Carlos Lima as its new executive president."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With extensive experience in government relations, advocacy and public policy development, the executive takes the helm of the organisation at a crucial moment for the consolidation of the regulated fixed-odds betting and online gaming market in Brazil."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Carlos Lima named new executive president of the IBJR",
+            "item": "https://cryptocasinomedia.com/press-releases/carlos-lima-named-new-executive-president-of-the-ibjr-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3608403",
+    "slug": "carlos-lima-named-new-executive-president-of-the-ibjr-2026",
+    "title": "Carlos Lima named new executive president of the IBJR",
+    "publishedAt": "2026-06-09T08:31:05Z",
+    "modifiedAt": "2026-06-09T08:31:05Z",
+    "dateline": "2026-06-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/people-moves/carlos-lima-new-executive-president-ibjr/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/ibjr-president.jpg?v=3",
+    "excerpt": "The executive arrives at the IBJR with a mission to strengthen the regulated market as an instrument for consumer protection, sector integrity and economic development.",
+    "lede": "The Brazilian Institute for Responsible Gaming (IBJR) has announced the appointment of Carlos Lima as its new executive president.",
+    "body": [
+      "The Brazilian Institute for Responsible Gaming (IBJR) has announced the appointment of Carlos Lima as its new executive president.",
+      "With extensive experience in government relations, advocacy and public policy development, the executive takes the helm of the organisation at a crucial moment for the consolidation of the regulated fixed-odds betting and online gaming market in Brazil.",
+      "At the helm of the Institute, Lima’s mission will be to strengthen technical and institutional dialogue with the federal government, Congress, regulatory bodies and civil society. The goal is to contribute to improving the regulated environment and enhance the value of authorised companies that operate in accordance with Brazilian law.",
+      "“The maturation of the betting market in Brazil requires actions guided by data, transparency, governance and legal certainty,” said Lima. “A regulated environment is the main tool to guarantee consumer protection, the integrity of the activity and the sustainable development of the sector.”",
+      "According to the new president, the regulation represents a fundamental milestone in distinguishing authorised and regulated operations from clandestine platforms that operate outside the law.",
+      "“Regulation should be understood as a seal of safety for the consumer,” Lima said. “It establishes clear rules, protection mechanisms, responsible gaming policies and compliance obligations that do not exist in the illegal market. Strengthening the regulated market means protecting Brazilian citizens and creating conditions for investments, jobs and tax revenue to remain in the country.”"
+    ]
+  }
+}

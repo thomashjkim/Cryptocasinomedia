@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/what-we-already-know-about-austrias-igaming-liberalisation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-we-already-know-about-austrias-igaming-liberalisation-2026/data.json",
+  "title": "What we already know about Austria’s iGaming liberalisation — CryptoCasinoMedia",
+  "description": "A stunning U-turn by the Finance Ministry means an end to the online casino monopoly could finally be on the cards in Austria. Here’s what operators need to know about the upcoming reforms.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/01/pierre-blache-cpckn4wa9vq-unsplash.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/what-we-already-know-about-austrias-igaming-liberalisation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "What we already know about Austria’s iGaming liberalisation",
+        "description": "A stunning U-turn by the Finance Ministry means an end to the online casino monopoly could finally be on the cards in Austria. Here’s what operators need to know about the upcoming reforms.",
+        "datePublished": "2026-06-02T07:22:46Z",
+        "dateModified": "2026-06-02T07:22:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/what-we-already-know-about-austrias-igaming-liberalisation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/01/pierre-blache-cpckn4wa9vq-unsplash.jpg?v=3",
+          "caption": "What we already know about Austria’s iGaming liberalisation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Although the pace of change in Austria has been glacial, the ice is finally beginning to crack. After months of rumours, a draft gambling law from the Finance Ministry leaked on Wednesday revealed that an end to the decades-long online gambling monopoly is now on the horizon. With the current online gambling licence – held by Austrian Lotteries’ brand Win2Day – set to expire in 2027 , a new tender process lies ahead. This time, however, there will likely be not one, but several licences up for grabs. Explaining why the monopoly should be replaced, the Finance Ministry said the model had become “hard to enforce” in the digital age, particularly in the cross-border online sector. “The aim of this change is to create an attractive online gambling offering that ensures a high level of channelisation into the legal market and the highest possible standards of player protection,” the draft law explains. Of course, player protection is not the only factor in their decision. With Austria under mounting pressure to reduce its budget deficit, the reform could also provide a major fiscal windfall. According to the draft, gambling companies who are headquartered in the EU, EEA or Austria would be eligible to apply for a licence – including licence-holders from other jurisdictions. This would include so-called “grey market” operators currently active in the region on a Malta or Gibraltar licence. There is, however, a catch: operators who were active in the market already will need to prove that they are “fit and proper” by clearing all backdated taxes due in Austria, and additionally settling player claims rulings. In other words, they will need to buy their way into the legal market.",
+        "dateline": "2026-06-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Although the pace of change in Austria has been glacial, the ice is finally beginning to crack. After months of rumours, a draft gambling law from the Finance Ministry leaked on Wednesday revealed that an end to the decades-long online gambling monopoly is now on the horizon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With the current online gambling licence – held by Austrian Lotteries’ brand Win2Day – set to expire in 2027 , a new tender process lies ahead. This time, however, there will likely be not one, but several licences up for grabs."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "What we already know about Austria’s iGaming liberalisation",
+            "item": "https://cryptocasinomedia.com/press-releases/what-we-already-know-about-austrias-igaming-liberalisation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79995092",
+    "slug": "what-we-already-know-about-austrias-igaming-liberalisation-2026",
+    "title": "What we already know about Austria’s iGaming liberalisation",
+    "publishedAt": "2026-06-02T07:22:46Z",
+    "modifiedAt": "2026-06-02T07:22:46Z",
+    "dateline": "2026-06-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/what-we-know-austria-igaming-liberalisation/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/01/pierre-blache-cpckn4wa9vq-unsplash.jpg?v=3",
+    "excerpt": "A stunning U-turn by the Finance Ministry means an end to the online casino monopoly could finally be on the cards in Austria. Here’s what operators need to know about the upcoming reforms.",
+    "lede": "Although the pace of change in Austria has been glacial, the ice is finally beginning to crack. After months of rumours, a draft gambling law from the Finance Ministry leaked on Wednesday revealed that an end to the decades-long online gambling monopoly is now on the horizon.",
+    "body": [
+      "Although the pace of change in Austria has been glacial, the ice is finally beginning to crack. After months of rumours, a draft gambling law from the Finance Ministry leaked on Wednesday revealed that an end to the decades-long online gambling monopoly is now on the horizon.",
+      "With the current online gambling licence – held by Austrian Lotteries’ brand Win2Day – set to expire in 2027 , a new tender process lies ahead. This time, however, there will likely be not one, but several licences up for grabs.",
+      "Explaining why the monopoly should be replaced, the Finance Ministry said the model had become “hard to enforce” in the digital age, particularly in the cross-border online sector.",
+      "“The aim of this change is to create an attractive online gambling offering that ensures a high level of channelisation into the legal market and the highest possible standards of player protection,” the draft law explains. Of course, player protection is not the only factor in their decision. With Austria under mounting pressure to reduce its budget deficit, the reform could also provide a major fiscal windfall.",
+      "According to the draft, gambling companies who are headquartered in the EU, EEA or Austria would be eligible to apply for a licence – including licence-holders from other jurisdictions. This would include so-called “grey market” operators currently active in the region on a Malta or Gibraltar licence.",
+      "There is, however, a catch: operators who were active in the market already will need to prove that they are “fit and proper” by clearing all backdated taxes due in Austria, and additionally settling player claims rulings. In other words, they will need to buy their way into the legal market."
+    ]
+  }
+}

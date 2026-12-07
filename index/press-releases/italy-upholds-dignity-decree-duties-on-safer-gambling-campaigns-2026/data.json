@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-upholds-dignity-decree-duties-on-safer-gambling-campaigns-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-upholds-dignity-decree-duties-on-safer-gambling-campaigns-2026/data.json",
+  "title": "Italy upholds Dignity Decree duties on safer gambling campaigns — CryptoCasinoMedia",
+  "description": "AGCOM, Italy’s media and communications authority, has warned against the use of tipsters and celebrity endorsements to promote online betting markets and gambling brands. The warning was issued to the 46 licensed operators that form Italy’s new online gamblin",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Italys-AGCOM-e1786443455782.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-upholds-dignity-decree-duties-on-safer-gambling-campaigns-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy upholds Dignity Decree duties on safer gambling campaigns",
+        "description": "AGCOM, Italy’s media and communications authority, has warned against the use of tipsters and celebrity endorsements to promote online betting markets and gambling brands. The warning was issued to the 46 licensed operators that form Italy’s new online gamblin",
+        "datePublished": "2026-08-11T10:17:49Z",
+        "dateModified": "2026-08-11T10:17:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-upholds-dignity-decree-duties-on-safer-gambling-campaigns-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Italys-AGCOM-e1786443455782.jpg?v=3",
+          "caption": "Italy upholds Dignity Decree duties on safer gambling campaigns",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "AGCOM , Italy’s media and communications authority, has warned against the use of tipsters and celebrity endorsements to promote online betting markets and gambling brands. The warning was issued to the 46 licensed operators that form Italy’s new online gambling regime, overseen by the ADM , Italy’s Customs and Monopolies Agency . Operators have been issued new guidelines governing the marketing and content of safer and responsible gambling campaigns. AGCOM will review campaigns to ensure that responsible gambling messaging cannot be used as disguised brand promotion, including the use of celebrities to endorse a brand as a safe gambling platform. “Operators should avoid using celebrities or testimonials already associated with their commercial brand,” AGCOM noted. As Italy’s media authority, AGCOM views the use of celebrity endorsements or associated content as presenting a “risk of normalising online gambling” and undermining the objective of promoting safer gambling to consumers.",
+        "dateline": "2026-08-11 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AGCOM , Italy’s media and communications authority, has warned against the use of tipsters and celebrity endorsements to promote online betting markets and gambling brands."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The warning was issued to the 46 licensed operators that form Italy’s new online gambling regime, overseen by the ADM , Italy’s Customs and Monopolies Agency ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy upholds Dignity Decree duties on safer gambling campaigns",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-upholds-dignity-decree-duties-on-safer-gambling-campaigns-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56348940",
+    "slug": "italy-upholds-dignity-decree-duties-on-safer-gambling-campaigns-2026",
+    "title": "Italy upholds Dignity Decree duties on safer gambling campaigns",
+    "publishedAt": "2026-08-11T10:17:49Z",
+    "modifiedAt": "2026-08-11T10:17:49Z",
+    "dateline": "2026-08-11 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/08/11/italy-gambling-campaigns/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Italys-AGCOM-e1786443455782.jpg?v=3",
+    "excerpt": "AGCOM, Italy’s media and communications authority, has warned against the use of tipsters and celebrity endorsements to promote online betting markets and gambling brands. The warning was issued to the 46 licensed operators that form Italy’s new online gamblin",
+    "lede": "AGCOM , Italy’s media and communications authority, has warned against the use of tipsters and celebrity endorsements to promote online betting markets and gambling brands.",
+    "body": [
+      "AGCOM , Italy’s media and communications authority, has warned against the use of tipsters and celebrity endorsements to promote online betting markets and gambling brands.",
+      "The warning was issued to the 46 licensed operators that form Italy’s new online gambling regime, overseen by the ADM , Italy’s Customs and Monopolies Agency .",
+      "Operators have been issued new guidelines governing the marketing and content of safer and responsible gambling campaigns.",
+      "AGCOM will review campaigns to ensure that responsible gambling messaging cannot be used as disguised brand promotion, including the use of celebrities to endorse a brand as a safe gambling platform.",
+      "“Operators should avoid using celebrities or testimonials already associated with their commercial brand,” AGCOM noted.",
+      "As Italy’s media authority, AGCOM views the use of celebrity endorsements or associated content as presenting a “risk of normalising online gambling” and undermining the objective of promoting safer gambling to consumers."
+    ]
+  }
+}

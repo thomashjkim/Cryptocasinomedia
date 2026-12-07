@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/stake-no-longer-allowed-to-operate-in-brazil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/stake-no-longer-allowed-to-operate-in-brazil-2026/data.json",
+  "title": "Stake no longer allowed to operate in Brazil — CryptoCasinoMedia",
+  "description": "Stake’s reason to celebrate its provisional permission to operate in Brazil until 25 October has become short-lived after an appeal led to the decision being shot down by the Federal Court. Last week, Stake became the only licensed operator in Brazil to be per",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/12/shutterstock_2285621791-e1791798897182.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/stake-no-longer-allowed-to-operate-in-brazil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Stake no longer allowed to operate in Brazil",
+        "description": "Stake’s reason to celebrate its provisional permission to operate in Brazil until 25 October has become short-lived after an appeal led to the decision being shot down by the Federal Court. Last week, Stake became the only licensed operator in Brazil to be per",
+        "datePublished": "2026-10-12T09:57:13Z",
+        "dateModified": "2026-10-12T09:57:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/stake-no-longer-allowed-to-operate-in-brazil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/12/shutterstock_2285621791-e1791798897182.jpg?v=3",
+          "caption": "Stake no longer allowed to operate in Brazil",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Stake ’s reason to celebrate its provisional permission to operate in Brazil until 25 October has become short-lived after an appeal led to the decision being shot down by the Federal Court. Last week, Stake became the only licensed operator in Brazil to be permitted to remain operational until 25 October . The permission was granted by Judge Rodrigues dos Santos of the 9th Federal Civil Court of São Paulo . With some pointing out that Stake had become a de-facto national monopolist following the ruling, it raised the question of whether other licensed operators would follow suit in appealing President’s Lula order to ban all types of gambling, which came into force on 25 September. And while they still might, and are likely already doing so, achieving what Stake managed to do is now most certainly out of reach, given that Stake itself has now lost that right. Judge Di Salvo of the Federal Regional Court overseeing the actions of the court that granted Stake the preliminary provision has now suspended that same injunction.",
+        "dateline": "2026-10-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stake ’s reason to celebrate its provisional permission to operate in Brazil until 25 October has become short-lived after an appeal led to the decision being shot down by the Federal Court."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last week, Stake became the only licensed operator in Brazil to be permitted to remain operational until 25 October ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Stake no longer allowed to operate in Brazil",
+            "item": "https://cryptocasinomedia.com/press-releases/stake-no-longer-allowed-to-operate-in-brazil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88869144",
+    "slug": "stake-no-longer-allowed-to-operate-in-brazil-2026",
+    "title": "Stake no longer allowed to operate in Brazil",
+    "publishedAt": "2026-10-12T09:57:13Z",
+    "modifiedAt": "2026-10-12T09:57:13Z",
+    "dateline": "2026-10-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/12/brazil-stake-ruling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/12/shutterstock_2285621791-e1791798897182.jpg?v=3",
+    "excerpt": "Stake’s reason to celebrate its provisional permission to operate in Brazil until 25 October has become short-lived after an appeal led to the decision being shot down by the Federal Court. Last week, Stake became the only licensed operator in Brazil to be per",
+    "lede": "Stake ’s reason to celebrate its provisional permission to operate in Brazil until 25 October has become short-lived after an appeal led to the decision being shot down by the Federal Court.",
+    "body": [
+      "Stake ’s reason to celebrate its provisional permission to operate in Brazil until 25 October has become short-lived after an appeal led to the decision being shot down by the Federal Court.",
+      "Last week, Stake became the only licensed operator in Brazil to be permitted to remain operational until 25 October .",
+      "The permission was granted by Judge Rodrigues dos Santos of the 9th Federal Civil Court of São Paulo .",
+      "With some pointing out that Stake had become a de-facto national monopolist following the ruling, it raised the question of whether other licensed operators would follow suit in appealing President’s Lula order to ban all types of gambling, which came into force on 25 September.",
+      "And while they still might, and are likely already doing so, achieving what Stake managed to do is now most certainly out of reach, given that Stake itself has now lost that right.",
+      "Judge Di Salvo of the Federal Regional Court overseeing the actions of the court that granted Stake the preliminary provision has now suspended that same injunction."
+    ]
+  }
+}

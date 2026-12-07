@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/election-odds-can-still-be-moved-for-3500-as-midterm-betting-hits-431-million-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/election-odds-can-still-be-moved-for-3500-as-midterm-betting-hits-431-million-2026/data.json",
+  "title": "Election Odds Can Still Be Moved for $3,500 as Midterm Betting Hits $431 Million — CryptoCasinoMedia",
+  "description": "Exclusive: With $431 million wagered on congressional races, ACDC researcher Michelle Kendler-Kretsch questions whether Kalshi’s transparency measures tell voters enough about the money behind election odds. With Americans heading to the polls on Tuesday, $431",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/Election-Odds-Can-Still-Be-Moved-for-3500-as-Midterm-Betting-Hits-431-Million.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/election-odds-can-still-be-moved-for-3500-as-midterm-betting-hits-431-million-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Election Odds Can Still Be Moved for $3,500 as Midterm Betting Hits $431 Million",
+        "description": "Exclusive: With $431 million wagered on congressional races, ACDC researcher Michelle Kendler-Kretsch questions whether Kalshi’s transparency measures tell voters enough about the money behind election odds. With Americans heading to the polls on Tuesday, $431",
+        "datePublished": "2026-11-02T21:38:11Z",
+        "dateModified": "2026-11-02T21:38:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/election-odds-can-still-be-moved-for-3500-as-midterm-betting-hits-431-million-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/Election-Odds-Can-Still-Be-Moved-for-3500-as-Midterm-Betting-Hits-431-Million.png?v=3",
+          "caption": "Election Odds Can Still Be Moved for $3,500 as Midterm Betting Hits $431 Million",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Exclusive: With $431 million wagered on congressional races, ACDC researcher Michelle Kendler-Kretsch questions whether Kalshi’s transparency measures tell voters enough about the money behind election odds. With Americans heading to the polls on Tuesday, $431 million has already been wagered on congressional prediction markets. For all that money, the odds in most of those markets can still be shifted for less than $3,500. The Anti-Corruption Data Collective (ACDC) found that 96% of congressional markets with live order books could be shifted five cents for $3,500 or less, even as trading activity increased ahead of the midterms . In an exclusive interview with Gambling Insider, ACDC Research Fellow Michelle Kendler-Kretsch said the concern is what happens when those prices are passed around as evidence that a candidate is winning. “We were actually surprised when we did our initial research in September how cheap it was to move many of these markets.” – Michelle Kendler-Kretsch, Anti-Corruption Data Collective Research Fellow The findings, published November 2, cover 28,845 congressional markets across Kalshi, Polymarket, and Polymarket US, with betting volumes nearly tripling compared with the 2024 congressional elections. There are also 61 times as many markets as in the last congressional election cycle, although the money is far from evenly spread between them. When ACDC first looked at congressional prediction markets in September, researchers expected prices to become harder to move as Election Day approached. That has happened in some races, but thousands of contracts remain cheap to shift.",
+        "dateline": "2026-11-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Exclusive: With $431 million wagered on congressional races, ACDC researcher Michelle Kendler-Kretsch questions whether Kalshi’s transparency measures tell voters enough about the money behind election odds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With Americans heading to the polls on Tuesday, $431 million has already been wagered on congressional prediction markets. For all that money, the odds in most of those markets can still be shifted for less than $3,500."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Election Odds Can Still Be Moved for $3,500 as Midterm Betting Hits $431 Million",
+            "item": "https://cryptocasinomedia.com/press-releases/election-odds-can-still-be-moved-for-3500-as-midterm-betting-hits-431-million-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85129388",
+    "slug": "election-odds-can-still-be-moved-for-3500-as-midterm-betting-hits-431-million-2026",
+    "title": "Election Odds Can Still Be Moved for $3,500 as Midterm Betting Hits $431 Million",
+    "publishedAt": "2026-11-02T21:38:11Z",
+    "modifiedAt": "2026-11-02T21:38:11Z",
+    "dateline": "2026-11-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/198134/midterm-election-odds-prediction-markets-manipulation",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/Election-Odds-Can-Still-Be-Moved-for-3500-as-Midterm-Betting-Hits-431-Million.png?v=3",
+    "excerpt": "Exclusive: With $431 million wagered on congressional races, ACDC researcher Michelle Kendler-Kretsch questions whether Kalshi’s transparency measures tell voters enough about the money behind election odds. With Americans heading to the polls on Tuesday, $431",
+    "lede": "Exclusive: With $431 million wagered on congressional races, ACDC researcher Michelle Kendler-Kretsch questions whether Kalshi’s transparency measures tell voters enough about the money behind election odds.",
+    "body": [
+      "Exclusive: With $431 million wagered on congressional races, ACDC researcher Michelle Kendler-Kretsch questions whether Kalshi’s transparency measures tell voters enough about the money behind election odds.",
+      "With Americans heading to the polls on Tuesday, $431 million has already been wagered on congressional prediction markets. For all that money, the odds in most of those markets can still be shifted for less than $3,500.",
+      "The Anti-Corruption Data Collective (ACDC) found that 96% of congressional markets with live order books could be shifted five cents for $3,500 or less, even as trading activity increased ahead of the midterms . In an exclusive interview with Gambling Insider, ACDC Research Fellow Michelle Kendler-Kretsch said the concern is what happens when those prices are passed around as evidence that a candidate is winning.",
+      "“We were actually surprised when we did our initial research in September how cheap it was to move many of these markets.” – Michelle Kendler-Kretsch, Anti-Corruption Data Collective Research Fellow",
+      "The findings, published November 2, cover 28,845 congressional markets across Kalshi, Polymarket, and Polymarket US, with betting volumes nearly tripling compared with the 2024 congressional elections. There are also 61 times as many markets as in the last congressional election cycle, although the money is far from evenly spread between them.",
+      "When ACDC first looked at congressional prediction markets in September, researchers expected prices to become harder to move as Election Day approached. That has happened in some races, but thousands of contracts remain cheap to shift."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-the-uks-gambling-tax-hike-is-hurting-b2b-suppliers-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-the-uks-gambling-tax-hike-is-hurting-b2b-suppliers-2026/data.json",
+  "title": "How the UK’s gambling tax hike is hurting B2B suppliers — CryptoCasinoMedia",
+  "description": "As the sector adapts to a new landscape in the UK, operators are rethinking their B2B gaming supplier contracts. Where does the real value lie in future partnerships? Edge Marketing Institute investigates.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/paul-gerhard.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-the-uks-gambling-tax-hike-is-hurting-b2b-suppliers-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How the UK’s gambling tax hike is hurting B2B suppliers",
+        "description": "As the sector adapts to a new landscape in the UK, operators are rethinking their B2B gaming supplier contracts. Where does the real value lie in future partnerships? Edge Marketing Institute investigates.",
+        "datePublished": "2026-08-11T09:37:38Z",
+        "dateModified": "2026-08-11T09:37:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-the-uks-gambling-tax-hike-is-hurting-b2b-suppliers-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/paul-gerhard.jpg?v=3",
+          "caption": "How the UK’s gambling tax hike is hurting B2B suppliers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The UK’s online gambling market entered a new commercial reality after Remote Gaming Duty (RGD) doubled from 21% to 40% in April. The increase, announced in the 2025 autumn budget, represents the largest single tax increase for online gambling in the UK’s history. For operators, the implications are obvious. Margins are under pressure, promotional economics are being reassessed, and some businesses are reconsidering their position in the UK market. Two operators have already withdrawn, while larger groups have reported projected additional costs running into nine figures. But there is another group facing a significant strategic challenge as a result of the change: B2B gaming suppliers. The issue isn’t simply that operators have less money to spend. It is that the criteria by which they decide where to spend it are changing and that should force suppliers to rethink how they market themselves. When operator economics were more favourable, suppliers could often sell on the basis of innovation, product capability and competitive features. A better platform, more games, new functionality, improved analytics, greater personalisation, more engaging content. Those things still matter. But when a significant proportion of an operator’s margin disappears, the question becomes much harder: “What commercial value will this actually create for us?” Operators are already looking at where they can reduce costs and improve efficiency. Industry analysis points to changes in promotional spend , affiliate commissions, product mix and other areas of the operating model. That inevitably affects suppliers.",
+        "dateline": "2026-08-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK’s online gambling market entered a new commercial reality after Remote Gaming Duty (RGD) doubled from 21% to 40% in April. The increase, announced in the 2025 autumn budget, represents the largest single tax increase for online gambling in the UK’s history."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For operators, the implications are obvious. Margins are under pressure, promotional economics are being reassessed, and some businesses are reconsidering their position in the UK market. Two operators have already withdrawn, while larger groups have reported projected additional costs running into nine figures."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How the UK’s gambling tax hike is hurting B2B suppliers",
+            "item": "https://cryptocasinomedia.com/press-releases/how-the-uks-gambling-tax-hike-is-hurting-b2b-suppliers-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94348912",
+    "slug": "how-the-uks-gambling-tax-hike-is-hurting-b2b-suppliers-2026",
+    "title": "How the UK’s gambling tax hike is hurting B2B suppliers",
+    "publishedAt": "2026-08-11T09:37:38Z",
+    "modifiedAt": "2026-08-11T09:37:38Z",
+    "dateline": "2026-08-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/how-uk-gambling-tax-hike-hurting-b2b-gaming-suppliers/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/paul-gerhard.jpg?v=3",
+    "excerpt": "As the sector adapts to a new landscape in the UK, operators are rethinking their B2B gaming supplier contracts. Where does the real value lie in future partnerships? Edge Marketing Institute investigates.",
+    "lede": "The UK’s online gambling market entered a new commercial reality after Remote Gaming Duty (RGD) doubled from 21% to 40% in April. The increase, announced in the 2025 autumn budget, represents the largest single tax increase for online gambling in the UK’s history.",
+    "body": [
+      "The UK’s online gambling market entered a new commercial reality after Remote Gaming Duty (RGD) doubled from 21% to 40% in April. The increase, announced in the 2025 autumn budget, represents the largest single tax increase for online gambling in the UK’s history.",
+      "For operators, the implications are obvious. Margins are under pressure, promotional economics are being reassessed, and some businesses are reconsidering their position in the UK market. Two operators have already withdrawn, while larger groups have reported projected additional costs running into nine figures.",
+      "But there is another group facing a significant strategic challenge as a result of the change: B2B gaming suppliers. The issue isn’t simply that operators have less money to spend. It is that the criteria by which they decide where to spend it are changing and that should force suppliers to rethink how they market themselves.",
+      "When operator economics were more favourable, suppliers could often sell on the basis of innovation, product capability and competitive features. A better platform, more games, new functionality, improved analytics, greater personalisation, more engaging content. Those things still matter.",
+      "But when a significant proportion of an operator’s margin disappears, the question becomes much harder: “What commercial value will this actually create for us?”",
+      "Operators are already looking at where they can reduce costs and improve efficiency. Industry analysis points to changes in promotional spend , affiliate commissions, product mix and other areas of the operating model. That inevitably affects suppliers."
+    ]
+  }
+}

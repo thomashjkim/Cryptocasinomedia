@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-budget-bill-raises-gaming-taxes-and-extends-licences-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-budget-bill-raises-gaming-taxes-and-extends-licences-2026/data.json",
+  "title": "Italy budget bill raises gaming taxes and extends licences — CryptoCasinoMedia",
+  "description": "The proposals would shift new fiscal measures towards the retail gambling sector while leaving online gambling taxes unchanged.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/02/33f96b8d-5ca4-4c32-8fb4-b90b6a4fca6a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-budget-bill-raises-gaming-taxes-and-extends-licences-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy budget bill raises gaming taxes and extends licences",
+        "description": "The proposals would shift new fiscal measures towards the retail gambling sector while leaving online gambling taxes unchanged.",
+        "datePublished": "2026-11-03T18:30:45Z",
+        "dateModified": "2026-11-03T18:30:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-budget-bill-raises-gaming-taxes-and-extends-licences-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/02/33f96b8d-5ca4-4c32-8fb4-b90b6a4fca6a.jpg?v=3",
+          "caption": "Italy budget bill raises gaming taxes and extends licences",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The proposals would shift new fiscal measures towards the retail gambling sector while leaving online gambling taxes unchanged. Italy’s 2027 budget bill includes a package of gambling measures that would raise taxes on gaming machines, increase slot-machine betting limits and extend a range of land-based gambling concessions until 2029. The proposals, which are now heading to parliament for scrutiny, are expected to generate significant additional revenue while introducing new regulations for esports and LAN gaming venues. Italy.- The government’s proposed 2027 budget bill outlines an increase to taxes on gaming machines while raising slot-machine betting limits and extending land-based gambling concessions until the end of 2029. The certified text proposes an increase in the PREU levy on amusement-with-prize (AWP) machines from 24 to 25 per cent from January 1, 2027. The rate applied to video lottery terminals (VLTs) would rise from 8.6 to 9.6 per cent. Machines returning at least 70 per cent of stakes in prizes would qualify for a reduced 20 per cent rate. Alongside the tax changes, the maximum stake on slot-machine games would double from €1 to €2, while the maximum payout would increase from €100 to €200. The bill will now move to the Chamber of Deputies, where parliamentary hearings are expected to begin late this week. Amendments must be submitted by November 17 , with final approval of the budget required before December 31 . The bill would extend Italy’s existing betting, slot, VLT and bingo concessions, which were due to expire on December 31 2026. The licences would remain in force until the end of 2029 . Under the extension framework, betting shops where gambling is the primary business would pay €14,250 annually for each operating right, while outlets where gambling is a secondary activity would pay €8,550. Slot and VLT network concessionaires would be charged €150 per slot permit and €7,500 per VLT right across the extension period. Bingo operators would face monthly charges ranging from €6,500 to €14,500 depending on card sales.",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposals would shift new fiscal measures towards the retail gambling sector while leaving online gambling taxes unchanged."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy’s 2027 budget bill includes a package of gambling measures that would raise taxes on gaming machines, increase slot-machine betting limits and extend a range of land-based gambling concessions until 2029. The proposals, which are now heading to parliament for scrutiny, are expected to generate significant additional revenue while introducing new regulations for esports and LAN gaming venues."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy budget bill raises gaming taxes and extends licences",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-budget-bill-raises-gaming-taxes-and-extends-licences-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-10617145",
+    "slug": "italy-budget-bill-raises-gaming-taxes-and-extends-licences-2026",
+    "title": "Italy budget bill raises gaming taxes and extends licences",
+    "publishedAt": "2026-11-03T18:30:45Z",
+    "modifiedAt": "2026-11-03T18:30:45Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/italy-gaming-taxes-licence-extension",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/02/33f96b8d-5ca4-4c32-8fb4-b90b6a4fca6a.jpg?v=3",
+    "excerpt": "The proposals would shift new fiscal measures towards the retail gambling sector while leaving online gambling taxes unchanged.",
+    "lede": "The proposals would shift new fiscal measures towards the retail gambling sector while leaving online gambling taxes unchanged.",
+    "body": [
+      "The proposals would shift new fiscal measures towards the retail gambling sector while leaving online gambling taxes unchanged.",
+      "Italy’s 2027 budget bill includes a package of gambling measures that would raise taxes on gaming machines, increase slot-machine betting limits and extend a range of land-based gambling concessions until 2029. The proposals, which are now heading to parliament for scrutiny, are expected to generate significant additional revenue while introducing new regulations for esports and LAN gaming venues.",
+      "Italy.- The government’s proposed 2027 budget bill outlines an increase to taxes on gaming machines while raising slot-machine betting limits and extending land-based gambling concessions until the end of 2029. The certified text proposes an increase in the PREU levy on amusement-with-prize (AWP) machines from 24 to 25 per cent from January 1, 2027. The rate applied to video lottery terminals (VLTs) would rise from 8.6 to 9.6 per cent.",
+      "Machines returning at least 70 per cent of stakes in prizes would qualify for a reduced 20 per cent rate. Alongside the tax changes, the maximum stake on slot-machine games would double from €1 to €2, while the maximum payout would increase from €100 to €200.",
+      "The bill will now move to the Chamber of Deputies, where parliamentary hearings are expected to begin late this week. Amendments must be submitted by November 17 , with final approval of the budget required before December 31 .",
+      "The bill would extend Italy’s existing betting, slot, VLT and bingo concessions, which were due to expire on December 31 2026. The licences would remain in force until the end of 2029 . Under the extension framework, betting shops where gambling is the primary business would pay €14,250 annually for each operating right, while outlets where gambling is a secondary activity would pay €8,550. Slot and VLT network concessionaires would be charged €150 per slot permit and €7,500 per VLT right across the extension period. Bingo operators would face monthly charges ranging from €6,500 to €14,500 depending on card sales."
+    ]
+  }
+}

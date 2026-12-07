@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kambi-raises-2026-guidance-as-q3-adjusted-ebita-jumps-161-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-raises-2026-guidance-as-q3-adjusted-ebita-jumps-161-2026/data.json",
+  "title": "Kambi raises 2026 guidance as Q3 adjusted EBITA jumps 161% — CryptoCasinoMedia",
+  "description": "Revenue rose 23 per cent to €46m, while AI trading accounted for 85 per cent of bets across Kambi’s network.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/Kambi-Logo.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kambi-raises-2026-guidance-as-q3-adjusted-ebita-jumps-161-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kambi raises 2026 guidance as Q3 adjusted EBITA jumps 161%",
+        "description": "Revenue rose 23 per cent to €46m, while AI trading accounted for 85 per cent of bets across Kambi’s network.",
+        "datePublished": "2026-11-04T11:18:53Z",
+        "dateModified": "2026-11-04T11:18:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kambi-raises-2026-guidance-as-q3-adjusted-ebita-jumps-161-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/Kambi-Logo.png?v=3",
+          "caption": "Kambi raises 2026 guidance as Q3 adjusted EBITA jumps 161%",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Revenue rose 23 per cent to €46m, while AI trading accounted for 85 per cent of bets across Kambi’s network. Press release.- Kambi Group reported a 23 per cent increase in third-quarter revenue to €46m, while adjusted EBITA (acq) more than doubled to €7.9m. Following the results, the sportsbook technology provider updated its full-year adjusted EBITA (acq) guidance to around €26m, supported by commercial expansion, AI trading developments and continued growth across its partner network. Werner Becher, CEO of Kambi Group, detailed: “Kambi continued its positive trajectory in Q3, driven by a robust financial performance, new partner wins and further strategic progress. We delivered revenue of €46m in the quarter, a year-on-year increase of 23 per cent, while adjusted EBITA (acq) in the same period more than doubled to €7.9m, reflecting the strength of our diversified business model, continued cost discipline and favourable FX movements. Following this performance, and despite disappointing regulatory changes in Brazil, we are today updating our full-year adjusted EBITA (acq) guidance to around €26m from €23 – 27m. The latter stages of the FIFA World Cup, including a record-breaking final, drove high levels of engagement across our network and contributed to a strong start to the quarter . While we experienced less favourable sports results in August and September, operator trading margin for the full quarter was still our second-strongest quarterly margin ever at 11.9 per cent, underlining the edge we have through our powerful network scale and AI-powered trading capabilities. These financial results provide further evidence that we are on the right path to sustainable, long-term growth. Commercially, we continued to strengthen both the scale and quality of our partner network. A key highlight was the announcement of our landmark, long-term partnership with Station Casinos in Nevada, the market-leading operator off the main Las Vegas Strip. Station Casinos is currently on track to launch both our Turnkey Sportsbook and in-house player account management platform in the coming weeks via the Nevada regulatory field test, ahead of a full rollout across the state. I’m excited at the prospect of showcasing just how strong our online and retail sportsbook is in one of the most thoroughly regulated markets in the world. We also secured a number of new partnerships and contract extensions across our Turnkey Sportsbook and Odds Feed+ portfolio , including agreements with Pure Casino Entertainment, RETABET and QuinnBet. Together, these developments further expand our reach across regulated markets and reinforce the scale, diversity and resilience of the network that underpins our business. The disruption caused by Brazil’s decision to ban online gambling highlighted the strength of our partner network. Given our growing partner base and geographical footprint, Brazil accounted for a low single-digit percentage of Kambi’s 2026 revenue, although the development could remove the long-term growth potential of the market.",
+        "dateline": "2026-11-04 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Revenue rose 23 per cent to €46m, while AI trading accounted for 85 per cent of bets across Kambi’s network."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Kambi Group reported a 23 per cent increase in third-quarter revenue to €46m, while adjusted EBITA (acq) more than doubled to €7.9m. Following the results, the sportsbook technology provider updated its full-year adjusted EBITA (acq) guidance to around €26m, supported by commercial expansion, AI trading developments and continued growth across its partner network."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kambi raises 2026 guidance as Q3 adjusted EBITA jumps 161%",
+            "item": "https://cryptocasinomedia.com/press-releases/kambi-raises-2026-guidance-as-q3-adjusted-ebita-jumps-161-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71746896",
+    "slug": "kambi-raises-2026-guidance-as-q3-adjusted-ebita-jumps-161-2026",
+    "title": "Kambi raises 2026 guidance as Q3 adjusted EBITA jumps 161%",
+    "publishedAt": "2026-11-04T11:18:53Z",
+    "modifiedAt": "2026-11-04T11:18:53Z",
+    "dateline": "2026-11-04 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/kambi-q3-results-revenue-ebita",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/Kambi-Logo.png?v=3",
+    "excerpt": "Revenue rose 23 per cent to €46m, while AI trading accounted for 85 per cent of bets across Kambi’s network.",
+    "lede": "Revenue rose 23 per cent to €46m, while AI trading accounted for 85 per cent of bets across Kambi’s network.",
+    "body": [
+      "Revenue rose 23 per cent to €46m, while AI trading accounted for 85 per cent of bets across Kambi’s network.",
+      "Press release.- Kambi Group reported a 23 per cent increase in third-quarter revenue to €46m, while adjusted EBITA (acq) more than doubled to €7.9m. Following the results, the sportsbook technology provider updated its full-year adjusted EBITA (acq) guidance to around €26m, supported by commercial expansion, AI trading developments and continued growth across its partner network.",
+      "Werner Becher, CEO of Kambi Group, detailed: “Kambi continued its positive trajectory in Q3, driven by a robust financial performance, new partner wins and further strategic progress. We delivered revenue of €46m in the quarter, a year-on-year increase of 23 per cent, while adjusted EBITA (acq) in the same period more than doubled to €7.9m, reflecting the strength of our diversified business model, continued cost discipline and favourable FX movements. Following this performance, and despite disappointing regulatory changes in Brazil, we are today updating our full-year adjusted EBITA (acq) guidance to around €26m from €23 – 27m.",
+      "The latter stages of the FIFA World Cup, including a record-breaking final, drove high levels of engagement across our network and contributed to a strong start to the quarter . While we experienced less favourable sports results in August and September, operator trading margin for the full quarter was still our second-strongest quarterly margin ever at 11.9 per cent, underlining the edge we have through our powerful network scale and AI-powered trading capabilities. These financial results provide further evidence that we are on the right path to sustainable, long-term growth.",
+      "Commercially, we continued to strengthen both the scale and quality of our partner network. A key highlight was the announcement of our landmark, long-term partnership with Station Casinos in Nevada, the market-leading operator off the main Las Vegas Strip. Station Casinos is currently on track to launch both our Turnkey Sportsbook and in-house player account management platform in the coming weeks via the Nevada regulatory field test, ahead of a full rollout across the state. I’m excited at the prospect of showcasing just how strong our online and retail sportsbook is in one of the most thoroughly regulated markets in the world.",
+      "We also secured a number of new partnerships and contract extensions across our Turnkey Sportsbook and Odds Feed+ portfolio , including agreements with Pure Casino Entertainment, RETABET and QuinnBet. Together, these developments further expand our reach across regulated markets and reinforce the scale, diversity and resilience of the network that underpins our business. The disruption caused by Brazil’s decision to ban online gambling highlighted the strength of our partner network. Given our growing partner base and geographical footprint, Brazil accounted for a low single-digit percentage of Kambi’s 2026 revenue, although the development could remove the long-term growth potential of the market."
+    ]
+  }
+}

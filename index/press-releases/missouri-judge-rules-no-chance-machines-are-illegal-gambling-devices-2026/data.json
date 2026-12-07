@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/missouri-judge-rules-no-chance-machines-are-illegal-gambling-devices-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/missouri-judge-rules-no-chance-machines-are-illegal-gambling-devices-2026/data.json",
+  "title": "Missouri Judge Rules “No-Chance” Machines Are Illegal Gambling Devices — CryptoCasinoMedia",
+  "description": "A federal judge in Missouri has ruled that Torch Electronics’ “no-chance” gaming machines found in gas stations and convenience stores constitute illegal gambling devices under state law, delivering a significant blow to operators who argue the games fall outs",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/missouri-court-ruling-no-chance-gambling-112509.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/missouri-judge-rules-no-chance-machines-are-illegal-gambling-devices-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Missouri Judge Rules “No-Chance” Machines Are Illegal Gambling Devices",
+        "description": "A federal judge in Missouri has ruled that Torch Electronics’ “no-chance” gaming machines found in gas stations and convenience stores constitute illegal gambling devices under state law, delivering a significant blow to operators who argue the games fall outs",
+        "datePublished": "2026-02-17T15:42:15Z",
+        "dateModified": "2026-02-17T15:42:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/missouri-judge-rules-no-chance-machines-are-illegal-gambling-devices-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/missouri-court-ruling-no-chance-gambling-112509.jpg?v=3",
+          "caption": "Missouri Judge Rules “No-Chance” Machines Are Illegal Gambling Devices",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A federal judge in Missouri has ruled that Torch Electronics’ “no-chance” gaming machines found in gas stations and convenience stores constitute illegal gambling devices under state law, delivering a significant blow to operators who argue the games fall outside state gambling statutes. In a Feb. 13 declaratory judgment in TNT Amusements, Inc. v. Torch Electronics, LLC, U.S. District Judge John A. Ross ruled that the devices manufactured by Torch Electronics are “gambling devices” under Mo. Rev. Stat. § 572.010 and “therefore are illegal under Missouri law when operated outside a licensed casino. The ruling builds on an October 2025 jury verdict in the same case , in which jurors found that Torch misrepresented the legality of its machines and violated Missouri law. The jury awarded $500,000 to the plaintiff and competitor TNT Amusements. At the center of the dispute was whether the “no chance” games truly remove the element of chance through features like the “prize viewer,” which displays the next payout. Operators like Torch argue the devices are “skill games.” They contend that preview features allow players to see outcomes in advance and therefore avoid falling under gambling definitions. The court found that the machines meet Missouri’s statutory definition of a gambling device. That’s because players “risk[] something of value upon the outcome of a contest of chance” and that the devices are “usable in the playing phases of any gambling activity.”",
+        "dateline": "2026-02-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge in Missouri has ruled that Torch Electronics’ “no-chance” gaming machines found in gas stations and convenience stores constitute illegal gambling devices under state law, delivering a significant blow to operators who argue the games fall outside state gambling statutes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a Feb. 13 declaratory judgment in TNT Amusements, Inc. v. Torch Electronics, LLC, U.S. District Judge John A. Ross ruled that the devices manufactured by Torch Electronics are “gambling devices” under Mo. Rev. Stat. § 572.010 and “therefore are illegal under Missouri law when operated outside a licensed casino."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Missouri Judge Rules “No-Chance” Machines Are Illegal Gambling Devices",
+            "item": "https://cryptocasinomedia.com/press-releases/missouri-judge-rules-no-chance-machines-are-illegal-gambling-devices-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96264060",
+    "slug": "missouri-judge-rules-no-chance-machines-are-illegal-gambling-devices-2026",
+    "title": "Missouri Judge Rules “No-Chance” Machines Are Illegal Gambling Devices",
+    "publishedAt": "2026-02-17T15:42:15Z",
+    "modifiedAt": "2026-02-17T15:42:15Z",
+    "dateline": "2026-02-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/112504/missouri-judge-no-chance-machines-illegal-gambling",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/missouri-court-ruling-no-chance-gambling-112509.jpg?v=3",
+    "excerpt": "A federal judge in Missouri has ruled that Torch Electronics’ “no-chance” gaming machines found in gas stations and convenience stores constitute illegal gambling devices under state law, delivering a significant blow to operators who argue the games fall outs",
+    "lede": "A federal judge in Missouri has ruled that Torch Electronics’ “no-chance” gaming machines found in gas stations and convenience stores constitute illegal gambling devices under state law, delivering a significant blow to operators who argue the games fall outside state gambling statutes.",
+    "body": [
+      "A federal judge in Missouri has ruled that Torch Electronics’ “no-chance” gaming machines found in gas stations and convenience stores constitute illegal gambling devices under state law, delivering a significant blow to operators who argue the games fall outside state gambling statutes.",
+      "In a Feb. 13 declaratory judgment in TNT Amusements, Inc. v. Torch Electronics, LLC, U.S. District Judge John A. Ross ruled that the devices manufactured by Torch Electronics are “gambling devices” under Mo. Rev. Stat. § 572.010 and “therefore are illegal under Missouri law when operated outside a licensed casino.",
+      "The ruling builds on an October 2025 jury verdict in the same case , in which jurors found that Torch misrepresented the legality of its machines and violated Missouri law. The jury awarded $500,000 to the plaintiff and competitor TNT Amusements.",
+      "At the center of the dispute was whether the “no chance” games truly remove the element of chance through features like the “prize viewer,” which displays the next payout.",
+      "Operators like Torch argue the devices are “skill games.” They contend that preview features allow players to see outcomes in advance and therefore avoid falling under gambling definitions.",
+      "The court found that the machines meet Missouri’s statutory definition of a gambling device. That’s because players “risk[] something of value upon the outcome of a contest of chance” and that the devices are “usable in the playing phases of any gambling activity.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/supreme-court-denies-wilton-rancheria-sky-river-appeal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-denies-wilton-rancheria-sky-river-appeal-2026/data.json",
+  "title": "Supreme Court denies Wilton Rancheria Sky River appeal — CryptoCasinoMedia",
+  "description": "The tribe calls its labour ordinance a matter of authority and says it will pursue other legal avenues.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/efac4816-4748-49d1-97c7-070897f140e2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/supreme-court-denies-wilton-rancheria-sky-river-appeal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Supreme Court denies Wilton Rancheria Sky River appeal",
+        "description": "The tribe calls its labour ordinance a matter of authority and says it will pursue other legal avenues.",
+        "datePublished": "2026-10-09T14:15:35Z",
+        "dateModified": "2026-10-09T14:15:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/supreme-court-denies-wilton-rancheria-sky-river-appeal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/efac4816-4748-49d1-97c7-070897f140e2.jpg?v=3",
+          "caption": "Supreme Court denies Wilton Rancheria Sky River appeal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The tribe calls its labour ordinance a matter of authority and says it will pursue other legal avenues. U.S.- The US Supreme Court has rejected Wilton Rancheria ’s request to review a labour dispute involving Sky River Casino in California. The decision leaves in place a ruling that allows Unite Here Local 49 to use signed authorisation cards to seek union recognition. The conflict stems from an agreement signed in 2017, when the tribe was seeking approval to develop Sky River Casino. Under that agreement, Unite Here could represent casino workers if a majority signed union authorisation cards. The casino opened in 2022 , and the union said it had secured the required support the following year. Wilton Rancheria has argued that the tribe’s labour ordinance requires a formal election among employees. The union, however, maintains that it followed the process established in the original agreement and that requiring another vote would prolong the dispute and create further opportunities for appeals. In April, the Ninth Circuit Court of Appeals upheld an arbitrator’s decision allowing the union to use the card-signing process. Wilton Rancheria then asked the Supreme Court to review the case, but the court denied the request on Monday. A separate case before the US District Court for the Eastern District of California filed by the tribe in August 2025 seeks to overturn the arbitrator’s decision. The union has asked the court to uphold the ruling and allow the process to move forward.",
+        "dateline": "2026-10-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tribe calls its labour ordinance a matter of authority and says it will pursue other legal avenues."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The US Supreme Court has rejected Wilton Rancheria ’s request to review a labour dispute involving Sky River Casino in California. The decision leaves in place a ruling that allows Unite Here Local 49 to use signed authorisation cards to seek union recognition."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Supreme Court denies Wilton Rancheria Sky River appeal",
+            "item": "https://cryptocasinomedia.com/press-releases/supreme-court-denies-wilton-rancheria-sky-river-appeal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42190471",
+    "slug": "supreme-court-denies-wilton-rancheria-sky-river-appeal-2026",
+    "title": "Supreme Court denies Wilton Rancheria Sky River appeal",
+    "publishedAt": "2026-10-09T14:15:35Z",
+    "modifiedAt": "2026-10-09T14:15:35Z",
+    "dateline": "2026-10-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sky-river-casino-union-supreme-court",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/efac4816-4748-49d1-97c7-070897f140e2.jpg?v=3",
+    "excerpt": "The tribe calls its labour ordinance a matter of authority and says it will pursue other legal avenues.",
+    "lede": "The tribe calls its labour ordinance a matter of authority and says it will pursue other legal avenues.",
+    "body": [
+      "The tribe calls its labour ordinance a matter of authority and says it will pursue other legal avenues.",
+      "U.S.- The US Supreme Court has rejected Wilton Rancheria ’s request to review a labour dispute involving Sky River Casino in California. The decision leaves in place a ruling that allows Unite Here Local 49 to use signed authorisation cards to seek union recognition.",
+      "The conflict stems from an agreement signed in 2017, when the tribe was seeking approval to develop Sky River Casino. Under that agreement, Unite Here could represent casino workers if a majority signed union authorisation cards. The casino opened in 2022 , and the union said it had secured the required support the following year.",
+      "Wilton Rancheria has argued that the tribe’s labour ordinance requires a formal election among employees. The union, however, maintains that it followed the process established in the original agreement and that requiring another vote would prolong the dispute and create further opportunities for appeals.",
+      "In April, the Ninth Circuit Court of Appeals upheld an arbitrator’s decision allowing the union to use the card-signing process. Wilton Rancheria then asked the Supreme Court to review the case, but the court denied the request on Monday.",
+      "A separate case before the US District Court for the Eastern District of California filed by the tribe in August 2025 seeks to overturn the arbitrator’s decision. The union has asked the court to uphold the ruling and allow the process to move forward."
+    ]
+  }
+}

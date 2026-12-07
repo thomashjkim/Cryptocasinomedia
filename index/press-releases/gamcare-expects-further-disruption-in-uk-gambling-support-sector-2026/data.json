@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gamcare-expects-further-disruption-in-uk-gambling-support-sector-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamcare-expects-further-disruption-in-uk-gambling-support-sector-2026/data.json",
+  "title": "GamCare expects further disruption in UK gambling support sector — CryptoCasinoMedia",
+  "description": "The charity has presented its first annual trustee report since the transition to the new gambling levy.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/f83b37eb-42df-4cc7-aad0-6fe1419132fe.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gamcare-expects-further-disruption-in-uk-gambling-support-sector-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GamCare expects further disruption in UK gambling support sector",
+        "description": "The charity has presented its first annual trustee report since the transition to the new gambling levy.",
+        "datePublished": "2026-08-31T19:15:08Z",
+        "dateModified": "2026-08-31T19:15:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gamcare-expects-further-disruption-in-uk-gambling-support-sector-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/f83b37eb-42df-4cc7-aad0-6fe1419132fe.jpg?v=3",
+          "caption": "GamCare expects further disruption in UK gambling support sector",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The charity has presented its first annual trustee report since the transition to the new gambling levy. UK.- GamCare , the UK’s largest provider of frontline gambling support, has published its Trustee Report for 2025/26. The charity has pledged to remain a cornerstone of Britain’s gambling harm treatment system following the replacement of the voluntary funding model with the UK gambling levy . Chair Margot Daly reflected on the transition, stressing that GamCare’s guiding principle had been “to keep the quality of services at the centre of every decision”. She added: “After nearly three decades in this sector, we know that periods of change are when quality and continuity matter most, and as we continue delivering in England and Scotland under the new arrangements, that is where our focus will stay.” The report cites more than 114,000 contacts to the National Gambling Helpline and digital services between April 2025 and March 2026, with over 11,400 onward referrals, confirming its role as the “principal gateway into treatment and specialist support”. Structured therapy reached 2,811 clients through more than 10,300 sessions, while demand for financial guidance nearly tripled, rising from 354 to 969 people. Almost 97 per cent of surveyed treatment completers reported positive changes in their circumstances, with average Problem Gambling Severity Index scores falling from 14.4 at entry to 3.3 at completion. Education and prevention outreach reached 17,100 people including more than 2,100 professionals trained to identify gambling-related harm across health, justice, finance and the armed forces. Looking ahead, GamCare said it intends to address emerging risks such as crypto trading, unlicensed operators and informal gambling.",
+        "dateline": "2026-08-31 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The charity has presented its first annual trustee report since the transition to the new gambling levy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- GamCare , the UK’s largest provider of frontline gambling support, has published its Trustee Report for 2025/26. The charity has pledged to remain a cornerstone of Britain’s gambling harm treatment system following the replacement of the voluntary funding model with the UK gambling levy ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GamCare expects further disruption in UK gambling support sector",
+            "item": "https://cryptocasinomedia.com/press-releases/gamcare-expects-further-disruption-in-uk-gambling-support-sector-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47145710",
+    "slug": "gamcare-expects-further-disruption-in-uk-gambling-support-sector-2026",
+    "title": "GamCare expects further disruption in UK gambling support sector",
+    "publishedAt": "2026-08-31T19:15:08Z",
+    "modifiedAt": "2026-08-31T19:15:08Z",
+    "dateline": "2026-08-31 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/gamcare-expects-further-disruption-in-uk-gambling-support-sector",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/f83b37eb-42df-4cc7-aad0-6fe1419132fe.jpg?v=3",
+    "excerpt": "The charity has presented its first annual trustee report since the transition to the new gambling levy.",
+    "lede": "The charity has presented its first annual trustee report since the transition to the new gambling levy.",
+    "body": [
+      "The charity has presented its first annual trustee report since the transition to the new gambling levy.",
+      "UK.- GamCare , the UK’s largest provider of frontline gambling support, has published its Trustee Report for 2025/26. The charity has pledged to remain a cornerstone of Britain’s gambling harm treatment system following the replacement of the voluntary funding model with the UK gambling levy .",
+      "Chair Margot Daly reflected on the transition, stressing that GamCare’s guiding principle had been “to keep the quality of services at the centre of every decision”. She added: “After nearly three decades in this sector, we know that periods of change are when quality and continuity matter most, and as we continue delivering in England and Scotland under the new arrangements, that is where our focus will stay.”",
+      "The report cites more than 114,000 contacts to the National Gambling Helpline and digital services between April 2025 and March 2026, with over 11,400 onward referrals, confirming its role as the “principal gateway into treatment and specialist support”. Structured therapy reached 2,811 clients through more than 10,300 sessions, while demand for financial guidance nearly tripled, rising from 354 to 969 people.",
+      "Almost 97 per cent of surveyed treatment completers reported positive changes in their circumstances, with average Problem Gambling Severity Index scores falling from 14.4 at entry to 3.3 at completion.",
+      "Education and prevention outreach reached 17,100 people including more than 2,100 professionals trained to identify gambling-related harm across health, justice, finance and the armed forces. Looking ahead, GamCare said it intends to address emerging risks such as crypto trading, unlicensed operators and informal gambling."
+    ]
+  }
+}

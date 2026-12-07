@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tada-gaming-accelerates-italian-growth-with-dazn-bet-partnership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tada-gaming-accelerates-italian-growth-with-dazn-bet-partnership-2026/data.json",
+  "title": "TaDa Gaming accelerates Italian growth with DAZN Bet partnership — CryptoCasinoMedia",
+  "description": "Award-winning content provider shares certified portfolio with high-growth operator.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/TaDa-Gaming-DAZN.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tada-gaming-accelerates-italian-growth-with-dazn-bet-partnership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TaDa Gaming accelerates Italian growth with DAZN Bet partnership",
+        "description": "Award-winning content provider shares certified portfolio with high-growth operator.",
+        "datePublished": "2026-11-02T09:33:15Z",
+        "dateModified": "2026-11-02T09:33:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tada-gaming-accelerates-italian-growth-with-dazn-bet-partnership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/TaDa-Gaming-DAZN.png?v=3",
+          "caption": "TaDa Gaming accelerates Italian growth with DAZN Bet partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Award-winning content provider shares certified portfolio with high-growth operator. TaDa Gaming has partnered with DAZN Bet to expand its presence in Italy, bringing its certified gaming portfolio to the operator’s casino offering through Octavian Lab. The agreement gives DAZN Bet access to a growing selection of TaDa titles, supporting the operator’s efforts to diversify its casino content in one of Europe’s regulated gaming markets. Press release.- TaDa Gaming has secured another successful collaboration in Italy with leading operator DAZN Bet , reinforcing its position as a partner for growth. DAZN Bet customers now have access to over 86 TaDa Gaming titles currently certified for the regulated Italian market, with more being added on a weekly basis. Releases include the award-winning crash game Chicken Dash, alongside Hit the Cash’s Fortune Coins and Joker Coins Expanded, with the TriLuck 3 Witch’s Lamp perfectly timed for Halloween play. Distribution is through Octavian Lab srl . TaDa Gaming also brings significant regulated-market expertise to the partnership through its multiple gaming licences and evolving glocalisation strategy to deliver tailored and responsible gaming to players. DAZN Bet is a sports betting and gaming brand in partnership with DAZN, the global sports entertainment platform. Combining sports betting with DAZN’s connection to live sports, the brand aims to bring fans closer to the action and enhance the excitement of watching their favourite games.",
+        "dateline": "2026-11-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Award-winning content provider shares certified portfolio with high-growth operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TaDa Gaming has partnered with DAZN Bet to expand its presence in Italy, bringing its certified gaming portfolio to the operator’s casino offering through Octavian Lab. The agreement gives DAZN Bet access to a growing selection of TaDa titles, supporting the operator’s efforts to diversify its casino content in one of Europe’s regulated gaming markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TaDa Gaming accelerates Italian growth with DAZN Bet partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/tada-gaming-accelerates-italian-growth-with-dazn-bet-partnership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18742912",
+    "slug": "tada-gaming-accelerates-italian-growth-with-dazn-bet-partnership-2026",
+    "title": "TaDa Gaming accelerates Italian growth with DAZN Bet partnership",
+    "publishedAt": "2026-11-02T09:33:15Z",
+    "modifiedAt": "2026-11-02T09:33:15Z",
+    "dateline": "2026-11-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/tada-gaming-dazn-bet-italy-partnership",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/TaDa-Gaming-DAZN.png?v=3",
+    "excerpt": "Award-winning content provider shares certified portfolio with high-growth operator.",
+    "lede": "Award-winning content provider shares certified portfolio with high-growth operator.",
+    "body": [
+      "Award-winning content provider shares certified portfolio with high-growth operator.",
+      "TaDa Gaming has partnered with DAZN Bet to expand its presence in Italy, bringing its certified gaming portfolio to the operator’s casino offering through Octavian Lab. The agreement gives DAZN Bet access to a growing selection of TaDa titles, supporting the operator’s efforts to diversify its casino content in one of Europe’s regulated gaming markets.",
+      "Press release.- TaDa Gaming has secured another successful collaboration in Italy with leading operator DAZN Bet , reinforcing its position as a partner for growth.",
+      "DAZN Bet customers now have access to over 86 TaDa Gaming titles currently certified for the regulated Italian market, with more being added on a weekly basis. Releases include the award-winning crash game Chicken Dash, alongside Hit the Cash’s Fortune Coins and Joker Coins Expanded, with the TriLuck 3 Witch’s Lamp perfectly timed for Halloween play. Distribution is through Octavian Lab srl .",
+      "TaDa Gaming also brings significant regulated-market expertise to the partnership through its multiple gaming licences and evolving glocalisation strategy to deliver tailored and responsible gaming to players.",
+      "DAZN Bet is a sports betting and gaming brand in partnership with DAZN, the global sports entertainment platform. Combining sports betting with DAZN’s connection to live sports, the brand aims to bring fans closer to the action and enhance the excitement of watching their favourite games."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-outsider-advantage-viewing-igaming-through-a-different-lens-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-outsider-advantage-viewing-igaming-through-a-different-lens-2026/data.json",
+  "title": "The outsider advantage: Viewing iGaming through a different lens — CryptoCasinoMedia",
+  "description": "In this latest edition of the Female Founder’s column, Viktoriia Grygorenko, CEO of the Playa, explains why entering iGaming as an outsider gave her a powerful advantage.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/founders-column-jviktoriia-grygorenko-1200x627-1-1-scaled.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-outsider-advantage-viewing-igaming-through-a-different-lens-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The outsider advantage: Viewing iGaming through a different lens",
+        "description": "In this latest edition of the Female Founder’s column, Viktoriia Grygorenko, CEO of the Playa, explains why entering iGaming as an outsider gave her a powerful advantage.",
+        "datePublished": "2026-09-04T09:44:19Z",
+        "dateModified": "2026-09-04T09:44:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-outsider-advantage-viewing-igaming-through-a-different-lens-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/founders-column-jviktoriia-grygorenko-1200x627-1-1-scaled.png?v=3",
+          "caption": "The outsider advantage: Viewing iGaming through a different lens",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The first time I walked into an iGaming conference was daunting. I knew next to no-one in the industry and, as far as I knew, no one knew me. I was an outsider in every sense, representing an unknown product in an industry I believed would be resistant to change. While this initially seemed terrifying, I quickly discovered that this outsider status was a gift. It has allowed me to view the industry through fresh eyes. I do not have any preconceptions about companies or products. This has become my superpower, allowing me to analyse the industry without bias and, hopefully, help shape its future. iGaming was not the industry I set out to work in. Before 2021, I worked in finance and business – agro companies, management consultancy and investment funds, none of which were remotely linked to the industry. In 2021, I joined an investment fund focused on startups harnessing AI and machine learning. In the process, I had a chance encounter with an iGaming investor. This sparked a conversation that would change the course of my career. He pointed out that iGaming was dramatically underutilising its data potential. There was an opportunity here, and once we began exploring it, the thread just kept unravelling. I started out as an adviser with the Playa, but was appointed the company’s CEO in 2024, a position I did not expect to find myself in, but an opportunity I have embraced with open arms. As a company, we provide AI personalisation solutions to businesses, something that was totally new to the market. Coming from the outside, I needed to gather a team to help steer the ship. In the two years since I took on the role, I have been blessed to work with some of the sharpest minds in the industry and I couldn’t be prouder of what we have achieved so far.",
+        "dateline": "2026-09-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first time I walked into an iGaming conference was daunting. I knew next to no-one in the industry and, as far as I knew, no one knew me. I was an outsider in every sense, representing an unknown product in an industry I believed would be resistant to change."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While this initially seemed terrifying, I quickly discovered that this outsider status was a gift. It has allowed me to view the industry through fresh eyes. I do not have any preconceptions about companies or products. This has become my superpower, allowing me to analyse the industry without bias and, hopefully, help shape its future."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The outsider advantage: Viewing iGaming through a different lens",
+            "item": "https://cryptocasinomedia.com/press-releases/the-outsider-advantage-viewing-igaming-through-a-different-lens-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7619070",
+    "slug": "the-outsider-advantage-viewing-igaming-through-a-different-lens-2026",
+    "title": "The outsider advantage: Viewing iGaming through a different lens",
+    "publishedAt": "2026-09-04T09:44:19Z",
+    "modifiedAt": "2026-09-04T09:44:19Z",
+    "dateline": "2026-09-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/outsider-advantage-viewing-igaming-through-different-lens/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/founders-column-jviktoriia-grygorenko-1200x627-1-1-scaled.png?v=3",
+    "excerpt": "In this latest edition of the Female Founder’s column, Viktoriia Grygorenko, CEO of the Playa, explains why entering iGaming as an outsider gave her a powerful advantage.",
+    "lede": "The first time I walked into an iGaming conference was daunting. I knew next to no-one in the industry and, as far as I knew, no one knew me. I was an outsider in every sense, representing an unknown product in an industry I believed would be resistant to change.",
+    "body": [
+      "The first time I walked into an iGaming conference was daunting. I knew next to no-one in the industry and, as far as I knew, no one knew me. I was an outsider in every sense, representing an unknown product in an industry I believed would be resistant to change.",
+      "While this initially seemed terrifying, I quickly discovered that this outsider status was a gift. It has allowed me to view the industry through fresh eyes. I do not have any preconceptions about companies or products. This has become my superpower, allowing me to analyse the industry without bias and, hopefully, help shape its future.",
+      "iGaming was not the industry I set out to work in. Before 2021, I worked in finance and business – agro companies, management consultancy and investment funds, none of which were remotely linked to the industry.",
+      "In 2021, I joined an investment fund focused on startups harnessing AI and machine learning. In the process, I had a chance encounter with an iGaming investor. This sparked a conversation that would change the course of my career. He pointed out that iGaming was dramatically underutilising its data potential. There was an opportunity here, and once we began exploring it, the thread just kept unravelling.",
+      "I started out as an adviser with the Playa, but was appointed the company’s CEO in 2024, a position I did not expect to find myself in, but an opportunity I have embraced with open arms. As a company, we provide AI personalisation solutions to businesses, something that was totally new to the market.",
+      "Coming from the outside, I needed to gather a team to help steer the ship. In the two years since I took on the role, I have been blessed to work with some of the sharpest minds in the industry and I couldn’t be prouder of what we have achieved so far."
+    ]
+  }
+}

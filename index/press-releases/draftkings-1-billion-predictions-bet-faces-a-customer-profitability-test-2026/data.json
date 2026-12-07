@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/data.json",
+  "title": "DraftKings’ $1 Billion Predictions Bet Faces a Customer Profitability Test — CryptoCasinoMedia",
+  "description": "Former lottery CFO Ivan Soloviov questions whether DraftKings can turn promotional spending into lasting revenue without shifting existing sportsbook customers to Predictions. DraftKings expects its prediction markets expansion to absorb up to $1.05 billion in",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/DraftKings-1-Billion-Predictions-Bet-Faces-a-Customer-Profitability-Test.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings’ $1 Billion Predictions Bet Faces a Customer Profitability Test",
+        "description": "Former lottery CFO Ivan Soloviov questions whether DraftKings can turn promotional spending into lasting revenue without shifting existing sportsbook customers to Predictions. DraftKings expects its prediction markets expansion to absorb up to $1.05 billion in",
+        "datePublished": "2026-11-10T20:31:29Z",
+        "dateModified": "2026-11-10T20:31:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/DraftKings-1-Billion-Predictions-Bet-Faces-a-Customer-Profitability-Test.png?v=3",
+          "caption": "DraftKings’ $1 Billion Predictions Bet Faces a Customer Profitability Test",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Former lottery CFO Ivan Soloviov questions whether DraftKings can turn promotional spending into lasting revenue without shifting existing sportsbook customers to Predictions. DraftKings expects its prediction markets expansion to absorb up to $1.05 billion in adjusted EBITDA across 2026 and 2027. The company has plenty of money to attract traders, but whether they will keep coming back when the promotional offers dry up is another matter. The operator has budgeted $650 million–$700 million for Predictions in 2026, followed by another $250 million–$350 million next year, according to its November 5 earnings presentation . With little revenue expected from Predictions this year, DraftKings is effectively footing a substantial bill for customers it hopes will become more valuable later. Ivan Soloviov , who spent 18 years in lottery finance, including as CFO of a European national lottery operator, believes investors should be looking beyond trading volumes. He told Gambling Insider that the first half of 2027 should offer a better indication of whether those new customers are worth the expense, particularly when compared with the business DraftKings already generates through its sportsbook. The 2026 spend is mostly a customer purchase, not a running cost,” Soloviov told Gambling Insider. DraftKings says Predictions revenue will be immaterial this year because new-customer promotions offset most of the gross revenue.”",
+        "dateline": "2026-11-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Former lottery CFO Ivan Soloviov questions whether DraftKings can turn promotional spending into lasting revenue without shifting existing sportsbook customers to Predictions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings expects its prediction markets expansion to absorb up to $1.05 billion in adjusted EBITDA across 2026 and 2027. The company has plenty of money to attract traders, but whether they will keep coming back when the promotional offers dry up is another matter."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings’ $1 Billion Predictions Bet Faces a Customer Profitability Test",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84271995",
+    "slug": "draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026",
+    "title": "DraftKings’ $1 Billion Predictions Bet Faces a Customer Profitability Test",
+    "publishedAt": "2026-11-10T20:31:29Z",
+    "modifiedAt": "2026-11-10T20:31:29Z",
+    "dateline": "2026-11-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/203137/draftkings-1-billion-prediction-markets-customer-profitability",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/DraftKings-1-Billion-Predictions-Bet-Faces-a-Customer-Profitability-Test.png?v=3",
+    "excerpt": "Former lottery CFO Ivan Soloviov questions whether DraftKings can turn promotional spending into lasting revenue without shifting existing sportsbook customers to Predictions. DraftKings expects its prediction markets expansion to absorb up to $1.05 billion in",
+    "lede": "Former lottery CFO Ivan Soloviov questions whether DraftKings can turn promotional spending into lasting revenue without shifting existing sportsbook customers to Predictions.",
+    "body": [
+      "Former lottery CFO Ivan Soloviov questions whether DraftKings can turn promotional spending into lasting revenue without shifting existing sportsbook customers to Predictions.",
+      "DraftKings expects its prediction markets expansion to absorb up to $1.05 billion in adjusted EBITDA across 2026 and 2027. The company has plenty of money to attract traders, but whether they will keep coming back when the promotional offers dry up is another matter.",
+      "The operator has budgeted $650 million–$700 million for Predictions in 2026, followed by another $250 million–$350 million next year, according to its November 5 earnings presentation . With little revenue expected from Predictions this year, DraftKings is effectively footing a substantial bill for customers it hopes will become more valuable later.",
+      "Ivan Soloviov , who spent 18 years in lottery finance, including as CFO of a European national lottery operator, believes investors should be looking beyond trading volumes. He told Gambling Insider that the first half of 2027 should offer a better indication of whether those new customers are worth the expense, particularly when compared with the business DraftKings already generates through its sportsbook.",
+      "The 2026 spend is mostly a customer purchase, not a running cost,” Soloviov told Gambling Insider.",
+      "DraftKings says Predictions revenue will be immaterial this year because new-customer promotions offset most of the gross revenue.”"
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-closes-two-insider-trading-cases-refers-both-to-cftc-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-closes-two-insider-trading-cases-refers-both-to-cftc-2026/data.json",
+  "title": "Kalshi Closes Two Insider Trading Cases, Refers Both to CFTC — CryptoCasinoMedia",
+  "description": "Kalshi has publicly disclosed the closure of two insider trading cases while referring both matters to the CFTC amid growing scrutiny of prediction markets. Kalshi has closed two insider trading cases, marking the first time the CFTC-regulated prediction marke",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/CFTC_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-closes-two-insider-trading-cases-refers-both-to-cftc-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi Closes Two Insider Trading Cases, Refers Both to CFTC",
+        "description": "Kalshi has publicly disclosed the closure of two insider trading cases while referring both matters to the CFTC amid growing scrutiny of prediction markets. Kalshi has closed two insider trading cases, marking the first time the CFTC-regulated prediction marke",
+        "datePublished": "2026-02-26T11:26:12Z",
+        "dateModified": "2026-02-26T11:26:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-closes-two-insider-trading-cases-refers-both-to-cftc-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/CFTC_1200.jpg?v=3",
+          "caption": "Kalshi Closes Two Insider Trading Cases, Refers Both to CFTC",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Kalshi has publicly disclosed the closure of two insider trading cases while referring both matters to the CFTC amid growing scrutiny of prediction markets. Kalshi has closed two insider trading cases, marking the first time the CFTC-regulated prediction market platform has publicly disclosed completed enforcement actions for misuse of non-public information. In a Feb. 25 announcement , Kalshi said it has opened more than 200 insider trading investigations over the past year, with 12 still ongoing. Two cases have now concluded, both resulting in suspensions, financial penalties, and referrals to the U.S. Commodity Futures Trading Commission (CFTC). On the same day, the CFTC issued an advisory reinforcing its authority to police insider trading on designated contract markets, including prediction markets like Kalshi. One of the cases involved former California gubernatorial candidate Kyle Langford, who publicly posted on X in May 2025 that he had wagered on himself to win and encouraged others to do the same. I just bet $100 💵 that I, Kyle Langford will be the next Governor of California, join me (if you believe 🙏🏻) 😎 @Kalshi 🐻✝️🇺🇸 https://t.co/XMk25PuDVr pic.twitter.com/A67hRZb2Za",
+        "dateline": "2026-02-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi has publicly disclosed the closure of two insider trading cases while referring both matters to the CFTC amid growing scrutiny of prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi has closed two insider trading cases, marking the first time the CFTC-regulated prediction market platform has publicly disclosed completed enforcement actions for misuse of non-public information."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi Closes Two Insider Trading Cases, Refers Both to CFTC",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-closes-two-insider-trading-cases-refers-both-to-cftc-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2335735",
+    "slug": "kalshi-closes-two-insider-trading-cases-refers-both-to-cftc-2026",
+    "title": "Kalshi Closes Two Insider Trading Cases, Refers Both to CFTC",
+    "publishedAt": "2026-02-26T11:26:12Z",
+    "modifiedAt": "2026-02-26T11:26:12Z",
+    "dateline": "2026-02-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114492/kalshi-closes-insider-trading-cases-cftc",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/CFTC_1200.jpg?v=3",
+    "excerpt": "Kalshi has publicly disclosed the closure of two insider trading cases while referring both matters to the CFTC amid growing scrutiny of prediction markets. Kalshi has closed two insider trading cases, marking the first time the CFTC-regulated prediction marke",
+    "lede": "Kalshi has publicly disclosed the closure of two insider trading cases while referring both matters to the CFTC amid growing scrutiny of prediction markets.",
+    "body": [
+      "Kalshi has publicly disclosed the closure of two insider trading cases while referring both matters to the CFTC amid growing scrutiny of prediction markets.",
+      "Kalshi has closed two insider trading cases, marking the first time the CFTC-regulated prediction market platform has publicly disclosed completed enforcement actions for misuse of non-public information.",
+      "In a Feb. 25 announcement , Kalshi said it has opened more than 200 insider trading investigations over the past year, with 12 still ongoing. Two cases have now concluded, both resulting in suspensions, financial penalties, and referrals to the U.S. Commodity Futures Trading Commission (CFTC).",
+      "On the same day, the CFTC issued an advisory reinforcing its authority to police insider trading on designated contract markets, including prediction markets like Kalshi.",
+      "One of the cases involved former California gubernatorial candidate Kyle Langford, who publicly posted on X in May 2025 that he had wagered on himself to win and encouraged others to do the same.",
+      "I just bet $100 💵 that I, Kyle Langford will be the next Governor of California, join me (if you believe 🙏🏻) 😎 @Kalshi 🐻✝️🇺🇸 https://t.co/XMk25PuDVr pic.twitter.com/A67hRZb2Za"
+    ]
+  }
+}

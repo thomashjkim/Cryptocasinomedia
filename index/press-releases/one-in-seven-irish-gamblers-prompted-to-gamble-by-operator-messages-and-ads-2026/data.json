@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/one-in-seven-irish-gamblers-prompted-to-gamble-by-operator-messages-and-ads-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/one-in-seven-irish-gamblers-prompted-to-gamble-by-operator-messages-and-ads-2026/data.json",
+  "title": "One in seven Irish gamblers prompted to gamble by operator messages and ads — CryptoCasinoMedia",
+  "description": "Survey respondents also cited boredom or stress as key factors that led to gambling.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/08/hand-macro-mobile-phone-person-509c2ae2ac6712d0754402d5bfcc27fd-scaled-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/one-in-seven-irish-gamblers-prompted-to-gamble-by-operator-messages-and-ads-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "One in seven Irish gamblers prompted to gamble by operator messages and ads",
+        "description": "Survey respondents also cited boredom or stress as key factors that led to gambling.",
+        "datePublished": "2026-11-05T08:00:00Z",
+        "dateModified": "2026-11-05T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/one-in-seven-irish-gamblers-prompted-to-gamble-by-operator-messages-and-ads-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/08/hand-macro-mobile-phone-person-509c2ae2ac6712d0754402d5bfcc27fd-scaled-1.jpg?v=3",
+          "caption": "One in seven Irish gamblers prompted to gamble by operator messages and ads",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A survey of 1,000 Irish adults who had gambled in the previous year has found that frequent operator messages and certain events played a role in their decision to gamble. The research , published by the Economic and Social Research Institute (ESRI) on Wednesday, comes as Ireland develops a regulatory framework under the Gambling Regulation Act 2024 . Four in five respondents had an online gambling account. Among account holders, 53% had more than one, while 44% of the full sample said they gambled both online and in person. The sample was weighted by age, gender, region and social grade, but recruited from an existing online panel rather than a probability sample selected specifically for the study. Horses, sport and lotteries were among the most common activities associated with opening a first online account. However, 38% of respondents who initially opened an account to bet on horses or sport later used it for other products, including online casino games, slots, bingo or scratchcards. Operator communications were also common. Nearly two-thirds of account holders said they received emails, 52% app notifications and 16% text messages. Around a quarter of those who received app alerts said they got them daily or more often.",
+        "dateline": "2026-11-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A survey of 1,000 Irish adults who had gambled in the previous year has found that frequent operator messages and certain events played a role in their decision to gamble."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The research , published by the Economic and Social Research Institute (ESRI) on Wednesday, comes as Ireland develops a regulatory framework under the Gambling Regulation Act 2024 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "One in seven Irish gamblers prompted to gamble by operator messages and ads",
+            "item": "https://cryptocasinomedia.com/press-releases/one-in-seven-irish-gamblers-prompted-to-gamble-by-operator-messages-and-ads-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-61136169",
+    "slug": "one-in-seven-irish-gamblers-prompted-to-gamble-by-operator-messages-and-ads-2026",
+    "title": "One in seven Irish gamblers prompted to gamble by operator messages and ads",
+    "publishedAt": "2026-11-05T08:00:00Z",
+    "modifiedAt": "2026-11-05T08:00:00Z",
+    "dateline": "2026-11-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/one-seven-irish-gamblers-prompted-bet-operator-messages-ads/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/08/hand-macro-mobile-phone-person-509c2ae2ac6712d0754402d5bfcc27fd-scaled-1.jpg?v=3",
+    "excerpt": "Survey respondents also cited boredom or stress as key factors that led to gambling.",
+    "lede": "A survey of 1,000 Irish adults who had gambled in the previous year has found that frequent operator messages and certain events played a role in their decision to gamble.",
+    "body": [
+      "A survey of 1,000 Irish adults who had gambled in the previous year has found that frequent operator messages and certain events played a role in their decision to gamble.",
+      "The research , published by the Economic and Social Research Institute (ESRI) on Wednesday, comes as Ireland develops a regulatory framework under the Gambling Regulation Act 2024 .",
+      "Four in five respondents had an online gambling account. Among account holders, 53% had more than one, while 44% of the full sample said they gambled both online and in person.",
+      "The sample was weighted by age, gender, region and social grade, but recruited from an existing online panel rather than a probability sample selected specifically for the study.",
+      "Horses, sport and lotteries were among the most common activities associated with opening a first online account. However, 38% of respondents who initially opened an account to bet on horses or sport later used it for other products, including online casino games, slots, bingo or scratchcards.",
+      "Operator communications were also common. Nearly two-thirds of account holders said they received emails, 52% app notifications and 16% text messages. Around a quarter of those who received app alerts said they got them daily or more often."
+    ]
+  }
+}

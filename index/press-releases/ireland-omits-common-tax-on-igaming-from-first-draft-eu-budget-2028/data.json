@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ireland-omits-common-tax-on-igaming-from-first-draft-eu-budget-2028/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ireland-omits-common-tax-on-igaming-from-first-draft-eu-budget-2028/data.json",
+  "title": "Ireland omits common tax on iGaming from first draft EU Budget 2028 — CryptoCasinoMedia",
+  "description": "In Dublin, the Irish Presidency decided against a proposed review for a common tax on online gambling as part of the European Union (EU) budget 2028-2034. Ireland took the role of chief negotiator of Budget 2028-2034 this July. EU member states are due to sett",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/European-Union--e1790070997281.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ireland-omits-common-tax-on-igaming-from-first-draft-eu-budget-2028/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ireland omits common tax on iGaming from first draft EU Budget 2028",
+        "description": "In Dublin, the Irish Presidency decided against a proposed review for a common tax on online gambling as part of the European Union (EU) budget 2028-2034. Ireland took the role of chief negotiator of Budget 2028-2034 this July. EU member states are due to sett",
+        "datePublished": "2026-10-13T09:30:14Z",
+        "dateModified": "2026-10-13T09:30:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ireland-omits-common-tax-on-igaming-from-first-draft-eu-budget-2028/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/European-Union--e1790070997281.jpg?v=3",
+          "caption": "Ireland omits common tax on iGaming from first draft EU Budget 2028",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In Dublin, the Irish Presidency decided against a proposed review for a common tax on online gambling as part of the European Union (EU) budget 2028-2034. Ireland took the role of chief negotiator of Budget 2028-2034 this July. EU member states are due to settle terms on a minimum €2trn (£1.7bn) plan to fund the blocs economic programme and new cycle of projects and directives. The budget will see the EU transform to a new economic plan prioritising spending on defence, energy security, tech innovation and the generational re-skilling of the European workforce. Ireland’s draft plan proposes a €1.62trn spending ceiling in constant 2025 prices, equivalent to approximately €1.85trn in current prices. Of significance, the figures remain subject to agreement and do not represent guaranteed contributions from all 27 member states. As it stands, the budget contains no proposal on the application of a common EU levy on online gambling income. The measure was originally proposed by the Socialists and Democrats (S&D), a political group of the European Parliament. The proposal was headed up by Romanian MEP Victor Negrescu , a VP of the European Parliament and an S&D member. Negrescu proposed a 1% unified tax o n licensed gambling revenues across the EU.",
+        "dateline": "2026-10-13 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the European MiCA regulatory regime impact crypto gaming transactions and licensing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Dublin, the Irish Presidency decided against a proposed review for a common tax on online gambling as part of the European Union (EU) budget 2028-2034."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ireland took the role of chief negotiator of Budget 2028-2034 this July. EU member states are due to settle terms on a minimum €2trn (£1.7bn) plan to fund the blocs economic programme and new cycle of projects and directives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ireland omits common tax on iGaming from first draft EU Budget 2028",
+            "item": "https://cryptocasinomedia.com/press-releases/ireland-omits-common-tax-on-igaming-from-first-draft-eu-budget-2028/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-54925570",
+    "slug": "ireland-omits-common-tax-on-igaming-from-first-draft-eu-budget-2028",
+    "title": "Ireland omits common tax on iGaming from first draft EU Budget 2028",
+    "publishedAt": "2026-10-13T09:30:14Z",
+    "modifiedAt": "2026-10-13T09:30:14Z",
+    "dateline": "2026-10-13 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/10/13/ireland-omits-common-tax-on-igaming-from-first-draft-eu-budget-2028/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/European-Union--e1790070997281.jpg?v=3",
+    "excerpt": "In Dublin, the Irish Presidency decided against a proposed review for a common tax on online gambling as part of the European Union (EU) budget 2028-2034. Ireland took the role of chief negotiator of Budget 2028-2034 this July. EU member states are due to sett",
+    "lede": "In Dublin, the Irish Presidency decided against a proposed review for a common tax on online gambling as part of the European Union (EU) budget 2028-2034.",
+    "body": [
+      "In Dublin, the Irish Presidency decided against a proposed review for a common tax on online gambling as part of the European Union (EU) budget 2028-2034.",
+      "Ireland took the role of chief negotiator of Budget 2028-2034 this July. EU member states are due to settle terms on a minimum €2trn (£1.7bn) plan to fund the blocs economic programme and new cycle of projects and directives.",
+      "The budget will see the EU transform to a new economic plan prioritising spending on defence, energy security, tech innovation and the generational re-skilling of the European workforce.",
+      "Ireland’s draft plan proposes a €1.62trn spending ceiling in constant 2025 prices, equivalent to approximately €1.85trn in current prices. Of significance, the figures remain subject to agreement and do not represent guaranteed contributions from all 27 member states.",
+      "As it stands, the budget contains no proposal on the application of a common EU levy on online gambling income. The measure was originally proposed by the Socialists and Democrats (S&D), a political group of the European Parliament.",
+      "The proposal was headed up by Romanian MEP Victor Negrescu , a VP of the European Parliament and an S&D member. Negrescu proposed a 1% unified tax o n licensed gambling revenues across the EU."
+    ]
+  }
+}

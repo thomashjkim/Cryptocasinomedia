@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/two-sentenced-over-illegal-poker-operation-in-the-uk-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/two-sentenced-over-illegal-poker-operation-in-the-uk-2026/data.json",
+  "title": "Two sentenced over illegal poker operation in the UK — CryptoCasinoMedia",
+  "description": "The Gambling Commission collaborated with police on an operation that uncovered a unit furnished with six poker tables and a spinning prize wheel.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/c70a16f9-01a6-457a-931e-39d0fab75f4d.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/two-sentenced-over-illegal-poker-operation-in-the-uk-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Two sentenced over illegal poker operation in the UK",
+        "description": "The Gambling Commission collaborated with police on an operation that uncovered a unit furnished with six poker tables and a spinning prize wheel.",
+        "datePublished": "2026-10-06T18:07:29Z",
+        "dateModified": "2026-10-06T18:07:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/two-sentenced-over-illegal-poker-operation-in-the-uk-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/c70a16f9-01a6-457a-931e-39d0fab75f4d.jpg?v=3",
+          "caption": "Two sentenced over illegal poker operation in the UK",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Gambling Commission collaborated with police on an operation that uncovered a unit furnished with six poker tables and a spinning prize wheel. UK.- Two men have received suspended prison sentences for possessing and transferring criminal funds obtained through running illegal poker games in Cardiff , Wales. Noor Rassam and Panayiotis Karayiannis were found to have run illegal poker games from an upstairs room within a unit on an industrial estate in Splott between August 2022 and February 2024. As reported by the British Gambling Commission, the premises had been fitted out with six poker tables, a spinning prize wheel , seating areas, and fridges stocked with drinks and snacks. In February 2024, officers from Tarian, the Regional Organised Crime Unit (ROCU) working alongside the Gambling Commission, HMRC and Cardiff Council’s Licensing Department, executed warrants at the industrial unit, as well as residential and business addresses linked to the two men. Rassam, 29, from Pentwyn, Cardiff, and Karayiannis, 30, from Pontprennau, Cardiff, were sentenced to three years in prison, suspended for three years. Both men admitted to possessing criminal property, contrary to the Proceeds of Crime Act 2002 and transferring criminal property, contrary to the Proceeds of Crime Act 2002. A Proceeds of Crime Act hearing has been set for the 9 April 2027. Sue Young , Gambling Commission Executive Director of Operations, said: “This case emerged after we received information about an illegal gambling den. The message is clear – if you run an illegal casino, there will be a tip-off, you will be caught, and there will be significant consequences. “We will continue to work with partners and take action against those who run illegal gambling operations in Great Britain.” Detective Constable Charles Lan , of Tarian ROCU, said: “These two men operated an illegal gambling business for their own financial gain, generating substantial profits which were never declared for tax purposes and ultimately came at the expense of the wider public. Their criminal enterprise provided them with significant personal benefits, funding a lavish lifestyle that included foreign holidays and other high-value spending.",
+        "dateline": "2026-10-06 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission collaborated with police on an operation that uncovered a unit furnished with six poker tables and a spinning prize wheel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Two men have received suspended prison sentences for possessing and transferring criminal funds obtained through running illegal poker games in Cardiff , Wales. Noor Rassam and Panayiotis Karayiannis were found to have run illegal poker games from an upstairs room within a unit on an industrial estate in Splott between August 2022 and February 2024."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Two sentenced over illegal poker operation in the UK",
+            "item": "https://cryptocasinomedia.com/press-releases/two-sentenced-over-illegal-poker-operation-in-the-uk-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45903832",
+    "slug": "two-sentenced-over-illegal-poker-operation-in-the-uk-2026",
+    "title": "Two sentenced over illegal poker operation in the UK",
+    "publishedAt": "2026-10-06T18:07:29Z",
+    "modifiedAt": "2026-10-06T18:07:29Z",
+    "dateline": "2026-10-06 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/two-sentenced-over-illegal-poker-operation-in-the-uk",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/c70a16f9-01a6-457a-931e-39d0fab75f4d.jpg?v=3",
+    "excerpt": "The Gambling Commission collaborated with police on an operation that uncovered a unit furnished with six poker tables and a spinning prize wheel.",
+    "lede": "The Gambling Commission collaborated with police on an operation that uncovered a unit furnished with six poker tables and a spinning prize wheel.",
+    "body": [
+      "The Gambling Commission collaborated with police on an operation that uncovered a unit furnished with six poker tables and a spinning prize wheel.",
+      "UK.- Two men have received suspended prison sentences for possessing and transferring criminal funds obtained through running illegal poker games in Cardiff , Wales. Noor Rassam and Panayiotis Karayiannis were found to have run illegal poker games from an upstairs room within a unit on an industrial estate in Splott between August 2022 and February 2024.",
+      "As reported by the British Gambling Commission, the premises had been fitted out with six poker tables, a spinning prize wheel , seating areas, and fridges stocked with drinks and snacks. In February 2024, officers from Tarian, the Regional Organised Crime Unit (ROCU) working alongside the Gambling Commission, HMRC and Cardiff Council’s Licensing Department, executed warrants at the industrial unit, as well as residential and business addresses linked to the two men.",
+      "Rassam, 29, from Pentwyn, Cardiff, and Karayiannis, 30, from Pontprennau, Cardiff, were sentenced to three years in prison, suspended for three years. Both men admitted to possessing criminal property, contrary to the Proceeds of Crime Act 2002 and transferring criminal property, contrary to the Proceeds of Crime Act 2002. A Proceeds of Crime Act hearing has been set for the 9 April 2027.",
+      "Sue Young , Gambling Commission Executive Director of Operations, said: “This case emerged after we received information about an illegal gambling den. The message is clear – if you run an illegal casino, there will be a tip-off, you will be caught, and there will be significant consequences. “We will continue to work with partners and take action against those who run illegal gambling operations in Great Britain.”",
+      "Detective Constable Charles Lan , of Tarian ROCU, said: “These two men operated an illegal gambling business for their own financial gain, generating substantial profits which were never declared for tax purposes and ultimately came at the expense of the wider public. Their criminal enterprise provided them with significant personal benefits, funding a lavish lifestyle that included foreign holidays and other high-value spending."
+    ]
+  }
+}

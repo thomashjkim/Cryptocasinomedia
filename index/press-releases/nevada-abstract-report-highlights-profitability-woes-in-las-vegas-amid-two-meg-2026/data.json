@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-abstract-report-highlights-profitability-woes-in-las-vegas-amid-two-meg-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-abstract-report-highlights-profitability-woes-in-las-vegas-amid-two-meg-2026/data.json",
+  "title": "Nevada abstract report highlights profitability woes in Las Vegas amid two megadeals — CryptoCasinoMedia",
+  "description": "The saying is that the house always wins, but that wasn’t the case for Las Vegas casinos in FY25.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/Las-Vegas-new-2_WWA7GP-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-abstract-report-highlights-profitability-woes-in-las-vegas-amid-two-meg-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada abstract report highlights profitability woes in Las Vegas amid two megadeals",
+        "description": "The saying is that the house always wins, but that wasn’t the case for Las Vegas casinos in FY25.",
+        "datePublished": "2026-06-13T00:21:09Z",
+        "dateModified": "2026-06-13T00:21:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-abstract-report-highlights-profitability-woes-in-las-vegas-amid-two-meg-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/Las-Vegas-new-2_WWA7GP-scaled.jpg?v=3",
+          "caption": "Nevada abstract report highlights profitability woes in Las Vegas amid two megadeals",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "At the moment, there are two massive gaming acquisitions hanging in the balance, both of which could reshape the Las Vegas casino industry. But the latest profit report from the state regulator is perhaps an ominous sign for potential buyers, especially on the Strip. In May, Golden Nugget Casinos owner Tilman Fertitta paid $31 per share in a deal to acquire Caesars Entertainment that included nearly $12 billion in assumed debt. Caesars’ stock has plummeted from highs of over $100 in 2021, but the billionaire entertainment mogul is confident he can unlock the operator’s broad-market potential. That deal was followed soon after by a takeover offer from MGM Resorts’ largest shareholder Barry Diller that valued the business at $18 billion, nearly identical to Fertitta’s $17.6 billion all-in price for Caesars. In Diller’s case, the media tycoon is enamoured with MGM’s physical assets in a world of digital and AI-related hype. Neither deal is finalised – Caesars’ go-shop period runs through 11 July and Diller’s offer is just that. In the meantime, on Wednesday, the Nevada Gaming Control Board released its annual abstract report for fiscal year 2025 , which compiles key financial performance data from all 305 state licensees that grossed at least $1 million in gross gaming revenue for the fiscal year. Although the data is nearly a year old by now, it shows how acutely the market felt the effects of a downturn following multiple years of performance post-Covid. For the period ended 30 June 2025, Las Vegas Strip casinos’ combined net profits plummeted 81% year-over-year to $154.2 million, out of total revenue of $21 billion (-4% YoY). With a combined gaming revenue of $5.5 billion, the Strip turned just 2.8% of gaming revenue and 0.7% of total revenue into profits. The NGCB’s report of the Strip included 51 licensees that grossed more than $1 million in GGR during the period. Combined total liabilities, including long-term debt, were $50.7 billion for the group, and there were more than $2.2 billion in interest expenses for the fiscal year. Two statistics offered by the board – average return on invested capital and return on average assets – were both below 4%.",
+        "dateline": "2026-06-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At the moment, there are two massive gaming acquisitions hanging in the balance, both of which could reshape the Las Vegas casino industry. But the latest profit report from the state regulator is perhaps an ominous sign for potential buyers, especially on the Strip."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In May, Golden Nugget Casinos owner Tilman Fertitta paid $31 per share in a deal to acquire Caesars Entertainment that included nearly $12 billion in assumed debt. Caesars’ stock has plummeted from highs of over $100 in 2021, but the billionaire entertainment mogul is confident he can unlock the operator’s broad-market potential."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada abstract report highlights profitability woes in Las Vegas amid two megadeals",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-abstract-report-highlights-profitability-woes-in-las-vegas-amid-two-meg-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89392840",
+    "slug": "nevada-abstract-report-highlights-profitability-woes-in-las-vegas-amid-two-meg-2026",
+    "title": "Nevada abstract report highlights profitability woes in Las Vegas amid two megadeals",
+    "publishedAt": "2026-06-13T00:21:09Z",
+    "modifiedAt": "2026-06-13T00:21:09Z",
+    "dateline": "2026-06-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/full-year-results/las-vegas-casino-profits-fy25/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/Las-Vegas-new-2_WWA7GP-scaled.jpg?v=3",
+    "excerpt": "The saying is that the house always wins, but that wasn’t the case for Las Vegas casinos in FY25.",
+    "lede": "At the moment, there are two massive gaming acquisitions hanging in the balance, both of which could reshape the Las Vegas casino industry. But the latest profit report from the state regulator is perhaps an ominous sign for potential buyers, especially on the Strip.",
+    "body": [
+      "At the moment, there are two massive gaming acquisitions hanging in the balance, both of which could reshape the Las Vegas casino industry. But the latest profit report from the state regulator is perhaps an ominous sign for potential buyers, especially on the Strip.",
+      "In May, Golden Nugget Casinos owner Tilman Fertitta paid $31 per share in a deal to acquire Caesars Entertainment that included nearly $12 billion in assumed debt. Caesars’ stock has plummeted from highs of over $100 in 2021, but the billionaire entertainment mogul is confident he can unlock the operator’s broad-market potential.",
+      "That deal was followed soon after by a takeover offer from MGM Resorts’ largest shareholder Barry Diller that valued the business at $18 billion, nearly identical to Fertitta’s $17.6 billion all-in price for Caesars. In Diller’s case, the media tycoon is enamoured with MGM’s physical assets in a world of digital and AI-related hype. Neither deal is finalised – Caesars’ go-shop period runs through 11 July and Diller’s offer is just that.",
+      "In the meantime, on Wednesday, the Nevada Gaming Control Board released its annual abstract report for fiscal year 2025 , which compiles key financial performance data from all 305 state licensees that grossed at least $1 million in gross gaming revenue for the fiscal year. Although the data is nearly a year old by now, it shows how acutely the market felt the effects of a downturn following multiple years of performance post-Covid.",
+      "For the period ended 30 June 2025, Las Vegas Strip casinos’ combined net profits plummeted 81% year-over-year to $154.2 million, out of total revenue of $21 billion (-4% YoY). With a combined gaming revenue of $5.5 billion, the Strip turned just 2.8% of gaming revenue and 0.7% of total revenue into profits.",
+      "The NGCB’s report of the Strip included 51 licensees that grossed more than $1 million in GGR during the period. Combined total liabilities, including long-term debt, were $50.7 billion for the group, and there were more than $2.2 billion in interest expenses for the fiscal year. Two statistics offered by the board – average return on invested capital and return on average assets – were both below 4%."
+    ]
+  }
+}

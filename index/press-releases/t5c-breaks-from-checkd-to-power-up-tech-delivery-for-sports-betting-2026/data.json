@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/t5c-breaks-from-checkd-to-power-up-tech-delivery-for-sports-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/t5c-breaks-from-checkd-to-power-up-tech-delivery-for-sports-betting-2026/data.json",
+  "title": "T5C breaks from Checkd to power-up tech delivery for sports betting — CryptoCasinoMedia",
+  "description": "T5C has established itself as a standalone sports betting technology brand, with the aim to become the best and most trusted delivery partner for all types of operators and projects. Launched in July 2026, it marks the next evolution of the technology studio, ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Screenshot-2026-07-08-at-10.41.31.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/t5c-breaks-from-checkd-to-power-up-tech-delivery-for-sports-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "T5C breaks from Checkd to power-up tech delivery for sports betting",
+        "description": "T5C has established itself as a standalone sports betting technology brand, with the aim to become the best and most trusted delivery partner for all types of operators and projects. Launched in July 2026, it marks the next evolution of the technology studio, ",
+        "datePublished": "2026-07-08T09:44:55Z",
+        "dateModified": "2026-07-08T09:44:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/t5c-breaks-from-checkd-to-power-up-tech-delivery-for-sports-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Screenshot-2026-07-08-at-10.41.31.jpg?v=3",
+          "caption": "T5C breaks from Checkd to power-up tech delivery for sports betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "T5C has established itself as a standalone sports betting technology brand, with the aim to become the best and most trusted delivery partner for all types of operators and projects. Launched in July 2026, it marks the next evolution of the technology studio, which was initially established as the technology development unit of Checkd Group, formerly known as Checkd Dev. With an industry track record of 17 years, the group behind T5C was responsible for the tech infrastructure that helped underpin the growth of Checkd Group, enabling the group to become one of igaming’s leading affiliates, dominating audience engagement and delivery across multiple social media channels. Beginning its independence, T5C will focus exclusively on providing technology solutions to the wider betting sector by helping operators streamline product development, optimise technical resources and accelerate the deployment of more optimal betting experiences. For partners, T5C aims to lead on the key integrations and the design of proprietary widgets, smart accas, bet builders, automated advertising units, affiliate products, smart bots, web and microsites as well as tailored free-to-play games. Reinforcing the launch, three of T5C’s intelligent betting products will be rolled out to Betfred, marking a significant milestone for the newly fledged company.",
+        "dateline": "2026-07-08 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "T5C has established itself as a standalone sports betting technology brand, with the aim to become the best and most trusted delivery partner for all types of operators and projects."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Launched in July 2026, it marks the next evolution of the technology studio, which was initially established as the technology development unit of Checkd Group, formerly known as Checkd Dev."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "T5C breaks from Checkd to power-up tech delivery for sports betting",
+            "item": "https://cryptocasinomedia.com/press-releases/t5c-breaks-from-checkd-to-power-up-tech-delivery-for-sports-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97567233",
+    "slug": "t5c-breaks-from-checkd-to-power-up-tech-delivery-for-sports-betting-2026",
+    "title": "T5C breaks from Checkd to power-up tech delivery for sports betting",
+    "publishedAt": "2026-07-08T09:44:55Z",
+    "modifiedAt": "2026-07-08T09:44:55Z",
+    "dateline": "2026-07-08 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/08/t5c-checkd-patton/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Screenshot-2026-07-08-at-10.41.31.jpg?v=3",
+    "excerpt": "T5C has established itself as a standalone sports betting technology brand, with the aim to become the best and most trusted delivery partner for all types of operators and projects. Launched in July 2026, it marks the next evolution of the technology studio, ",
+    "lede": "T5C has established itself as a standalone sports betting technology brand, with the aim to become the best and most trusted delivery partner for all types of operators and projects.",
+    "body": [
+      "T5C has established itself as a standalone sports betting technology brand, with the aim to become the best and most trusted delivery partner for all types of operators and projects.",
+      "Launched in July 2026, it marks the next evolution of the technology studio, which was initially established as the technology development unit of Checkd Group, formerly known as Checkd Dev.",
+      "With an industry track record of 17 years, the group behind T5C was responsible for the tech infrastructure that helped underpin the growth of Checkd Group, enabling the group to become one of igaming’s leading affiliates, dominating audience engagement and delivery across multiple social media channels.",
+      "Beginning its independence, T5C will focus exclusively on providing technology solutions to the wider betting sector by helping operators streamline product development, optimise technical resources and accelerate the deployment of more optimal betting experiences.",
+      "For partners, T5C aims to lead on the key integrations and the design of proprietary widgets, smart accas, bet builders, automated advertising units, affiliate products, smart bots, web and microsites as well as tailored free-to-play games.",
+      "Reinforcing the launch, three of T5C’s intelligent betting products will be rolled out to Betfred, marking a significant milestone for the newly fledged company."
+    ]
+  }
+}

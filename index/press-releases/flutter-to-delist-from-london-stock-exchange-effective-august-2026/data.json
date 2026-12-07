@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-effective-august-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-effective-august-2026/data.json",
+  "title": "Flutter to delist from London Stock Exchange effective August 2026 — CryptoCasinoMedia",
+  "description": "Flutter’s delisting from LSE supports a wider trend of companies moving away from UK exchanges, to access better liquidity in the US.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/Flutter-NYSE_2WFCHWD-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-effective-august-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter to delist from London Stock Exchange effective August 2026",
+        "description": "Flutter’s delisting from LSE supports a wider trend of companies moving away from UK exchanges, to access better liquidity in the US.",
+        "datePublished": "2026-06-12T10:40:04Z",
+        "dateModified": "2026-06-12T10:40:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-effective-august-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/Flutter-NYSE_2WFCHWD-scaled.jpg?v=3",
+          "caption": "Flutter to delist from London Stock Exchange effective August 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Flutter Entertainment today announced its intention to delist its ordinary shares from the London Stock Exchange (LSE). This will become effective at 8.00am (London time) on 3 August. Despite the move, the company’s shares will continue to be listed and traded on the New York Stock Exchange (NYSE) under the ticker symbol FLUT. The operator said its decision to withdraw from the LSE followed a detailed review of Flutter’s listing arrangements, which were initially highlighted in the group’s Q1 results released on 7 May . Flutter attributed the move to persistently low trading volumes on the LSE and the growing cost, regulatory and administrative complexities associated with maintaining a dual listing. As per UK regulatory requirements, Flutter has filed an application with the Financial Conduct Authority (FCA) to cancel its listing on the Official List and requested the LSE to remove the company’s shares from its main market. The formal timetable requires a minimum 20 business days’ notice prior to delisting, with the final trading day on the LSE scheduled for Friday, 31 July 2026.",
+        "dateline": "2026-06-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter Entertainment today announced its intention to delist its ordinary shares from the London Stock Exchange (LSE). This will become effective at 8.00am (London time) on 3 August."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Despite the move, the company’s shares will continue to be listed and traded on the New York Stock Exchange (NYSE) under the ticker symbol FLUT."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter to delist from London Stock Exchange effective August 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-effective-august-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88216550",
+    "slug": "flutter-to-delist-from-london-stock-exchange-effective-august-2026",
+    "title": "Flutter to delist from London Stock Exchange effective August 2026",
+    "publishedAt": "2026-06-12T10:40:04Z",
+    "modifiedAt": "2026-06-12T10:40:04Z",
+    "dateline": "2026-06-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/flutter-exit-london-stock-exchange-listing-effective-august/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/Flutter-NYSE_2WFCHWD-scaled.jpg?v=3",
+    "excerpt": "Flutter’s delisting from LSE supports a wider trend of companies moving away from UK exchanges, to access better liquidity in the US.",
+    "lede": "Flutter Entertainment today announced its intention to delist its ordinary shares from the London Stock Exchange (LSE). This will become effective at 8.00am (London time) on 3 August.",
+    "body": [
+      "Flutter Entertainment today announced its intention to delist its ordinary shares from the London Stock Exchange (LSE). This will become effective at 8.00am (London time) on 3 August.",
+      "Despite the move, the company’s shares will continue to be listed and traded on the New York Stock Exchange (NYSE) under the ticker symbol FLUT.",
+      "The operator said its decision to withdraw from the LSE followed a detailed review of Flutter’s listing arrangements, which were initially highlighted in the group’s Q1 results released on 7 May .",
+      "Flutter attributed the move to persistently low trading volumes on the LSE and the growing cost, regulatory and administrative complexities associated with maintaining a dual listing.",
+      "As per UK regulatory requirements, Flutter has filed an application with the Financial Conduct Authority (FCA) to cancel its listing on the Official List and requested the LSE to remove the company’s shares from its main market.",
+      "The formal timetable requires a minimum 20 business days’ notice prior to delisting, with the final trading day on the LSE scheduled for Friday, 31 July 2026."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazils-betting-ads-to-come-with-new-tobacco-style-warnings-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazils-betting-ads-to-come-with-new-tobacco-style-warnings-2026/data.json",
+  "title": "Brazil’s betting ads to come with new tobacco-style warnings — CryptoCasinoMedia",
+  "description": "Dario Durigan states that advertisements will be accompanied by warnings from the ministry, such as “betting makes you lose money”.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/dario-durigan.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazils-betting-ads-to-come-with-new-tobacco-style-warnings-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil’s betting ads to come with new tobacco-style warnings",
+        "description": "Dario Durigan states that advertisements will be accompanied by warnings from the ministry, such as “betting makes you lose money”.",
+        "datePublished": "2026-07-10T09:00:13Z",
+        "dateModified": "2026-07-10T09:00:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazils-betting-ads-to-come-with-new-tobacco-style-warnings-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/dario-durigan.jpg?v=3",
+          "caption": "Brazil’s betting ads to come with new tobacco-style warnings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Brazil Minister of Finance Dario Durigan stated on Thursday that new rules regarding advertising for betting companies will be published on Friday. The government previously announced, in late June, that it would implement changes to how these betting companies advertise. On Thursday, Durigan stated that one of the ordinances to be published on Friday will mandate that all betting advertisements include a warning from the Ministry of Finance, similar to the warnings found on cigarette and alcohol advertisements. The advertisements will be accompanied by Ministry of Finance warnings, such as: According to g1 , another ordinance – issued jointly with the Ministry of Justice – will introduce measures countering illegal betting operators. Dario Durigan emphasised that media outlets are prohibited from advertising companies not authorised to operate in the market. “We are imposing restrictions on betting advertisements in the country,” Durigan said. “I don’t need to state – as it goes without saying – that we have zero tolerance for illegal operators. Therefore, illegal betting operations are not authorised in any way, and neither advertisers nor media outlets are permitted to run any advertising involving a company not authorised to operate in the market.” Under these ordinances, Durigan noted, companies are prohibited from creating a sense of urgency, presenting betting as an investment or financial solution, showcasing winnings or prize histories as incentives, or misleading consumers.",
+        "dateline": "2026-07-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil Minister of Finance Dario Durigan stated on Thursday that new rules regarding advertising for betting companies will be published on Friday. The government previously announced, in late June, that it would implement changes to how these betting companies advertise."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Thursday, Durigan stated that one of the ordinances to be published on Friday will mandate that all betting advertisements include a warning from the Ministry of Finance, similar to the warnings found on cigarette and alcohol advertisements."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil’s betting ads to come with new tobacco-style warnings",
+            "item": "https://cryptocasinomedia.com/press-releases/brazils-betting-ads-to-come-with-new-tobacco-style-warnings-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4708153",
+    "slug": "brazils-betting-ads-to-come-with-new-tobacco-style-warnings-2026",
+    "title": "Brazil’s betting ads to come with new tobacco-style warnings",
+    "publishedAt": "2026-07-10T09:00:13Z",
+    "modifiedAt": "2026-07-10T09:00:13Z",
+    "dateline": "2026-07-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/marketing-regulation/brazil-ministry-of-finance-new-betting-advertising-rules/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/dario-durigan.jpg?v=3",
+    "excerpt": "Dario Durigan states that advertisements will be accompanied by warnings from the ministry, such as “betting makes you lose money”.",
+    "lede": "Brazil Minister of Finance Dario Durigan stated on Thursday that new rules regarding advertising for betting companies will be published on Friday. The government previously announced, in late June, that it would implement changes to how these betting companies advertise.",
+    "body": [
+      "Brazil Minister of Finance Dario Durigan stated on Thursday that new rules regarding advertising for betting companies will be published on Friday. The government previously announced, in late June, that it would implement changes to how these betting companies advertise.",
+      "On Thursday, Durigan stated that one of the ordinances to be published on Friday will mandate that all betting advertisements include a warning from the Ministry of Finance, similar to the warnings found on cigarette and alcohol advertisements.",
+      "The advertisements will be accompanied by Ministry of Finance warnings, such as:",
+      "According to g1 , another ordinance – issued jointly with the Ministry of Justice – will introduce measures countering illegal betting operators. Dario Durigan emphasised that media outlets are prohibited from advertising companies not authorised to operate in the market.",
+      "“We are imposing restrictions on betting advertisements in the country,” Durigan said. “I don’t need to state – as it goes without saying – that we have zero tolerance for illegal operators. Therefore, illegal betting operations are not authorised in any way, and neither advertisers nor media outlets are permitted to run any advertising involving a company not authorised to operate in the market.”",
+      "Under these ordinances, Durigan noted, companies are prohibited from creating a sense of urgency, presenting betting as an investment or financial solution, showcasing winnings or prize histories as incentives, or misleading consumers."
+    ]
+  }
+}

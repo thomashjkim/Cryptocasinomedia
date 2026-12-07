@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/data.json",
+  "title": "Illinois Bill Seeks to Repeal Per-Bet Sports Betting Tax as Wager Counts Fall for Four Straight Months — CryptoCasinoMedia",
+  "description": "Illinois lawmakers are aiming to repeal Illinois ‘ per-wager tax as sportsbooks processed 27.6 million fewer bets between September and December. Rep. Daniel Didech has filed House Bill 5143, which would repeal Illinois’ per-bet sportsbook tax — $0.25 on the f",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/wrigley-field-chicago-sports-betting-110783.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illinois Bill Seeks to Repeal Per-Bet Sports Betting Tax as Wager Counts Fall for Four Straight Months",
+        "description": "Illinois lawmakers are aiming to repeal Illinois ‘ per-wager tax as sportsbooks processed 27.6 million fewer bets between September and December. Rep. Daniel Didech has filed House Bill 5143, which would repeal Illinois’ per-bet sportsbook tax — $0.25 on the f",
+        "datePublished": "2026-02-11T14:51:10Z",
+        "dateModified": "2026-02-11T14:51:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/wrigley-field-chicago-sports-betting-110783.jpg?v=3",
+          "caption": "Illinois Bill Seeks to Repeal Per-Bet Sports Betting Tax as Wager Counts Fall for Four Straight Months",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Illinois lawmakers are aiming to repeal Illinois ‘ per-wager tax as sportsbooks processed 27.6 million fewer bets between September and December. Rep. Daniel Didech has filed House Bill 5143, which would repeal Illinois’ per-bet sportsbook tax — $0.25 on the first 20 million wagers and $0.50 thereafter. The bill comes as official data show ticket counts declining even when handle remains resilient, indicating bettors are placing fewer but larger wagers to offset rising costs. Figures from the Illinois Gaming Board illustrate the shift across four straight months. Since September, total wagers in Illinois have fallen sharply year over year, with the four months representing the clearest sustained decline since sports betting launched in the state. Combined, the four months account for roughly 27.6 million fewer wagers placed than the same period a year earlier. For the entirety of 2025, bets were down about 4.1% statewide, making Illinois one of the few major regulated markets to post a sustained decline in participation. The slowdown is already hitting state finances. Industry estimates show the wagering shortfall translated into roughly $6.9 million less tax revenue than expected over the four-month stretch, the opposite of what the per-wager tax was intended to do.",
+        "dateline": "2026-02-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Illinois lawmakers are aiming to repeal Illinois ‘ per-wager tax as sportsbooks processed 27.6 million fewer bets between September and December."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rep. Daniel Didech has filed House Bill 5143, which would repeal Illinois’ per-bet sportsbook tax — $0.25 on the first 20 million wagers and $0.50 thereafter. The bill comes as official data show ticket counts declining even when handle remains resilient, indicating bettors are placing fewer but larger wagers to offset rising costs."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illinois Bill Seeks to Repeal Per-Bet Sports Betting Tax as Wager Counts Fall for Four Straight Months",
+            "item": "https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35760068",
+    "slug": "illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026",
+    "title": "Illinois Bill Seeks to Repeal Per-Bet Sports Betting Tax as Wager Counts Fall for Four Straight Months",
+    "publishedAt": "2026-02-11T14:51:10Z",
+    "modifiedAt": "2026-02-11T14:51:10Z",
+    "dateline": "2026-02-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110781/illinois-repeal-per-bet-tax-wagers-decline-hb5143",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/wrigley-field-chicago-sports-betting-110783.jpg?v=3",
+    "excerpt": "Illinois lawmakers are aiming to repeal Illinois ‘ per-wager tax as sportsbooks processed 27.6 million fewer bets between September and December. Rep. Daniel Didech has filed House Bill 5143, which would repeal Illinois’ per-bet sportsbook tax — $0.25 on the f",
+    "lede": "Illinois lawmakers are aiming to repeal Illinois ‘ per-wager tax as sportsbooks processed 27.6 million fewer bets between September and December.",
+    "body": [
+      "Illinois lawmakers are aiming to repeal Illinois ‘ per-wager tax as sportsbooks processed 27.6 million fewer bets between September and December.",
+      "Rep. Daniel Didech has filed House Bill 5143, which would repeal Illinois’ per-bet sportsbook tax — $0.25 on the first 20 million wagers and $0.50 thereafter. The bill comes as official data show ticket counts declining even when handle remains resilient, indicating bettors are placing fewer but larger wagers to offset rising costs.",
+      "Figures from the Illinois Gaming Board illustrate the shift across four straight months.",
+      "Since September, total wagers in Illinois have fallen sharply year over year, with the four months representing the clearest sustained decline since sports betting launched in the state.",
+      "Combined, the four months account for roughly 27.6 million fewer wagers placed than the same period a year earlier. For the entirety of 2025, bets were down about 4.1% statewide, making Illinois one of the few major regulated markets to post a sustained decline in participation.",
+      "The slowdown is already hitting state finances. Industry estimates show the wagering shortfall translated into roughly $6.9 million less tax revenue than expected over the four-month stretch, the opposite of what the per-wager tax was intended to do."
+    ]
+  }
+}

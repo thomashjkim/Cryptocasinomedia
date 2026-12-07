@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-launches-global-prediction-markets-forum-to-confront-the-sectors-toughest-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-launches-global-prediction-markets-forum-to-confront-the-sectors-toughest-2026/data.json",
+  "title": "SBC launches Global Prediction Markets Forum to confront the sector’s toughest questions — CryptoCasinoMedia",
+  "description": "Prediction markets have gone from a niche curiosity to one of the most contested questions in global gambling. Are they a financial product, a betting product, or something regulators haven’t caught up to yet? SBC’s new Global Prediction Market Forum will brin",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Global-Prediction-Markets-Forum.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-launches-global-prediction-markets-forum-to-confront-the-sectors-toughest-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC launches Global Prediction Markets Forum to confront the sector’s toughest questions",
+        "description": "Prediction markets have gone from a niche curiosity to one of the most contested questions in global gambling. Are they a financial product, a betting product, or something regulators haven’t caught up to yet? SBC’s new Global Prediction Market Forum will brin",
+        "datePublished": "2026-09-02T08:29:09Z",
+        "dateModified": "2026-09-02T08:29:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-launches-global-prediction-markets-forum-to-confront-the-sectors-toughest-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Global-Prediction-Markets-Forum.jpg?v=3",
+          "caption": "SBC launches Global Prediction Markets Forum to confront the sector’s toughest questions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Prediction markets have gone from a niche curiosity to one of the most contested questions in global gambling. Are they a financial product, a betting product, or something regulators haven’t caught up to yet? SBC’s new Global Prediction Market Forum will bring the industry’s leading voices together to confront that question head-on, through a full-day conference programme in Lisbon. Taking place on Thursday, 1 October , at the Myriad Hotel in Lisbon, the standalone event will run alongside SBC Summit 2026 , providing a dedicated meeting point for stakeholders interested in the future of prediction markets. Bringing together operators, prediction market specialists, legal and regulatory experts and technology leaders, the educational programme will address the sector’s biggest challenges as it transitions from a predominantly American niche to a growing global opportunity. Sessions will examine evolving regulatory and legal frameworks, how prediction markets could translate to European audiences, the technical considerations of launching and integrating markets and the long-term future of the sector. “Prediction markets have quickly become one of the biggest talking points in the industry, but as with any sector moving at this pace, the opportunities come with a lot of questions,” said Rasmus Sojmark, CEO & Founder of SBC . “For operators considering entering the space, the question is how to do so effectively, safely and compliantly. That is the purpose of this forum: to bring newcomers and experts into the same room, tackle the questions and build a clearer understanding of where the sector is heading.”",
+        "dateline": "2026-09-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets have gone from a niche curiosity to one of the most contested questions in global gambling. Are they a financial product, a betting product, or something regulators haven’t caught up to yet? SBC’s new Global Prediction Market Forum will bring the industry’s leading voices together to confront that question head-on, through a full-day conference programme in Lisbon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place on Thursday, 1 October , at the Myriad Hotel in Lisbon, the standalone event will run alongside SBC Summit 2026 , providing a dedicated meeting point for stakeholders interested in the future of prediction markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC launches Global Prediction Markets Forum to confront the sector’s toughest questions",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-launches-global-prediction-markets-forum-to-confront-the-sectors-toughest-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80724786",
+    "slug": "sbc-launches-global-prediction-markets-forum-to-confront-the-sectors-toughest-2026",
+    "title": "SBC launches Global Prediction Markets Forum to confront the sector’s toughest questions",
+    "publishedAt": "2026-09-02T08:29:09Z",
+    "modifiedAt": "2026-09-02T08:29:09Z",
+    "dateline": "2026-09-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/09/02/sbc-prediction-markets-2/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Global-Prediction-Markets-Forum.jpg?v=3",
+    "excerpt": "Prediction markets have gone from a niche curiosity to one of the most contested questions in global gambling. Are they a financial product, a betting product, or something regulators haven’t caught up to yet? SBC’s new Global Prediction Market Forum will brin",
+    "lede": "Prediction markets have gone from a niche curiosity to one of the most contested questions in global gambling. Are they a financial product, a betting product, or something regulators haven’t caught up to yet? SBC’s new Global Prediction Market Forum will bring the industry’s leading voices together to confront that question head-on, through a full-day conference programme in Lisbon.",
+    "body": [
+      "Prediction markets have gone from a niche curiosity to one of the most contested questions in global gambling. Are they a financial product, a betting product, or something regulators haven’t caught up to yet? SBC’s new Global Prediction Market Forum will bring the industry’s leading voices together to confront that question head-on, through a full-day conference programme in Lisbon.",
+      "Taking place on Thursday, 1 October , at the Myriad Hotel in Lisbon, the standalone event will run alongside SBC Summit 2026 , providing a dedicated meeting point for stakeholders interested in the future of prediction markets.",
+      "Bringing together operators, prediction market specialists, legal and regulatory experts and technology leaders, the educational programme will address the sector’s biggest challenges as it transitions from a predominantly American niche to a growing global opportunity.",
+      "Sessions will examine evolving regulatory and legal frameworks, how prediction markets could translate to European audiences, the technical considerations of launching and integrating markets and the long-term future of the sector.",
+      "“Prediction markets have quickly become one of the biggest talking points in the industry, but as with any sector moving at this pace, the opportunities come with a lot of questions,” said Rasmus Sojmark, CEO & Founder of SBC .",
+      "“For operators considering entering the space, the question is how to do so effectively, safely and compliantly. That is the purpose of this forum: to bring newcomers and experts into the same room, tackle the questions and build a clearer understanding of where the sector is heading.”"
+    ]
+  }
+}

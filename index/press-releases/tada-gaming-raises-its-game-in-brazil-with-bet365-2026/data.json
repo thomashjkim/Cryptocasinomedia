@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tada-gaming-raises-its-game-in-brazil-with-bet365-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tada-gaming-raises-its-game-in-brazil-with-bet365-2026/data.json",
+  "title": "TaDa Gaming raises its game in Brazil with bet365 — CryptoCasinoMedia",
+  "description": "The deal brings TaDa’s portfolio of localised and certified content to bet365 customers.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/TaDa-Gaming-bet365.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tada-gaming-raises-its-game-in-brazil-with-bet365-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TaDa Gaming raises its game in Brazil with bet365",
+        "description": "The deal brings TaDa’s portfolio of localised and certified content to bet365 customers.",
+        "datePublished": "2026-09-03T11:41:34Z",
+        "dateModified": "2026-09-03T11:41:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tada-gaming-raises-its-game-in-brazil-with-bet365-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/TaDa-Gaming-bet365.jpg?v=3",
+          "caption": "TaDa Gaming raises its game in Brazil with bet365",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The deal brings TaDa’s portfolio of localised and certified content to bet365 customers. Press release.- TaDa Gaming has signed a new agreement with bet365 , expanding the reach of its high-performance casino content across Brazil’s evolving regulated market . The collaboration brings TaDa’s portfolio of expertly localised and certified content to bet365 customers, building on the provider’s presence and brand awareness across Latin America for innovative gameplay as well as its deep understanding of Brazilian player preferences. Distribution is through Light & Wonder, Inc. Both the Fortune Gems and Lucky slots series , specifically developed with Brazilian audiences in mind, have built a loyal following, strengthening TaDa’s local credentials. A recent addition, Fortune Garuda 500 , has demonstrated particularly strong momentum in Brazil. Its fast-paced gameplay, high-impact mechanics and localised approach exemplify TaDa’s strategy of combining global game development expertise with content designed to resonate in individual markets. TaDa’s work with streamers and influencers, including high-profile collaborations and celebrity-led content, has also helped change the narrative around how game providers communicate with players. Through connecting creators and gaming communities with its content development, TaDa has built a new route to retention that extends beyond traditional game promotion.",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal brings TaDa’s portfolio of localised and certified content to bet365 customers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- TaDa Gaming has signed a new agreement with bet365 , expanding the reach of its high-performance casino content across Brazil’s evolving regulated market ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TaDa Gaming raises its game in Brazil with bet365",
+            "item": "https://cryptocasinomedia.com/press-releases/tada-gaming-raises-its-game-in-brazil-with-bet365-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68190989",
+    "slug": "tada-gaming-raises-its-game-in-brazil-with-bet365-2026",
+    "title": "TaDa Gaming raises its game in Brazil with bet365",
+    "publishedAt": "2026-09-03T11:41:34Z",
+    "modifiedAt": "2026-09-03T11:41:34Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/tada-gaming-raises-its-game-in-brazil-with-bet365",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/TaDa-Gaming-bet365.jpg?v=3",
+    "excerpt": "The deal brings TaDa’s portfolio of localised and certified content to bet365 customers.",
+    "lede": "The deal brings TaDa’s portfolio of localised and certified content to bet365 customers.",
+    "body": [
+      "The deal brings TaDa’s portfolio of localised and certified content to bet365 customers.",
+      "Press release.- TaDa Gaming has signed a new agreement with bet365 , expanding the reach of its high-performance casino content across Brazil’s evolving regulated market .",
+      "The collaboration brings TaDa’s portfolio of expertly localised and certified content to bet365 customers, building on the provider’s presence and brand awareness across Latin America for innovative gameplay as well as its deep understanding of Brazilian player preferences. Distribution is through Light & Wonder, Inc.",
+      "Both the Fortune Gems and Lucky slots series , specifically developed with Brazilian audiences in mind, have built a loyal following, strengthening TaDa’s local credentials.",
+      "A recent addition, Fortune Garuda 500 , has demonstrated particularly strong momentum in Brazil. Its fast-paced gameplay, high-impact mechanics and localised approach exemplify TaDa’s strategy of combining global game development expertise with content designed to resonate in individual markets.",
+      "TaDa’s work with streamers and influencers, including high-profile collaborations and celebrity-led content, has also helped change the narrative around how game providers communicate with players. Through connecting creators and gaming communities with its content development, TaDa has built a new route to retention that extends beyond traditional game promotion."
+    ]
+  }
+}

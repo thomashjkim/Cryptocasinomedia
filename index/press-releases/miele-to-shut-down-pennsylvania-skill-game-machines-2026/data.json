@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/miele-to-shut-down-pennsylvania-skill-game-machines-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/miele-to-shut-down-pennsylvania-skill-game-machines-2026/data.json",
+  "title": "Miele to shut down Pennsylvania skill game machines — CryptoCasinoMedia",
+  "description": "Pennsylvania authorities warn that unplugging the devices may not be enough to avoid enforcement action.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/aa8650bb-4a55-4f87-950a-301138b27a96.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/miele-to-shut-down-pennsylvania-skill-game-machines-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Miele to shut down Pennsylvania skill game machines",
+        "description": "Pennsylvania authorities warn that unplugging the devices may not be enough to avoid enforcement action.",
+        "datePublished": "2026-10-01T13:06:40Z",
+        "dateModified": "2026-10-01T13:06:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/miele-to-shut-down-pennsylvania-skill-game-machines-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/aa8650bb-4a55-4f87-950a-301138b27a96.jpg?v=3",
+          "caption": "Miele to shut down Pennsylvania skill game machines",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Pennsylvania authorities warn that unplugging the devices may not be enough to avoid enforcement action. U.S.- Miele Manufacturing , one of the largest suppliers of skill-game machines in Pennsylvania , plans to stop operating its devices as the state prepares to enforce a Supreme Court ruling that classified the machines as gambling. The company has informed host businesses that its operating divisions will disable the machines during their next collection visit, ahead of the state’s October 13 enforcement deadline. Miele distributes Pennsylvania Skill cabinets across the state and works with Pace-O-Matic (POM) , which supplies the gaming software. Its affiliated companies, including Miele Amusements and Pennsylvania Amusements , also operate machines installed at businesses that are found in a variety of locations, including convenience stores, bars, restaurants and other small businesses. It remains unclear whether the equipment will also be removed from the businesses where it is currently installed. The Pennsylvania Attorney General Dave Sunday has warned business owners that inactive or unplugged machines could still result in enforcement measures and urged them to contact distributors to arrange for removal. The machines had been in a legal grey area for over a decade, but the Supreme Court has now ruled that skill game terminals constitute gambling , meaning they cannot operate under the existing framework. Republican Rep. Russ Diamond of Lebanon County has said that he is preparing legislation that would allow skill games in clubs , liquor-licensed restaurants and bars , and qualifying truck stops, with a maximum of five machines per location. The proposal would tax skill game revenue at 20 per cent while reducing the tax rate on casino slot machines and online casino games to 49.9 per cent.",
+        "dateline": "2026-10-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pennsylvania authorities warn that unplugging the devices may not be enough to avoid enforcement action."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Miele Manufacturing , one of the largest suppliers of skill-game machines in Pennsylvania , plans to stop operating its devices as the state prepares to enforce a Supreme Court ruling that classified the machines as gambling. The company has informed host businesses that its operating divisions will disable the machines during their next collection visit, ahead of the state’s October 13 enforcement deadline."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Miele to shut down Pennsylvania skill game machines",
+            "item": "https://cryptocasinomedia.com/press-releases/miele-to-shut-down-pennsylvania-skill-game-machines-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20218952",
+    "slug": "miele-to-shut-down-pennsylvania-skill-game-machines-2026",
+    "title": "Miele to shut down Pennsylvania skill game machines",
+    "publishedAt": "2026-10-01T13:06:40Z",
+    "modifiedAt": "2026-10-01T13:06:40Z",
+    "dateline": "2026-10-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pennsylvania-skill-games-miele-shutdown",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/aa8650bb-4a55-4f87-950a-301138b27a96.jpg?v=3",
+    "excerpt": "Pennsylvania authorities warn that unplugging the devices may not be enough to avoid enforcement action.",
+    "lede": "Pennsylvania authorities warn that unplugging the devices may not be enough to avoid enforcement action.",
+    "body": [
+      "Pennsylvania authorities warn that unplugging the devices may not be enough to avoid enforcement action.",
+      "U.S.- Miele Manufacturing , one of the largest suppliers of skill-game machines in Pennsylvania , plans to stop operating its devices as the state prepares to enforce a Supreme Court ruling that classified the machines as gambling. The company has informed host businesses that its operating divisions will disable the machines during their next collection visit, ahead of the state’s October 13 enforcement deadline.",
+      "Miele distributes Pennsylvania Skill cabinets across the state and works with Pace-O-Matic (POM) , which supplies the gaming software. Its affiliated companies, including Miele Amusements and Pennsylvania Amusements , also operate machines installed at businesses that are found in a variety of locations, including convenience stores, bars, restaurants and other small businesses.",
+      "It remains unclear whether the equipment will also be removed from the businesses where it is currently installed. The Pennsylvania Attorney General Dave Sunday has warned business owners that inactive or unplugged machines could still result in enforcement measures and urged them to contact distributors to arrange for removal.",
+      "The machines had been in a legal grey area for over a decade, but the Supreme Court has now ruled that skill game terminals constitute gambling , meaning they cannot operate under the existing framework.",
+      "Republican Rep. Russ Diamond of Lebanon County has said that he is preparing legislation that would allow skill games in clubs , liquor-licensed restaurants and bars , and qualifying truck stops, with a maximum of five machines per location. The proposal would tax skill game revenue at 20 per cent while reducing the tax rate on casino slot machines and online casino games to 49.9 per cent."
+    ]
+  }
+}

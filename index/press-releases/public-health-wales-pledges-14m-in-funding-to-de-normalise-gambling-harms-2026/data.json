@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/public-health-wales-pledges-14m-in-funding-to-de-normalise-gambling-harms-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/public-health-wales-pledges-14m-in-funding-to-de-normalise-gambling-harms-2026/data.json",
+  "title": "Public Health Wales pledges £1.4m in funding to ‘de-normalise’ gambling harms — CryptoCasinoMedia",
+  "description": "Funding will be split between various charities and NGOs providing support services, particularly for those working with higher-risk populations.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/catrin-ellis-xvw16l-b2uo-unsplash-1-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/public-health-wales-pledges-14m-in-funding-to-de-normalise-gambling-harms-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Public Health Wales pledges £1.4m in funding to ‘de-normalise’ gambling harms",
+        "description": "Funding will be split between various charities and NGOs providing support services, particularly for those working with higher-risk populations.",
+        "datePublished": "2026-07-28T10:43:33Z",
+        "dateModified": "2026-07-28T10:43:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/public-health-wales-pledges-14m-in-funding-to-de-normalise-gambling-harms-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/catrin-ellis-xvw16l-b2uo-unsplash-1-scaled.jpg?v=3",
+          "caption": "Public Health Wales pledges £1.4m in funding to ‘de-normalise’ gambling harms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Public Health Wales (PHW) has announced a new two-year funding initiative supporting community-led efforts, aimed at preventing gambling-related harms across Wales. The Gambling Harms Voluntary Sector Grant Fund will allocate up to £700,000 ($931,084) annually, with grants of up to £75,000 available per organisation per year. The funding programme , unveiled on 26 July, opens for applications from 31 August and will close on 19 October 2026. It will target voluntary, community and social enterprise organisations operating within Wales, with the Wales Council for Voluntary Action (WCVA) overseeing its administration. PHW said it would target specific public campaigns to alocate funding to, including those aimed at the ‘de-normalisation’ of harmful gambling behaviours and targeted prevention initiatives for higher-risk groups. Community outreach and support services for those impacted by others’ gambling and innovative approaches to gambling harm prevention, will also be eligible. PHW is also seeking groups working with higher-risk populations. These include people experiencing financial hardship, those involved with the criminal justice system and individuals affected by another person’s gambling,",
+        "dateline": "2026-07-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Public Health Wales (PHW) has announced a new two-year funding initiative supporting community-led efforts, aimed at preventing gambling-related harms across Wales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Harms Voluntary Sector Grant Fund will allocate up to £700,000 ($931,084) annually, with grants of up to £75,000 available per organisation per year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Public Health Wales pledges £1.4m in funding to ‘de-normalise’ gambling harms",
+            "item": "https://cryptocasinomedia.com/press-releases/public-health-wales-pledges-14m-in-funding-to-de-normalise-gambling-harms-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75949896",
+    "slug": "public-health-wales-pledges-14m-in-funding-to-de-normalise-gambling-harms-2026",
+    "title": "Public Health Wales pledges £1.4m in funding to ‘de-normalise’ gambling harms",
+    "publishedAt": "2026-07-28T10:43:33Z",
+    "modifiedAt": "2026-07-28T10:43:33Z",
+    "dateline": "2026-07-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/wales-launch-1-4m-grants-programme-tackle-gambling-related-harms/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/catrin-ellis-xvw16l-b2uo-unsplash-1-scaled.jpg?v=3",
+    "excerpt": "Funding will be split between various charities and NGOs providing support services, particularly for those working with higher-risk populations.",
+    "lede": "Public Health Wales (PHW) has announced a new two-year funding initiative supporting community-led efforts, aimed at preventing gambling-related harms across Wales.",
+    "body": [
+      "Public Health Wales (PHW) has announced a new two-year funding initiative supporting community-led efforts, aimed at preventing gambling-related harms across Wales.",
+      "The Gambling Harms Voluntary Sector Grant Fund will allocate up to £700,000 ($931,084) annually, with grants of up to £75,000 available per organisation per year.",
+      "The funding programme , unveiled on 26 July, opens for applications from 31 August and will close on 19 October 2026.",
+      "It will target voluntary, community and social enterprise organisations operating within Wales, with the Wales Council for Voluntary Action (WCVA) overseeing its administration.",
+      "PHW said it would target specific public campaigns to alocate funding to, including those aimed at the ‘de-normalisation’ of harmful gambling behaviours and targeted prevention initiatives for higher-risk groups.",
+      "Community outreach and support services for those impacted by others’ gambling and innovative approaches to gambling harm prevention, will also be eligible. PHW is also seeking groups working with higher-risk populations. These include people experiencing financial hardship, those involved with the criminal justice system and individuals affected by another person’s gambling,"
+    ]
+  }
+}

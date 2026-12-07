@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/data.json",
+  "title": "Stakelogic BV to pay £122,835 following slot game timing breaches — CryptoCasinoMedia",
+  "description": "The settlement comes after the software provider self-reported one of its own slot games, Tiger Temple 88.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/03/Gambling-Commission.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Stakelogic BV to pay £122,835 following slot game timing breaches",
+        "description": "The settlement comes after the software provider self-reported one of its own slot games, Tiger Temple 88.",
+        "datePublished": "2026-06-25T11:38:28Z",
+        "dateModified": "2026-06-25T11:38:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/03/Gambling-Commission.jpg?v=3",
+          "caption": "Stakelogic BV to pay £122,835 following slot game timing breaches",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Stakelogic BV agreed to a regulatory settlement with the UK Gambling Commission on Thursday , after an investigation found a number of its online slot games ran faster than permitted under the Commission’s technical standards. The settlement stands at £122,835 ($161,725). The case began when Stakelogic, a software provider, self-reported that one of its slot games, Tiger Temple 88, operated with a faster cycle time than allowed. Specifically, the game ran with a 1.97-second gap between the start of one game cycle and the next, breaching the Commission’s Responsible Product Design Remote Technical Standard (RTS) 14D. This standard requires a minimum interval of 2.5 seconds from the initiation of one game cycle until the next can start. Following this disclosure, the Gambling Commission requested further information. Stakelogic subsequently retested its entire portfolio available to UK players and found that an additional 15 games also failed to meet the required minimum cycle time. The shortfall in these games ranged from as little as 0.001 seconds to 0.675 seconds below the 2.5-second requirement. Many of these were less than 42 milliseconds (0.042 seconds) beneath the standard limit. Non-compliance was identified over varying timeframes, with Tiger Temple 88 running faster than permitted only between 28 May 2025 and 30 May 2025. The other titles failed the standard intermittently between 31 October 2021 and 30 October 2025.",
+        "dateline": "2026-06-25 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stakelogic BV agreed to a regulatory settlement with the UK Gambling Commission on Thursday , after an investigation found a number of its online slot games ran faster than permitted under the Commission’s technical standards. The settlement stands at £122,835 ($161,725)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The case began when Stakelogic, a software provider, self-reported that one of its slot games, Tiger Temple 88, operated with a faster cycle time than allowed. Specifically, the game ran with a 1.97-second gap between the start of one game cycle and the next, breaching the Commission’s Responsible Product Design Remote Technical Standard (RTS) 14D."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Stakelogic BV to pay £122,835 following slot game timing breaches",
+            "item": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76608489",
+    "slug": "stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026",
+    "title": "Stakelogic BV to pay £122,835 following slot game timing breaches",
+    "publishedAt": "2026-06-25T11:38:28Z",
+    "modifiedAt": "2026-06-25T11:38:28Z",
+    "dateline": "2026-06-25 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/stakelogic-bv-penalty-slot-game-timing-breaches/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/03/Gambling-Commission.jpg?v=3",
+    "excerpt": "The settlement comes after the software provider self-reported one of its own slot games, Tiger Temple 88.",
+    "lede": "Stakelogic BV agreed to a regulatory settlement with the UK Gambling Commission on Thursday , after an investigation found a number of its online slot games ran faster than permitted under the Commission’s technical standards. The settlement stands at £122,835 ($161,725).",
+    "body": [
+      "Stakelogic BV agreed to a regulatory settlement with the UK Gambling Commission on Thursday , after an investigation found a number of its online slot games ran faster than permitted under the Commission’s technical standards. The settlement stands at £122,835 ($161,725).",
+      "The case began when Stakelogic, a software provider, self-reported that one of its slot games, Tiger Temple 88, operated with a faster cycle time than allowed. Specifically, the game ran with a 1.97-second gap between the start of one game cycle and the next, breaching the Commission’s Responsible Product Design Remote Technical Standard (RTS) 14D.",
+      "This standard requires a minimum interval of 2.5 seconds from the initiation of one game cycle until the next can start.",
+      "Following this disclosure, the Gambling Commission requested further information. Stakelogic subsequently retested its entire portfolio available to UK players and found that an additional 15 games also failed to meet the required minimum cycle time.",
+      "The shortfall in these games ranged from as little as 0.001 seconds to 0.675 seconds below the 2.5-second requirement. Many of these were less than 42 milliseconds (0.042 seconds) beneath the standard limit.",
+      "Non-compliance was identified over varying timeframes, with Tiger Temple 88 running faster than permitted only between 28 May 2025 and 30 May 2025. The other titles failed the standard intermittently between 31 October 2021 and 30 October 2025."
+    ]
+  }
+}

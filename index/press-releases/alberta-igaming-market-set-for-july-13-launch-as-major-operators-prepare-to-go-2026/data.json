@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alberta-igaming-market-set-for-july-13-launch-as-major-operators-prepare-to-go-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alberta-igaming-market-set-for-july-13-launch-as-major-operators-prepare-to-go-2026/data.json",
+  "title": "Alberta iGaming Market Set for July 13 Launch as Major Operators Prepare to Go Live — CryptoCasinoMedia",
+  "description": "Some of North America’s biggest betting brands are preparing to enter Alberta as the province launches its long-awaited regulated online gambling market on July 13. Alberta’s regulated online gambling market is finally set to open on July 13, making it the sec",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/calgary-skyline-alberta-igaming-market-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alberta-igaming-market-set-for-july-13-launch-as-major-operators-prepare-to-go-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alberta iGaming Market Set for July 13 Launch as Major Operators Prepare to Go Live",
+        "description": "Some of North America’s biggest betting brands are preparing to enter Alberta as the province launches its long-awaited regulated online gambling market on July 13. Alberta’s regulated online gambling market is finally set to open on July 13, making it the sec",
+        "datePublished": "2026-07-10T12:23:45Z",
+        "dateModified": "2026-07-10T12:23:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alberta-igaming-market-set-for-july-13-launch-as-major-operators-prepare-to-go-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/calgary-skyline-alberta-igaming-market-.jpg?v=3",
+          "caption": "Alberta iGaming Market Set for July 13 Launch as Major Operators Prepare to Go Live",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Some of North America’s biggest betting brands are preparing to enter Alberta as the province launches its long-awaited regulated online gambling market on July 13. Alberta’s regulated online gambling market is finally set to open on July 13, making it the second Canadian province after Ontario to introduce a competitive iGaming framework. In Canada, the term iGaming means both online sports betting and online casino gaming. The launch will eventually allow Albertans to choose from dozens of regulated online sportsbooks and casinos. Those include widely recognized brands such as FanDuel and DraftKings, as well as the province’s existing government-run platform, Play Alberta. The launch comes after years of policy discussions and months of preparation by regulators, operators and suppliers. While dozens of companies have secured registrations ahead of the opening date, only a portion is expected to go live on opening day. Several of the industry’s biggest brands, including FanDuel, DraftKings, BetMGM, Caesars, bet365 and BetRivers, have outlined plans to enter the market when it opens on Monday, pending regulatory approval. FanDuel announced this week that it intends to launch its Casino and Sportsbook products in the province. It also unveiled a series of local investments, including a C$50,000 donation to the A Dollar A Day Foundation and a C$30,000 contribution to the Canadian Red Cross’ Alberta Emergency Management Program.",
+        "dateline": "2026-07-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some of North America’s biggest betting brands are preparing to enter Alberta as the province launches its long-awaited regulated online gambling market on July 13."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta’s regulated online gambling market is finally set to open on July 13, making it the second Canadian province after Ontario to introduce a competitive iGaming framework. In Canada, the term iGaming means both online sports betting and online casino gaming."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alberta iGaming Market Set for July 13 Launch as Major Operators Prepare to Go Live",
+            "item": "https://cryptocasinomedia.com/press-releases/alberta-igaming-market-set-for-july-13-launch-as-major-operators-prepare-to-go-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15968416",
+    "slug": "alberta-igaming-market-set-for-july-13-launch-as-major-operators-prepare-to-go-2026",
+    "title": "Alberta iGaming Market Set for July 13 Launch as Major Operators Prepare to Go Live",
+    "publishedAt": "2026-07-10T12:23:45Z",
+    "modifiedAt": "2026-07-10T12:23:45Z",
+    "dateline": "2026-07-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/173407/alberta-igaming-market-launch-july-13-2",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/calgary-skyline-alberta-igaming-market-.jpg?v=3",
+    "excerpt": "Some of North America’s biggest betting brands are preparing to enter Alberta as the province launches its long-awaited regulated online gambling market on July 13. Alberta’s regulated online gambling market is finally set to open on July 13, making it the sec",
+    "lede": "Some of North America’s biggest betting brands are preparing to enter Alberta as the province launches its long-awaited regulated online gambling market on July 13.",
+    "body": [
+      "Some of North America’s biggest betting brands are preparing to enter Alberta as the province launches its long-awaited regulated online gambling market on July 13.",
+      "Alberta’s regulated online gambling market is finally set to open on July 13, making it the second Canadian province after Ontario to introduce a competitive iGaming framework. In Canada, the term iGaming means both online sports betting and online casino gaming.",
+      "The launch will eventually allow Albertans to choose from dozens of regulated online sportsbooks and casinos. Those include widely recognized brands such as FanDuel and DraftKings, as well as the province’s existing government-run platform, Play Alberta.",
+      "The launch comes after years of policy discussions and months of preparation by regulators, operators and suppliers. While dozens of companies have secured registrations ahead of the opening date, only a portion is expected to go live on opening day.",
+      "Several of the industry’s biggest brands, including FanDuel, DraftKings, BetMGM, Caesars, bet365 and BetRivers, have outlined plans to enter the market when it opens on Monday, pending regulatory approval.",
+      "FanDuel announced this week that it intends to launch its Casino and Sportsbook products in the province. It also unveiled a series of local investments, including a C$50,000 donation to the A Dollar A Day Foundation and a C$30,000 contribution to the Canadian Red Cross’ Alberta Emergency Management Program."
+    ]
+  }
+}

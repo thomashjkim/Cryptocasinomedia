@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/be-like-mike-jordan-mindset-leads-sportradar-draftkings-audience-evolution-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/be-like-mike-jordan-mindset-leads-sportradar-draftkings-audience-evolution-2026/data.json",
+  "title": "Be Like Mike! Jordan mindset leads Sportradar & DraftKings’ audience evolution — CryptoCasinoMedia",
+  "description": "Buzz words are nice, but the stakes are stacking up for sports, wagering and technology leaders as to who will dominate and commercialise future audiences. “Nothing is linear anymore. We must expect that sports live in a mixed environment. But there is now an ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Sportradar-SBC-Lisbon-Keynote-6abba058c252d.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/be-like-mike-jordan-mindset-leads-sportradar-draftkings-audience-evolution-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Be Like Mike! Jordan mindset leads Sportradar & DraftKings’ audience evolution",
+        "description": "Buzz words are nice, but the stakes are stacking up for sports, wagering and technology leaders as to who will dominate and commercialise future audiences. “Nothing is linear anymore. We must expect that sports live in a mixed environment. But there is now an ",
+        "datePublished": "2026-09-29T15:31:00Z",
+        "dateModified": "2026-09-29T15:31:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/be-like-mike-jordan-mindset-leads-sportradar-draftkings-audience-evolution-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Sportradar-SBC-Lisbon-Keynote-6abba058c252d.jpg?v=3",
+          "caption": "Be Like Mike! Jordan mindset leads Sportradar & DraftKings’ audience evolution",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Buzz words are nice, but the stakes are stacking up for sports, wagering and technology leaders as to who will dominate and commercialise future audiences. “Nothing is linear anymore. We must expect that sports live in a mixed environment. But there is now an opportunity to commercialise every element, data point, broadcast, bet and now merchandise as an experience”. “We are now developing technologies for a high-speed sector, that is being powered by AI” says Sportradar AG CEO Carsten Koer l, welcoming the keynote panel on the MEO stage at SBC Summit Lisbon. Fans are no longer fixed on one point or engagement and move between live sport, data, social media and betting, their experiences is fractured, but their lies the opportunity. “We all kind of wish we were Michael. We wish we were out there winning championships,” reflects DraftKings CEO Jason Robins , on his experience of following Michael Jordan as an athlete and now as a sports business magnet. Jordan’s relentlessness to “dominate all arenas” inspires Robins to oversee the development of DraftKings’ all-in-one Super App, as the principal technology project of the NASDAQ technology group.",
+        "dateline": "2026-09-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buzz words are nice, but the stakes are stacking up for sports, wagering and technology leaders as to who will dominate and commercialise future audiences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“Nothing is linear anymore. We must expect that sports live in a mixed environment. But there is now an opportunity to commercialise every element, data point, broadcast, bet and now merchandise as an experience”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Be Like Mike! Jordan mindset leads Sportradar & DraftKings’ audience evolution",
+            "item": "https://cryptocasinomedia.com/press-releases/be-like-mike-jordan-mindset-leads-sportradar-draftkings-audience-evolution-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48757287",
+    "slug": "be-like-mike-jordan-mindset-leads-sportradar-draftkings-audience-evolution-2026",
+    "title": "Be Like Mike! Jordan mindset leads Sportradar & DraftKings’ audience evolution",
+    "publishedAt": "2026-09-29T15:31:00Z",
+    "modifiedAt": "2026-09-29T15:31:00Z",
+    "dateline": "2026-09-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/09/29/be-like-mike-jordan-mindset-leads-sportradar-draftkings-audience-evolution/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Sportradar-SBC-Lisbon-Keynote-6abba058c252d.jpg?v=3",
+    "excerpt": "Buzz words are nice, but the stakes are stacking up for sports, wagering and technology leaders as to who will dominate and commercialise future audiences. “Nothing is linear anymore. We must expect that sports live in a mixed environment. But there is now an ",
+    "lede": "Buzz words are nice, but the stakes are stacking up for sports, wagering and technology leaders as to who will dominate and commercialise future audiences.",
+    "body": [
+      "Buzz words are nice, but the stakes are stacking up for sports, wagering and technology leaders as to who will dominate and commercialise future audiences.",
+      "“Nothing is linear anymore. We must expect that sports live in a mixed environment. But there is now an opportunity to commercialise every element, data point, broadcast, bet and now merchandise as an experience”.",
+      "“We are now developing technologies for a high-speed sector, that is being powered by AI” says Sportradar AG CEO Carsten Koer l, welcoming the keynote panel on the MEO stage at SBC Summit Lisbon.",
+      "Fans are no longer fixed on one point or engagement and move between live sport, data, social media and betting, their experiences is fractured, but their lies the opportunity.",
+      "“We all kind of wish we were Michael. We wish we were out there winning championships,” reflects DraftKings CEO Jason Robins , on his experience of following Michael Jordan as an athlete and now as a sports business magnet.",
+      "Jordan’s relentlessness to “dominate all arenas” inspires Robins to oversee the development of DraftKings’ all-in-one Super App, as the principal technology project of the NASDAQ technology group."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/chicago-city-council-rejects-sweepstakes-ban-amid-ongoing-vgt-debate-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/chicago-city-council-rejects-sweepstakes-ban-amid-ongoing-vgt-debate-2026/data.json",
+  "title": "Chicago City Council Rejects Sweepstakes Ban Amid Ongoing VGT Debate — CryptoCasinoMedia",
+  "description": "The vote preserves an estimated 7,000 sweepstakes machines across Chicago as officials continue battling over VGT expansion, casino revenue, and Bally’s warnings of potential legal action. The Chicago City Council voted 33-15 on Wednesday to reject a proposal ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/chicago-sweepstakes-machines-pomi-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/chicago-city-council-rejects-sweepstakes-ban-amid-ongoing-vgt-debate-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chicago City Council Rejects Sweepstakes Ban Amid Ongoing VGT Debate",
+        "description": "The vote preserves an estimated 7,000 sweepstakes machines across Chicago as officials continue battling over VGT expansion, casino revenue, and Bally’s warnings of potential legal action. The Chicago City Council voted 33-15 on Wednesday to reject a proposal ",
+        "datePublished": "2026-06-19T10:24:40Z",
+        "dateModified": "2026-06-19T10:24:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/chicago-city-council-rejects-sweepstakes-ban-amid-ongoing-vgt-debate-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/chicago-sweepstakes-machines-pomi-.jpg?v=3",
+          "caption": "Chicago City Council Rejects Sweepstakes Ban Amid Ongoing VGT Debate",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The vote preserves an estimated 7,000 sweepstakes machines across Chicago as officials continue battling over VGT expansion, casino revenue, and Bally’s warnings of potential legal action. The Chicago City Council voted 33-15 on Wednesday to reject a proposal that would have banned sweepstakes machines citywide. The vote preserves thousands of devices operating in a legal gray area as Chicago officials continue debating the expansion of video lottery terminals and their potential impact on Bally’s planned permanent casino. The measure, introduced by Ald. Anthony Beale sought to prohibit terminals that resemble slot machines but offer “free play” options and coupons to winners instead of cash, placing them outside Illinois’ regulated gaming framework. Supporters of the ban argue that the devices cannibalize revenue from licensed gambling operators, while not contributing tax revenue to the city. Before the vote, Beale said the city is aware of approximately 7,000 sweepstakes machines operating across Chicago. “There are some areas of the city that have 20 to 30 machines in a gas station,” Beale said during Wednesday’s council meeting as reported by the Chicago Sun-Times .",
+        "dateline": "2026-06-19 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The vote preserves an estimated 7,000 sweepstakes machines across Chicago as officials continue battling over VGT expansion, casino revenue, and Bally’s warnings of potential legal action."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Chicago City Council voted 33-15 on Wednesday to reject a proposal that would have banned sweepstakes machines citywide. The vote preserves thousands of devices operating in a legal gray area as Chicago officials continue debating the expansion of video lottery terminals and their potential impact on Bally’s planned permanent casino."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chicago City Council Rejects Sweepstakes Ban Amid Ongoing VGT Debate",
+            "item": "https://cryptocasinomedia.com/press-releases/chicago-city-council-rejects-sweepstakes-ban-amid-ongoing-vgt-debate-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94839680",
+    "slug": "chicago-city-council-rejects-sweepstakes-ban-amid-ongoing-vgt-debate-2026",
+    "title": "Chicago City Council Rejects Sweepstakes Ban Amid Ongoing VGT Debate",
+    "publishedAt": "2026-06-19T10:24:40Z",
+    "modifiedAt": "2026-06-19T10:24:40Z",
+    "dateline": "2026-06-19 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/167739/chicago-city-council-rejects-sweepstakes-machine-ban",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/chicago-sweepstakes-machines-pomi-.jpg?v=3",
+    "excerpt": "The vote preserves an estimated 7,000 sweepstakes machines across Chicago as officials continue battling over VGT expansion, casino revenue, and Bally’s warnings of potential legal action. The Chicago City Council voted 33-15 on Wednesday to reject a proposal ",
+    "lede": "The vote preserves an estimated 7,000 sweepstakes machines across Chicago as officials continue battling over VGT expansion, casino revenue, and Bally’s warnings of potential legal action.",
+    "body": [
+      "The vote preserves an estimated 7,000 sweepstakes machines across Chicago as officials continue battling over VGT expansion, casino revenue, and Bally’s warnings of potential legal action.",
+      "The Chicago City Council voted 33-15 on Wednesday to reject a proposal that would have banned sweepstakes machines citywide. The vote preserves thousands of devices operating in a legal gray area as Chicago officials continue debating the expansion of video lottery terminals and their potential impact on Bally’s planned permanent casino.",
+      "The measure, introduced by Ald. Anthony Beale sought to prohibit terminals that resemble slot machines but offer “free play” options and coupons to winners instead of cash, placing them outside Illinois’ regulated gaming framework.",
+      "Supporters of the ban argue that the devices cannibalize revenue from licensed gambling operators, while not contributing tax revenue to the city.",
+      "Before the vote, Beale said the city is aware of approximately 7,000 sweepstakes machines operating across Chicago.",
+      "“There are some areas of the city that have 20 to 30 machines in a gas station,” Beale said during Wednesday’s council meeting as reported by the Chicago Sun-Times ."
+    ]
+  }
+}

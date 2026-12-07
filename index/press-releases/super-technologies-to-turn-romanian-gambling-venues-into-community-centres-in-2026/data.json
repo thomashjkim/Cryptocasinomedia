@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/super-technologies-to-turn-romanian-gambling-venues-into-community-centres-in-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-technologies-to-turn-romanian-gambling-venues-into-community-centres-in-2026/data.json",
+  "title": "Super Technologies to turn Romanian gambling venues into community centres in areas affected by bans — CryptoCasinoMedia",
+  "description": "The operator has pledged to safeguard jobs as more Romanian municipalities ban gambling venues.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/f2554415-d1c7-4cfa-bd8b-d383209b0a12.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/super-technologies-to-turn-romanian-gambling-venues-into-community-centres-in-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Super Technologies to turn Romanian gambling venues into community centres in areas affected by bans",
+        "description": "The operator has pledged to safeguard jobs as more Romanian municipalities ban gambling venues.",
+        "datePublished": "2026-09-01T16:16:38Z",
+        "dateModified": "2026-09-01T16:16:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/super-technologies-to-turn-romanian-gambling-venues-into-community-centres-in-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/f2554415-d1c7-4cfa-bd8b-d383209b0a12.jpg?v=3",
+          "caption": "Super Technologies to turn Romanian gambling venues into community centres in areas affected by bans",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The operator has pledged to safeguard jobs as more Romanian municipalities ban gambling venues. Romania.- Super Technologies , formerly Superbet Group, has declared its intention to safeguard its workforce and assets amid the flurry of municipal bans on land-based gambling venues in Romania. The operator has said that it intends to retain staff and repurpose venues affected by the bans rather than shut them down and make employees redundant. It said that its agencies in affected municipalities will be converted into “Home of Superliga” community centres , taking advantage of its sponsorship of Romania’s main football league. The spaces will allow supporters to gather and watch Romanian Superliga matches and other competitions, with staff providing assistance but without any betting activity . Several municipal councils in Romania have voted to prohibit the granting of new land-based gaming licences since the central government devolved licensing authority under Emergency Ordinance OUG 7/2026 in February. Signed by Prime Minister Ilie Bolojan , the legislation shifted licensing powers from Romania’s national gambling regulator, the ONJN, to local councils. Timișoara in the west of the country has become one of the latest and highest profile councils to implement a ban. Bucharest’s Zone Six has applied restrictions, while Iași has become the first county in which every municipality has voted to ban gambling venues. Existing venues can continue operating only until their current ONJN-issued licences lapse, which will see venues gradually lose their licences one-by-one over the coming months. Lottery outlets are still permitted.",
+        "dateline": "2026-09-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The operator has pledged to safeguard jobs as more Romanian municipalities ban gambling venues."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Romania.- Super Technologies , formerly Superbet Group, has declared its intention to safeguard its workforce and assets amid the flurry of municipal bans on land-based gambling venues in Romania. The operator has said that it intends to retain staff and repurpose venues affected by the bans rather than shut them down and make employees redundant."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Super Technologies to turn Romanian gambling venues into community centres in areas affected by bans",
+            "item": "https://cryptocasinomedia.com/press-releases/super-technologies-to-turn-romanian-gambling-venues-into-community-centres-in-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48268751",
+    "slug": "super-technologies-to-turn-romanian-gambling-venues-into-community-centres-in-2026",
+    "title": "Super Technologies to turn Romanian gambling venues into community centres in areas affected by bans",
+    "publishedAt": "2026-09-01T16:16:38Z",
+    "modifiedAt": "2026-09-01T16:16:38Z",
+    "dateline": "2026-09-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/super-technologies-to-turn-romanian-gambling-venues-into-community-centres-in-areas-affected-by-bans",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/f2554415-d1c7-4cfa-bd8b-d383209b0a12.jpg?v=3",
+    "excerpt": "The operator has pledged to safeguard jobs as more Romanian municipalities ban gambling venues.",
+    "lede": "The operator has pledged to safeguard jobs as more Romanian municipalities ban gambling venues.",
+    "body": [
+      "The operator has pledged to safeguard jobs as more Romanian municipalities ban gambling venues.",
+      "Romania.- Super Technologies , formerly Superbet Group, has declared its intention to safeguard its workforce and assets amid the flurry of municipal bans on land-based gambling venues in Romania. The operator has said that it intends to retain staff and repurpose venues affected by the bans rather than shut them down and make employees redundant.",
+      "It said that its agencies in affected municipalities will be converted into “Home of Superliga” community centres , taking advantage of its sponsorship of Romania’s main football league. The spaces will allow supporters to gather and watch Romanian Superliga matches and other competitions, with staff providing assistance but without any betting activity .",
+      "Several municipal councils in Romania have voted to prohibit the granting of new land-based gaming licences since the central government devolved licensing authority under Emergency Ordinance OUG 7/2026 in February. Signed by Prime Minister Ilie Bolojan , the legislation shifted licensing powers from Romania’s national gambling regulator, the ONJN, to local councils.",
+      "Timișoara in the west of the country has become one of the latest and highest profile councils to implement a ban. Bucharest’s Zone Six has applied restrictions, while Iași has become the first county in which every municipality has voted to ban gambling venues.",
+      "Existing venues can continue operating only until their current ONJN-issued licences lapse, which will see venues gradually lose their licences one-by-one over the coming months. Lottery outlets are still permitted."
+    ]
+  }
+}

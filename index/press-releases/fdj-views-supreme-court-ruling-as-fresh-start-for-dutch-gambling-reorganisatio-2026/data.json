@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/data.json",
+  "title": "FDJ views Supreme Court ruling as fresh start for Dutch gambling reorganisation — CryptoCasinoMedia",
+  "description": "FDJ United has welcomed the legal clarity that the Supreme Court of the Netherlands has brought to the tricky topic of gambling losses claimed prior to the Dutch market’s re-regulation. On 3 July, De Rechtspraak determined that claimants in relation to gamblin",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Amsterdam-Nlandscape-Netherlands.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FDJ views Supreme Court ruling as fresh start for Dutch gambling reorganisation",
+        "description": "FDJ United has welcomed the legal clarity that the Supreme Court of the Netherlands has brought to the tricky topic of gambling losses claimed prior to the Dutch market’s re-regulation. On 3 July, De Rechtspraak determined that claimants in relation to gamblin",
+        "datePublished": "2026-07-10T08:49:17Z",
+        "dateModified": "2026-07-10T08:49:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Amsterdam-Nlandscape-Netherlands.jpg?v=3",
+          "caption": "FDJ views Supreme Court ruling as fresh start for Dutch gambling reorganisation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "FDJ United has welcomed the legal clarity that the Supreme Court of the Netherlands has brought to the tricky topic of gambling losses claimed prior to the Dutch market’s re-regulation. On 3 July, De Rechtspraak determined that claimants in relation to gambling contracts entered between players and operators prior to the implementation of the Remote Gambling Act (KOA) on 1 October 2021 market initiation could not be upheld. The judgement deems that the terms of the previous WOK Act of 1964 could not be used to determine customer contracts for online gambling operators, regardless of licensing status at the time. Mediation by the highest court of the Netherlands was needed to settle long-standing claims on historic losses involving the brands of 888 , Party Gaming and Betsson . Yet Unibet, formerly Kindred Group ’s flagship sportsbook brand until FDJ United acquired the Swedish group in January 2024 , stood as taking the largest liability of €75m. This liability came from a consumer rights claim of Dutch consumer advocacy group of Dynamiet, which represented a losses claim of 2,500 former Unibet NL customers.",
+        "dateline": "2026-07-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FDJ United has welcomed the legal clarity that the Supreme Court of the Netherlands has brought to the tricky topic of gambling losses claimed prior to the Dutch market’s re-regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On 3 July, De Rechtspraak determined that claimants in relation to gambling contracts entered between players and operators prior to the implementation of the Remote Gambling Act (KOA) on 1 October 2021 market initiation could not be upheld."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FDJ views Supreme Court ruling as fresh start for Dutch gambling reorganisation",
+            "item": "https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28694654",
+    "slug": "fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026",
+    "title": "FDJ views Supreme Court ruling as fresh start for Dutch gambling reorganisation",
+    "publishedAt": "2026-07-10T08:49:17Z",
+    "modifiedAt": "2026-07-10T08:49:17Z",
+    "dateline": "2026-07-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/10/fdj-united-unibet-netherlands/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Amsterdam-Nlandscape-Netherlands.jpg?v=3",
+    "excerpt": "FDJ United has welcomed the legal clarity that the Supreme Court of the Netherlands has brought to the tricky topic of gambling losses claimed prior to the Dutch market’s re-regulation. On 3 July, De Rechtspraak determined that claimants in relation to gamblin",
+    "lede": "FDJ United has welcomed the legal clarity that the Supreme Court of the Netherlands has brought to the tricky topic of gambling losses claimed prior to the Dutch market’s re-regulation.",
+    "body": [
+      "FDJ United has welcomed the legal clarity that the Supreme Court of the Netherlands has brought to the tricky topic of gambling losses claimed prior to the Dutch market’s re-regulation.",
+      "On 3 July, De Rechtspraak determined that claimants in relation to gambling contracts entered between players and operators prior to the implementation of the Remote Gambling Act (KOA) on 1 October 2021 market initiation could not be upheld.",
+      "The judgement deems that the terms of the previous WOK Act of 1964 could not be used to determine customer contracts for online gambling operators, regardless of licensing status at the time.",
+      "Mediation by the highest court of the Netherlands was needed to settle long-standing claims on historic losses involving the brands of 888 , Party Gaming and Betsson .",
+      "Yet Unibet, formerly Kindred Group ’s flagship sportsbook brand until FDJ United acquired the Swedish group in January 2024 , stood as taking the largest liability of €75m.",
+      "This liability came from a consumer rights claim of Dutch consumer advocacy group of Dynamiet, which represented a losses claim of 2,500 former Unibet NL customers."
+    ]
+  }
+}

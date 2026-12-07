@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acma-issues-first-guidance-on-australias-ban-on-notable-people-in-gambling-ads-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acma-issues-first-guidance-on-australias-ban-on-notable-people-in-gambling-ads-2026/data.json",
+  "title": "ACMA issues first guidance on Australia’s ban on notable people in gambling ads — CryptoCasinoMedia",
+  "description": "The regulator has set out how it will interpret the new prohibition on athletes, celebrities and influencers in gambling advertising, which takes effect on 1 January 2027.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/01/australia-2270790_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acma-issues-first-guidance-on-australias-ban-on-notable-people-in-gambling-ads-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACMA issues first guidance on Australia’s ban on notable people in gambling ads",
+        "description": "The regulator has set out how it will interpret the new prohibition on athletes, celebrities and influencers in gambling advertising, which takes effect on 1 January 2027.",
+        "datePublished": "2026-10-19T10:26:06Z",
+        "dateModified": "2026-10-19T10:26:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acma-issues-first-guidance-on-australias-ban-on-notable-people-in-gambling-ads-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/01/australia-2270790_1280.jpg?v=3",
+          "caption": "ACMA issues first guidance on Australia’s ban on notable people in gambling ads",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Australian Communications and Media Authority (ACMA) has published initial industry guidance on the “notable persons” provision of the country’s new gambling advertising rules, giving operators, broadcasters and publishers less than three months to prepare. From 1 January 2027, gambling advertising must not feature a notable person, whether it is broadcast or provided online. From the same date, licensed interactive wagering service providers will be barred from entering into contracts or arrangements for the sponsorship, participation or involvement of a notable person in promoting wagering advertising content in Australia. The rules will apply across all platforms, including broadcast television, radio, news websites, online games and social media. Under the legislation, a notable person is defined as a current or former professional sports player or athlete, a current or former celebrity, a current or former social media influencer, or a current or former prominent individual. The minister can also extend the definition to any other class of persons by determination. Because the definition covers former as well as current figures, the ban includes retired sports stars and past influencers. Those groups have long been staples of wagering marketing in Australia. The ACMA’s guidance explains how the definition applies and gives examples of people who may fall inside and outside its scope. It also sets out the considerations the regulator may use when assessing alleged breaches and how the prohibition will work in practice, including the subsection on causing or authorising gambling advertisements. That point matters for affiliates, agencies and media partners as well as operators. The guidance also covers the relevant exceptions, including those for dedicated racing services, channels and programmes.",
+        "dateline": "2026-10-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Australian Communications and Media Authority (ACMA) has published initial industry guidance on the “notable persons” provision of the country’s new gambling advertising rules, giving operators, broadcasters and publishers less than three months to prepare."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From 1 January 2027, gambling advertising must not feature a notable person, whether it is broadcast or provided online. From the same date, licensed interactive wagering service providers will be barred from entering into contracts or arrangements for the sponsorship, participation or involvement of a notable person in promoting wagering advertising content in Australia."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACMA issues first guidance on Australia’s ban on notable people in gambling ads",
+            "item": "https://cryptocasinomedia.com/press-releases/acma-issues-first-guidance-on-australias-ban-on-notable-people-in-gambling-ads-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86612011",
+    "slug": "acma-issues-first-guidance-on-australias-ban-on-notable-people-in-gambling-ads-2026",
+    "title": "ACMA issues first guidance on Australia’s ban on notable people in gambling ads",
+    "publishedAt": "2026-10-19T10:26:06Z",
+    "modifiedAt": "2026-10-19T10:26:06Z",
+    "dateline": "2026-10-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/marketing-regulation/acma-issues-first-guidance-on-australias-ban-on-notable-people/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/01/australia-2270790_1280.jpg?v=3",
+    "excerpt": "The regulator has set out how it will interpret the new prohibition on athletes, celebrities and influencers in gambling advertising, which takes effect on 1 January 2027.",
+    "lede": "The Australian Communications and Media Authority (ACMA) has published initial industry guidance on the “notable persons” provision of the country’s new gambling advertising rules, giving operators, broadcasters and publishers less than three months to prepare.",
+    "body": [
+      "The Australian Communications and Media Authority (ACMA) has published initial industry guidance on the “notable persons” provision of the country’s new gambling advertising rules, giving operators, broadcasters and publishers less than three months to prepare.",
+      "From 1 January 2027, gambling advertising must not feature a notable person, whether it is broadcast or provided online. From the same date, licensed interactive wagering service providers will be barred from entering into contracts or arrangements for the sponsorship, participation or involvement of a notable person in promoting wagering advertising content in Australia.",
+      "The rules will apply across all platforms, including broadcast television, radio, news websites, online games and social media.",
+      "Under the legislation, a notable person is defined as a current or former professional sports player or athlete, a current or former celebrity, a current or former social media influencer, or a current or former prominent individual. The minister can also extend the definition to any other class of persons by determination.",
+      "Because the definition covers former as well as current figures, the ban includes retired sports stars and past influencers. Those groups have long been staples of wagering marketing in Australia.",
+      "The ACMA’s guidance explains how the definition applies and gives examples of people who may fall inside and outside its scope. It also sets out the considerations the regulator may use when assessing alleged breaches and how the prohibition will work in practice, including the subsection on causing or authorising gambling advertisements. That point matters for affiliates, agencies and media partners as well as operators. The guidance also covers the relevant exceptions, including those for dedicated racing services, channels and programmes."
+    ]
+  }
+}

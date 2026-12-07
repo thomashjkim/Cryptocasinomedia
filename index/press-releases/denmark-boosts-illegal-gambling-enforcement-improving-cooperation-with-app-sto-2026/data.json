@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/denmark-boosts-illegal-gambling-enforcement-improving-cooperation-with-app-sto-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/denmark-boosts-illegal-gambling-enforcement-improving-cooperation-with-app-sto-2026/data.json",
+  "title": "Denmark boosts illegal gambling enforcement, improving cooperation with app store owners — CryptoCasinoMedia",
+  "description": "Online gambling has undergone a surge in the last year, with online casinos surpassing lotteries as the country’s gambling form of choice.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/john-yfbyvpeghfq-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/denmark-boosts-illegal-gambling-enforcement-improving-cooperation-with-app-sto-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Denmark boosts illegal gambling enforcement, improving cooperation with app store owners",
+        "description": "Online gambling has undergone a surge in the last year, with online casinos surpassing lotteries as the country’s gambling form of choice.",
+        "datePublished": "2026-07-10T10:50:19Z",
+        "dateModified": "2026-07-10T10:50:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/denmark-boosts-illegal-gambling-enforcement-improving-cooperation-with-app-sto-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/john-yfbyvpeghfq-unsplash-scaled.jpg?v=3",
+          "caption": "Denmark boosts illegal gambling enforcement, improving cooperation with app store owners",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Denmark’s gambling regulator, Spillemyndigheden, intensified its crackdown on unlicensed online gambling in 2025, successfully securing court orders to block 334 illegal websites targeting Danish consumers. Published this week, Spillemyndigheden’s annual report detailed its 2025 campaign combining proactive searches, data analytics and public tips to identify illegal gambling websites. Collaboration with the Danish Tax Authority’s anti-fraud unit led to 695 potentially illicit platforms undergoing further investigation. Subsequently, 334 websites were confirmed by courts as offering gambling services without Danish licences and were blocked. An additional 36 websites voluntarily removed or modified their gambling offerings after regulator intervention. The regulator emphasised that the increase in website blocking primarily resulted from stepped-up surveillance efforts, rather than an expansion of the illegal market itself. A detailed channelisation report is scheduled for release later in 2026. The report also evaluated the impact of DNS-level blocking on user behaviour.",
+        "dateline": "2026-07-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Denmark’s gambling regulator, Spillemyndigheden, intensified its crackdown on unlicensed online gambling in 2025, successfully securing court orders to block 334 illegal websites targeting Danish consumers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Published this week, Spillemyndigheden’s annual report detailed its 2025 campaign combining proactive searches, data analytics and public tips to identify illegal gambling websites."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Denmark boosts illegal gambling enforcement, improving cooperation with app store owners",
+            "item": "https://cryptocasinomedia.com/press-releases/denmark-boosts-illegal-gambling-enforcement-improving-cooperation-with-app-sto-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3443136",
+    "slug": "denmark-boosts-illegal-gambling-enforcement-improving-cooperation-with-app-sto-2026",
+    "title": "Denmark boosts illegal gambling enforcement, improving cooperation with app store owners",
+    "publishedAt": "2026-07-10T10:50:19Z",
+    "modifiedAt": "2026-07-10T10:50:19Z",
+    "dateline": "2026-07-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/denmark-block-over-300-illegal-gambling-websites-2025-reports-regulator/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/john-yfbyvpeghfq-unsplash-scaled.jpg?v=3",
+    "excerpt": "Online gambling has undergone a surge in the last year, with online casinos surpassing lotteries as the country’s gambling form of choice.",
+    "lede": "Denmark’s gambling regulator, Spillemyndigheden, intensified its crackdown on unlicensed online gambling in 2025, successfully securing court orders to block 334 illegal websites targeting Danish consumers.",
+    "body": [
+      "Denmark’s gambling regulator, Spillemyndigheden, intensified its crackdown on unlicensed online gambling in 2025, successfully securing court orders to block 334 illegal websites targeting Danish consumers.",
+      "Published this week, Spillemyndigheden’s annual report detailed its 2025 campaign combining proactive searches, data analytics and public tips to identify illegal gambling websites.",
+      "Collaboration with the Danish Tax Authority’s anti-fraud unit led to 695 potentially illicit platforms undergoing further investigation.",
+      "Subsequently, 334 websites were confirmed by courts as offering gambling services without Danish licences and were blocked. An additional 36 websites voluntarily removed or modified their gambling offerings after regulator intervention.",
+      "The regulator emphasised that the increase in website blocking primarily resulted from stepped-up surveillance efforts, rather than an expansion of the illegal market itself. A detailed channelisation report is scheduled for release later in 2026.",
+      "The report also evaluated the impact of DNS-level blocking on user behaviour."
+    ]
+  }
+}

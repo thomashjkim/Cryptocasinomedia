@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betano-ceo-reportedly-interested-in-bristol-city-stake-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betano-ceo-reportedly-interested-in-bristol-city-stake-2026/data.json",
+  "title": "Betano CEO reportedly interested in Bristol City stake — CryptoCasinoMedia",
+  "description": "English Football League (EFL) Championship club Bristol City is reportedly the subject of interest from business mogul and Kaizen Gaming founder George Daskalakis. Sky News reported this morning that Daskalakis, Chief Executive Officer and Co-Founder of Kaizen",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Ashton-Gate-home-of-Bristol-City.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betano-ceo-reportedly-interested-in-bristol-city-stake-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betano CEO reportedly interested in Bristol City stake",
+        "description": "English Football League (EFL) Championship club Bristol City is reportedly the subject of interest from business mogul and Kaizen Gaming founder George Daskalakis. Sky News reported this morning that Daskalakis, Chief Executive Officer and Co-Founder of Kaizen",
+        "datePublished": "2026-08-19T14:56:51Z",
+        "dateModified": "2026-08-19T14:56:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betano-ceo-reportedly-interested-in-bristol-city-stake-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Ashton-Gate-home-of-Bristol-City.jpg?v=3",
+          "caption": "Betano CEO reportedly interested in Bristol City stake",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "English Football League (EFL) Championship club Bristol City is reportedly the subject of interest from business mogul and Kaizen Gaming founder George Daskalakis . Sky News reported this morning that Daskalakis, Chief Executive Officer and Co-Founder of Kaizen, which operates the well-known Betano brand, “is in talks to buy a large stake” in Bristol City. The stake in Bristol City sought out by Daskalakis is reported to be a minority one. The Robins’ current owner is Steve Lansdown , Co-Founder of UK-based financial services giant Hargreaves Lansdown . According to Sky, Daskalakis has been working with co-investor Sandford Loudon, a partner at the Oakvale Capital advisory firm. This company has been involved in deals regarding Chelsea, Leyton Orient, and the Liga Portugal. The rumours come at an inflection point for British football and its relationship to gambling, with changes in the way clubs and operators can work with each other, as well as a new test for owners. The I ndependent Football Regulator (IFR) took charge of English football governance in late 2025, created by the Football Governance Act passed earlier that year.",
+        "dateline": "2026-08-19 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "English Football League (EFL) Championship club Bristol City is reportedly the subject of interest from business mogul and Kaizen Gaming founder George Daskalakis ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sky News reported this morning that Daskalakis, Chief Executive Officer and Co-Founder of Kaizen, which operates the well-known Betano brand, “is in talks to buy a large stake” in Bristol City."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betano CEO reportedly interested in Bristol City stake",
+            "item": "https://cryptocasinomedia.com/press-releases/betano-ceo-reportedly-interested-in-bristol-city-stake-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18268412",
+    "slug": "betano-ceo-reportedly-interested-in-bristol-city-stake-2026",
+    "title": "Betano CEO reportedly interested in Bristol City stake",
+    "publishedAt": "2026-08-19T14:56:51Z",
+    "modifiedAt": "2026-08-19T14:56:51Z",
+    "dateline": "2026-08-19 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/19/kaizen-gaming-ceo-bristol-city/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Ashton-Gate-home-of-Bristol-City.jpg?v=3",
+    "excerpt": "English Football League (EFL) Championship club Bristol City is reportedly the subject of interest from business mogul and Kaizen Gaming founder George Daskalakis. Sky News reported this morning that Daskalakis, Chief Executive Officer and Co-Founder of Kaizen",
+    "lede": "English Football League (EFL) Championship club Bristol City is reportedly the subject of interest from business mogul and Kaizen Gaming founder George Daskalakis .",
+    "body": [
+      "English Football League (EFL) Championship club Bristol City is reportedly the subject of interest from business mogul and Kaizen Gaming founder George Daskalakis .",
+      "Sky News reported this morning that Daskalakis, Chief Executive Officer and Co-Founder of Kaizen, which operates the well-known Betano brand, “is in talks to buy a large stake” in Bristol City.",
+      "The stake in Bristol City sought out by Daskalakis is reported to be a minority one. The Robins’ current owner is Steve Lansdown , Co-Founder of UK-based financial services giant Hargreaves Lansdown .",
+      "According to Sky, Daskalakis has been working with co-investor Sandford Loudon, a partner at the Oakvale Capital advisory firm. This company has been involved in deals regarding Chelsea, Leyton Orient, and the Liga Portugal.",
+      "The rumours come at an inflection point for British football and its relationship to gambling, with changes in the way clubs and operators can work with each other, as well as a new test for owners.",
+      "The I ndependent Football Regulator (IFR) took charge of English football governance in late 2025, created by the Football Governance Act passed earlier that year."
+    ]
+  }
+}

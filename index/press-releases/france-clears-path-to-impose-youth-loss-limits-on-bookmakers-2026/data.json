@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/france-clears-path-to-impose-youth-loss-limits-on-bookmakers-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/france-clears-path-to-impose-youth-loss-limits-on-bookmakers-2026/data.json",
+  "title": "France clears path to impose youth loss limits on bookmakers — CryptoCasinoMedia",
+  "description": "The National Assembly of France has approved a series of amendments made to the “Professional Sports Bill”, which seeks to re-order controls and protections of professional sports and athlete rights. The Bill carries a significant impact for the French online ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/10/Blank-660-x-330-40.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/france-clears-path-to-impose-youth-loss-limits-on-bookmakers-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "France clears path to impose youth loss limits on bookmakers",
+        "description": "The National Assembly of France has approved a series of amendments made to the “Professional Sports Bill”, which seeks to re-order controls and protections of professional sports and athlete rights. The Bill carries a significant impact for the French online ",
+        "datePublished": "2026-07-01T08:42:38Z",
+        "dateModified": "2026-07-01T08:42:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/france-clears-path-to-impose-youth-loss-limits-on-bookmakers-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/10/Blank-660-x-330-40.jpg?v=3",
+          "caption": "France clears path to impose youth loss limits on bookmakers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The National Assembly of France has approved a series of amendments made to the “ Professional Sports Bill” , which seeks to re-order controls and protections of professional sports and athlete rights. The Bill carries a significant impact for the French online sports betting sector as it authorises the application of a “a loss limit wagering control on consumers aged 18-to-25.” The protection has been discussed across assembly and regulatory ranks since the start of the year, as a much-needed protection for French youth prior to the World Cup 2026 kick-off in June. In her outgoing statement as President of the Autorité Nationale des Jeux (ANJ), Isabelle Falque-Pierrotin stated that she had backed the measure, pointing to the regulatory research of online betting’s high engagement with under-25 consumers – in which the ANJ notes that two-thirds of under-25s have wagered on sports. The amendments establish the legal obligation for the government to impose an age-specific loss limit on French sportsbook licences. As yet, the legislation does not set the monetary threshold. Instead, the value of the loss cap will be determined by the French government through secondary regulation, following consultation with the ANJ.",
+        "dateline": "2026-07-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The National Assembly of France has approved a series of amendments made to the “ Professional Sports Bill” , which seeks to re-order controls and protections of professional sports and athlete rights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Bill carries a significant impact for the French online sports betting sector as it authorises the application of a “a loss limit wagering control on consumers aged 18-to-25.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "France clears path to impose youth loss limits on bookmakers",
+            "item": "https://cryptocasinomedia.com/press-releases/france-clears-path-to-impose-youth-loss-limits-on-bookmakers-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24586265",
+    "slug": "france-clears-path-to-impose-youth-loss-limits-on-bookmakers-2026",
+    "title": "France clears path to impose youth loss limits on bookmakers",
+    "publishedAt": "2026-07-01T08:42:38Z",
+    "modifiedAt": "2026-07-01T08:42:38Z",
+    "dateline": "2026-07-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/07/01/france-youth-loss-limit/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/10/Blank-660-x-330-40.jpg?v=3",
+    "excerpt": "The National Assembly of France has approved a series of amendments made to the “Professional Sports Bill”, which seeks to re-order controls and protections of professional sports and athlete rights. The Bill carries a significant impact for the French online ",
+    "lede": "The National Assembly of France has approved a series of amendments made to the “ Professional Sports Bill” , which seeks to re-order controls and protections of professional sports and athlete rights.",
+    "body": [
+      "The National Assembly of France has approved a series of amendments made to the “ Professional Sports Bill” , which seeks to re-order controls and protections of professional sports and athlete rights.",
+      "The Bill carries a significant impact for the French online sports betting sector as it authorises the application of a “a loss limit wagering control on consumers aged 18-to-25.”",
+      "The protection has been discussed across assembly and regulatory ranks since the start of the year, as a much-needed protection for French youth prior to the World Cup 2026 kick-off in June.",
+      "In her outgoing statement as President of the Autorité Nationale des Jeux (ANJ), Isabelle Falque-Pierrotin stated that she had backed the measure, pointing to the regulatory research of online betting’s high engagement with under-25 consumers – in which the ANJ notes that two-thirds of under-25s have wagered on sports.",
+      "The amendments establish the legal obligation for the government to impose an age-specific loss limit on French sportsbook licences.",
+      "As yet, the legislation does not set the monetary threshold. Instead, the value of the loss cap will be determined by the French government through secondary regulation, following consultation with the ANJ."
+    ]
+  }
+}

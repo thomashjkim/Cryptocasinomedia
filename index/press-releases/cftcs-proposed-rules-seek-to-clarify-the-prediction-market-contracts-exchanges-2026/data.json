@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftcs-proposed-rules-seek-to-clarify-the-prediction-market-contracts-exchanges-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftcs-proposed-rules-seek-to-clarify-the-prediction-market-contracts-exchanges-2026/data.json",
+  "title": "CFTC’s Proposed Rules Seek to Clarify the Prediction Market Contracts Exchanges Can Offer — CryptoCasinoMedia",
+  "description": "The CFTC is preparing new rules for prediction markets that would outline how platforms can offer contracts on sports, politics, and other real-world events, while setting limits on markets that regulators believe could harm the public interest. The CFTC is pr",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Mike-Selig-CFTC-chairman.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftcs-proposed-rules-seek-to-clarify-the-prediction-market-contracts-exchanges-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC’s Proposed Rules Seek to Clarify the Prediction Market Contracts Exchanges Can Offer",
+        "description": "The CFTC is preparing new rules for prediction markets that would outline how platforms can offer contracts on sports, politics, and other real-world events, while setting limits on markets that regulators believe could harm the public interest. The CFTC is pr",
+        "datePublished": "2026-06-10T15:53:59Z",
+        "dateModified": "2026-06-10T15:53:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftcs-proposed-rules-seek-to-clarify-the-prediction-market-contracts-exchanges-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Mike-Selig-CFTC-chairman.jpg?v=3",
+          "caption": "CFTC’s Proposed Rules Seek to Clarify the Prediction Market Contracts Exchanges Can Offer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The CFTC is preparing new rules for prediction markets that would outline how platforms can offer contracts on sports, politics, and other real-world events, while setting limits on markets that regulators believe could harm the public interest. The CFTC is proposing new rules for prediction markets, advancing a regulatory framework that would clarify the event contracts exchanges are allowed to offer. In a 267-page notice released today, titled “Prediction Markets; Public Interest Determinations” and first reported by the Wall Street Journal, the agency states it is “proposing amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest.” Under the proposed rules, while most sports event contracts would still be allowed on the platforms, certain micro-bets vulnerable to manipulation may not be. These could include wagers, for example, on the result of a single pitch in baseball or a “specific shot taken by a specific player.” The document also mentions “player injury contracts,” “officiating outcome contracts,” “physical altercation contracts” and “pre-collegiate sports events” as potentially being against public interest. Markets related to war, terrorism or assassination will also likely be deemed not in the public interest. The proposed rules also include parameters on the agency stepping in and shutting a contract down.",
+        "dateline": "2026-06-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CFTC is preparing new rules for prediction markets that would outline how platforms can offer contracts on sports, politics, and other real-world events, while setting limits on markets that regulators believe could harm the public interest."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CFTC is proposing new rules for prediction markets, advancing a regulatory framework that would clarify the event contracts exchanges are allowed to offer."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC’s Proposed Rules Seek to Clarify the Prediction Market Contracts Exchanges Can Offer",
+            "item": "https://cryptocasinomedia.com/press-releases/cftcs-proposed-rules-seek-to-clarify-the-prediction-market-contracts-exchanges-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36016204",
+    "slug": "cftcs-proposed-rules-seek-to-clarify-the-prediction-market-contracts-exchanges-2026",
+    "title": "CFTC’s Proposed Rules Seek to Clarify the Prediction Market Contracts Exchanges Can Offer",
+    "publishedAt": "2026-06-10T15:53:59Z",
+    "modifiedAt": "2026-06-10T15:53:59Z",
+    "dateline": "2026-06-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/166266/cftc-proposed-rules-prediction-market-contracts-exchanges",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/Mike-Selig-CFTC-chairman.jpg?v=3",
+    "excerpt": "The CFTC is preparing new rules for prediction markets that would outline how platforms can offer contracts on sports, politics, and other real-world events, while setting limits on markets that regulators believe could harm the public interest. The CFTC is pr",
+    "lede": "The CFTC is preparing new rules for prediction markets that would outline how platforms can offer contracts on sports, politics, and other real-world events, while setting limits on markets that regulators believe could harm the public interest.",
+    "body": [
+      "The CFTC is preparing new rules for prediction markets that would outline how platforms can offer contracts on sports, politics, and other real-world events, while setting limits on markets that regulators believe could harm the public interest.",
+      "The CFTC is proposing new rules for prediction markets, advancing a regulatory framework that would clarify the event contracts exchanges are allowed to offer.",
+      "In a 267-page notice released today, titled “Prediction Markets; Public Interest Determinations” and first reported by the Wall Street Journal, the agency states it is “proposing amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest.”",
+      "Under the proposed rules, while most sports event contracts would still be allowed on the platforms, certain micro-bets vulnerable to manipulation may not be. These could include wagers, for example, on the result of a single pitch in baseball or a “specific shot taken by a specific player.” The document also mentions “player injury contracts,” “officiating outcome contracts,” “physical altercation contracts” and “pre-collegiate sports events” as potentially being against public interest.",
+      "Markets related to war, terrorism or assassination will also likely be deemed not in the public interest.",
+      "The proposed rules also include parameters on the agency stepping in and shutting a contract down."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/data.json",
+  "title": "Betsson’s record Q3 comes at a price — CryptoCasinoMedia",
+  "description": "Betsson posted record Q3 revenue of €326.5 million, but EBIT fell 31% to €46.1 million. CEO Pontus Lindwall tells iGB why a LaAm-heavy Betsson is a lower-margin business.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/betsson-2f319gf-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betsson’s record Q3 comes at a price",
+        "description": "Betsson posted record Q3 revenue of €326.5 million, but EBIT fell 31% to €46.1 million. CEO Pontus Lindwall tells iGB why a LaAm-heavy Betsson is a lower-margin business.",
+        "datePublished": "2026-10-22T11:11:39Z",
+        "dateModified": "2026-10-22T11:11:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/betsson-2f319gf-scaled.jpg?v=3",
+          "caption": "Betsson’s record Q3 comes at a price",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Betsson’s third quarter brought more active customers and more revenue than ever, but profit fell sharply from a year earlier. Speaking exclusively to iGB, chief executive Pontus Lindwall explains what is squeezing margins, and why he believes earnings are now moving in the right direction. Group revenue reached €326.5 million in Q3 2026, up 10% from €295.8 million, with Rhino Entertainment Group consolidated from August. EBIT fell 31% to €46.1 million and the margin narrowed to 14.1% from 22.6%. EBITDA dropped 23% to €63.4 million. Net income fell to €28.2 million from €50.1 million (EPS €0.19 vs €0.34), and operating cash flow slipped to €54.5 million from €64.8 million. Lindwall urges investors to focus on the sequential trend. EBIT rose 9% on Q2, its second consecutive quarterly increase, and the margin improved from 13.6%. “Maybe the most important thing for an investor is that we increased EBIT sequentially,” he says. “So it’s important that we are now growing EBIT again.” He will not, however, put a date on a return to year-on-year earnings growth: “It’s hard to tell when we will see profit growth compared with the same quarter last year. I don’t know that yet, but we are certainly moving in the right direction.” Gross profit fell €9 million to €181 million and gross margin slid to 56% from 64%. Revenue from locally regulated markets grew 35% and now makes up 78% of the total, up from 64%. That growth lifted gaming taxes by around €28 million to a record.",
+        "dateline": "2026-10-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betsson’s third quarter brought more active customers and more revenue than ever, but profit fell sharply from a year earlier. Speaking exclusively to iGB, chief executive Pontus Lindwall explains what is squeezing margins, and why he believes earnings are now moving in the right direction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group revenue reached €326.5 million in Q3 2026, up 10% from €295.8 million, with Rhino Entertainment Group consolidated from August."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betsson’s record Q3 comes at a price",
+            "item": "https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62254259",
+    "slug": "betssons-record-q3-comes-at-a-price-2026",
+    "title": "Betsson’s record Q3 comes at a price",
+    "publishedAt": "2026-10-22T11:11:39Z",
+    "modifiedAt": "2026-10-22T11:11:39Z",
+    "dateline": "2026-10-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/betssons-record-q3-comes-at-a-price/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/betsson-2f319gf-scaled.jpg?v=3",
+    "excerpt": "Betsson posted record Q3 revenue of €326.5 million, but EBIT fell 31% to €46.1 million. CEO Pontus Lindwall tells iGB why a LaAm-heavy Betsson is a lower-margin business.",
+    "lede": "Betsson’s third quarter brought more active customers and more revenue than ever, but profit fell sharply from a year earlier. Speaking exclusively to iGB, chief executive Pontus Lindwall explains what is squeezing margins, and why he believes earnings are now moving in the right direction.",
+    "body": [
+      "Betsson’s third quarter brought more active customers and more revenue than ever, but profit fell sharply from a year earlier. Speaking exclusively to iGB, chief executive Pontus Lindwall explains what is squeezing margins, and why he believes earnings are now moving in the right direction.",
+      "Group revenue reached €326.5 million in Q3 2026, up 10% from €295.8 million, with Rhino Entertainment Group consolidated from August.",
+      "EBIT fell 31% to €46.1 million and the margin narrowed to 14.1% from 22.6%. EBITDA dropped 23% to €63.4 million. Net income fell to €28.2 million from €50.1 million (EPS €0.19 vs €0.34), and operating cash flow slipped to €54.5 million from €64.8 million.",
+      "Lindwall urges investors to focus on the sequential trend. EBIT rose 9% on Q2, its second consecutive quarterly increase, and the margin improved from 13.6%. “Maybe the most important thing for an investor is that we increased EBIT sequentially,” he says. “So it’s important that we are now growing EBIT again.”",
+      "He will not, however, put a date on a return to year-on-year earnings growth: “It’s hard to tell when we will see profit growth compared with the same quarter last year. I don’t know that yet, but we are certainly moving in the right direction.”",
+      "Gross profit fell €9 million to €181 million and gross margin slid to 56% from 64%. Revenue from locally regulated markets grew 35% and now makes up 78% of the total, up from 64%. That growth lifted gaming taxes by around €28 million to a record."
+    ]
+  }
+}

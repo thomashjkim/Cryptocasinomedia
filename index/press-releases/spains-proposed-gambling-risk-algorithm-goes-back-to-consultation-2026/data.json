@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spains-proposed-gambling-risk-algorithm-goes-back-to-consultation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spains-proposed-gambling-risk-algorithm-goes-back-to-consultation-2026/data.json",
+  "title": "Spain’s proposed gambling risk algorithm goes back to consultation — CryptoCasinoMedia",
+  "description": "The proposal for a common gambling risk algorithm has been revised following feedback on data protection.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/3c0cb113-1fc2-4f3a-a5b6-2030bf526504.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spains-proposed-gambling-risk-algorithm-goes-back-to-consultation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Spain’s proposed gambling risk algorithm goes back to consultation",
+        "description": "The proposal for a common gambling risk algorithm has been revised following feedback on data protection.",
+        "datePublished": "2026-10-14T14:58:26Z",
+        "dateModified": "2026-10-14T14:58:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spains-proposed-gambling-risk-algorithm-goes-back-to-consultation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/3c0cb113-1fc2-4f3a-a5b6-2030bf526504.jpg?v=3",
+          "caption": "Spain’s proposed gambling risk algorithm goes back to consultation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The proposal for a common gambling risk algorithm has been revised following feedback on data protection. Spain.- The Spanish gambling regulator, the Dirección General de Ordenación del Juego (DGOJ) has reopened a public consultation on its proposed common algorithm for identifying gambling-related risk in Spain. The move follows changes requested by Spain’s data protection authority regarding the proposed system, which is intended to improve early detection and intervention through the use of real player data. The DGOJ said the proposal has now been revised following a report issued by the Spanish Data Protection Agency (AEPD) on June 15. According to the regulator, the amendments mainly relate to limits and safeguards on personal data processing and players’ rights to information and review. The AEPD concluded that the original documentation did not sufficiently explain why each variable used in the model was necessary. The DGOJ stated that the revisions do not alter the mechanism’s purpose or core structure. Under the proposal, operators would run an assessment during the first seven days of every month , analysing the previous 183 days of customer activity across all gambling accounts held with it. Players considered sporadic users would be excluded before screening, including those with fewer than two deposits, fewer than two active days, or fewer than 10 wagers combined with fewer than five gaming sessions, poker tournaments or lottery entries. The model would initially identify some at-risk players using a formula based on four factors : active days, net gain or loss per active day, amount wagered and number of deposits. Remaining players would then be evaluated using a machine-learning system based on XGBoost technology , an open-source, distributed gradient-boosted decision tree. The draft resolution lists 48 variables , including deposits, withdrawals, stakes, session duration, product preferences, playing times, payment methods and self-exclusion activity over the previous four years.",
+        "dateline": "2026-10-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposal for a common gambling risk algorithm has been revised following feedback on data protection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spain.- The Spanish gambling regulator, the Dirección General de Ordenación del Juego (DGOJ) has reopened a public consultation on its proposed common algorithm for identifying gambling-related risk in Spain. The move follows changes requested by Spain’s data protection authority regarding the proposed system, which is intended to improve early detection and intervention through the use of real player data."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Spain’s proposed gambling risk algorithm goes back to consultation",
+            "item": "https://cryptocasinomedia.com/press-releases/spains-proposed-gambling-risk-algorithm-goes-back-to-consultation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1333850",
+    "slug": "spains-proposed-gambling-risk-algorithm-goes-back-to-consultation-2026",
+    "title": "Spain’s proposed gambling risk algorithm goes back to consultation",
+    "publishedAt": "2026-10-14T14:58:26Z",
+    "modifiedAt": "2026-10-14T14:58:26Z",
+    "dateline": "2026-10-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/spains-proposed-gambling-risk-algorithm-goes-back-to-consultation",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/3c0cb113-1fc2-4f3a-a5b6-2030bf526504.jpg?v=3",
+    "excerpt": "The proposal for a common gambling risk algorithm has been revised following feedback on data protection.",
+    "lede": "The proposal for a common gambling risk algorithm has been revised following feedback on data protection.",
+    "body": [
+      "The proposal for a common gambling risk algorithm has been revised following feedback on data protection.",
+      "Spain.- The Spanish gambling regulator, the Dirección General de Ordenación del Juego (DGOJ) has reopened a public consultation on its proposed common algorithm for identifying gambling-related risk in Spain. The move follows changes requested by Spain’s data protection authority regarding the proposed system, which is intended to improve early detection and intervention through the use of real player data.",
+      "The DGOJ said the proposal has now been revised following a report issued by the Spanish Data Protection Agency (AEPD) on June 15. According to the regulator, the amendments mainly relate to limits and safeguards on personal data processing and players’ rights to information and review. The AEPD concluded that the original documentation did not sufficiently explain why each variable used in the model was necessary. The DGOJ stated that the revisions do not alter the mechanism’s purpose or core structure.",
+      "Under the proposal, operators would run an assessment during the first seven days of every month , analysing the previous 183 days of customer activity across all gambling accounts held with it. Players considered sporadic users would be excluded before screening, including those with fewer than two deposits, fewer than two active days, or fewer than 10 wagers combined with fewer than five gaming sessions, poker tournaments or lottery entries.",
+      "The model would initially identify some at-risk players using a formula based on four factors : active days, net gain or loss per active day, amount wagered and number of deposits. Remaining players would then be evaluated using a machine-learning system based on XGBoost technology , an open-source, distributed gradient-boosted decision tree.",
+      "The draft resolution lists 48 variables , including deposits, withdrawals, stakes, session duration, product preferences, playing times, payment methods and self-exclusion activity over the previous four years."
+    ]
+  }
+}

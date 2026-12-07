@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/two-arrested-in-alleged-illegal-casino-operation-in-bristol-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/two-arrested-in-alleged-illegal-casino-operation-in-bristol-2026/data.json",
+  "title": "Two arrested in alleged illegal casino operation in Bristol — CryptoCasinoMedia",
+  "description": "The Gambling Commission was allocated £26 million of government funding in May of this year to enhance enforcement against illegal gambling.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/andy-newton-x9yhritmn30-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/two-arrested-in-alleged-illegal-casino-operation-in-bristol-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Two arrested in alleged illegal casino operation in Bristol",
+        "description": "The Gambling Commission was allocated £26 million of government funding in May of this year to enhance enforcement against illegal gambling.",
+        "datePublished": "2026-07-30T10:16:39Z",
+        "dateModified": "2026-07-30T10:16:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/two-arrested-in-alleged-illegal-casino-operation-in-bristol-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/andy-newton-x9yhritmn30-unsplash-scaled.jpg?v=3",
+          "caption": "Two arrested in alleged illegal casino operation in Bristol",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Two individuals have been arrested and subsequently released on bail following a coordinated police operation targeting an alleged illegal casino in Bristol. The operation involved officers from the Harbourside Neighbourhood Policing Team, the Gambling Commission and the South West Regional Organised Crime Unit (SWROCU). On 10 July , authorities executed a search warrant at premises located on Lower College Street. A 36-year-old man and a 40-year-old woman were taken into custody on suspicion of gambling offences. Both individuals have since been released on bail while enquiries remain ongoing. Sergeant Michael Friis of the Harbourside Neighbourhood Policing Team emphasised the role of community vigilance in such investigations. “Community intelligence plays a vital role in tackling criminal activity and keeping our neighbourhoods safe,” he stated.",
+        "dateline": "2026-07-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two individuals have been arrested and subsequently released on bail following a coordinated police operation targeting an alleged illegal casino in Bristol."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The operation involved officers from the Harbourside Neighbourhood Policing Team, the Gambling Commission and the South West Regional Organised Crime Unit (SWROCU)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Two arrested in alleged illegal casino operation in Bristol",
+            "item": "https://cryptocasinomedia.com/press-releases/two-arrested-in-alleged-illegal-casino-operation-in-bristol-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52756268",
+    "slug": "two-arrested-in-alleged-illegal-casino-operation-in-bristol-2026",
+    "title": "Two arrested in alleged illegal casino operation in Bristol",
+    "publishedAt": "2026-07-30T10:16:39Z",
+    "modifiedAt": "2026-07-30T10:16:39Z",
+    "dateline": "2026-07-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/two-arrested-alleged-illegal-casino-operation-bristol/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/andy-newton-x9yhritmn30-unsplash-scaled.jpg?v=3",
+    "excerpt": "The Gambling Commission was allocated £26 million of government funding in May of this year to enhance enforcement against illegal gambling.",
+    "lede": "Two individuals have been arrested and subsequently released on bail following a coordinated police operation targeting an alleged illegal casino in Bristol.",
+    "body": [
+      "Two individuals have been arrested and subsequently released on bail following a coordinated police operation targeting an alleged illegal casino in Bristol.",
+      "The operation involved officers from the Harbourside Neighbourhood Policing Team, the Gambling Commission and the South West Regional Organised Crime Unit (SWROCU).",
+      "On 10 July , authorities executed a search warrant at premises located on Lower College Street. A 36-year-old man and a 40-year-old woman were taken into custody on suspicion of gambling offences.",
+      "Both individuals have since been released on bail while enquiries remain ongoing.",
+      "Sergeant Michael Friis of the Harbourside Neighbourhood Policing Team emphasised the role of community vigilance in such investigations.",
+      "“Community intelligence plays a vital role in tackling criminal activity and keeping our neighbourhoods safe,” he stated."
+    ]
+  }
+}

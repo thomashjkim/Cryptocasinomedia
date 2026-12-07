@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-federal-judge-sides-with-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-federal-judge-sides-with-prediction-markets-2026/data.json",
+  "title": "The Gambling Wire: Illinois Federal Judge Sides With Prediction Markets — CryptoCasinoMedia",
+  "description": "A federal judge gave prediction markets a rare recent legal victory, while Ohio regulators moved in the opposite direction with a sweeping new enforcement push. Prediction markets picked up a rare recent court victory late last week after a federal judge in Il",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/dirksen-us-courthouse-chicago-illinois-prediction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-federal-judge-sides-with-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Illinois Federal Judge Sides With Prediction Markets",
+        "description": "A federal judge gave prediction markets a rare recent legal victory, while Ohio regulators moved in the opposite direction with a sweeping new enforcement push. Prediction markets picked up a rare recent court victory late last week after a federal judge in Il",
+        "datePublished": "2026-10-05T16:20:38Z",
+        "dateModified": "2026-10-05T16:20:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-federal-judge-sides-with-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/dirksen-us-courthouse-chicago-illinois-prediction-.jpg?v=3",
+          "caption": "The Gambling Wire: Illinois Federal Judge Sides With Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A federal judge gave prediction markets a rare recent legal victory, while Ohio regulators moved in the opposite direction with a sweeping new enforcement push. Prediction markets picked up a rare recent court victory late last week after a federal judge in Illinois concluded that sports event contracts offered by Kalshi are likely swaps and that parts of the state’s gambling laws are therefore likely preempted by federal law. The ruling came the same day Ohio issued or reasserted cease-and-desist notices against 10 companies following the Sixth Circuit’s recent decision siding with the state. Elsewhere, California gubernatorial candidate Xavier Becerra returned contributions from Kalshi and Underdog, Fanatics signaled substantially higher spending ahead, Brazil’s betting ban drew dozens of proposed amendments, and Czech authorities moved to block Kalshi. Prediction markets secured one of their most significant recent legal victories after a federal judge in Illinois sided with Kalshi, Coinbase and the CFTC against state regulators. U.S. District Judge Martha Pacold found that Kalshi’s core sports-related contracts are likely “swaps” under the Commodity Exchange Act (CEA). She granted the plaintiffs’ preliminary injunction requests in part, finding that several Illinois laws regulating those contracts likely conflict with federal law. A key part of Pacold’s reasoning involved the CEA’s reference to contracts dependent on the “occurrence, nonoccurrence, or the extent of the occurrence” of an event or contingency. Pacold rejected the narrower distinction between a sporting event and its outcome adopted in the other litigation.",
+        "dateline": "2026-10-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge gave prediction markets a rare recent legal victory, while Ohio regulators moved in the opposite direction with a sweeping new enforcement push."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets picked up a rare recent court victory late last week after a federal judge in Illinois concluded that sports event contracts offered by Kalshi are likely swaps and that parts of the state’s gambling laws are therefore likely preempted by federal law. The ruling came the same day Ohio issued or reasserted cease-and-desist notices against 10 companies following the Sixth Circuit’s recent decision siding with the state."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Illinois Federal Judge Sides With Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-federal-judge-sides-with-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7234985",
+    "slug": "the-gambling-wire-illinois-federal-judge-sides-with-prediction-markets-2026",
+    "title": "The Gambling Wire: Illinois Federal Judge Sides With Prediction Markets",
+    "publishedAt": "2026-10-05T16:20:38Z",
+    "modifiedAt": "2026-10-05T16:20:38Z",
+    "dateline": "2026-10-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196597/prediction-markets-illinois-ruling-ohio-enforcement",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/dirksen-us-courthouse-chicago-illinois-prediction-.jpg?v=3",
+    "excerpt": "A federal judge gave prediction markets a rare recent legal victory, while Ohio regulators moved in the opposite direction with a sweeping new enforcement push. Prediction markets picked up a rare recent court victory late last week after a federal judge in Il",
+    "lede": "A federal judge gave prediction markets a rare recent legal victory, while Ohio regulators moved in the opposite direction with a sweeping new enforcement push.",
+    "body": [
+      "A federal judge gave prediction markets a rare recent legal victory, while Ohio regulators moved in the opposite direction with a sweeping new enforcement push.",
+      "Prediction markets picked up a rare recent court victory late last week after a federal judge in Illinois concluded that sports event contracts offered by Kalshi are likely swaps and that parts of the state’s gambling laws are therefore likely preempted by federal law. The ruling came the same day Ohio issued or reasserted cease-and-desist notices against 10 companies following the Sixth Circuit’s recent decision siding with the state.",
+      "Elsewhere, California gubernatorial candidate Xavier Becerra returned contributions from Kalshi and Underdog, Fanatics signaled substantially higher spending ahead, Brazil’s betting ban drew dozens of proposed amendments, and Czech authorities moved to block Kalshi.",
+      "Prediction markets secured one of their most significant recent legal victories after a federal judge in Illinois sided with Kalshi, Coinbase and the CFTC against state regulators.",
+      "U.S. District Judge Martha Pacold found that Kalshi’s core sports-related contracts are likely “swaps” under the Commodity Exchange Act (CEA). She granted the plaintiffs’ preliminary injunction requests in part, finding that several Illinois laws regulating those contracts likely conflict with federal law.",
+      "A key part of Pacold’s reasoning involved the CEA’s reference to contracts dependent on the “occurrence, nonoccurrence, or the extent of the occurrence” of an event or contingency. Pacold rejected the narrower distinction between a sporting event and its outcome adopted in the other litigation."
+    ]
+  }
+}

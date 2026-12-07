@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-sues-minnesota-over-prediction-market-ban-calling-law-most-aggressive-sta-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-sues-minnesota-over-prediction-market-ban-calling-law-most-aggressive-sta-2026/data.json",
+  "title": "CFTC Sues Minnesota Over Prediction Market Ban, Calling Law “Most Aggressive” State Crackdown Yet — CryptoCasinoMedia",
+  "description": "The CFTC says Minnesota’s new prediction market law unlawfully criminalizes federally regulated event contracts, including weather and crop-related markets used by farmers and commercial hedgers. The Commodity Futures Trading Commission (CFTC) and the U.S. gov",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/cftc-minnesota-prediction-market-lawsuit-161148.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-sues-minnesota-over-prediction-market-ban-calling-law-most-aggressive-sta-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC Sues Minnesota Over Prediction Market Ban, Calling Law “Most Aggressive” State Crackdown Yet",
+        "description": "The CFTC says Minnesota’s new prediction market law unlawfully criminalizes federally regulated event contracts, including weather and crop-related markets used by farmers and commercial hedgers. The Commodity Futures Trading Commission (CFTC) and the U.S. gov",
+        "datePublished": "2026-05-20T11:00:00Z",
+        "dateModified": "2026-05-20T11:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-sues-minnesota-over-prediction-market-ban-calling-law-most-aggressive-sta-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/cftc-minnesota-prediction-market-lawsuit-161148.jpg?v=3",
+          "caption": "CFTC Sues Minnesota Over Prediction Market Ban, Calling Law “Most Aggressive” State Crackdown Yet",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The CFTC says Minnesota’s new prediction market law unlawfully criminalizes federally regulated event contracts, including weather and crop-related markets used by farmers and commercial hedgers. The Commodity Futures Trading Commission (CFTC) and the U.S. government have sued Minnesota over the state’s newly enacted prediction market ban. The plaintiffs argue that the law attempts to criminalize federally regulated event contracts and represents a “flagrant and unprecedented incursion into the Commission’s exclusive regulatory sphere.” The complaint challenges SF 4760 , signed by Gov. Tim Walz on May 18. The CFTC described the measure as “the first outright ban on ‘prediction markets’ in the United States.” The lawsuit seeks declaratory and injunctive relief against the state, Walz, Attorney General Keith Ellison, and Minnesota gambling regulators. CFTC Chairman Michael Selig sharply criticized the legislation in a statement posted on X . Governor Walz and Minnesota are putting special interests first, and American farmers and innovators last,” Selig wrote. “Minnesota’s new law would make it a felony to trade event contracts in the state, hurting Minnesota farmers who have relied on weather and crop-related event contracts for decades.”",
+        "dateline": "2026-05-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CFTC says Minnesota’s new prediction market law unlawfully criminalizes federally regulated event contracts, including weather and crop-related markets used by farmers and commercial hedgers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Commodity Futures Trading Commission (CFTC) and the U.S. government have sued Minnesota over the state’s newly enacted prediction market ban. The plaintiffs argue that the law attempts to criminalize federally regulated event contracts and represents a “flagrant and unprecedented incursion into the Commission’s exclusive regulatory sphere.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC Sues Minnesota Over Prediction Market Ban, Calling Law “Most Aggressive” State Crackdown Yet",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-sues-minnesota-over-prediction-market-ban-calling-law-most-aggressive-sta-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-90062931",
+    "slug": "cftc-sues-minnesota-over-prediction-market-ban-calling-law-most-aggressive-sta-2026",
+    "title": "CFTC Sues Minnesota Over Prediction Market Ban, Calling Law “Most Aggressive” State Crackdown Yet",
+    "publishedAt": "2026-05-20T11:00:00Z",
+    "modifiedAt": "2026-05-20T11:00:00Z",
+    "dateline": "2026-05-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/161147/cftc-sues-minnesota-prediction-market-ban-derivatives-markets",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/cftc-minnesota-prediction-market-lawsuit-161148.jpg?v=3",
+    "excerpt": "The CFTC says Minnesota’s new prediction market law unlawfully criminalizes federally regulated event contracts, including weather and crop-related markets used by farmers and commercial hedgers. The Commodity Futures Trading Commission (CFTC) and the U.S. gov",
+    "lede": "The CFTC says Minnesota’s new prediction market law unlawfully criminalizes federally regulated event contracts, including weather and crop-related markets used by farmers and commercial hedgers.",
+    "body": [
+      "The CFTC says Minnesota’s new prediction market law unlawfully criminalizes federally regulated event contracts, including weather and crop-related markets used by farmers and commercial hedgers.",
+      "The Commodity Futures Trading Commission (CFTC) and the U.S. government have sued Minnesota over the state’s newly enacted prediction market ban. The plaintiffs argue that the law attempts to criminalize federally regulated event contracts and represents a “flagrant and unprecedented incursion into the Commission’s exclusive regulatory sphere.”",
+      "The complaint challenges SF 4760 , signed by Gov. Tim Walz on May 18. The CFTC described the measure as “the first outright ban on ‘prediction markets’ in the United States.” The lawsuit seeks declaratory and injunctive relief against the state, Walz, Attorney General Keith Ellison, and Minnesota gambling regulators.",
+      "CFTC Chairman Michael Selig sharply criticized the legislation in a statement posted on X .",
+      "Governor Walz and Minnesota are putting special interests first, and American farmers and innovators last,” Selig wrote.",
+      "“Minnesota’s new law would make it a felony to trade event contracts in the state, hurting Minnesota farmers who have relied on weather and crop-related event contracts for decades.”"
+    ]
+  }
+}

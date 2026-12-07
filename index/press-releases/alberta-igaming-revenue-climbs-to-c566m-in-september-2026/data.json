@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alberta-igaming-revenue-climbs-to-c566m-in-september-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alberta-igaming-revenue-climbs-to-c566m-in-september-2026/data.json",
+  "title": "Alberta iGaming revenue climbs to C$56.6m in September — CryptoCasinoMedia",
+  "description": "Monthly revenue has more than doubled since the 13 July launch, though AiGC says the figures reflect the gradual entry of operators.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/8e59a603-5901-41e8-b997-7510f3cd98c5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alberta-igaming-revenue-climbs-to-c566m-in-september-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alberta iGaming revenue climbs to C$56.6m in September",
+        "description": "Monthly revenue has more than doubled since the 13 July launch, though AiGC says the figures reflect the gradual entry of operators.",
+        "datePublished": "2026-10-26T19:54:06Z",
+        "dateModified": "2026-10-26T19:54:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alberta-igaming-revenue-climbs-to-c566m-in-september-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/8e59a603-5901-41e8-b997-7510f3cd98c5.jpg?v=3",
+          "caption": "Alberta iGaming revenue climbs to C$56.6m in September",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Monthly revenue has more than doubled since the 13 July launch, though AiGC says the figures reflect the gradual entry of operators. Canada.- Alberta’s regulated online gambling market generated C$122.1m in non-adjusted gross gaming revenue during its first 80 days, according to figures released by the Alberta iGaming Corporation (AiGC) on Friday. Revenue reached C$56.6m in September, up from C$43.3m in August and C$22.2m in July (the market launched on July 13). Online casinos accounted for C$42.8m, or 75.6 per cent, of September revenue. Sports betting generated C$11m, representing 19.5 per cent of the total, while live casino contributed C$2.8m. This was the first time a breakdown by vertical was published. The province recorded 388,585 active player accounts, with average revenue of C$146 per account . The AiGC said the figures reflect the gradual entry of operators and do not yet represent the full market. The market launched with 15 operators, which had increased to 24 by September 30. AiGC CEO Dan Keene said the results suggest that players value the oversight provided by a regulated market while adding that the corporation would continue educating and encouraging people to use regulated platforms. Alberta followed Ontario to become the second Canadian province to introduce regulated online gambling with private operators. Under Alberta’s framework, 2 per cent of gross gaming revenue goes to First Nations , while 1 per cent funds social responsibility programmes, including mental health and addiction services and research. See also: Alberta ends igaming transition with 29 operators approved",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monthly revenue has more than doubled since the 13 July launch, though AiGC says the figures reflect the gradual entry of operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- Alberta’s regulated online gambling market generated C$122.1m in non-adjusted gross gaming revenue during its first 80 days, according to figures released by the Alberta iGaming Corporation (AiGC) on Friday. Revenue reached C$56.6m in September, up from C$43.3m in August and C$22.2m in July (the market launched on July 13)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alberta iGaming revenue climbs to C$56.6m in September",
+            "item": "https://cryptocasinomedia.com/press-releases/alberta-igaming-revenue-climbs-to-c566m-in-september-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12256683",
+    "slug": "alberta-igaming-revenue-climbs-to-c566m-in-september-2026",
+    "title": "Alberta iGaming revenue climbs to C$56.6m in September",
+    "publishedAt": "2026-10-26T19:54:06Z",
+    "modifiedAt": "2026-10-26T19:54:06Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/alberta-igaming-revenue-first-80-days",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/8e59a603-5901-41e8-b997-7510f3cd98c5.jpg?v=3",
+    "excerpt": "Monthly revenue has more than doubled since the 13 July launch, though AiGC says the figures reflect the gradual entry of operators.",
+    "lede": "Monthly revenue has more than doubled since the 13 July launch, though AiGC says the figures reflect the gradual entry of operators.",
+    "body": [
+      "Monthly revenue has more than doubled since the 13 July launch, though AiGC says the figures reflect the gradual entry of operators.",
+      "Canada.- Alberta’s regulated online gambling market generated C$122.1m in non-adjusted gross gaming revenue during its first 80 days, according to figures released by the Alberta iGaming Corporation (AiGC) on Friday. Revenue reached C$56.6m in September, up from C$43.3m in August and C$22.2m in July (the market launched on July 13).",
+      "Online casinos accounted for C$42.8m, or 75.6 per cent, of September revenue. Sports betting generated C$11m, representing 19.5 per cent of the total, while live casino contributed C$2.8m. This was the first time a breakdown by vertical was published. The province recorded 388,585 active player accounts, with average revenue of C$146 per account .",
+      "The AiGC said the figures reflect the gradual entry of operators and do not yet represent the full market. The market launched with 15 operators, which had increased to 24 by September 30. AiGC CEO Dan Keene said the results suggest that players value the oversight provided by a regulated market while adding that the corporation would continue educating and encouraging people to use regulated platforms.",
+      "Alberta followed Ontario to become the second Canadian province to introduce regulated online gambling with private operators. Under Alberta’s framework, 2 per cent of gross gaming revenue goes to First Nations , while 1 per cent funds social responsibility programmes, including mental health and addiction services and research.",
+      "See also: Alberta ends igaming transition with 29 operators approved"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pronet-gaming-integrates-flows-to-scale-platform-automation-and-gamification-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pronet-gaming-integrates-flows-to-scale-platform-automation-and-gamification-2026/data.json",
+  "title": "Pronet Gaming integrates Flows to scale platform automation and gamification — CryptoCasinoMedia",
+  "description": "The technology integration allows over 50 operator brands to deploy automated workflows and interactive gamification without custom development.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Pronet-Gaming-Flows.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pronet-gaming-integrates-flows-to-scale-platform-automation-and-gamification-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pronet Gaming integrates Flows to scale platform automation and gamification",
+        "description": "The technology integration allows over 50 operator brands to deploy automated workflows and interactive gamification without custom development.",
+        "datePublished": "2026-09-29T12:24:01Z",
+        "dateModified": "2026-09-29T12:24:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pronet-gaming-integrates-flows-to-scale-platform-automation-and-gamification-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Pronet-Gaming-Flows.jpg?v=3",
+          "caption": "Pronet Gaming integrates Flows to scale platform automation and gamification",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The technology integration allows over 50 operator brands to deploy automated workflows and interactive gamification without custom development. Press release.- Pronet Gaming has entered into a strategic technology partnership with Flows to integrate advanced orchestration and automation capabilities into its core platform. The integration delivers real-time data coordination and scalable gamification mechanics to more than 50 operator brands operating across Asia, Europe, and Latin America. This will enable Pronet Gaming to connect systems, automate processes, and introduce new platform capabilities more efficiently , while giving operators greater scope to create and optimise experiences for their players. Pronet Gaming provides sportsbook, casino, betting exchange, and retail solutions to operators across multiple international markets, with a strong focus on Asia. Flows specialises in igaming orchestration, helping businesses connect systems, automate workflows, and turn data into real-time actions across their technology ecosystems. Pronet Gaming supports operators across Asia and helps take their businesses into international markets, connecting Asia to the world through technology and market expertise that supports expansion into regions such as Europe and LatAm. The integration of Flows adds an orchestration layer that allows Pronet Gaming to coordinate data, systems, and actions in real time. This creates greater flexibility in how the platform responds to activity, while reducing the need for lengthy development work when introducing new workflows and use cases. A dedicated gamification capability will also expand the ways Pronet Gaming and its operator partners can engage players. This includes the ability to develop promotional mechanics, interactive experiences, and other engagement features that can be adapted across the operator network.",
+        "dateline": "2026-09-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The technology integration allows over 50 operator brands to deploy automated workflows and interactive gamification without custom development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Pronet Gaming has entered into a strategic technology partnership with Flows to integrate advanced orchestration and automation capabilities into its core platform. The integration delivers real-time data coordination and scalable gamification mechanics to more than 50 operator brands operating across Asia, Europe, and Latin America. This will enable Pronet Gaming to connect systems, automate processes, and introduce new platform capabilities more efficiently , while giving operators greater scope to create and optimise experiences for their players."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pronet Gaming integrates Flows to scale platform automation and gamification",
+            "item": "https://cryptocasinomedia.com/press-releases/pronet-gaming-integrates-flows-to-scale-platform-automation-and-gamification-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33533686",
+    "slug": "pronet-gaming-integrates-flows-to-scale-platform-automation-and-gamification-2026",
+    "title": "Pronet Gaming integrates Flows to scale platform automation and gamification",
+    "publishedAt": "2026-09-29T12:24:01Z",
+    "modifiedAt": "2026-09-29T12:24:01Z",
+    "dateline": "2026-09-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pronet-gaming-flows-platform-automation",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Pronet-Gaming-Flows.jpg?v=3",
+    "excerpt": "The technology integration allows over 50 operator brands to deploy automated workflows and interactive gamification without custom development.",
+    "lede": "The technology integration allows over 50 operator brands to deploy automated workflows and interactive gamification without custom development.",
+    "body": [
+      "The technology integration allows over 50 operator brands to deploy automated workflows and interactive gamification without custom development.",
+      "Press release.- Pronet Gaming has entered into a strategic technology partnership with Flows to integrate advanced orchestration and automation capabilities into its core platform. The integration delivers real-time data coordination and scalable gamification mechanics to more than 50 operator brands operating across Asia, Europe, and Latin America. This will enable Pronet Gaming to connect systems, automate processes, and introduce new platform capabilities more efficiently , while giving operators greater scope to create and optimise experiences for their players.",
+      "Pronet Gaming provides sportsbook, casino, betting exchange, and retail solutions to operators across multiple international markets, with a strong focus on Asia. Flows specialises in igaming orchestration, helping businesses connect systems, automate workflows, and turn data into real-time actions across their technology ecosystems.",
+      "Pronet Gaming supports operators across Asia and helps take their businesses into international markets, connecting Asia to the world through technology and market expertise that supports expansion into regions such as Europe and LatAm.",
+      "The integration of Flows adds an orchestration layer that allows Pronet Gaming to coordinate data, systems, and actions in real time. This creates greater flexibility in how the platform responds to activity, while reducing the need for lengthy development work when introducing new workflows and use cases.",
+      "A dedicated gamification capability will also expand the ways Pronet Gaming and its operator partners can engage players. This includes the ability to develop promotional mechanics, interactive experiences, and other engagement features that can be adapted across the operator network."
+    ]
+  }
+}

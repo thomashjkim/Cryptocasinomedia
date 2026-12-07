@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/data.json",
+  "title": "Catena Media hires former Accenture MD as interim CTO — CryptoCasinoMedia",
+  "description": "Catena Media has appointed one of its board members as Interim Chief Technology Officer as the iGaming media group looks for a permanent hire. Martin Zetterlund will lead the Stockholm-listed firm’s technology function until it finds a candidate for the role o",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Martin-Zetterlund.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Catena Media hires former Accenture MD as interim CTO",
+        "description": "Catena Media has appointed one of its board members as Interim Chief Technology Officer as the iGaming media group looks for a permanent hire. Martin Zetterlund will lead the Stockholm-listed firm’s technology function until it finds a candidate for the role o",
+        "datePublished": "2026-09-17T12:13:17Z",
+        "dateModified": "2026-09-17T12:13:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Martin-Zetterlund.jpg?v=3",
+          "caption": "Catena Media hires former Accenture MD as interim CTO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Catena Media has appointed one of its board members as Interim Chief Technology Officer as the iGaming media group looks for a permanent hire. Martin Zetterlund will lead the Stockholm-listed firm’s technology function until it finds a candidate for the role on a permanent basis. He has been a member of the board at Catena since December 2024 and had previously founded Sentor Managed Security Services and ScrapeSentry . Zetterlund also spent nearly four years as a Managing Director in Sweden at major professional services firm Accenture . He replaces Edward Midolo , who spent eight years at the business and was promoted to the CTO role in April 2024. The reason for Midolo’s departure has not been disclosed. “Martin has followed our technology work closely from the board and knows the organisation well,” said Catena Media’s Chief Executive Officer, Manuel Stan .",
+        "dateline": "2026-09-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Catena Media has appointed one of its board members as Interim Chief Technology Officer as the iGaming media group looks for a permanent hire."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Martin Zetterlund will lead the Stockholm-listed firm’s technology function until it finds a candidate for the role on a permanent basis."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Catena Media hires former Accenture MD as interim CTO",
+            "item": "https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71786687",
+    "slug": "catena-media-hires-former-accenture-md-as-interim-cto-2026",
+    "title": "Catena Media hires former Accenture MD as interim CTO",
+    "publishedAt": "2026-09-17T12:13:17Z",
+    "modifiedAt": "2026-09-17T12:13:17Z",
+    "dateline": "2026-09-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/09/17/catena-media-interim-cto/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Martin-Zetterlund.jpg?v=3",
+    "excerpt": "Catena Media has appointed one of its board members as Interim Chief Technology Officer as the iGaming media group looks for a permanent hire. Martin Zetterlund will lead the Stockholm-listed firm’s technology function until it finds a candidate for the role o",
+    "lede": "Catena Media has appointed one of its board members as Interim Chief Technology Officer as the iGaming media group looks for a permanent hire.",
+    "body": [
+      "Catena Media has appointed one of its board members as Interim Chief Technology Officer as the iGaming media group looks for a permanent hire.",
+      "Martin Zetterlund will lead the Stockholm-listed firm’s technology function until it finds a candidate for the role on a permanent basis.",
+      "He has been a member of the board at Catena since December 2024 and had previously founded Sentor Managed Security Services and ScrapeSentry .",
+      "Zetterlund also spent nearly four years as a Managing Director in Sweden at major professional services firm Accenture .",
+      "He replaces Edward Midolo , who spent eight years at the business and was promoted to the CTO role in April 2024. The reason for Midolo’s departure has not been disclosed.",
+      "“Martin has followed our technology work closely from the board and knows the organisation well,” said Catena Media’s Chief Executive Officer, Manuel Stan ."
+    ]
+  }
+}

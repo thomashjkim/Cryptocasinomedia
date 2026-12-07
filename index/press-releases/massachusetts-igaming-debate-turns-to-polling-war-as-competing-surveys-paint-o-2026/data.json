@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-igaming-debate-turns-to-polling-war-as-competing-surveys-paint-o-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-igaming-debate-turns-to-polling-war-as-competing-surveys-paint-o-2026/data.json",
+  "title": "Massachusetts iGaming Debate Turns to Polling War as Competing Surveys Paint Opposite Pictures — CryptoCasinoMedia",
+  "description": "As three iGaming bills await March reporting deadlines, dueling polls — one backed by industry, the other by opponents — reveal how sharply divided the public narrative has become in Massachusetts. As Massachusetts lawmakers weigh online casino legislation, du",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/boston-old-south-meeting-house-downtown-114282.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-igaming-debate-turns-to-polling-war-as-competing-surveys-paint-o-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts iGaming Debate Turns to Polling War as Competing Surveys Paint Opposite Pictures",
+        "description": "As three iGaming bills await March reporting deadlines, dueling polls — one backed by industry, the other by opponents — reveal how sharply divided the public narrative has become in Massachusetts. As Massachusetts lawmakers weigh online casino legislation, du",
+        "datePublished": "2026-02-25T15:09:59Z",
+        "dateModified": "2026-02-25T15:09:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-igaming-debate-turns-to-polling-war-as-competing-surveys-paint-o-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/boston-old-south-meeting-house-downtown-114282.jpg?v=3",
+          "caption": "Massachusetts iGaming Debate Turns to Polling War as Competing Surveys Paint Opposite Pictures",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "As three iGaming bills await March reporting deadlines, dueling polls — one backed by industry, the other by opponents — reveal how sharply divided the public narrative has become in Massachusetts. As Massachusetts lawmakers weigh online casino legislation, dueling surveys are painting sharply different pictures — each aligned with the priorities of the groups behind them. Within weeks of one another, two statewide polls reached opposite conclusions about voter sentiment on iGaming. The division underscores how framing — one leaning on regulation, the other on public health risk — may shape the legislative path forward. At the same time, three separate iGaming bills have received committee reporting extensions until March, keeping the issue alive in the 2025–2026 legislative session amid resistance from labor unions, at least one casino operator, and the state treasurer. A recent survey from Beacon Research found that the majority of respondents support a regulated iGaming market in Massachusetts. The survey of 1,000 registered voters concluded: “Massachusetts voters view unregulated online casinos as posing real risks to consumers and children, and by a wide margin (59% support – 24% oppose) support a legal, regulated iGaming to mitigate those risks, while providing useful tax revenue.”",
+        "dateline": "2026-02-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As three iGaming bills await March reporting deadlines, dueling polls — one backed by industry, the other by opponents — reveal how sharply divided the public narrative has become in Massachusetts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As Massachusetts lawmakers weigh online casino legislation, dueling surveys are painting sharply different pictures — each aligned with the priorities of the groups behind them. Within weeks of one another, two statewide polls reached opposite conclusions about voter sentiment on iGaming."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts iGaming Debate Turns to Polling War as Competing Surveys Paint Opposite Pictures",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-igaming-debate-turns-to-polling-war-as-competing-surveys-paint-o-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-678183",
+    "slug": "massachusetts-igaming-debate-turns-to-polling-war-as-competing-surveys-paint-o-2026",
+    "title": "Massachusetts iGaming Debate Turns to Polling War as Competing Surveys Paint Opposite Pictures",
+    "publishedAt": "2026-02-25T15:09:59Z",
+    "modifiedAt": "2026-02-25T15:09:59Z",
+    "dateline": "2026-02-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114277/massachusetts-igaming-bills-polling-divide-march",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/boston-old-south-meeting-house-downtown-114282.jpg?v=3",
+    "excerpt": "As three iGaming bills await March reporting deadlines, dueling polls — one backed by industry, the other by opponents — reveal how sharply divided the public narrative has become in Massachusetts. As Massachusetts lawmakers weigh online casino legislation, du",
+    "lede": "As three iGaming bills await March reporting deadlines, dueling polls — one backed by industry, the other by opponents — reveal how sharply divided the public narrative has become in Massachusetts.",
+    "body": [
+      "As three iGaming bills await March reporting deadlines, dueling polls — one backed by industry, the other by opponents — reveal how sharply divided the public narrative has become in Massachusetts.",
+      "As Massachusetts lawmakers weigh online casino legislation, dueling surveys are painting sharply different pictures — each aligned with the priorities of the groups behind them. Within weeks of one another, two statewide polls reached opposite conclusions about voter sentiment on iGaming.",
+      "The division underscores how framing — one leaning on regulation, the other on public health risk — may shape the legislative path forward.",
+      "At the same time, three separate iGaming bills have received committee reporting extensions until March, keeping the issue alive in the 2025–2026 legislative session amid resistance from labor unions, at least one casino operator, and the state treasurer.",
+      "A recent survey from Beacon Research found that the majority of respondents support a regulated iGaming market in Massachusetts. The survey of 1,000 registered voters concluded:",
+      "“Massachusetts voters view unregulated online casinos as posing real risks to consumers and children, and by a wide margin (59% support – 24% oppose) support a legal, regulated iGaming to mitigate those risks, while providing useful tax revenue.”"
+    ]
+  }
+}

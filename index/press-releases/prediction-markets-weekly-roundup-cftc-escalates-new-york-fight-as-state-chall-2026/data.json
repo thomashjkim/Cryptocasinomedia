@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-cftc-escalates-new-york-fight-as-state-chall-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-cftc-escalates-new-york-fight-as-state-chall-2026/data.json",
+  "title": "Prediction Markets Weekly Roundup: CFTC Escalates New York Fight as State Challenges Mount — CryptoCasinoMedia",
+  "description": "Kalshi suffered setbacks in Connecticut and Washington during a week that also brought new lawsuits, football contract filings and further industry expansion. New York continued to be the center of prediction market litigation this week, headlined by an extrao",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/prediction-markets-kalshi-cftc-new-york-weekly-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-cftc-escalates-new-york-fight-as-state-chall-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Markets Weekly Roundup: CFTC Escalates New York Fight as State Challenges Mount",
+        "description": "Kalshi suffered setbacks in Connecticut and Washington during a week that also brought new lawsuits, football contract filings and further industry expansion. New York continued to be the center of prediction market litigation this week, headlined by an extrao",
+        "datePublished": "2026-08-14T12:23:57Z",
+        "dateModified": "2026-08-14T12:23:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-cftc-escalates-new-york-fight-as-state-chall-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/prediction-markets-kalshi-cftc-new-york-weekly-.jpg?v=3",
+          "caption": "Prediction Markets Weekly Roundup: CFTC Escalates New York Fight as State Challenges Mount",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kalshi suffered setbacks in Connecticut and Washington during a week that also brought new lawsuits, football contract filings and further industry expansion. New York continued to be the center of prediction market litigation this week, headlined by an extraordinary Commodity Futures Trading Commission (CFTC) intervention in the Kalshi battle, a New York City Council probe into operators, and Novig being denied immediate relief in its first legal challenge. Elsewhere, Kalshi began facing geofencing restrictions in Michigan and Nevada, Novig introduced an industry-first 21-and-over trading requirement, and Baltimore became the latest jurisdiction to take prediction markets to court. Here are the top prediction market developments this week. The CFTC escalated Kalshi’s New York dispute this week by issuing an emergency order directing the exchange to continue operating normally even if New York obtains an order that could effectively shut it down. Kalshi quickly cited the order in its Second Circuit appeal, arguing it demonstrates an “irreconcilable conflict” between federal and state law and strengthens its request for an injunction pending appeal.",
+        "dateline": "2026-08-14 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi suffered setbacks in Connecticut and Washington during a week that also brought new lawsuits, football contract filings and further industry expansion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York continued to be the center of prediction market litigation this week, headlined by an extraordinary Commodity Futures Trading Commission (CFTC) intervention in the Kalshi battle, a New York City Council probe into operators, and Novig being denied immediate relief in its first legal challenge."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Markets Weekly Roundup: CFTC Escalates New York Fight as State Challenges Mount",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-cftc-escalates-new-york-fight-as-state-chall-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74896446",
+    "slug": "prediction-markets-weekly-roundup-cftc-escalates-new-york-fight-as-state-chall-2026",
+    "title": "Prediction Markets Weekly Roundup: CFTC Escalates New York Fight as State Challenges Mount",
+    "publishedAt": "2026-08-14T12:23:57Z",
+    "modifiedAt": "2026-08-14T12:23:57Z",
+    "dateline": "2026-08-14 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/187252/prediction-markets-cftc-kalshi-state-lawsuits-weekly-roundup",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/prediction-markets-kalshi-cftc-new-york-weekly-.jpg?v=3",
+    "excerpt": "Kalshi suffered setbacks in Connecticut and Washington during a week that also brought new lawsuits, football contract filings and further industry expansion. New York continued to be the center of prediction market litigation this week, headlined by an extrao",
+    "lede": "Kalshi suffered setbacks in Connecticut and Washington during a week that also brought new lawsuits, football contract filings and further industry expansion.",
+    "body": [
+      "Kalshi suffered setbacks in Connecticut and Washington during a week that also brought new lawsuits, football contract filings and further industry expansion.",
+      "New York continued to be the center of prediction market litigation this week, headlined by an extraordinary Commodity Futures Trading Commission (CFTC) intervention in the Kalshi battle, a New York City Council probe into operators, and Novig being denied immediate relief in its first legal challenge.",
+      "Elsewhere, Kalshi began facing geofencing restrictions in Michigan and Nevada, Novig introduced an industry-first 21-and-over trading requirement, and Baltimore became the latest jurisdiction to take prediction markets to court.",
+      "Here are the top prediction market developments this week.",
+      "The CFTC escalated Kalshi’s New York dispute this week by issuing an emergency order directing the exchange to continue operating normally even if New York obtains an order that could effectively shut it down.",
+      "Kalshi quickly cited the order in its Second Circuit appeal, arguing it demonstrates an “irreconcilable conflict” between federal and state law and strengthens its request for an injunction pending appeal."
+    ]
+  }
+}

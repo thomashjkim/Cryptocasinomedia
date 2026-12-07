@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/why-does-the-uk-gambling-industry-keep-shooting-itself-in-the-foot-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-does-the-uk-gambling-industry-keep-shooting-itself-in-the-foot-2026/data.json",
+  "title": "Why does the UK gambling industry keep shooting itself in the foot? — CryptoCasinoMedia",
+  "description": "The collapse of Bresbet and Bet St George after what appears to have been severe AML and safer gambling failures has supplied fresh ammunition to the industry’s critics. But is weak licensing really the problem, or are enforcement notices creating a distorted ",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/judge-gavel-1461286745gnh1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/why-does-the-uk-gambling-industry-keep-shooting-itself-in-the-foot-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Why does the UK gambling industry keep shooting itself in the foot?",
+        "description": "The collapse of Bresbet and Bet St George after what appears to have been severe AML and safer gambling failures has supplied fresh ammunition to the industry’s critics. But is weak licensing really the problem, or are enforcement notices creating a distorted ",
+        "datePublished": "2026-09-08T09:57:24Z",
+        "dateModified": "2026-09-08T09:57:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/why-does-the-uk-gambling-industry-keep-shooting-itself-in-the-foot-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/judge-gavel-1461286745gnh1.jpg?v=3",
+          "caption": "Why does the UK gambling industry keep shooting itself in the foot?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In the wake of their licence suspensions , announced a fortnight previously by the UK Gambling Commission, it is tempting to see the demise of BresBet and Bet St George as evidence that it is simply too easy to become a British gambling operator. The two related businesses are associated with entrepreneur Nic Brereton and had only recently started operating under their own licences. BresBet was licensed in February 2025, while Bet St George received its licence in December and launched in March this year. At launch six months ago, Brereton told iGB that Bet St George would use the experience he gained applying advanced data models in the medical sector to improve the customer experience in betting. “Sometimes what data tells you is uncomfortable because it’s challenging the norm,” he said at the time. “For me [it’s about] where we can make some marginal differences by using player data and challenging the perspectives of what the industry thinks should and does happen.” The Gambling Commission suspended both licences with immediate effect on 28 August after enquiries revealed suspected social responsibility and AML failings. Reviews are now taking place under section 116 of the Gambling Act 2005. But in the wake of the suspension, the two sites have bowed to the inevitable and shut down completely. According to the Commission’s licensing registry, Bet St George surrendered its four gambling licences on 4 September. BresBet surrendered its own licences on the same date .",
+        "dateline": "2026-09-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the wake of their licence suspensions , announced a fortnight previously by the UK Gambling Commission, it is tempting to see the demise of BresBet and Bet St George as evidence that it is simply too easy to become a British gambling operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The two related businesses are associated with entrepreneur Nic Brereton and had only recently started operating under their own licences. BresBet was licensed in February 2025, while Bet St George received its licence in December and launched in March this year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Why does the UK gambling industry keep shooting itself in the foot?",
+            "item": "https://cryptocasinomedia.com/press-releases/why-does-the-uk-gambling-industry-keep-shooting-itself-in-the-foot-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46289768",
+    "slug": "why-does-the-uk-gambling-industry-keep-shooting-itself-in-the-foot-2026",
+    "title": "Why does the UK gambling industry keep shooting itself in the foot?",
+    "publishedAt": "2026-09-08T09:57:24Z",
+    "modifiedAt": "2026-09-08T09:57:24Z",
+    "dateline": "2026-09-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/why-does-the-uk-gambling-industry-keep-shooting-itself-in-the-foot/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/judge-gavel-1461286745gnh1.jpg?v=3",
+    "excerpt": "The collapse of Bresbet and Bet St George after what appears to have been severe AML and safer gambling failures has supplied fresh ammunition to the industry’s critics. But is weak licensing really the problem, or are enforcement notices creating a distorted ",
+    "lede": "In the wake of their licence suspensions , announced a fortnight previously by the UK Gambling Commission, it is tempting to see the demise of BresBet and Bet St George as evidence that it is simply too easy to become a British gambling operator.",
+    "body": [
+      "In the wake of their licence suspensions , announced a fortnight previously by the UK Gambling Commission, it is tempting to see the demise of BresBet and Bet St George as evidence that it is simply too easy to become a British gambling operator.",
+      "The two related businesses are associated with entrepreneur Nic Brereton and had only recently started operating under their own licences. BresBet was licensed in February 2025, while Bet St George received its licence in December and launched in March this year.",
+      "At launch six months ago, Brereton told iGB that Bet St George would use the experience he gained applying advanced data models in the medical sector to improve the customer experience in betting.",
+      "“Sometimes what data tells you is uncomfortable because it’s challenging the norm,” he said at the time. “For me [it’s about] where we can make some marginal differences by using player data and challenging the perspectives of what the industry thinks should and does happen.”",
+      "The Gambling Commission suspended both licences with immediate effect on 28 August after enquiries revealed suspected social responsibility and AML failings. Reviews are now taking place under section 116 of the Gambling Act 2005. But in the wake of the suspension, the two sites have bowed to the inevitable and shut down completely.",
+      "According to the Commission’s licensing registry, Bet St George surrendered its four gambling licences on 4 September. BresBet surrendered its own licences on the same date ."
+    ]
+  }
+}

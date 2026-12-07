@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/opinion-most-disappointing-part-of-the-budget-is-the-governments-attitude-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/opinion-most-disappointing-part-of-the-budget-is-the-governments-attitude-2026/data.json",
+  "title": "OPINION: Most disappointing part of the budget is the government’s attitude — CryptoCasinoMedia",
+  "description": "The government is using gambling to pay for high street renewal, while excluding gambling from being part of that renewal.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/media.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/opinion-most-disappointing-part-of-the-budget-is-the-governments-attitude-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "OPINION: Most disappointing part of the budget is the government’s attitude",
+        "description": "The government is using gambling to pay for high street renewal, while excluding gambling from being part of that renewal.",
+        "datePublished": "2026-10-31T12:31:19Z",
+        "dateModified": "2026-10-31T12:31:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/opinion-most-disappointing-part-of-the-budget-is-the-governments-attitude-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/media.jpg?v=3",
+          "caption": "OPINION: Most disappointing part of the budget is the government’s attitude",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Prime Minister Andy Burnham’s government has, astutely, identified “the high street” as a ripe political issue in the UK. There’s a pervasive sense across the country that high streets are in decline, and this government has latched onto that with a succession of rhetorical and policy pledges designed to give it a much-needed boost. Largely neglected by previous governments and battered by cost rises, the Covid pandemic and the growth of online commerce, the state of Britain’s high streets is a visible local issue that people care about. Supporting them is likely to play well across the political spectrum, and they directly or indirectly employ many of the ordinary working Britons that Burnham is attempting to target with his localist, basics-first flavour of politics. But not every high street business is equal in this story. Every story needs a villain, and gambling premises have come to be framed as part of that villainy. Back in August, the prime minister drew condemnation from the industry for lumping betting shops in with much-derided vape shops as ‘dodgy businesses’ as he announced greater powers for councils to reject gambling premises. It is not exactly a new direction. When the previous chancellor, Rachel Reeves, nearly doubled remote gaming tax last year, she justified it by linking it to the harms caused by gambling. (The industry rightly pointed out that if this really was about reducing harm then it would funnel some of this revenue towards harm reduction measures, which it did not.)",
+        "dateline": "2026-10-31 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prime Minister Andy Burnham’s government has, astutely, identified “the high street” as a ripe political issue in the UK. There’s a pervasive sense across the country that high streets are in decline, and this government has latched onto that with a succession of rhetorical and policy pledges designed to give it a much-needed boost."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Largely neglected by previous governments and battered by cost rises, the Covid pandemic and the growth of online commerce, the state of Britain’s high streets is a visible local issue that people care about."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "OPINION: Most disappointing part of the budget is the government’s attitude",
+            "item": "https://cryptocasinomedia.com/press-releases/opinion-most-disappointing-part-of-the-budget-is-the-governments-attitude-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29265688",
+    "slug": "opinion-most-disappointing-part-of-the-budget-is-the-governments-attitude-2026",
+    "title": "OPINION: Most disappointing part of the budget is the government’s attitude",
+    "publishedAt": "2026-10-31T12:31:19Z",
+    "modifiedAt": "2026-10-31T12:31:19Z",
+    "dateline": "2026-10-31 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/opinion-uk-government-gambling-attitude-tax-hikes/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/media.jpg?v=3",
+    "excerpt": "The government is using gambling to pay for high street renewal, while excluding gambling from being part of that renewal.",
+    "lede": "Prime Minister Andy Burnham’s government has, astutely, identified “the high street” as a ripe political issue in the UK. There’s a pervasive sense across the country that high streets are in decline, and this government has latched onto that with a succession of rhetorical and policy pledges designed to give it a much-needed boost.",
+    "body": [
+      "Prime Minister Andy Burnham’s government has, astutely, identified “the high street” as a ripe political issue in the UK. There’s a pervasive sense across the country that high streets are in decline, and this government has latched onto that with a succession of rhetorical and policy pledges designed to give it a much-needed boost.",
+      "Largely neglected by previous governments and battered by cost rises, the Covid pandemic and the growth of online commerce, the state of Britain’s high streets is a visible local issue that people care about.",
+      "Supporting them is likely to play well across the political spectrum, and they directly or indirectly employ many of the ordinary working Britons that Burnham is attempting to target with his localist, basics-first flavour of politics.",
+      "But not every high street business is equal in this story. Every story needs a villain, and gambling premises have come to be framed as part of that villainy.",
+      "Back in August, the prime minister drew condemnation from the industry for lumping betting shops in with much-derided vape shops as ‘dodgy businesses’ as he announced greater powers for councils to reject gambling premises.",
+      "It is not exactly a new direction. When the previous chancellor, Rachel Reeves, nearly doubled remote gaming tax last year, she justified it by linking it to the harms caused by gambling. (The industry rightly pointed out that if this really was about reducing harm then it would funnel some of this revenue towards harm reduction measures, which it did not.)"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/data.json",
+  "title": "TAB telecom breaches lead to AU$2.7m fine — CryptoCasinoMedia",
+  "description": "TAB, the flagship brand of Tabcorp Holdings, has been summoned to pay a AU$2.7m (€1.4m) penalty for breaches of Australian marketing and consumer rights. The Australian Communications and Media Authority (ACMA) confirmed that TAB had agreed to pay more than AU",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Shutterstock_Tabcorp.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TAB telecom breaches lead to AU$2.7m fine",
+        "description": "TAB, the flagship brand of Tabcorp Holdings, has been summoned to pay a AU$2.7m (€1.4m) penalty for breaches of Australian marketing and consumer rights. The Australian Communications and Media Authority (ACMA) confirmed that TAB had agreed to pay more than AU",
+        "datePublished": "2026-07-22T08:00:00Z",
+        "dateModified": "2026-07-22T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Shutterstock_Tabcorp.jpg?v=3",
+          "caption": "TAB telecom breaches lead to AU$2.7m fine",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "TAB , the flagship brand of Tabcorp Holdings, has been summoned to pay a AU$2.7m (€1.4m) penalty for breaches of Australian marketing and consumer rights. The Australian Communications and Media Authority (ACMA) confirmed that TAB had agreed to pay more than AU$2.7m after an investigation uncovered “repeated failures to comply with consumer marketing rules between February 2024 and June 2025”. According to the regulator, TAB made 351 telemarketing calls to customers listed on Australia’s Do Not Call Register without consent, 82 calls outside permitted marketing hours and nearly 4,000 calls in which callers failed to properly identify themselves or explain the purpose of the call. Samantha Yorke, ACMA Compliance Director, said that the scale of the breaches was particularly concerning given the risks connected to gambling advertising. “Their choices must be respected – especially given the heightened risks of financial loss and psychological harm from gambling marketing.” Yorke added that the scale of the breaches pointed to “serious weaknesses” in TAB’s compliance systems: “The scale and range of these breaches point to serious weaknesses in TAB’s compliance systems. The ACMA expects TAB to fix these issues, and we will be watching closely to ensure it meets its obligations.”",
+        "dateline": "2026-07-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TAB , the flagship brand of Tabcorp Holdings, has been summoned to pay a AU$2.7m (€1.4m) penalty for breaches of Australian marketing and consumer rights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Australian Communications and Media Authority (ACMA) confirmed that TAB had agreed to pay more than AU$2.7m after an investigation uncovered “repeated failures to comply with consumer marketing rules between February 2024 and June 2025”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TAB telecom breaches lead to AU$2.7m fine",
+            "item": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53637554",
+    "slug": "tab-telecom-breaches-lead-to-au27m-fine-2026",
+    "title": "TAB telecom breaches lead to AU$2.7m fine",
+    "publishedAt": "2026-07-22T08:00:00Z",
+    "modifiedAt": "2026-07-22T08:00:00Z",
+    "dateline": "2026-07-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/07/22/tab-aus-acma-fine/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/05/Shutterstock_Tabcorp.jpg?v=3",
+    "excerpt": "TAB, the flagship brand of Tabcorp Holdings, has been summoned to pay a AU$2.7m (€1.4m) penalty for breaches of Australian marketing and consumer rights. The Australian Communications and Media Authority (ACMA) confirmed that TAB had agreed to pay more than AU",
+    "lede": "TAB , the flagship brand of Tabcorp Holdings, has been summoned to pay a AU$2.7m (€1.4m) penalty for breaches of Australian marketing and consumer rights.",
+    "body": [
+      "TAB , the flagship brand of Tabcorp Holdings, has been summoned to pay a AU$2.7m (€1.4m) penalty for breaches of Australian marketing and consumer rights.",
+      "The Australian Communications and Media Authority (ACMA) confirmed that TAB had agreed to pay more than AU$2.7m after an investigation uncovered “repeated failures to comply with consumer marketing rules between February 2024 and June 2025”.",
+      "According to the regulator, TAB made 351 telemarketing calls to customers listed on Australia’s Do Not Call Register without consent, 82 calls outside permitted marketing hours and nearly 4,000 calls in which callers failed to properly identify themselves or explain the purpose of the call.",
+      "Samantha Yorke, ACMA Compliance Director, said that the scale of the breaches was particularly concerning given the risks connected to gambling advertising.",
+      "“Their choices must be respected – especially given the heightened risks of financial loss and psychological harm from gambling marketing.”",
+      "Yorke added that the scale of the breaches pointed to “serious weaknesses” in TAB’s compliance systems: “The scale and range of these breaches point to serious weaknesses in TAB’s compliance systems. The ACMA expects TAB to fix these issues, and we will be watching closely to ensure it meets its obligations.”"
+    ]
+  }
+}

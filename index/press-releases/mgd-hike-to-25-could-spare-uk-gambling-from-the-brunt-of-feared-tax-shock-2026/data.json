@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mgd-hike-to-25-could-spare-uk-gambling-from-the-brunt-of-feared-tax-shock-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgd-hike-to-25-could-spare-uk-gambling-from-the-brunt-of-feared-tax-shock-2026/data.json",
+  "title": "MGD hike to 25% could spare UK gambling from the brunt of feared tax shock — CryptoCasinoMedia",
+  "description": "A reported Budget proposal points to a softer tax increase than many betting and gaming businesses had feared.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/3be16aef-8022-48c9-a1d3-9e8bf1ae8b27.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mgd-hike-to-25-could-spare-uk-gambling-from-the-brunt-of-feared-tax-shock-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MGD hike to 25% could spare UK gambling from the brunt of feared tax shock",
+        "description": "A reported Budget proposal points to a softer tax increase than many betting and gaming businesses had feared.",
+        "datePublished": "2026-10-21T15:51:45Z",
+        "dateModified": "2026-10-21T15:51:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgd-hike-to-25-could-spare-uk-gambling-from-the-brunt-of-feared-tax-shock-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/3be16aef-8022-48c9-a1d3-9e8bf1ae8b27.jpg?v=3",
+          "caption": "MGD hike to 25% could spare UK gambling from the brunt of feared tax shock",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A reported Budget proposal points to a softer tax increase than many betting and gaming businesses had feared. The UK government is expected to raise Machine Games Duty on category B gaming machines from 20 per cent to 25 per cent in the upcoming Autumn Budget, according to reports. While the move would increase costs for land-based gambling businesses, it falls well short of the 40 per cent rate proposed by gambling reform campaigners and supported by a group of Labour MPs. As a result, many operators are likely to view the measure as a more manageable outcome than the industry had feared. UK.- With just a week to go until the unveiling of the UK Autumn Budget, reports now suggest that Chancellor John Healey is preparing to increase Machine Games Duty (MGD) on category B gaming machines by 5 percentage points. According to unnamed sources cited by The Times, the increases will be significantly lower than the doubling of the current duty proposed by the Social Market Foundation (SMF) in June and supported by at least 90 Labour MPs. If confirmed when the Budget is unveiled on October 29, the standard MGD rate on category B machines would rise from 20 per cent to 25 per cent. While that would still represent a tax increase for the land-based gambling and entertainment sector, many stakeholders are likely to view it as a considerably better outcome than the 40 per cent rate some campaigners and politicians have advocated in recent months. The prospect of a much steeper increase has weighed heavily on the SMF published a report calling for MGD to be doubled to 40 per cent. The proposal subsequently gained support among gambling reform advocates. Most recently, 90 Labour MPs backed a letter from Labour MP Alex Ballinger that urged the government to adopt the SMF’s recommendation. Former Prime Minister Gordon Brown has also publicly called for a higher MGD rate, arguing that additional tax revenues could help fund measures aimed at addressing rising living costs. That the final announcement should see a lower rate than that proposed would not be surprising as it would follow the pattern of the build-up to last year’s Autumn Budget. Brown and the SMF had called for Remote Gaming Duty (RGD) to be increased to 50 per cent and General Betting Duty (GBD) to 25 per cent. In the end, RGD was hiked to 40 per cent from April 2026 and GBD will rise to 25 per cent from April 2027. Retail betting and horse betting were exempted from the rise.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A reported Budget proposal points to a softer tax increase than many betting and gaming businesses had feared."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK government is expected to raise Machine Games Duty on category B gaming machines from 20 per cent to 25 per cent in the upcoming Autumn Budget, according to reports. While the move would increase costs for land-based gambling businesses, it falls well short of the 40 per cent rate proposed by gambling reform campaigners and supported by a group of Labour MPs. As a result, many operators are likely to view the measure as a more manageable outcome than the industry had feared."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MGD hike to 25% could spare UK gambling from the brunt of feared tax shock",
+            "item": "https://cryptocasinomedia.com/press-releases/mgd-hike-to-25-could-spare-uk-gambling-from-the-brunt-of-feared-tax-shock-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34852517",
+    "slug": "mgd-hike-to-25-could-spare-uk-gambling-from-the-brunt-of-feared-tax-shock-2026",
+    "title": "MGD hike to 25% could spare UK gambling from the brunt of feared tax shock",
+    "publishedAt": "2026-10-21T15:51:45Z",
+    "modifiedAt": "2026-10-21T15:51:45Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/mgd-tax-rise-retail-gambling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/3be16aef-8022-48c9-a1d3-9e8bf1ae8b27.jpg?v=3",
+    "excerpt": "A reported Budget proposal points to a softer tax increase than many betting and gaming businesses had feared.",
+    "lede": "A reported Budget proposal points to a softer tax increase than many betting and gaming businesses had feared.",
+    "body": [
+      "A reported Budget proposal points to a softer tax increase than many betting and gaming businesses had feared.",
+      "The UK government is expected to raise Machine Games Duty on category B gaming machines from 20 per cent to 25 per cent in the upcoming Autumn Budget, according to reports. While the move would increase costs for land-based gambling businesses, it falls well short of the 40 per cent rate proposed by gambling reform campaigners and supported by a group of Labour MPs. As a result, many operators are likely to view the measure as a more manageable outcome than the industry had feared.",
+      "UK.- With just a week to go until the unveiling of the UK Autumn Budget, reports now suggest that Chancellor John Healey is preparing to increase Machine Games Duty (MGD) on category B gaming machines by 5 percentage points. According to unnamed sources cited by The Times, the increases will be significantly lower than the doubling of the current duty proposed by the Social Market Foundation (SMF) in June and supported by at least 90 Labour MPs.",
+      "If confirmed when the Budget is unveiled on October 29, the standard MGD rate on category B machines would rise from 20 per cent to 25 per cent. While that would still represent a tax increase for the land-based gambling and entertainment sector, many stakeholders are likely to view it as a considerably better outcome than the 40 per cent rate some campaigners and politicians have advocated in recent months.",
+      "The prospect of a much steeper increase has weighed heavily on the SMF published a report calling for MGD to be doubled to 40 per cent. The proposal subsequently gained support among gambling reform advocates. Most recently, 90 Labour MPs backed a letter from Labour MP Alex Ballinger that urged the government to adopt the SMF’s recommendation. Former Prime Minister Gordon Brown has also publicly called for a higher MGD rate, arguing that additional tax revenues could help fund measures aimed at addressing rising living costs.",
+      "That the final announcement should see a lower rate than that proposed would not be surprising as it would follow the pattern of the build-up to last year’s Autumn Budget. Brown and the SMF had called for Remote Gaming Duty (RGD) to be increased to 50 per cent and General Betting Duty (GBD) to 25 per cent. In the end, RGD was hiked to 40 per cent from April 2026 and GBD will rise to 25 per cent from April 2027. Retail betting and horse betting were exempted from the rise."
+    ]
+  }
+}

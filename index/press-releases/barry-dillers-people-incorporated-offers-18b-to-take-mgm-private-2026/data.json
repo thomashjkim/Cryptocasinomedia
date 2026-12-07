@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/barry-dillers-people-incorporated-offers-18b-to-take-mgm-private-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/barry-dillers-people-incorporated-offers-18b-to-take-mgm-private-2026/data.json",
+  "title": "Barry Diller’s People Incorporated Offers $18B to Take MGM Private — CryptoCasinoMedia",
+  "description": "The proposal comes days after Fertitta Entertainment agreed to acquire Caesars Entertainment, putting two of the largest U.S. casino operators at the center of major takeover deals. Barry Diller’s People Incorporated has submitted a proposal to take MGM Resort",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/mgm-grand-las-vegas-mgm-resorts-acquisition-164644.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/barry-dillers-people-incorporated-offers-18b-to-take-mgm-private-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Barry Diller’s People Incorporated Offers $18B to Take MGM Private",
+        "description": "The proposal comes days after Fertitta Entertainment agreed to acquire Caesars Entertainment, putting two of the largest U.S. casino operators at the center of major takeover deals. Barry Diller’s People Incorporated has submitted a proposal to take MGM Resort",
+        "datePublished": "2026-06-02T07:30:45Z",
+        "dateModified": "2026-06-02T07:30:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/barry-dillers-people-incorporated-offers-18b-to-take-mgm-private-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/mgm-grand-las-vegas-mgm-resorts-acquisition-164644.jpg?v=3",
+          "caption": "Barry Diller’s People Incorporated Offers $18B to Take MGM Private",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The proposal comes days after Fertitta Entertainment agreed to acquire Caesars Entertainment, putting two of the largest U.S. casino operators at the center of major takeover deals. Barry Diller’s People Incorporated has submitted a proposal to take MGM Resorts International private through a $48.30-per-share cash offer for the shares it does not already own, valued at approximately $18 billion. People Incorporated, formerly IAC, currently owns 66.8 million MGM shares, representing a 26.1% stake in the company. The company is MGM’s largest shareholder. According to the proposal, the offer represents a 10.6% premium to MGM’s most recent closing price. It’s a 24.1% premium to the stock’s 30-day volume-weighted average price and a more than 30% premium to its 90-day volume-weighted average price. We believe that MGM’s assets and businesses are not currently realizing their full potential in the public markets and that it will be difficult to correct this situation in MGM’s current form as a public company.” The company stated that it expects to own “just over” 50.1% of MGM’s post-closing equity, thereby gaining control of the business. Other investors, potentially including current MGM shareholders, would hold minority interests.",
+        "dateline": "2026-06-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposal comes days after Fertitta Entertainment agreed to acquire Caesars Entertainment, putting two of the largest U.S. casino operators at the center of major takeover deals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Barry Diller’s People Incorporated has submitted a proposal to take MGM Resorts International private through a $48.30-per-share cash offer for the shares it does not already own, valued at approximately $18 billion."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Barry Diller’s People Incorporated Offers $18B to Take MGM Private",
+            "item": "https://cryptocasinomedia.com/press-releases/barry-dillers-people-incorporated-offers-18b-to-take-mgm-private-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56863824",
+    "slug": "barry-dillers-people-incorporated-offers-18b-to-take-mgm-private-2026",
+    "title": "Barry Diller’s People Incorporated Offers $18B to Take MGM Private",
+    "publishedAt": "2026-06-02T07:30:45Z",
+    "modifiedAt": "2026-06-02T07:30:45Z",
+    "dateline": "2026-06-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/164641/barry-diller-people-incorporated-18b-offer-mgm",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/mgm-grand-las-vegas-mgm-resorts-acquisition-164644.jpg?v=3",
+    "excerpt": "The proposal comes days after Fertitta Entertainment agreed to acquire Caesars Entertainment, putting two of the largest U.S. casino operators at the center of major takeover deals. Barry Diller’s People Incorporated has submitted a proposal to take MGM Resort",
+    "lede": "The proposal comes days after Fertitta Entertainment agreed to acquire Caesars Entertainment, putting two of the largest U.S. casino operators at the center of major takeover deals.",
+    "body": [
+      "The proposal comes days after Fertitta Entertainment agreed to acquire Caesars Entertainment, putting two of the largest U.S. casino operators at the center of major takeover deals.",
+      "Barry Diller’s People Incorporated has submitted a proposal to take MGM Resorts International private through a $48.30-per-share cash offer for the shares it does not already own, valued at approximately $18 billion.",
+      "People Incorporated, formerly IAC, currently owns 66.8 million MGM shares, representing a 26.1% stake in the company. The company is MGM’s largest shareholder.",
+      "According to the proposal, the offer represents a 10.6% premium to MGM’s most recent closing price. It’s a 24.1% premium to the stock’s 30-day volume-weighted average price and a more than 30% premium to its 90-day volume-weighted average price.",
+      "We believe that MGM’s assets and businesses are not currently realizing their full potential in the public markets and that it will be difficult to correct this situation in MGM’s current form as a public company.”",
+      "The company stated that it expects to own “just over” 50.1% of MGM’s post-closing equity, thereby gaining control of the business. Other investors, potentially including current MGM shareholders, would hold minority interests."
+    ]
+  }
+}

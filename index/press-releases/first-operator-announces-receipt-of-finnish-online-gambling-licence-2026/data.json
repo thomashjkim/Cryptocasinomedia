@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/first-operator-announces-receipt-of-finnish-online-gambling-licence-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/first-operator-announces-receipt-of-finnish-online-gambling-licence-2026/data.json",
+  "title": "First operator announces receipt of Finnish online gambling licence — CryptoCasinoMedia",
+  "description": "A Malta-based igaming operator says it has successfully completed the Finnish gaming licensing process.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/d3e6ba08-67af-43d9-96b2-19c102cecb6d.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/first-operator-announces-receipt-of-finnish-online-gambling-licence-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "First operator announces receipt of Finnish online gambling licence",
+        "description": "A Malta-based igaming operator says it has successfully completed the Finnish gaming licensing process.",
+        "datePublished": "2026-10-15T21:06:01Z",
+        "dateModified": "2026-10-15T21:06:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/first-operator-announces-receipt-of-finnish-online-gambling-licence-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/d3e6ba08-67af-43d9-96b2-19c102cecb6d.jpg?v=3",
+          "caption": "First operator announces receipt of Finnish online gambling licence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A Malta-based igaming operator says it has successfully completed the Finnish gaming licensing process. Finland.- Wildz Group has become the first operator to publicly announce that it has received an online gambling licence in Finland. The licence would grant the Malta-based company permission to operate when the country’s regulated market opens next year. Licensed igaming in Finland is due to launch on July 1 2027 under the oversight of the new Finnish Gambling Act , ending the monopoly of state-owned Veikkaus over online gambling in the country. The licence application process opened on March 1. Last month, the National Police Board reported that it had received 75 licence applications by September 22, more than had been expected for a country of 5.6 million people. Writing on LinkedIn, Wildz Group board member Lasse Rantala said the company had successfully completed the licensing process and that preparations for the launch in July 2027 were continuing. The National Police Board has not yet publicly disclosed the outcome of any licence applications. It remains unclear whether the regulator intends to publish a list of approved operators or if decisions on other applications have already been finalised. Applicants were required to pay a €29,000 processing fee and there was no cap on the number of licences available. Several operators had announced that they had applied, including Veikkaus and Hippos ATG.",
+        "dateline": "2026-10-15 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Malta-based igaming operator says it has successfully completed the Finnish gaming licensing process."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Finland.- Wildz Group has become the first operator to publicly announce that it has received an online gambling licence in Finland. The licence would grant the Malta-based company permission to operate when the country’s regulated market opens next year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "First operator announces receipt of Finnish online gambling licence",
+            "item": "https://cryptocasinomedia.com/press-releases/first-operator-announces-receipt-of-finnish-online-gambling-licence-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50169935",
+    "slug": "first-operator-announces-receipt-of-finnish-online-gambling-licence-2026",
+    "title": "First operator announces receipt of Finnish online gambling licence",
+    "publishedAt": "2026-10-15T21:06:01Z",
+    "modifiedAt": "2026-10-15T21:06:01Z",
+    "dateline": "2026-10-15 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/first-operator-announces-receipt-of-finnish-online-gambling-licence",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/d3e6ba08-67af-43d9-96b2-19c102cecb6d.jpg?v=3",
+    "excerpt": "A Malta-based igaming operator says it has successfully completed the Finnish gaming licensing process.",
+    "lede": "A Malta-based igaming operator says it has successfully completed the Finnish gaming licensing process.",
+    "body": [
+      "A Malta-based igaming operator says it has successfully completed the Finnish gaming licensing process.",
+      "Finland.- Wildz Group has become the first operator to publicly announce that it has received an online gambling licence in Finland. The licence would grant the Malta-based company permission to operate when the country’s regulated market opens next year.",
+      "Licensed igaming in Finland is due to launch on July 1 2027 under the oversight of the new Finnish Gambling Act , ending the monopoly of state-owned Veikkaus over online gambling in the country. The licence application process opened on March 1. Last month, the National Police Board reported that it had received 75 licence applications by September 22, more than had been expected for a country of 5.6 million people.",
+      "Writing on LinkedIn, Wildz Group board member Lasse Rantala said the company had successfully completed the licensing process and that preparations for the launch in July 2027 were continuing.",
+      "The National Police Board has not yet publicly disclosed the outcome of any licence applications. It remains unclear whether the regulator intends to publish a list of approved operators or if decisions on other applications have already been finalised.",
+      "Applicants were required to pay a €29,000 processing fee and there was no cap on the number of licences available. Several operators had announced that they had applied, including Veikkaus and Hippos ATG."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pivots-pullbacks-and-profitability-is-this-the-era-of-consolidation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pivots-pullbacks-and-profitability-is-this-the-era-of-consolidation-2026/data.json",
+  "title": "Pivots, pullbacks and profitability – is this the era of consolidation? — CryptoCasinoMedia",
+  "description": "After years of expansion and diversification, it seems as though gaming companies from across the industry are now looking at opportunities for consolidation.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2021/11/For-sale-sign.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pivots-pullbacks-and-profitability-is-this-the-era-of-consolidation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pivots, pullbacks and profitability – is this the era of consolidation?",
+        "description": "After years of expansion and diversification, it seems as though gaming companies from across the industry are now looking at opportunities for consolidation.",
+        "datePublished": "2026-07-20T21:48:54Z",
+        "dateModified": "2026-07-20T21:48:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pivots-pullbacks-and-profitability-is-this-the-era-of-consolidation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2021/11/For-sale-sign.jpg?v=3",
+          "caption": "Pivots, pullbacks and profitability – is this the era of consolidation?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Last week, iGB reported that International Game Technology had made the decision to sunset its electronic tables game division in 2027 as it looks to narrow its focus on “core business priorities and long-term growth objectives”. The move is the latest example of a big industry player scaling back after years of diversification and expansion, and may be the latest indication that this is now an era of consolidation and a return to core businesses. IGT was acquired, merged with Everi Holdings and taken private by Apollo Global Management in a $6.3 billion transaction that closed last year. The first big change from the deal was the spin-off of IGT’s former lottery division into a separate company, Brightstar Lottery. Now, the closure of its ETG division is the latest sign that IGT’s remit is narrowing, not growing. This transformation is very similar to one of IGT’s chief competitors, Light & Wonder. L&W, formerly Scientific Games, divested its lottery and sports betting divisions in 2021. Like IGT, L&W has since returned its focus primarily to games and systems, and its shares are up 30% in the last five years. In a statement released after the completion of L&W’s sports betting divestiture in 2022, CEO Matt Wilson lauded his new “streamlined organisation”, and added that his team now had “a singular focus on building great games fully cross-platform”. This movement towards consolidation has been prominent among casino operators as well, especially with regard to online offerings. In previous years, the rush toward “omnichannel” was fast and furious, mostly in the aftermath of the PASPA decision in 2018. But some big names have left omnichannel efforts behind, or significantly curtailed them.",
+        "dateline": "2026-07-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last week, iGB reported that International Game Technology had made the decision to sunset its electronic tables game division in 2027 as it looks to narrow its focus on “core business priorities and long-term growth objectives”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The move is the latest example of a big industry player scaling back after years of diversification and expansion, and may be the latest indication that this is now an era of consolidation and a return to core businesses."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pivots, pullbacks and profitability – is this the era of consolidation?",
+            "item": "https://cryptocasinomedia.com/press-releases/pivots-pullbacks-and-profitability-is-this-the-era-of-consolidation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24622786",
+    "slug": "pivots-pullbacks-and-profitability-is-this-the-era-of-consolidation-2026",
+    "title": "Pivots, pullbacks and profitability – is this the era of consolidation?",
+    "publishedAt": "2026-07-20T21:48:54Z",
+    "modifiedAt": "2026-07-20T21:48:54Z",
+    "dateline": "2026-07-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/gaming-industry-consolidation/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2021/11/For-sale-sign.jpg?v=3",
+    "excerpt": "After years of expansion and diversification, it seems as though gaming companies from across the industry are now looking at opportunities for consolidation.",
+    "lede": "Last week, iGB reported that International Game Technology had made the decision to sunset its electronic tables game division in 2027 as it looks to narrow its focus on “core business priorities and long-term growth objectives”.",
+    "body": [
+      "Last week, iGB reported that International Game Technology had made the decision to sunset its electronic tables game division in 2027 as it looks to narrow its focus on “core business priorities and long-term growth objectives”.",
+      "The move is the latest example of a big industry player scaling back after years of diversification and expansion, and may be the latest indication that this is now an era of consolidation and a return to core businesses.",
+      "IGT was acquired, merged with Everi Holdings and taken private by Apollo Global Management in a $6.3 billion transaction that closed last year. The first big change from the deal was the spin-off of IGT’s former lottery division into a separate company, Brightstar Lottery. Now, the closure of its ETG division is the latest sign that IGT’s remit is narrowing, not growing.",
+      "This transformation is very similar to one of IGT’s chief competitors, Light & Wonder. L&W, formerly Scientific Games, divested its lottery and sports betting divisions in 2021. Like IGT, L&W has since returned its focus primarily to games and systems, and its shares are up 30% in the last five years.",
+      "In a statement released after the completion of L&W’s sports betting divestiture in 2022, CEO Matt Wilson lauded his new “streamlined organisation”, and added that his team now had “a singular focus on building great games fully cross-platform”.",
+      "This movement towards consolidation has been prominent among casino operators as well, especially with regard to online offerings. In previous years, the rush toward “omnichannel” was fast and furious, mostly in the aftermath of the PASPA decision in 2018. But some big names have left omnichannel efforts behind, or significantly curtailed them."
+    ]
+  }
+}

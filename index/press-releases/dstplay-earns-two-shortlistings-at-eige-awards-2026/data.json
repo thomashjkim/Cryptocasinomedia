@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstplay-earns-two-shortlistings-at-eige-awards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstplay-earns-two-shortlistings-at-eige-awards-2026/data.json",
+  "title": "DSTPLAY earns two shortlistings at EIGE Awards — CryptoCasinoMedia",
+  "description": "DSTPLAY’s recognition underlines its growing creative impact and market presence across the igaming sector.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/DSTPLAY-EIGE-Awards.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstplay-earns-two-shortlistings-at-eige-awards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTPLAY earns two shortlistings at EIGE Awards",
+        "description": "DSTPLAY’s recognition underlines its growing creative impact and market presence across the igaming sector.",
+        "datePublished": "2026-10-26T14:38:40Z",
+        "dateModified": "2026-10-26T14:38:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstplay-earns-two-shortlistings-at-eige-awards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/DSTPLAY-EIGE-Awards.jpg?v=3",
+          "caption": "DSTPLAY earns two shortlistings at EIGE Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "DSTPLAY’s recognition underlines its growing creative impact and market presence across the igaming sector. Press release.- DSTPLAY has been shortlisted in two categories at the European iGaming Excellence (EIGE) Awards : Rising Star in iGaming and Best Game Developer . The dual recognition highlights the studio’s development within the igaming sector and its focus on creating casino games for the market. The Rising Star in iGaming category recognises emerging progress and potential across the industry, while Best Game Developer focuses on the work involved in creating casino gaming content . For DSTPLAY, being shortlisted in both categories brings attention to its development journey and its role in the wider igaming ecosystem. As a casino game development studio, DSTPLAY creates titles across several popular game categories, including slots, baccarat, poker, blackjack, and multiplayer fishing games. Its development process brings together game mechanics, graphics, animation, and sound to build complete gaming experiences for operators and their players. With in-house creative capabilities, the studio works across both visual presentation and gameplay design. DSTPLAY’s portfolio serves operators looking to introduce varied content to their casino offerings. Alongside its existing titles, the studio develops custom casino games to address different business requirements and market preferences. This approach allows operators to consider game content that aligns with their portfolios while offering players a broader selection of titles. The two EIGE shortlistings place different aspects of DSTPLAY’s work in focus. Rising Star in iGaming acknowledges the studio’s position in a competitive and continually developing sector, while Best Game Developer draws attention to its core specialisation in casino game creation. Together, the nominations provide an opportunity to highlight the studio’s ongoing work and ambitions in the international igaming market.",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DSTPLAY’s recognition underlines its growing creative impact and market presence across the igaming sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DSTPLAY has been shortlisted in two categories at the European iGaming Excellence (EIGE) Awards : Rising Star in iGaming and Best Game Developer . The dual recognition highlights the studio’s development within the igaming sector and its focus on creating casino games for the market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTPLAY earns two shortlistings at EIGE Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/dstplay-earns-two-shortlistings-at-eige-awards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3555260",
+    "slug": "dstplay-earns-two-shortlistings-at-eige-awards-2026",
+    "title": "DSTPLAY earns two shortlistings at EIGE Awards",
+    "publishedAt": "2026-10-26T14:38:40Z",
+    "modifiedAt": "2026-10-26T14:38:40Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstplay-eige-awards-game-developer-shortlist",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/DSTPLAY-EIGE-Awards.jpg?v=3",
+    "excerpt": "DSTPLAY’s recognition underlines its growing creative impact and market presence across the igaming sector.",
+    "lede": "DSTPLAY’s recognition underlines its growing creative impact and market presence across the igaming sector.",
+    "body": [
+      "DSTPLAY’s recognition underlines its growing creative impact and market presence across the igaming sector.",
+      "Press release.- DSTPLAY has been shortlisted in two categories at the European iGaming Excellence (EIGE) Awards : Rising Star in iGaming and Best Game Developer . The dual recognition highlights the studio’s development within the igaming sector and its focus on creating casino games for the market.",
+      "The Rising Star in iGaming category recognises emerging progress and potential across the industry, while Best Game Developer focuses on the work involved in creating casino gaming content . For DSTPLAY, being shortlisted in both categories brings attention to its development journey and its role in the wider igaming ecosystem.",
+      "As a casino game development studio, DSTPLAY creates titles across several popular game categories, including slots, baccarat, poker, blackjack, and multiplayer fishing games. Its development process brings together game mechanics, graphics, animation, and sound to build complete gaming experiences for operators and their players. With in-house creative capabilities, the studio works across both visual presentation and gameplay design.",
+      "DSTPLAY’s portfolio serves operators looking to introduce varied content to their casino offerings. Alongside its existing titles, the studio develops custom casino games to address different business requirements and market preferences. This approach allows operators to consider game content that aligns with their portfolios while offering players a broader selection of titles.",
+      "The two EIGE shortlistings place different aspects of DSTPLAY’s work in focus. Rising Star in iGaming acknowledges the studio’s position in a competitive and continually developing sector, while Best Game Developer draws attention to its core specialisation in casino game creation. Together, the nominations provide an opportunity to highlight the studio’s ongoing work and ambitions in the international igaming market."
+    ]
+  }
+}

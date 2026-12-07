@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-michigan-ruling-cme-lawsuit-and-new-launches-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-michigan-ruling-cme-lawsuit-and-new-launches-2026/data.json",
+  "title": "Prediction Markets Weekly Roundup: Michigan Ruling, CME Lawsuit and New Launches Shape Busy Week — CryptoCasinoMedia",
+  "description": "Michigan dealt a setback to Polymarket and Robinhood, Kentucky escalated its fight against prediction markets, and a wave of new launches and partnerships underscored continued industry growth. This week brought significant developments for prediction markets,",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-markets-weekly-roundup-courts-regulation-market-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-michigan-ruling-cme-lawsuit-and-new-launches-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Markets Weekly Roundup: Michigan Ruling, CME Lawsuit and New Launches Shape Busy Week",
+        "description": "Michigan dealt a setback to Polymarket and Robinhood, Kentucky escalated its fight against prediction markets, and a wave of new launches and partnerships underscored continued industry growth. This week brought significant developments for prediction markets,",
+        "datePublished": "2026-06-19T09:09:38Z",
+        "dateModified": "2026-06-19T09:09:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-michigan-ruling-cme-lawsuit-and-new-launches-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-markets-weekly-roundup-courts-regulation-market-.jpg?v=3",
+          "caption": "Prediction Markets Weekly Roundup: Michigan Ruling, CME Lawsuit and New Launches Shape Busy Week",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Michigan dealt a setback to Polymarket and Robinhood, Kentucky escalated its fight against prediction markets, and a wave of new launches and partnerships underscored continued industry growth. This week brought significant developments for prediction markets, as courts weighed in on sports-event contracts, regulators expanded enforcement efforts, and several companies moved forward with new launches and exchange applications. Meanwhile, CME escalated tensions within the derivatives industry by suing the CFTC over its approval of Kalshi’s perpetual futures contracts. A federal judge in Michigan denied preliminary injunction requests filed by Polymarket and Robinhood. The court concluded that the companies had not demonstrated a likelihood of success on the merits. In two nearly identical rulings, U.S. District Judge Paul Maloney determined that sports-event contracts are likely not swaps under the Commodity Exchange Act. He questioned whether Congress intended federal commodities regulation to preempt state gambling laws. Kentucky Attorney General Russell Coleman filed lawsuits against Kalshi and Polymarket , along with sweepstakes operator VGW. The complaints allege the companies are conducting illegal gambling operations within the state. The lawsuits arrived days after the newly formed Coalition for Fair Markets, representing Kalshi, Polymarket US, and Crypto.com’s derivatives exchange, filed a lawsuit challenging Kentucky’s recently enacted prediction market tax and related restrictions.",
+        "dateline": "2026-06-19 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Michigan dealt a setback to Polymarket and Robinhood, Kentucky escalated its fight against prediction markets, and a wave of new launches and partnerships underscored continued industry growth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This week brought significant developments for prediction markets, as courts weighed in on sports-event contracts, regulators expanded enforcement efforts, and several companies moved forward with new launches and exchange applications. Meanwhile, CME escalated tensions within the derivatives industry by suing the CFTC over its approval of Kalshi’s perpetual futures contracts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Markets Weekly Roundup: Michigan Ruling, CME Lawsuit and New Launches Shape Busy Week",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-michigan-ruling-cme-lawsuit-and-new-launches-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84650239",
+    "slug": "prediction-markets-weekly-roundup-michigan-ruling-cme-lawsuit-and-new-launches-2026",
+    "title": "Prediction Markets Weekly Roundup: Michigan Ruling, CME Lawsuit and New Launches Shape Busy Week",
+    "publishedAt": "2026-06-19T09:09:38Z",
+    "modifiedAt": "2026-06-19T09:09:38Z",
+    "dateline": "2026-06-19 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/167702/prediction-markets-weekly-roundup-litigation-launches",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-markets-weekly-roundup-courts-regulation-market-.jpg?v=3",
+    "excerpt": "Michigan dealt a setback to Polymarket and Robinhood, Kentucky escalated its fight against prediction markets, and a wave of new launches and partnerships underscored continued industry growth. This week brought significant developments for prediction markets,",
+    "lede": "Michigan dealt a setback to Polymarket and Robinhood, Kentucky escalated its fight against prediction markets, and a wave of new launches and partnerships underscored continued industry growth.",
+    "body": [
+      "Michigan dealt a setback to Polymarket and Robinhood, Kentucky escalated its fight against prediction markets, and a wave of new launches and partnerships underscored continued industry growth.",
+      "This week brought significant developments for prediction markets, as courts weighed in on sports-event contracts, regulators expanded enforcement efforts, and several companies moved forward with new launches and exchange applications. Meanwhile, CME escalated tensions within the derivatives industry by suing the CFTC over its approval of Kalshi’s perpetual futures contracts.",
+      "A federal judge in Michigan denied preliminary injunction requests filed by Polymarket and Robinhood. The court concluded that the companies had not demonstrated a likelihood of success on the merits.",
+      "In two nearly identical rulings, U.S. District Judge Paul Maloney determined that sports-event contracts are likely not swaps under the Commodity Exchange Act. He questioned whether Congress intended federal commodities regulation to preempt state gambling laws.",
+      "Kentucky Attorney General Russell Coleman filed lawsuits against Kalshi and Polymarket , along with sweepstakes operator VGW. The complaints allege the companies are conducting illegal gambling operations within the state.",
+      "The lawsuits arrived days after the newly formed Coalition for Fair Markets, representing Kalshi, Polymarket US, and Crypto.com’s derivatives exchange, filed a lawsuit challenging Kentucky’s recently enacted prediction market tax and related restrictions."
+    ]
+  }
+}

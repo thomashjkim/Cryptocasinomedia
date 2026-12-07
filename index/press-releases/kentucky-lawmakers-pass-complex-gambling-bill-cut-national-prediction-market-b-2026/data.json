@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kentucky-lawmakers-pass-complex-gambling-bill-cut-national-prediction-market-b-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kentucky-lawmakers-pass-complex-gambling-bill-cut-national-prediction-market-b-2026/data.json",
+  "title": "Kentucky Lawmakers Pass Complex Gambling Bill, Cut National Prediction Market Ban for Licensed Sportsbooks — CryptoCasinoMedia",
+  "description": "Kentucky sports betting operators said previous prediction market language would force them out of state It seemed only fitting that one of the more complex bills before the Kentucky General Assembly this year passed the state Senate Wednesday in less-than-eas",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Kentucky_welcome_sign.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kentucky-lawmakers-pass-complex-gambling-bill-cut-national-prediction-market-b-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kentucky Lawmakers Pass Complex Gambling Bill, Cut National Prediction Market Ban for Licensed Sportsbooks",
+        "description": "Kentucky sports betting operators said previous prediction market language would force them out of state It seemed only fitting that one of the more complex bills before the Kentucky General Assembly this year passed the state Senate Wednesday in less-than-eas",
+        "datePublished": "2026-04-02T09:55:00Z",
+        "dateModified": "2026-04-02T09:55:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kentucky-lawmakers-pass-complex-gambling-bill-cut-national-prediction-market-b-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Kentucky_welcome_sign.jpg?v=3",
+          "caption": "Kentucky Lawmakers Pass Complex Gambling Bill, Cut National Prediction Market Ban for Licensed Sportsbooks",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kentucky sports betting operators said previous prediction market language would force them out of state It seemed only fitting that one of the more complex bills before the Kentucky General Assembly this year passed the state Senate Wednesday in less-than-easy fashion. House Bill 904 passed the Senate shortly after 10 p.m. ET by a 24-13 vote. However, it needed a second vote after supporters realized they improperly included a floor amendment. Moments later, it passed again by the same tally. A little over an hour later, the House concurred with the Senate’s changes by a 64-19 vote. The bill now goes to Gov. Andy Beshear for his consideration. Wednesday was the final day for the General Assembly to meet before it recesses while Beshear considers the bills sent to him. Lawmakers will have a chance to override any vetoes during their final two days in Frankfort, April 14-15. Both chambers need only simple majorities to override the Democratic governor’s veto. Republicans hold 80% of the 100 seats in the House and 32 of the 38 (84.2%) in the Senate.",
+        "dateline": "2026-04-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kentucky sports betting operators said previous prediction market language would force them out of state"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It seemed only fitting that one of the more complex bills before the Kentucky General Assembly this year passed the state Senate Wednesday in less-than-easy fashion."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kentucky Lawmakers Pass Complex Gambling Bill, Cut National Prediction Market Ban for Licensed Sportsbooks",
+            "item": "https://cryptocasinomedia.com/press-releases/kentucky-lawmakers-pass-complex-gambling-bill-cut-national-prediction-market-b-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56643150",
+    "slug": "kentucky-lawmakers-pass-complex-gambling-bill-cut-national-prediction-market-b-2026",
+    "title": "Kentucky Lawmakers Pass Complex Gambling Bill, Cut National Prediction Market Ban for Licensed Sportsbooks",
+    "publishedAt": "2026-04-02T09:55:00Z",
+    "modifiedAt": "2026-04-02T09:55:00Z",
+    "dateline": "2026-04-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/151914/kentucky-lawmakers-pass-complex-gambling-bill-cut-national-prediction-market-ban-for-licensed-sportsbooks",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Kentucky_welcome_sign.jpg?v=3",
+    "excerpt": "Kentucky sports betting operators said previous prediction market language would force them out of state It seemed only fitting that one of the more complex bills before the Kentucky General Assembly this year passed the state Senate Wednesday in less-than-eas",
+    "lede": "Kentucky sports betting operators said previous prediction market language would force them out of state",
+    "body": [
+      "Kentucky sports betting operators said previous prediction market language would force them out of state",
+      "It seemed only fitting that one of the more complex bills before the Kentucky General Assembly this year passed the state Senate Wednesday in less-than-easy fashion.",
+      "House Bill 904 passed the Senate shortly after 10 p.m. ET by a 24-13 vote. However, it needed a second vote after supporters realized they improperly included a floor amendment. Moments later, it passed again by the same tally.",
+      "A little over an hour later, the House concurred with the Senate’s changes by a 64-19 vote. The bill now goes to Gov. Andy Beshear for his consideration.",
+      "Wednesday was the final day for the General Assembly to meet before it recesses while Beshear considers the bills sent to him. Lawmakers will have a chance to override any vetoes during their final two days in Frankfort, April 14-15.",
+      "Both chambers need only simple majorities to override the Democratic governor’s veto. Republicans hold 80% of the 100 seats in the House and 32 of the 38 (84.2%) in the Senate."
+    ]
+  }
+}

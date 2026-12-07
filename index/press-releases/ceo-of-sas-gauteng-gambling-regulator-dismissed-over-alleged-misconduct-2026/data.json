@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ceo-of-sas-gauteng-gambling-regulator-dismissed-over-alleged-misconduct-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ceo-of-sas-gauteng-gambling-regulator-dismissed-over-alleged-misconduct-2026/data.json",
+  "title": "CEO of SA’s Gauteng gambling regulator dismissed over alleged misconduct — CryptoCasinoMedia",
+  "description": "The gambling regulator in the South African province of Gauteng has been plunged into crisis following explosive findings of financial misconduct and governance failures.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-magda-ehlers-pexels-9890336-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ceo-of-sas-gauteng-gambling-regulator-dismissed-over-alleged-misconduct-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CEO of SA’s Gauteng gambling regulator dismissed over alleged misconduct",
+        "description": "The gambling regulator in the South African province of Gauteng has been plunged into crisis following explosive findings of financial misconduct and governance failures.",
+        "datePublished": "2026-05-19T10:42:10Z",
+        "dateModified": "2026-05-19T10:42:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ceo-of-sas-gauteng-gambling-regulator-dismissed-over-alleged-misconduct-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-magda-ehlers-pexels-9890336-scaled.jpg?v=3",
+          "caption": "CEO of SA’s Gauteng gambling regulator dismissed over alleged misconduct",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Dr Karabo Mbele has been fired as the CEO of the Gauteng Gambling Board in South Africa after a forensic investigation revealed financial misconduct and ‘serious’ governance breaches. On Monday, Gauteng MEC for Economic Development, Agriculture and Rural Development Vuyiswa Ramokgopa announced the dismissal of Mbele , as well as the suspension of the regulator’s CFO Oscar Maripane. The investigation, prepared by an independent legal team, revealed ‘serious breaches of governance and abuse of public resources’ within the Gauteng Gambling Board. Mbele was alleged to have interfered with funding adjudication processes, approving funding before governance procedures had concluded and to have authorised payments without supporting documentation, alongside failures in compliance and oversight. Maripane, meanwhile, was accused of failures in financial governance, procurement irregularities, non-compliance with the Public Finance Management Act and breakdowns in internal controls and statutory reporting obligations. Maripane’s suspension is pending the outcome of an internal disciplinary process.",
+        "dateline": "2026-05-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dr Karabo Mbele has been fired as the CEO of the Gauteng Gambling Board in South Africa after a forensic investigation revealed financial misconduct and ‘serious’ governance breaches."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Monday, Gauteng MEC for Economic Development, Agriculture and Rural Development Vuyiswa Ramokgopa announced the dismissal of Mbele , as well as the suspension of the regulator’s CFO Oscar Maripane."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CEO of SA’s Gauteng gambling regulator dismissed over alleged misconduct",
+            "item": "https://cryptocasinomedia.com/press-releases/ceo-of-sas-gauteng-gambling-regulator-dismissed-over-alleged-misconduct-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-61101095",
+    "slug": "ceo-of-sas-gauteng-gambling-regulator-dismissed-over-alleged-misconduct-2026",
+    "title": "CEO of SA’s Gauteng gambling regulator dismissed over alleged misconduct",
+    "publishedAt": "2026-05-19T10:42:10Z",
+    "modifiedAt": "2026-05-19T10:42:10Z",
+    "dateline": "2026-05-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/gauteng-gambling-regulator-ceo-dismissed-alleged-misconduct/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-magda-ehlers-pexels-9890336-scaled.jpg?v=3",
+    "excerpt": "The gambling regulator in the South African province of Gauteng has been plunged into crisis following explosive findings of financial misconduct and governance failures.",
+    "lede": "Dr Karabo Mbele has been fired as the CEO of the Gauteng Gambling Board in South Africa after a forensic investigation revealed financial misconduct and ‘serious’ governance breaches.",
+    "body": [
+      "Dr Karabo Mbele has been fired as the CEO of the Gauteng Gambling Board in South Africa after a forensic investigation revealed financial misconduct and ‘serious’ governance breaches.",
+      "On Monday, Gauteng MEC for Economic Development, Agriculture and Rural Development Vuyiswa Ramokgopa announced the dismissal of Mbele , as well as the suspension of the regulator’s CFO Oscar Maripane.",
+      "The investigation, prepared by an independent legal team, revealed ‘serious breaches of governance and abuse of public resources’ within the Gauteng Gambling Board.",
+      "Mbele was alleged to have interfered with funding adjudication processes, approving funding before governance procedures had concluded and to have authorised payments without supporting documentation, alongside failures in compliance and oversight.",
+      "Maripane, meanwhile, was accused of failures in financial governance, procurement irregularities, non-compliance with the Public Finance Management Act and breakdowns in internal controls and statutory reporting obligations.",
+      "Maripane’s suspension is pending the outcome of an internal disciplinary process."
+    ]
+  }
+}

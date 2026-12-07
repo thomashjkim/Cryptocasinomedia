@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/data.json",
+  "title": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim — CryptoCasinoMedia",
+  "description": "Allwyn UK has announced a change at the top, with former William Hill executive Phil Walker stepping into the interim CEO role.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/phil-walker-image-e1787131287872.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+        "description": "Allwyn UK has announced a change at the top, with former William Hill executive Phil Walker stepping into the interim CEO role.",
+        "datePublished": "2026-08-19T09:31:28Z",
+        "dateModified": "2026-08-19T09:31:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/phil-walker-image-e1787131287872.png?v=3",
+          "caption": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Andria Vidler has stepped down as CEO of Allwyn UK, with industry veteran Phil Walker set to take over on an interim basis. Announced on Wednesday , Vidler will leave her position on 7 September, having served as Allwyn’s UK CEO since taking over in October 2023 . Vidler oversaw Allwyn’s transition to becoming the operator of the UK National Lottery , but she and Allwyn UK Chair Justin King have agreed that now is “the right moment for her to step down”. Vidler will remain with Allwyn UK in an advisory capacity until the end of October to ensure a smooth transition period. King thanked Vidler for her contributions during her time with Allwyn UK, specifically for helping to complete the “much-needed and long-overdue transformation” of the National Lottery. “With the major transition milestones delivered, now is the right time to look to the future and build on the solid foundations that have been laid to create a strong platform for future growth,” King stated.",
+        "dateline": "2026-08-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Andria Vidler has stepped down as CEO of Allwyn UK, with industry veteran Phil Walker set to take over on an interim basis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Announced on Wednesday , Vidler will leave her position on 7 September, having served as Allwyn’s UK CEO since taking over in October 2023 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+            "item": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73152163",
+    "slug": "allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026",
+    "title": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+    "publishedAt": "2026-08-19T09:31:28Z",
+    "modifiedAt": "2026-08-19T09:31:28Z",
+    "dateline": "2026-08-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/people-moves/allwyn-uk-ceo-andria-vidler-phil-walker/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/phil-walker-image-e1787131287872.png?v=3",
+    "excerpt": "Allwyn UK has announced a change at the top, with former William Hill executive Phil Walker stepping into the interim CEO role.",
+    "lede": "Andria Vidler has stepped down as CEO of Allwyn UK, with industry veteran Phil Walker set to take over on an interim basis.",
+    "body": [
+      "Andria Vidler has stepped down as CEO of Allwyn UK, with industry veteran Phil Walker set to take over on an interim basis.",
+      "Announced on Wednesday , Vidler will leave her position on 7 September, having served as Allwyn’s UK CEO since taking over in October 2023 .",
+      "Vidler oversaw Allwyn’s transition to becoming the operator of the UK National Lottery , but she and Allwyn UK Chair Justin King have agreed that now is “the right moment for her to step down”.",
+      "Vidler will remain with Allwyn UK in an advisory capacity until the end of October to ensure a smooth transition period.",
+      "King thanked Vidler for her contributions during her time with Allwyn UK, specifically for helping to complete the “much-needed and long-overdue transformation” of the National Lottery.",
+      "“With the major transition milestones delivered, now is the right time to look to the future and build on the solid foundations that have been laid to create a strong platform for future growth,” King stated."
+    ]
+  }
+}

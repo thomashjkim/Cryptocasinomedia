@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ipsos-poll-shows-huge-swing-away-from-unregulated-gambling-sites-since-ontario-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ipsos-poll-shows-huge-swing-away-from-unregulated-gambling-sites-since-ontario-2026/data.json",
+  "title": "Ipsos Poll Shows Huge Swing Away From Unregulated Gambling Sites Since Ontario Launch — CryptoCasinoMedia",
+  "description": "When Ontario opened its legal online gambling market in 2022, one intention was to reduce illegal gambling. Four years later, new Ipsos research finds more than 90% of Ontario gamblers are playing on legal, regulated platforms. Four years after Ontario’s regul",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/digital-illustration-falling-bar-graph-topp-by-declining-arrow-brown-red-yellow-color-gradient-white-background.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ipsos-poll-shows-huge-swing-away-from-unregulated-gambling-sites-since-ontario-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ipsos Poll Shows Huge Swing Away From Unregulated Gambling Sites Since Ontario Launch",
+        "description": "When Ontario opened its legal online gambling market in 2022, one intention was to reduce illegal gambling. Four years later, new Ipsos research finds more than 90% of Ontario gamblers are playing on legal, regulated platforms. Four years after Ontario’s regul",
+        "datePublished": "2026-05-26T20:37:43Z",
+        "dateModified": "2026-05-26T20:37:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ipsos-poll-shows-huge-swing-away-from-unregulated-gambling-sites-since-ontario-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/digital-illustration-falling-bar-graph-topp-by-declining-arrow-brown-red-yellow-color-gradient-white-background.jpg?v=3",
+          "caption": "Ipsos Poll Shows Huge Swing Away From Unregulated Gambling Sites Since Ontario Launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "When Ontario opened its legal online gambling market in 2022, one intention was to reduce illegal gambling. Four years later, new Ipsos research finds more than 90% of Ontario gamblers are playing on legal, regulated platforms. Four years after Ontario’s regulated online gambling went live, a new poll shows that 91.1% of players play on legal sites. That’s up 7.4% over 2025’s results, and a major shift from before Ontario’s 2022 commercial launch, when an estimated 70% played with unregulated operators. Commissioned by the Alcohol and Gaming Commission of Ontario (AGCO) and iGaming Ontario, the Ipsos study found that over 9 out of 10 Ontarians gamble on legal, regulated platforms. Conversely, the tally of people who said they play only on illegal sites fell by nearly half over the past year, from 16.3% in 2025 to 8.9%. In a release detailing the shift , Ontario Attorney General Doug Downey said the data shows regulation is working: Results are clear—Ontario is an international leader in upholding a safe, competitive, and regulated online gaming market. Only four years ago, our government took action to bring online gaming into a modern, regulated framework that protects players, supports greater choice for consumers, and tackles the illegal market. To date, we’re proud to see Ontario’s world-class online gaming model continue to support jobs, innovation, and economic activity across the province.” Since Ontario’s market launch, the AGCO and iGaming Ontario have had Ipsos conduct annual surveys on where Ontarians are gambling. AGCO then uses the collected data to combat remaining illegal gaming sites.",
+        "dateline": "2026-05-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When Ontario opened its legal online gambling market in 2022, one intention was to reduce illegal gambling. Four years later, new Ipsos research finds more than 90% of Ontario gamblers are playing on legal, regulated platforms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Four years after Ontario’s regulated online gambling went live, a new poll shows that 91.1% of players play on legal sites. That’s up 7.4% over 2025’s results, and a major shift from before Ontario’s 2022 commercial launch, when an estimated 70% played with unregulated operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ipsos Poll Shows Huge Swing Away From Unregulated Gambling Sites Since Ontario Launch",
+            "item": "https://cryptocasinomedia.com/press-releases/ipsos-poll-shows-huge-swing-away-from-unregulated-gambling-sites-since-ontario-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92540985",
+    "slug": "ipsos-poll-shows-huge-swing-away-from-unregulated-gambling-sites-since-ontario-2026",
+    "title": "Ipsos Poll Shows Huge Swing Away From Unregulated Gambling Sites Since Ontario Launch",
+    "publishedAt": "2026-05-26T20:37:43Z",
+    "modifiedAt": "2026-05-26T20:37:43Z",
+    "dateline": "2026-05-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/162996/ipsos-poll-unregulated-gambling-sites-ontario-launch",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/digital-illustration-falling-bar-graph-topp-by-declining-arrow-brown-red-yellow-color-gradient-white-background.jpg?v=3",
+    "excerpt": "When Ontario opened its legal online gambling market in 2022, one intention was to reduce illegal gambling. Four years later, new Ipsos research finds more than 90% of Ontario gamblers are playing on legal, regulated platforms. Four years after Ontario’s regul",
+    "lede": "When Ontario opened its legal online gambling market in 2022, one intention was to reduce illegal gambling. Four years later, new Ipsos research finds more than 90% of Ontario gamblers are playing on legal, regulated platforms.",
+    "body": [
+      "When Ontario opened its legal online gambling market in 2022, one intention was to reduce illegal gambling. Four years later, new Ipsos research finds more than 90% of Ontario gamblers are playing on legal, regulated platforms.",
+      "Four years after Ontario’s regulated online gambling went live, a new poll shows that 91.1% of players play on legal sites. That’s up 7.4% over 2025’s results, and a major shift from before Ontario’s 2022 commercial launch, when an estimated 70% played with unregulated operators.",
+      "Commissioned by the Alcohol and Gaming Commission of Ontario (AGCO) and iGaming Ontario, the Ipsos study found that over 9 out of 10 Ontarians gamble on legal, regulated platforms. Conversely, the tally of people who said they play only on illegal sites fell by nearly half over the past year, from 16.3% in 2025 to 8.9%.",
+      "In a release detailing the shift , Ontario Attorney General Doug Downey said the data shows regulation is working:",
+      "Results are clear—Ontario is an international leader in upholding a safe, competitive, and regulated online gaming market. Only four years ago, our government took action to bring online gaming into a modern, regulated framework that protects players, supports greater choice for consumers, and tackles the illegal market. To date, we’re proud to see Ontario’s world-class online gaming model continue to support jobs, innovation, and economic activity across the province.”",
+      "Since Ontario’s market launch, the AGCO and iGaming Ontario have had Ipsos conduct annual surveys on where Ontarians are gambling. AGCO then uses the collected data to combat remaining illegal gaming sites."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ncaa-adds-player-availability-reports-for-march-madness-amid-betting-integrity-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ncaa-adds-player-availability-reports-for-march-madness-amid-betting-integrity-2026/data.json",
+  "title": "NCAA Adds Player Availability Reports for March Madness Amid Betting Integrity Push — CryptoCasinoMedia",
+  "description": "The NCAA is introducing public player availability reports for March Madness as it intensifies efforts to curb betting-related risks in college sports. The NCAA will require teams to submit player availability reports during the 2026 March Madness tournaments,",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/ncaa-championships-update-betting-integrity-player-116471.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ncaa-adds-player-availability-reports-for-march-madness-amid-betting-integrity-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NCAA Adds Player Availability Reports for March Madness Amid Betting Integrity Push",
+        "description": "The NCAA is introducing public player availability reports for March Madness as it intensifies efforts to curb betting-related risks in college sports. The NCAA will require teams to submit player availability reports during the 2026 March Madness tournaments,",
+        "datePublished": "2026-03-06T13:56:00Z",
+        "dateModified": "2026-03-06T13:56:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ncaa-adds-player-availability-reports-for-march-madness-amid-betting-integrity-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/ncaa-championships-update-betting-integrity-player-116471.jpg?v=3",
+          "caption": "NCAA Adds Player Availability Reports for March Madness Amid Betting Integrity Push",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The NCAA is introducing public player availability reports for March Madness as it intensifies efforts to curb betting-related risks in college sports. The NCAA will require teams to submit player availability reports during the 2026 March Madness tournaments, introducing formal reporting deadlines and non-compliance penalties as part of a betting integrity pilot program. The new rules mark the first time the NCAA has required formal reports on player availability during its championship tournaments. According to the NCAA, the reports aim to address growing concerns about the impact of sports betting on student-athletes and team personnel. The NCAA stated the reports are intended to help reduce “betting-related pressure, solicitations and harassment student-athletes and other team personnel receive from bettors connected to playing status.” The organization said it will evaluate the program after the 2026 March Madness tournaments before deciding whether to expand it to other NCAA championships. The new program comes amid growing scrutiny of sports betting’s impact on college athletics.",
+        "dateline": "2026-03-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NCAA is introducing public player availability reports for March Madness as it intensifies efforts to curb betting-related risks in college sports."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NCAA will require teams to submit player availability reports during the 2026 March Madness tournaments, introducing formal reporting deadlines and non-compliance penalties as part of a betting integrity pilot program."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NCAA Adds Player Availability Reports for March Madness Amid Betting Integrity Push",
+            "item": "https://cryptocasinomedia.com/press-releases/ncaa-adds-player-availability-reports-for-march-madness-amid-betting-integrity-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96556092",
+    "slug": "ncaa-adds-player-availability-reports-for-march-madness-amid-betting-integrity-2026",
+    "title": "NCAA Adds Player Availability Reports for March Madness Amid Betting Integrity Push",
+    "publishedAt": "2026-03-06T13:56:00Z",
+    "modifiedAt": "2026-03-06T13:56:00Z",
+    "dateline": "2026-03-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/116467/ncaa-march-madness-player-availability-reports-betting-integrity",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/ncaa-championships-update-betting-integrity-player-116471.jpg?v=3",
+    "excerpt": "The NCAA is introducing public player availability reports for March Madness as it intensifies efforts to curb betting-related risks in college sports. The NCAA will require teams to submit player availability reports during the 2026 March Madness tournaments,",
+    "lede": "The NCAA is introducing public player availability reports for March Madness as it intensifies efforts to curb betting-related risks in college sports.",
+    "body": [
+      "The NCAA is introducing public player availability reports for March Madness as it intensifies efforts to curb betting-related risks in college sports.",
+      "The NCAA will require teams to submit player availability reports during the 2026 March Madness tournaments, introducing formal reporting deadlines and non-compliance penalties as part of a betting integrity pilot program.",
+      "The new rules mark the first time the NCAA has required formal reports on player availability during its championship tournaments. According to the NCAA, the reports aim to address growing concerns about the impact of sports betting on student-athletes and team personnel.",
+      "The NCAA stated the reports are intended to help reduce “betting-related pressure, solicitations and harassment student-athletes and other team personnel receive from bettors connected to playing status.”",
+      "The organization said it will evaluate the program after the 2026 March Madness tournaments before deciding whether to expand it to other NCAA championships.",
+      "The new program comes amid growing scrutiny of sports betting’s impact on college athletics."
+    ]
+  }
+}

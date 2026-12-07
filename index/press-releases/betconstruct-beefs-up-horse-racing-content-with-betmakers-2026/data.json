@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betconstruct-beefs-up-horse-racing-content-with-betmakers-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betconstruct-beefs-up-horse-racing-content-with-betmakers-2026/data.json",
+  "title": "BetConstruct beefs up horse racing content with BetMakers — CryptoCasinoMedia",
+  "description": "Australian betting tech company BetMakers continues to build connections with the global racing wagering industry, including fellow B2B companies. The firm has signed a deal with BetConstruct AI, an Armenian betting technology company which works with a huge n",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Melbourne-horse-race.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betconstruct-beefs-up-horse-racing-content-with-betmakers-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetConstruct beefs up horse racing content with BetMakers",
+        "description": "Australian betting tech company BetMakers continues to build connections with the global racing wagering industry, including fellow B2B companies. The firm has signed a deal with BetConstruct AI, an Armenian betting technology company which works with a huge n",
+        "datePublished": "2026-08-04T10:29:19Z",
+        "dateModified": "2026-08-04T10:29:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betconstruct-beefs-up-horse-racing-content-with-betmakers-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Melbourne-horse-race.jpg?v=3",
+          "caption": "BetConstruct beefs up horse racing content with BetMakers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Australian betting tech company BetMakers continues to build connections with the global racing wagering industry, including fellow B2B companies. The firm has signed a deal with BetConstruct AI , an Armenian betting technology company which works with a huge network of international B2C operator partners. Another party to the deal is Podium , a sports and racing data partner, which manages the AdVantage fully managed racing trading platform with BetMakers. Terms of the BetConstruct deal will see the duo deliver AdVantage to BetConstruct AI. Josh Sparke , Managing Director at Podium, said: “We’re delighted to announce a new partnership with BetConstruct AI that will make AdVantage available across its global platform network. “The partnership brings together BetConstruct AI’s scale and reach with the racing expertise of Podium and BetMakers, giving operators a faster and more efficient route to launching high-quality racing products without the operational burden of managing them in-house.",
+        "dateline": "2026-08-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Australian betting tech company BetMakers continues to build connections with the global racing wagering industry, including fellow B2B companies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The firm has signed a deal with BetConstruct AI , an Armenian betting technology company which works with a huge network of international B2C operator partners."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetConstruct beefs up horse racing content with BetMakers",
+            "item": "https://cryptocasinomedia.com/press-releases/betconstruct-beefs-up-horse-racing-content-with-betmakers-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58499258",
+    "slug": "betconstruct-beefs-up-horse-racing-content-with-betmakers-2026",
+    "title": "BetConstruct beefs up horse racing content with BetMakers",
+    "publishedAt": "2026-08-04T10:29:19Z",
+    "modifiedAt": "2026-08-04T10:29:19Z",
+    "dateline": "2026-08-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/08/04/betconstruct-betmakers-racing/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Melbourne-horse-race.jpg?v=3",
+    "excerpt": "Australian betting tech company BetMakers continues to build connections with the global racing wagering industry, including fellow B2B companies. The firm has signed a deal with BetConstruct AI, an Armenian betting technology company which works with a huge n",
+    "lede": "Australian betting tech company BetMakers continues to build connections with the global racing wagering industry, including fellow B2B companies.",
+    "body": [
+      "Australian betting tech company BetMakers continues to build connections with the global racing wagering industry, including fellow B2B companies.",
+      "The firm has signed a deal with BetConstruct AI , an Armenian betting technology company which works with a huge network of international B2C operator partners.",
+      "Another party to the deal is Podium , a sports and racing data partner, which manages the AdVantage fully managed racing trading platform with BetMakers.",
+      "Terms of the BetConstruct deal will see the duo deliver AdVantage to BetConstruct AI.",
+      "Josh Sparke , Managing Director at Podium, said: “We’re delighted to announce a new partnership with BetConstruct AI that will make AdVantage available across its global platform network.",
+      "“The partnership brings together BetConstruct AI’s scale and reach with the racing expertise of Podium and BetMakers, giving operators a faster and more efficient route to launching high-quality racing products without the operational burden of managing them in-house."
+    ]
+  }
+}

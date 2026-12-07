@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/anj-launches-campaign-in-response-to-expected-betting-increase-during-world-cu-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/anj-launches-campaign-in-response-to-expected-betting-increase-during-world-cu-2026/data.json",
+  "title": "ANJ launches campaign in response to expected betting increase during World Cup — CryptoCasinoMedia",
+  "description": "A Toluna-Harris survey revealed that 41% of respondants who were intending to watch the World Cup would also place a bet during the tournament.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/pierre-herman-fw-2kaqzc90-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/anj-launches-campaign-in-response-to-expected-betting-increase-during-world-cu-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ANJ launches campaign in response to expected betting increase during World Cup",
+        "description": "A Toluna-Harris survey revealed that 41% of respondants who were intending to watch the World Cup would also place a bet during the tournament.",
+        "datePublished": "2026-06-04T11:56:19Z",
+        "dateModified": "2026-06-04T11:56:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/anj-launches-campaign-in-response-to-expected-betting-increase-during-world-cu-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/pierre-herman-fw-2kaqzc90-unsplash-scaled.jpg?v=3",
+          "caption": "ANJ launches campaign in response to expected betting increase during World Cup",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A recent survey conducted by Toluna-Harris Interactive among 1,071 French adults between 19 and 21 May 2026 revealed strong public enthusiasm for the upcoming Fifa World Cup and a notable increase in the willingness to engage in betting during the tournament. On Thirsday, French regulator ANJ responded to the survey’s findings by launching a public awareness campaign to warn of potential gambling addiction risks associated with increased sports betting during the tournament. Within the survey 57% of respondents said they intended to follow the World Cup, a figure largely consistent with levels recorded before UEFA Euro 2024. Interest was considerably higher among men (71%) and younger adults, with 71% of those aged 18-24 and 69% of those aged 25-34 planning to follow the tournament. Among those intending to watch, 51% said they anticipated placing “friendly” bets with family or friends, involving no monetary exchange. This is a stable trend compared to prior competitions. Intentions to place real-money bets on match outcomes via mobile apps, websites, or physical outlets rose, with 41% of followers expressing this intention, surpassing figures recorded previously. Men (49%) and younger adults under 35 (52% of 18-24; 54% of 25-34) are notably more inclined to bet money during the tournament. Those from higher socio-economic status groups are also more likely to bet (49%) compared to lower-status groups (35%).",
+        "dateline": "2026-06-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A recent survey conducted by Toluna-Harris Interactive among 1,071 French adults between 19 and 21 May 2026 revealed strong public enthusiasm for the upcoming Fifa World Cup and a notable increase in the willingness to engage in betting during the tournament."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Thirsday, French regulator ANJ responded to the survey’s findings by launching a public awareness campaign to warn of potential gambling addiction risks associated with increased sports betting during the tournament."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ANJ launches campaign in response to expected betting increase during World Cup",
+            "item": "https://cryptocasinomedia.com/press-releases/anj-launches-campaign-in-response-to-expected-betting-increase-during-world-cu-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2098782",
+    "slug": "anj-launches-campaign-in-response-to-expected-betting-increase-during-world-cu-2026",
+    "title": "ANJ launches campaign in response to expected betting increase during World Cup",
+    "publishedAt": "2026-06-04T11:56:19Z",
+    "modifiedAt": "2026-06-04T11:56:19Z",
+    "dateline": "2026-06-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/anj-launches-campaign-response-to-rising-betting-intentions-ahead-world-cup/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/pierre-herman-fw-2kaqzc90-unsplash-scaled.jpg?v=3",
+    "excerpt": "A Toluna-Harris survey revealed that 41% of respondants who were intending to watch the World Cup would also place a bet during the tournament.",
+    "lede": "A recent survey conducted by Toluna-Harris Interactive among 1,071 French adults between 19 and 21 May 2026 revealed strong public enthusiasm for the upcoming Fifa World Cup and a notable increase in the willingness to engage in betting during the tournament.",
+    "body": [
+      "A recent survey conducted by Toluna-Harris Interactive among 1,071 French adults between 19 and 21 May 2026 revealed strong public enthusiasm for the upcoming Fifa World Cup and a notable increase in the willingness to engage in betting during the tournament.",
+      "On Thirsday, French regulator ANJ responded to the survey’s findings by launching a public awareness campaign to warn of potential gambling addiction risks associated with increased sports betting during the tournament.",
+      "Within the survey 57% of respondents said they intended to follow the World Cup, a figure largely consistent with levels recorded before UEFA Euro 2024. Interest was considerably higher among men (71%) and younger adults, with 71% of those aged 18-24 and 69% of those aged 25-34 planning to follow the tournament.",
+      "Among those intending to watch, 51% said they anticipated placing “friendly” bets with family or friends, involving no monetary exchange. This is a stable trend compared to prior competitions.",
+      "Intentions to place real-money bets on match outcomes via mobile apps, websites, or physical outlets rose, with 41% of followers expressing this intention, surpassing figures recorded previously.",
+      "Men (49%) and younger adults under 35 (52% of 18-24; 54% of 25-34) are notably more inclined to bet money during the tournament. Those from higher socio-economic status groups are also more likely to bet (49%) compared to lower-status groups (35%)."
+    ]
+  }
+}

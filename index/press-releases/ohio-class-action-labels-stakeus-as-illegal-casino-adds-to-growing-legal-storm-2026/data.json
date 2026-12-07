@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ohio-class-action-labels-stakeus-as-illegal-casino-adds-to-growing-legal-storm-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ohio-class-action-labels-stakeus-as-illegal-casino-adds-to-growing-legal-storm-2026/data.json",
+  "title": "Ohio Class Action Labels Stake.us as “Illegal Casino,” Adds to Growing Legal Storm — CryptoCasinoMedia",
+  "description": "An Ohio class action alleges Stake.us runs an unlicensed online casino, adding to a growing wave of lawsuits targeting sweepstakes gaming platforms nationwide. A proposed class action filed in the U.S. District Court for the Southern District of Ohio alleges t",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/ohio-federal-courthouse-stake-lawsuit-class-108964.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ohio-class-action-labels-stakeus-as-illegal-casino-adds-to-growing-legal-storm-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ohio Class Action Labels Stake.us as “Illegal Casino,” Adds to Growing Legal Storm",
+        "description": "An Ohio class action alleges Stake.us runs an unlicensed online casino, adding to a growing wave of lawsuits targeting sweepstakes gaming platforms nationwide. A proposed class action filed in the U.S. District Court for the Southern District of Ohio alleges t",
+        "datePublished": "2026-02-04T14:44:34Z",
+        "dateModified": "2026-02-04T14:44:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ohio-class-action-labels-stakeus-as-illegal-casino-adds-to-growing-legal-storm-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/ohio-federal-courthouse-stake-lawsuit-class-108964.jpg?v=3",
+          "caption": "Ohio Class Action Labels Stake.us as “Illegal Casino,” Adds to Growing Legal Storm",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "An Ohio class action alleges Stake.us runs an unlicensed online casino, adding to a growing wave of lawsuits targeting sweepstakes gaming platforms nationwide. A proposed class action filed in the U.S. District Court for the Southern District of Ohio alleges that Stake.us operates an unlicensed online casino in the state. Plaintiff Brenda Krivatch seeks damages and court orders on behalf of Ohio residents who paid money and lost on the platform. The complaint, filed Feb. 3, says Stake.us markets itself as a “legal sweepstakes” site. According to the lawsuit, that branding led players to believe the platform was legal in Ohio. Stake.us lacks the licenses needed to operate in the state and doesn’t list Ohio as an excluded territory. Players on Stake.us can play slots and table games using free credits called “Gold Coins.” But the real action centers on something called “Stake Cash,” which players can redeem for cryptocurrency. The lawsuit describes Stake Cash as a near 1:1 substitute for real money, while the free-play Gold Coins function primarily as a promotional decoy. Users can buy coin bundles with real money, starting at $20 and going up to $300. That $20 package comes with 200,000 Gold Coins and 20.05 Stake Cash.",
+        "dateline": "2026-02-04 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An Ohio class action alleges Stake.us runs an unlicensed online casino, adding to a growing wave of lawsuits targeting sweepstakes gaming platforms nationwide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A proposed class action filed in the U.S. District Court for the Southern District of Ohio alleges that Stake.us operates an unlicensed online casino in the state. Plaintiff Brenda Krivatch seeks damages and court orders on behalf of Ohio residents who paid money and lost on the platform."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ohio Class Action Labels Stake.us as “Illegal Casino,” Adds to Growing Legal Storm",
+            "item": "https://cryptocasinomedia.com/press-releases/ohio-class-action-labels-stakeus-as-illegal-casino-adds-to-growing-legal-storm-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31838527",
+    "slug": "ohio-class-action-labels-stakeus-as-illegal-casino-adds-to-growing-legal-storm-2026",
+    "title": "Ohio Class Action Labels Stake.us as “Illegal Casino,” Adds to Growing Legal Storm",
+    "publishedAt": "2026-02-04T14:44:34Z",
+    "modifiedAt": "2026-02-04T14:44:34Z",
+    "dateline": "2026-02-04 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/108953/ohio-class-action-stake-illegal-casino-lawsuits",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/ohio-federal-courthouse-stake-lawsuit-class-108964.jpg?v=3",
+    "excerpt": "An Ohio class action alleges Stake.us runs an unlicensed online casino, adding to a growing wave of lawsuits targeting sweepstakes gaming platforms nationwide. A proposed class action filed in the U.S. District Court for the Southern District of Ohio alleges t",
+    "lede": "An Ohio class action alleges Stake.us runs an unlicensed online casino, adding to a growing wave of lawsuits targeting sweepstakes gaming platforms nationwide.",
+    "body": [
+      "An Ohio class action alleges Stake.us runs an unlicensed online casino, adding to a growing wave of lawsuits targeting sweepstakes gaming platforms nationwide.",
+      "A proposed class action filed in the U.S. District Court for the Southern District of Ohio alleges that Stake.us operates an unlicensed online casino in the state. Plaintiff Brenda Krivatch seeks damages and court orders on behalf of Ohio residents who paid money and lost on the platform.",
+      "The complaint, filed Feb. 3, says Stake.us markets itself as a “legal sweepstakes” site. According to the lawsuit, that branding led players to believe the platform was legal in Ohio. Stake.us lacks the licenses needed to operate in the state and doesn’t list Ohio as an excluded territory.",
+      "Players on Stake.us can play slots and table games using free credits called “Gold Coins.” But the real action centers on something called “Stake Cash,” which players can redeem for cryptocurrency.",
+      "The lawsuit describes Stake Cash as a near 1:1 substitute for real money, while the free-play Gold Coins function primarily as a promotional decoy.",
+      "Users can buy coin bundles with real money, starting at $20 and going up to $300. That $20 package comes with 200,000 Gold Coins and 20.05 Stake Cash."
+    ]
+  }
+}

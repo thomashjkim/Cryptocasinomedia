@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gr8tech-combines-speed-and-flexibility-with-revamped-sportsbook-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-combines-speed-and-flexibility-with-revamped-sportsbook-2026/data.json",
+  "title": "GR8_TECH combines speed and flexibility with revamped sportsbook — CryptoCasinoMedia",
+  "description": "Sportsbook tech provider GR8_TECH has expanded the capabilities of its sportsbook solution with three major upgrades that significantly boosts the player experience. Taking full advantage of its upgraded Qwik-based architecture, the new additions give operator",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Adobe-Express-file-3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gr8tech-combines-speed-and-flexibility-with-revamped-sportsbook-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GR8_TECH combines speed and flexibility with revamped sportsbook",
+        "description": "Sportsbook tech provider GR8_TECH has expanded the capabilities of its sportsbook solution with three major upgrades that significantly boosts the player experience. Taking full advantage of its upgraded Qwik-based architecture, the new additions give operator",
+        "datePublished": "2026-10-20T14:09:40Z",
+        "dateModified": "2026-10-20T14:09:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gr8tech-combines-speed-and-flexibility-with-revamped-sportsbook-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Adobe-Express-file-3.jpg?v=3",
+          "caption": "GR8_TECH combines speed and flexibility with revamped sportsbook",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sportsbook tech provider GR8_TECH has expanded the capabilities of its sportsbook solution with three major upgrades that significantly boosts the player experience. Taking full advantage of its upgraded Qwik-based architecture, the new additions give operators an increased level of freedom to build their sportsbooks around their players’ expectations at no performance cost. Sport Event View is a widget-based tool that operators can optimise to showcase any element of their choice, from scoreboards and betting markets to statistics, head-to-head comparisons, video broadcasts, and related events. The context-aware widgets then display information relevant to the event with no need for a manual content setup. These widgets, besides being no-code, can be edited to sit wherever the operator needs them, and tweaked in terms of how they’re displayed across live, pre-match, and concluded events. The sportsbook experience can further be personalised by customising the market layouts, the position of the Bet Builder and Parlays tabs, and the promotion of relevant Odds Booster offers directly into the event pages.",
+        "dateline": "2026-10-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportsbook tech provider GR8_TECH has expanded the capabilities of its sportsbook solution with three major upgrades that significantly boosts the player experience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking full advantage of its upgraded Qwik-based architecture, the new additions give operators an increased level of freedom to build their sportsbooks around their players’ expectations at no performance cost."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GR8_TECH combines speed and flexibility with revamped sportsbook",
+            "item": "https://cryptocasinomedia.com/press-releases/gr8tech-combines-speed-and-flexibility-with-revamped-sportsbook-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82455693",
+    "slug": "gr8tech-combines-speed-and-flexibility-with-revamped-sportsbook-2026",
+    "title": "GR8_TECH combines speed and flexibility with revamped sportsbook",
+    "publishedAt": "2026-10-20T14:09:40Z",
+    "modifiedAt": "2026-10-20T14:09:40Z",
+    "dateline": "2026-10-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/20/gr8-tech-sportsbook-upgrade/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Adobe-Express-file-3.jpg?v=3",
+    "excerpt": "Sportsbook tech provider GR8_TECH has expanded the capabilities of its sportsbook solution with three major upgrades that significantly boosts the player experience. Taking full advantage of its upgraded Qwik-based architecture, the new additions give operator",
+    "lede": "Sportsbook tech provider GR8_TECH has expanded the capabilities of its sportsbook solution with three major upgrades that significantly boosts the player experience.",
+    "body": [
+      "Sportsbook tech provider GR8_TECH has expanded the capabilities of its sportsbook solution with three major upgrades that significantly boosts the player experience.",
+      "Taking full advantage of its upgraded Qwik-based architecture, the new additions give operators an increased level of freedom to build their sportsbooks around their players’ expectations at no performance cost.",
+      "Sport Event View is a widget-based tool that operators can optimise to showcase any element of their choice, from scoreboards and betting markets to statistics, head-to-head comparisons, video broadcasts, and related events.",
+      "The context-aware widgets then display information relevant to the event with no need for a manual content setup.",
+      "These widgets, besides being no-code, can be edited to sit wherever the operator needs them, and tweaked in terms of how they’re displayed across live, pre-match, and concluded events.",
+      "The sportsbook experience can further be personalised by customising the market layouts, the position of the Bet Builder and Parlays tabs, and the promotion of relevant Odds Booster offers directly into the event pages."
+    ]
+  }
+}

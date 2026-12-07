@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ncaa-division-iii-eases-gambling-penalties-for-athletes-who-seek-treatment-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ncaa-division-iii-eases-gambling-penalties-for-athletes-who-seek-treatment-2026/data.json",
+  "title": "NCAA Division III Eases Gambling Penalties for Athletes Who Seek Treatment — CryptoCasinoMedia",
+  "description": "The policy is designed to encourage student-athletes to seek treatment. The NCAA Division III Management Council has approved an amendment to its student-athlete reinstatement guidelines that allows reduced penalties for certain sports betting violations when ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/ncaa-division-iii-sports-betting-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ncaa-division-iii-eases-gambling-penalties-for-athletes-who-seek-treatment-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NCAA Division III Eases Gambling Penalties for Athletes Who Seek Treatment",
+        "description": "The policy is designed to encourage student-athletes to seek treatment. The NCAA Division III Management Council has approved an amendment to its student-athlete reinstatement guidelines that allows reduced penalties for certain sports betting violations when ",
+        "datePublished": "2026-07-23T10:28:30Z",
+        "dateModified": "2026-07-23T10:28:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ncaa-division-iii-eases-gambling-penalties-for-athletes-who-seek-treatment-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/ncaa-division-iii-sports-betting-.jpg?v=3",
+          "caption": "NCAA Division III Eases Gambling Penalties for Athletes Who Seek Treatment",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The policy is designed to encourage student-athletes to seek treatment. The NCAA Division III Management Council has approved an amendment to its student-athlete reinstatement guidelines that allows reduced penalties for certain sports betting violations when athletes seek clinical evaluation or support. The amendment, which took effect immediately following the council’s July 22 meeting, applies only to first-time sports betting violations that do not involve integrity concerns. NCAA officials said the change is intended to encourage student-athletes experiencing gambling-related problems to seek help while maintaining the association’s long-standing commitment to protecting the integrity of competition. Under the new policy, a student-athlete may receive a reduced reinstatement penalty if three conditions are met: The July 22 amendment applies only to Division III.",
+        "dateline": "2026-07-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The policy is designed to encourage student-athletes to seek treatment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NCAA Division III Management Council has approved an amendment to its student-athlete reinstatement guidelines that allows reduced penalties for certain sports betting violations when athletes seek clinical evaluation or support."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NCAA Division III Eases Gambling Penalties for Athletes Who Seek Treatment",
+            "item": "https://cryptocasinomedia.com/press-releases/ncaa-division-iii-eases-gambling-penalties-for-athletes-who-seek-treatment-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52831568",
+    "slug": "ncaa-division-iii-eases-gambling-penalties-for-athletes-who-seek-treatment-2026",
+    "title": "NCAA Division III Eases Gambling Penalties for Athletes Who Seek Treatment",
+    "publishedAt": "2026-07-23T10:28:30Z",
+    "modifiedAt": "2026-07-23T10:28:30Z",
+    "dateline": "2026-07-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/177249/ncaa-division-iii-eases-gambling-penalties-treatment",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/ncaa-division-iii-sports-betting-.jpg?v=3",
+    "excerpt": "The policy is designed to encourage student-athletes to seek treatment. The NCAA Division III Management Council has approved an amendment to its student-athlete reinstatement guidelines that allows reduced penalties for certain sports betting violations when ",
+    "lede": "The policy is designed to encourage student-athletes to seek treatment.",
+    "body": [
+      "The policy is designed to encourage student-athletes to seek treatment.",
+      "The NCAA Division III Management Council has approved an amendment to its student-athlete reinstatement guidelines that allows reduced penalties for certain sports betting violations when athletes seek clinical evaluation or support.",
+      "The amendment, which took effect immediately following the council’s July 22 meeting, applies only to first-time sports betting violations that do not involve integrity concerns.",
+      "NCAA officials said the change is intended to encourage student-athletes experiencing gambling-related problems to seek help while maintaining the association’s long-standing commitment to protecting the integrity of competition.",
+      "Under the new policy, a student-athlete may receive a reduced reinstatement penalty if three conditions are met:",
+      "The July 22 amendment applies only to Division III."
+    ]
+  }
+}

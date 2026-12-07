@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-industry-responds-to-brazil-betting-ban-as-g2e-turns-to-pred-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-industry-responds-to-brazil-betting-ban-as-g2e-turns-to-pred-2026/data.json",
+  "title": "The Gambling Wire: Industry Responds to Brazil Betting Ban as G2E Turns to Prediction Markets — CryptoCasinoMedia",
+  "description": "Monday brought fresh financial guidance, regulatory friction and new sports-linked products across the gambling industry. Monday was marked by fresh responses from the gaming industry to Brazil’s provisional online sports betting ban and the opening of G2E in ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/g2e-las-vegas-gaming-expo-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-industry-responds-to-brazil-betting-ban-as-g2e-turns-to-pred-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Industry Responds to Brazil Betting Ban as G2E Turns to Prediction Markets",
+        "description": "Monday brought fresh financial guidance, regulatory friction and new sports-linked products across the gambling industry. Monday was marked by fresh responses from the gaming industry to Brazil’s provisional online sports betting ban and the opening of G2E in ",
+        "datePublished": "2026-09-29T13:17:51Z",
+        "dateModified": "2026-09-29T13:17:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-industry-responds-to-brazil-betting-ban-as-g2e-turns-to-pred-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/g2e-las-vegas-gaming-expo-.jpg?v=3",
+          "caption": "The Gambling Wire: Industry Responds to Brazil Betting Ban as G2E Turns to Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Monday brought fresh financial guidance, regulatory friction and new sports-linked products across the gambling industry. Monday was marked by fresh responses from the gaming industry to Brazil’s provisional online sports betting ban and the opening of G2E in Las Vegas, where prediction markets quickly drew criticism from gaming regulators and industry representatives. Elsewhere, CME launched NHL team-performance futures, while Coinbase announced plans to enter the increasingly popular digital trading-card segment. The gambling industry is responding to Brazil’s sudden prohibition on online sports betting and casinos. Some companies warned of a meaningful financial impact, while others have stated that their exposure is limited. Flutter announced that it had ceased its operations in Brazil . The company said it would face a reduction of approximately $70 million in revenue and $20 million in adjusted EBITDA if the shutdown continues through the remainder of the year. Entain maintained its full-year EBITDA guidance, but expects results to be toward the lower end of the range. The company said it expected Brazil to account for 5% of its online net gaming revenue for the year, and the company reduced its online net gaming revenue growth expectation, including Brazil, to 4%-6%.",
+        "dateline": "2026-09-29 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monday brought fresh financial guidance, regulatory friction and new sports-linked products across the gambling industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monday was marked by fresh responses from the gaming industry to Brazil’s provisional online sports betting ban and the opening of G2E in Las Vegas, where prediction markets quickly drew criticism from gaming regulators and industry representatives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Industry Responds to Brazil Betting Ban as G2E Turns to Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-industry-responds-to-brazil-betting-ban-as-g2e-turns-to-pred-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22579471",
+    "slug": "the-gambling-wire-industry-responds-to-brazil-betting-ban-as-g2e-turns-to-pred-2026",
+    "title": "The Gambling Wire: Industry Responds to Brazil Betting Ban as G2E Turns to Prediction Markets",
+    "publishedAt": "2026-09-29T13:17:51Z",
+    "modifiedAt": "2026-09-29T13:17:51Z",
+    "dateline": "2026-09-29 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196196/brazil-betting-ban-fallout-g2e-prediction-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/g2e-las-vegas-gaming-expo-.jpg?v=3",
+    "excerpt": "Monday brought fresh financial guidance, regulatory friction and new sports-linked products across the gambling industry. Monday was marked by fresh responses from the gaming industry to Brazil’s provisional online sports betting ban and the opening of G2E in ",
+    "lede": "Monday brought fresh financial guidance, regulatory friction and new sports-linked products across the gambling industry.",
+    "body": [
+      "Monday brought fresh financial guidance, regulatory friction and new sports-linked products across the gambling industry.",
+      "Monday was marked by fresh responses from the gaming industry to Brazil’s provisional online sports betting ban and the opening of G2E in Las Vegas, where prediction markets quickly drew criticism from gaming regulators and industry representatives.",
+      "Elsewhere, CME launched NHL team-performance futures, while Coinbase announced plans to enter the increasingly popular digital trading-card segment.",
+      "The gambling industry is responding to Brazil’s sudden prohibition on online sports betting and casinos. Some companies warned of a meaningful financial impact, while others have stated that their exposure is limited.",
+      "Flutter announced that it had ceased its operations in Brazil . The company said it would face a reduction of approximately $70 million in revenue and $20 million in adjusted EBITDA if the shutdown continues through the remainder of the year.",
+      "Entain maintained its full-year EBITDA guidance, but expects results to be toward the lower end of the range. The company said it expected Brazil to account for 5% of its online net gaming revenue for the year, and the company reduced its online net gaming revenue growth expectation, including Brazil, to 4%-6%."
+    ]
+  }
+}

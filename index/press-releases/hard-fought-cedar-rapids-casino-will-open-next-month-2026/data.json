@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hard-fought-cedar-rapids-casino-will-open-next-month-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hard-fought-cedar-rapids-casino-will-open-next-month-2026/data.json",
+  "title": "Hard-fought Cedar Rapids casino will open next month — CryptoCasinoMedia",
+  "description": "The 20th Iowa casino will debut in November, after 10-plus years of trial and error.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/05/iowa-map.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hard-fought-cedar-rapids-casino-will-open-next-month-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hard-fought Cedar Rapids casino will open next month",
+        "description": "The 20th Iowa casino will debut in November, after 10-plus years of trial and error.",
+        "datePublished": "2026-10-15T23:22:29Z",
+        "dateModified": "2026-10-15T23:22:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hard-fought-cedar-rapids-casino-will-open-next-month-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/05/iowa-map.jpg?v=3",
+          "caption": "Hard-fought Cedar Rapids casino will open next month",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In Iowa, a sizeable casino project in Cedar Rapids, the state’s second-largest city, will host a soft opening next month after being rejected multiple times by state regulators over the 10 years prior to winning approval in 2025. The $275 million Cedar Crossing Casino and Entertainment Center will debut on 19 November with a larger grand opening on 5 December, officials told the Iowa Racing and Gaming Association (IRGC) on Thursday. “It’s a dream come true. We have opportunities and we want to be the fabric of Cedar Rapids,” said Kim Pang, Cedar Crossing general manager, according to local news organisation KCRG . “Cedar Rapids has been waiting for this for many, many years.” The IRGC had previously rejected pitches from Peninsula Pacific Entertainment and the Linn County Gaming Association for a Cedar Rapids casino in 2014 and 2017 before eventually signing off last year . Stakeholders also had to navigate a two-year state moratorium on gaming licences from 2022-2024 and the threat of a new moratorium that was pitched around the same time as the IRGC’s approval. Riverside Casino, another property in the state, also challenged the licence in court. Cedar Crossing will become the 20th commercial casino in Iowa, in addition to its four tribal casinos. This glut of properties for a state that ranks 32nd in the US in terms of population has sparked fears of revenue cannibalisation, which was a key factor for why the project had previously been denied. In the lead-up to the IRGC’s approval, two market studies were published on the impact of a Cedar Rapids casino. Analysts from Marquette Advisors and Innovation Group both estimated that Cedar Crossing would generate some $60 million in new gaming revenue and $10.5 million in state tax revenue, but its development would come at a cost for existing properties.",
+        "dateline": "2026-10-15 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Iowa, a sizeable casino project in Cedar Rapids, the state’s second-largest city, will host a soft opening next month after being rejected multiple times by state regulators over the 10 years prior to winning approval in 2025."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The $275 million Cedar Crossing Casino and Entertainment Center will debut on 19 November with a larger grand opening on 5 December, officials told the Iowa Racing and Gaming Association (IRGC) on Thursday."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hard-fought Cedar Rapids casino will open next month",
+            "item": "https://cryptocasinomedia.com/press-releases/hard-fought-cedar-rapids-casino-will-open-next-month-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-72236661",
+    "slug": "hard-fought-cedar-rapids-casino-will-open-next-month-2026",
+    "title": "Hard-fought Cedar Rapids casino will open next month",
+    "publishedAt": "2026-10-15T23:22:29Z",
+    "modifiedAt": "2026-10-15T23:22:29Z",
+    "dateline": "2026-10-15 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/property-development/hard-fought-cedar-rapids-casino-will-open-next-month/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/05/iowa-map.jpg?v=3",
+    "excerpt": "The 20th Iowa casino will debut in November, after 10-plus years of trial and error.",
+    "lede": "In Iowa, a sizeable casino project in Cedar Rapids, the state’s second-largest city, will host a soft opening next month after being rejected multiple times by state regulators over the 10 years prior to winning approval in 2025.",
+    "body": [
+      "In Iowa, a sizeable casino project in Cedar Rapids, the state’s second-largest city, will host a soft opening next month after being rejected multiple times by state regulators over the 10 years prior to winning approval in 2025.",
+      "The $275 million Cedar Crossing Casino and Entertainment Center will debut on 19 November with a larger grand opening on 5 December, officials told the Iowa Racing and Gaming Association (IRGC) on Thursday.",
+      "“It’s a dream come true. We have opportunities and we want to be the fabric of Cedar Rapids,” said Kim Pang, Cedar Crossing general manager, according to local news organisation KCRG . “Cedar Rapids has been waiting for this for many, many years.”",
+      "The IRGC had previously rejected pitches from Peninsula Pacific Entertainment and the Linn County Gaming Association for a Cedar Rapids casino in 2014 and 2017 before eventually signing off last year . Stakeholders also had to navigate a two-year state moratorium on gaming licences from 2022-2024 and the threat of a new moratorium that was pitched around the same time as the IRGC’s approval. Riverside Casino, another property in the state, also challenged the licence in court.",
+      "Cedar Crossing will become the 20th commercial casino in Iowa, in addition to its four tribal casinos. This glut of properties for a state that ranks 32nd in the US in terms of population has sparked fears of revenue cannibalisation, which was a key factor for why the project had previously been denied.",
+      "In the lead-up to the IRGC’s approval, two market studies were published on the impact of a Cedar Rapids casino. Analysts from Marquette Advisors and Innovation Group both estimated that Cedar Crossing would generate some $60 million in new gaming revenue and $10.5 million in state tax revenue, but its development would come at a cost for existing properties."
+    ]
+  }
+}

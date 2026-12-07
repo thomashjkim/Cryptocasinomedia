@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/igaming-afrika-named-as-event-partner-for-the-africa-gaming-forum-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/igaming-afrika-named-as-event-partner-for-the-africa-gaming-forum-2026/data.json",
+  "title": "iGaming AFRIKA named as event partner for the Africa Gaming Forum — CryptoCasinoMedia",
+  "description": "SBC has named iGaming AFRIKA, the African region’s leading B2B and B2C gambling media source, as the official event partner for the African Gaming Forum, taking place during SBC Summit week in Lisbon. Taking place from 11:30 to 19:00 on Wednesday, 30 September",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-iGaming-AFRIKA.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/igaming-afrika-named-as-event-partner-for-the-africa-gaming-forum-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "iGaming AFRIKA named as event partner for the Africa Gaming Forum",
+        "description": "SBC has named iGaming AFRIKA, the African region’s leading B2B and B2C gambling media source, as the official event partner for the African Gaming Forum, taking place during SBC Summit week in Lisbon. Taking place from 11:30 to 19:00 on Wednesday, 30 September",
+        "datePublished": "2026-08-24T08:44:43Z",
+        "dateModified": "2026-08-24T08:44:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/igaming-afrika-named-as-event-partner-for-the-africa-gaming-forum-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-iGaming-AFRIKA.jpg?v=3",
+          "caption": "iGaming AFRIKA named as event partner for the Africa Gaming Forum",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC has named iGaming AFRIKA , the African region’s leading B2B and B2C gambling media source, as the official event partner for the African Gaming Forum , taking place during SBC Summit week in Lisbon. Taking place from 11:30 to 19:00 on Wednesday, 30 September at the Myriad Hotel, the invite-only Forum brings together senior stakeholders, regulators and operators from across Africa’s gaming ecosystem for a focused day of conference content and networking, positioning the continent’s most important markets within one of the industry’s biggest global gatherings. Founded in 2022, iGaming AFRIKA has rapidly established itself as the most influential media platform covering the African gaming industry, delivering the news, interviews, podcasts and industry analysis that the continent’s betting, gaming and lottery sectors rely on to stay informed. As Event Partner, iGaming AFRIKA will contribute its regional knowledge and industry network to support the Forum’s engagement with regulators, operators and investors. For SBC, the partnership reflects a deeper commitment: to give Africa a permanent, structured place within the SBC Summit ecosystem, and to build the connections that help shape the continent’s gaming future, not just for one day, but for years to come. Discussing the partnership, SBC Founder and CEO Rasmus Sojmark said: “No two of Africa’s gaming markets are moving in the same direction. Regulation, maturity, opportunity – it all looks different market by market, which is exactly why we needed a partner who understands those nuances. “iGaming AFRIKA was the natural choice. Their regional knowledge sharpens exactly who we bring into the room in Lisbon. And because the Forum runs during SBC Summit week, it’s a chance for African stakeholders to walk straight from those discussions into the biggest global exchange the industry has, learning from markets and models well beyond their own.”",
+        "dateline": "2026-08-24 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC has named iGaming AFRIKA , the African region’s leading B2B and B2C gambling media source, as the official event partner for the African Gaming Forum , taking place during SBC Summit week in Lisbon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place from 11:30 to 19:00 on Wednesday, 30 September at the Myriad Hotel, the invite-only Forum brings together senior stakeholders, regulators and operators from across Africa’s gaming ecosystem for a focused day of conference content and networking, positioning the continent’s most important markets within one of the industry’s biggest global gatherings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "iGaming AFRIKA named as event partner for the Africa Gaming Forum",
+            "item": "https://cryptocasinomedia.com/press-releases/igaming-afrika-named-as-event-partner-for-the-africa-gaming-forum-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29707225",
+    "slug": "igaming-afrika-named-as-event-partner-for-the-africa-gaming-forum-2026",
+    "title": "iGaming AFRIKA named as event partner for the Africa Gaming Forum",
+    "publishedAt": "2026-08-24T08:44:43Z",
+    "modifiedAt": "2026-08-24T08:44:43Z",
+    "dateline": "2026-08-24 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/08/24/sbc-summit-africa/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-iGaming-AFRIKA.jpg?v=3",
+    "excerpt": "SBC has named iGaming AFRIKA, the African region’s leading B2B and B2C gambling media source, as the official event partner for the African Gaming Forum, taking place during SBC Summit week in Lisbon. Taking place from 11:30 to 19:00 on Wednesday, 30 September",
+    "lede": "SBC has named iGaming AFRIKA , the African region’s leading B2B and B2C gambling media source, as the official event partner for the African Gaming Forum , taking place during SBC Summit week in Lisbon.",
+    "body": [
+      "SBC has named iGaming AFRIKA , the African region’s leading B2B and B2C gambling media source, as the official event partner for the African Gaming Forum , taking place during SBC Summit week in Lisbon.",
+      "Taking place from 11:30 to 19:00 on Wednesday, 30 September at the Myriad Hotel, the invite-only Forum brings together senior stakeholders, regulators and operators from across Africa’s gaming ecosystem for a focused day of conference content and networking, positioning the continent’s most important markets within one of the industry’s biggest global gatherings.",
+      "Founded in 2022, iGaming AFRIKA has rapidly established itself as the most influential media platform covering the African gaming industry, delivering the news, interviews, podcasts and industry analysis that the continent’s betting, gaming and lottery sectors rely on to stay informed.",
+      "As Event Partner, iGaming AFRIKA will contribute its regional knowledge and industry network to support the Forum’s engagement with regulators, operators and investors. For SBC, the partnership reflects a deeper commitment: to give Africa a permanent, structured place within the SBC Summit ecosystem, and to build the connections that help shape the continent’s gaming future, not just for one day, but for years to come.",
+      "Discussing the partnership, SBC Founder and CEO Rasmus Sojmark said: “No two of Africa’s gaming markets are moving in the same direction. Regulation, maturity, opportunity – it all looks different market by market, which is exactly why we needed a partner who understands those nuances.",
+      "“iGaming AFRIKA was the natural choice. Their regional knowledge sharpens exactly who we bring into the room in Lisbon. And because the Forum runs during SBC Summit week, it’s a chance for African stakeholders to walk straight from those discussions into the biggest global exchange the industry has, learning from markets and models well beyond their own.”"
+    ]
+  }
+}

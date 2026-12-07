@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softconstructs-karine-hakobyan-becomes-latest-imgl-member-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softconstructs-karine-hakobyan-becomes-latest-imgl-member-2026/data.json",
+  "title": "SoftConstruct’s Karine Hakobyan becomes latest IMGL member — CryptoCasinoMedia",
+  "description": "SoftConstruct has deepened its connections to the international gambling law community as a senior member of its legal team joins a prominent association. The Yerevan-based firm’s General Legal Counsel, Karine Hakobyan, has joined the International Masters of ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/09/Lawsuit.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softconstructs-karine-hakobyan-becomes-latest-imgl-member-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SoftConstruct’s Karine Hakobyan becomes latest IMGL member",
+        "description": "SoftConstruct has deepened its connections to the international gambling law community as a senior member of its legal team joins a prominent association. The Yerevan-based firm’s General Legal Counsel, Karine Hakobyan, has joined the International Masters of ",
+        "datePublished": "2026-08-03T16:11:46Z",
+        "dateModified": "2026-08-03T16:11:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softconstructs-karine-hakobyan-becomes-latest-imgl-member-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/09/Lawsuit.jpg?v=3",
+          "caption": "SoftConstruct’s Karine Hakobyan becomes latest IMGL member",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "SoftConstruct has deepened its connections to the international gambling law community as a senior member of its legal team joins a prominent association. The Yerevan-based firm’s General Legal Counsel, Karine Hakobyan , has joined the International Masters of Gaming Law (IMGL), an international non-profit association. IMGL serves as an association for attorneys, regulators, educators, executives and consultants, enabling professional development and networking for people within these communities. The organisation particularly encourages knowledge sharing and discussion around some of the latest legal and regulatory developments in the global gaming space. It has certainly had a lot to discuss in recent years as new regulatory regimes and political pressures have emerged across the world, from the UK’s review of its gambling regulations and imposition of new taxes to the launch of Brazil’s new framework in January 2025. Members of IMGL have spoken with SBC News and the iGaming Daily podcast about a range of topics, with the overhaul of Australia’s betting regulations and the landmark legal decision around Sky Bet and data consent notable talking points.",
+        "dateline": "2026-08-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SoftConstruct has deepened its connections to the international gambling law community as a senior member of its legal team joins a prominent association."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Yerevan-based firm’s General Legal Counsel, Karine Hakobyan , has joined the International Masters of Gaming Law (IMGL), an international non-profit association."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SoftConstruct’s Karine Hakobyan becomes latest IMGL member",
+            "item": "https://cryptocasinomedia.com/press-releases/softconstructs-karine-hakobyan-becomes-latest-imgl-member-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74041933",
+    "slug": "softconstructs-karine-hakobyan-becomes-latest-imgl-member-2026",
+    "title": "SoftConstruct’s Karine Hakobyan becomes latest IMGL member",
+    "publishedAt": "2026-08-03T16:11:46Z",
+    "modifiedAt": "2026-08-03T16:11:46Z",
+    "dateline": "2026-08-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/08/03/softconstructs-imgl-gaming-law/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/09/Lawsuit.jpg?v=3",
+    "excerpt": "SoftConstruct has deepened its connections to the international gambling law community as a senior member of its legal team joins a prominent association. The Yerevan-based firm’s General Legal Counsel, Karine Hakobyan, has joined the International Masters of ",
+    "lede": "SoftConstruct has deepened its connections to the international gambling law community as a senior member of its legal team joins a prominent association.",
+    "body": [
+      "SoftConstruct has deepened its connections to the international gambling law community as a senior member of its legal team joins a prominent association.",
+      "The Yerevan-based firm’s General Legal Counsel, Karine Hakobyan , has joined the International Masters of Gaming Law (IMGL), an international non-profit association.",
+      "IMGL serves as an association for attorneys, regulators, educators, executives and consultants, enabling professional development and networking for people within these communities.",
+      "The organisation particularly encourages knowledge sharing and discussion around some of the latest legal and regulatory developments in the global gaming space.",
+      "It has certainly had a lot to discuss in recent years as new regulatory regimes and political pressures have emerged across the world, from the UK’s review of its gambling regulations and imposition of new taxes to the launch of Brazil’s new framework in January 2025.",
+      "Members of IMGL have spoken with SBC News and the iGaming Daily podcast about a range of topics, with the overhaul of Australia’s betting regulations and the landmark legal decision around Sky Bet and data consent notable talking points."
+    ]
+  }
+}

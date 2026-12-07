@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cayuga-nation-sues-caesars-over-reservation-betting-cites-kalshi-ruling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cayuga-nation-sues-caesars-over-reservation-betting-cites-kalshi-ruling-2026/data.json",
+  "title": "Cayuga Nation Sues Caesars Over Reservation Betting, Cites Kalshi Ruling — CryptoCasinoMedia",
+  "description": "The lawsuit seeks damages for wagers allegedly accepted on Cayuga reservation land and relies in part on the recent Ho-Chunk v. Kalshi ruling. New York’s Cayuga Nation has sued Caesars Sportsbook in federal court, alleging the operator illegally accepted mobil",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cayuga-nation-caesars-lawsuit-legal-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cayuga-nation-sues-caesars-over-reservation-betting-cites-kalshi-ruling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cayuga Nation Sues Caesars Over Reservation Betting, Cites Kalshi Ruling",
+        "description": "The lawsuit seeks damages for wagers allegedly accepted on Cayuga reservation land and relies in part on the recent Ho-Chunk v. Kalshi ruling. New York’s Cayuga Nation has sued Caesars Sportsbook in federal court, alleging the operator illegally accepted mobil",
+        "datePublished": "2026-06-18T09:20:05Z",
+        "dateModified": "2026-06-18T09:20:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cayuga-nation-sues-caesars-over-reservation-betting-cites-kalshi-ruling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cayuga-nation-caesars-lawsuit-legal-.jpg?v=3",
+          "caption": "Cayuga Nation Sues Caesars Over Reservation Betting, Cites Kalshi Ruling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The lawsuit seeks damages for wagers allegedly accepted on Cayuga reservation land and relies in part on the recent Ho-Chunk v. Kalshi ruling. New York’s Cayuga Nation has sued Caesars Sportsbook in federal court, alleging the operator illegally accepted mobile sports wagers from within the tribe’s reservation in New York in violation of the Indian Gaming Regulatory Act (IGRA). While the lawsuit targets Caesars’ sportsbook operations, the complaint repeatedly invokes arguments that have emerged in tribal challenges to prediction markets. Those include a citation to the recent Ho-Chunk Nation v. Kalshi ruling in Wisconsin . The filing also incorporates arguments that have featured prominently in recent disputes involving prediction markets and tribal gaming rights. According to the complaint filed June 16 in the U.S. District Court for the Northern District of New York, Caesars accepted sports wagers from users physically located within the Cayuga Nation’s 64,015-acre reservation between January 2022 and July 2025. The tribe argues that, under IGRA, Class III gaming on tribal lands may be conducted only pursuant to an approved tribal-state compact. Currently, the tribe has not entered into such a compact.",
+        "dateline": "2026-06-18 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The lawsuit seeks damages for wagers allegedly accepted on Cayuga reservation land and relies in part on the recent Ho-Chunk v. Kalshi ruling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York’s Cayuga Nation has sued Caesars Sportsbook in federal court, alleging the operator illegally accepted mobile sports wagers from within the tribe’s reservation in New York in violation of the Indian Gaming Regulatory Act (IGRA)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cayuga Nation Sues Caesars Over Reservation Betting, Cites Kalshi Ruling",
+            "item": "https://cryptocasinomedia.com/press-releases/cayuga-nation-sues-caesars-over-reservation-betting-cites-kalshi-ruling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64276984",
+    "slug": "cayuga-nation-sues-caesars-over-reservation-betting-cites-kalshi-ruling-2026",
+    "title": "Cayuga Nation Sues Caesars Over Reservation Betting, Cites Kalshi Ruling",
+    "publishedAt": "2026-06-18T09:20:05Z",
+    "modifiedAt": "2026-06-18T09:20:05Z",
+    "dateline": "2026-06-18 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/167433/cayuga-nation-sues-caesars-tribal-gaming-dispute",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/cayuga-nation-caesars-lawsuit-legal-.jpg?v=3",
+    "excerpt": "The lawsuit seeks damages for wagers allegedly accepted on Cayuga reservation land and relies in part on the recent Ho-Chunk v. Kalshi ruling. New York’s Cayuga Nation has sued Caesars Sportsbook in federal court, alleging the operator illegally accepted mobil",
+    "lede": "The lawsuit seeks damages for wagers allegedly accepted on Cayuga reservation land and relies in part on the recent Ho-Chunk v. Kalshi ruling.",
+    "body": [
+      "The lawsuit seeks damages for wagers allegedly accepted on Cayuga reservation land and relies in part on the recent Ho-Chunk v. Kalshi ruling.",
+      "New York’s Cayuga Nation has sued Caesars Sportsbook in federal court, alleging the operator illegally accepted mobile sports wagers from within the tribe’s reservation in New York in violation of the Indian Gaming Regulatory Act (IGRA).",
+      "While the lawsuit targets Caesars’ sportsbook operations, the complaint repeatedly invokes arguments that have emerged in tribal challenges to prediction markets. Those include a citation to the recent Ho-Chunk Nation v. Kalshi ruling in Wisconsin .",
+      "The filing also incorporates arguments that have featured prominently in recent disputes involving prediction markets and tribal gaming rights.",
+      "According to the complaint filed June 16 in the U.S. District Court for the Northern District of New York, Caesars accepted sports wagers from users physically located within the Cayuga Nation’s 64,015-acre reservation between January 2022 and July 2025.",
+      "The tribe argues that, under IGRA, Class III gaming on tribal lands may be conducted only pursuant to an approved tribal-state compact. Currently, the tribe has not entered into such a compact."
+    ]
+  }
+}

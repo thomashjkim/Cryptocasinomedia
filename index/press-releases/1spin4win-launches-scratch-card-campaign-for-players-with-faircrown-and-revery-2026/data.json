@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/1spin4win-launches-scratch-card-campaign-for-players-with-faircrown-and-revery-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/1spin4win-launches-scratch-card-campaign-for-players-with-faircrown-and-revery-2026/data.json",
+  "title": "1spin4win launches Scratch Card campaign for players with FairCrown and Revery Play — CryptoCasinoMedia",
+  "description": "1spin4win introduces Scratch Card, a gamified mechanic that rewards players with Free Spins while helping casino partners engage an audience already interested in its portfolio.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/ADS_PlayersRoom_1200x800.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/1spin4win-launches-scratch-card-campaign-for-players-with-faircrown-and-revery-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "1spin4win launches Scratch Card campaign for players with FairCrown and Revery Play",
+        "description": "1spin4win introduces Scratch Card, a gamified mechanic that rewards players with Free Spins while helping casino partners engage an audience already interested in its portfolio.",
+        "datePublished": "2026-09-03T14:51:17Z",
+        "dateModified": "2026-09-03T14:51:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/1spin4win-launches-scratch-card-campaign-for-players-with-faircrown-and-revery-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/ADS_PlayersRoom_1200x800.png?v=3",
+          "caption": "1spin4win launches Scratch Card campaign for players with FairCrown and Revery Play",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "1spin4win introduces Scratch Card, a gamified mechanic that rewards players with Free Spins while helping casino partners engage an audience already interested in its portfolio. Press release.- 1spin4win has launched the Scratch Card campaign , a new gamified promotional mechanic inside the Players Room , the provider’s proprietary portal for players. The feature is designed to connect registered users with participating casino partners, creating an additional channel for engagement and traffic within the studio’s ecosystem. The first campaign starts on September 3 in partnership with FairCrown and Revery Play . It will run until September 20 and include selected 1spin4win titles available through each participating casino. Revery Play will offer Hot Coins and Fruits 243, Coins’n Diamonds X, Retro 432 Ways, and Booming Spins 243, while FairCrown will offer Classic Chilli Hold and Win, Hold the Gold Hold and Win, Cash Amplifier 243, and Lucky 1spin4win Hold and Win. Registered Players Room users will be able to scratch a virtual card, receive a random partner bonus code, copy it, and follow the link to the participating casino. Bonus codes will refresh every 48 hours, with rewards ranging from 10 to 100 Free Spins. For this launch, the campaign will use deposit bonus codes. For operators, Scratch Card provides a simple way to reach users who are already interested in 1spin4win titles. It can support qualified traffic, deposit-driven acquisition, player engagement, and the promotion of selected games through a gamified player journey. The promo tool requires no technical integration on the partners’ side. Casino operators provide bonus codes and campaign details, while 1spin4win handles the setup, reward assignment, campaign management, and player experience. Campaign parameters can be customised, including participating games, the number of codes, the Free Spins amount, the duration, and the card refresh frequency.",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What wagering terms and redemption rules govern the promotional incentives outlined in this update?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1spin4win introduces Scratch Card, a gamified mechanic that rewards players with Free Spins while helping casino partners engage an audience already interested in its portfolio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- 1spin4win has launched the Scratch Card campaign , a new gamified promotional mechanic inside the Players Room , the provider’s proprietary portal for players. The feature is designed to connect registered users with participating casino partners, creating an additional channel for engagement and traffic within the studio’s ecosystem."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "1spin4win launches Scratch Card campaign for players with FairCrown and Revery Play",
+            "item": "https://cryptocasinomedia.com/press-releases/1spin4win-launches-scratch-card-campaign-for-players-with-faircrown-and-revery-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6575931",
+    "slug": "1spin4win-launches-scratch-card-campaign-for-players-with-faircrown-and-revery-2026",
+    "title": "1spin4win launches Scratch Card campaign for players with FairCrown and Revery Play",
+    "publishedAt": "2026-09-03T14:51:17Z",
+    "modifiedAt": "2026-09-03T14:51:17Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/1spin4win-launches-scratch-card-campaign-for-players-with-faircrown-and-revery-play",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/ADS_PlayersRoom_1200x800.png?v=3",
+    "excerpt": "1spin4win introduces Scratch Card, a gamified mechanic that rewards players with Free Spins while helping casino partners engage an audience already interested in its portfolio.",
+    "lede": "1spin4win introduces Scratch Card, a gamified mechanic that rewards players with Free Spins while helping casino partners engage an audience already interested in its portfolio.",
+    "body": [
+      "1spin4win introduces Scratch Card, a gamified mechanic that rewards players with Free Spins while helping casino partners engage an audience already interested in its portfolio.",
+      "Press release.- 1spin4win has launched the Scratch Card campaign , a new gamified promotional mechanic inside the Players Room , the provider’s proprietary portal for players. The feature is designed to connect registered users with participating casino partners, creating an additional channel for engagement and traffic within the studio’s ecosystem.",
+      "The first campaign starts on September 3 in partnership with FairCrown and Revery Play . It will run until September 20 and include selected 1spin4win titles available through each participating casino. Revery Play will offer Hot Coins and Fruits 243, Coins’n Diamonds X, Retro 432 Ways, and Booming Spins 243, while FairCrown will offer Classic Chilli Hold and Win, Hold the Gold Hold and Win, Cash Amplifier 243, and Lucky 1spin4win Hold and Win.",
+      "Registered Players Room users will be able to scratch a virtual card, receive a random partner bonus code, copy it, and follow the link to the participating casino. Bonus codes will refresh every 48 hours, with rewards ranging from 10 to 100 Free Spins. For this launch, the campaign will use deposit bonus codes.",
+      "For operators, Scratch Card provides a simple way to reach users who are already interested in 1spin4win titles. It can support qualified traffic, deposit-driven acquisition, player engagement, and the promotion of selected games through a gamified player journey.",
+      "The promo tool requires no technical integration on the partners’ side. Casino operators provide bonus codes and campaign details, while 1spin4win handles the setup, reward assignment, campaign management, and player experience. Campaign parameters can be customised, including participating games, the number of codes, the Free Spins amount, the duration, and the card refresh frequency."
+    ]
+  }
+}

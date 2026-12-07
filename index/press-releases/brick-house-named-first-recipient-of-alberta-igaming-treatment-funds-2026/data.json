@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brick-house-named-first-recipient-of-alberta-igaming-treatment-funds-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brick-house-named-first-recipient-of-alberta-igaming-treatment-funds-2026/data.json",
+  "title": "Brick House Named First Recipient of Alberta iGaming Treatment Funds — CryptoCasinoMedia",
+  "description": "Alberta gambling treatment gets a CA$2.4 million boost as Brick House offers four weeks of care and eight weeks of aftercare across the province.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/09/brick-house-alberta-igaming-treatment-funds.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brick-house-named-first-recipient-of-alberta-igaming-treatment-funds-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brick House Named First Recipient of Alberta iGaming Treatment Funds",
+        "description": "Alberta gambling treatment gets a CA$2.4 million boost as Brick House offers four weeks of care and eight weeks of aftercare across the province.",
+        "datePublished": "2026-09-30T08:11:17Z",
+        "dateModified": "2026-09-30T08:11:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brick-house-named-first-recipient-of-alberta-igaming-treatment-funds-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/09/brick-house-alberta-igaming-treatment-funds.webp?v=3",
+          "caption": "Brick House Named First Recipient of Alberta iGaming Treatment Funds",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Alberta has committed CA$2.4 million to Brick House Recovery Centre, the first organization to receive funding through the province’s new iGaming social-responsibility program. The award will expand treatment and recovery services for people experiencing gambling-related harm, linking the market launched on July 13 with support funded by iGaming operators. The investment gives the policy a first concrete treatment channel as Alberta’s regulated online market develops. The broader test is whether the market’s expansion is matched by accessible, sustained support; the province says additional treatment providers will be selected later this fall. Brick House will deliver a publicly funded, flexible, person-centred outpatient program. It is structured around four weeks of treatment , followed by up to eight weeks of individualized aftercare , giving participants a period of continued support after the initial treatment phase. In-person services will be available in Edmonton and Calgary , with virtual treatment offered across Alberta. The provincial reach matters in a market where access to specialized care cannot depend solely on living near one of the two treatment locations. The program is intended to address harms that can reach beyond gambling activity itself, including effects on mental health, family and personal relationships, and financial security. Alberta held an open competition earlier this year for organizations able to provide coordinated outpatient and online gambling treatment and recovery services. Brick House is the first recipient selected through that process. The award also puts a practical question at the centre of responsible-gambling policy: whether people who need help can reach appropriate care in time, and whether that care remains available beyond an initial intervention. Evidence on the limits of traditional responsible-gambling measures has helped sharpen the industry discussion around support that goes beyond warnings and player controls.",
+        "dateline": "2026-09-30 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta has committed CA$2.4 million to Brick House Recovery Centre, the first organization to receive funding through the province’s new iGaming social-responsibility program. The award will expand treatment and recovery services for people experiencing gambling-related harm, linking the market launched on July 13 with support funded by iGaming operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The investment gives the policy a first concrete treatment channel as Alberta’s regulated online market develops. The broader test is whether the market’s expansion is matched by accessible, sustained support; the province says additional treatment providers will be selected later this fall."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brick House Named First Recipient of Alberta iGaming Treatment Funds",
+            "item": "https://cryptocasinomedia.com/press-releases/brick-house-named-first-recipient-of-alberta-igaming-treatment-funds-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62710570",
+    "slug": "brick-house-named-first-recipient-of-alberta-igaming-treatment-funds-2026",
+    "title": "Brick House Named First Recipient of Alberta iGaming Treatment Funds",
+    "publishedAt": "2026-09-30T08:11:17Z",
+    "modifiedAt": "2026-09-30T08:11:17Z",
+    "dateline": "2026-09-30 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/09/30/alberta-gambling-treatment/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/09/brick-house-alberta-igaming-treatment-funds.webp?v=3",
+    "excerpt": "Alberta gambling treatment gets a CA$2.4 million boost as Brick House offers four weeks of care and eight weeks of aftercare across the province.",
+    "lede": "Alberta has committed CA$2.4 million to Brick House Recovery Centre, the first organization to receive funding through the province’s new iGaming social-responsibility program. The award will expand treatment and recovery services for people experiencing gambling-related harm, linking the market launched on July 13 with support funded by iGaming operators.",
+    "body": [
+      "Alberta has committed CA$2.4 million to Brick House Recovery Centre, the first organization to receive funding through the province’s new iGaming social-responsibility program. The award will expand treatment and recovery services for people experiencing gambling-related harm, linking the market launched on July 13 with support funded by iGaming operators.",
+      "The investment gives the policy a first concrete treatment channel as Alberta’s regulated online market develops. The broader test is whether the market’s expansion is matched by accessible, sustained support; the province says additional treatment providers will be selected later this fall.",
+      "Brick House will deliver a publicly funded, flexible, person-centred outpatient program. It is structured around four weeks of treatment , followed by up to eight weeks of individualized aftercare , giving participants a period of continued support after the initial treatment phase.",
+      "In-person services will be available in Edmonton and Calgary , with virtual treatment offered across Alberta. The provincial reach matters in a market where access to specialized care cannot depend solely on living near one of the two treatment locations.",
+      "The program is intended to address harms that can reach beyond gambling activity itself, including effects on mental health, family and personal relationships, and financial security. Alberta held an open competition earlier this year for organizations able to provide coordinated outpatient and online gambling treatment and recovery services. Brick House is the first recipient selected through that process.",
+      "The award also puts a practical question at the centre of responsible-gambling policy: whether people who need help can reach appropriate care in time, and whether that care remains available beyond an initial intervention. Evidence on the limits of traditional responsible-gambling measures has helped sharpen the industry discussion around support that goes beyond warnings and player controls."
+    ]
+  }
+}

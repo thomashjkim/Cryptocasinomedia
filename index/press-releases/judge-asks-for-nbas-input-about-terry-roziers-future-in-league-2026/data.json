@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/judge-asks-for-nbas-input-about-terry-roziers-future-in-league-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/judge-asks-for-nbas-input-about-terry-roziers-future-in-league-2026/data.json",
+  "title": "Judge Asks for NBA’s Input About Terry Rozier’s Future in League — CryptoCasinoMedia",
+  "description": "Rozier pleaded not guilty on Wednesday to sports bribery charges, and Judge LaShann DeArcy Hall wants the NBA to chime in about the former player’s ability to contract his former team. The NBA can have a say in whether Terry Rozier ever plays in the league aga",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/nba-ball-on-court-Shutterstock-AI-1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/judge-asks-for-nbas-input-about-terry-roziers-future-in-league-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Judge Asks for NBA’s Input About Terry Rozier’s Future in League",
+        "description": "Rozier pleaded not guilty on Wednesday to sports bribery charges, and Judge LaShann DeArcy Hall wants the NBA to chime in about the former player’s ability to contract his former team. The NBA can have a say in whether Terry Rozier ever plays in the league aga",
+        "datePublished": "2026-06-11T13:01:53Z",
+        "dateModified": "2026-06-11T13:01:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/judge-asks-for-nbas-input-about-terry-roziers-future-in-league-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/nba-ball-on-court-Shutterstock-AI-1200.jpg?v=3",
+          "caption": "Judge Asks for NBA’s Input About Terry Rozier’s Future in League",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Rozier pleaded not guilty on Wednesday to sports bribery charges, and Judge LaShann DeArcy Hall wants the NBA to chime in about the former player’s ability to contract his former team. The NBA can have a say in whether Terry Rozier ever plays in the league again. Whether it indulges remains to be seen. During a status conference on Wednesday in the Eastern District of New York, federal judge LaShann DeArcy Hall told attorneys that she wanted input from the league before she decides if Rozier – who federal prosecutors have charged with soliciting and accepting a $100,000 bribe and manipulating his performance for the benefit of bettors in 2023 – can contact the Charlotte Hornets about future opportunities. Rozier was playing for Charlotte when he allegedly underperformed and left a March 23, 2023 game early against the New Orleans Pelicans to cash several prop bets for gamblers. Rozier, who pleaded not guilty on Wednesday to the sports bribery charge that was levied in late May , is currently barred by the court from contacting the Hornets. Rozier’s legal team has asked that the guard, who hasn’t played in the NBA since the 2024-2025 season, be allowed to speak with the Charlotte front office. While the NBA has taken no stance either publicly or in court filings, federal prosecutor Kaitlin T. Farrell said she believes the league wishes for Rozier, 32, to remain sidelined. Rozier earlier pleaded not not guilty to charges of honest services fraud, wire fraud and money laundering and is set for a Feb. 8 trial. “The NBA has literally flagrantly fouled the presumption of innocence,” Rozier attorney Jim Trusty told reporters outside of the courthouse in Brooklyn.",
+        "dateline": "2026-06-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rozier pleaded not guilty on Wednesday to sports bribery charges, and Judge LaShann DeArcy Hall wants the NBA to chime in about the former player’s ability to contract his former team."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NBA can have a say in whether Terry Rozier ever plays in the league again. Whether it indulges remains to be seen."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Judge Asks for NBA’s Input About Terry Rozier’s Future in League",
+            "item": "https://cryptocasinomedia.com/press-releases/judge-asks-for-nbas-input-about-terry-roziers-future-in-league-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91995856",
+    "slug": "judge-asks-for-nbas-input-about-terry-roziers-future-in-league-2026",
+    "title": "Judge Asks for NBA’s Input About Terry Rozier’s Future in League",
+    "publishedAt": "2026-06-11T13:01:53Z",
+    "modifiedAt": "2026-06-11T13:01:53Z",
+    "dateline": "2026-06-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/166482/judge-nba-input-terry-rozier-future",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/nba-ball-on-court-Shutterstock-AI-1200.jpg?v=3",
+    "excerpt": "Rozier pleaded not guilty on Wednesday to sports bribery charges, and Judge LaShann DeArcy Hall wants the NBA to chime in about the former player’s ability to contract his former team. The NBA can have a say in whether Terry Rozier ever plays in the league aga",
+    "lede": "Rozier pleaded not guilty on Wednesday to sports bribery charges, and Judge LaShann DeArcy Hall wants the NBA to chime in about the former player’s ability to contract his former team.",
+    "body": [
+      "Rozier pleaded not guilty on Wednesday to sports bribery charges, and Judge LaShann DeArcy Hall wants the NBA to chime in about the former player’s ability to contract his former team.",
+      "The NBA can have a say in whether Terry Rozier ever plays in the league again. Whether it indulges remains to be seen.",
+      "During a status conference on Wednesday in the Eastern District of New York, federal judge LaShann DeArcy Hall told attorneys that she wanted input from the league before she decides if Rozier – who federal prosecutors have charged with soliciting and accepting a $100,000 bribe and manipulating his performance for the benefit of bettors in 2023 – can contact the Charlotte Hornets about future opportunities. Rozier was playing for Charlotte when he allegedly underperformed and left a March 23, 2023 game early against the New Orleans Pelicans to cash several prop bets for gamblers.",
+      "Rozier, who pleaded not guilty on Wednesday to the sports bribery charge that was levied in late May , is currently barred by the court from contacting the Hornets. Rozier’s legal team has asked that the guard, who hasn’t played in the NBA since the 2024-2025 season, be allowed to speak with the Charlotte front office.",
+      "While the NBA has taken no stance either publicly or in court filings, federal prosecutor Kaitlin T. Farrell said she believes the league wishes for Rozier, 32, to remain sidelined. Rozier earlier pleaded not not guilty to charges of honest services fraud, wire fraud and money laundering and is set for a Feb. 8 trial.",
+      "“The NBA has literally flagrantly fouled the presumption of innocence,” Rozier attorney Jim Trusty told reporters outside of the courthouse in Brooklyn."
+    ]
+  }
+}

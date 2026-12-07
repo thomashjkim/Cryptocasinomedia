@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-prediction-market-comments-skew-negative-as-retail-submissions-surge-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-prediction-market-comments-skew-negative-as-retail-submissions-surge-2026/data.json",
+  "title": "CFTC Prediction Market Comments Skew Negative as Retail Submissions Surge — CryptoCasinoMedia",
+  "description": "Public comments on the CFTC’s prediction market proposal are piling in, with both institutions and retail users raising concerns over gambling, manipulation, and insider risk. Earlier this year, the Commodity Futures Trading Commission (CFTC) sought public inp",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/cftc-prediction-market-public-comments-152598.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-prediction-market-comments-skew-negative-as-retail-submissions-surge-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC Prediction Market Comments Skew Negative as Retail Submissions Surge",
+        "description": "Public comments on the CFTC’s prediction market proposal are piling in, with both institutions and retail users raising concerns over gambling, manipulation, and insider risk. Earlier this year, the Commodity Futures Trading Commission (CFTC) sought public inp",
+        "datePublished": "2026-04-07T10:23:09Z",
+        "dateModified": "2026-04-07T10:23:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-prediction-market-comments-skew-negative-as-retail-submissions-surge-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/cftc-prediction-market-public-comments-152598.jpg?v=3",
+          "caption": "CFTC Prediction Market Comments Skew Negative as Retail Submissions Surge",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Public comments on the CFTC’s prediction market proposal are piling in, with both institutions and retail users raising concerns over gambling, manipulation, and insider risk. Earlier this year, the Commodity Futures Trading Commission (CFTC) sought public input on proposed rules for prediction markets, with early comments largely critical. Both institutional stakeholders and a growing wave of private citizens raised concerns about gambling, manipulation, and the public interest. While the full dataset remains under review, a sample of submissions reviewed by Gambling Insider shows limited visible support and frequent repetition of opposition language—particularly in comments filed in early April. Early submissions came from lawmakers, industry groups, academics, and legal experts. The first submission was a letter from U.S. Senators Jack Reed (D-RI) and John Hickenlooper (D-CO) , who emphasized that certain event contracts, particularly those for political events, raise serious concerns about manipulation and public trust in institutions. Submissions by law firms and attorneys echoed those concerns. They questioned whether certain event contracts fall outside the intended scope of derivatives regulation and instead resemble gambling products offered to retail users.",
+        "dateline": "2026-04-07 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Public comments on the CFTC’s prediction market proposal are piling in, with both institutions and retail users raising concerns over gambling, manipulation, and insider risk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Earlier this year, the Commodity Futures Trading Commission (CFTC) sought public input on proposed rules for prediction markets, with early comments largely critical. Both institutional stakeholders and a growing wave of private citizens raised concerns about gambling, manipulation, and the public interest."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC Prediction Market Comments Skew Negative as Retail Submissions Surge",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-prediction-market-comments-skew-negative-as-retail-submissions-surge-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36478384",
+    "slug": "cftc-prediction-market-comments-skew-negative-as-retail-submissions-surge-2026",
+    "title": "CFTC Prediction Market Comments Skew Negative as Retail Submissions Surge",
+    "publishedAt": "2026-04-07T10:23:09Z",
+    "modifiedAt": "2026-04-07T10:23:09Z",
+    "dateline": "2026-04-07 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/152595/cftc-prediction-market-comments-retail-surge",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/cftc-prediction-market-public-comments-152598.jpg?v=3",
+    "excerpt": "Public comments on the CFTC’s prediction market proposal are piling in, with both institutions and retail users raising concerns over gambling, manipulation, and insider risk. Earlier this year, the Commodity Futures Trading Commission (CFTC) sought public inp",
+    "lede": "Public comments on the CFTC’s prediction market proposal are piling in, with both institutions and retail users raising concerns over gambling, manipulation, and insider risk.",
+    "body": [
+      "Public comments on the CFTC’s prediction market proposal are piling in, with both institutions and retail users raising concerns over gambling, manipulation, and insider risk.",
+      "Earlier this year, the Commodity Futures Trading Commission (CFTC) sought public input on proposed rules for prediction markets, with early comments largely critical. Both institutional stakeholders and a growing wave of private citizens raised concerns about gambling, manipulation, and the public interest.",
+      "While the full dataset remains under review, a sample of submissions reviewed by Gambling Insider shows limited visible support and frequent repetition of opposition language—particularly in comments filed in early April.",
+      "Early submissions came from lawmakers, industry groups, academics, and legal experts.",
+      "The first submission was a letter from U.S. Senators Jack Reed (D-RI) and John Hickenlooper (D-CO) , who emphasized that certain event contracts, particularly those for political events, raise serious concerns about manipulation and public trust in institutions.",
+      "Submissions by law firms and attorneys echoed those concerns. They questioned whether certain event contracts fall outside the intended scope of derivatives regulation and instead resemble gambling products offered to retail users."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/exclusive-matt-schuler-discusses-retirement-looks-back-at-tenure-with-ohio-cas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/exclusive-matt-schuler-discusses-retirement-looks-back-at-tenure-with-ohio-cas-2026/data.json",
+  "title": "Exclusive: Matt Schuler Discusses Retirement, Looks Back at Tenure with Ohio Casino Control Commission — CryptoCasinoMedia",
+  "description": "‘I think it’s time to give my keys over to someone else‘ It felt warm waiting around for the Ohio Casino Control Commission meeting to end an executive session of its meeting last week. Uncomfortably so. The foyer outside the conference room at the Charles D. ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/OCCC_Schuler.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/exclusive-matt-schuler-discusses-retirement-looks-back-at-tenure-with-ohio-cas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Exclusive: Matt Schuler Discusses Retirement, Looks Back at Tenure with Ohio Casino Control Commission",
+        "description": "‘I think it’s time to give my keys over to someone else‘ It felt warm waiting around for the Ohio Casino Control Commission meeting to end an executive session of its meeting last week. Uncomfortably so. The foyer outside the conference room at the Charles D. ",
+        "datePublished": "2026-05-29T20:08:23Z",
+        "dateModified": "2026-05-29T20:08:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/exclusive-matt-schuler-discusses-retirement-looks-back-at-tenure-with-ohio-cas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/OCCC_Schuler.jpg?v=3",
+          "caption": "Exclusive: Matt Schuler Discusses Retirement, Looks Back at Tenure with Ohio Casino Control Commission",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "‘ I think it’s time to give my keys over to someone else ‘ It felt warm waiting around for the Ohio Casino Control Commission meeting to end an executive session of its meeting last week. Uncomfortably so. The foyer outside the conference room at the Charles D. Shipley Building in Columbus buzzed with activity, but with most of the men in suits or sportscoats, occasionally one of them (OK, one of us) would dab sweat off their forehead. While most of us tried not to look miserable, there was one man in the crowd who wasn’t. Matt Schuler , the first and only executive director for the Ohio Casino Control Commission, was attending his last in that position. He’s retiring , effective at the end of this month, with Andromeda Morrison, the current deputy executive director and general counsel, starting as the interim leader on June 1. Most of the OCCC’s meeting was to honor him for his work. While we were mingling, others were in an adjacent room setting up refreshments for a party afterward. Throughout, Schuler looked like someone relieved that he wouldn’t have to discuss Brandon Sorsby , Luis Ortiz , or Kalshi ever again. If I look happy, it’s because I’m like the commission is doing exactly what it should be doing, and it’s creating a very smooth transition that makes abundant sense with a great team that’s going to do the same great job, whether I’m here or not,” Schuler said in a virtual one-on-one with Gambling Insider one day after the OCCC meeting.",
+        "dateline": "2026-05-29 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "‘ I think it’s time to give my keys over to someone else ‘"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It felt warm waiting around for the Ohio Casino Control Commission meeting to end an executive session of its meeting last week. Uncomfortably so."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Exclusive: Matt Schuler Discusses Retirement, Looks Back at Tenure with Ohio Casino Control Commission",
+            "item": "https://cryptocasinomedia.com/press-releases/exclusive-matt-schuler-discusses-retirement-looks-back-at-tenure-with-ohio-cas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40682179",
+    "slug": "exclusive-matt-schuler-discusses-retirement-looks-back-at-tenure-with-ohio-cas-2026",
+    "title": "Exclusive: Matt Schuler Discusses Retirement, Looks Back at Tenure with Ohio Casino Control Commission",
+    "publishedAt": "2026-05-29T20:08:23Z",
+    "modifiedAt": "2026-05-29T20:08:23Z",
+    "dateline": "2026-05-29 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/163756/matt-schuler-retiring-ohio-casino-control-commission",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/OCCC_Schuler.jpg?v=3",
+    "excerpt": "‘I think it’s time to give my keys over to someone else‘ It felt warm waiting around for the Ohio Casino Control Commission meeting to end an executive session of its meeting last week. Uncomfortably so. The foyer outside the conference room at the Charles D. ",
+    "lede": "‘ I think it’s time to give my keys over to someone else ‘",
+    "body": [
+      "‘ I think it’s time to give my keys over to someone else ‘",
+      "It felt warm waiting around for the Ohio Casino Control Commission meeting to end an executive session of its meeting last week. Uncomfortably so.",
+      "The foyer outside the conference room at the Charles D. Shipley Building in Columbus buzzed with activity, but with most of the men in suits or sportscoats, occasionally one of them (OK, one of us) would dab sweat off their forehead.",
+      "While most of us tried not to look miserable, there was one man in the crowd who wasn’t. Matt Schuler , the first and only executive director for the Ohio Casino Control Commission, was attending his last in that position. He’s retiring , effective at the end of this month, with Andromeda Morrison, the current deputy executive director and general counsel, starting as the interim leader on June 1.",
+      "Most of the OCCC’s meeting was to honor him for his work. While we were mingling, others were in an adjacent room setting up refreshments for a party afterward. Throughout, Schuler looked like someone relieved that he wouldn’t have to discuss Brandon Sorsby , Luis Ortiz , or Kalshi ever again.",
+      "If I look happy, it’s because I’m like the commission is doing exactly what it should be doing, and it’s creating a very smooth transition that makes abundant sense with a great team that’s going to do the same great job, whether I’m here or not,” Schuler said in a virtual one-on-one with Gambling Insider one day after the OCCC meeting."
+    ]
+  }
+}

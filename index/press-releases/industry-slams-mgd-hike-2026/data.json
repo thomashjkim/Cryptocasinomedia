@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/industry-slams-mgd-hike-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/industry-slams-mgd-hike-2026/data.json",
+  "title": "Industry slams MGD hike — CryptoCasinoMedia",
+  "description": "The decision was described as a blow to thousands by some, but a welcome change by others.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-gonchifacello-14925333-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/industry-slams-mgd-hike-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Industry slams MGD hike",
+        "description": "The decision was described as a blow to thousands by some, but a welcome change by others.",
+        "datePublished": "2026-10-28T17:02:30Z",
+        "dateModified": "2026-10-28T17:02:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/industry-slams-mgd-hike-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-gonchifacello-14925333-scaled.jpg?v=3",
+          "caption": "Industry slams MGD hike",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The rise in Machine Games Duty (MGD) , due to take effect in April 2027, has prompted warnings of job losses, betting-shop closures and a potential £57 million annual hit to horseracing. The market, however, seemingly breathed a sigh of relief with major operators seeing share price rises after it was confirmed that Chancellor John Healey would not be doubling MGD as first feared. Steve Grech, CEO-EU of Trust Payments, welcomed the clarity of the government’s position and the avoidance of a feared 40% duty, but underlined that the 25% rate still represents a significant burden for operators with narrow margins. Grech highlighted the deferral of implementation until April 2027 as an opportunity for businesses to adjust pricing strategies, machine assortments and investment plans, while warning about possible tax migration to online platforms. “It’s still a significant increase for operators with tight margins. With the new rate starting in April 2027, businesses have a window to review pricing, machine mix and investment plans. “The worry is that tax will migrate to responsible, regulated online offerings.”",
+        "dateline": "2026-10-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The rise in Machine Games Duty (MGD) , due to take effect in April 2027, has prompted warnings of job losses, betting-shop closures and a potential £57 million annual hit to horseracing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The market, however, seemingly breathed a sigh of relief with major operators seeing share price rises after it was confirmed that Chancellor John Healey would not be doubling MGD as first feared."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Industry slams MGD hike",
+            "item": "https://cryptocasinomedia.com/press-releases/industry-slams-mgd-hike-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2304547",
+    "slug": "industry-slams-mgd-hike-2026",
+    "title": "Industry slams MGD hike",
+    "publishedAt": "2026-10-28T17:02:30Z",
+    "modifiedAt": "2026-10-28T17:02:30Z",
+    "dateline": "2026-10-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/mgd-rise-branded-deeply-damaging-but-markets-breathe-a-sigh-of-relief/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-gonchifacello-14925333-scaled.jpg?v=3",
+    "excerpt": "The decision was described as a blow to thousands by some, but a welcome change by others.",
+    "lede": "The rise in Machine Games Duty (MGD) , due to take effect in April 2027, has prompted warnings of job losses, betting-shop closures and a potential £57 million annual hit to horseracing.",
+    "body": [
+      "The rise in Machine Games Duty (MGD) , due to take effect in April 2027, has prompted warnings of job losses, betting-shop closures and a potential £57 million annual hit to horseracing.",
+      "The market, however, seemingly breathed a sigh of relief with major operators seeing share price rises after it was confirmed that Chancellor John Healey would not be doubling MGD as first feared.",
+      "Steve Grech, CEO-EU of Trust Payments, welcomed the clarity of the government’s position and the avoidance of a feared 40% duty, but underlined that the 25% rate still represents a significant burden for operators with narrow margins.",
+      "Grech highlighted the deferral of implementation until April 2027 as an opportunity for businesses to adjust pricing strategies, machine assortments and investment plans, while warning about possible tax migration to online platforms.",
+      "“It’s still a significant increase for operators with tight margins. With the new rate starting in April 2027, businesses have a window to review pricing, machine mix and investment plans.",
+      "“The worry is that tax will migrate to responsible, regulated online offerings.”"
+    ]
+  }
+}

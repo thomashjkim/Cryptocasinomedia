@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/data.json",
+  "title": "Lottomatica/Cirsa tie-up shines spotlight on North Africa’s online betting licensing gap — CryptoCasinoMedia",
+  "description": "Morocco, Tunisia and Egypt are blocking and criminalising offshore betting while offering no online licence route, as Lottomatica absorbs Cirsa’s casinos.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-faruktokluoglu-13811658-scaled-e1789128378623.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lottomatica/Cirsa tie-up shines spotlight on North Africa’s online betting licensing gap",
+        "description": "Morocco, Tunisia and Egypt are blocking and criminalising offshore betting while offering no online licence route, as Lottomatica absorbs Cirsa’s casinos.",
+        "datePublished": "2026-09-11T08:20:50Z",
+        "dateModified": "2026-09-11T08:20:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-faruktokluoglu-13811658-scaled-e1789128378623.jpg?v=3",
+          "caption": "Lottomatica/Cirsa tie-up shines spotlight on North Africa’s online betting licensing gap",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Lottomatica’s agreement to absorb Cirsa, announced on 2 September, brings four Moroccan casinos into one of Europe’s largest listed gambling groups. Morocco accounts for about 2% of Cirsa’s revenue and about 4% of its earnings. Neither company has announced plans to seek an online betting licence in North Africa. The deal nevertheless highlights the divide in Morocco’s gambling market. Land-based gambling can attract international investment. Cirsa expanded its Marrakech presence last November. Private online betting has no equivalent licensing route. Cirsa’s own IPO prospectus is blunt about it : “Online gaming only exists for betting, which is operated by a state agency,” it says of Morocco, adding that online casino games “are not allowed”. The same divide exists in Tunisia and Egypt. Governments there have focused on prohibition and enforcement rather than opening online markets to private operators. Sports betting in Morocco, including online betting and virtual events, is reserved to state-owned Marocaine des Jeux et des Sports (MDJS). The company is 90% held by the Treasury and chaired by the sports minister.",
+        "dateline": "2026-09-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lottomatica’s agreement to absorb Cirsa, announced on 2 September, brings four Moroccan casinos into one of Europe’s largest listed gambling groups. Morocco accounts for about 2% of Cirsa’s revenue and about 4% of its earnings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Neither company has announced plans to seek an online betting licence in North Africa. The deal nevertheless highlights the divide in Morocco’s gambling market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lottomatica/Cirsa tie-up shines spotlight on North Africa’s online betting licensing gap",
+            "item": "https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28352495",
+    "slug": "lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026",
+    "title": "Lottomatica/Cirsa tie-up shines spotlight on North Africa’s online betting licensing gap",
+    "publishedAt": "2026-09-11T08:20:50Z",
+    "modifiedAt": "2026-09-11T08:20:50Z",
+    "dateline": "2026-09-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/north-africa-online-betting-licensing-gap/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-faruktokluoglu-13811658-scaled-e1789128378623.jpg?v=3",
+    "excerpt": "Morocco, Tunisia and Egypt are blocking and criminalising offshore betting while offering no online licence route, as Lottomatica absorbs Cirsa’s casinos.",
+    "lede": "Lottomatica’s agreement to absorb Cirsa, announced on 2 September, brings four Moroccan casinos into one of Europe’s largest listed gambling groups. Morocco accounts for about 2% of Cirsa’s revenue and about 4% of its earnings.",
+    "body": [
+      "Lottomatica’s agreement to absorb Cirsa, announced on 2 September, brings four Moroccan casinos into one of Europe’s largest listed gambling groups. Morocco accounts for about 2% of Cirsa’s revenue and about 4% of its earnings.",
+      "Neither company has announced plans to seek an online betting licence in North Africa. The deal nevertheless highlights the divide in Morocco’s gambling market.",
+      "Land-based gambling can attract international investment. Cirsa expanded its Marrakech presence last November. Private online betting has no equivalent licensing route.",
+      "Cirsa’s own IPO prospectus is blunt about it : “Online gaming only exists for betting, which is operated by a state agency,” it says of Morocco, adding that online casino games “are not allowed”.",
+      "The same divide exists in Tunisia and Egypt. Governments there have focused on prohibition and enforcement rather than opening online markets to private operators.",
+      "Sports betting in Morocco, including online betting and virtual events, is reserved to state-owned Marocaine des Jeux et des Sports (MDJS). The company is 90% held by the Treasury and chaired by the sports minister."
+    ]
+  }
+}

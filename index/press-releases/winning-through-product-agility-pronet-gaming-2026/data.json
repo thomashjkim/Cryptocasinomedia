@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/winning-through-product-agility-pronet-gaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/winning-through-product-agility-pronet-gaming-2026/data.json",
+  "title": "Winning through product agility: Pronet Gaming — CryptoCasinoMedia",
+  "description": "In an increasingly standardised sportsbook market, Barry McCann, Sportsbook Product Owner at Pronet Gaming, argues that product agility, rather than feature volume, is the real competitive advantage.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Pronet-Gaming-Barry-McCann-sportsbook-product-owner-Winning-through-product-agility.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/winning-through-product-agility-pronet-gaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Winning through product agility: Pronet Gaming",
+        "description": "In an increasingly standardised sportsbook market, Barry McCann, Sportsbook Product Owner at Pronet Gaming, argues that product agility, rather than feature volume, is the real competitive advantage.",
+        "datePublished": "2026-09-08T10:34:42Z",
+        "dateModified": "2026-09-08T10:34:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/winning-through-product-agility-pronet-gaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Pronet-Gaming-Barry-McCann-sportsbook-product-owner-Winning-through-product-agility.jpg?v=3",
+          "caption": "Winning through product agility: Pronet Gaming",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In an increasingly standardised sportsbook market, Barry McCann, Sportsbook Product Owner at Pronet Gaming, argues that product agility, rather than feature volume, is the real competitive advantage. Opinion.- Product roadmaps have a habit of looking perfect on paper. But here’s the thing – reality is usually much messier. Imagine this scenario: a major sporting tournament creates unexpected demand. Suddenly, your carefully planned roadmap starts looking more like a suggestion than a schedule. That’s why I believe product agility has become one of the biggest competitive advantages in sportsbook technology . Not because it helps teams move faster but because it helps them respond better. It’s easy to compare platforms based on feature lists. Even if you tick all the boxes such as cash out, bet builder, or streaming, most mature sportsbook platforms now offer broadly similar capabilities. The real question isn’t what features exist, but how quickly they can be configured, adapted, and delivered when operators actually need them. That’s a very different conversation. One thing I’ve learnt working with operators across multiple regions is that no two product requests are ever identical . An operator in Asia may prioritise local payment journeys and regional competitions, whilst a European operator might focus on in-play engagement. Similarly, a LatAm launch may require a completely different promotional structure. Trying to force every operator into the same product template rarely works – and that’s why flexibility matters. At Pronet Gaming, we’ve deliberately built our platform to be configurable rather than rigid. It allows operators to tailor experiences for their own markets without needing to reinvent the platform every time they enter a new jurisdiction.",
+        "dateline": "2026-09-08 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an increasingly standardised sportsbook market, Barry McCann, Sportsbook Product Owner at Pronet Gaming, argues that product agility, rather than feature volume, is the real competitive advantage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Opinion.- Product roadmaps have a habit of looking perfect on paper. But here’s the thing – reality is usually much messier. Imagine this scenario: a major sporting tournament creates unexpected demand. Suddenly, your carefully planned roadmap starts looking more like a suggestion than a schedule."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Winning through product agility: Pronet Gaming",
+            "item": "https://cryptocasinomedia.com/press-releases/winning-through-product-agility-pronet-gaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14285370",
+    "slug": "winning-through-product-agility-pronet-gaming-2026",
+    "title": "Winning through product agility: Pronet Gaming",
+    "publishedAt": "2026-09-08T10:34:42Z",
+    "modifiedAt": "2026-09-08T10:34:42Z",
+    "dateline": "2026-09-08 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/winning-through-product-agility-pronet-gaming",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Pronet-Gaming-Barry-McCann-sportsbook-product-owner-Winning-through-product-agility.jpg?v=3",
+    "excerpt": "In an increasingly standardised sportsbook market, Barry McCann, Sportsbook Product Owner at Pronet Gaming, argues that product agility, rather than feature volume, is the real competitive advantage.",
+    "lede": "In an increasingly standardised sportsbook market, Barry McCann, Sportsbook Product Owner at Pronet Gaming, argues that product agility, rather than feature volume, is the real competitive advantage.",
+    "body": [
+      "In an increasingly standardised sportsbook market, Barry McCann, Sportsbook Product Owner at Pronet Gaming, argues that product agility, rather than feature volume, is the real competitive advantage.",
+      "Opinion.- Product roadmaps have a habit of looking perfect on paper. But here’s the thing – reality is usually much messier. Imagine this scenario: a major sporting tournament creates unexpected demand. Suddenly, your carefully planned roadmap starts looking more like a suggestion than a schedule.",
+      "That’s why I believe product agility has become one of the biggest competitive advantages in sportsbook technology . Not because it helps teams move faster but because it helps them respond better.",
+      "It’s easy to compare platforms based on feature lists. Even if you tick all the boxes such as cash out, bet builder, or streaming, most mature sportsbook platforms now offer broadly similar capabilities. The real question isn’t what features exist, but how quickly they can be configured, adapted, and delivered when operators actually need them. That’s a very different conversation.",
+      "One thing I’ve learnt working with operators across multiple regions is that no two product requests are ever identical . An operator in Asia may prioritise local payment journeys and regional competitions, whilst a European operator might focus on in-play engagement. Similarly, a LatAm launch may require a completely different promotional structure.",
+      "Trying to force every operator into the same product template rarely works – and that’s why flexibility matters. At Pronet Gaming, we’ve deliberately built our platform to be configurable rather than rigid. It allows operators to tailor experiences for their own markets without needing to reinvent the platform every time they enter a new jurisdiction."
+    ]
+  }
+}

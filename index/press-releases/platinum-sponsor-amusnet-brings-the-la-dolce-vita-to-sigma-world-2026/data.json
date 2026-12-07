@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/data.json",
+  "title": "Platinum sponsor Amusnet brings the La Dolce Vita to SiGMA World 2026 — CryptoCasinoMedia",
+  "description": "The company will showcase online, live and land-based solutions at Fiera Roma, alongside a collection celebrating its 10th anniversary in Italy.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Key-visual_article-1200-x-800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Platinum sponsor Amusnet brings the La Dolce Vita to SiGMA World 2026",
+        "description": "The company will showcase online, live and land-based solutions at Fiera Roma, alongside a collection celebrating its 10th anniversary in Italy.",
+        "datePublished": "2026-10-20T11:32:46Z",
+        "dateModified": "2026-10-20T11:32:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Key-visual_article-1200-x-800.jpg?v=3",
+          "caption": "Platinum sponsor Amusnet brings the La Dolce Vita to SiGMA World 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The company will showcase online, live and land-based solutions at Fiera Roma, alongside a collection celebrating its 10th anniversary in Italy. Press release.- Amusnet will showcase its integrated online, live casino and land-based gaming portfolio at SiGMA World 2026 in Rome, using the event to highlight its latest content, hardware and promotional tools for operators. The platinum sponsor’s two-floor stand will combine product demonstrations with an Italian-inspired concept marking the company’s 10th anniversary in the market . Inspired by the Italian art of living with style, passion and a taste for the extraordinary, Amusnet brings La Dolce Vita to life through an exquisite stand spanning 600+ square metres and two floors . Immersive zones, a premium bar and a showcase of state-of-the-art land-based solutions recreate the atmosphere of a real casino floor, while an exclusive scarf collection adds a stylish twist. Featuring distinctive designs inspired by Amusnet’s games and the elegance of Italian fashion, the collection translates the company’s creative mastery into wearable art. Polina Nedyalkova , managing director of Amusnet Italy, said: “Working closely with operators in Italy means understanding both their business ambitions and the experiences their players value. In Rome, we want to demonstrate how Amusnet’s international expertise translates into relevant content and tailored solutions that drive performance. The La Dolce Vita Collection gives our 10th anniversary a distinctly local expression, celebrating Italy’s spirit as we recognise the relationships behind our growth. We’re looking forward to welcoming our partners, making new connections and exploring what we can achieve together next.” Taking place at Fiera Roma from November 2 to 5, SiGMA World 2026 will bring Amusnet’s All-Casino solutions provider offering into focus. Operators from Italy and international markets will be able to experience developments across Online Casino, Live Casino and Land-based, while exploring how the company’s content, hardware and promotional tools can support their commercial priorities. Amusnet’s online casino lineup will get into the Halloween spirit with Pot o’Pumpkins , one of its recent releases and a spirited example of its growing thematic content. The excitement will continue beyond the reels with Hot Racing and Shiny Crystals in a demonstration of the portfolio’s range beyond slots through crash and instant game formats, giving operators a broader choice of entertainment options.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company will showcase online, live and land-based solutions at Fiera Roma, alongside a collection celebrating its 10th anniversary in Italy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Amusnet will showcase its integrated online, live casino and land-based gaming portfolio at SiGMA World 2026 in Rome, using the event to highlight its latest content, hardware and promotional tools for operators. The platinum sponsor’s two-floor stand will combine product demonstrations with an Italian-inspired concept marking the company’s 10th anniversary in the market ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Platinum sponsor Amusnet brings the La Dolce Vita to SiGMA World 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24554778",
+    "slug": "platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026",
+    "title": "Platinum sponsor Amusnet brings the La Dolce Vita to SiGMA World 2026",
+    "publishedAt": "2026-10-20T11:32:46Z",
+    "modifiedAt": "2026-10-20T11:32:46Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/amusnet-sigma-world-casino-portfolio",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Key-visual_article-1200-x-800.jpg?v=3",
+    "excerpt": "The company will showcase online, live and land-based solutions at Fiera Roma, alongside a collection celebrating its 10th anniversary in Italy.",
+    "lede": "The company will showcase online, live and land-based solutions at Fiera Roma, alongside a collection celebrating its 10th anniversary in Italy.",
+    "body": [
+      "The company will showcase online, live and land-based solutions at Fiera Roma, alongside a collection celebrating its 10th anniversary in Italy.",
+      "Press release.- Amusnet will showcase its integrated online, live casino and land-based gaming portfolio at SiGMA World 2026 in Rome, using the event to highlight its latest content, hardware and promotional tools for operators. The platinum sponsor’s two-floor stand will combine product demonstrations with an Italian-inspired concept marking the company’s 10th anniversary in the market .",
+      "Inspired by the Italian art of living with style, passion and a taste for the extraordinary, Amusnet brings La Dolce Vita to life through an exquisite stand spanning 600+ square metres and two floors . Immersive zones, a premium bar and a showcase of state-of-the-art land-based solutions recreate the atmosphere of a real casino floor, while an exclusive scarf collection adds a stylish twist. Featuring distinctive designs inspired by Amusnet’s games and the elegance of Italian fashion, the collection translates the company’s creative mastery into wearable art.",
+      "Polina Nedyalkova , managing director of Amusnet Italy, said: “Working closely with operators in Italy means understanding both their business ambitions and the experiences their players value. In Rome, we want to demonstrate how Amusnet’s international expertise translates into relevant content and tailored solutions that drive performance. The La Dolce Vita Collection gives our 10th anniversary a distinctly local expression, celebrating Italy’s spirit as we recognise the relationships behind our growth. We’re looking forward to welcoming our partners, making new connections and exploring what we can achieve together next.”",
+      "Taking place at Fiera Roma from November 2 to 5, SiGMA World 2026 will bring Amusnet’s All-Casino solutions provider offering into focus. Operators from Italy and international markets will be able to experience developments across Online Casino, Live Casino and Land-based, while exploring how the company’s content, hardware and promotional tools can support their commercial priorities.",
+      "Amusnet’s online casino lineup will get into the Halloween spirit with Pot o’Pumpkins , one of its recent releases and a spirited example of its growing thematic content. The excitement will continue beyond the reels with Hot Racing and Shiny Crystals in a demonstration of the portfolio’s range beyond slots through crash and instant game formats, giving operators a broader choice of entertainment options."
+    ]
+  }
+}

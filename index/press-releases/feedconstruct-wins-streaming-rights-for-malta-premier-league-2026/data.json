@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/feedconstruct-wins-streaming-rights-for-malta-premier-league-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/feedconstruct-wins-streaming-rights-for-malta-premier-league-2026/data.json",
+  "title": "FeedConstruct wins streaming rights for Malta Premier League — CryptoCasinoMedia",
+  "description": "FeedConstruct has continued its global footballing expansion, this time securing a partnership with the Malta Premier League for the division’s global betting rights. The Armenia-based sports data provider has acquired exclusive worldwide video streaming right",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Malta-national-football-stadium.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/feedconstruct-wins-streaming-rights-for-malta-premier-league-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FeedConstruct wins streaming rights for Malta Premier League",
+        "description": "FeedConstruct has continued its global footballing expansion, this time securing a partnership with the Malta Premier League for the division’s global betting rights. The Armenia-based sports data provider has acquired exclusive worldwide video streaming right",
+        "datePublished": "2026-08-07T11:23:23Z",
+        "dateModified": "2026-08-07T11:23:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/feedconstruct-wins-streaming-rights-for-malta-premier-league-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Malta-national-football-stadium.jpg?v=3",
+          "caption": "FeedConstruct wins streaming rights for Malta Premier League",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "FeedConstruct has continued its global footballing expansion, this time securing a partnership with the Malta Premier League for the division’s global betting rights. The Armenia-based sports data provider has acquired exclusive worldwide video streaming rights for every match in the league, as well as non-exclusive official data coverage which will become fully-exclusive after the first year of the agreement. Malta’s Premier League has been growing in popularity in recent years. In 2025, the Malta Premier League Final between Ħamrun Spartans and Birkirkara drew a record-breaking audience of over 87,000. However, there will be no Maltese sides in European competitions this season after four sides – Floriana , Ħamrun , Marsaxlokk and Valletta – were knocked out of the UEFA Conference League in the qualification stage. Floriana had previously been eliminated from the Champions League in the first qualifying round by reigning Irish Premier Division champions Shamrock Rovers . Maltese football is not low on popularity or entertainment though, and the 12-team league is set to kick off next weekend.",
+        "dateline": "2026-08-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FeedConstruct has continued its global footballing expansion, this time securing a partnership with the Malta Premier League for the division’s global betting rights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Armenia-based sports data provider has acquired exclusive worldwide video streaming rights for every match in the league, as well as non-exclusive official data coverage which will become fully-exclusive after the first year of the agreement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FeedConstruct wins streaming rights for Malta Premier League",
+            "item": "https://cryptocasinomedia.com/press-releases/feedconstruct-wins-streaming-rights-for-malta-premier-league-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28253327",
+    "slug": "feedconstruct-wins-streaming-rights-for-malta-premier-league-2026",
+    "title": "FeedConstruct wins streaming rights for Malta Premier League",
+    "publishedAt": "2026-08-07T11:23:23Z",
+    "modifiedAt": "2026-08-07T11:23:23Z",
+    "dateline": "2026-08-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/08/07/feedconstruct-malta-premier-league/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Malta-national-football-stadium.jpg?v=3",
+    "excerpt": "FeedConstruct has continued its global footballing expansion, this time securing a partnership with the Malta Premier League for the division’s global betting rights. The Armenia-based sports data provider has acquired exclusive worldwide video streaming right",
+    "lede": "FeedConstruct has continued its global footballing expansion, this time securing a partnership with the Malta Premier League for the division’s global betting rights.",
+    "body": [
+      "FeedConstruct has continued its global footballing expansion, this time securing a partnership with the Malta Premier League for the division’s global betting rights.",
+      "The Armenia-based sports data provider has acquired exclusive worldwide video streaming rights for every match in the league, as well as non-exclusive official data coverage which will become fully-exclusive after the first year of the agreement.",
+      "Malta’s Premier League has been growing in popularity in recent years. In 2025, the Malta Premier League Final between Ħamrun Spartans and Birkirkara drew a record-breaking audience of over 87,000.",
+      "However, there will be no Maltese sides in European competitions this season after four sides – Floriana , Ħamrun , Marsaxlokk and Valletta – were knocked out of the UEFA Conference League in the qualification stage.",
+      "Floriana had previously been eliminated from the Champions League in the first qualifying round by reigning Irish Premier Division champions Shamrock Rovers .",
+      "Maltese football is not low on popularity or entertainment though, and the 12-team league is set to kick off next weekend."
+    ]
+  }
+}

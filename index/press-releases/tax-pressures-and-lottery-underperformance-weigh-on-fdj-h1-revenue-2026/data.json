@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tax-pressures-and-lottery-underperformance-weigh-on-fdj-h1-revenue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tax-pressures-and-lottery-underperformance-weigh-on-fdj-h1-revenue-2026/data.json",
+  "title": "Tax pressures and lottery underperformance weigh on FDJ H1 revenue — CryptoCasinoMedia",
+  "description": "FDJ United hinted at a review of the markets where its Kindred online betting business is active. This follows on from a planned turnaround of its UK business announced in Q1.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/fdjs-headquarters-at-boulogne-billancourt.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tax-pressures-and-lottery-underperformance-weigh-on-fdj-h1-revenue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tax pressures and lottery underperformance weigh on FDJ H1 revenue",
+        "description": "FDJ United hinted at a review of the markets where its Kindred online betting business is active. This follows on from a planned turnaround of its UK business announced in Q1.",
+        "datePublished": "2026-07-30T10:36:31Z",
+        "dateModified": "2026-07-30T10:36:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tax-pressures-and-lottery-underperformance-weigh-on-fdj-h1-revenue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/fdjs-headquarters-at-boulogne-billancourt.jpg?v=3",
+          "caption": "Tax pressures and lottery underperformance weigh on FDJ H1 revenue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "FDJ United reported declines in both revenue and GGR as tax increases and lottery underperformance took their toll across H1. FDJ released its H1 results on Wednesday, revealing a 4.5% drop in revenue to €1.78 billion, while GGR also dipped 1.3% to €4.31 billion. Stéphane Pallez, CEO and chairwoman of FDJ, attributed the financial falls to increased taxation in some of the company’s key markets, namely France, Romania, the UK and the Netherlands. Pallez said H1 revenue was hit with an impact of approximately €52 million in gaming tax increases. Further explaining the declines was an underwhelming performance from FDJ’s lottery sector, which reported a 2.1% GGR drop in H1 to €2.98 billion, while its revenue also fell 4% to €1.02 billion. “This underperformance is due to the significantly lower number and amounts of major Euromillions jackpots compared to 2025 and, in the second quarter, lower traffic at points of sale, largely due to exceptional heatwaves,” FDJ’s earning’s release stated.",
+        "dateline": "2026-07-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FDJ United reported declines in both revenue and GGR as tax increases and lottery underperformance took their toll across H1."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FDJ released its H1 results on Wednesday, revealing a 4.5% drop in revenue to €1.78 billion, while GGR also dipped 1.3% to €4.31 billion."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tax pressures and lottery underperformance weigh on FDJ H1 revenue",
+            "item": "https://cryptocasinomedia.com/press-releases/tax-pressures-and-lottery-underperformance-weigh-on-fdj-h1-revenue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58652275",
+    "slug": "tax-pressures-and-lottery-underperformance-weigh-on-fdj-h1-revenue-2026",
+    "title": "Tax pressures and lottery underperformance weigh on FDJ H1 revenue",
+    "publishedAt": "2026-07-30T10:36:31Z",
+    "modifiedAt": "2026-07-30T10:36:31Z",
+    "dateline": "2026-07-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/quarterly-results/tax-pressures-lottery-fdj-h1-revenue-decline/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/fdjs-headquarters-at-boulogne-billancourt.jpg?v=3",
+    "excerpt": "FDJ United hinted at a review of the markets where its Kindred online betting business is active. This follows on from a planned turnaround of its UK business announced in Q1.",
+    "lede": "FDJ United reported declines in both revenue and GGR as tax increases and lottery underperformance took their toll across H1.",
+    "body": [
+      "FDJ United reported declines in both revenue and GGR as tax increases and lottery underperformance took their toll across H1.",
+      "FDJ released its H1 results on Wednesday, revealing a 4.5% drop in revenue to €1.78 billion, while GGR also dipped 1.3% to €4.31 billion.",
+      "Stéphane Pallez, CEO and chairwoman of FDJ, attributed the financial falls to increased taxation in some of the company’s key markets, namely France, Romania, the UK and the Netherlands.",
+      "Pallez said H1 revenue was hit with an impact of approximately €52 million in gaming tax increases.",
+      "Further explaining the declines was an underwhelming performance from FDJ’s lottery sector, which reported a 2.1% GGR drop in H1 to €2.98 billion, while its revenue also fell 4% to €1.02 billion.",
+      "“This underperformance is due to the significantly lower number and amounts of major Euromillions jackpots compared to 2025 and, in the second quarter, lower traffic at points of sale, largely due to exceptional heatwaves,” FDJ’s earning’s release stated."
+    ]
+  }
+}

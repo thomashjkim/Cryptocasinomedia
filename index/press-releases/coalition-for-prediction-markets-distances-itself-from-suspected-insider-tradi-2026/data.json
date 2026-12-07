@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/coalition-for-prediction-markets-distances-itself-from-suspected-insider-tradi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/coalition-for-prediction-markets-distances-itself-from-suspected-insider-tradi-2026/data.json",
+  "title": "Coalition for Prediction Markets Distances Itself From Suspected Insider Trading on Polymarket — CryptoCasinoMedia",
+  "description": "A trade group that includes Kalshi, but not Polymarket, ran a full-page ad in the Washington Post as concerns about insider trading grow. The Coalition for Prediction Markets took out a full-page ad in the Washington Post on Wednesday to counter accusations th",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/trading-scrabble.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/coalition-for-prediction-markets-distances-itself-from-suspected-insider-tradi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Coalition for Prediction Markets Distances Itself From Suspected Insider Trading on Polymarket",
+        "description": "A trade group that includes Kalshi, but not Polymarket, ran a full-page ad in the Washington Post as concerns about insider trading grow. The Coalition for Prediction Markets took out a full-page ad in the Washington Post on Wednesday to counter accusations th",
+        "datePublished": "2026-01-30T00:27:13Z",
+        "dateModified": "2026-01-30T00:27:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/coalition-for-prediction-markets-distances-itself-from-suspected-insider-tradi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/trading-scrabble.jpg?v=3",
+          "caption": "Coalition for Prediction Markets Distances Itself From Suspected Insider Trading on Polymarket",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A trade group that includes Kalshi, but not Polymarket, ran a full-page ad in the Washington Post as concerns about insider trading grow. The Coalition for Prediction Markets took out a full-page ad in the Washington Post on Wednesday to counter accusations that the platforms encourage insider trading — while taking a veiled shot at Polymarket. There have been numerous suspicious trades on prediction markets recently. Most notably, a suspected insider profited $409,882 on Polymarket by betting that Venezuelan President Nicolás Maduro would be removed from power just hours before he was captured by US forces. Kalshi, Coinbase, Crypto.com, Robinhood, and Underdog are all members of the trade group. Polymarket is not. The ad is meant to draw “a clear contrast with offshore platforms where concerning scandals such as the Maduro trade have occurred,” a CPM spokesperson told Business Insider . “CFTC Regulated Prediction Markets Already Ban Insider Trading,” the ad shouts, followed by a checklist comparing US-based and offshore platforms.",
+        "dateline": "2026-01-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A trade group that includes Kalshi, but not Polymarket, ran a full-page ad in the Washington Post as concerns about insider trading grow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Coalition for Prediction Markets took out a full-page ad in the Washington Post on Wednesday to counter accusations that the platforms encourage insider trading — while taking a veiled shot at Polymarket."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Coalition for Prediction Markets Distances Itself From Suspected Insider Trading on Polymarket",
+            "item": "https://cryptocasinomedia.com/press-releases/coalition-for-prediction-markets-distances-itself-from-suspected-insider-tradi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17825656",
+    "slug": "coalition-for-prediction-markets-distances-itself-from-suspected-insider-tradi-2026",
+    "title": "Coalition for Prediction Markets Distances Itself From Suspected Insider Trading on Polymarket",
+    "publishedAt": "2026-01-30T00:27:13Z",
+    "modifiedAt": "2026-01-30T00:27:13Z",
+    "dateline": "2026-01-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/107583/coalition-for-prediction-markets-distances-itself-from-suspected-insider-trading-on-polymarket",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/trading-scrabble.jpg?v=3",
+    "excerpt": "A trade group that includes Kalshi, but not Polymarket, ran a full-page ad in the Washington Post as concerns about insider trading grow. The Coalition for Prediction Markets took out a full-page ad in the Washington Post on Wednesday to counter accusations th",
+    "lede": "A trade group that includes Kalshi, but not Polymarket, ran a full-page ad in the Washington Post as concerns about insider trading grow.",
+    "body": [
+      "A trade group that includes Kalshi, but not Polymarket, ran a full-page ad in the Washington Post as concerns about insider trading grow.",
+      "The Coalition for Prediction Markets took out a full-page ad in the Washington Post on Wednesday to counter accusations that the platforms encourage insider trading — while taking a veiled shot at Polymarket.",
+      "There have been numerous suspicious trades on prediction markets recently. Most notably, a suspected insider profited $409,882 on Polymarket by betting that Venezuelan President Nicolás Maduro would be removed from power just hours before he was captured by US forces.",
+      "Kalshi, Coinbase, Crypto.com, Robinhood, and Underdog are all members of the trade group. Polymarket is not.",
+      "The ad is meant to draw “a clear contrast with offshore platforms where concerning scandals such as the Maduro trade have occurred,” a CPM spokesperson told Business Insider .",
+      "“CFTC Regulated Prediction Markets Already Ban Insider Trading,” the ad shouts, followed by a checklist comparing US-based and offshore platforms."
+    ]
+  }
+}

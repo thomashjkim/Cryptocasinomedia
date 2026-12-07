@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-commission-launches-illegal-gambling-index-as-online-use-remains-low-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-commission-launches-illegal-gambling-index-as-online-use-remains-low-2026/data.json",
+  "title": "Gambling Commission launches Illegal Gambling Index as online use remains low — CryptoCasinoMedia",
+  "description": "The new framework combines seven behavioural indicators to create a long-term measure of engagement with unlicensed gambling websites.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2020/10/intralot-d-c-withstands-legal-challenge-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-commission-launches-illegal-gambling-index-as-online-use-remains-low-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Commission launches Illegal Gambling Index as online use remains low",
+        "description": "The new framework combines seven behavioural indicators to create a long-term measure of engagement with unlicensed gambling websites.",
+        "datePublished": "2026-11-07T13:53:21Z",
+        "dateModified": "2026-11-07T13:53:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-commission-launches-illegal-gambling-index-as-online-use-remains-low-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2020/10/intralot-d-c-withstands-legal-challenge-1.jpg?v=3",
+          "caption": "Gambling Commission launches Illegal Gambling Index as online use remains low",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The new framework combines seven behavioural indicators to create a long-term measure of engagement with unlicensed gambling websites. The Gambling Commission has introduced a new Illegal Gambling Index designed to provide a more reliable way of monitoring consumer engagement with unlicensed gambling websites. Built from seven behavioural indicators and supported by a multi-phase research programme, the index will be used alongside Gambling Survey for Great Britain data to track trends in the illegal market and inform future regulatory and consumer protection work. UK.- The British Gambling Commission has launched a new Illegal Gambling Index designed to provide a more reliable way of measuring consumer engagement with illegal gambling websites, with initial findings suggesting that use of the unlicensed market remains relatively limited but concentrated among certain groups of online gamblers. The new index combines seven self-reported behavioural indicators linked to illegal gambling activity and is intended to give regulators a more comprehensive picture of how consumers interact with unlicensed operators. The Index identifies potential illegal gambling activity through seven behaviours linked to a higher likelihood of using unlicensed operators. These include gambling on sites not registered with Gamstop , opening accounts without age or identity verification checks, cancelling withdrawals before funds are paid out, and using virtual private networks to access gambling services unavailable in Great Britain. The framework was developed through a multi-phase research programme that included consumer surveys, interviews, focus groups, expert input and advice from specialist Commission panels. Writing on the Gambling Commission blog, Research and Impact Manager Rupam Jagota said: “Understanding the consumer characteristics of illegal online gambling has been no easy task. By its nature, consumer engagement is hidden, driven by a complex number of factors, and sometimes unintentional, which makes it difficult to measure through traditional survey methods.",
+        "dateline": "2026-11-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new framework combines seven behavioural indicators to create a long-term measure of engagement with unlicensed gambling websites."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission has introduced a new Illegal Gambling Index designed to provide a more reliable way of monitoring consumer engagement with unlicensed gambling websites. Built from seven behavioural indicators and supported by a multi-phase research programme, the index will be used alongside Gambling Survey for Great Britain data to track trends in the illegal market and inform future regulatory and consumer protection work."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Commission launches Illegal Gambling Index as online use remains low",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-commission-launches-illegal-gambling-index-as-online-use-remains-low-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82560138",
+    "slug": "gambling-commission-launches-illegal-gambling-index-as-online-use-remains-low-2026",
+    "title": "Gambling Commission launches Illegal Gambling Index as online use remains low",
+    "publishedAt": "2026-11-07T13:53:21Z",
+    "modifiedAt": "2026-11-07T13:53:21Z",
+    "dateline": "2026-11-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/illegal-gambling-index-gambling-commission",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2020/10/intralot-d-c-withstands-legal-challenge-1.jpg?v=3",
+    "excerpt": "The new framework combines seven behavioural indicators to create a long-term measure of engagement with unlicensed gambling websites.",
+    "lede": "The new framework combines seven behavioural indicators to create a long-term measure of engagement with unlicensed gambling websites.",
+    "body": [
+      "The new framework combines seven behavioural indicators to create a long-term measure of engagement with unlicensed gambling websites.",
+      "The Gambling Commission has introduced a new Illegal Gambling Index designed to provide a more reliable way of monitoring consumer engagement with unlicensed gambling websites. Built from seven behavioural indicators and supported by a multi-phase research programme, the index will be used alongside Gambling Survey for Great Britain data to track trends in the illegal market and inform future regulatory and consumer protection work.",
+      "UK.- The British Gambling Commission has launched a new Illegal Gambling Index designed to provide a more reliable way of measuring consumer engagement with illegal gambling websites, with initial findings suggesting that use of the unlicensed market remains relatively limited but concentrated among certain groups of online gamblers.",
+      "The new index combines seven self-reported behavioural indicators linked to illegal gambling activity and is intended to give regulators a more comprehensive picture of how consumers interact with unlicensed operators. The Index identifies potential illegal gambling activity through seven behaviours linked to a higher likelihood of using unlicensed operators. These include gambling on sites not registered with Gamstop , opening accounts without age or identity verification checks, cancelling withdrawals before funds are paid out, and using virtual private networks to access gambling services unavailable in Great Britain.",
+      "The framework was developed through a multi-phase research programme that included consumer surveys, interviews, focus groups, expert input and advice from specialist Commission panels.",
+      "Writing on the Gambling Commission blog, Research and Impact Manager Rupam Jagota said: “Understanding the consumer characteristics of illegal online gambling has been no easy task. By its nature, consumer engagement is hidden, driven by a complex number of factors, and sometimes unintentional, which makes it difficult to measure through traditional survey methods."
+    ]
+  }
+}

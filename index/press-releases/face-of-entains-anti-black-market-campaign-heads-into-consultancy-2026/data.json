@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/face-of-entains-anti-black-market-campaign-heads-into-consultancy-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/face-of-entains-anti-black-market-campaign-heads-into-consultancy-2026/data.json",
+  "title": "Face of Entain’s anti-black market campaign heads into consultancy — CryptoCasinoMedia",
+  "description": "Simon Zinger, formerly a key figure in Entain’s campaign against unlicensed gambling advertising in football, has revealed his next career step. Entain’s General Counsel has become the latest name in iGaming with considerable experience of regulatory matters t",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Concept-of-legal-consultation-e1791368350550.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/face-of-entains-anti-black-market-campaign-heads-into-consultancy-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Face of Entain’s anti-black market campaign heads into consultancy",
+        "description": "Simon Zinger, formerly a key figure in Entain’s campaign against unlicensed gambling advertising in football, has revealed his next career step. Entain’s General Counsel has become the latest name in iGaming with considerable experience of regulatory matters t",
+        "datePublished": "2026-10-07T10:19:15Z",
+        "dateModified": "2026-10-07T10:19:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/face-of-entains-anti-black-market-campaign-heads-into-consultancy-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Concept-of-legal-consultation-e1791368350550.jpg?v=3",
+          "caption": "Face of Entain’s anti-black market campaign heads into consultancy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Simon Zinger , formerly a key figure in Entain ’s campaign against unlicensed gambling advertising in football , has revealed his next career step. Entain’s General Counsel has become the latest name in iGaming with considerable experience of regulatory matters to enter the field of consultancy. Zinger hailed the beginning of a “new chapter’ on LinkedIn this morning as he announced his role in setting up two new consultancies, Calibri Law and Bluestar Partners . Zinger is Managing Partner at both firms. Both consultancies are based in London, and have very distinct remits. Calibri Law, as its name suggests, focuses on legal advisory, while Bluestar Partners is a strategic advisory. Zinger shared that Calibri Law will provide legal advice shaped by his own experience of handling legal and compliance needs with operational challenges and business strategies. Bluestar Partners, meanwhile, will provide strategic advice around regulation, risks and opportunities, with a wider remit than that of Calibri.",
+        "dateline": "2026-10-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Simon Zinger , formerly a key figure in Entain ’s campaign against unlicensed gambling advertising in football , has revealed his next career step."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain’s General Counsel has become the latest name in iGaming with considerable experience of regulatory matters to enter the field of consultancy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Face of Entain’s anti-black market campaign heads into consultancy",
+            "item": "https://cryptocasinomedia.com/press-releases/face-of-entains-anti-black-market-campaign-heads-into-consultancy-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39200299",
+    "slug": "face-of-entains-anti-black-market-campaign-heads-into-consultancy-2026",
+    "title": "Face of Entain’s anti-black market campaign heads into consultancy",
+    "publishedAt": "2026-10-07T10:19:15Z",
+    "modifiedAt": "2026-10-07T10:19:15Z",
+    "dateline": "2026-10-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/10/07/simon-zinger-entain-consultancies/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Concept-of-legal-consultation-e1791368350550.jpg?v=3",
+    "excerpt": "Simon Zinger, formerly a key figure in Entain’s campaign against unlicensed gambling advertising in football, has revealed his next career step. Entain’s General Counsel has become the latest name in iGaming with considerable experience of regulatory matters t",
+    "lede": "Simon Zinger , formerly a key figure in Entain ’s campaign against unlicensed gambling advertising in football , has revealed his next career step.",
+    "body": [
+      "Simon Zinger , formerly a key figure in Entain ’s campaign against unlicensed gambling advertising in football , has revealed his next career step.",
+      "Entain’s General Counsel has become the latest name in iGaming with considerable experience of regulatory matters to enter the field of consultancy.",
+      "Zinger hailed the beginning of a “new chapter’ on LinkedIn this morning as he announced his role in setting up two new consultancies, Calibri Law and Bluestar Partners . Zinger is Managing Partner at both firms.",
+      "Both consultancies are based in London, and have very distinct remits. Calibri Law, as its name suggests, focuses on legal advisory, while Bluestar Partners is a strategic advisory.",
+      "Zinger shared that Calibri Law will provide legal advice shaped by his own experience of handling legal and compliance needs with operational challenges and business strategies.",
+      "Bluestar Partners, meanwhile, will provide strategic advice around regulation, risks and opportunities, with a wider remit than that of Calibri."
+    ]
+  }
+}

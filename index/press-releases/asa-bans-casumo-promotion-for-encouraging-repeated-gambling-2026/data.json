@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/asa-bans-casumo-promotion-for-encouraging-repeated-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/asa-bans-casumo-promotion-for-encouraging-repeated-gambling-2026/data.json",
+  "title": "ASA bans Casumo promotion for encouraging repeated gambling — CryptoCasinoMedia",
+  "description": "The regulator said the structure of the Spinumo offer incentivised consumers to increase gambling activity in pursuit of rewards.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2023/03/Stars-case-against-billionaire-junket-to-go-to-Queensland-court-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/asa-bans-casumo-promotion-for-encouraging-repeated-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ASA bans Casumo promotion for encouraging repeated gambling",
+        "description": "The regulator said the structure of the Spinumo offer incentivised consumers to increase gambling activity in pursuit of rewards.",
+        "datePublished": "2026-11-12T00:35:13Z",
+        "dateModified": "2026-11-12T00:35:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/asa-bans-casumo-promotion-for-encouraging-repeated-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2023/03/Stars-case-against-billionaire-junket-to-go-to-Queensland-court-1.jpg?v=3",
+          "caption": "ASA bans Casumo promotion for encouraging repeated gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The regulator said the structure of the Spinumo offer incentivised consumers to increase gambling activity in pursuit of rewards. The UK Advertising Standards Authority has banned a Casumo promotional campaign after concluding that its structure encouraged consumers to repeatedly increase their gambling activity in pursuit of rewards. The regulator found that the “Spinumo” offer combined substantial wagering requirements with repeatable daily challenges, creating incentives that breached social responsibility requirements under the CAP Code. UK.- The UK’s Advertising Standards Authority (ASA) has upheld a complaint against an online display advert for Casumo , It ruled that the operator’s “ Spinumo ” promotion encouraged behaviour that was “socially irresponsible ” and could lead to financial harm. The advert, seen in August 2026, promoted a bonus offer featuring the headline “UP TO 100 SPINS ON SPINUMO”, alongside a “Sign up” button and the slogan “QUEST. SPIN. WIN.” Customers who opted into the promotion could earn spins on the “Spinumo Wheel” by completing daily missions requiring a £50 deposit and £200 in wagering. Under the mechanics of the promotion, players received one wheel spin for each completed mission and could complete up to five missions per day during the 28-day promotional period. Each wheel spin offered a chance to win up to 100 free spins, worth £0.10 each. In its response to the regulator, operator Recro Ltd, the company behind Casumo, argued that the campaign was a targeted, opt-in offer and that players were not required to complete multiple missions or participate every day. The company said that while completing five missions in a day could involve deposits of up to £250 and wagering of £1,000, those figures represented the maximum possible activity rather than a mandatory requirement. It also stressed that wagering did not equate to losses and rejected the suggestion that the promotion encouraged excessive gambling.",
+        "dateline": "2026-11-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The regulator said the structure of the Spinumo offer incentivised consumers to increase gambling activity in pursuit of rewards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Advertising Standards Authority has banned a Casumo promotional campaign after concluding that its structure encouraged consumers to repeatedly increase their gambling activity in pursuit of rewards. The regulator found that the “Spinumo” offer combined substantial wagering requirements with repeatable daily challenges, creating incentives that breached social responsibility requirements under the CAP Code."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ASA bans Casumo promotion for encouraging repeated gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/asa-bans-casumo-promotion-for-encouraging-repeated-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12309043",
+    "slug": "asa-bans-casumo-promotion-for-encouraging-repeated-gambling-2026",
+    "title": "ASA bans Casumo promotion for encouraging repeated gambling",
+    "publishedAt": "2026-11-12T00:35:13Z",
+    "modifiedAt": "2026-11-12T00:35:13Z",
+    "dateline": "2026-11-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/casumo-spinumo-asa-ruling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2023/03/Stars-case-against-billionaire-junket-to-go-to-Queensland-court-1.jpg?v=3",
+    "excerpt": "The regulator said the structure of the Spinumo offer incentivised consumers to increase gambling activity in pursuit of rewards.",
+    "lede": "The regulator said the structure of the Spinumo offer incentivised consumers to increase gambling activity in pursuit of rewards.",
+    "body": [
+      "The regulator said the structure of the Spinumo offer incentivised consumers to increase gambling activity in pursuit of rewards.",
+      "The UK Advertising Standards Authority has banned a Casumo promotional campaign after concluding that its structure encouraged consumers to repeatedly increase their gambling activity in pursuit of rewards. The regulator found that the “Spinumo” offer combined substantial wagering requirements with repeatable daily challenges, creating incentives that breached social responsibility requirements under the CAP Code.",
+      "UK.- The UK’s Advertising Standards Authority (ASA) has upheld a complaint against an online display advert for Casumo , It ruled that the operator’s “ Spinumo ” promotion encouraged behaviour that was “socially irresponsible ” and could lead to financial harm.",
+      "The advert, seen in August 2026, promoted a bonus offer featuring the headline “UP TO 100 SPINS ON SPINUMO”, alongside a “Sign up” button and the slogan “QUEST. SPIN. WIN.” Customers who opted into the promotion could earn spins on the “Spinumo Wheel” by completing daily missions requiring a £50 deposit and £200 in wagering.",
+      "Under the mechanics of the promotion, players received one wheel spin for each completed mission and could complete up to five missions per day during the 28-day promotional period. Each wheel spin offered a chance to win up to 100 free spins, worth £0.10 each.",
+      "In its response to the regulator, operator Recro Ltd, the company behind Casumo, argued that the campaign was a targeted, opt-in offer and that players were not required to complete multiple missions or participate every day. The company said that while completing five missions in a day could involve deposits of up to £250 and wagering of £1,000, those figures represented the maximum possible activity rather than a mandatory requirement. It also stressed that wagering did not equate to losses and rejected the suggestion that the promotion encouraged excessive gambling."
+    ]
+  }
+}

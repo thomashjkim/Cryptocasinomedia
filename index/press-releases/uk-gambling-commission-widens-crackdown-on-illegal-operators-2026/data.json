@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-widens-crackdown-on-illegal-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-widens-crackdown-on-illegal-operators-2026/data.json",
+  "title": "UK Gambling Commission widens crackdown on illegal operators — CryptoCasinoMedia",
+  "description": "The regulator says enforcement will increasingly target payments, advertising and other services used by unlicensed gambling businesses.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2023/03/Stars-case-against-billionaire-junket-to-go-to-Queensland-court-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-widens-crackdown-on-illegal-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK Gambling Commission widens crackdown on illegal operators",
+        "description": "The regulator says enforcement will increasingly target payments, advertising and other services used by unlicensed gambling businesses.",
+        "datePublished": "2026-11-10T22:28:14Z",
+        "dateModified": "2026-11-10T22:28:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-widens-crackdown-on-illegal-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2023/03/Stars-case-against-billionaire-junket-to-go-to-Queensland-court-1.jpg?v=3",
+          "caption": "UK Gambling Commission widens crackdown on illegal operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The regulator says enforcement will increasingly target payments, advertising and other services used by unlicensed gambling businesses. The UK Gambling Commission has outlined an expanded enforcement strategy against illegal gambling operators that extends beyond shutting down websites. The regulator says it will increasingly target the payments, advertising channels and other commercial infrastructure that support unlicensed businesses, while highlighting actions already taken against illegal gambling activity. The announcement comes during Illegal Gambling Awareness Week as concerns about black market gambling continue to attract attention across the sector. UK.- The Gambling Commission has warned illegal gambling operators that it intends to target not only unlicensed websites but also the wider businesses and revenue streams that support them. The regulator made the statement to coincide with the first Illegal Gambling Awareness Week amid criticism that progress against unlicensed operators has been too slow. The regulator also noted that it has already issued more than 1,000 cease-and-desist notices during the 2026/27 financial year. Meanwhile, it reported referring 7.8 million URLs to search engines, contributing to the removal of three million URLs from search results and referring 2,200 websites for disruption action. Concerns over black market activity have been repeatedly raised by industry organisations and executives in recent months. Bodies including the Betting and Gaming Council (BGC) and the British Horseracing Authority (BHA), alongside figures such as Entain chief executive Stella David, have highlighted what they view as the growing use of unlicensed gambling platforms. The BGC has claimed that wagers placed with illegal operators during the 2027/28 Premier League season could exceed £1bn. Against that backdrop, Gambling Commission Executive Director of Operations Sue Young outlined an enforcement strategy aimed at disrupting the operations of illegal businesses rather than focusing solely on website removals.",
+        "dateline": "2026-11-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The regulator says enforcement will increasingly target payments, advertising and other services used by unlicensed gambling businesses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Gambling Commission has outlined an expanded enforcement strategy against illegal gambling operators that extends beyond shutting down websites. The regulator says it will increasingly target the payments, advertising channels and other commercial infrastructure that support unlicensed businesses, while highlighting actions already taken against illegal gambling activity. The announcement comes during Illegal Gambling Awareness Week as concerns about black market gambling continue to attract attention across the sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK Gambling Commission widens crackdown on illegal operators",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-widens-crackdown-on-illegal-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31453273",
+    "slug": "uk-gambling-commission-widens-crackdown-on-illegal-operators-2026",
+    "title": "UK Gambling Commission widens crackdown on illegal operators",
+    "publishedAt": "2026-11-10T22:28:14Z",
+    "modifiedAt": "2026-11-10T22:28:14Z",
+    "dateline": "2026-11-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/uk-illegal-gambling-enforcement",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2023/03/Stars-case-against-billionaire-junket-to-go-to-Queensland-court-1.jpg?v=3",
+    "excerpt": "The regulator says enforcement will increasingly target payments, advertising and other services used by unlicensed gambling businesses.",
+    "lede": "The regulator says enforcement will increasingly target payments, advertising and other services used by unlicensed gambling businesses.",
+    "body": [
+      "The regulator says enforcement will increasingly target payments, advertising and other services used by unlicensed gambling businesses.",
+      "The UK Gambling Commission has outlined an expanded enforcement strategy against illegal gambling operators that extends beyond shutting down websites. The regulator says it will increasingly target the payments, advertising channels and other commercial infrastructure that support unlicensed businesses, while highlighting actions already taken against illegal gambling activity. The announcement comes during Illegal Gambling Awareness Week as concerns about black market gambling continue to attract attention across the sector.",
+      "UK.- The Gambling Commission has warned illegal gambling operators that it intends to target not only unlicensed websites but also the wider businesses and revenue streams that support them. The regulator made the statement to coincide with the first Illegal Gambling Awareness Week amid criticism that progress against unlicensed operators has been too slow.",
+      "The regulator also noted that it has already issued more than 1,000 cease-and-desist notices during the 2026/27 financial year. Meanwhile, it reported referring 7.8 million URLs to search engines, contributing to the removal of three million URLs from search results and referring 2,200 websites for disruption action.",
+      "Concerns over black market activity have been repeatedly raised by industry organisations and executives in recent months. Bodies including the Betting and Gaming Council (BGC) and the British Horseracing Authority (BHA), alongside figures such as Entain chief executive Stella David, have highlighted what they view as the growing use of unlicensed gambling platforms. The BGC has claimed that wagers placed with illegal operators during the 2027/28 Premier League season could exceed £1bn.",
+      "Against that backdrop, Gambling Commission Executive Director of Operations Sue Young outlined an enforcement strategy aimed at disrupting the operations of illegal businesses rather than focusing solely on website removals."
+    ]
+  }
+}

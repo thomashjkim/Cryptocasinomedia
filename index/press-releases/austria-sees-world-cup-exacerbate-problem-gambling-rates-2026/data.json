@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/austria-sees-world-cup-exacerbate-problem-gambling-rates-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/austria-sees-world-cup-exacerbate-problem-gambling-rates-2026/data.json",
+  "title": "Austria sees World Cup exacerbate problem gambling rates — CryptoCasinoMedia",
+  "description": "Austria’s Anton Proksch Institute has revealed that around 300,000 of the adult gambling population is suffering from problem gambling behaviour, with global sporting events like the World Cup posing a higher risk to exacerbate the issue. The news was presente",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Vienna-Austria.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/austria-sees-world-cup-exacerbate-problem-gambling-rates-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Austria sees World Cup exacerbate problem gambling rates",
+        "description": "Austria’s Anton Proksch Institute has revealed that around 300,000 of the adult gambling population is suffering from problem gambling behaviour, with global sporting events like the World Cup posing a higher risk to exacerbate the issue. The news was presente",
+        "datePublished": "2026-07-16T10:30:00Z",
+        "dateModified": "2026-07-16T10:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/austria-sees-world-cup-exacerbate-problem-gambling-rates-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Vienna-Austria.jpg?v=3",
+          "caption": "Austria sees World Cup exacerbate problem gambling rates",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Austria’s Anton Proksch Institute has revealed that around 300,000 of the adult gambling population is suffering from problem gambling behaviour, with global sporting events like the World Cup posing a higher risk to exacerbate the issue. The news was presented by Oliver Scheibenbogen , Head of Academy, Research and Digitalisation at the Institute – one of Europe’s biggest addiction support centres – who confirmed that there’s been “a massive increase” in problem gambling inquiries relating to sports betting over the run of the World Cup. He said: “During major events such as the World Cup, betting is omnipresent. Those people who are already betting would do it even more intensively. In some cases, people who were already abstinent would also have relapses due to such events.” Scheibenbogen further highlighted that the issue becomes greater when factoring in that players are increasingly adopting the belief that sports betting is not gambling, but instead is a skills-based endeavour. And while to some extent this is true, wagering on sports is still placing money on a scenario in which the outcome is not guaranteed. Not realising this greatly lowers the player’s inhibition of catching themselves experiencing problem gambling behaviour. “A particularly great danger comes from combination bets: not only the outcome of one game is bet on, but of several,” Scheibenbogen said. “Of course, this has a charm. But it is very unlikely to win. And it’s completely irrelevant whether you know your way around football or not.”",
+        "dateline": "2026-07-16 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Austria’s Anton Proksch Institute has revealed that around 300,000 of the adult gambling population is suffering from problem gambling behaviour, with global sporting events like the World Cup posing a higher risk to exacerbate the issue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The news was presented by Oliver Scheibenbogen , Head of Academy, Research and Digitalisation at the Institute – one of Europe’s biggest addiction support centres – who confirmed that there’s been “a massive increase” in problem gambling inquiries relating to sports betting over the run of the World Cup."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Austria sees World Cup exacerbate problem gambling rates",
+            "item": "https://cryptocasinomedia.com/press-releases/austria-sees-world-cup-exacerbate-problem-gambling-rates-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15090405",
+    "slug": "austria-sees-world-cup-exacerbate-problem-gambling-rates-2026",
+    "title": "Austria sees World Cup exacerbate problem gambling rates",
+    "publishedAt": "2026-07-16T10:30:00Z",
+    "modifiedAt": "2026-07-16T10:30:00Z",
+    "dateline": "2026-07-16 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/07/16/austria-problem-gambling/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/05/Vienna-Austria.jpg?v=3",
+    "excerpt": "Austria’s Anton Proksch Institute has revealed that around 300,000 of the adult gambling population is suffering from problem gambling behaviour, with global sporting events like the World Cup posing a higher risk to exacerbate the issue. The news was presente",
+    "lede": "Austria’s Anton Proksch Institute has revealed that around 300,000 of the adult gambling population is suffering from problem gambling behaviour, with global sporting events like the World Cup posing a higher risk to exacerbate the issue.",
+    "body": [
+      "Austria’s Anton Proksch Institute has revealed that around 300,000 of the adult gambling population is suffering from problem gambling behaviour, with global sporting events like the World Cup posing a higher risk to exacerbate the issue.",
+      "The news was presented by Oliver Scheibenbogen , Head of Academy, Research and Digitalisation at the Institute – one of Europe’s biggest addiction support centres – who confirmed that there’s been “a massive increase” in problem gambling inquiries relating to sports betting over the run of the World Cup.",
+      "He said: “During major events such as the World Cup, betting is omnipresent. Those people who are already betting would do it even more intensively. In some cases, people who were already abstinent would also have relapses due to such events.”",
+      "Scheibenbogen further highlighted that the issue becomes greater when factoring in that players are increasingly adopting the belief that sports betting is not gambling, but instead is a skills-based endeavour. And while to some extent this is true, wagering on sports is still placing money on a scenario in which the outcome is not guaranteed.",
+      "Not realising this greatly lowers the player’s inhibition of catching themselves experiencing problem gambling behaviour.",
+      "“A particularly great danger comes from combination bets: not only the outcome of one game is bet on, but of several,” Scheibenbogen said. “Of course, this has a charm. But it is very unlikely to win. And it’s completely irrelevant whether you know your way around football or not.”"
+    ]
+  }
+}

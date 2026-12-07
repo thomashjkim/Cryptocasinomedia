@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bos-warns-aml-fine-plans-risk-double-punishment-for-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bos-warns-aml-fine-plans-risk-double-punishment-for-operators-2026/data.json",
+  "title": "BOS warns AML fine plans risk ‘double punishment’ for operators — CryptoCasinoMedia",
+  "description": "Swedish trade body wants AML fines based on Swedish GGR, not group-wide turnover or total stakes.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/3a1nx17-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bos-warns-aml-fine-plans-risk-double-punishment-for-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BOS warns AML fine plans risk ‘double punishment’ for operators",
+        "description": "Swedish trade body wants AML fines based on Swedish GGR, not group-wide turnover or total stakes.",
+        "datePublished": "2026-10-30T08:39:10Z",
+        "dateModified": "2026-10-30T08:39:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bos-warns-aml-fine-plans-risk-double-punishment-for-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/3a1nx17-scaled.jpg?v=3",
+          "caption": "BOS warns AML fine plans risk ‘double punishment’ for operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Swedish online gambling trade body Branschföreningen för Onlinespel (BOS) has called for a rethink of how anti-money laundering (AML) fines are calculated, as a government consultation on implementing new EU AML rules closes today (30 October). The Ministry of Finance published a memorandum in July setting out how Sweden should adapt its laws to the EU’s AML package. The EU’s new Anti-Money Laundering Regulation applies directly in all member states from 10 July 2027. The ministry invited BOS and other affected bodies to give their views. BOS broadly welcomed the measures. However, it objected to the suggestion that fines for an operator’s activities in Sweden could be based on the total turnover of its entire group. The association said only Swedish turnover should be used when calculating sanctions concerning Sweden. It added that including group-wide figures “creates clear risks of double punishment which runs counter to both Swedish and EU law”. BOS also argued that fines should be calculated on gross gaming revenue (GGR), meaning the money left after winnings have been paid out. Its reasoning is that winnings are client funds and do not belong to operators. For every SEK100 wagered, around SEK95 is typically returned to players and the operator keeps SEK5. BOS said that SEK5 should be the basis for any penalty. It compared this with how banks are fined: on the bank’s own turnover, not on the total held in customer accounts.",
+        "dateline": "2026-10-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Swedish online gambling trade body Branschföreningen för Onlinespel (BOS) has called for a rethink of how anti-money laundering (AML) fines are calculated, as a government consultation on implementing new EU AML rules closes today (30 October)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Ministry of Finance published a memorandum in July setting out how Sweden should adapt its laws to the EU’s AML package. The EU’s new Anti-Money Laundering Regulation applies directly in all member states from 10 July 2027. The ministry invited BOS and other affected bodies to give their views."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BOS warns AML fine plans risk ‘double punishment’ for operators",
+            "item": "https://cryptocasinomedia.com/press-releases/bos-warns-aml-fine-plans-risk-double-punishment-for-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12580686",
+    "slug": "bos-warns-aml-fine-plans-risk-double-punishment-for-operators-2026",
+    "title": "BOS warns AML fine plans risk ‘double punishment’ for operators",
+    "publishedAt": "2026-10-30T08:39:10Z",
+    "modifiedAt": "2026-10-30T08:39:10Z",
+    "dateline": "2026-10-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/bos-warns-aml-fine-plans-risk-double-punishment-for-operators/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/3a1nx17-scaled.jpg?v=3",
+    "excerpt": "Swedish trade body wants AML fines based on Swedish GGR, not group-wide turnover or total stakes.",
+    "lede": "Swedish online gambling trade body Branschföreningen för Onlinespel (BOS) has called for a rethink of how anti-money laundering (AML) fines are calculated, as a government consultation on implementing new EU AML rules closes today (30 October).",
+    "body": [
+      "Swedish online gambling trade body Branschföreningen för Onlinespel (BOS) has called for a rethink of how anti-money laundering (AML) fines are calculated, as a government consultation on implementing new EU AML rules closes today (30 October).",
+      "The Ministry of Finance published a memorandum in July setting out how Sweden should adapt its laws to the EU’s AML package. The EU’s new Anti-Money Laundering Regulation applies directly in all member states from 10 July 2027. The ministry invited BOS and other affected bodies to give their views.",
+      "BOS broadly welcomed the measures. However, it objected to the suggestion that fines for an operator’s activities in Sweden could be based on the total turnover of its entire group.",
+      "The association said only Swedish turnover should be used when calculating sanctions concerning Sweden. It added that including group-wide figures “creates clear risks of double punishment which runs counter to both Swedish and EU law”.",
+      "BOS also argued that fines should be calculated on gross gaming revenue (GGR), meaning the money left after winnings have been paid out. Its reasoning is that winnings are client funds and do not belong to operators.",
+      "For every SEK100 wagered, around SEK95 is typically returned to players and the operator keeps SEK5. BOS said that SEK5 should be the basis for any penalty. It compared this with how banks are fined: on the bank’s own turnover, not on the total held in customer accounts."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-the-copy-paste-sportsbook-trap-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-the-copy-paste-sportsbook-trap-2026/data.json",
+  "title": "FIRST.bet’s Tom Light: The copy-paste sportsbook trap — CryptoCasinoMedia",
+  "description": "Tom Light, Founder and CEO at FIRST.bet, shares his vision for the future of the sportsbook sector, outlining why the copy-paste model may soon be consigned to the history books. I want to tell you a story about the day I changed my mind. Not because I thought",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-the-copy-paste-sportsbook-trap-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FIRST.bet’s Tom Light: The copy-paste sportsbook trap",
+        "description": "Tom Light, Founder and CEO at FIRST.bet, shares his vision for the future of the sportsbook sector, outlining why the copy-paste model may soon be consigned to the history books. I want to tell you a story about the day I changed my mind. Not because I thought",
+        "datePublished": "2026-08-17T09:30:00Z",
+        "dateModified": "2026-08-17T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-the-copy-paste-sportsbook-trap-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+          "caption": "FIRST.bet’s Tom Light: The copy-paste sportsbook trap",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tom Light, Founder and CEO at FIRST.bet , shares his vision for the future of the sportsbook sector, outlining why the copy-paste model may soon be consigned to the history books. I want to tell you a story about the day I changed my mind. Not because I thought the industry had been doing it wrong. But because I realised the rules had changed. I’ve spent almost two decades building sportsbooks. During that time, one thing was always true: if you wanted a world-class sportsbook, you either bought one from a supplier or you spent hundreds of millions building it yourself. There was no middle ground. Building a sportsbook was one of the hardest engineering challenges in gaming. Odds feeds, trading, risk management, settlement, player account integrations, bet builders, cashout, live data, pricing, latency, compliance. Even the largest operators struggled to build and maintain everything themselves. So the industry evolved around a simple model. Suppliers built complete sportsbooks. Operators bought them.",
+        "dateline": "2026-08-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tom Light, Founder and CEO at FIRST.bet , shares his vision for the future of the sportsbook sector, outlining why the copy-paste model may soon be consigned to the history books."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I want to tell you a story about the day I changed my mind. Not because I thought the industry had been doing it wrong."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FIRST.bet’s Tom Light: The copy-paste sportsbook trap",
+            "item": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-the-copy-paste-sportsbook-trap-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42032947",
+    "slug": "firstbets-tom-light-the-copy-paste-sportsbook-trap-2026",
+    "title": "FIRST.bet’s Tom Light: The copy-paste sportsbook trap",
+    "publishedAt": "2026-08-17T09:30:00Z",
+    "modifiedAt": "2026-08-17T09:30:00Z",
+    "dateline": "2026-08-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/08/17/first-bet-tom-light-copy-paste-sportsbook/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tom-Light.jpg?v=3",
+    "excerpt": "Tom Light, Founder and CEO at FIRST.bet, shares his vision for the future of the sportsbook sector, outlining why the copy-paste model may soon be consigned to the history books. I want to tell you a story about the day I changed my mind. Not because I thought",
+    "lede": "Tom Light, Founder and CEO at FIRST.bet , shares his vision for the future of the sportsbook sector, outlining why the copy-paste model may soon be consigned to the history books.",
+    "body": [
+      "Tom Light, Founder and CEO at FIRST.bet , shares his vision for the future of the sportsbook sector, outlining why the copy-paste model may soon be consigned to the history books.",
+      "I want to tell you a story about the day I changed my mind. Not because I thought the industry had been doing it wrong.",
+      "But because I realised the rules had changed.",
+      "I’ve spent almost two decades building sportsbooks. During that time, one thing was always true: if you wanted a world-class sportsbook, you either bought one from a supplier or you spent hundreds of millions building it yourself. There was no middle ground.",
+      "Building a sportsbook was one of the hardest engineering challenges in gaming. Odds feeds, trading, risk management, settlement, player account integrations, bet builders, cashout, live data, pricing, latency, compliance. Even the largest operators struggled to build and maintain everything themselves.",
+      "So the industry evolved around a simple model. Suppliers built complete sportsbooks. Operators bought them."
+    ]
+  }
+}

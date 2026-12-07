@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/data.json",
+  "title": "Coinbase exits Michigan sports contracts pending appeal — CryptoCasinoMedia",
+  "description": "The deal suspends Michigan’s enforcement, but the question of who regulates sports event contracts now rests with the Sixth Circuit.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/65880d44-6c9a-4a85-86dc-49e2aa46d9c5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Coinbase exits Michigan sports contracts pending appeal",
+        "description": "The deal suspends Michigan’s enforcement, but the question of who regulates sports event contracts now rests with the Sixth Circuit.",
+        "datePublished": "2026-10-07T18:26:20Z",
+        "dateModified": "2026-10-07T18:26:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/65880d44-6c9a-4a85-86dc-49e2aa46d9c5.jpg?v=3",
+          "caption": "Coinbase exits Michigan sports contracts pending appeal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The deal suspends Michigan’s enforcement, but the question of who regulates sports event contracts now rests with the Sixth Circuit. U.S.- Coinbase Financial Markets has agreed to stop offering new sports-related event contracts to customers in Michigan by the the start of October 10 Eastern Time. It must close all remaining customer positions by the same deadline. Under an agreement with the Michigan Gaming Control Board (MGCB), Coinbase will also stop offering sports-related contracts traded through KalshiEX and other designated contract markets to Michigan customers. In return, the state will not pursue enforcement against the company as long as it complies with the terms while its appeals continue before the US Court of Appeals for the Sixth Circuit. The agreement follows a similar case involving Robinhood Derivatives LLC and a preliminary injunction obtained by the state against KalshiEX LLC . “Coinbase joining Robinhood and Kalshi in stepping back from these unlicensed sports contracts underscores Michigan’s commitment to enforcing its gaming laws,” Williams said. The agreement does not settle the dispute over whether Michigan can regulate sports-related event contracts offered by exchanges registered with the Commodity Futures Trading Commission (CFTC) as gambling. A court denied Coinbase’s request for a preliminary injunction in August 2026. The company appealed the decision to the Sixth Circuit, and the case has been stayed while related appeals involving Robinhood, Polymarket and Kalshi are considered.",
+        "dateline": "2026-10-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Coinbase",
+            "sameAs": "https://en.wikipedia.org/wiki/Coinbase"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal suspends Michigan’s enforcement, but the question of who regulates sports event contracts now rests with the Sixth Circuit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Coinbase Financial Markets has agreed to stop offering new sports-related event contracts to customers in Michigan by the the start of October 10 Eastern Time. It must close all remaining customer positions by the same deadline."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Coinbase exits Michigan sports contracts pending appeal",
+            "item": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40522506",
+    "slug": "coinbase-exits-michigan-sports-contracts-pending-appeal-2026",
+    "title": "Coinbase exits Michigan sports contracts pending appeal",
+    "publishedAt": "2026-10-07T18:26:20Z",
+    "modifiedAt": "2026-10-07T18:26:20Z",
+    "dateline": "2026-10-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/coinbase-michigan-sports-event-contracts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/65880d44-6c9a-4a85-86dc-49e2aa46d9c5.jpg?v=3",
+    "excerpt": "The deal suspends Michigan’s enforcement, but the question of who regulates sports event contracts now rests with the Sixth Circuit.",
+    "lede": "The deal suspends Michigan’s enforcement, but the question of who regulates sports event contracts now rests with the Sixth Circuit.",
+    "body": [
+      "The deal suspends Michigan’s enforcement, but the question of who regulates sports event contracts now rests with the Sixth Circuit.",
+      "U.S.- Coinbase Financial Markets has agreed to stop offering new sports-related event contracts to customers in Michigan by the the start of October 10 Eastern Time. It must close all remaining customer positions by the same deadline.",
+      "Under an agreement with the Michigan Gaming Control Board (MGCB), Coinbase will also stop offering sports-related contracts traded through KalshiEX and other designated contract markets to Michigan customers. In return, the state will not pursue enforcement against the company as long as it complies with the terms while its appeals continue before the US Court of Appeals for the Sixth Circuit.",
+      "The agreement follows a similar case involving Robinhood Derivatives LLC and a preliminary injunction obtained by the state against KalshiEX LLC .",
+      "“Coinbase joining Robinhood and Kalshi in stepping back from these unlicensed sports contracts underscores Michigan’s commitment to enforcing its gaming laws,” Williams said.",
+      "The agreement does not settle the dispute over whether Michigan can regulate sports-related event contracts offered by exchanges registered with the Commodity Futures Trading Commission (CFTC) as gambling. A court denied Coinbase’s request for a preliminary injunction in August 2026. The company appealed the decision to the Sixth Circuit, and the case has been stayed while related appeals involving Robinhood, Polymarket and Kalshi are considered."
+    ]
+  }
+}

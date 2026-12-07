@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tobique-first-nation-creates-prediction-markets-regulator-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tobique-first-nation-creates-prediction-markets-regulator-2026/data.json",
+  "title": "Tobique First Nation creates prediction markets regulator — CryptoCasinoMedia",
+  "description": "The new Tobique Prediction Market Authority is separate from the community’s existing gaming regulator and will oversee permit holders under the Prediction Markets Act.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/9bbf650e-52c7-43e4-9955-48c3f0938db0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tobique-first-nation-creates-prediction-markets-regulator-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tobique First Nation creates prediction markets regulator",
+        "description": "The new Tobique Prediction Market Authority is separate from the community’s existing gaming regulator and will oversee permit holders under the Prediction Markets Act.",
+        "datePublished": "2026-11-03T11:46:31Z",
+        "dateModified": "2026-11-03T11:46:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tobique-first-nation-creates-prediction-markets-regulator-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/9bbf650e-52c7-43e4-9955-48c3f0938db0.jpg?v=3",
+          "caption": "Tobique First Nation creates prediction markets regulator",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The new Tobique Prediction Market Authority is separate from the community’s existing gaming regulator and will oversee permit holders under the Prediction Markets Act. US.- The Tobique First Nation in New Brunswick has introduced legislation specifically regulating prediction markets and has established a new body to oversee the sector. The initiative adds a dedicated framework to the community’s existing gambling regulatory structure, which operates under its self-government powers. Under the new legislation, the community has created the Tobique Prediction Market Authority (TPMA), a separate entity from the Tobique Gaming Commission (TGC) that will be responsible for regulating holders of permits issued under the Prediction Markets Act. Tobique has appointed CL Specialist Projects Limited as its principal advisory partner on global market developments and business opportunities, with its director, Cliff Lewin, serving as the primary advisory contact. The First Nation, home to fewer than 3,000 people according to a 2025 census, established the TGC under the Tobique Gaming Act of 2023. The commission exercises regulatory authority independently of Canada’s provincial and federal gambling frameworks. Meanwhile, New Brunswick is reviewing possible regulatory models for private online gambling operators, a move that could end Atlantic Lottery Corporation’s exclusive position in the province’s legal internet gaming market. Government spokesperson David Kelly said officials are examining developments in other provinces and jurisdictions. Ontario and now Alberta have markets open to licensed private companies.",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new Tobique Prediction Market Authority is separate from the community’s existing gaming regulator and will oversee permit holders under the Prediction Markets Act."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Tobique First Nation in New Brunswick has introduced legislation specifically regulating prediction markets and has established a new body to oversee the sector. The initiative adds a dedicated framework to the community’s existing gambling regulatory structure, which operates under its self-government powers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tobique First Nation creates prediction markets regulator",
+            "item": "https://cryptocasinomedia.com/press-releases/tobique-first-nation-creates-prediction-markets-regulator-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7244958",
+    "slug": "tobique-first-nation-creates-prediction-markets-regulator-2026",
+    "title": "Tobique First Nation creates prediction markets regulator",
+    "publishedAt": "2026-11-03T11:46:31Z",
+    "modifiedAt": "2026-11-03T11:46:31Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/tobique-prediction-markets-legislation",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/9bbf650e-52c7-43e4-9955-48c3f0938db0.jpg?v=3",
+    "excerpt": "The new Tobique Prediction Market Authority is separate from the community’s existing gaming regulator and will oversee permit holders under the Prediction Markets Act.",
+    "lede": "The new Tobique Prediction Market Authority is separate from the community’s existing gaming regulator and will oversee permit holders under the Prediction Markets Act.",
+    "body": [
+      "The new Tobique Prediction Market Authority is separate from the community’s existing gaming regulator and will oversee permit holders under the Prediction Markets Act.",
+      "US.- The Tobique First Nation in New Brunswick has introduced legislation specifically regulating prediction markets and has established a new body to oversee the sector. The initiative adds a dedicated framework to the community’s existing gambling regulatory structure, which operates under its self-government powers.",
+      "Under the new legislation, the community has created the Tobique Prediction Market Authority (TPMA), a separate entity from the Tobique Gaming Commission (TGC) that will be responsible for regulating holders of permits issued under the Prediction Markets Act.",
+      "Tobique has appointed CL Specialist Projects Limited as its principal advisory partner on global market developments and business opportunities, with its director, Cliff Lewin, serving as the primary advisory contact.",
+      "The First Nation, home to fewer than 3,000 people according to a 2025 census, established the TGC under the Tobique Gaming Act of 2023. The commission exercises regulatory authority independently of Canada’s provincial and federal gambling frameworks.",
+      "Meanwhile, New Brunswick is reviewing possible regulatory models for private online gambling operators, a move that could end Atlantic Lottery Corporation’s exclusive position in the province’s legal internet gaming market. Government spokesperson David Kelly said officials are examining developments in other provinces and jurisdictions. Ontario and now Alberta have markets open to licensed private companies."
+    ]
+  }
+}

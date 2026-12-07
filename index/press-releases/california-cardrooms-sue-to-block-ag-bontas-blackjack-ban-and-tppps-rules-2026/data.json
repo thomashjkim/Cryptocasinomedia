@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/california-cardrooms-sue-to-block-ag-bontas-blackjack-ban-and-tppps-rules-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/california-cardrooms-sue-to-block-ag-bontas-blackjack-ban-and-tppps-rules-2026/data.json",
+  "title": "California Cardrooms Sue to Block AG Bonta’s Blackjack Ban and TPPPs Rules — CryptoCasinoMedia",
+  "description": "California cardrooms have filed two lawsuits challenging Attorney General Rob Bonta’s new regulations that ban blackjack-style games and alter third-party proposition player rules. California’s cardrooms have filed two lawsuits challenging new regulations appr",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/california-cardroom-blackjack-table-117095.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/california-cardrooms-sue-to-block-ag-bontas-blackjack-ban-and-tppps-rules-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "California Cardrooms Sue to Block AG Bonta’s Blackjack Ban and TPPPs Rules",
+        "description": "California cardrooms have filed two lawsuits challenging Attorney General Rob Bonta’s new regulations that ban blackjack-style games and alter third-party proposition player rules. California’s cardrooms have filed two lawsuits challenging new regulations appr",
+        "datePublished": "2026-03-11T09:53:57Z",
+        "dateModified": "2026-03-11T09:53:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/california-cardrooms-sue-to-block-ag-bontas-blackjack-ban-and-tppps-rules-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/california-cardroom-blackjack-table-117095.jpg?v=3",
+          "caption": "California Cardrooms Sue to Block AG Bonta’s Blackjack Ban and TPPPs Rules",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "California cardrooms have filed two lawsuits challenging Attorney General Rob Bonta’s new regulations that ban blackjack-style games and alter third-party proposition player rules. California’s cardrooms have filed two lawsuits challenging new regulations approved by Attorney General Rob Bonta that eliminate blackjack-style games and change rules governing third-party proposition player services (TPPPs). Earlier this week, the California Gaming Association (CGA), with support from the California Cardroom Alliance and Communities for California Cardrooms, filed the suits in San Francisco Superior Court. The suits seek to block the regulations approved by the California Department of Justice’s Bureau of Gambling Control last month and ask the court to invalidate the rules. The new rules go into effect April 1, with cardrooms required to submit compliance plans by May 31. The regulations ban traditional blackjack-style games that use a target score of 21. They also impose stricter requirements on the rotation of the player-dealer position in cardrooms.",
+        "dateline": "2026-03-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "California cardrooms have filed two lawsuits challenging Attorney General Rob Bonta’s new regulations that ban blackjack-style games and alter third-party proposition player rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "California’s cardrooms have filed two lawsuits challenging new regulations approved by Attorney General Rob Bonta that eliminate blackjack-style games and change rules governing third-party proposition player services (TPPPs)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "California Cardrooms Sue to Block AG Bonta’s Blackjack Ban and TPPPs Rules",
+            "item": "https://cryptocasinomedia.com/press-releases/california-cardrooms-sue-to-block-ag-bontas-blackjack-ban-and-tppps-rules-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79498298",
+    "slug": "california-cardrooms-sue-to-block-ag-bontas-blackjack-ban-and-tppps-rules-2026",
+    "title": "California Cardrooms Sue to Block AG Bonta’s Blackjack Ban and TPPPs Rules",
+    "publishedAt": "2026-03-11T09:53:57Z",
+    "modifiedAt": "2026-03-11T09:53:57Z",
+    "dateline": "2026-03-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/117085/california-cardrooms-lawsuit-blackjack-ban-bonta",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/california-cardroom-blackjack-table-117095.jpg?v=3",
+    "excerpt": "California cardrooms have filed two lawsuits challenging Attorney General Rob Bonta’s new regulations that ban blackjack-style games and alter third-party proposition player rules. California’s cardrooms have filed two lawsuits challenging new regulations appr",
+    "lede": "California cardrooms have filed two lawsuits challenging Attorney General Rob Bonta’s new regulations that ban blackjack-style games and alter third-party proposition player rules.",
+    "body": [
+      "California cardrooms have filed two lawsuits challenging Attorney General Rob Bonta’s new regulations that ban blackjack-style games and alter third-party proposition player rules.",
+      "California’s cardrooms have filed two lawsuits challenging new regulations approved by Attorney General Rob Bonta that eliminate blackjack-style games and change rules governing third-party proposition player services (TPPPs).",
+      "Earlier this week, the California Gaming Association (CGA), with support from the California Cardroom Alliance and Communities for California Cardrooms, filed the suits in San Francisco Superior Court.",
+      "The suits seek to block the regulations approved by the California Department of Justice’s Bureau of Gambling Control last month and ask the court to invalidate the rules.",
+      "The new rules go into effect April 1, with cardrooms required to submit compliance plans by May 31.",
+      "The regulations ban traditional blackjack-style games that use a target score of 21. They also impose stricter requirements on the rotation of the player-dealer position in cardrooms."
+    ]
+  }
+}

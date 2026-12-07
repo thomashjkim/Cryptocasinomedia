@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/meloni-rejects-final-terms-of-italys-retail-reorganisation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/meloni-rejects-final-terms-of-italys-retail-reorganisation-2026/data.json",
+  "title": "Meloni rejects final terms of Italy’s retail reorganisation — CryptoCasinoMedia",
+  "description": "Italy’s land-based gambling sector will continue in a state of limbo, as the government is unwilling to sign-off on the final terms of its long-awaited retail reorganisation. A two-year negotiation between the Ministry of Economy and Finance (MEF) and the Conf",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/01/ShutterStock_Meloni.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/meloni-rejects-final-terms-of-italys-retail-reorganisation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Meloni rejects final terms of Italy’s retail reorganisation",
+        "description": "Italy’s land-based gambling sector will continue in a state of limbo, as the government is unwilling to sign-off on the final terms of its long-awaited retail reorganisation. A two-year negotiation between the Ministry of Economy and Finance (MEF) and the Conf",
+        "datePublished": "2026-08-03T08:01:16Z",
+        "dateModified": "2026-08-03T08:01:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/meloni-rejects-final-terms-of-italys-retail-reorganisation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/01/ShutterStock_Meloni.jpg?v=3",
+          "caption": "Meloni rejects final terms of Italy’s retail reorganisation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Italy’s land-based gambling sector will continue in a state of limbo, as the government is unwilling to sign-off on the final terms of its long-awaited retail reorganisation. A two-year negotiation between the Ministry of Economy and Finance (MEF) and the Conference of Regions and Autonomous Provinces has broken down on the final settlement of the Decreto di Riordino del Gioco Fisico. As last week concluded, reports in Rome spread that the final terms of the decree had been rejected by the office of Prime Minister Giorgia Meloni and were sent back to the MEF for further consideration. Meloni’s Undersecretary to the Presidency of the Council, Alfredo Mantovano , confirmed to AgiProNews that any final decree would not change minimum distance protections in place by regional authorities. The government is adamant that rules prohibiting gambling venues from being close to schools and other sensitive places must be kept in place. The decision is a major blow for the Meloni administration’s gambling reform agenda.",
+        "dateline": "2026-08-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy’s land-based gambling sector will continue in a state of limbo, as the government is unwilling to sign-off on the final terms of its long-awaited retail reorganisation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A two-year negotiation between the Ministry of Economy and Finance (MEF) and the Conference of Regions and Autonomous Provinces has broken down on the final settlement of the Decreto di Riordino del Gioco Fisico."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Meloni rejects final terms of Italy’s retail reorganisation",
+            "item": "https://cryptocasinomedia.com/press-releases/meloni-rejects-final-terms-of-italys-retail-reorganisation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77324218",
+    "slug": "meloni-rejects-final-terms-of-italys-retail-reorganisation-2026",
+    "title": "Meloni rejects final terms of Italy’s retail reorganisation",
+    "publishedAt": "2026-08-03T08:01:16Z",
+    "modifiedAt": "2026-08-03T08:01:16Z",
+    "dateline": "2026-08-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/08/03/meloni-italy-retail-2026/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/01/ShutterStock_Meloni.jpg?v=3",
+    "excerpt": "Italy’s land-based gambling sector will continue in a state of limbo, as the government is unwilling to sign-off on the final terms of its long-awaited retail reorganisation. A two-year negotiation between the Ministry of Economy and Finance (MEF) and the Conf",
+    "lede": "Italy’s land-based gambling sector will continue in a state of limbo, as the government is unwilling to sign-off on the final terms of its long-awaited retail reorganisation.",
+    "body": [
+      "Italy’s land-based gambling sector will continue in a state of limbo, as the government is unwilling to sign-off on the final terms of its long-awaited retail reorganisation.",
+      "A two-year negotiation between the Ministry of Economy and Finance (MEF) and the Conference of Regions and Autonomous Provinces has broken down on the final settlement of the Decreto di Riordino del Gioco Fisico.",
+      "As last week concluded, reports in Rome spread that the final terms of the decree had been rejected by the office of Prime Minister Giorgia Meloni and were sent back to the MEF for further consideration.",
+      "Meloni’s Undersecretary to the Presidency of the Council, Alfredo Mantovano , confirmed to AgiProNews that any final decree would not change minimum distance protections in place by regional authorities.",
+      "The government is adamant that rules prohibiting gambling venues from being close to schools and other sensitive places must be kept in place.",
+      "The decision is a major blow for the Meloni administration’s gambling reform agenda."
+    ]
+  }
+}

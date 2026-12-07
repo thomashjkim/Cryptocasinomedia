@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/danish-fintech-flagged-for-igaming-aml-failures-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-fintech-flagged-for-igaming-aml-failures-2026/data.json",
+  "title": "Danish fintech flagged for iGaming AML failures — CryptoCasinoMedia",
+  "description": "Danish payments provider Inpay A/S has been temporarily restricted from entering new business agreements with iGaming companies. The restriction follows a review conducted by Finanstilsynet, the Danish financial regulator, back in March to inspect Inpay’s inte",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/stop-e1787045946299.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/danish-fintech-flagged-for-igaming-aml-failures-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Danish fintech flagged for iGaming AML failures",
+        "description": "Danish payments provider Inpay A/S has been temporarily restricted from entering new business agreements with iGaming companies. The restriction follows a review conducted by Finanstilsynet, the Danish financial regulator, back in March to inspect Inpay’s inte",
+        "datePublished": "2026-08-18T09:30:00Z",
+        "dateModified": "2026-08-18T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/danish-fintech-flagged-for-igaming-aml-failures-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/stop-e1787045946299.jpg?v=3",
+          "caption": "Danish fintech flagged for iGaming AML failures",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Danish payments provider Inpay A/S has been temporarily restricted from entering new business agreements with iGaming companies. The restriction follows a review conducted by Finanstilsynet , the Danish financial regulator, back in March to inspect Inpay’s internal anti-money laundering procedures. The Finanstilsynet states that it identified “serious violations of the Money Laundering Act”. This led to the financial authority barring the payments firm from entering new business agreements with online gaming companies until Inpay sufficiently proves that the violations have been dealt with. Inpay is licensed under the Danish Payments Act as an e-money institution, which specialises in international cross-border payments as an alternative to traditional SWIFT wire transfers. Its customer base largely consists of businesses such as corporate entities, financial institutions, crypto enterprises, and also online gaming companies.",
+        "dateline": "2026-08-18 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Danish payments provider Inpay A/S has been temporarily restricted from entering new business agreements with iGaming companies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The restriction follows a review conducted by Finanstilsynet , the Danish financial regulator, back in March to inspect Inpay’s internal anti-money laundering procedures."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Danish fintech flagged for iGaming AML failures",
+            "item": "https://cryptocasinomedia.com/press-releases/danish-fintech-flagged-for-igaming-aml-failures-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69225632",
+    "slug": "danish-fintech-flagged-for-igaming-aml-failures-2026",
+    "title": "Danish fintech flagged for iGaming AML failures",
+    "publishedAt": "2026-08-18T09:30:00Z",
+    "modifiedAt": "2026-08-18T09:30:00Z",
+    "dateline": "2026-08-18 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/08/18/denmark-inpay-aml/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/stop-e1787045946299.jpg?v=3",
+    "excerpt": "Danish payments provider Inpay A/S has been temporarily restricted from entering new business agreements with iGaming companies. The restriction follows a review conducted by Finanstilsynet, the Danish financial regulator, back in March to inspect Inpay’s inte",
+    "lede": "Danish payments provider Inpay A/S has been temporarily restricted from entering new business agreements with iGaming companies.",
+    "body": [
+      "Danish payments provider Inpay A/S has been temporarily restricted from entering new business agreements with iGaming companies.",
+      "The restriction follows a review conducted by Finanstilsynet , the Danish financial regulator, back in March to inspect Inpay’s internal anti-money laundering procedures.",
+      "The Finanstilsynet states that it identified “serious violations of the Money Laundering Act”.",
+      "This led to the financial authority barring the payments firm from entering new business agreements with online gaming companies until Inpay sufficiently proves that the violations have been dealt with.",
+      "Inpay is licensed under the Danish Payments Act as an e-money institution, which specialises in international cross-border payments as an alternative to traditional SWIFT wire transfers.",
+      "Its customer base largely consists of businesses such as corporate entities, financial institutions, crypto enterprises, and also online gaming companies."
+    ]
+  }
+}

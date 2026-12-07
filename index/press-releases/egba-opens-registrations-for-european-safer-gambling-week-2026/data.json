@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/data.json",
+  "title": "EGBA opens registrations for European Safer Gambling Week 2026 — CryptoCasinoMedia",
+  "description": "Operators, regulators, trade bodies, harm prevention organisations and technology suppliers are invited to propose events for what will be the sixth edition of European Safer Gambling Week.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/1f265178-2ae8-48db-ab66-1be67ce7a5fe.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGBA opens registrations for European Safer Gambling Week 2026",
+        "description": "Operators, regulators, trade bodies, harm prevention organisations and technology suppliers are invited to propose events for what will be the sixth edition of European Safer Gambling Week.",
+        "datePublished": "2026-10-01T19:54:53Z",
+        "dateModified": "2026-10-01T19:54:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/1f265178-2ae8-48db-ab66-1be67ce7a5fe.jpg?v=3",
+          "caption": "EGBA opens registrations for European Safer Gambling Week 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Operators, regulators, trade bodies, harm prevention organisations and technology suppliers are invited to propose events for what will be the sixth edition of European Safer Gambling Week. Belgium.- The European Gaming and Betting Association (EGBA) has begun preparations for this year’s European Safer Gambling Week , inviting stakeholders from across the gambling sector to register events and activities in support of the initiative. The sixth edition of the annual campaign will take place from November 16 to 22 2026 and will focus on promoting safer gambling practices, raising awareness of player protection tools and highlighting the support services available to consumers across Europe. According to EGBA, the campaign also aims to encourage discussions about the latest developments in gambling regulation and research , while providing a platform for sharing best practice across the industry. The association is calling on operators, regulators, trade bodies, harm prevention organisations, technology suppliers, research institutions, sports clubs and experts-by-experience to take part in the week through a range of activities. Possible contributions include hosting webinars, workshops and panel discussions , launching new safer gambling initiatives, providing staff or customer training, publishing research and data insights, and partnering with support organisations to promote awareness of help services. Stakeholders can also participate by sharing the campaign’s safer gambling messages through their own communication channels. Last year’s European Safer Gambling Week recorded its highest levels of participation to date. Some 221 partners from 24 countries took part in the campaign, while safer gambling messages reached 4.1 million social media users. The initiative featured 23 events across Europe, attracting more than 2,500 attendees and 120 speakers. The 2025 edition additionally expanded reach by bringing safer gambling messaging to televised football matches and retail betting outlets for the first time. Commenting on the upcoming campaign, Pierre Tournier , Interim Secretary General of EGBA, said: “European Safer Gambling Week is an important moment in the year – a chance for all of us to take stock of where we are on safer gambling and to have open, honest conversations about what more can be done. Last year’s events programme and discussions were excellent, and we’d like this year’s to be even better. If you’re thinking about organising something, get in touch early, so we can build the strongest possible programme.”",
+        "dateline": "2026-10-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operators, regulators, trade bodies, harm prevention organisations and technology suppliers are invited to propose events for what will be the sixth edition of European Safer Gambling Week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Belgium.- The European Gaming and Betting Association (EGBA) has begun preparations for this year’s European Safer Gambling Week , inviting stakeholders from across the gambling sector to register events and activities in support of the initiative."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGBA opens registrations for European Safer Gambling Week 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26457117",
+    "slug": "egba-opens-registrations-for-european-safer-gambling-week-2026",
+    "title": "EGBA opens registrations for European Safer Gambling Week 2026",
+    "publishedAt": "2026-10-01T19:54:53Z",
+    "modifiedAt": "2026-10-01T19:54:53Z",
+    "dateline": "2026-10-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/egba-opens-registrations-for-european-safer-gambling-week-2026",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/1f265178-2ae8-48db-ab66-1be67ce7a5fe.jpg?v=3",
+    "excerpt": "Operators, regulators, trade bodies, harm prevention organisations and technology suppliers are invited to propose events for what will be the sixth edition of European Safer Gambling Week.",
+    "lede": "Operators, regulators, trade bodies, harm prevention organisations and technology suppliers are invited to propose events for what will be the sixth edition of European Safer Gambling Week.",
+    "body": [
+      "Operators, regulators, trade bodies, harm prevention organisations and technology suppliers are invited to propose events for what will be the sixth edition of European Safer Gambling Week.",
+      "Belgium.- The European Gaming and Betting Association (EGBA) has begun preparations for this year’s European Safer Gambling Week , inviting stakeholders from across the gambling sector to register events and activities in support of the initiative.",
+      "The sixth edition of the annual campaign will take place from November 16 to 22 2026 and will focus on promoting safer gambling practices, raising awareness of player protection tools and highlighting the support services available to consumers across Europe. According to EGBA, the campaign also aims to encourage discussions about the latest developments in gambling regulation and research , while providing a platform for sharing best practice across the industry.",
+      "The association is calling on operators, regulators, trade bodies, harm prevention organisations, technology suppliers, research institutions, sports clubs and experts-by-experience to take part in the week through a range of activities. Possible contributions include hosting webinars, workshops and panel discussions , launching new safer gambling initiatives, providing staff or customer training, publishing research and data insights, and partnering with support organisations to promote awareness of help services. Stakeholders can also participate by sharing the campaign’s safer gambling messages through their own communication channels.",
+      "Last year’s European Safer Gambling Week recorded its highest levels of participation to date. Some 221 partners from 24 countries took part in the campaign, while safer gambling messages reached 4.1 million social media users. The initiative featured 23 events across Europe, attracting more than 2,500 attendees and 120 speakers. The 2025 edition additionally expanded reach by bringing safer gambling messaging to televised football matches and retail betting outlets for the first time.",
+      "Commenting on the upcoming campaign, Pierre Tournier , Interim Secretary General of EGBA, said: “European Safer Gambling Week is an important moment in the year – a chance for all of us to take stock of where we are on safer gambling and to have open, honest conversations about what more can be done. Last year’s events programme and discussions were excellent, and we’d like this year’s to be even better. If you’re thinking about organising something, get in touch early, so we can build the strongest possible programme.”"
+    ]
+  }
+}

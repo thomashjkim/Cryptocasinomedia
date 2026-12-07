@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/frogo-got-best-ai-innovation-solution-at-the-sigma-world-awards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/frogo-got-best-ai-innovation-solution-at-the-sigma-world-awards-2026/data.json",
+  "title": "Frogo got ‘Best AI & Innovation Solution’ at the SiGMA World Awards 2026 — CryptoCasinoMedia",
+  "description": "The fraud prevention platform was recognised for using behavioural biometrics, cross-browser tracking and machine learning to detect bonus abuse, multi-accounting and bot networks.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/Frogo-SiGMA-World-Awards-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/frogo-got-best-ai-innovation-solution-at-the-sigma-world-awards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Frogo got ‘Best AI & Innovation Solution’ at the SiGMA World Awards 2026",
+        "description": "The fraud prevention platform was recognised for using behavioural biometrics, cross-browser tracking and machine learning to detect bonus abuse, multi-accounting and bot networks.",
+        "datePublished": "2026-11-03T13:07:53Z",
+        "dateModified": "2026-11-03T13:07:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/frogo-got-best-ai-innovation-solution-at-the-sigma-world-awards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/Frogo-SiGMA-World-Awards-2026.jpg?v=3",
+          "caption": "Frogo got ‘Best AI & Innovation Solution’ at the SiGMA World Awards 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The fraud prevention platform was recognised for using behavioural biometrics, cross-browser tracking and machine learning to detect bonus abuse, multi-accounting and bot networks. Press release.- Frogo , an all-in-one fraud prevention and risk management platform, has been awarded Best AI & Innovation Solution at the prestigious SiGMA World Awards 2026 . The award recognises Frogo’s technological approach solving complex risk management challenges across high-volume digital industries, including igaming, E-commerce and Fintech. The recognition highlights Frogo’s cross-domain device tracking technology , which enables operators to detect sophisticated threat schemes such as bonus abuse, multi-accounting and automated bot networks with industry-leading accuracy Unlike conventional security solutions that rely on rigid, static rules or cause unnecessary login friction for legitimate users, Frogo utilises a recall-first architecture. By analysing behavioural biometrics, cross-browser activity and input anomalies, the platform identifies suspicious patterns in real time while maintaining a seamless experience for trustworthy customers. Volodymyr Todurov , CEO of Frogo , said: “Winning the Best AI & Innovation Solution award at SiGMA validates our core strategy: making advanced fraud prevention accessible, adaptable, highly accurate and turning the cost into a profit. Modern fraudsters are constantly evolving their methods, from switching browsers to leveraging automated scripts. Our graph-based investigation tools allow risk teams to see the complete picture and intercept threats before they hit the bottom line.” Frogo’s platform features a comprehensive suite of risk control mechanisms, including:",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The fraud prevention platform was recognised for using behavioural biometrics, cross-browser tracking and machine learning to detect bonus abuse, multi-accounting and bot networks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Frogo , an all-in-one fraud prevention and risk management platform, has been awarded Best AI & Innovation Solution at the prestigious SiGMA World Awards 2026 . The award recognises Frogo’s technological approach solving complex risk management challenges across high-volume digital industries, including igaming, E-commerce and Fintech."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Frogo got ‘Best AI & Innovation Solution’ at the SiGMA World Awards 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/frogo-got-best-ai-innovation-solution-at-the-sigma-world-awards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77848156",
+    "slug": "frogo-got-best-ai-innovation-solution-at-the-sigma-world-awards-2026",
+    "title": "Frogo got ‘Best AI & Innovation Solution’ at the SiGMA World Awards 2026",
+    "publishedAt": "2026-11-03T13:07:53Z",
+    "modifiedAt": "2026-11-03T13:07:53Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/frogo-best-ai-innovation-solution-sigma",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/Frogo-SiGMA-World-Awards-2026.jpg?v=3",
+    "excerpt": "The fraud prevention platform was recognised for using behavioural biometrics, cross-browser tracking and machine learning to detect bonus abuse, multi-accounting and bot networks.",
+    "lede": "The fraud prevention platform was recognised for using behavioural biometrics, cross-browser tracking and machine learning to detect bonus abuse, multi-accounting and bot networks.",
+    "body": [
+      "The fraud prevention platform was recognised for using behavioural biometrics, cross-browser tracking and machine learning to detect bonus abuse, multi-accounting and bot networks.",
+      "Press release.- Frogo , an all-in-one fraud prevention and risk management platform, has been awarded Best AI & Innovation Solution at the prestigious SiGMA World Awards 2026 . The award recognises Frogo’s technological approach solving complex risk management challenges across high-volume digital industries, including igaming, E-commerce and Fintech.",
+      "The recognition highlights Frogo’s cross-domain device tracking technology , which enables operators to detect sophisticated threat schemes such as bonus abuse, multi-accounting and automated bot networks with industry-leading accuracy",
+      "Unlike conventional security solutions that rely on rigid, static rules or cause unnecessary login friction for legitimate users, Frogo utilises a recall-first architecture. By analysing behavioural biometrics, cross-browser activity and input anomalies, the platform identifies suspicious patterns in real time while maintaining a seamless experience for trustworthy customers.",
+      "Volodymyr Todurov , CEO of Frogo , said: “Winning the Best AI & Innovation Solution award at SiGMA validates our core strategy: making advanced fraud prevention accessible, adaptable, highly accurate and turning the cost into a profit. Modern fraudsters are constantly evolving their methods, from switching browsers to leveraging automated scripts. Our graph-based investigation tools allow risk teams to see the complete picture and intercept threats before they hit the bottom line.”",
+      "Frogo’s platform features a comprehensive suite of risk control mechanisms, including:"
+    ]
+  }
+}

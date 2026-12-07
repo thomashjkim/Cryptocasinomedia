@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/groupe-joa-ceo-laurent-lassiaz-igaming-is-not-a-threat-to-land-based-in-france-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/groupe-joa-ceo-laurent-lassiaz-igaming-is-not-a-threat-to-land-based-in-france-2026/data.json",
+  "title": "Groupe Joa CEO Laurent Lassiaz: iGaming is not a threat to land-based in France — CryptoCasinoMedia",
+  "description": "Jon Bruford meets Laurent Lassiaz, CEO of casino operator Groupe Joa, for a discussion on how social experiences drive casino attendance in France. Could iGaming eventually topple its thriving land-based sector?",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/casino-joa-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/groupe-joa-ceo-laurent-lassiaz-igaming-is-not-a-threat-to-land-based-in-france-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Groupe Joa CEO Laurent Lassiaz: iGaming is not a threat to land-based in France",
+        "description": "Jon Bruford meets Laurent Lassiaz, CEO of casino operator Groupe Joa, for a discussion on how social experiences drive casino attendance in France. Could iGaming eventually topple its thriving land-based sector?",
+        "datePublished": "2026-06-22T07:00:35Z",
+        "dateModified": "2026-06-22T07:00:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/groupe-joa-ceo-laurent-lassiaz-igaming-is-not-a-threat-to-land-based-in-france-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/casino-joa-2.jpg?v=3",
+          "caption": "Groupe Joa CEO Laurent Lassiaz: iGaming is not a threat to land-based in France",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "France is a country with a gambling industry in a state of flux. On the one hand, there is a mature and respected land-based sector; on the other there is the looming presence of iCasino, yet to be legalised, with an offshore market that is apparently thriving. Some studies have put the size of the country’s black market at €1.5 billion annually, which means not only significant tax revenue lost for the exchequer, but possibly the biggest offshore market in all of Europe. We’ll come to that later though. First, meet Group Joa CEO Laurent Lassiaz. His route to the casino industry might seem from the outside to be circuitous, but in reality it makes perfect sense. Originally working as operations director for KFC and Pizza Hut in France, Laurent discovered what he describes as “the challenge of delivering a promise”, something that has stood him in good stead during his more recent casino industry career. “If you tell someone you will deliver their pizza in 30 minutes, that’s a promise – so you need to make sure you have everything in order to keep that promise,” Laurent explains. It’s a great lesson for anyone in hospitality, indeed any customer-facing role. After shaping KFC’s entry into the French market, Laurent found progression was only available in bigger roles – heading up the France operation, to heading up Europe, for example – and he didn’t want to become typecast as a food and beverage (F&B) specialist. His talents had been spotted, however, and Club Med came knocking with an entirely new challenge: delivering consistency for their customers regardless of the holiday destination. “I liked the challenge so I took it on, and enjoyed it for ten years. It was really fascinating to develop the same customer experience in different countries with new rules and different workforces.” The next call was from a casino industry headhunter. Luckily, Laurent’s background had him well prepared for the contact. As he says about the casino industry, “you have the F&B, you have some shows to organise, you have some events to welcome. The only difference is you have the gaming side, but this is only mathematic. You don’t design your product, you basically buy it and design what’s around it in terms of experience, service, design, quality of service and all the product that you can add around it to try to make the difference versus the competition.” Speaking of the competition, Laurent’s Groupe Joa is the country’s second-largest operator with 33 casinos in total. France’s mature land-based market sustains just over 200 casinos, varying from smaller operations with 20 slots and two table games, up to integrated resorts with 500 slots, 20 tables and a variety of entertainment. Some European countries have ‘casinos’ which are actually slot halls with no live dealer games, but in France these are not permitted, it’s all Vegas-style slots and classic table games, sometimes supplemented with electronic table games.",
+        "dateline": "2026-06-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "France is a country with a gambling industry in a state of flux. On the one hand, there is a mature and respected land-based sector; on the other there is the looming presence of iCasino, yet to be legalised, with an offshore market that is apparently thriving. Some studies have put the size of the country’s black market at €1.5 billion annually, which means not only significant tax revenue lost for the exchequer, but possibly the biggest offshore market in all of Europe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We’ll come to that later though. First, meet Group Joa CEO Laurent Lassiaz. His route to the casino industry might seem from the outside to be circuitous, but in reality it makes perfect sense. Originally working as operations director for KFC and Pizza Hut in France, Laurent discovered what he describes as “the challenge of delivering a promise”, something that has stood him in good stead during his more recent casino industry career."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Groupe Joa CEO Laurent Lassiaz: iGaming is not a threat to land-based in France",
+            "item": "https://cryptocasinomedia.com/press-releases/groupe-joa-ceo-laurent-lassiaz-igaming-is-not-a-threat-to-land-based-in-france-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36906772",
+    "slug": "groupe-joa-ceo-laurent-lassiaz-igaming-is-not-a-threat-to-land-based-in-france-2026",
+    "title": "Groupe Joa CEO Laurent Lassiaz: iGaming is not a threat to land-based in France",
+    "publishedAt": "2026-06-22T07:00:35Z",
+    "modifiedAt": "2026-06-22T07:00:35Z",
+    "dateline": "2026-06-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/land-based-casino/groupe-joa-ceo-france-igaming-not-a-threat/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/casino-joa-2.jpg?v=3",
+    "excerpt": "Jon Bruford meets Laurent Lassiaz, CEO of casino operator Groupe Joa, for a discussion on how social experiences drive casino attendance in France. Could iGaming eventually topple its thriving land-based sector?",
+    "lede": "France is a country with a gambling industry in a state of flux. On the one hand, there is a mature and respected land-based sector; on the other there is the looming presence of iCasino, yet to be legalised, with an offshore market that is apparently thriving. Some studies have put the size of the country’s black market at €1.5 billion annually, which means not only significant tax revenue lost for the exchequer, but possibly the biggest offshore market in all of Europe.",
+    "body": [
+      "France is a country with a gambling industry in a state of flux. On the one hand, there is a mature and respected land-based sector; on the other there is the looming presence of iCasino, yet to be legalised, with an offshore market that is apparently thriving. Some studies have put the size of the country’s black market at €1.5 billion annually, which means not only significant tax revenue lost for the exchequer, but possibly the biggest offshore market in all of Europe.",
+      "We’ll come to that later though. First, meet Group Joa CEO Laurent Lassiaz. His route to the casino industry might seem from the outside to be circuitous, but in reality it makes perfect sense. Originally working as operations director for KFC and Pizza Hut in France, Laurent discovered what he describes as “the challenge of delivering a promise”, something that has stood him in good stead during his more recent casino industry career.",
+      "“If you tell someone you will deliver their pizza in 30 minutes, that’s a promise – so you need to make sure you have everything in order to keep that promise,” Laurent explains. It’s a great lesson for anyone in hospitality, indeed any customer-facing role. After shaping KFC’s entry into the French market, Laurent found progression was only available in bigger roles – heading up the France operation, to heading up Europe, for example – and he didn’t want to become typecast as a food and beverage (F&B) specialist.",
+      "His talents had been spotted, however, and Club Med came knocking with an entirely new challenge: delivering consistency for their customers regardless of the holiday destination. “I liked the challenge so I took it on, and enjoyed it for ten years. It was really fascinating to develop the same customer experience in different countries with new rules and different workforces.”",
+      "The next call was from a casino industry headhunter. Luckily, Laurent’s background had him well prepared for the contact. As he says about the casino industry, “you have the F&B, you have some shows to organise, you have some events to welcome. The only difference is you have the gaming side, but this is only mathematic. You don’t design your product, you basically buy it and design what’s around it in terms of experience, service, design, quality of service and all the product that you can add around it to try to make the difference versus the competition.”",
+      "Speaking of the competition, Laurent’s Groupe Joa is the country’s second-largest operator with 33 casinos in total. France’s mature land-based market sustains just over 200 casinos, varying from smaller operations with 20 slots and two table games, up to integrated resorts with 500 slots, 20 tables and a variety of entertainment. Some European countries have ‘casinos’ which are actually slot halls with no live dealer games, but in France these are not permitted, it’s all Vegas-style slots and classic table games, sometimes supplemented with electronic table games."
+    ]
+  }
+}

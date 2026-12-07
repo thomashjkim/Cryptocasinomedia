@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-lisbon-2026-opens-with-record-40000-delegates-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-lisbon-2026-opens-with-record-40000-delegates-2026/data.json",
+  "title": "SBC Summit Lisbon 2026 opens with record 40,000 delegates — CryptoCasinoMedia",
+  "description": "The three-day event adds a standalone Affiliate Leaders Summit and two new regional forums this year.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/SBC-SUMMIT-LISBON-2026-FGN-Cover-photo.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-lisbon-2026-opens-with-record-40000-delegates-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit Lisbon 2026 opens with record 40,000 delegates",
+        "description": "The three-day event adds a standalone Affiliate Leaders Summit and two new regional forums this year.",
+        "datePublished": "2026-09-29T08:30:15Z",
+        "dateModified": "2026-09-29T08:30:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-lisbon-2026-opens-with-record-40000-delegates-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/SBC-SUMMIT-LISBON-2026-FGN-Cover-photo.jpg?v=3",
+          "caption": "SBC Summit Lisbon 2026 opens with record 40,000 delegates",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The three-day event adds a standalone Affiliate Leaders Summit and two new regional forums this year. Portugal.- SBC Summit Lisbon 2026 began today (September 29) at Feira Internacional de Lisboa and MEO Arena , marking the event’s third consecutive year in the Portuguese capital, with around 40,000 delegates from more than 150 countries and over 11,000 confirmed operators expected across the three-day event. This year’s programme includes a standalone Affiliate Leaders Summit, two new specialist forums covering prediction markets and Africa’s gaming sector, and a rebuilt networking schedule alongside a new Product Innovation Showcase Stage. The event runs until October 1 and features 800 exhibitors and sponsors on the show floor. Among the companies that have a stand at the event are: 1spin4win , 1xBet , Alea , Altenar , Amusnet , BC.GAME , BETBY , BetConstruct AI , BGaming , BlueOcean Gaming , Blueprint Gaming , Booming Games , CreedRoomz , CT Interactive , DELULU Gaming , Digitain , DSTGAMING , EGT Digital , Evenbeter , EveryMatrix , Evolution , Fast Track , FeedConstruct , FIRST.bet , Galaxsys , GR8_TECH , Greentube , ICONIC21 , Imagine Live , Kerma Games , MelBet , N1 Partners , Onlyplay , Pascal Gaming , PopOK Gaming , Pragmatic Play , Pronet Gaming , ReferOn , Relax Gaming , Royal Partners , RubyPlay , Slotegrator , Soft2Bet , SOFTSWISS , Sportradar , SYNOT Games , TaDa Gaming , Uplatform and Zenith , among others. Focus Gaming News is media partner of the event and, as always, visitors are able to visit the media outlet at stand ME210 to find out about the latest industry news and innovations. This year’s SBC Summit Lisbon agenda is divided into five stages: the Super Stage at the MEO Arena, the Global & Emerging Markets Stage at Stage 2, the Technology & Innovation Stage at Stage 3, the Payment Expert Summit at Stage 4, and the Regulation & Compliance Stage at Stage 5. There are also the AI, Player Experience, Digital Marketing & CRM, and the Web 3 and Crypto academies, a dedicated Product Innovation Showcase Stage and the Sportsbook Trading, Electronic Gaming and Responsible Gaming Marketing masterclasses.",
+        "dateline": "2026-09-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The three-day event adds a standalone Affiliate Leaders Summit and two new regional forums this year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Portugal.- SBC Summit Lisbon 2026 began today (September 29) at Feira Internacional de Lisboa and MEO Arena , marking the event’s third consecutive year in the Portuguese capital, with around 40,000 delegates from more than 150 countries and over 11,000 confirmed operators expected across the three-day event."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit Lisbon 2026 opens with record 40,000 delegates",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-lisbon-2026-opens-with-record-40000-delegates-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1288869",
+    "slug": "sbc-summit-lisbon-2026-opens-with-record-40000-delegates-2026",
+    "title": "SBC Summit Lisbon 2026 opens with record 40,000 delegates",
+    "publishedAt": "2026-09-29T08:30:15Z",
+    "modifiedAt": "2026-09-29T08:30:15Z",
+    "dateline": "2026-09-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sbc-summit-lisbon",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/SBC-SUMMIT-LISBON-2026-FGN-Cover-photo.jpg?v=3",
+    "excerpt": "The three-day event adds a standalone Affiliate Leaders Summit and two new regional forums this year.",
+    "lede": "The three-day event adds a standalone Affiliate Leaders Summit and two new regional forums this year.",
+    "body": [
+      "The three-day event adds a standalone Affiliate Leaders Summit and two new regional forums this year.",
+      "Portugal.- SBC Summit Lisbon 2026 began today (September 29) at Feira Internacional de Lisboa and MEO Arena , marking the event’s third consecutive year in the Portuguese capital, with around 40,000 delegates from more than 150 countries and over 11,000 confirmed operators expected across the three-day event.",
+      "This year’s programme includes a standalone Affiliate Leaders Summit, two new specialist forums covering prediction markets and Africa’s gaming sector, and a rebuilt networking schedule alongside a new Product Innovation Showcase Stage. The event runs until October 1 and features 800 exhibitors and sponsors on the show floor.",
+      "Among the companies that have a stand at the event are: 1spin4win , 1xBet , Alea , Altenar , Amusnet , BC.GAME , BETBY , BetConstruct AI , BGaming , BlueOcean Gaming , Blueprint Gaming , Booming Games , CreedRoomz , CT Interactive , DELULU Gaming , Digitain , DSTGAMING , EGT Digital , Evenbeter , EveryMatrix , Evolution , Fast Track , FeedConstruct , FIRST.bet , Galaxsys , GR8_TECH , Greentube , ICONIC21 , Imagine Live , Kerma Games , MelBet , N1 Partners , Onlyplay , Pascal Gaming , PopOK Gaming , Pragmatic Play , Pronet Gaming , ReferOn , Relax Gaming , Royal Partners , RubyPlay , Slotegrator , Soft2Bet , SOFTSWISS , Sportradar , SYNOT Games , TaDa Gaming , Uplatform and Zenith , among others.",
+      "Focus Gaming News is media partner of the event and, as always, visitors are able to visit the media outlet at stand ME210 to find out about the latest industry news and innovations.",
+      "This year’s SBC Summit Lisbon agenda is divided into five stages: the Super Stage at the MEO Arena, the Global & Emerging Markets Stage at Stage 2, the Technology & Innovation Stage at Stage 3, the Payment Expert Summit at Stage 4, and the Regulation & Compliance Stage at Stage 5. There are also the AI, Player Experience, Digital Marketing & CRM, and the Web 3 and Crypto academies, a dedicated Product Innovation Showcase Stage and the Sportsbook Trading, Electronic Gaming and Responsible Gaming Marketing masterclasses."
+    ]
+  }
+}

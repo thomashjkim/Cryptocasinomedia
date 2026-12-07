@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/data.json",
+  "title": "Brazil’s betting ban raises sports integrity red flags — CryptoCasinoMedia",
+  "description": "One of the world’s largest sports integrity organisations has protested that the ban on online betting being rolled out in Brazil will have disastrous consequences for sport in the country. The International Betting Integrity Association (IBIA) has published a",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/CR-Flamengo-e1792059959110.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil’s betting ban raises sports integrity red flags",
+        "description": "One of the world’s largest sports integrity organisations has protested that the ban on online betting being rolled out in Brazil will have disastrous consequences for sport in the country. The International Betting Integrity Association (IBIA) has published a",
+        "datePublished": "2026-10-15T10:27:33Z",
+        "dateModified": "2026-10-15T10:27:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/CR-Flamengo-e1792059959110.jpg?v=3",
+          "caption": "Brazil’s betting ban raises sports integrity red flags",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "One of the world’s largest sports integrity organisations has protested that the ban on online betting being rolled out in Brazil will have disastrous consequences for sport in the country. The International Betting Integrity Association (IBIA) has published a report into the economic and societal impacts it believes President Lula da Silva ’s shock online betting ban will have. The association, which consists largely of betting operators, argues that Brazilian sports teams will lose valuable integrity monitoring as a result of Lula’s ban. This is due to the fact that the organisation and others expect the bulk of betting in Brazil to go offshore. It has been widely argued in the weeks since Lula announced the ban on 25 September that the move will simply prompt Brazilian bettors to wager with offshore firms. The IBIA projects that around 60% of Brazilian betting spend, around R$25bn (£3.7m), will head this way. SBC Noticias Brasil reported that illegal iGaming operators rose from 331-575 in the first 24 hours after Lula’s announcement. This in turn will mean the IBIA will not be able to carry out its monitoring of the now-banned regulated betting market. In 2025, the first year of regulated betting in Brazil, the IBIA flagged 25 suspicious alerts in Brazilian sport, including 19 in football and five in basketball.",
+        "dateline": "2026-10-15 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One of the world’s largest sports integrity organisations has protested that the ban on online betting being rolled out in Brazil will have disastrous consequences for sport in the country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The International Betting Integrity Association (IBIA) has published a report into the economic and societal impacts it believes President Lula da Silva ’s shock online betting ban will have."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil’s betting ban raises sports integrity red flags",
+            "item": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65639442",
+    "slug": "brazils-betting-ban-raises-sports-integrity-red-flags-2026",
+    "title": "Brazil’s betting ban raises sports integrity red flags",
+    "publishedAt": "2026-10-15T10:27:33Z",
+    "modifiedAt": "2026-10-15T10:27:33Z",
+    "dateline": "2026-10-15 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/10/15/brazil-sports-betting-integrity/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/CR-Flamengo-e1792059959110.jpg?v=3",
+    "excerpt": "One of the world’s largest sports integrity organisations has protested that the ban on online betting being rolled out in Brazil will have disastrous consequences for sport in the country. The International Betting Integrity Association (IBIA) has published a",
+    "lede": "One of the world’s largest sports integrity organisations has protested that the ban on online betting being rolled out in Brazil will have disastrous consequences for sport in the country.",
+    "body": [
+      "One of the world’s largest sports integrity organisations has protested that the ban on online betting being rolled out in Brazil will have disastrous consequences for sport in the country.",
+      "The International Betting Integrity Association (IBIA) has published a report into the economic and societal impacts it believes President Lula da Silva ’s shock online betting ban will have.",
+      "The association, which consists largely of betting operators, argues that Brazilian sports teams will lose valuable integrity monitoring as a result of Lula’s ban. This is due to the fact that the organisation and others expect the bulk of betting in Brazil to go offshore.",
+      "It has been widely argued in the weeks since Lula announced the ban on 25 September that the move will simply prompt Brazilian bettors to wager with offshore firms. The IBIA projects that around 60% of Brazilian betting spend, around R$25bn (£3.7m), will head this way.",
+      "SBC Noticias Brasil reported that illegal iGaming operators rose from 331-575 in the first 24 hours after Lula’s announcement.",
+      "This in turn will mean the IBIA will not be able to carry out its monitoring of the now-banned regulated betting market. In 2025, the first year of regulated betting in Brazil, the IBIA flagged 25 suspicious alerts in Brazilian sport, including 19 in football and five in basketball."
+    ]
+  }
+}

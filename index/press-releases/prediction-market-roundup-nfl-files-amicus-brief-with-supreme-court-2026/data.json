@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/data.json",
+  "title": "Prediction market roundup: NFL files amicus brief with Supreme Court — CryptoCasinoMedia",
+  "description": "The week includes a 32-page brief filed by the NFL on market integrity, as well as a high-profile suit by a Florida tribe against DraftKings.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/08/us-supreme-court-building-2225766_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: NFL files amicus brief with Supreme Court",
+        "description": "The week includes a 32-page brief filed by the NFL on market integrity, as well as a high-profile suit by a Florida tribe against DraftKings.",
+        "datePublished": "2026-10-09T20:53:05Z",
+        "dateModified": "2026-10-09T20:53:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/08/us-supreme-court-building-2225766_1280.jpg?v=3",
+          "caption": "Prediction market roundup: NFL files amicus brief with Supreme Court",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Over the last several weeks, the US Supreme Court has handled a slew of briefs urging the nation’s highest court to hear a case that would settle a contentious battle on the future of sports event contracts. With as much as $1 trillion in notional value up for grabs, the fight has been described as an existential struggle for the sports wagering and derivatives industries. But on Wednesday, states’ rights advocates arguably received a significant boost when the NFL filed an amicus brief with the Court. In a 32-page brief co-authored by former US Attorney General William Barr, the NFL advised the Court to grant review of Flaherty v. KalshiEx, LLC to preserve the integrity of professional sports events and to protect market participants. The NFL emphasised that finding clarity in sports prediction markets is critical to preserving sports integrity and establishing consumer protections across the ecosystem. As the US Commodity Futures Trading Commission states its case for exclusive jurisdiction over regulation of the derivatives, the league has held discussions with prediction markets in recent months. In the brief, however, the NFL asserted that the commission and various operators have resisted the league’s requests to “implement appropriate safeguards” for sports event contracts. Within the brief, the NFL outlined a series of event contracts the league deems objectionable. In essence, the NFL reiterated the argument it made weeks earlier when it filed a brief with the CFTC during a comment period for proposed rules on the derivatives. Among the contracts the NFL found objectionable include those on whether a kicker will miss a field goal, the next penalty in a given game and various non-game related transactions such as a phrase mentioned during a broadcast.",
+        "dateline": "2026-10-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Over the last several weeks, the US Supreme Court has handled a slew of briefs urging the nation’s highest court to hear a case that would settle a contentious battle on the future of sports event contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With as much as $1 trillion in notional value up for grabs, the fight has been described as an existential struggle for the sports wagering and derivatives industries. But on Wednesday, states’ rights advocates arguably received a significant boost when the NFL filed an amicus brief with the Court."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: NFL files amicus brief with Supreme Court",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62282075",
+    "slug": "prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026",
+    "title": "Prediction market roundup: NFL files amicus brief with Supreme Court",
+    "publishedAt": "2026-10-09T20:53:05Z",
+    "modifiedAt": "2026-10-09T20:53:05Z",
+    "dateline": "2026-10-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/prediction-market-roundup-10926/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/08/us-supreme-court-building-2225766_1280.jpg?v=3",
+    "excerpt": "The week includes a 32-page brief filed by the NFL on market integrity, as well as a high-profile suit by a Florida tribe against DraftKings.",
+    "lede": "Over the last several weeks, the US Supreme Court has handled a slew of briefs urging the nation’s highest court to hear a case that would settle a contentious battle on the future of sports event contracts.",
+    "body": [
+      "Over the last several weeks, the US Supreme Court has handled a slew of briefs urging the nation’s highest court to hear a case that would settle a contentious battle on the future of sports event contracts.",
+      "With as much as $1 trillion in notional value up for grabs, the fight has been described as an existential struggle for the sports wagering and derivatives industries. But on Wednesday, states’ rights advocates arguably received a significant boost when the NFL filed an amicus brief with the Court.",
+      "In a 32-page brief co-authored by former US Attorney General William Barr, the NFL advised the Court to grant review of Flaherty v. KalshiEx, LLC to preserve the integrity of professional sports events and to protect market participants.",
+      "The NFL emphasised that finding clarity in sports prediction markets is critical to preserving sports integrity and establishing consumer protections across the ecosystem. As the US Commodity Futures Trading Commission states its case for exclusive jurisdiction over regulation of the derivatives, the league has held discussions with prediction markets in recent months.",
+      "In the brief, however, the NFL asserted that the commission and various operators have resisted the league’s requests to “implement appropriate safeguards” for sports event contracts.",
+      "Within the brief, the NFL outlined a series of event contracts the league deems objectionable. In essence, the NFL reiterated the argument it made weeks earlier when it filed a brief with the CFTC during a comment period for proposed rules on the derivatives. Among the contracts the NFL found objectionable include those on whether a kicker will miss a field goal, the next penalty in a given game and various non-game related transactions such as a phrase mentioned during a broadcast."
+    ]
+  }
+}

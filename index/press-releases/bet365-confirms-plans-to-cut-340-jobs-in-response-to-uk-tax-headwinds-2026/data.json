@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bet365-confirms-plans-to-cut-340-jobs-in-response-to-uk-tax-headwinds-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-confirms-plans-to-cut-340-jobs-in-response-to-uk-tax-headwinds-2026/data.json",
+  "title": "Bet365 confirms plans to cut 340 jobs in response to UK tax headwinds — CryptoCasinoMedia",
+  "description": "Bet365 has confirmed a significant round of job cuts as higher taxes continue to mount pressure on the UK gambling sector.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/Bet365-2_KDTDKC-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bet365-confirms-plans-to-cut-340-jobs-in-response-to-uk-tax-headwinds-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bet365 confirms plans to cut 340 jobs in response to UK tax headwinds",
+        "description": "Bet365 has confirmed a significant round of job cuts as higher taxes continue to mount pressure on the UK gambling sector.",
+        "datePublished": "2026-09-09T10:50:06Z",
+        "dateModified": "2026-09-09T10:50:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bet365-confirms-plans-to-cut-340-jobs-in-response-to-uk-tax-headwinds-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/Bet365-2_KDTDKC-scaled.jpg?v=3",
+          "caption": "Bet365 confirms plans to cut 340 jobs in response to UK tax headwinds",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Global operator Bet365 has confirmed plans to cut around 340 jobs in response to increased regulatory and tax-related costs. The job cuts, which represent approximately 3% of Bet365’s workforce, will be made across the company’s offices in Stoke-on-Trent, Malta and Gibraltar. Bet365 attributed the job cuts to a “highly competitive trading environment, plus increased regulatory and tax-related costs”. A Bet365 spokesperson said the company was working to limit the number of job losses and support employees affected by the changes. “We are committed to minimising the impact on our people and are exploring all avenues to reduce the number of redundancies,” the spokesperson said. “As a first step, we are planning a programme of voluntary redundancies. “Our colleagues are our priority. We understand the concerns many will have. Impacted staff have been informed and are being fully supported throughout this process.”",
+        "dateline": "2026-09-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Global operator Bet365 has confirmed plans to cut around 340 jobs in response to increased regulatory and tax-related costs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The job cuts, which represent approximately 3% of Bet365’s workforce, will be made across the company’s offices in Stoke-on-Trent, Malta and Gibraltar."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bet365 confirms plans to cut 340 jobs in response to UK tax headwinds",
+            "item": "https://cryptocasinomedia.com/press-releases/bet365-confirms-plans-to-cut-340-jobs-in-response-to-uk-tax-headwinds-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73688283",
+    "slug": "bet365-confirms-plans-to-cut-340-jobs-in-response-to-uk-tax-headwinds-2026",
+    "title": "Bet365 confirms plans to cut 340 jobs in response to UK tax headwinds",
+    "publishedAt": "2026-09-09T10:50:06Z",
+    "modifiedAt": "2026-09-09T10:50:06Z",
+    "dateline": "2026-09-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/bet365-to-cut-340-jobs-tax-headwinds/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/Bet365-2_KDTDKC-scaled.jpg?v=3",
+    "excerpt": "Bet365 has confirmed a significant round of job cuts as higher taxes continue to mount pressure on the UK gambling sector.",
+    "lede": "Global operator Bet365 has confirmed plans to cut around 340 jobs in response to increased regulatory and tax-related costs.",
+    "body": [
+      "Global operator Bet365 has confirmed plans to cut around 340 jobs in response to increased regulatory and tax-related costs.",
+      "The job cuts, which represent approximately 3% of Bet365’s workforce, will be made across the company’s offices in Stoke-on-Trent, Malta and Gibraltar.",
+      "Bet365 attributed the job cuts to a “highly competitive trading environment, plus increased regulatory and tax-related costs”.",
+      "A Bet365 spokesperson said the company was working to limit the number of job losses and support employees affected by the changes.",
+      "“We are committed to minimising the impact on our people and are exploring all avenues to reduce the number of redundancies,” the spokesperson said. “As a first step, we are planning a programme of voluntary redundancies.",
+      "“Our colleagues are our priority. We understand the concerns many will have. Impacted staff have been informed and are being fully supported throughout this process.”"
+    ]
+  }
+}

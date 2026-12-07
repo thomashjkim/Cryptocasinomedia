@@ -7,15 +7,27 @@ let cachedArticles = null;
 function loadArticles() {
   if (cachedArticles) return cachedArticles;
   const masterPath = path.join(DATA_DIR, "articles_master.json");
-  const archivePath = path.join(DATA_DIR, "articles_archive_1000.json");
 
   let master = [];
   let archive = [];
   if (fs.existsSync(masterPath)) {
     master = JSON.parse(fs.readFileSync(masterPath, "utf8"));
   }
-  if (fs.existsSync(archivePath)) {
-    archive = JSON.parse(fs.readFileSync(archivePath, "utf8"));
+  const seen = new Set(master.map((a) => a.slug));
+  if (fs.existsSync(DATA_DIR)) {
+    const archiveFiles = fs
+      .readdirSync(DATA_DIR)
+      .filter((f) => f.startsWith("articles_archive_") && f.endsWith(".json"))
+      .sort();
+    for (const file of archiveFiles) {
+      const items = JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8"));
+      for (const item of items) {
+        if (item.slug && !seen.has(item.slug)) {
+          seen.add(item.slug);
+          archive.push(item);
+        }
+      }
+    }
   }
 
   const all = [...master, ...archive];

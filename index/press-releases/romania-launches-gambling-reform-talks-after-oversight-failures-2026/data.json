@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/romania-launches-gambling-reform-talks-after-oversight-failures-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/romania-launches-gambling-reform-talks-after-oversight-failures-2026/data.json",
+  "title": "Romania launches gambling reform talks after oversight failures — CryptoCasinoMedia",
+  "description": "The regulator is targeting self-exclusion, addiction treatment and illegal gambling as part of a wider legislative overhaul.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2020/12/Lottery-betting-giant-loses-appeal-against-fine-in-Sweden.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/romania-launches-gambling-reform-talks-after-oversight-failures-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Romania launches gambling reform talks after oversight failures",
+        "description": "The regulator is targeting self-exclusion, addiction treatment and illegal gambling as part of a wider legislative overhaul.",
+        "datePublished": "2026-11-10T12:56:43Z",
+        "dateModified": "2026-11-10T12:56:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/romania-launches-gambling-reform-talks-after-oversight-failures-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2020/12/Lottery-betting-giant-loses-appeal-against-fine-in-Sweden.jpg?v=3",
+          "caption": "Romania launches gambling reform talks after oversight failures",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The regulator is targeting self-exclusion, addiction treatment and illegal gambling as part of a wider legislative overhaul. Romania’s gambling regulator, the ONJN, has launched a new phase of its gambling reform programme by convening its Consultative Council to discuss addiction treatment, self-exclusion, illegal gambling and regulatory oversight. The initiative forms part of a wider review of the country’s gambling legislation following criticism of regulatory practices, audit findings and concerns about inconsistencies in the current framework. Romania.- Romania’s gambling regulator, the National Office for Gambling (ONJN), has convened its Consultative Council as part of efforts to reform the country’s gambling framework and address concerns over regulatory oversight failings. The meeting scheduled for November 18 will focus on a range of issues, including gambling addiction treatment, self-exclusion systems, illegal online gambling and the management of gambling licence records for audit and compliance purposes. The discussions form part of an ongoing legislative review launched by ONJN following concerns that existing gambling laws contain outdated provisions and inconsistencies. While the regulator has not announced a timetable for completing the review, the council meeting provides a clearer indication of the areas it intends to prioritise. In an earlier statement, ONJN said its legislative working group had been given “a mandate to analyse and harmonise existing legislation”. The regulator added that the objective was “bringing order to the entire regulatory framework”. The review was initiated by the ONJN’s new president Valentin-Ioan Tomescu , who was appointed in August. It follows an assessment of the authority’s operation following a series of controversies and shortcomings. When Prime Minister Ilie Bolojan dismissed the regulator’s previous president Vlad-Cristian Soare, there was no explanation given for the change, but there has been political pressure over ONJN’s performance since an audit by Romania’s Court of Accounts covering the period between 2019 and 2023. That review identified significant shortcomings in licence supervision, tax verification and the collection of authorisation fees, with reported regulatory liabilities estimated at between €630m and €900m.",
+        "dateline": "2026-11-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The regulator is targeting self-exclusion, addiction treatment and illegal gambling as part of a wider legislative overhaul."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Romania’s gambling regulator, the ONJN, has launched a new phase of its gambling reform programme by convening its Consultative Council to discuss addiction treatment, self-exclusion, illegal gambling and regulatory oversight. The initiative forms part of a wider review of the country’s gambling legislation following criticism of regulatory practices, audit findings and concerns about inconsistencies in the current framework."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Romania launches gambling reform talks after oversight failures",
+            "item": "https://cryptocasinomedia.com/press-releases/romania-launches-gambling-reform-talks-after-oversight-failures-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67029669",
+    "slug": "romania-launches-gambling-reform-talks-after-oversight-failures-2026",
+    "title": "Romania launches gambling reform talks after oversight failures",
+    "publishedAt": "2026-11-10T12:56:43Z",
+    "modifiedAt": "2026-11-10T12:56:43Z",
+    "dateline": "2026-11-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/romania-gambling-reform-consultation",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2020/12/Lottery-betting-giant-loses-appeal-against-fine-in-Sweden.jpg?v=3",
+    "excerpt": "The regulator is targeting self-exclusion, addiction treatment and illegal gambling as part of a wider legislative overhaul.",
+    "lede": "The regulator is targeting self-exclusion, addiction treatment and illegal gambling as part of a wider legislative overhaul.",
+    "body": [
+      "The regulator is targeting self-exclusion, addiction treatment and illegal gambling as part of a wider legislative overhaul.",
+      "Romania’s gambling regulator, the ONJN, has launched a new phase of its gambling reform programme by convening its Consultative Council to discuss addiction treatment, self-exclusion, illegal gambling and regulatory oversight. The initiative forms part of a wider review of the country’s gambling legislation following criticism of regulatory practices, audit findings and concerns about inconsistencies in the current framework.",
+      "Romania.- Romania’s gambling regulator, the National Office for Gambling (ONJN), has convened its Consultative Council as part of efforts to reform the country’s gambling framework and address concerns over regulatory oversight failings. The meeting scheduled for November 18 will focus on a range of issues, including gambling addiction treatment, self-exclusion systems, illegal online gambling and the management of gambling licence records for audit and compliance purposes.",
+      "The discussions form part of an ongoing legislative review launched by ONJN following concerns that existing gambling laws contain outdated provisions and inconsistencies. While the regulator has not announced a timetable for completing the review, the council meeting provides a clearer indication of the areas it intends to prioritise.",
+      "In an earlier statement, ONJN said its legislative working group had been given “a mandate to analyse and harmonise existing legislation”. The regulator added that the objective was “bringing order to the entire regulatory framework”.",
+      "The review was initiated by the ONJN’s new president Valentin-Ioan Tomescu , who was appointed in August. It follows an assessment of the authority’s operation following a series of controversies and shortcomings. When Prime Minister Ilie Bolojan dismissed the regulator’s previous president Vlad-Cristian Soare, there was no explanation given for the change, but there has been political pressure over ONJN’s performance since an audit by Romania’s Court of Accounts covering the period between 2019 and 2023. That review identified significant shortcomings in licence supervision, tax verification and the collection of authorisation fees, with reported regulatory liabilities estimated at between €630m and €900m."
+    ]
+  }
+}

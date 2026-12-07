@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betmakers-laser-focused-on-growth-discipline-post-q4-returns-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmakers-laser-focused-on-growth-discipline-post-q4-returns-2026/data.json",
+  "title": "BetMakers laser focused on growth discipline post-Q4 returns — CryptoCasinoMedia",
+  "description": "BetMakers continues to align with its long-term financial goals after reporting a strong Q4 period (1 April-30 June), driven by continuous roll-out of new digital customers and commercial agreements. The ASX-listed B2B betting tech provider reported quarterly ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Q4.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betmakers-laser-focused-on-growth-discipline-post-q4-returns-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetMakers laser focused on growth discipline post-Q4 returns",
+        "description": "BetMakers continues to align with its long-term financial goals after reporting a strong Q4 period (1 April-30 June), driven by continuous roll-out of new digital customers and commercial agreements. The ASX-listed B2B betting tech provider reported quarterly ",
+        "datePublished": "2026-07-30T10:15:00Z",
+        "dateModified": "2026-07-30T10:15:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betmakers-laser-focused-on-growth-discipline-post-q4-returns-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Q4.jpg?v=3",
+          "caption": "BetMakers laser focused on growth discipline post-Q4 returns",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "BetMakers continues to align with its long-term financial goals after reporting a strong Q4 period (1 April-30 June), driven by continuous roll-out of new digital customers and commercial agreements. The ASX-listed B2B betting tech provider reported quarterly revenue of AUD $24.2m (£12.6m), which came in at 9.4% above the previous corresponding period of $22.1m. Adjusted EBITDA was up 89.3% YoY, coming in at $4.5m compared to $2.4m in Q4 2025. Adjusted EBITDA margin improved to 18.5%, while gross margin stood at 68.5%. The company stated: “BetMakers has delivered another quarter of revenue uplift, with a strong increase in Adjusted EBITDA, driven by consistently strong growth in digital revenues and a focused technology led model. “Management continues to operate the business in line with achieving the Company’s long-term goals of 10% annual revenue growth, 70%+ gross margin and a 25%+ Adjusted EBITDA margin over a three-to-five-year period.” Quarterly cash flow stood at $15.6m in unrestricted cash, improving from the firm’s previous position of $14.8m in Q3. Operating expenses were brought down from $12.7m in Q4 2025 to $12.1m in this year’s corresponding period.",
+        "dateline": "2026-07-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetMakers continues to align with its long-term financial goals after reporting a strong Q4 period (1 April-30 June), driven by continuous roll-out of new digital customers and commercial agreements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ASX-listed B2B betting tech provider reported quarterly revenue of AUD $24.2m (£12.6m), which came in at 9.4% above the previous corresponding period of $22.1m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetMakers laser focused on growth discipline post-Q4 returns",
+            "item": "https://cryptocasinomedia.com/press-releases/betmakers-laser-focused-on-growth-discipline-post-q4-returns-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99184112",
+    "slug": "betmakers-laser-focused-on-growth-discipline-post-q4-returns-2026",
+    "title": "BetMakers laser focused on growth discipline post-Q4 returns",
+    "publishedAt": "2026-07-30T10:15:00Z",
+    "modifiedAt": "2026-07-30T10:15:00Z",
+    "dateline": "2026-07-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/oceania/2026/07/30/betmakers-q4-results/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Q4.jpg?v=3",
+    "excerpt": "BetMakers continues to align with its long-term financial goals after reporting a strong Q4 period (1 April-30 June), driven by continuous roll-out of new digital customers and commercial agreements. The ASX-listed B2B betting tech provider reported quarterly ",
+    "lede": "BetMakers continues to align with its long-term financial goals after reporting a strong Q4 period (1 April-30 June), driven by continuous roll-out of new digital customers and commercial agreements.",
+    "body": [
+      "BetMakers continues to align with its long-term financial goals after reporting a strong Q4 period (1 April-30 June), driven by continuous roll-out of new digital customers and commercial agreements.",
+      "The ASX-listed B2B betting tech provider reported quarterly revenue of AUD $24.2m (£12.6m), which came in at 9.4% above the previous corresponding period of $22.1m.",
+      "Adjusted EBITDA was up 89.3% YoY, coming in at $4.5m compared to $2.4m in Q4 2025. Adjusted EBITDA margin improved to 18.5%, while gross margin stood at 68.5%.",
+      "The company stated: “BetMakers has delivered another quarter of revenue uplift, with a strong increase in Adjusted EBITDA, driven by consistently strong growth in digital revenues and a focused technology led model.",
+      "“Management continues to operate the business in line with achieving the Company’s long-term goals of 10% annual revenue growth, 70%+ gross margin and a 25%+ Adjusted EBITDA margin over a three-to-five-year period.”",
+      "Quarterly cash flow stood at $15.6m in unrestricted cash, improving from the firm’s previous position of $14.8m in Q3. Operating expenses were brought down from $12.7m in Q4 2025 to $12.1m in this year’s corresponding period."
+    ]
+  }
+}

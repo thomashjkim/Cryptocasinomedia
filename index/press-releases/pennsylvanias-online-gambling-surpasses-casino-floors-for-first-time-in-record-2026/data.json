@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/data.json",
+  "title": "Pennsylvania’s Online Gambling Surpasses Casino Floors for First Time in Record Fiscal Year — CryptoCasinoMedia",
+  "description": "Growth in iGaming and sports betting pushed online gambling revenue above combined slot machine and table game revenue during Pennsylvania’s record-setting fiscal year. Pennsylvania’s regulated online gambling market generated more revenue than the state’s cas",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/pennsylvania-online-gambling-growth-fiscal-year-2025-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pennsylvania’s Online Gambling Surpasses Casino Floors for First Time in Record Fiscal Year",
+        "description": "Growth in iGaming and sports betting pushed online gambling revenue above combined slot machine and table game revenue during Pennsylvania’s record-setting fiscal year. Pennsylvania’s regulated online gambling market generated more revenue than the state’s cas",
+        "datePublished": "2026-07-20T13:19:36Z",
+        "dateModified": "2026-07-20T13:19:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/pennsylvania-online-gambling-growth-fiscal-year-2025-.jpg?v=3",
+          "caption": "Pennsylvania’s Online Gambling Surpasses Casino Floors for First Time in Record Fiscal Year",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Growth in iGaming and sports betting pushed online gambling revenue above combined slot machine and table game revenue during Pennsylvania’s record-setting fiscal year. Pennsylvania’s regulated online gambling market generated more revenue than the state’s casino floors for the first time during Fiscal Year 2025/26, with iGaming and sports betting accounting for more than half of all regulated gaming revenue. Combined revenue from iGaming and sports betting totaled approximately $3.60 billion, representing 51.3% of all regulated gaming revenue, up from 46.4% in the previous fiscal year. By comparison, retail slot machines and table games generated a combined $3.35 billion. The milestone came during a record fiscal year. The Pennsylvania Gaming Control Board (PGCB) reported total gaming revenue of $7.01 billion during Fiscal Year 2025/26, up from $6.39 billion in the previous year. The state collected a record $3.10 billion in taxes. While Pennsylvania’s land-based casinos continued to generate billions in revenue, nearly all of the state’s annual gaming growth came from iGaming and sports betting. Online casino gaming remained Pennsylvania’s fastest-growing major gaming vertical.",
+        "dateline": "2026-07-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Growth in iGaming and sports betting pushed online gambling revenue above combined slot machine and table game revenue during Pennsylvania’s record-setting fiscal year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pennsylvania’s regulated online gambling market generated more revenue than the state’s casino floors for the first time during Fiscal Year 2025/26, with iGaming and sports betting accounting for more than half of all regulated gaming revenue."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pennsylvania’s Online Gambling Surpasses Casino Floors for First Time in Record Fiscal Year",
+            "item": "https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82543923",
+    "slug": "pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026",
+    "title": "Pennsylvania’s Online Gambling Surpasses Casino Floors for First Time in Record Fiscal Year",
+    "publishedAt": "2026-07-20T13:19:36Z",
+    "modifiedAt": "2026-07-20T13:19:36Z",
+    "dateline": "2026-07-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/175712/pennsylvania-online-gambling-record-year",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/pennsylvania-online-gambling-growth-fiscal-year-2025-.jpg?v=3",
+    "excerpt": "Growth in iGaming and sports betting pushed online gambling revenue above combined slot machine and table game revenue during Pennsylvania’s record-setting fiscal year. Pennsylvania’s regulated online gambling market generated more revenue than the state’s cas",
+    "lede": "Growth in iGaming and sports betting pushed online gambling revenue above combined slot machine and table game revenue during Pennsylvania’s record-setting fiscal year.",
+    "body": [
+      "Growth in iGaming and sports betting pushed online gambling revenue above combined slot machine and table game revenue during Pennsylvania’s record-setting fiscal year.",
+      "Pennsylvania’s regulated online gambling market generated more revenue than the state’s casino floors for the first time during Fiscal Year 2025/26, with iGaming and sports betting accounting for more than half of all regulated gaming revenue.",
+      "Combined revenue from iGaming and sports betting totaled approximately $3.60 billion, representing 51.3% of all regulated gaming revenue, up from 46.4% in the previous fiscal year. By comparison, retail slot machines and table games generated a combined $3.35 billion.",
+      "The milestone came during a record fiscal year. The Pennsylvania Gaming Control Board (PGCB) reported total gaming revenue of $7.01 billion during Fiscal Year 2025/26, up from $6.39 billion in the previous year. The state collected a record $3.10 billion in taxes.",
+      "While Pennsylvania’s land-based casinos continued to generate billions in revenue, nearly all of the state’s annual gaming growth came from iGaming and sports betting.",
+      "Online casino gaming remained Pennsylvania’s fastest-growing major gaming vertical."
+    ]
+  }
+}

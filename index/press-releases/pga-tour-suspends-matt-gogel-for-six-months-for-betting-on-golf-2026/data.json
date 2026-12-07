@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pga-tour-suspends-matt-gogel-for-six-months-for-betting-on-golf-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pga-tour-suspends-matt-gogel-for-six-months-for-betting-on-golf-2026/data.json",
+  "title": "PGA Tour suspends Matt Gogel for six months for betting on golf — CryptoCasinoMedia",
+  "description": "The PGA Tour Champions golfer is accused of betting on golf competitions, but not on tournaments that he entered, according to the Tour.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/matt-gogel-screenshot.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pga-tour-suspends-matt-gogel-for-six-months-for-betting-on-golf-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PGA Tour suspends Matt Gogel for six months for betting on golf",
+        "description": "The PGA Tour Champions golfer is accused of betting on golf competitions, but not on tournaments that he entered, according to the Tour.",
+        "datePublished": "2026-08-26T22:11:30Z",
+        "dateModified": "2026-08-26T22:11:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pga-tour-suspends-matt-gogel-for-six-months-for-betting-on-golf-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/matt-gogel-screenshot.jpg?v=3",
+          "caption": "PGA Tour suspends Matt Gogel for six months for betting on golf",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Wednesday, hours before the start of the annual Tour Championship, the PGA Tour suspended golfer Matt Gogel for a series of sports betting-related violations. Gogel was suspended for six months for violating its comprehensive integrity programme. According to a statement released by the Tour, Gogel placed wagers on PGA Tour competitions but not on tournaments in which he served as a participant. He currently plays in the PGA Tour Champions series. The 55-year-old Gogel will be prohibited from entering all PGA Tour-sanctioned competitions through 22 February 2027. A one-time winner on the PGA Tour, Gogel admitted to “unknowingly” violating Tour policy by “placing small recreational wagers on golf” in 2024 and 2025. “I would never knowingly violate the integrity of the game of golf. I made an honest mistake and I look forward to playing in 2027 on the PGA Tour Champions,” said Gogel in the statement. Gogel is the third golfer to be suspended for a gambling-related integrity violation since the US Supreme Court’s historic decision on sports betting in 2018. In October 2023, the Tour suspended Korn Ferry Tour golfer Vince India for placing wagers on PGA Tour events that did not include any tournaments he took part in. The suspension prevented India from competing in the last stages of the PGA Tour Q-School event that December. On the same day, the Tour also suspended Jake Staiano, another Korn golfer, for a similar infraction. Staiano appeared in 16 events in 2025 on the PGA Tour Americas, with one Top 10 finish.",
+        "dateline": "2026-08-26 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Wednesday, hours before the start of the annual Tour Championship, the PGA Tour suspended golfer Matt Gogel for a series of sports betting-related violations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gogel was suspended for six months for violating its comprehensive integrity programme. According to a statement released by the Tour, Gogel placed wagers on PGA Tour competitions but not on tournaments in which he served as a participant. He currently plays in the PGA Tour Champions series."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PGA Tour suspends Matt Gogel for six months for betting on golf",
+            "item": "https://cryptocasinomedia.com/press-releases/pga-tour-suspends-matt-gogel-for-six-months-for-betting-on-golf-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55538066",
+    "slug": "pga-tour-suspends-matt-gogel-for-six-months-for-betting-on-golf-2026",
+    "title": "PGA Tour suspends Matt Gogel for six months for betting on golf",
+    "publishedAt": "2026-08-26T22:11:30Z",
+    "modifiedAt": "2026-08-26T22:11:30Z",
+    "dateline": "2026-08-26 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/pga-tour-suspends-gogel-for-betting-on-golf/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/matt-gogel-screenshot.jpg?v=3",
+    "excerpt": "The PGA Tour Champions golfer is accused of betting on golf competitions, but not on tournaments that he entered, according to the Tour.",
+    "lede": "On Wednesday, hours before the start of the annual Tour Championship, the PGA Tour suspended golfer Matt Gogel for a series of sports betting-related violations.",
+    "body": [
+      "On Wednesday, hours before the start of the annual Tour Championship, the PGA Tour suspended golfer Matt Gogel for a series of sports betting-related violations.",
+      "Gogel was suspended for six months for violating its comprehensive integrity programme. According to a statement released by the Tour, Gogel placed wagers on PGA Tour competitions but not on tournaments in which he served as a participant. He currently plays in the PGA Tour Champions series.",
+      "The 55-year-old Gogel will be prohibited from entering all PGA Tour-sanctioned competitions through 22 February 2027. A one-time winner on the PGA Tour, Gogel admitted to “unknowingly” violating Tour policy by “placing small recreational wagers on golf” in 2024 and 2025.",
+      "“I would never knowingly violate the integrity of the game of golf. I made an honest mistake and I look forward to playing in 2027 on the PGA Tour Champions,” said Gogel in the statement.",
+      "Gogel is the third golfer to be suspended for a gambling-related integrity violation since the US Supreme Court’s historic decision on sports betting in 2018. In October 2023, the Tour suspended Korn Ferry Tour golfer Vince India for placing wagers on PGA Tour events that did not include any tournaments he took part in. The suspension prevented India from competing in the last stages of the PGA Tour Q-School event that December.",
+      "On the same day, the Tour also suspended Jake Staiano, another Korn golfer, for a similar infraction. Staiano appeared in 16 events in 2025 on the PGA Tour Americas, with one Top 10 finish."
+    ]
+  }
+}

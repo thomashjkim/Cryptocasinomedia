@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wsop-patch-wars-how-pokers-new-owners-decide-which-rivals-get-seen-on-tv-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wsop-patch-wars-how-pokers-new-owners-decide-which-rivals-get-seen-on-tv-2026/data.json",
+  "title": "WSOP Patch Wars: How Poker’s New Owners Decide Which Rivals Get Seen on TV — CryptoCasinoMedia",
+  "description": "As the World Series of Poker Main Event final table begins today, Monday, August 3, all eyes are on the cards… and the players’ patches. Here’s why. WSOP under GGPoker’s ownership introduced a secret approval process for sponsor logos, and the brands shut out ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/wsop-patch-wars.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wsop-patch-wars-how-pokers-new-owners-decide-which-rivals-get-seen-on-tv-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "WSOP Patch Wars: How Poker’s New Owners Decide Which Rivals Get Seen on TV",
+        "description": "As the World Series of Poker Main Event final table begins today, Monday, August 3, all eyes are on the cards… and the players’ patches. Here’s why. WSOP under GGPoker’s ownership introduced a secret approval process for sponsor logos, and the brands shut out ",
+        "datePublished": "2026-08-03T15:46:10Z",
+        "dateModified": "2026-08-03T15:46:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wsop-patch-wars-how-pokers-new-owners-decide-which-rivals-get-seen-on-tv-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/wsop-patch-wars.jpg?v=3",
+          "caption": "WSOP Patch Wars: How Poker’s New Owners Decide Which Rivals Get Seen on TV",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "As the World Series of Poker Main Event final table begins today, Monday, August 3, all eyes are on the cards… and the players’ patches. Here’s why. WSOP under GGPoker ’s ownership introduced a secret approval process for sponsor logos, and the brands shut out are the ones competing with its owner. The company at the top of the chain is registered in the British Virgin Islands, and nobody will say who owns it. Gambling Insider is publishing today the first in-depth investigation into the ‘WSOP Patch Wars’ and the motives that may be informing the decision-making. On July 6, midway through a tournament at the World Series of Poker (WSOP) in Las Vegas, a recreational player known online as Uncle Ron was interrupted at the table by a member of floor staff. His offense wasn’t slow play or bad language. It was the patches on his clothing. “Floor gentleman said I had to cover them up more,” he posted. “I’m trying to play poker!” Floor gentleman said I had to cover them up more. Im trying to play poker! pic.twitter.com/YXBP5SRtWC",
+        "dateline": "2026-08-03 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As the World Series of Poker Main Event final table begins today, Monday, August 3, all eyes are on the cards… and the players’ patches. Here’s why."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WSOP under GGPoker ’s ownership introduced a secret approval process for sponsor logos, and the brands shut out are the ones competing with its owner. The company at the top of the chain is registered in the British Virgin Islands, and nobody will say who owns it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "WSOP Patch Wars: How Poker’s New Owners Decide Which Rivals Get Seen on TV",
+            "item": "https://cryptocasinomedia.com/press-releases/wsop-patch-wars-how-pokers-new-owners-decide-which-rivals-get-seen-on-tv-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-10169346",
+    "slug": "wsop-patch-wars-how-pokers-new-owners-decide-which-rivals-get-seen-on-tv-2026",
+    "title": "WSOP Patch Wars: How Poker’s New Owners Decide Which Rivals Get Seen on TV",
+    "publishedAt": "2026-08-03T15:46:10Z",
+    "modifiedAt": "2026-08-03T15:46:10Z",
+    "dateline": "2026-08-03 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/181523/wsop-patch-wars-how-pokers-new-owners-decide-which-rivals-get-seen-on-tv",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/wsop-patch-wars.jpg?v=3",
+    "excerpt": "As the World Series of Poker Main Event final table begins today, Monday, August 3, all eyes are on the cards… and the players’ patches. Here’s why. WSOP under GGPoker’s ownership introduced a secret approval process for sponsor logos, and the brands shut out ",
+    "lede": "As the World Series of Poker Main Event final table begins today, Monday, August 3, all eyes are on the cards… and the players’ patches. Here’s why.",
+    "body": [
+      "As the World Series of Poker Main Event final table begins today, Monday, August 3, all eyes are on the cards… and the players’ patches. Here’s why.",
+      "WSOP under GGPoker ’s ownership introduced a secret approval process for sponsor logos, and the brands shut out are the ones competing with its owner. The company at the top of the chain is registered in the British Virgin Islands, and nobody will say who owns it.",
+      "Gambling Insider is publishing today the first in-depth investigation into the ‘WSOP Patch Wars’ and the motives that may be informing the decision-making.",
+      "On July 6, midway through a tournament at the World Series of Poker (WSOP) in Las Vegas, a recreational player known online as Uncle Ron was interrupted at the table by a member of floor staff. His offense wasn’t slow play or bad language.",
+      "It was the patches on his clothing. “Floor gentleman said I had to cover them up more,” he posted. “I’m trying to play poker!”",
+      "Floor gentleman said I had to cover them up more. Im trying to play poker! pic.twitter.com/YXBP5SRtWC"
+    ]
+  }
+}

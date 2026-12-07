@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/eu-gambling-ad-report-brings-more-scrutiny-for-meta-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/eu-gambling-ad-report-brings-more-scrutiny-for-meta-2026/data.json",
+  "title": "EU gambling ad report brings more scrutiny for Meta — CryptoCasinoMedia",
+  "description": "Dutch iGaming trade body VNLOK is intensifying its scrutiny of Meta and similar Big Tech companies in light of a new European Commission (EC) study that identifies potential shortcomings of how advertisers are being verified. The research identified a total of",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/12/European-Commission.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/eu-gambling-ad-report-brings-more-scrutiny-for-meta-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EU gambling ad report brings more scrutiny for Meta",
+        "description": "Dutch iGaming trade body VNLOK is intensifying its scrutiny of Meta and similar Big Tech companies in light of a new European Commission (EC) study that identifies potential shortcomings of how advertisers are being verified. The research identified a total of",
+        "datePublished": "2026-11-02T16:53:28Z",
+        "dateModified": "2026-11-02T16:53:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/eu-gambling-ad-report-brings-more-scrutiny-for-meta-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/12/European-Commission.jpg?v=3",
+          "caption": "EU gambling ad report brings more scrutiny for Meta",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Dutch iGaming trade body VNLOK is intensifying its scrutiny of Meta and similar Big Tech companies in light of a new European Commission (EC) study that identifies potential shortcomings of how advertisers are being verified. The research identified a total of six fields being used by criminals to conduct online fraud through marketing campaigns, one of which is online gambling, alongside investments, romance, personal health and others. Commissioned by the EC and conducted by Open Evidence and Spark Legal , the goal of the study was to identify common vulnerabilities in Europe’s band inform future Brussels-led efforts to mitigate them. Relative to online gambling, the findings revealed that Big Tech platforms like Meta have allowed operators to advertise in markets where they are not licensed to offer gambling services. “Ad systems let unlicensed operators target users with no valid local licence; fake apps placed on legitimate app stores,” the report said. In light of the prominence of illegal gambling adverts flooding the digital space, Google recently updated its key certification policies for all gambling and games advertisers that “must demonstrate good policy health” and “strong record of compliance before becoming eligible for certification” in individual jurisdictions.",
+        "dateline": "2026-11-02 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dutch iGaming trade body VNLOK is intensifying its scrutiny of Meta and similar Big Tech companies in light of a new European Commission (EC) study that identifies potential shortcomings of how advertisers are being verified."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The research identified a total of six fields being used by criminals to conduct online fraud through marketing campaigns, one of which is online gambling, alongside investments, romance, personal health and others."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EU gambling ad report brings more scrutiny for Meta",
+            "item": "https://cryptocasinomedia.com/press-releases/eu-gambling-ad-report-brings-more-scrutiny-for-meta-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37308238",
+    "slug": "eu-gambling-ad-report-brings-more-scrutiny-for-meta-2026",
+    "title": "EU gambling ad report brings more scrutiny for Meta",
+    "publishedAt": "2026-11-02T16:53:28Z",
+    "modifiedAt": "2026-11-02T16:53:28Z",
+    "dateline": "2026-11-02 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/11/02/meta-eu-gambling-ads/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/12/European-Commission.jpg?v=3",
+    "excerpt": "Dutch iGaming trade body VNLOK is intensifying its scrutiny of Meta and similar Big Tech companies in light of a new European Commission (EC) study that identifies potential shortcomings of how advertisers are being verified. The research identified a total of",
+    "lede": "Dutch iGaming trade body VNLOK is intensifying its scrutiny of Meta and similar Big Tech companies in light of a new European Commission (EC) study that identifies potential shortcomings of how advertisers are being verified.",
+    "body": [
+      "Dutch iGaming trade body VNLOK is intensifying its scrutiny of Meta and similar Big Tech companies in light of a new European Commission (EC) study that identifies potential shortcomings of how advertisers are being verified.",
+      "The research identified a total of six fields being used by criminals to conduct online fraud through marketing campaigns, one of which is online gambling, alongside investments, romance, personal health and others.",
+      "Commissioned by the EC and conducted by Open Evidence and Spark Legal , the goal of the study was to identify common vulnerabilities in Europe’s band inform future Brussels-led efforts to mitigate them.",
+      "Relative to online gambling, the findings revealed that Big Tech platforms like Meta have allowed operators to advertise in markets where they are not licensed to offer gambling services.",
+      "“Ad systems let unlicensed operators target users with no valid local licence; fake apps placed on legitimate app stores,” the report said.",
+      "In light of the prominence of illegal gambling adverts flooding the digital space, Google recently updated its key certification policies for all gambling and games advertisers that “must demonstrate good policy health” and “strong record of compliance before becoming eligible for certification” in individual jurisdictions."
+    ]
+  }
+}

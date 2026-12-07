@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-york-attorney-general-sues-polymarket-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-attorney-general-sues-polymarket-2026/data.json",
+  "title": "New York attorney general sues Polymarket — CryptoCasinoMedia",
+  "description": "The suit accuses Polymarket of illegally marketing sports betting to New Yorkers for over a year.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/b242915d-e374-4472-8741-87929050f2a5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-york-attorney-general-sues-polymarket-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New York attorney general sues Polymarket",
+        "description": "The suit accuses Polymarket of illegally marketing sports betting to New Yorkers for over a year.",
+        "datePublished": "2026-09-24T19:15:53Z",
+        "dateModified": "2026-09-24T19:15:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-york-attorney-general-sues-polymarket-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/b242915d-e374-4472-8741-87929050f2a5.jpg?v=3",
+          "caption": "New York attorney general sues Polymarket",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The suit accuses Polymarket of illegally marketing sports betting to New Yorkers for over a year. US.- New York Attorney General Letitia James and Governor Kathy Hochul have filed a lawsuit against Polymarket, accusing the prediction market operator of running an unlicensed gambling business in the state. The action, announced on September 24, seeks to prevent Polymarket from operating in New York and comes as state and federal authorities continue to disagree over the regulation of event contracts. The lawsuit alleges that Polymarket’s contracts meet New York’s legal definition of gambling because users wager money on uncertain outcomes that are outside their control or depend on chance. According to the state, the company has not obtained a licence from the New York State Gaming Commission and does not meet the requirements imposed on licensed gambling operators. The state also alleges that the platform allows people aged 18 to 20 to participate, while New York requires customers to be at least 21 to place mobile sports wagers. New York is seeking a court order to stop the alleged activity, along with fines, the forfeiture of Polymarket’s gains and restitution for users. Polymarket has disputed the claims and said it will defend its users and platform. Chief Legal Officer Neal Kumar said James’ office was repeating arguments used in its legal action against Kalshi , which commenced in July. The case comes amid a dispute over whether prediction market contracts should be treated as gambling or financial products. The Commodity Futures Trading Commission has maintained that federally regulated event contracts fall within its jurisdiction, while states argued that some event contract are essentially gambling and therefore fall under state law.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The suit accuses Polymarket of illegally marketing sports betting to New Yorkers for over a year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- New York Attorney General Letitia James and Governor Kathy Hochul have filed a lawsuit against Polymarket, accusing the prediction market operator of running an unlicensed gambling business in the state. The action, announced on September 24, seeks to prevent Polymarket from operating in New York and comes as state and federal authorities continue to disagree over the regulation of event contracts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New York attorney general sues Polymarket",
+            "item": "https://cryptocasinomedia.com/press-releases/new-york-attorney-general-sues-polymarket-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59135088",
+    "slug": "new-york-attorney-general-sues-polymarket-2026",
+    "title": "New York attorney general sues Polymarket",
+    "publishedAt": "2026-09-24T19:15:53Z",
+    "modifiedAt": "2026-09-24T19:15:53Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/polymarket-new-york-gambling-lawsuit",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/b242915d-e374-4472-8741-87929050f2a5.jpg?v=3",
+    "excerpt": "The suit accuses Polymarket of illegally marketing sports betting to New Yorkers for over a year.",
+    "lede": "The suit accuses Polymarket of illegally marketing sports betting to New Yorkers for over a year.",
+    "body": [
+      "The suit accuses Polymarket of illegally marketing sports betting to New Yorkers for over a year.",
+      "US.- New York Attorney General Letitia James and Governor Kathy Hochul have filed a lawsuit against Polymarket, accusing the prediction market operator of running an unlicensed gambling business in the state. The action, announced on September 24, seeks to prevent Polymarket from operating in New York and comes as state and federal authorities continue to disagree over the regulation of event contracts.",
+      "The lawsuit alleges that Polymarket’s contracts meet New York’s legal definition of gambling because users wager money on uncertain outcomes that are outside their control or depend on chance. According to the state, the company has not obtained a licence from the New York State Gaming Commission and does not meet the requirements imposed on licensed gambling operators.",
+      "The state also alleges that the platform allows people aged 18 to 20 to participate, while New York requires customers to be at least 21 to place mobile sports wagers. New York is seeking a court order to stop the alleged activity, along with fines, the forfeiture of Polymarket’s gains and restitution for users.",
+      "Polymarket has disputed the claims and said it will defend its users and platform. Chief Legal Officer Neal Kumar said James’ office was repeating arguments used in its legal action against Kalshi , which commenced in July.",
+      "The case comes amid a dispute over whether prediction market contracts should be treated as gambling or financial products. The Commodity Futures Trading Commission has maintained that federally regulated event contracts fall within its jurisdiction, while states argued that some event contract are essentially gambling and therefore fall under state law."
+    ]
+  }
+}

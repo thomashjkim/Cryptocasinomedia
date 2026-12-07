@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/data.json",
+  "title": "Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets — CryptoCasinoMedia",
+  "description": "Commissioners to reconsider NCAA request in September. Hoosier bettors can still wager on college player prop bets, at least for the next three months. That’s after the Indiana Gaming Commission voted Thursday to table a request made by the NCAA to ban the wag",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/Hoosier-flag_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets",
+        "description": "Commissioners to reconsider NCAA request in September. Hoosier bettors can still wager on college player prop bets, at least for the next three months. That’s after the Indiana Gaming Commission voted Thursday to table a request made by the NCAA to ban the wag",
+        "datePublished": "2026-06-26T21:20:38Z",
+        "dateModified": "2026-06-26T21:20:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/Hoosier-flag_1200.jpg?v=3",
+          "caption": "Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Commissioners to reconsider NCAA request in September . Hoosier bettors can still wager on college player prop bets, at least for the next three months. That’s after the Indiana Gaming Commission voted Thursday to table a request made by the NCAA to ban the wagers it says lead to threats toward student-athletes. The commission, which was without its chairman and introduced two new members to the panel during its quarterly meeting in Indianapolis, will take up the issue again when it meets in September. “We want a safe and prosperous ecosystem, and I don’t know yet how to do that, how to fairly balance compliance and commerce in this particular instance,” said B.R. Lane , who was appointed by Gov. Mike Braun last month. Lane, whose background includes serving as the director of the Illinois Lottery and working as a compliance executive for IGT, said she wanted to talk to gaming regulators in other states before proceeding. The next meeting will take place on Sept. 24 in Indianapolis.",
+        "dateline": "2026-06-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commissioners to reconsider NCAA request in September ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hoosier bettors can still wager on college player prop bets, at least for the next three months. That’s after the Indiana Gaming Commission voted Thursday to table a request made by the NCAA to ban the wagers it says lead to threats toward student-athletes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets",
+            "item": "https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58257391",
+    "slug": "indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026",
+    "title": "Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets",
+    "publishedAt": "2026-06-26T21:20:38Z",
+    "modifiedAt": "2026-06-26T21:20:38Z",
+    "dateline": "2026-06-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168723/indiana-college-player-prop-ban-tabled",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/Hoosier-flag_1200.jpg?v=3",
+    "excerpt": "Commissioners to reconsider NCAA request in September. Hoosier bettors can still wager on college player prop bets, at least for the next three months. That’s after the Indiana Gaming Commission voted Thursday to table a request made by the NCAA to ban the wag",
+    "lede": "Commissioners to reconsider NCAA request in September .",
+    "body": [
+      "Commissioners to reconsider NCAA request in September .",
+      "Hoosier bettors can still wager on college player prop bets, at least for the next three months. That’s after the Indiana Gaming Commission voted Thursday to table a request made by the NCAA to ban the wagers it says lead to threats toward student-athletes.",
+      "The commission, which was without its chairman and introduced two new members to the panel during its quarterly meeting in Indianapolis, will take up the issue again when it meets in September.",
+      "“We want a safe and prosperous ecosystem, and I don’t know yet how to do that, how to fairly balance compliance and commerce in this particular instance,” said B.R. Lane , who was appointed by Gov. Mike Braun last month.",
+      "Lane, whose background includes serving as the director of the Illinois Lottery and working as a compliance executive for IGT, said she wanted to talk to gaming regulators in other states before proceeding.",
+      "The next meeting will take place on Sept. 24 in Indianapolis."
+    ]
+  }
+}

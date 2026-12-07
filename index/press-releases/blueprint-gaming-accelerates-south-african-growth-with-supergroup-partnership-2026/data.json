@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/data.json",
+  "title": "Blueprint Gaming accelerates South African growth with Supergroup partnership — CryptoCasinoMedia",
+  "description": "Megaways, Cash Strike and licensed hits go live on Betway and JackpotCity, with more high-profile games to follow.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Blueprint-Gaming-Supergroup.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Blueprint Gaming accelerates South African growth with Supergroup partnership",
+        "description": "Megaways, Cash Strike and licensed hits go live on Betway and JackpotCity, with more high-profile games to follow.",
+        "datePublished": "2026-10-20T11:00:55Z",
+        "dateModified": "2026-10-20T11:00:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Blueprint-Gaming-Supergroup.jpg?v=3",
+          "caption": "Blueprint Gaming accelerates South African growth with Supergroup partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Megaways, Cash Strike and licensed hits go live on Betway and JackpotCity, with more high-profile games to follow. Press release.- Blueprint Gaming has strengthened its presence in South Africa with a new partnership with Supergroup brands Betway and JackpotCity , bringing a broad selection of internationally recognised slot content to players nationwide. Building on its market entry, the agreement marks an important step in Blueprint’s long-term South Africa strategy, giving a new swathe of customers access to a comprehensive selection of the studio’s established, high-performing titles. Under the partnership, Blueprint’s industry-renowned Megaways and Cash Strike titles will be available, alongside its growing collection of IP-led releases, including ted and the hit recent release, Game of Thrones , with other high-profile games to follow as the rollout progresses. South Africa remains one of the continent’s most established gaming markets, supported by a robust regulatory environment, a strong betting heritage, and continued growth in digital engagement. With online casino offering significant long-term potential, the market gives leading content providers more opportunities to establish and deepen their presence. The partnership with Supergroup, a regional leader in betting and gaming, gives Blueprint an important platform to scale further in South Africa.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Megaways, Cash Strike and licensed hits go live on Betway and JackpotCity, with more high-profile games to follow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Blueprint Gaming has strengthened its presence in South Africa with a new partnership with Supergroup brands Betway and JackpotCity , bringing a broad selection of internationally recognised slot content to players nationwide."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blueprint Gaming accelerates South African growth with Supergroup partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8606536",
+    "slug": "blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026",
+    "title": "Blueprint Gaming accelerates South African growth with Supergroup partnership",
+    "publishedAt": "2026-10-20T11:00:55Z",
+    "modifiedAt": "2026-10-20T11:00:55Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/blueprint-gaming-supergroup-south-africa-partnership",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Blueprint-Gaming-Supergroup.jpg?v=3",
+    "excerpt": "Megaways, Cash Strike and licensed hits go live on Betway and JackpotCity, with more high-profile games to follow.",
+    "lede": "Megaways, Cash Strike and licensed hits go live on Betway and JackpotCity, with more high-profile games to follow.",
+    "body": [
+      "Megaways, Cash Strike and licensed hits go live on Betway and JackpotCity, with more high-profile games to follow.",
+      "Press release.- Blueprint Gaming has strengthened its presence in South Africa with a new partnership with Supergroup brands Betway and JackpotCity , bringing a broad selection of internationally recognised slot content to players nationwide.",
+      "Building on its market entry, the agreement marks an important step in Blueprint’s long-term South Africa strategy, giving a new swathe of customers access to a comprehensive selection of the studio’s established, high-performing titles.",
+      "Under the partnership, Blueprint’s industry-renowned Megaways and Cash Strike titles will be available, alongside its growing collection of IP-led releases, including ted and the hit recent release, Game of Thrones , with other high-profile games to follow as the rollout progresses.",
+      "South Africa remains one of the continent’s most established gaming markets, supported by a robust regulatory environment, a strong betting heritage, and continued growth in digital engagement. With online casino offering significant long-term potential, the market gives leading content providers more opportunities to establish and deepen their presence.",
+      "The partnership with Supergroup, a regional leader in betting and gaming, gives Blueprint an important platform to scale further in South Africa."
+    ]
+  }
+}

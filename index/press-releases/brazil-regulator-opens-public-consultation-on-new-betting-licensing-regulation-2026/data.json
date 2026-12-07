@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-regulator-opens-public-consultation-on-new-betting-licensing-regulation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-regulator-opens-public-consultation-on-new-betting-licensing-regulation-2026/data.json",
+  "title": "Brazil regulator opens public consultation on new betting licensing regulations — CryptoCasinoMedia",
+  "description": "The Secretariat of Prizes and Bets (SPA) is seeking contributions that will guide the drafting of a regulation revising the licensing procedure for betting operators.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/spa-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-regulator-opens-public-consultation-on-new-betting-licensing-regulation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil regulator opens public consultation on new betting licensing regulations",
+        "description": "The Secretariat of Prizes and Bets (SPA) is seeking contributions that will guide the drafting of a regulation revising the licensing procedure for betting operators.",
+        "datePublished": "2026-07-24T09:32:09Z",
+        "dateModified": "2026-07-24T09:32:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-regulator-opens-public-consultation-on-new-betting-licensing-regulation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/spa-1.jpg?v=3",
+          "caption": "Brazil regulator opens public consultation on new betting licensing regulations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The SPA, the regulator of betting in Brazil, published Public Consultation Notice No. 3/2026 on Wednesday as it seeks to improve the regulations on betting licensing. It provides for public consultation to obtain contributions and information to prepare a decree that will establish new rules for authorising the operation of bets in Brazil. The measure is part of the SPA Regulatory Agenda , established by Ordinance No. 817 in April 2025. It anticipated a review of the authorisation procedure for betting operators during the first quarter of this year. Only now has the SPA put the consultation online for such a review. The public consultation aims to improve the authorisation request procedure, as outlined in SPA/MF Ordinance No. 827/2024 . The SPA will incorporate lessons learned from the first authorisation cycle into the document. Ordinance 827 regulated articles of the betting laws regarding the rules and conditions for obtaining authorisation to operate betting establishments. Now, the SPA has opened a consultation to gather contributions and information that will support the government in revising the ordinance with rules for authorising the operation of sports betting and online games.",
+        "dateline": "2026-07-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The SPA, the regulator of betting in Brazil, published Public Consultation Notice No. 3/2026 on Wednesday as it seeks to improve the regulations on betting licensing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It provides for public consultation to obtain contributions and information to prepare a decree that will establish new rules for authorising the operation of bets in Brazil."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil regulator opens public consultation on new betting licensing regulations",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-regulator-opens-public-consultation-on-new-betting-licensing-regulation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87102994",
+    "slug": "brazil-regulator-opens-public-consultation-on-new-betting-licensing-regulation-2026",
+    "title": "Brazil regulator opens public consultation on new betting licensing regulations",
+    "publishedAt": "2026-07-24T09:32:09Z",
+    "modifiedAt": "2026-07-24T09:32:09Z",
+    "dateline": "2026-07-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/brazil-regulator-public-consultation-new-betting-licensing-regulations/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/spa-1.jpg?v=3",
+    "excerpt": "The Secretariat of Prizes and Bets (SPA) is seeking contributions that will guide the drafting of a regulation revising the licensing procedure for betting operators.",
+    "lede": "The SPA, the regulator of betting in Brazil, published Public Consultation Notice No. 3/2026 on Wednesday as it seeks to improve the regulations on betting licensing.",
+    "body": [
+      "The SPA, the regulator of betting in Brazil, published Public Consultation Notice No. 3/2026 on Wednesday as it seeks to improve the regulations on betting licensing.",
+      "It provides for public consultation to obtain contributions and information to prepare a decree that will establish new rules for authorising the operation of bets in Brazil.",
+      "The measure is part of the SPA Regulatory Agenda , established by Ordinance No. 817 in April 2025. It anticipated a review of the authorisation procedure for betting operators during the first quarter of this year.",
+      "Only now has the SPA put the consultation online for such a review.",
+      "The public consultation aims to improve the authorisation request procedure, as outlined in SPA/MF Ordinance No. 827/2024 . The SPA will incorporate lessons learned from the first authorisation cycle into the document. Ordinance 827 regulated articles of the betting laws regarding the rules and conditions for obtaining authorisation to operate betting establishments.",
+      "Now, the SPA has opened a consultation to gather contributions and information that will support the government in revising the ordinance with rules for authorising the operation of sports betting and online games."
+    ]
+  }
+}

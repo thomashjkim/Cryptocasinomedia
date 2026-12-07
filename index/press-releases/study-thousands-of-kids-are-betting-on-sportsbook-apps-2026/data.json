@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/study-thousands-of-kids-are-betting-on-sportsbook-apps-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/study-thousands-of-kids-are-betting-on-sportsbook-apps-2026/data.json",
+  "title": "Study: Thousands of Kids Are Betting on Sportsbook Apps — CryptoCasinoMedia",
+  "description": "Underage users by the droves are finding ways to bet on sports, a USA Today study finds. Online sportsbooks in the US are uncovering thousands of underage gamblers each year using sophisticated investigative methods. Other times, parents report their children’",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/draftkings-apps-on-iphone.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/study-thousands-of-kids-are-betting-on-sportsbook-apps-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Study: Thousands of Kids Are Betting on Sportsbook Apps",
+        "description": "Underage users by the droves are finding ways to bet on sports, a USA Today study finds. Online sportsbooks in the US are uncovering thousands of underage gamblers each year using sophisticated investigative methods. Other times, parents report their children’",
+        "datePublished": "2026-02-05T13:23:12Z",
+        "dateModified": "2026-02-05T13:23:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/study-thousands-of-kids-are-betting-on-sportsbook-apps-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/draftkings-apps-on-iphone.jpg?v=3",
+          "caption": "Study: Thousands of Kids Are Betting on Sportsbook Apps",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Underage users by the droves are finding ways to bet on sports, a USA Today study finds. Online sportsbooks in the US are uncovering thousands of underage gamblers each year using sophisticated investigative methods. Other times, parents report their children’s illegal bets to operators. Companies like FanDuel and DraftKings are tracking phones through third-party geolocation vendors to verify a user’s location and identity and flagging bank accounts that appear to belong to minors. Kids have also been able to bet using their parents’ or a relative’s sportsbook account, while others are even committing more serious forms of fraud, like using stolen identities. A USA TODAY analysis of “suspected fraud reports” filed with regulators in 10 states found that minors caught betting illegally are typically banned from an app. The report comes as sports betting companies face criticism for marketing to underage kids. DFS contests, for example, are open to players as young as 18. DraftKings and FanDuel have both faced class-action lawsuits alleging their age-verification guardrails are insufficient.",
+        "dateline": "2026-02-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Underage users by the droves are finding ways to bet on sports, a USA Today study finds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Online sportsbooks in the US are uncovering thousands of underage gamblers each year using sophisticated investigative methods. Other times, parents report their children’s illegal bets to operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Study: Thousands of Kids Are Betting on Sportsbook Apps",
+            "item": "https://cryptocasinomedia.com/press-releases/study-thousands-of-kids-are-betting-on-sportsbook-apps-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20758235",
+    "slug": "study-thousands-of-kids-are-betting-on-sportsbook-apps-2026",
+    "title": "Study: Thousands of Kids Are Betting on Sportsbook Apps",
+    "publishedAt": "2026-02-05T13:23:12Z",
+    "modifiedAt": "2026-02-05T13:23:12Z",
+    "dateline": "2026-02-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/109301/study-thousands-of-kids-are-betting-on-sportsbook-apps",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/draftkings-apps-on-iphone.jpg?v=3",
+    "excerpt": "Underage users by the droves are finding ways to bet on sports, a USA Today study finds. Online sportsbooks in the US are uncovering thousands of underage gamblers each year using sophisticated investigative methods. Other times, parents report their children’",
+    "lede": "Underage users by the droves are finding ways to bet on sports, a USA Today study finds.",
+    "body": [
+      "Underage users by the droves are finding ways to bet on sports, a USA Today study finds.",
+      "Online sportsbooks in the US are uncovering thousands of underage gamblers each year using sophisticated investigative methods. Other times, parents report their children’s illegal bets to operators.",
+      "Companies like FanDuel and DraftKings are tracking phones through third-party geolocation vendors to verify a user’s location and identity and flagging bank accounts that appear to belong to minors.",
+      "Kids have also been able to bet using their parents’ or a relative’s sportsbook account, while others are even committing more serious forms of fraud, like using stolen identities.",
+      "A USA TODAY analysis of “suspected fraud reports” filed with regulators in 10 states found that minors caught betting illegally are typically banned from an app.",
+      "The report comes as sports betting companies face criticism for marketing to underage kids. DFS contests, for example, are open to players as young as 18. DraftKings and FanDuel have both faced class-action lawsuits alleging their age-verification guardrails are insufficient."
+    ]
+  }
+}

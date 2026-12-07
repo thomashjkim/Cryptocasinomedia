@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/data.json",
+  "title": "Read the full Spectrum Gaming Group report, published in the latest twist in Playtech vs Evolution saga — CryptoCasinoMedia",
+  "description": "Read the Spectrum Gaming Group report, which sits at the heart of the ongoing dispute between Evolution and Playtech, below in full on iGB.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/spectrum-report-img.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Read the full Spectrum Gaming Group report, published in the latest twist in Playtech vs Evolution saga",
+        "description": "Read the Spectrum Gaming Group report, which sits at the heart of the ongoing dispute between Evolution and Playtech, below in full on iGB.",
+        "datePublished": "2026-09-10T08:52:34Z",
+        "dateModified": "2026-09-10T08:52:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/spectrum-report-img.png?v=3",
+          "caption": "Read the full Spectrum Gaming Group report, published in the latest twist in Playtech vs Evolution saga",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Spectrum Gaming Group’s 2022 report, which sits at the heart of the long-running dispute between the major games suppliers, has been unsealed as part of Evolution’s legal case against Black Cube. Black Cube, an intelligence firm hired by Playtech in 2020 to look into alleged illegal behaviour at its rival Evolution, released a divisive report into Evolution’s actions. Evolution denied and refuted much of its findings. Evolution then commissioned Spectrum Gaming Group to produce a report on its actions and the validity of the Black Cube report. Produced in 2022, the report has long been subject to confidentiality despite Evolution claiming the report exonerated the company. Playtech on Wednesday published a statement highlighting what it claimed were compliance failures at Evolution, written into the Spectrum report. Within the report, Spectrum alleged “concerns around the availability of Evolution’s games in certain prohibited markets, the regulatory implications of its practices, and the lack of proactive monitoring of its customers”. However the report confirms that Spectrum did not believe Evolution had engaged in any illegal practices.",
+        "dateline": "2026-09-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spectrum Gaming Group’s 2022 report, which sits at the heart of the long-running dispute between the major games suppliers, has been unsealed as part of Evolution’s legal case against Black Cube."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Black Cube, an intelligence firm hired by Playtech in 2020 to look into alleged illegal behaviour at its rival Evolution, released a divisive report into Evolution’s actions. Evolution denied and refuted much of its findings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Read the full Spectrum Gaming Group report, published in the latest twist in Playtech vs Evolution saga",
+            "item": "https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65844535",
+    "slug": "read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026",
+    "title": "Read the full Spectrum Gaming Group report, published in the latest twist in Playtech vs Evolution saga",
+    "publishedAt": "2026-09-10T08:52:34Z",
+    "modifiedAt": "2026-09-10T08:52:34Z",
+    "dateline": "2026-09-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/legal/read-the-full-spectrum-gaming-group-report/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/spectrum-report-img.png?v=3",
+    "excerpt": "Read the Spectrum Gaming Group report, which sits at the heart of the ongoing dispute between Evolution and Playtech, below in full on iGB.",
+    "lede": "Spectrum Gaming Group’s 2022 report, which sits at the heart of the long-running dispute between the major games suppliers, has been unsealed as part of Evolution’s legal case against Black Cube.",
+    "body": [
+      "Spectrum Gaming Group’s 2022 report, which sits at the heart of the long-running dispute between the major games suppliers, has been unsealed as part of Evolution’s legal case against Black Cube.",
+      "Black Cube, an intelligence firm hired by Playtech in 2020 to look into alleged illegal behaviour at its rival Evolution, released a divisive report into Evolution’s actions. Evolution denied and refuted much of its findings.",
+      "Evolution then commissioned Spectrum Gaming Group to produce a report on its actions and the validity of the Black Cube report. Produced in 2022, the report has long been subject to confidentiality despite Evolution claiming the report exonerated the company.",
+      "Playtech on Wednesday published a statement highlighting what it claimed were compliance failures at Evolution, written into the Spectrum report.",
+      "Within the report, Spectrum alleged “concerns around the availability of Evolution’s games in certain prohibited markets, the regulatory implications of its practices, and the lack of proactive monitoring of its customers”.",
+      "However the report confirms that Spectrum did not believe Evolution had engaged in any illegal practices."
+    ]
+  }
+}

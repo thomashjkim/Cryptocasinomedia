@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-to-divest-20-of-its-cee-business-with-full-exit-planned-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-to-divest-20-of-its-cee-business-with-full-exit-planned-2026/data.json",
+  "title": "Entain to divest 20% of its CEE business with full exit planned — CryptoCasinoMedia",
+  "description": "Entain plans to unlock shareholder value through a gradual exit from its Polish and Croatian businesses.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/03/2WP2HMG_Entain-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-to-divest-20-of-its-cee-business-with-full-exit-planned-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain to divest 20% of its CEE business with full exit planned",
+        "description": "Entain plans to unlock shareholder value through a gradual exit from its Polish and Croatian businesses.",
+        "datePublished": "2026-06-25T13:20:13Z",
+        "dateModified": "2026-06-25T13:20:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-to-divest-20-of-its-cee-business-with-full-exit-planned-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/03/2WP2HMG_Entain-scaled.jpg?v=3",
+          "caption": "Entain to divest 20% of its CEE business with full exit planned",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Entain has agreed to sell a 20% stake in its CEE business, marking the first step in a planned full exit. On Thursday, Entain made the announcement that it had agreed to sell a 20% interest in Entain CEE to EMMA Capital, its joint venture partner. The deal features a €395 million ($448.6 million) payment on the completion of the deal, plus an additional payment in early 2027 to reflect Entain CEE’s FY26 performance. The total cash consideration is approximately €425 million, implying an enterprise value of €2.1 billion for Entain CEE. Entain will utilise the net proceeds to reduce its outstanding debt. The deal to sell the 20% stake is expected to be completed in Q4 2026, subject to regulatory approvals. Following the conclusion of the deal, Entain’s shareholding will drop from 67.5% to 47.5%, while EMMA Capital’s will increase from 22.5% to 47.5%. The remaining 10% will stay with the Juroszek family.",
+        "dateline": "2026-06-25 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain has agreed to sell a 20% stake in its CEE business, marking the first step in a planned full exit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Thursday, Entain made the announcement that it had agreed to sell a 20% interest in Entain CEE to EMMA Capital, its joint venture partner."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain to divest 20% of its CEE business with full exit planned",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-to-divest-20-of-its-cee-business-with-full-exit-planned-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42530736",
+    "slug": "entain-to-divest-20-of-its-cee-business-with-full-exit-planned-2026",
+    "title": "Entain to divest 20% of its CEE business with full exit planned",
+    "publishedAt": "2026-06-25T13:20:13Z",
+    "modifiedAt": "2026-06-25T13:20:13Z",
+    "dateline": "2026-06-25 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/entain-to-divest-20-of-its-cee-business-with-full-exit-planned/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/03/2WP2HMG_Entain-scaled.jpg?v=3",
+    "excerpt": "Entain plans to unlock shareholder value through a gradual exit from its Polish and Croatian businesses.",
+    "lede": "Entain has agreed to sell a 20% stake in its CEE business, marking the first step in a planned full exit.",
+    "body": [
+      "Entain has agreed to sell a 20% stake in its CEE business, marking the first step in a planned full exit.",
+      "On Thursday, Entain made the announcement that it had agreed to sell a 20% interest in Entain CEE to EMMA Capital, its joint venture partner.",
+      "The deal features a €395 million ($448.6 million) payment on the completion of the deal, plus an additional payment in early 2027 to reflect Entain CEE’s FY26 performance.",
+      "The total cash consideration is approximately €425 million, implying an enterprise value of €2.1 billion for Entain CEE. Entain will utilise the net proceeds to reduce its outstanding debt.",
+      "The deal to sell the 20% stake is expected to be completed in Q4 2026, subject to regulatory approvals.",
+      "Following the conclusion of the deal, Entain’s shareholding will drop from 67.5% to 47.5%, while EMMA Capital’s will increase from 22.5% to 47.5%. The remaining 10% will stay with the Juroszek family."
+    ]
+  }
+}

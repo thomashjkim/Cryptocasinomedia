@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/data.json",
+  "title": "Playtech: Public Spectrum Report corroborates key Black Cube findings — CryptoCasinoMedia",
+  "description": "Playtech has welcomed the publication of the full “highly anticipated Spectrum Report” amid its ongoing feud with rival supplier Evolution. The LSE-listed firm has argued that the document commissioned by Evolution to respond to Black Cube’s investigation corr",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/03/playtech.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Playtech: Public Spectrum Report corroborates key Black Cube findings",
+        "description": "Playtech has welcomed the publication of the full “highly anticipated Spectrum Report” amid its ongoing feud with rival supplier Evolution. The LSE-listed firm has argued that the document commissioned by Evolution to respond to Black Cube’s investigation corr",
+        "datePublished": "2026-09-09T12:12:23Z",
+        "dateModified": "2026-09-09T12:12:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/03/playtech.jpg?v=3",
+          "caption": "Playtech: Public Spectrum Report corroborates key Black Cube findings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Playtech has welcomed the publication of the full “highly anticipated Spectrum Report ” amid its ongoing feud with rival supplier Evolution . The LSE -listed firm has argued that the document commissioned by Evolution to respond to Black Cube ’s investigation corroborates several of the investigation’s key findings. Evolution had previously characterised the report as exonerating the company. According to Playtech, however, Spectrum specifically corroborated concerns raised by Black Cube around the availability of Evolution games in grey and black markets and the regulatory implications of its practices. Spectrum was also unable to confirm or refute a number of findings because Evolution did not provide information requested during the review. This included data that would have allowed Spectrum to establish whether gaming sessions took place in Iran, Syria and Sudan, as well as revenue reports for those jurisdictions. Playtech said the lack of information prevented Spectrum from completing key parts of its investigation and left questions around Evolution’s exposure to prohibited markets unresolved.",
+        "dateline": "2026-09-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Playtech has welcomed the publication of the full “highly anticipated Spectrum Report ” amid its ongoing feud with rival supplier Evolution ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The LSE -listed firm has argued that the document commissioned by Evolution to respond to Black Cube ’s investigation corroborates several of the investigation’s key findings. Evolution had previously characterised the report as exonerating the company."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Playtech: Public Spectrum Report corroborates key Black Cube findings",
+            "item": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66040815",
+    "slug": "playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026",
+    "title": "Playtech: Public Spectrum Report corroborates key Black Cube findings",
+    "publishedAt": "2026-09-09T12:12:23Z",
+    "modifiedAt": "2026-09-09T12:12:23Z",
+    "dateline": "2026-09-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/latestnews/2026/09/09/evolution-playtech-update/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/03/playtech.jpg?v=3",
+    "excerpt": "Playtech has welcomed the publication of the full “highly anticipated Spectrum Report” amid its ongoing feud with rival supplier Evolution. The LSE-listed firm has argued that the document commissioned by Evolution to respond to Black Cube’s investigation corr",
+    "lede": "Playtech has welcomed the publication of the full “highly anticipated Spectrum Report ” amid its ongoing feud with rival supplier Evolution .",
+    "body": [
+      "Playtech has welcomed the publication of the full “highly anticipated Spectrum Report ” amid its ongoing feud with rival supplier Evolution .",
+      "The LSE -listed firm has argued that the document commissioned by Evolution to respond to Black Cube ’s investigation corroborates several of the investigation’s key findings. Evolution had previously characterised the report as exonerating the company.",
+      "According to Playtech, however, Spectrum specifically corroborated concerns raised by Black Cube around the availability of Evolution games in grey and black markets and the regulatory implications of its practices.",
+      "Spectrum was also unable to confirm or refute a number of findings because Evolution did not provide information requested during the review.",
+      "This included data that would have allowed Spectrum to establish whether gaming sessions took place in Iran, Syria and Sudan, as well as revenue reports for those jurisdictions.",
+      "Playtech said the lack of information prevented Spectrum from completing key parts of its investigation and left questions around Evolution’s exposure to prohibited markets unresolved."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/california-casino-plans-on-hold-as-tribe-faces-legal-setback-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/california-casino-plans-on-hold-as-tribe-faces-legal-setback-2026/data.json",
+  "title": "California Casino Plans on Hold as Tribe Faces Legal Setback — CryptoCasinoMedia",
+  "description": "A plan to build a new casino in California’s Solano County has hit a snag after an unfavorable ruling from the Department of the Interior. The Scotts Valley Band of Pomo Indians hopes to build a 648,000-square-meter casino in Vallejo, at the intersection of In",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/California-Casino-Plans-on-Hold-as-Tribe-Faces-Legal-Setback.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/california-casino-plans-on-hold-as-tribe-faces-legal-setback-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "California Casino Plans on Hold as Tribe Faces Legal Setback",
+        "description": "A plan to build a new casino in California’s Solano County has hit a snag after an unfavorable ruling from the Department of the Interior. The Scotts Valley Band of Pomo Indians hopes to build a 648,000-square-meter casino in Vallejo, at the intersection of In",
+        "datePublished": "2026-08-03T12:09:51Z",
+        "dateModified": "2026-08-03T12:09:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/california-casino-plans-on-hold-as-tribe-faces-legal-setback-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/California-Casino-Plans-on-Hold-as-Tribe-Faces-Legal-Setback.jpg?v=3",
+          "caption": "California Casino Plans on Hold as Tribe Faces Legal Setback",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A plan to build a new casino in California’s Solano County has hit a snag after an unfavorable ruling from the Department of the Interior. The Scotts Valley Band of Pomo Indians hopes to build a 648,000-square-meter casino in Vallejo, at the intersection of Interstate 80 and Highway 37, earmarking $700 million for the project. But the Department of the Interior has ruled against the casino plan. It stated that the tribe failed to prove its association with the plot, the media outlet Times-Herald reported . The ruling also means the Band must suspend its “temporary” casino operations, which it opened in late July. The temporary casino is currently housed in portable cabins near Columbus Parkway. “I have determined the Band has not demonstrated the requisite significant historical connection,” said William Kirkland III , the Assistant Secretary for Indian Affairs at the Department of the Interior. Tribal casinos have enjoyed a strong year so far, posting record-high revenues for the first half of 2026.",
+        "dateline": "2026-08-03 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A plan to build a new casino in California’s Solano County has hit a snag after an unfavorable ruling from the Department of the Interior."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Scotts Valley Band of Pomo Indians hopes to build a 648,000-square-meter casino in Vallejo, at the intersection of Interstate 80 and Highway 37, earmarking $700 million for the project."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "California Casino Plans on Hold as Tribe Faces Legal Setback",
+            "item": "https://cryptocasinomedia.com/press-releases/california-casino-plans-on-hold-as-tribe-faces-legal-setback-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81368749",
+    "slug": "california-casino-plans-on-hold-as-tribe-faces-legal-setback-2026",
+    "title": "California Casino Plans on Hold as Tribe Faces Legal Setback",
+    "publishedAt": "2026-08-03T12:09:51Z",
+    "modifiedAt": "2026-08-03T12:09:51Z",
+    "dateline": "2026-08-03 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/03/california-casino-plans-on-hold-as-tribe-faces-legal-setback/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/California-Casino-Plans-on-Hold-as-Tribe-Faces-Legal-Setback.jpg?v=3",
+    "excerpt": "A plan to build a new casino in California’s Solano County has hit a snag after an unfavorable ruling from the Department of the Interior. The Scotts Valley Band of Pomo Indians hopes to build a 648,000-square-meter casino in Vallejo, at the intersection of In",
+    "lede": "A plan to build a new casino in California’s Solano County has hit a snag after an unfavorable ruling from the Department of the Interior.",
+    "body": [
+      "A plan to build a new casino in California’s Solano County has hit a snag after an unfavorable ruling from the Department of the Interior.",
+      "The Scotts Valley Band of Pomo Indians hopes to build a 648,000-square-meter casino in Vallejo, at the intersection of Interstate 80 and Highway 37, earmarking $700 million for the project.",
+      "But the Department of the Interior has ruled against the casino plan. It stated that the tribe failed to prove its association with the plot, the media outlet Times-Herald reported .",
+      "The ruling also means the Band must suspend its “temporary” casino operations, which it opened in late July. The temporary casino is currently housed in portable cabins near Columbus Parkway.",
+      "“I have determined the Band has not demonstrated the requisite significant historical connection,” said William Kirkland III , the Assistant Secretary for Indian Affairs at the Department of the Interior.",
+      "Tribal casinos have enjoyed a strong year so far, posting record-high revenues for the first half of 2026."
+    ]
+  }
+}

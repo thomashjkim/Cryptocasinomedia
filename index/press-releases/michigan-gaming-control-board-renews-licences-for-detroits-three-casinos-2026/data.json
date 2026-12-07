@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/data.json",
+  "title": "Michigan Gaming Control Board renews licences for Detroit’s three casinos — CryptoCasinoMedia",
+  "description": "The licences for MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown have been extended until September 2027, following a unanimous decision by the board.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/05/8e39a070-3d89-4dc3-ba58-ec9976215ce7.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michigan Gaming Control Board renews licences for Detroit’s three casinos",
+        "description": "The licences for MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown have been extended until September 2027, following a unanimous decision by the board.",
+        "datePublished": "2026-09-15T06:59:34Z",
+        "dateModified": "2026-09-15T06:59:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/05/8e39a070-3d89-4dc3-ba58-ec9976215ce7.jpg?v=3",
+          "caption": "Michigan Gaming Control Board renews licences for Detroit’s three casinos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The licences for MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown have been extended until September 2027, following a unanimous decision by the board. US.- The operating licences for Detroit’s three commercial casinos have been extended for another year by the Michigan Gaming Control Board (MGCB). During the board’s usual public meeting in Detroit, board members all agreed to licence the MGM Grand Detroit , MotorCity Casino , and Hollywood Casino at Greektown until September 2027 . The staff had previously conducted a review of each property’s financial status, daily operations, and adherence to responsible gaming regulations as stipulated by the Michigan Gaming Control and Revenue Act . All three cleared that process. Henry Williams, MGCB executive director, said: “Year after year, these renewals show that Detroit’s casinos continue to meet the high bar Michigan sets for operating with integrity. As the industry continues to evolve, our focus remains the same — protecting patrons, supporting responsible gaming , and making sure this remains an industry Michigan can be proud of.” The board also renewed the three operators’ internet gaming and sports betting licences.Commercial casinos pay a 19 per cent wagering tax on adjusted gross receipts. Of that, 8.1 per cent goes to the state and 10.9 per cent to the City of Detroit, on top of development agreement payments. Retail sports betting is taxed at 8.4 per cent , with annual regulatory fees charged separately. August revenue at the three properties totalled $109.72m . Table games and slots brought in $108.86m , down 2.5 per cent from July but up 3 per cent year-on-year. Retail sports betting added $863,913 in qualified adjusted gross receipts, down 30.4 per cent year-on-year, from a handle of $7.21m ,",
+        "dateline": "2026-09-15 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The licences for MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown have been extended until September 2027, following a unanimous decision by the board."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The operating licences for Detroit’s three commercial casinos have been extended for another year by the Michigan Gaming Control Board (MGCB). During the board’s usual public meeting in Detroit, board members all agreed to licence the MGM Grand Detroit , MotorCity Casino , and Hollywood Casino at Greektown until September 2027 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michigan Gaming Control Board renews licences for Detroit’s three casinos",
+            "item": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36859978",
+    "slug": "michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026",
+    "title": "Michigan Gaming Control Board renews licences for Detroit’s three casinos",
+    "publishedAt": "2026-09-15T06:59:34Z",
+    "modifiedAt": "2026-09-15T06:59:34Z",
+    "dateline": "2026-09-15 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/05/8e39a070-3d89-4dc3-ba58-ec9976215ce7.jpg?v=3",
+    "excerpt": "The licences for MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown have been extended until September 2027, following a unanimous decision by the board.",
+    "lede": "The licences for MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown have been extended until September 2027, following a unanimous decision by the board.",
+    "body": [
+      "The licences for MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown have been extended until September 2027, following a unanimous decision by the board.",
+      "US.- The operating licences for Detroit’s three commercial casinos have been extended for another year by the Michigan Gaming Control Board (MGCB). During the board’s usual public meeting in Detroit, board members all agreed to licence the MGM Grand Detroit , MotorCity Casino , and Hollywood Casino at Greektown until September 2027 .",
+      "The staff had previously conducted a review of each property’s financial status, daily operations, and adherence to responsible gaming regulations as stipulated by the Michigan Gaming Control and Revenue Act . All three cleared that process.",
+      "Henry Williams, MGCB executive director, said: “Year after year, these renewals show that Detroit’s casinos continue to meet the high bar Michigan sets for operating with integrity. As the industry continues to evolve, our focus remains the same — protecting patrons, supporting responsible gaming , and making sure this remains an industry Michigan can be proud of.”",
+      "The board also renewed the three operators’ internet gaming and sports betting licences.Commercial casinos pay a 19 per cent wagering tax on adjusted gross receipts. Of that, 8.1 per cent goes to the state and 10.9 per cent to the City of Detroit, on top of development agreement payments. Retail sports betting is taxed at 8.4 per cent , with annual regulatory fees charged separately.",
+      "August revenue at the three properties totalled $109.72m . Table games and slots brought in $108.86m , down 2.5 per cent from July but up 3 per cent year-on-year. Retail sports betting added $863,913 in qualified adjusted gross receipts, down 30.4 per cent year-on-year, from a handle of $7.21m ,"
+    ]
+  }
+}

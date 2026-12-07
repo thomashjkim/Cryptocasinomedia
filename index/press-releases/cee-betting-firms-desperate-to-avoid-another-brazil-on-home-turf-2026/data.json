@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cee-betting-firms-desperate-to-avoid-another-brazil-on-home-turf-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cee-betting-firms-desperate-to-avoid-another-brazil-on-home-turf-2026/data.json",
+  "title": "CEE betting firms desperate to avoid “another Brazil” on home turf — CryptoCasinoMedia",
+  "description": "Central and Eastern Europe (CEE) may seem an attractive proposition for operators looking to move into the market, but those within it have advised navigating it with caution. At SBC Summit, a high-profile list of executives gave their thoughts on the current ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/CEE-panel-at-SBC-Summit.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cee-betting-firms-desperate-to-avoid-another-brazil-on-home-turf-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CEE betting firms desperate to avoid “another Brazil” on home turf",
+        "description": "Central and Eastern Europe (CEE) may seem an attractive proposition for operators looking to move into the market, but those within it have advised navigating it with caution. At SBC Summit, a high-profile list of executives gave their thoughts on the current ",
+        "datePublished": "2026-10-07T08:14:46Z",
+        "dateModified": "2026-10-07T08:14:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cee-betting-firms-desperate-to-avoid-another-brazil-on-home-turf-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/CEE-panel-at-SBC-Summit.jpg?v=3",
+          "caption": "CEE betting firms desperate to avoid “another Brazil” on home turf",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Central and Eastern Europe (CEE) may seem an attractive proposition for operators looking to move into the market, but those within it have advised navigating it with caution. At SBC Summit , a high-profile list of executives gave their thoughts on the current state of the market – and warned that they are still wary of facing ‘another Brazil’ situation . “There are exciting opportunities across the region, but I can’t pinpoint specific markets,” said Irakli Asanishvili , Chief Executive Officer of Flutter CEE. “We also need to think about the future of the market from a regulatory standpoint – you’ve seen what’s happened in Brazil.” Heavy regulations on various CEE markets are there for all to see, and are in place with initial good will – in order to sustain player protection. For example, the Magistrát of Prague (City Council) in Czechia has the right to apply specific gambling laws , and allow individual city districts to ban or restrict live gambling independently.",
+        "dateline": "2026-10-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Central and Eastern Europe (CEE) may seem an attractive proposition for operators looking to move into the market, but those within it have advised navigating it with caution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At SBC Summit , a high-profile list of executives gave their thoughts on the current state of the market – and warned that they are still wary of facing ‘another Brazil’ situation ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CEE betting firms desperate to avoid “another Brazil” on home turf",
+            "item": "https://cryptocasinomedia.com/press-releases/cee-betting-firms-desperate-to-avoid-another-brazil-on-home-turf-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37810369",
+    "slug": "cee-betting-firms-desperate-to-avoid-another-brazil-on-home-turf-2026",
+    "title": "CEE betting firms desperate to avoid “another Brazil” on home turf",
+    "publishedAt": "2026-10-07T08:14:46Z",
+    "modifiedAt": "2026-10-07T08:14:46Z",
+    "dateline": "2026-10-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/10/07/cee-leaders-in-lisbon/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/CEE-panel-at-SBC-Summit.jpg?v=3",
+    "excerpt": "Central and Eastern Europe (CEE) may seem an attractive proposition for operators looking to move into the market, but those within it have advised navigating it with caution. At SBC Summit, a high-profile list of executives gave their thoughts on the current ",
+    "lede": "Central and Eastern Europe (CEE) may seem an attractive proposition for operators looking to move into the market, but those within it have advised navigating it with caution.",
+    "body": [
+      "Central and Eastern Europe (CEE) may seem an attractive proposition for operators looking to move into the market, but those within it have advised navigating it with caution.",
+      "At SBC Summit , a high-profile list of executives gave their thoughts on the current state of the market – and warned that they are still wary of facing ‘another Brazil’ situation .",
+      "“There are exciting opportunities across the region, but I can’t pinpoint specific markets,” said Irakli Asanishvili , Chief Executive Officer of Flutter CEE.",
+      "“We also need to think about the future of the market from a regulatory standpoint – you’ve seen what’s happened in Brazil.”",
+      "Heavy regulations on various CEE markets are there for all to see, and are in place with initial good will – in order to sustain player protection.",
+      "For example, the Magistrát of Prague (City Council) in Czechia has the right to apply specific gambling laws , and allow individual city districts to ban or restrict live gambling independently."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-social-sportsbook-how-the-group-chat-is-moving-into-betting-apps-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-social-sportsbook-how-the-group-chat-is-moving-into-betting-apps-2026/data.json",
+  "title": "The Social Sportsbook: How the Group Chat Is Moving Into Betting Apps — CryptoCasinoMedia",
+  "description": "Bettors have always swapped picks with friends. What’s changing is that the group chat, the betting feed and the wager itself are increasingly happening in the same app. From ancient Romans gambling on chariot races to today’s sports fans sharing wagers in gro",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Friends-Using-Smartphones-During-a-Sports-Betting-Watch-Party.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-social-sportsbook-how-the-group-chat-is-moving-into-betting-apps-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Social Sportsbook: How the Group Chat Is Moving Into Betting Apps",
+        "description": "Bettors have always swapped picks with friends. What’s changing is that the group chat, the betting feed and the wager itself are increasingly happening in the same app. From ancient Romans gambling on chariot races to today’s sports fans sharing wagers in gro",
+        "datePublished": "2026-09-30T00:06:03Z",
+        "dateModified": "2026-09-30T00:06:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-social-sportsbook-how-the-group-chat-is-moving-into-betting-apps-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Friends-Using-Smartphones-During-a-Sports-Betting-Watch-Party.jpg?v=3",
+          "caption": "The Social Sportsbook: How the Group Chat Is Moving Into Betting Apps",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Bettors have always swapped picks with friends. What’s changing is that the group chat, the betting feed and the wager itself are increasingly happening in the same app. From ancient Romans gambling on chariot races to today’s sports fans sharing wagers in group chats, sports betting has always been a social experience. At Rome’s Circus Maximus, spectators watching the races could root for one of four racing factions: Red, White, Green, or Blue. And if they were feeling lucky, they could also bet on their favorite team. Fast-forward almost two millennia, and while the setting has changed, the social behavior looks a lot like it did in ancient times. Friends trade picks in group chats, share bet slips, and follow other bettors on platforms like Discord , X, and Reddit. However, in this 21st-century group chat version of social betting, the conversation and the actual wager often don’t happen in the same place. Instead, someone shares their parlay with the group, a friend sees it, opens a sportsbook, finds the same markets, and rebuilds the bet. That can make the betting experience feel social even though placing the wager is very much an individual act.",
+        "dateline": "2026-09-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bettors have always swapped picks with friends. What’s changing is that the group chat, the betting feed and the wager itself are increasingly happening in the same app."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From ancient Romans gambling on chariot races to today’s sports fans sharing wagers in group chats, sports betting has always been a social experience."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Social Sportsbook: How the Group Chat Is Moving Into Betting Apps",
+            "item": "https://cryptocasinomedia.com/press-releases/the-social-sportsbook-how-the-group-chat-is-moving-into-betting-apps-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59542343",
+    "slug": "the-social-sportsbook-how-the-group-chat-is-moving-into-betting-apps-2026",
+    "title": "The Social Sportsbook: How the Group Chat Is Moving Into Betting Apps",
+    "publishedAt": "2026-09-30T00:06:03Z",
+    "modifiedAt": "2026-09-30T00:06:03Z",
+    "dateline": "2026-09-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196221/the-social-sportsbook-how-the-group-chat-is-moving-into-betting-apps",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/Friends-Using-Smartphones-During-a-Sports-Betting-Watch-Party.jpg?v=3",
+    "excerpt": "Bettors have always swapped picks with friends. What’s changing is that the group chat, the betting feed and the wager itself are increasingly happening in the same app. From ancient Romans gambling on chariot races to today’s sports fans sharing wagers in gro",
+    "lede": "Bettors have always swapped picks with friends. What’s changing is that the group chat, the betting feed and the wager itself are increasingly happening in the same app.",
+    "body": [
+      "Bettors have always swapped picks with friends. What’s changing is that the group chat, the betting feed and the wager itself are increasingly happening in the same app.",
+      "From ancient Romans gambling on chariot races to today’s sports fans sharing wagers in group chats, sports betting has always been a social experience.",
+      "At Rome’s Circus Maximus, spectators watching the races could root for one of four racing factions: Red, White, Green, or Blue. And if they were feeling lucky, they could also bet on their favorite team.",
+      "Fast-forward almost two millennia, and while the setting has changed, the social behavior looks a lot like it did in ancient times. Friends trade picks in group chats, share bet slips, and follow other bettors on platforms like Discord , X, and Reddit.",
+      "However, in this 21st-century group chat version of social betting, the conversation and the actual wager often don’t happen in the same place. Instead, someone shares their parlay with the group, a friend sees it, opens a sportsbook, finds the same markets, and rebuilds the bet.",
+      "That can make the betting experience feel social even though placing the wager is very much an individual act."
+    ]
+  }
+}

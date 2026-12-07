@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/stake-called-out-in-nigeria-for-operating-without-relevant-licences-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/stake-called-out-in-nigeria-for-operating-without-relevant-licences-2026/data.json",
+  "title": "Stake called out in Nigeria for operating without relevant licences — CryptoCasinoMedia",
+  "description": "Stake has been added to the ‘blocked list’ register of Lagos, and banned from all 24 states within the Federation of State Gaming Regulators of Nigeria (FSGRN) effective immediately. Blocking orders have been summoned on crypto-native Stake, as its operations ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Stake.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/stake-called-out-in-nigeria-for-operating-without-relevant-licences-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Stake called out in Nigeria for operating without relevant licences",
+        "description": "Stake has been added to the ‘blocked list’ register of Lagos, and banned from all 24 states within the Federation of State Gaming Regulators of Nigeria (FSGRN) effective immediately. Blocking orders have been summoned on crypto-native Stake, as its operations ",
+        "datePublished": "2026-09-10T12:31:20Z",
+        "dateModified": "2026-09-10T12:31:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/stake-called-out-in-nigeria-for-operating-without-relevant-licences-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Stake.jpg?v=3",
+          "caption": "Stake called out in Nigeria for operating without relevant licences",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Stake has been added to the ‘blocked list’ register of Lagos, and banned from all 24 states within the Federation of State Gaming Regulators of Nigeria (FSGRN) effective immediately. Blocking orders have been summoned on crypto-native Stake, as its operations targeting Nigeria are deemed illegal by the Lagos State Lotteries and Gaming Authority (LSLGA). The enforcement will further apply a campaign informing Nigerian audiences of Curaçao-licensed Stake as an illegal operator and informing the public to stop engagement with the brand. “Stake has failed to register, declare or remit applicable monthly gaming taxes and levies despite receiving no fewer than 10 formal compliance notices over the past two years,” the LSLGA stated. The declaration of Stake being unlawful from the LSLGA follows a broader push in Nigeria to implement a more significant tightening of laws and restriction on online gambling licences. According to the Blask Index , Nigeria has the second-largest betting market in Africa, behind South Africa, with a Competitive Earnings Baseline (CEB) of $789m.",
+        "dateline": "2026-09-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stake has been added to the ‘blocked list’ register of Lagos, and banned from all 24 states within the Federation of State Gaming Regulators of Nigeria (FSGRN) effective immediately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blocking orders have been summoned on crypto-native Stake, as its operations targeting Nigeria are deemed illegal by the Lagos State Lotteries and Gaming Authority (LSLGA)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Stake called out in Nigeria for operating without relevant licences",
+            "item": "https://cryptocasinomedia.com/press-releases/stake-called-out-in-nigeria-for-operating-without-relevant-licences-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31731776",
+    "slug": "stake-called-out-in-nigeria-for-operating-without-relevant-licences-2026",
+    "title": "Stake called out in Nigeria for operating without relevant licences",
+    "publishedAt": "2026-09-10T12:31:20Z",
+    "modifiedAt": "2026-09-10T12:31:20Z",
+    "dateline": "2026-09-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/10/stake-nigeria-ban/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/06/Stake.jpg?v=3",
+    "excerpt": "Stake has been added to the ‘blocked list’ register of Lagos, and banned from all 24 states within the Federation of State Gaming Regulators of Nigeria (FSGRN) effective immediately. Blocking orders have been summoned on crypto-native Stake, as its operations ",
+    "lede": "Stake has been added to the ‘blocked list’ register of Lagos, and banned from all 24 states within the Federation of State Gaming Regulators of Nigeria (FSGRN) effective immediately.",
+    "body": [
+      "Stake has been added to the ‘blocked list’ register of Lagos, and banned from all 24 states within the Federation of State Gaming Regulators of Nigeria (FSGRN) effective immediately.",
+      "Blocking orders have been summoned on crypto-native Stake, as its operations targeting Nigeria are deemed illegal by the Lagos State Lotteries and Gaming Authority (LSLGA).",
+      "The enforcement will further apply a campaign informing Nigerian audiences of Curaçao-licensed Stake as an illegal operator and informing the public to stop engagement with the brand.",
+      "“Stake has failed to register, declare or remit applicable monthly gaming taxes and levies despite receiving no fewer than 10 formal compliance notices over the past two years,” the LSLGA stated.",
+      "The declaration of Stake being unlawful from the LSLGA follows a broader push in Nigeria to implement a more significant tightening of laws and restriction on online gambling licences.",
+      "According to the Blask Index , Nigeria has the second-largest betting market in Africa, behind South Africa, with a Competitive Earnings Baseline (CEB) of $789m."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/finance-in-gaming-warsh-confirmed-clarity-act-moves-ufcs-white-pressures-trump-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/finance-in-gaming-warsh-confirmed-clarity-act-moves-ufcs-white-pressures-trump-2026/data.json",
+  "title": "Finance in gaming: Warsh confirmed, Clarity Act moves, UFC’s White pressures Trump on loss deduction — CryptoCasinoMedia",
+  "description": "Several pieces of finance news impacted the gaming industry this week, including a new Fed chair and movement from a crypto bill.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/kevin-warsh.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/finance-in-gaming-warsh-confirmed-clarity-act-moves-ufcs-white-pressures-trump-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Finance in gaming: Warsh confirmed, Clarity Act moves, UFC’s White pressures Trump on loss deduction",
+        "description": "Several pieces of finance news impacted the gaming industry this week, including a new Fed chair and movement from a crypto bill.",
+        "datePublished": "2026-05-15T21:54:48Z",
+        "dateModified": "2026-05-15T21:54:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/finance-in-gaming-warsh-confirmed-clarity-act-moves-ufcs-white-pressures-trump-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/kevin-warsh.png?v=3",
+          "caption": "Finance in gaming: Warsh confirmed, Clarity Act moves, UFC’s White pressures Trump on loss deduction",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "There were multiple pieces of finance news this week of interest to the gaming industry, starting with the Senate confirmation of Kevin Warsh on Wednesday as the new chairman of the US Federal Reserve. Warsh, who previously served as a Fed governor during the Great Recession, replaces Jerome Powell after the latter spent nine years in the role of America’s top central banker. The Fed has been reluctant to lower interest rates since the economic shock from Covid sent them above 5%. Inflation remains above the Fed’s 2% target and energy prices have spiked due to the US-Iran conflict, which has wiped away the rate cuts businesses had hoped for this year. For companies, this has kept borrowing costs high and valuations lower than normal. Warsh is seen as an economic conservative, in that he opposes the Fed’s long-running policy of “quantitative easing”, or expanding its balance sheet with asset purchases. Upon his nomination in 2006, Warsh supported quantitative easing as a radical means to attack the impending crisis. But he resigned in 2011, amid concerns on excessive spending. In mid-2008, the Fed’s balance sheet was below $1 trillion; it is now above $6 trillion . The balance sheet hit a peak of $8.7 trillion in 2024. While Warsh has maintained that Fed independence is vital in light of legal attacks against Powell , the market is expecting rate cuts. In that case, many gaming companies will be rejoicing, as several top industry stocks are well below previous highs. “Stocks move for two reasons, simplistically: estimate revisions, so numbers getting better, the consumer getting better, GDP growing, that’s one part. Then the second part is the valuation multiple, and as rates come down, that should result in higher multiples,” Macquarie head gaming analyst Chad Beynon told iGB in February . On Thursday, the Senate Banking Committee passed the Clarity Act , a much-hyped bill that establishes a governance framework for cryptocurrency and digital assets. The legislation will now move to the full Senate, where it is expected to meet a fresh round of debate. Time is of the essence – Republicans are hoping to pass the bill before November’s midterm elections, which could undo their current majority.",
+        "dateline": "2026-05-15 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There were multiple pieces of finance news this week of interest to the gaming industry, starting with the Senate confirmation of Kevin Warsh on Wednesday as the new chairman of the US Federal Reserve. Warsh, who previously served as a Fed governor during the Great Recession, replaces Jerome Powell after the latter spent nine years in the role of America’s top central banker."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Fed has been reluctant to lower interest rates since the economic shock from Covid sent them above 5%. Inflation remains above the Fed’s 2% target and energy prices have spiked due to the US-Iran conflict, which has wiped away the rate cuts businesses had hoped for this year. For companies, this has kept borrowing costs high and valuations lower than normal."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Finance in gaming: Warsh confirmed, Clarity Act moves, UFC’s White pressures Trump on loss deduction",
+            "item": "https://cryptocasinomedia.com/press-releases/finance-in-gaming-warsh-confirmed-clarity-act-moves-ufcs-white-pressures-trump-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46539720",
+    "slug": "finance-in-gaming-warsh-confirmed-clarity-act-moves-ufcs-white-pressures-trump-2026",
+    "title": "Finance in gaming: Warsh confirmed, Clarity Act moves, UFC’s White pressures Trump on loss deduction",
+    "publishedAt": "2026-05-15T21:54:48Z",
+    "modifiedAt": "2026-05-15T21:54:48Z",
+    "dateline": "2026-05-15 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/gaming-finance-roundup-warsh-may-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/kevin-warsh.png?v=3",
+    "excerpt": "Several pieces of finance news impacted the gaming industry this week, including a new Fed chair and movement from a crypto bill.",
+    "lede": "There were multiple pieces of finance news this week of interest to the gaming industry, starting with the Senate confirmation of Kevin Warsh on Wednesday as the new chairman of the US Federal Reserve. Warsh, who previously served as a Fed governor during the Great Recession, replaces Jerome Powell after the latter spent nine years in the role of America’s top central banker.",
+    "body": [
+      "There were multiple pieces of finance news this week of interest to the gaming industry, starting with the Senate confirmation of Kevin Warsh on Wednesday as the new chairman of the US Federal Reserve. Warsh, who previously served as a Fed governor during the Great Recession, replaces Jerome Powell after the latter spent nine years in the role of America’s top central banker.",
+      "The Fed has been reluctant to lower interest rates since the economic shock from Covid sent them above 5%. Inflation remains above the Fed’s 2% target and energy prices have spiked due to the US-Iran conflict, which has wiped away the rate cuts businesses had hoped for this year. For companies, this has kept borrowing costs high and valuations lower than normal.",
+      "Warsh is seen as an economic conservative, in that he opposes the Fed’s long-running policy of “quantitative easing”, or expanding its balance sheet with asset purchases. Upon his nomination in 2006, Warsh supported quantitative easing as a radical means to attack the impending crisis. But he resigned in 2011, amid concerns on excessive spending. In mid-2008, the Fed’s balance sheet was below $1 trillion; it is now above $6 trillion . The balance sheet hit a peak of $8.7 trillion in 2024.",
+      "While Warsh has maintained that Fed independence is vital in light of legal attacks against Powell , the market is expecting rate cuts. In that case, many gaming companies will be rejoicing, as several top industry stocks are well below previous highs.",
+      "“Stocks move for two reasons, simplistically: estimate revisions, so numbers getting better, the consumer getting better, GDP growing, that’s one part. Then the second part is the valuation multiple, and as rates come down, that should result in higher multiples,” Macquarie head gaming analyst Chad Beynon told iGB in February .",
+      "On Thursday, the Senate Banking Committee passed the Clarity Act , a much-hyped bill that establishes a governance framework for cryptocurrency and digital assets. The legislation will now move to the full Senate, where it is expected to meet a fresh round of debate. Time is of the essence – Republicans are hoping to pass the bill before November’s midterm elections, which could undo their current majority."
+    ]
+  }
+}

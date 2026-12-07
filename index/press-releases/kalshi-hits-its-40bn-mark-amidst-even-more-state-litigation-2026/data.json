@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-hits-its-40bn-mark-amidst-even-more-state-litigation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-hits-its-40bn-mark-amidst-even-more-state-litigation-2026/data.json",
+  "title": "Kalshi hits its $40bn mark amidst even more state litigation — CryptoCasinoMedia",
+  "description": "Prediction markets giant Kalshi has hit its $40bn valuation target, a milestone the company has had its sights set on for much of 2026. The firm’s meteoric growth is continuing at pace in the latter months of 2026, despite the still-fractured regulatory condit",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Kalshi-billboard.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-hits-its-40bn-mark-amidst-even-more-state-litigation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi hits its $40bn mark amidst even more state litigation",
+        "description": "Prediction markets giant Kalshi has hit its $40bn valuation target, a milestone the company has had its sights set on for much of 2026. The firm’s meteoric growth is continuing at pace in the latter months of 2026, despite the still-fractured regulatory condit",
+        "datePublished": "2026-10-30T09:22:34Z",
+        "dateModified": "2026-10-30T09:22:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-hits-its-40bn-mark-amidst-even-more-state-litigation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Kalshi-billboard.jpg?v=3",
+          "caption": "Kalshi hits its $40bn mark amidst even more state litigation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Prediction markets giant Kalshi has hit its $40bn valuation target, a milestone the company has had its sights set on for much of 2026. The firm’s meteoric growth is continuing at pace in the latter months of 2026, despite the still-fractured regulatory conditions and highly-litigious environment around prediction markets. Kalshi achieved its $40bn valuation goal yesterday via a $1bn Series G funding round, co-led by the venture capital and asset management firms Wellington Management and Sequoia Capital . Other asset management firms involved in the funding round included Baillie Gifford , Stripes , Andreessen Horowitz , Coatue , Layer Global , Morgan Stanley Investment Management , Sequoia Global Equities , CapitalG , Hudson River Trading , and Balyasny Asset Management . Kalshi stated that the $1bn will go towards “building the next-generation financial exchange”. The valuation comes the same week that Kalshi deepend its connections to traditional financial services by partnering with the S&P Dow Jones , one of the world’s leading market indices.",
+        "dateline": "2026-10-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets giant Kalshi has hit its $40bn valuation target, a milestone the company has had its sights set on for much of 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The firm’s meteoric growth is continuing at pace in the latter months of 2026, despite the still-fractured regulatory conditions and highly-litigious environment around prediction markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi hits its $40bn mark amidst even more state litigation",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-hits-its-40bn-mark-amidst-even-more-state-litigation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48233462",
+    "slug": "kalshi-hits-its-40bn-mark-amidst-even-more-state-litigation-2026",
+    "title": "Kalshi hits its $40bn mark amidst even more state litigation",
+    "publishedAt": "2026-10-30T09:22:34Z",
+    "modifiedAt": "2026-10-30T09:22:34Z",
+    "dateline": "2026-10-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/northamerica/2026/10/30/kalshi-40bn-valuation/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Kalshi-billboard.jpg?v=3",
+    "excerpt": "Prediction markets giant Kalshi has hit its $40bn valuation target, a milestone the company has had its sights set on for much of 2026. The firm’s meteoric growth is continuing at pace in the latter months of 2026, despite the still-fractured regulatory condit",
+    "lede": "Prediction markets giant Kalshi has hit its $40bn valuation target, a milestone the company has had its sights set on for much of 2026.",
+    "body": [
+      "Prediction markets giant Kalshi has hit its $40bn valuation target, a milestone the company has had its sights set on for much of 2026.",
+      "The firm’s meteoric growth is continuing at pace in the latter months of 2026, despite the still-fractured regulatory conditions and highly-litigious environment around prediction markets.",
+      "Kalshi achieved its $40bn valuation goal yesterday via a $1bn Series G funding round, co-led by the venture capital and asset management firms Wellington Management and Sequoia Capital .",
+      "Other asset management firms involved in the funding round included Baillie Gifford , Stripes , Andreessen Horowitz , Coatue , Layer Global , Morgan Stanley Investment Management , Sequoia Global Equities , CapitalG , Hudson River Trading , and Balyasny Asset Management .",
+      "Kalshi stated that the $1bn will go towards “building the next-generation financial exchange”.",
+      "The valuation comes the same week that Kalshi deepend its connections to traditional financial services by partnering with the S&P Dow Jones , one of the world’s leading market indices."
+    ]
+  }
+}

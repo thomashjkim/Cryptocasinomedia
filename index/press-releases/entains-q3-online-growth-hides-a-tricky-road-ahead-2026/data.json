@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entains-q3-online-growth-hides-a-tricky-road-ahead-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entains-q3-online-growth-hides-a-tricky-road-ahead-2026/data.json",
+  "title": "Entain’s Q3: online growth hides a tricky road ahead — CryptoCasinoMedia",
+  "description": "Entain Chief Executive Officer (CEO) Stella David has again warned Chancellor John Healey against raising Machine Games Duty (MGD), as the operator’s retail revenue stalled over the past year. Q3 results showed Entain expects to land towards the lower end of i",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/maxresdefault-6ad23d1571f36.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entains-q3-online-growth-hides-a-tricky-road-ahead-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain’s Q3: online growth hides a tricky road ahead",
+        "description": "Entain Chief Executive Officer (CEO) Stella David has again warned Chancellor John Healey against raising Machine Games Duty (MGD), as the operator’s retail revenue stalled over the past year. Q3 results showed Entain expects to land towards the lower end of i",
+        "datePublished": "2026-10-16T15:05:05Z",
+        "dateModified": "2026-10-16T15:05:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entains-q3-online-growth-hides-a-tricky-road-ahead-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/maxresdefault-6ad23d1571f36.jpg?v=3",
+          "caption": "Entain’s Q3: online growth hides a tricky road ahead",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Entain Chief Executive Officer (CEO) Stella David has again warned Chancellor John Healey against raising Machine Games Duty (MGD), as the operator’s retail revenue stalled over the past year. Q3 results showed Entain expects to land towards the lower end of its earnings before interest, tax, depreciation and amortisation (EBITDA) guidance. On iGaming Daily, host Charlie Horner is joined by iGaming Expert ’s Connor Porter and SBC News ’ Patrick Killeen . Group net gaming revenue rose 2%, with online up 3% and retail down 2%. Killeen noted the UK and Ireland did the heavy lifting, with online up 14%. Entain said growth would have been 5% without Brazil, though Killeen cautioned the update said little about the bottom line, given the first-half tax hit. Porter was less convinced. Porter said: “I might be in the minority here, but I think it’s a bit of a mixed bag.” The UK figure reflected a full quarter of the higher Remote Gaming Duty, and he said Alberta’s launch flattered Canada’s double-digit growth. Killeen highlighted a letter from members of the Betting and Gaming Council (BGC) opposing an MGD rise and calling for a pause on the General Betting Duty increase due in April 2027. Both guests agreed the jobs argument resonated better than the black market argument. Figures cited on the call suggested a rise could mean around 1,500 shop closures and 16,000 job losses. Brazil’s revenue fell 36%, reflecting the wind-down of unprofitable volume before President Luiz Inácio Lula da Silva ’s betting ban landed five days before quarter end. Killeen said Entain expected the market to reopen, with Sportingbet well placed.",
+        "dateline": "2026-10-16 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain Chief Executive Officer (CEO) Stella David has again warned Chancellor John Healey against raising Machine Games Duty (MGD), as the operator’s retail revenue stalled over the past year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Q3 results showed Entain expects to land towards the lower end of its earnings before interest, tax, depreciation and amortisation (EBITDA) guidance. On iGaming Daily, host Charlie Horner is joined by iGaming Expert ’s Connor Porter and SBC News ’ Patrick Killeen ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain’s Q3: online growth hides a tricky road ahead",
+            "item": "https://cryptocasinomedia.com/press-releases/entains-q3-online-growth-hides-a-tricky-road-ahead-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31697354",
+    "slug": "entains-q3-online-growth-hides-a-tricky-road-ahead-2026",
+    "title": "Entain’s Q3: online growth hides a tricky road ahead",
+    "publishedAt": "2026-10-16T15:05:05Z",
+    "modifiedAt": "2026-10-16T15:05:05Z",
+    "dateline": "2026-10-16 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/10/16/entains-q3-online-growth-hides-a-tricky-road-ahead/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/maxresdefault-6ad23d1571f36.jpg?v=3",
+    "excerpt": "Entain Chief Executive Officer (CEO) Stella David has again warned Chancellor John Healey against raising Machine Games Duty (MGD), as the operator’s retail revenue stalled over the past year. Q3 results showed Entain expects to land towards the lower end of i",
+    "lede": "Entain Chief Executive Officer (CEO) Stella David has again warned Chancellor John Healey against raising Machine Games Duty (MGD), as the operator’s retail revenue stalled over the past year.",
+    "body": [
+      "Entain Chief Executive Officer (CEO) Stella David has again warned Chancellor John Healey against raising Machine Games Duty (MGD), as the operator’s retail revenue stalled over the past year.",
+      "Q3 results showed Entain expects to land towards the lower end of its earnings before interest, tax, depreciation and amortisation (EBITDA) guidance. On iGaming Daily, host Charlie Horner is joined by iGaming Expert ’s Connor Porter and SBC News ’ Patrick Killeen .",
+      "Group net gaming revenue rose 2%, with online up 3% and retail down 2%. Killeen noted the UK and Ireland did the heavy lifting, with online up 14%. Entain said growth would have been 5% without Brazil, though Killeen cautioned the update said little about the bottom line, given the first-half tax hit.",
+      "Porter was less convinced. Porter said: “I might be in the minority here, but I think it’s a bit of a mixed bag.” The UK figure reflected a full quarter of the higher Remote Gaming Duty, and he said Alberta’s launch flattered Canada’s double-digit growth.",
+      "Killeen highlighted a letter from members of the Betting and Gaming Council (BGC) opposing an MGD rise and calling for a pause on the General Betting Duty increase due in April 2027. Both guests agreed the jobs argument resonated better than the black market argument. Figures cited on the call suggested a rise could mean around 1,500 shop closures and 16,000 job losses.",
+      "Brazil’s revenue fell 36%, reflecting the wind-down of unprofitable volume before President Luiz Inácio Lula da Silva ’s betting ban landed five days before quarter end. Killeen said Entain expected the market to reopen, with Sportingbet well placed."
+    ]
+  }
+}

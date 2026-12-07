@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-examine-the-future-of-seo-search-and-discovery-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-examine-the-future-of-seo-search-and-discovery-2026/data.json",
+  "title": "Affiliate Leaders Summit to examine the future of SEO, search and discovery — CryptoCasinoMedia",
+  "description": "The Affiliate Leaders Summit 2026 will examine how affiliates can adapt their search strategies to keep their content visible and attract new audiences through the dedicated Content & Discovery conference track. Taking place on Thursday, 1 October, the track b",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Affiliate-Leaders-Summit-future-SEO-search-discovery.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-examine-the-future-of-seo-search-and-discovery-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Affiliate Leaders Summit to examine the future of SEO, search and discovery",
+        "description": "The Affiliate Leaders Summit 2026 will examine how affiliates can adapt their search strategies to keep their content visible and attract new audiences through the dedicated Content & Discovery conference track. Taking place on Thursday, 1 October, the track b",
+        "datePublished": "2026-09-18T09:24:01Z",
+        "dateModified": "2026-09-18T09:24:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-examine-the-future-of-seo-search-and-discovery-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Affiliate-Leaders-Summit-future-SEO-search-discovery.jpg?v=3",
+          "caption": "Affiliate Leaders Summit to examine the future of SEO, search and discovery",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The Affiliate Leaders Summit 2026 will examine how affiliates can adapt their search strategies to keep their content visible and attract new audiences through the dedicated Content & Discovery conference track. Taking place on Thursday, 1 October, the track brings together SEO specialists, affiliate experts and performance marketers to discuss the future of organic search, content strategy and paid acquisition. The track completes three days of content on the Affiliate Leaders Summit Stage, following Platforms & Performance on Tuesday, 29 September, and Future of Affiliate Strategy on Wednesday, 30 September. Sessions will explore how affiliates can recover content removed from search results, balance investment between SEO and paid advertising, and prepare for changes in how audiences discover businesses. Rasmus Sojmark , Founder and CEO of SBC, said: “When you’ve spent years building an audience, it’s frustrating to see the approaches you’ve relied on start to lose ground. You’re still creating content and investing in your business, but getting people to find you is becoming a different challenge. “We want affiliates to leave Lisbon with a clearer idea of where to invest their efforts. What needs changing? What still works? And what can they stop worrying about? Those are the questions we’re bringing experienced people together to tackle.”",
+        "dateline": "2026-09-18 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Affiliate Leaders Summit 2026 will examine how affiliates can adapt their search strategies to keep their content visible and attract new audiences through the dedicated Content & Discovery conference track."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place on Thursday, 1 October, the track brings together SEO specialists, affiliate experts and performance marketers to discuss the future of organic search, content strategy and paid acquisition."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Affiliate Leaders Summit to examine the future of SEO, search and discovery",
+            "item": "https://cryptocasinomedia.com/press-releases/affiliate-leaders-summit-to-examine-the-future-of-seo-search-and-discovery-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63063204",
+    "slug": "affiliate-leaders-summit-to-examine-the-future-of-seo-search-and-discovery-2026",
+    "title": "Affiliate Leaders Summit to examine the future of SEO, search and discovery",
+    "publishedAt": "2026-09-18T09:24:01Z",
+    "modifiedAt": "2026-09-18T09:24:01Z",
+    "dateline": "2026-09-18 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/09/18/affiliate-leaders-summit-6/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Affiliate-Leaders-Summit-future-SEO-search-discovery.jpg?v=3",
+    "excerpt": "The Affiliate Leaders Summit 2026 will examine how affiliates can adapt their search strategies to keep their content visible and attract new audiences through the dedicated Content & Discovery conference track. Taking place on Thursday, 1 October, the track b",
+    "lede": "The Affiliate Leaders Summit 2026 will examine how affiliates can adapt their search strategies to keep their content visible and attract new audiences through the dedicated Content & Discovery conference track.",
+    "body": [
+      "The Affiliate Leaders Summit 2026 will examine how affiliates can adapt their search strategies to keep their content visible and attract new audiences through the dedicated Content & Discovery conference track.",
+      "Taking place on Thursday, 1 October, the track brings together SEO specialists, affiliate experts and performance marketers to discuss the future of organic search, content strategy and paid acquisition.",
+      "The track completes three days of content on the Affiliate Leaders Summit Stage, following Platforms & Performance on Tuesday, 29 September, and Future of Affiliate Strategy on Wednesday, 30 September.",
+      "Sessions will explore how affiliates can recover content removed from search results, balance investment between SEO and paid advertising, and prepare for changes in how audiences discover businesses.",
+      "Rasmus Sojmark , Founder and CEO of SBC, said: “When you’ve spent years building an audience, it’s frustrating to see the approaches you’ve relied on start to lose ground. You’re still creating content and investing in your business, but getting people to find you is becoming a different challenge.",
+      "“We want affiliates to leave Lisbon with a clearer idea of where to invest their efforts. What needs changing? What still works? And what can they stop worrying about? Those are the questions we’re bringing experienced people together to tackle.”"
+    ]
+  }
+}

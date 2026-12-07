@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/data.json",
+  "title": "Florida AG targets Reddit, Snap, TikTok over sweepstakes ads — CryptoCasinoMedia",
+  "description": "The move follows Florida’s August lawsuits against Stake and VGW brands like Chumba Casino, LuckyLand and Global Poker.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/4d0b7ed3-ceb9-4fe9-8e27-29a7c35df74a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Florida AG targets Reddit, Snap, TikTok over sweepstakes ads",
+        "description": "The move follows Florida’s August lawsuits against Stake and VGW brands like Chumba Casino, LuckyLand and Global Poker.",
+        "datePublished": "2026-09-29T18:12:15Z",
+        "dateModified": "2026-09-29T18:12:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/4d0b7ed3-ceb9-4fe9-8e27-29a7c35df74a.jpg?v=3",
+          "caption": "Florida AG targets Reddit, Snap, TikTok over sweepstakes ads",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The move follows Florida’s August lawsuits against Stake and VGW brands like Chumba Casino, LuckyLand and Global Poker. US.- Florida’s Attorney General James Uthmeier has sent letters to Reddit, Snap and TikTok demanding they stop carrying ads for sweepstakes gambling platforms. He’s given the companies until October 23 to confirm removal and explain their prevention plans. The move extends Florida’s action against sweepstakes casinos beyond the operators themselves following lawsuits against Stake and VGW in Hillsborough County Circuit Court in August. The letters identify Stake and several VGW brands, including Chumba Casino, LuckyLand and Global Poker , as examples of the platforms being promoted. Uthmeier said the companies advertising these services are helping to facilitate gambling activity that his office considers illegal under Florida law. In the state’s lawsuit, Uthmeier has accused sweepstakes operators of using deceptive marketing and avoiding Florida’s licensing, taxation and consumer-protection requirements. The state seeks the recovery of money allegedly lost by consumers, restitution, disgorgement and civil penalties under the Florida Deceptive and Unfair Trade Practices Act . Operators have argued that their models are lawful because the redeemable currency can be obtained without purchasing the non-redeemable virtual currency. Florida argues that the dual-currency structure allows users to participate in real-money gambling. Florida lawmakers failed to pass gambling enforcement measures during the 2026 legislative session. House Bill 591 , which sought to prohibit non-Seminole Tribe gambling, failed in a House subcommittee. Senate Bill 1580 , a broader measure targeting illegal gambling, passed the Senate, and an amended version cleared the House by 82-31 on March 11, but the Senate did not resolve the changes before the legislative session ended.",
+        "dateline": "2026-09-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Florida",
+            "sameAs": "https://en.wikipedia.org/wiki/Florida"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The move follows Florida’s August lawsuits against Stake and VGW brands like Chumba Casino, LuckyLand and Global Poker."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Florida’s Attorney General James Uthmeier has sent letters to Reddit, Snap and TikTok demanding they stop carrying ads for sweepstakes gambling platforms. He’s given the companies until October 23 to confirm removal and explain their prevention plans."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Florida AG targets Reddit, Snap, TikTok over sweepstakes ads",
+            "item": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78509538",
+    "slug": "florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026",
+    "title": "Florida AG targets Reddit, Snap, TikTok over sweepstakes ads",
+    "publishedAt": "2026-09-29T18:12:15Z",
+    "modifiedAt": "2026-09-29T18:12:15Z",
+    "dateline": "2026-09-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/florida-sweepstakes-ads-social-media",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/4d0b7ed3-ceb9-4fe9-8e27-29a7c35df74a.jpg?v=3",
+    "excerpt": "The move follows Florida’s August lawsuits against Stake and VGW brands like Chumba Casino, LuckyLand and Global Poker.",
+    "lede": "The move follows Florida’s August lawsuits against Stake and VGW brands like Chumba Casino, LuckyLand and Global Poker.",
+    "body": [
+      "The move follows Florida’s August lawsuits against Stake and VGW brands like Chumba Casino, LuckyLand and Global Poker.",
+      "US.- Florida’s Attorney General James Uthmeier has sent letters to Reddit, Snap and TikTok demanding they stop carrying ads for sweepstakes gambling platforms. He’s given the companies until October 23 to confirm removal and explain their prevention plans.",
+      "The move extends Florida’s action against sweepstakes casinos beyond the operators themselves following lawsuits against Stake and VGW in Hillsborough County Circuit Court in August. The letters identify Stake and several VGW brands, including Chumba Casino, LuckyLand and Global Poker , as examples of the platforms being promoted. Uthmeier said the companies advertising these services are helping to facilitate gambling activity that his office considers illegal under Florida law.",
+      "In the state’s lawsuit, Uthmeier has accused sweepstakes operators of using deceptive marketing and avoiding Florida’s licensing, taxation and consumer-protection requirements. The state seeks the recovery of money allegedly lost by consumers, restitution, disgorgement and civil penalties under the Florida Deceptive and Unfair Trade Practices Act .",
+      "Operators have argued that their models are lawful because the redeemable currency can be obtained without purchasing the non-redeemable virtual currency. Florida argues that the dual-currency structure allows users to participate in real-money gambling.",
+      "Florida lawmakers failed to pass gambling enforcement measures during the 2026 legislative session. House Bill 591 , which sought to prohibit non-Seminole Tribe gambling, failed in a House subcommittee. Senate Bill 1580 , a broader measure targeting illegal gambling, passed the Senate, and an amended version cleared the House by 82-31 on March 11, but the Senate did not resolve the changes before the legislative session ended."
+    ]
+  }
+}

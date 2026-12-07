@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/data.json",
+  "title": "Soft2Bet expands senior B2B team with executive appointments — CryptoCasinoMedia",
+  "description": "Soft2Bet has strengthened its B2B leadership team with the appointment of James Hancock as Vice President of B2B Marketing and Harry Heynes as Business Development Director.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Soft2Bet-expands-Senior-b2b-team-with-executive-appointments.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Soft2Bet expands senior B2B team with executive appointments",
+        "description": "Soft2Bet has strengthened its B2B leadership team with the appointment of James Hancock as Vice President of B2B Marketing and Harry Heynes as Business Development Director.",
+        "datePublished": "2026-09-22T12:43:52Z",
+        "dateModified": "2026-09-22T12:43:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Soft2Bet-expands-Senior-b2b-team-with-executive-appointments.jpg?v=3",
+          "caption": "Soft2Bet expands senior B2B team with executive appointments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Soft2Bet has strengthened its B2B leadership team with the appointment of James Hancock as Vice President of B2B Marketing and Harry Heynes as Business Development Director. Press release.- Soft2Bet has appointed James Hancock as vice president of B2B marketing and Harry Heynes as business development director , adding extensive commercial, platform, and strategic experience to its B2B management team. The strategic arrivals to the commercial leadership team directly align with Soft2Bet’s commitment to accelerate B2B growth and extend the reach of its proprietary igaming technologies across regulated markets globally . Central to this strategy has been the expansion of the business development team under chief commercial officer, Andrew Cochrane , with the well-publicised arrival of a number of notable, respected industry figures earlier this year, driving new market adoption for Soft2Bet’s award-winning turnkey igaming platform and unique, flagship gamification solutions. In his role as vice president of B2B Marketing, Hancock will work closely with CCO Cochrane to elevate Soft2Bet’s market positioning, drive global brand strategy, and showcase the company’s scalable platform architecture to a new audience of potential partners. He brings over a decade of high-level industry marketing expertise, including roles at Paddy Power, The Stars Group, and GiG. Hancock commented: “I’m very excited to be here, at a time when Soft2Bet’s strategic B2B priorities and technological capabilities present a significant opportunity for growth. I look forward to again working alongside Andrew and the wider business development team to elevate our B2B brand presence, leveraging the impressive technology, services and infrastructure driving impressive results for existing partners.” As business development director, Heynes will help drive adoption and growth of the Soft2Bet igaming Platform and develop new partnerships in key regulated markets, globally. Bringing more than 12 years of commercial leadership across igaming, sports betting, and payments, with senior experience at SBTech, SIS, and Inspired, Heynes will focus on structuring high-value partnerships that deliver scalable, long-term ROI.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Soft2Bet has strengthened its B2B leadership team with the appointment of James Hancock as Vice President of B2B Marketing and Harry Heynes as Business Development Director."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Soft2Bet has appointed James Hancock as vice president of B2B marketing and Harry Heynes as business development director , adding extensive commercial, platform, and strategic experience to its B2B management team."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Soft2Bet expands senior B2B team with executive appointments",
+            "item": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-992517",
+    "slug": "soft2bet-expands-senior-b2b-team-with-executive-appointments-2026",
+    "title": "Soft2Bet expands senior B2B team with executive appointments",
+    "publishedAt": "2026-09-22T12:43:52Z",
+    "modifiedAt": "2026-09-22T12:43:52Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/soft2bet-b2b-team-senior-hires",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Soft2Bet-expands-Senior-b2b-team-with-executive-appointments.jpg?v=3",
+    "excerpt": "Soft2Bet has strengthened its B2B leadership team with the appointment of James Hancock as Vice President of B2B Marketing and Harry Heynes as Business Development Director.",
+    "lede": "Soft2Bet has strengthened its B2B leadership team with the appointment of James Hancock as Vice President of B2B Marketing and Harry Heynes as Business Development Director.",
+    "body": [
+      "Soft2Bet has strengthened its B2B leadership team with the appointment of James Hancock as Vice President of B2B Marketing and Harry Heynes as Business Development Director.",
+      "Press release.- Soft2Bet has appointed James Hancock as vice president of B2B marketing and Harry Heynes as business development director , adding extensive commercial, platform, and strategic experience to its B2B management team.",
+      "The strategic arrivals to the commercial leadership team directly align with Soft2Bet’s commitment to accelerate B2B growth and extend the reach of its proprietary igaming technologies across regulated markets globally . Central to this strategy has been the expansion of the business development team under chief commercial officer, Andrew Cochrane , with the well-publicised arrival of a number of notable, respected industry figures earlier this year, driving new market adoption for Soft2Bet’s award-winning turnkey igaming platform and unique, flagship gamification solutions.",
+      "In his role as vice president of B2B Marketing, Hancock will work closely with CCO Cochrane to elevate Soft2Bet’s market positioning, drive global brand strategy, and showcase the company’s scalable platform architecture to a new audience of potential partners. He brings over a decade of high-level industry marketing expertise, including roles at Paddy Power, The Stars Group, and GiG.",
+      "Hancock commented: “I’m very excited to be here, at a time when Soft2Bet’s strategic B2B priorities and technological capabilities present a significant opportunity for growth. I look forward to again working alongside Andrew and the wider business development team to elevate our B2B brand presence, leveraging the impressive technology, services and infrastructure driving impressive results for existing partners.”",
+      "As business development director, Heynes will help drive adoption and growth of the Soft2Bet igaming Platform and develop new partnerships in key regulated markets, globally. Bringing more than 12 years of commercial leadership across igaming, sports betting, and payments, with senior experience at SBTech, SIS, and Inspired, Heynes will focus on structuring high-value partnerships that deliver scalable, long-term ROI."
+    ]
+  }
+}

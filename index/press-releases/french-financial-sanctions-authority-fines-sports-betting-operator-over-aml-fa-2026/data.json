@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/french-financial-sanctions-authority-fines-sports-betting-operator-over-aml-fa-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/french-financial-sanctions-authority-fines-sports-betting-operator-over-aml-fa-2026/data.json",
+  "title": "French financial sanctions authority fines sports betting operator over AML failures — CryptoCasinoMedia",
+  "description": "The anonymised operator and its former CEO also received suspension and fines for the failures.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/sebastien-bloesch-co6ez9erf8u-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/french-financial-sanctions-authority-fines-sports-betting-operator-over-aml-fa-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "French financial sanctions authority fines sports betting operator over AML failures",
+        "description": "The anonymised operator and its former CEO also received suspension and fines for the failures.",
+        "datePublished": "2026-09-23T10:17:24Z",
+        "dateModified": "2026-09-23T10:17:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/french-financial-sanctions-authority-fines-sports-betting-operator-over-aml-fa-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/sebastien-bloesch-co6ez9erf8u-unsplash-scaled.jpg?v=3",
+          "caption": "French financial sanctions authority fines sports betting operator over AML failures",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The French National Sanctions Committee (CNS) has imposed fines and suspended bans on a French-licensed online sports betting operator and two of its senior executives. The July decision was for failing to comply with European Union and French asset-freezing rules intended to prevent money laundering and terrorist financing. The case was originally put to the CNS by the French regulator (ANJ) last year, it was then upheld in July of this year. The ANJ published the decision this week. The CNS anonymised individual identities in the published decision to prevent disproportionate prejudice, in accordance with procedural rules. GU, the online betting operator, received a two-month suspension of online betting operations as well as a €20,000 fine. A two-month ban on managing activities in the online betting sector and a €20,000 fine were enforced on Monsieur AB, the former CEO and head of the parent company providing staff. A similar ban and €5,000 fine was placed on Madame BG, the operator’s compliance officer.",
+        "dateline": "2026-09-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The French National Sanctions Committee (CNS) has imposed fines and suspended bans on a French-licensed online sports betting operator and two of its senior executives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The July decision was for failing to comply with European Union and French asset-freezing rules intended to prevent money laundering and terrorist financing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "French financial sanctions authority fines sports betting operator over AML failures",
+            "item": "https://cryptocasinomedia.com/press-releases/french-financial-sanctions-authority-fines-sports-betting-operator-over-aml-fa-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71830717",
+    "slug": "french-financial-sanctions-authority-fines-sports-betting-operator-over-aml-fa-2026",
+    "title": "French financial sanctions authority fines sports betting operator over AML failures",
+    "publishedAt": "2026-09-23T10:17:24Z",
+    "modifiedAt": "2026-09-23T10:17:24Z",
+    "dateline": "2026-09-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/french-financial-sanctions-authority-fines-sports-betting-operator-aml-failures/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/sebastien-bloesch-co6ez9erf8u-unsplash-scaled.jpg?v=3",
+    "excerpt": "The anonymised operator and its former CEO also received suspension and fines for the failures.",
+    "lede": "The French National Sanctions Committee (CNS) has imposed fines and suspended bans on a French-licensed online sports betting operator and two of its senior executives.",
+    "body": [
+      "The French National Sanctions Committee (CNS) has imposed fines and suspended bans on a French-licensed online sports betting operator and two of its senior executives.",
+      "The July decision was for failing to comply with European Union and French asset-freezing rules intended to prevent money laundering and terrorist financing.",
+      "The case was originally put to the CNS by the French regulator (ANJ) last year, it was then upheld in July of this year. The ANJ published the decision this week.",
+      "The CNS anonymised individual identities in the published decision to prevent disproportionate prejudice, in accordance with procedural rules.",
+      "GU, the online betting operator, received a two-month suspension of online betting operations as well as a €20,000 fine.",
+      "A two-month ban on managing activities in the online betting sector and a €20,000 fine were enforced on Monsieur AB, the former CEO and head of the parent company providing staff. A similar ban and €5,000 fine was placed on Madame BG, the operator’s compliance officer."
+    ]
+  }
+}

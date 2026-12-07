@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/data.json",
+  "title": "Gibraltar should not be written off as a tier 1 gambling hub, regulator says — CryptoCasinoMedia",
+  "description": "Gibraltar Gambling Commissioner Andrew Lyman says the territory’s igaming model is “far from spent”",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/04/Gibraltar2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gibraltar should not be written off as a tier 1 gambling hub, regulator says",
+        "description": "Gibraltar Gambling Commissioner Andrew Lyman says the territory’s igaming model is “far from spent”",
+        "datePublished": "2026-09-25T18:11:27Z",
+        "dateModified": "2026-09-25T18:11:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/04/Gibraltar2.jpg?v=3",
+          "caption": "Gibraltar should not be written off as a tier 1 gambling hub, regulator says",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Gibraltar Gambling Commissioner Andrew Lyman says the territory’s igaming model is “far from spent” Gibraltar.- The Gibraltar Gambling Commissioner, Andrew Lyman , believes the territory’s igaming industry still has life in it despite recent challenges, such as the rise in Remote Gaming Duty in the UK. Lyman addressed the situation in a post on LinkedIn, lamenting layoffs but expressing optimism that the sector “remains vibrant”. A number of Gibraltar-based operators have announced restructurings. Lottoland announced in July that it had begun consulting Gibraltar employees over proposed redundancies, with the company citing “significant regulatory and commercial developments” that had materially affected profitability. Entain has also been consulting on layoffs as it seeks to cut 400 to 500 roles across various markets. More recently, approximately 40 roles across Gibraltar and Malta have been put at risk as part of a proposed 340 job cuts across Bet365’s business , which has the bulk of its operations in the UK, in Stoke-on-Trent. Lyman expressed sympathies to gambling sector employees in Gibraltar going through redundancy consultations but said he was optimistic about the sector. “The cumulative impact of media stories about multi-jurisdictional redundancies in the sector can cast a cloud over the Rock, but from my position I do not share the same views of others who see a downward trend in employment numbers as a terminal decline,” he wrote. One factor often cited for operators’ restructurings is the UK’s Autumn Budget last year, which raised Remote Gaming Duty on online casino games from 21 to 40 per cent from April 2026. Tax on online betting is to rise from 15 to 25 per cent from April 2027.",
+        "dateline": "2026-09-25 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gibraltar Gambling Commissioner Andrew Lyman says the territory’s igaming model is “far from spent”"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gibraltar.- The Gibraltar Gambling Commissioner, Andrew Lyman , believes the territory’s igaming industry still has life in it despite recent challenges, such as the rise in Remote Gaming Duty in the UK. Lyman addressed the situation in a post on LinkedIn, lamenting layoffs but expressing optimism that the sector “remains vibrant”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gibraltar should not be written off as a tier 1 gambling hub, regulator says",
+            "item": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52394740",
+    "slug": "gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026",
+    "title": "Gibraltar should not be written off as a tier 1 gambling hub, regulator says",
+    "publishedAt": "2026-09-25T18:11:27Z",
+    "modifiedAt": "2026-09-25T18:11:27Z",
+    "dateline": "2026-09-25 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/04/Gibraltar2.jpg?v=3",
+    "excerpt": "Gibraltar Gambling Commissioner Andrew Lyman says the territory’s igaming model is “far from spent”",
+    "lede": "Gibraltar Gambling Commissioner Andrew Lyman says the territory’s igaming model is “far from spent”",
+    "body": [
+      "Gibraltar Gambling Commissioner Andrew Lyman says the territory’s igaming model is “far from spent”",
+      "Gibraltar.- The Gibraltar Gambling Commissioner, Andrew Lyman , believes the territory’s igaming industry still has life in it despite recent challenges, such as the rise in Remote Gaming Duty in the UK. Lyman addressed the situation in a post on LinkedIn, lamenting layoffs but expressing optimism that the sector “remains vibrant”.",
+      "A number of Gibraltar-based operators have announced restructurings. Lottoland announced in July that it had begun consulting Gibraltar employees over proposed redundancies, with the company citing “significant regulatory and commercial developments” that had materially affected profitability. Entain has also been consulting on layoffs as it seeks to cut 400 to 500 roles across various markets. More recently, approximately 40 roles across Gibraltar and Malta have been put at risk as part of a proposed 340 job cuts across Bet365’s business , which has the bulk of its operations in the UK, in Stoke-on-Trent.",
+      "Lyman expressed sympathies to gambling sector employees in Gibraltar going through redundancy consultations but said he was optimistic about the sector.",
+      "“The cumulative impact of media stories about multi-jurisdictional redundancies in the sector can cast a cloud over the Rock, but from my position I do not share the same views of others who see a downward trend in employment numbers as a terminal decline,” he wrote.",
+      "One factor often cited for operators’ restructurings is the UK’s Autumn Budget last year, which raised Remote Gaming Duty on online casino games from 21 to 40 per cent from April 2026. Tax on online betting is to rise from 15 to 25 per cent from April 2027."
+    ]
+  }
+}

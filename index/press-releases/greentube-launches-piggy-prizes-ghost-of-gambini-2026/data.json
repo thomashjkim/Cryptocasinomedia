@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/data.json",
+  "title": "Greentube launches Piggy Prizes: Ghost of Gambini — CryptoCasinoMedia",
+  "description": "Super Lock & Spin awards a jackpot for every Gold frame, giving operators a seasonal title for the fourth quarter.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Greentube-Piggy-Prizes-Lock-Spin-Ghost-of-Gambini.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Greentube launches Piggy Prizes: Ghost of Gambini",
+        "description": "Super Lock & Spin awards a jackpot for every Gold frame, giving operators a seasonal title for the fourth quarter.",
+        "datePublished": "2026-10-20T10:42:46Z",
+        "dateModified": "2026-10-20T10:42:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Greentube-Piggy-Prizes-Lock-Spin-Ghost-of-Gambini.jpg?v=3",
+          "caption": "Greentube launches Piggy Prizes: Ghost of Gambini",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Super Lock & Spin awards a jackpot for every Gold frame, giving operators a seasonal title for the fourth quarter. Press release.- Greentube , the NOVOMATIC Digital Gaming and Entertainment division, has launched Piggy Prizes: Ghost of Gambini , a haunted mansion packed with magic, pigs and pots of prizes, in this latest addition to its hugely successful game family. Ghost of Gambini keeps the series’ signature locked prizes, with coin and pot symbols chained and padlocked on the reels. These unlock and award when they land alongside a Gambini or Ghost symbol on the centre reel, with both characters also acting as Wild symbols. The Ghost of Gambini symbol brings extra rewards to every spin, adding new coins and jackpots to the reels and boosting any existing coin it lands on to a higher value. Magic Spin can randomly stop the centre reel first with a Gambini symbol in view, while Magic Rewind can move the centre reel back to land a Gambini symbol, and rewind non-winning reels onto locked jackpot symbols. Each time a Gambini symbol lands in the centre, it throws a coin into one or both piggy pots. When a pot reaches its maximum size and pops, the Lock & Spin feature begins with three spins, rising to four if both pigs pop together. White Ghosts place Bronze frames and upgrade them to Silver and Gold, while Gold Ghosts place Gold frames directly. All frames convert to cash prizes or jackpots when the feature ends. When the Ghost of Gambini pops a pot, players enter Super Lock & Spin . Only Gold Ghosts can land during this feature, and every Gold frame awards a jackpot.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Super Lock & Spin awards a jackpot for every Gold frame, giving operators a seasonal title for the fourth quarter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Greentube , the NOVOMATIC Digital Gaming and Entertainment division, has launched Piggy Prizes: Ghost of Gambini , a haunted mansion packed with magic, pigs and pots of prizes, in this latest addition to its hugely successful game family."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Greentube launches Piggy Prizes: Ghost of Gambini",
+            "item": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15935417",
+    "slug": "greentube-launches-piggy-prizes-ghost-of-gambini-2026",
+    "title": "Greentube launches Piggy Prizes: Ghost of Gambini",
+    "publishedAt": "2026-10-20T10:42:46Z",
+    "modifiedAt": "2026-10-20T10:42:46Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/greentube-piggy-prizes-ghost-gambini",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Greentube-Piggy-Prizes-Lock-Spin-Ghost-of-Gambini.jpg?v=3",
+    "excerpt": "Super Lock & Spin awards a jackpot for every Gold frame, giving operators a seasonal title for the fourth quarter.",
+    "lede": "Super Lock & Spin awards a jackpot for every Gold frame, giving operators a seasonal title for the fourth quarter.",
+    "body": [
+      "Super Lock & Spin awards a jackpot for every Gold frame, giving operators a seasonal title for the fourth quarter.",
+      "Press release.- Greentube , the NOVOMATIC Digital Gaming and Entertainment division, has launched Piggy Prizes: Ghost of Gambini , a haunted mansion packed with magic, pigs and pots of prizes, in this latest addition to its hugely successful game family.",
+      "Ghost of Gambini keeps the series’ signature locked prizes, with coin and pot symbols chained and padlocked on the reels. These unlock and award when they land alongside a Gambini or Ghost symbol on the centre reel, with both characters also acting as Wild symbols.",
+      "The Ghost of Gambini symbol brings extra rewards to every spin, adding new coins and jackpots to the reels and boosting any existing coin it lands on to a higher value. Magic Spin can randomly stop the centre reel first with a Gambini symbol in view, while Magic Rewind can move the centre reel back to land a Gambini symbol, and rewind non-winning reels onto locked jackpot symbols.",
+      "Each time a Gambini symbol lands in the centre, it throws a coin into one or both piggy pots. When a pot reaches its maximum size and pops, the Lock & Spin feature begins with three spins, rising to four if both pigs pop together. White Ghosts place Bronze frames and upgrade them to Silver and Gold, while Gold Ghosts place Gold frames directly. All frames convert to cash prizes or jackpots when the feature ends.",
+      "When the Ghost of Gambini pops a pot, players enter Super Lock & Spin . Only Gold Ghosts can land during this feature, and every Gold frame awards a jackpot."
+    ]
+  }
+}

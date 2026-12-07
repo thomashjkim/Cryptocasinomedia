@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/15-people-investigated-over-slot-fraud-in-italy-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/15-people-investigated-over-slot-fraud-in-italy-2026/data.json",
+  "title": "15 people investigated over slot fraud in Italy — CryptoCasinoMedia",
+  "description": "Authorities in Italy have placed 15 people under investigation over an alleged fraud involving manipulated slot machines. The gambling office of the Customs and Monopolies Agency (ADM), in collaboration with Italy’s Carabinieri police force, has announced that",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Carabinieri.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/15-people-investigated-over-slot-fraud-in-italy-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "15 people investigated over slot fraud in Italy",
+        "description": "Authorities in Italy have placed 15 people under investigation over an alleged fraud involving manipulated slot machines. The gambling office of the Customs and Monopolies Agency (ADM), in collaboration with Italy’s Carabinieri police force, has announced that",
+        "datePublished": "2026-10-27T17:02:02Z",
+        "dateModified": "2026-10-27T17:02:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/15-people-investigated-over-slot-fraud-in-italy-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Carabinieri.jpg?v=3",
+          "caption": "15 people investigated over slot fraud in Italy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Authorities in Italy have placed 15 people under investigation over an alleged fraud involving manipulated slot machines. The gambling office of the Customs and Monopolies Agency (ADM), in collaboration with Italy’s Carabinieri police force, has announced that raids are being carried out across multiple addresses in the Cosenza province. A total of 145 slot machines were seized, together with €80,000 in cash. A total of 15 people have been alleged to have participated to some extent. Two are currently under house arrest, six had non-custody proceedings initiated against them, while seven have been barred from conducting or participating in gambling for a period of one year. According to the authorities, the machines were duped with an illegal electronic card to register the wagers without being connected to the state register, circumventing the national Prelievo Erariale Unico gambling levy that taxes wagers made on slot machines. A probe has also been launched in a possible bribery involving an ADM official in Cosenza. Authorities further revealed that the suspect has allegedly received payments in exchange for information regarding planned site inspections, including dates and times.",
+        "dateline": "2026-10-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Authorities in Italy have placed 15 people under investigation over an alleged fraud involving manipulated slot machines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The gambling office of the Customs and Monopolies Agency (ADM), in collaboration with Italy’s Carabinieri police force, has announced that raids are being carried out across multiple addresses in the Cosenza province."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "15 people investigated over slot fraud in Italy",
+            "item": "https://cryptocasinomedia.com/press-releases/15-people-investigated-over-slot-fraud-in-italy-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64871809",
+    "slug": "15-people-investigated-over-slot-fraud-in-italy-2026",
+    "title": "15 people investigated over slot fraud in Italy",
+    "publishedAt": "2026-10-27T17:02:02Z",
+    "modifiedAt": "2026-10-27T17:02:02Z",
+    "dateline": "2026-10-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/10/27/italy-illegal-gambling/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Carabinieri.jpg?v=3",
+    "excerpt": "Authorities in Italy have placed 15 people under investigation over an alleged fraud involving manipulated slot machines. The gambling office of the Customs and Monopolies Agency (ADM), in collaboration with Italy’s Carabinieri police force, has announced that",
+    "lede": "Authorities in Italy have placed 15 people under investigation over an alleged fraud involving manipulated slot machines.",
+    "body": [
+      "Authorities in Italy have placed 15 people under investigation over an alleged fraud involving manipulated slot machines.",
+      "The gambling office of the Customs and Monopolies Agency (ADM), in collaboration with Italy’s Carabinieri police force, has announced that raids are being carried out across multiple addresses in the Cosenza province.",
+      "A total of 145 slot machines were seized, together with €80,000 in cash. A total of 15 people have been alleged to have participated to some extent.",
+      "Two are currently under house arrest, six had non-custody proceedings initiated against them, while seven have been barred from conducting or participating in gambling for a period of one year.",
+      "According to the authorities, the machines were duped with an illegal electronic card to register the wagers without being connected to the state register, circumventing the national Prelievo Erariale Unico gambling levy that taxes wagers made on slot machines.",
+      "A probe has also been launched in a possible bribery involving an ADM official in Cosenza. Authorities further revealed that the suspect has allegedly received payments in exchange for information regarding planned site inspections, including dates and times."
+    ]
+  }
+}

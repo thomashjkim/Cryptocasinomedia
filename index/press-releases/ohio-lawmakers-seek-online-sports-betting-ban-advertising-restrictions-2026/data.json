@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ohio-lawmakers-seek-online-sports-betting-ban-advertising-restrictions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ohio-lawmakers-seek-online-sports-betting-ban-advertising-restrictions-2026/data.json",
+  "title": "Ohio Lawmakers Seek Online Sports Betting Ban, Advertising Restrictions — CryptoCasinoMedia",
+  "description": "Proposal considered ‘short-sighted’ by lawmaker who helped legalize sports betting Three Ohio Republican lawmakers said Wednesday they will propose legislation to eliminate online sports betting across the state, a move that could cost the state more than $200",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Save_Ohio_Sports_Presser_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ohio-lawmakers-seek-online-sports-betting-ban-advertising-restrictions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ohio Lawmakers Seek Online Sports Betting Ban, Advertising Restrictions",
+        "description": "Proposal considered ‘short-sighted’ by lawmaker who helped legalize sports betting Three Ohio Republican lawmakers said Wednesday they will propose legislation to eliminate online sports betting across the state, a move that could cost the state more than $200",
+        "datePublished": "2026-04-09T11:30:00Z",
+        "dateModified": "2026-04-09T11:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ohio-lawmakers-seek-online-sports-betting-ban-advertising-restrictions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Save_Ohio_Sports_Presser_1200.jpg?v=3",
+          "caption": "Ohio Lawmakers Seek Online Sports Betting Ban, Advertising Restrictions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Proposal considered ‘short-sighted’ by lawmaker who helped legalize sports betting Three Ohio Republican lawmakers said Wednesday they will propose legislation to eliminate online sports betting across the state, a move that could cost the state more than $200 million in tax revenue for education and problem gambling services. However, state Reps. Riordan McClain (R-Upper Sandusky), Gary Click (R-Vickery) and Johnathan Newman (R-Troy) said that the societal costs and questions about sports integrity created by online wagering, which started in Ohio more than three years ago, are more pressing state issues. As a fan, I want to watch highly talented individuals and teams compete at the highest levels,” said McClain about the yet-to-be-filed legislation called the Save Ohio Sports Act . “I want to know that the outcome is determined on the field of play, not by the gambling markets.” During a 50-minute press conference at the Ohio Statehouse in Columbus Wednesday, the three legislators and other supporters of the measure kept hammering on the addictive nature of online gambling and the constant stream of television and radio commercials and references to betting frequently mentioned during broadcasts. The Save Ohio Sports Act would actually be two pieces of legislation. Its proponents are not calling for an outright ban, as Ohioans could still place sports bets – with strict limits – at casinos across the state.",
+        "dateline": "2026-04-09 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Proposal considered ‘short-sighted’ by lawmaker who helped legalize sports betting"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three Ohio Republican lawmakers said Wednesday they will propose legislation to eliminate online sports betting across the state, a move that could cost the state more than $200 million in tax revenue for education and problem gambling services."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ohio Lawmakers Seek Online Sports Betting Ban, Advertising Restrictions",
+            "item": "https://cryptocasinomedia.com/press-releases/ohio-lawmakers-seek-online-sports-betting-ban-advertising-restrictions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38372867",
+    "slug": "ohio-lawmakers-seek-online-sports-betting-ban-advertising-restrictions-2026",
+    "title": "Ohio Lawmakers Seek Online Sports Betting Ban, Advertising Restrictions",
+    "publishedAt": "2026-04-09T11:30:00Z",
+    "modifiedAt": "2026-04-09T11:30:00Z",
+    "dateline": "2026-04-09 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/153022/ohio-lawmakers-seek-online-sports-betting-ban-advertising-restrictions",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/Save_Ohio_Sports_Presser_1200.jpg?v=3",
+    "excerpt": "Proposal considered ‘short-sighted’ by lawmaker who helped legalize sports betting Three Ohio Republican lawmakers said Wednesday they will propose legislation to eliminate online sports betting across the state, a move that could cost the state more than $200",
+    "lede": "Proposal considered ‘short-sighted’ by lawmaker who helped legalize sports betting",
+    "body": [
+      "Proposal considered ‘short-sighted’ by lawmaker who helped legalize sports betting",
+      "Three Ohio Republican lawmakers said Wednesday they will propose legislation to eliminate online sports betting across the state, a move that could cost the state more than $200 million in tax revenue for education and problem gambling services.",
+      "However, state Reps. Riordan McClain (R-Upper Sandusky), Gary Click (R-Vickery) and Johnathan Newman (R-Troy) said that the societal costs and questions about sports integrity created by online wagering, which started in Ohio more than three years ago, are more pressing state issues.",
+      "As a fan, I want to watch highly talented individuals and teams compete at the highest levels,” said McClain about the yet-to-be-filed legislation called the Save Ohio Sports Act . “I want to know that the outcome is determined on the field of play, not by the gambling markets.”",
+      "During a 50-minute press conference at the Ohio Statehouse in Columbus Wednesday, the three legislators and other supporters of the measure kept hammering on the addictive nature of online gambling and the constant stream of television and radio commercials and references to betting frequently mentioned during broadcasts.",
+      "The Save Ohio Sports Act would actually be two pieces of legislation. Its proponents are not calling for an outright ban, as Ohioans could still place sports bets – with strict limits – at casinos across the state."
+    ]
+  }
+}

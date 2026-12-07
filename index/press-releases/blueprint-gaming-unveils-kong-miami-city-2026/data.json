@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/data.json",
+  "title": "Blueprint Gaming unveils Kong Miami City — CryptoCasinoMedia",
+  "description": "Blueprint Gaming’s latest Kong release introduces a Miami-inspired setting alongside dual bonus mechanics and progressive gameplay features.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/Blueprint-Gaming-Kong-Miami-City.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Blueprint Gaming unveils Kong Miami City",
+        "description": "Blueprint Gaming’s latest Kong release introduces a Miami-inspired setting alongside dual bonus mechanics and progressive gameplay features.",
+        "datePublished": "2026-11-12T09:52:45Z",
+        "dateModified": "2026-11-12T09:52:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/Blueprint-Gaming-Kong-Miami-City.jpg?v=3",
+          "caption": "Blueprint Gaming unveils Kong Miami City",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Blueprint Gaming’s latest Kong release introduces a Miami-inspired setting alongside dual bonus mechanics and progressive gameplay features. Press release.- Blueprint Gaming has seen its mischievous gorilla work his way up to become the ultimate kingpin in Kong Miami City , with the explosive release leading with a dual bonus offering, new progressive collect modifiers and a special master plan trail. Set against the vibrant backdrop of Miami’s criminal underworld, Kong is on a mission to claim territory and accumulate riches, with players joining his rise through a series of increasingly powerful features. At the heart of the action are Kong Collects . Five distinct collect modifiers – Collect, Drive by Collect, Heist Collect, Hitman Collect and Stealth Collect – offer different ways to gather cash prizes, with the potential to boost values and introduce further opportunities across the reels. Adding another layer of anticipation, the Most Wanted Chest sits above the reels, steadily filling with gold coins following dead spins. Once sufficiently charged, the chest can burst open at any moment, unleashing one of the other five modifiers to further shape the gameplay. The main event arrives with Miami City Spins , triggered by landing three or more bonus symbols to award 10 free spins, with all previously unlocked collect modifiers remaining active. Landing three collect icons also awards additional spins and cash multipliers, with enough symbols accumulated delivering a 10x multiplier every time future cash prizes are gathered.",
+        "dateline": "2026-11-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blueprint Gaming’s latest Kong release introduces a Miami-inspired setting alongside dual bonus mechanics and progressive gameplay features."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Blueprint Gaming has seen its mischievous gorilla work his way up to become the ultimate kingpin in Kong Miami City , with the explosive release leading with a dual bonus offering, new progressive collect modifiers and a special master plan trail."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blueprint Gaming unveils Kong Miami City",
+            "item": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62318061",
+    "slug": "blueprint-gaming-unveils-kong-miami-city-2026",
+    "title": "Blueprint Gaming unveils Kong Miami City",
+    "publishedAt": "2026-11-12T09:52:45Z",
+    "modifiedAt": "2026-11-12T09:52:45Z",
+    "dateline": "2026-11-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/kong-miami-city-slot",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/Blueprint-Gaming-Kong-Miami-City.jpg?v=3",
+    "excerpt": "Blueprint Gaming’s latest Kong release introduces a Miami-inspired setting alongside dual bonus mechanics and progressive gameplay features.",
+    "lede": "Blueprint Gaming’s latest Kong release introduces a Miami-inspired setting alongside dual bonus mechanics and progressive gameplay features.",
+    "body": [
+      "Blueprint Gaming’s latest Kong release introduces a Miami-inspired setting alongside dual bonus mechanics and progressive gameplay features.",
+      "Press release.- Blueprint Gaming has seen its mischievous gorilla work his way up to become the ultimate kingpin in Kong Miami City , with the explosive release leading with a dual bonus offering, new progressive collect modifiers and a special master plan trail.",
+      "Set against the vibrant backdrop of Miami’s criminal underworld, Kong is on a mission to claim territory and accumulate riches, with players joining his rise through a series of increasingly powerful features.",
+      "At the heart of the action are Kong Collects . Five distinct collect modifiers – Collect, Drive by Collect, Heist Collect, Hitman Collect and Stealth Collect – offer different ways to gather cash prizes, with the potential to boost values and introduce further opportunities across the reels.",
+      "Adding another layer of anticipation, the Most Wanted Chest sits above the reels, steadily filling with gold coins following dead spins. Once sufficiently charged, the chest can burst open at any moment, unleashing one of the other five modifiers to further shape the gameplay.",
+      "The main event arrives with Miami City Spins , triggered by landing three or more bonus symbols to award 10 free spins, with all previously unlocked collect modifiers remaining active. Landing three collect icons also awards additional spins and cash multipliers, with enough symbols accumulated delivering a 10x multiplier every time future cash prizes are gathered."
+    ]
+  }
+}

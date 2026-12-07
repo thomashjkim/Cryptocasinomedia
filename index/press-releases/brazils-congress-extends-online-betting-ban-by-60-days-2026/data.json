@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/data.json",
+  "title": "Brazil’s Congress extends online betting ban by 60 days — CryptoCasinoMedia",
+  "description": "The indefinite online gambling in Brazil has been extended by another 60 days by the President of the National Congress, Senator Davi Alcolumbre. As reported by SBC Notícias Brasil, Alcolumbre signed Act No.118/2026 on 10 November, with the decision subsequent",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/The-Senate-of-Brazil.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil’s Congress extends online betting ban by 60 days",
+        "description": "The indefinite online gambling in Brazil has been extended by another 60 days by the President of the National Congress, Senator Davi Alcolumbre. As reported by SBC Notícias Brasil, Alcolumbre signed Act No.118/2026 on 10 November, with the decision subsequent",
+        "datePublished": "2026-11-11T15:31:59Z",
+        "dateModified": "2026-11-11T15:31:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/The-Senate-of-Brazil.jpg?v=3",
+          "caption": "Brazil’s Congress extends online betting ban by 60 days",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The indefinite online gambling in Brazil has been extended by another 60 days by the President of the National Congress , Senator Davi Alcolumbre . As reported by SBC Notícias Brasil , Alcolumbre signed Act No.118/2026 on 10 November, with the decision subsequently published in the federal government’s official gazette today (11 November). The Act extends the validity of President Lula da Silva’ s Provisional Measure (MP) banning online gambling for a further 60 days. The measure will now be valid until March 2027, unless struck down by another means before then. Brazil’s Congress initiated its 120 day review of Lula’s ban shortly after measure was announced by the president on 25 September. Legislators have decided that the period should be extended to accommodate the parliamentary recess between 23 December 2026-1 January 2027. Congress has the power to reject or amend Lula’s legislation. The race is now on for the betting industry to get lobbying underway to persuade Congress to allow it to return in some form. The measure will first be examined by a joint committee composed of both Deputies and Senators, representing in the lower and upper houses of congress. It will then be debated on the floors of the Chamber of Deputies and Federal Senate .",
+        "dateline": "2026-11-11 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The indefinite online gambling in Brazil has been extended by another 60 days by the President of the National Congress , Senator Davi Alcolumbre ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As reported by SBC Notícias Brasil , Alcolumbre signed Act No.118/2026 on 10 November, with the decision subsequently published in the federal government’s official gazette today (11 November)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil’s Congress extends online betting ban by 60 days",
+            "item": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4936346",
+    "slug": "brazils-congress-extends-online-betting-ban-by-60-days-2026",
+    "title": "Brazil’s Congress extends online betting ban by 60 days",
+    "publishedAt": "2026-11-11T15:31:59Z",
+    "modifiedAt": "2026-11-11T15:31:59Z",
+    "dateline": "2026-11-11 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/11/11/brazils-congress-extends-online-betting-ban-by-60-days/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/The-Senate-of-Brazil.jpg?v=3",
+    "excerpt": "The indefinite online gambling in Brazil has been extended by another 60 days by the President of the National Congress, Senator Davi Alcolumbre. As reported by SBC Notícias Brasil, Alcolumbre signed Act No.118/2026 on 10 November, with the decision subsequent",
+    "lede": "The indefinite online gambling in Brazil has been extended by another 60 days by the President of the National Congress , Senator Davi Alcolumbre .",
+    "body": [
+      "The indefinite online gambling in Brazil has been extended by another 60 days by the President of the National Congress , Senator Davi Alcolumbre .",
+      "As reported by SBC Notícias Brasil , Alcolumbre signed Act No.118/2026 on 10 November, with the decision subsequently published in the federal government’s official gazette today (11 November).",
+      "The Act extends the validity of President Lula da Silva’ s Provisional Measure (MP) banning online gambling for a further 60 days. The measure will now be valid until March 2027, unless struck down by another means before then.",
+      "Brazil’s Congress initiated its 120 day review of Lula’s ban shortly after measure was announced by the president on 25 September. Legislators have decided that the period should be extended to accommodate the parliamentary recess between 23 December 2026-1 January 2027.",
+      "Congress has the power to reject or amend Lula’s legislation. The race is now on for the betting industry to get lobbying underway to persuade Congress to allow it to return in some form.",
+      "The measure will first be examined by a joint committee composed of both Deputies and Senators, representing in the lower and upper houses of congress. It will then be debated on the floors of the Chamber of Deputies and Federal Senate ."
+    ]
+  }
+}

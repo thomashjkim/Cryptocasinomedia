@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evolution-terminates-merger-agreement-with-galaxy-gaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evolution-terminates-merger-agreement-with-galaxy-gaming-2026/data.json",
+  "title": "Evolution terminates merger agreement with Galaxy Gaming — CryptoCasinoMedia",
+  "description": "Evolution has pulled the plug on its planned takeover of Galaxy Gaming after prolonged regulatory delays stalled the transaction.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/200125-ice-0026-1-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evolution-terminates-merger-agreement-with-galaxy-gaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Evolution terminates merger agreement with Galaxy Gaming",
+        "description": "Evolution has pulled the plug on its planned takeover of Galaxy Gaming after prolonged regulatory delays stalled the transaction.",
+        "datePublished": "2026-07-21T10:02:49Z",
+        "dateModified": "2026-07-21T10:02:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evolution-terminates-merger-agreement-with-galaxy-gaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/200125-ice-0026-1-scaled.jpg?v=3",
+          "caption": "Evolution terminates merger agreement with Galaxy Gaming",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Evolution has given notice of termination for the merger agreement with the specialist table games and casino technology provider Galaxy Gaming. Evolution made the announcement on Tuesday, following comments from its CEO Martin Carlesund last week that emphasised the agreement wasn’t vital to the business. The supplier giant will be required to pay Galaxy Gaming $5.2 million as a termination fee. Despite the termination, Evolution stated it will continue to work with Galaxy Gaming within the framework of its existing business relationship. In 2023, the two companies penned a 10-year extension to their licensing agreement. In the press release for Evolution’s Q2 results , Carlesund hinted that such an announcement was coming after the closing period for the deal expired on Friday.",
+        "dateline": "2026-07-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evolution has given notice of termination for the merger agreement with the specialist table games and casino technology provider Galaxy Gaming."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evolution made the announcement on Tuesday, following comments from its CEO Martin Carlesund last week that emphasised the agreement wasn’t vital to the business."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Evolution terminates merger agreement with Galaxy Gaming",
+            "item": "https://cryptocasinomedia.com/press-releases/evolution-terminates-merger-agreement-with-galaxy-gaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88245513",
+    "slug": "evolution-terminates-merger-agreement-with-galaxy-gaming-2026",
+    "title": "Evolution terminates merger agreement with Galaxy Gaming",
+    "publishedAt": "2026-07-21T10:02:49Z",
+    "modifiedAt": "2026-07-21T10:02:49Z",
+    "dateline": "2026-07-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/evolution-terminate-merger-agreement-galaxy-gaming/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/200125-ice-0026-1-scaled.jpg?v=3",
+    "excerpt": "Evolution has pulled the plug on its planned takeover of Galaxy Gaming after prolonged regulatory delays stalled the transaction.",
+    "lede": "Evolution has given notice of termination for the merger agreement with the specialist table games and casino technology provider Galaxy Gaming.",
+    "body": [
+      "Evolution has given notice of termination for the merger agreement with the specialist table games and casino technology provider Galaxy Gaming.",
+      "Evolution made the announcement on Tuesday, following comments from its CEO Martin Carlesund last week that emphasised the agreement wasn’t vital to the business.",
+      "The supplier giant will be required to pay Galaxy Gaming $5.2 million as a termination fee.",
+      "Despite the termination, Evolution stated it will continue to work with Galaxy Gaming within the framework of its existing business relationship.",
+      "In 2023, the two companies penned a 10-year extension to their licensing agreement.",
+      "In the press release for Evolution’s Q2 results , Carlesund hinted that such an announcement was coming after the closing period for the deal expired on Friday."
+    ]
+  }
+}

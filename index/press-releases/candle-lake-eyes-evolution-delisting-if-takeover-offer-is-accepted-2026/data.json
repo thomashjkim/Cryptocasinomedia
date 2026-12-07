@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/candle-lake-eyes-evolution-delisting-if-takeover-offer-is-accepted-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/candle-lake-eyes-evolution-delisting-if-takeover-offer-is-accepted-2026/data.json",
+  "title": "Candle Lake eyes Evolution delisting if takeover offer is accepted — CryptoCasinoMedia",
+  "description": "The Cayman Islands-based investment entity now holds nearly 32% of Evolution shares which trigged a mandatory offer obligation.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/07/200125_ICE_0023-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/candle-lake-eyes-evolution-delisting-if-takeover-offer-is-accepted-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Candle Lake eyes Evolution delisting if takeover offer is accepted",
+        "description": "The Cayman Islands-based investment entity now holds nearly 32% of Evolution shares which trigged a mandatory offer obligation.",
+        "datePublished": "2026-08-14T11:12:30Z",
+        "dateModified": "2026-08-14T11:12:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/candle-lake-eyes-evolution-delisting-if-takeover-offer-is-accepted-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/07/200125_ICE_0023-scaled.jpg?v=3",
+          "caption": "Candle Lake eyes Evolution delisting if takeover offer is accepted",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Candle Lake Limited, an investment entity controlled by Cayman Islands-based investor Kenneth Dart, has announced a mandatory public cash offer to acquire all remaining outstanding shares of Evolution AB. The offer price is set at SEK695 ($72.89) per Evolution share, valuing the company at approximately SEK131.7 billion, based on 189.45 million outstanding shares (excluding about 9.78 million treasury shares held by Evolution). For shareholders not already controlled by Candle Lake, the total offer represents a value of roughly SEK90.1 billion. The move follows recent market purchases that pushed its direct holding above the mandatory bid threshold mandated by Swedish takeover regulations. On 24 July , Candle Lake increased its stake in Evolution to 30%, by acquiring an additional 2,050,000 shares at a maximum price of SEK695 each. As of the latest announcement, Candle Lake and its controlled parties hold 59,798,619 Evolution shares, representing around 31.56% of outstanding shares, meaning it had surpassed the mandatory bid threshold, triggering an offer.",
+        "dateline": "2026-08-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Candle Lake Limited, an investment entity controlled by Cayman Islands-based investor Kenneth Dart, has announced a mandatory public cash offer to acquire all remaining outstanding shares of Evolution AB."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The offer price is set at SEK695 ($72.89) per Evolution share, valuing the company at approximately SEK131.7 billion, based on 189.45 million outstanding shares (excluding about 9.78 million treasury shares held by Evolution)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Candle Lake eyes Evolution delisting if takeover offer is accepted",
+            "item": "https://cryptocasinomedia.com/press-releases/candle-lake-eyes-evolution-delisting-if-takeover-offer-is-accepted-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-90734517",
+    "slug": "candle-lake-eyes-evolution-delisting-if-takeover-offer-is-accepted-2026",
+    "title": "Candle Lake eyes Evolution delisting if takeover offer is accepted",
+    "publishedAt": "2026-08-14T11:12:30Z",
+    "modifiedAt": "2026-08-14T11:12:30Z",
+    "dateline": "2026-08-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/candle-lake-will-delist-evolution-nasdaq-stockholm-mandatory-cash-offer-accepted/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/07/200125_ICE_0023-scaled.jpg?v=3",
+    "excerpt": "The Cayman Islands-based investment entity now holds nearly 32% of Evolution shares which trigged a mandatory offer obligation.",
+    "lede": "Candle Lake Limited, an investment entity controlled by Cayman Islands-based investor Kenneth Dart, has announced a mandatory public cash offer to acquire all remaining outstanding shares of Evolution AB.",
+    "body": [
+      "Candle Lake Limited, an investment entity controlled by Cayman Islands-based investor Kenneth Dart, has announced a mandatory public cash offer to acquire all remaining outstanding shares of Evolution AB.",
+      "The offer price is set at SEK695 ($72.89) per Evolution share, valuing the company at approximately SEK131.7 billion, based on 189.45 million outstanding shares (excluding about 9.78 million treasury shares held by Evolution).",
+      "For shareholders not already controlled by Candle Lake, the total offer represents a value of roughly SEK90.1 billion.",
+      "The move follows recent market purchases that pushed its direct holding above the mandatory bid threshold mandated by Swedish takeover regulations.",
+      "On 24 July , Candle Lake increased its stake in Evolution to 30%, by acquiring an additional 2,050,000 shares at a maximum price of SEK695 each.",
+      "As of the latest announcement, Candle Lake and its controlled parties hold 59,798,619 Evolution shares, representing around 31.56% of outstanding shares, meaning it had surpassed the mandatory bid threshold, triggering an offer."
+    ]
+  }
+}

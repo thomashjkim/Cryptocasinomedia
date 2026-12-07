@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/data.json",
+  "title": "Tabcorp bids £140m to acquire BetMakers to fast-track wagering makeover — CryptoCasinoMedia",
+  "description": "Tabcorp Holdings has entered into a definitive agreement to acquire BetMakers Technology Group, in a strategic move to overhaul its wagering capacity for horseracing across Australian states and new markets. Rumours of a deal have been circling for some time. ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Tab-sign-on-a-building-in-Brisbane-e1786350522572.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tabcorp bids £140m to acquire BetMakers to fast-track wagering makeover",
+        "description": "Tabcorp Holdings has entered into a definitive agreement to acquire BetMakers Technology Group, in a strategic move to overhaul its wagering capacity for horseracing across Australian states and new markets. Rumours of a deal have been circling for some time. ",
+        "datePublished": "2026-08-10T09:30:26Z",
+        "dateModified": "2026-08-10T09:30:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Tab-sign-on-a-building-in-Brisbane-e1786350522572.jpg?v=3",
+          "caption": "Tabcorp bids £140m to acquire BetMakers to fast-track wagering makeover",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tabcorp Holdings has entered into a definitive agreement to acquire BetMakers Technology Group , in a strategic move to overhaul its wagering capacity for horseracing across Australian states and new markets. Rumours of a deal have been circling for some time. In early 2026, Australian media reported that Tabcorp had approached BetMakers Executive Chairman, Matt Davey , regarding a potential a c quisition of the wagering technology business. The purchase became a reality this morning when the ASX was informed of Tabcorp initiating an A$0.24 per share deal to acquire BetMakers. BetMakers’ board has unanimously approved Tabcorp’s acquisition offer to shareholders. The transaction carries an equity value of approximately A$283m (£148m) and an enterprise value of A$267m (£140m) . BetMakers is viewed as an asset to modernise Tabcorp’s wagering technology and continue the buildout of its B2B business as a long-term commercial objective.",
+        "dateline": "2026-08-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tabcorp Holdings has entered into a definitive agreement to acquire BetMakers Technology Group , in a strategic move to overhaul its wagering capacity for horseracing across Australian states and new markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rumours of a deal have been circling for some time. In early 2026, Australian media reported that Tabcorp had approached BetMakers Executive Chairman, Matt Davey , regarding a potential a c quisition of the wagering technology business."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tabcorp bids £140m to acquire BetMakers to fast-track wagering makeover",
+            "item": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85331781",
+    "slug": "tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026",
+    "title": "Tabcorp bids £140m to acquire BetMakers to fast-track wagering makeover",
+    "publishedAt": "2026-08-10T09:30:26Z",
+    "modifiedAt": "2026-08-10T09:30:26Z",
+    "dateline": "2026-08-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/latestnews/2026/08/10/tabcorp-betmakers-ma/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Tab-sign-on-a-building-in-Brisbane-e1786350522572.jpg?v=3",
+    "excerpt": "Tabcorp Holdings has entered into a definitive agreement to acquire BetMakers Technology Group, in a strategic move to overhaul its wagering capacity for horseracing across Australian states and new markets. Rumours of a deal have been circling for some time. ",
+    "lede": "Tabcorp Holdings has entered into a definitive agreement to acquire BetMakers Technology Group , in a strategic move to overhaul its wagering capacity for horseracing across Australian states and new markets.",
+    "body": [
+      "Tabcorp Holdings has entered into a definitive agreement to acquire BetMakers Technology Group , in a strategic move to overhaul its wagering capacity for horseracing across Australian states and new markets.",
+      "Rumours of a deal have been circling for some time. In early 2026, Australian media reported that Tabcorp had approached BetMakers Executive Chairman, Matt Davey , regarding a potential a c quisition of the wagering technology business.",
+      "The purchase became a reality this morning when the ASX was informed of Tabcorp initiating an A$0.24 per share deal to acquire BetMakers.",
+      "BetMakers’ board has unanimously approved Tabcorp’s acquisition offer to shareholders.",
+      "The transaction carries an equity value of approximately A$283m (£148m) and an enterprise value of A$267m (£140m) .",
+      "BetMakers is viewed as an asset to modernise Tabcorp’s wagering technology and continue the buildout of its B2B business as a long-term commercial objective."
+    ]
+  }
+}

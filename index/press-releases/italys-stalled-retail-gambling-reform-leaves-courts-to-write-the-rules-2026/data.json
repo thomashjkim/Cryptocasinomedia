@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italys-stalled-retail-gambling-reform-leaves-courts-to-write-the-rules-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italys-stalled-retail-gambling-reform-leaves-courts-to-write-the-rules-2026/data.json",
+  "title": "Italy’s stalled retail gambling reform leaves courts to write the rules — CryptoCasinoMedia",
+  "description": "Italian industry leaders at SBC Summit said no government would touch land-based reform before the election, as a Council of State ruling reshapes the top-up network and hyper-regulation squeezes smaller online operators.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Italy-Pin-on-map.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italys-stalled-retail-gambling-reform-leaves-courts-to-write-the-rules-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy’s stalled retail gambling reform leaves courts to write the rules",
+        "description": "Italian industry leaders at SBC Summit said no government would touch land-based reform before the election, as a Council of State ruling reshapes the top-up network and hyper-regulation squeezes smaller online operators.",
+        "datePublished": "2026-10-07T07:57:26Z",
+        "dateModified": "2026-10-07T07:57:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italys-stalled-retail-gambling-reform-leaves-courts-to-write-the-rules-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Italy-Pin-on-map.jpg?v=3",
+          "caption": "Italy’s stalled retail gambling reform leaves courts to write the rules",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Italy’s land-based gambling reform is stuck in political limbo, leaving judges rather than lawmakers to set the rules, industry leaders warned at SBC Summit in Lisbon last week. Speaking on the “Beyond the Reform: The New Italian Gaming Landscape” panel on Wednesday 30 September, Quirino Mancini, co-founder and executive committee member of IMGL, said he could not see any government tackling the reorganisation of the retail network before Italy’s next general election. “I would struggle to imagine that, in the year before elections, any government, no matter the colour, would seriously address the reorganisation,” he said. “Gambling is a very sensitive issue, and that is the reason why, in my view, we are where we are.” The stalemate matters because retail still accounts for roughly three-quarters of Italy’s gambling market, worth more than €21 billion. While the online sector is completing a sweeping overhaul , with new rules taking effect on 13 November, the land-based reform has yet to begin. Mancini noted that the first reference to reorganising the network dates back to the 2016 Stability Law, “a good ten years ago”. The technical framework is largely agreed, he said: central government sets network size, density, opening hours and distances from sensitive sites, while regions and municipalities handle implementation.",
+        "dateline": "2026-10-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy’s land-based gambling reform is stuck in political limbo, leaving judges rather than lawmakers to set the rules, industry leaders warned at SBC Summit in Lisbon last week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking on the “Beyond the Reform: The New Italian Gaming Landscape” panel on Wednesday 30 September, Quirino Mancini, co-founder and executive committee member of IMGL, said he could not see any government tackling the reorganisation of the retail network before Italy’s next general election."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy’s stalled retail gambling reform leaves courts to write the rules",
+            "item": "https://cryptocasinomedia.com/press-releases/italys-stalled-retail-gambling-reform-leaves-courts-to-write-the-rules-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17556187",
+    "slug": "italys-stalled-retail-gambling-reform-leaves-courts-to-write-the-rules-2026",
+    "title": "Italy’s stalled retail gambling reform leaves courts to write the rules",
+    "publishedAt": "2026-10-07T07:57:26Z",
+    "modifiedAt": "2026-10-07T07:57:26Z",
+    "dateline": "2026-10-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/italy-stalled-retail-gambling-reform-leaves-courts-writing-rules/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Italy-Pin-on-map.jpg?v=3",
+    "excerpt": "Italian industry leaders at SBC Summit said no government would touch land-based reform before the election, as a Council of State ruling reshapes the top-up network and hyper-regulation squeezes smaller online operators.",
+    "lede": "Italy’s land-based gambling reform is stuck in political limbo, leaving judges rather than lawmakers to set the rules, industry leaders warned at SBC Summit in Lisbon last week.",
+    "body": [
+      "Italy’s land-based gambling reform is stuck in political limbo, leaving judges rather than lawmakers to set the rules, industry leaders warned at SBC Summit in Lisbon last week.",
+      "Speaking on the “Beyond the Reform: The New Italian Gaming Landscape” panel on Wednesday 30 September, Quirino Mancini, co-founder and executive committee member of IMGL, said he could not see any government tackling the reorganisation of the retail network before Italy’s next general election.",
+      "“I would struggle to imagine that, in the year before elections, any government, no matter the colour, would seriously address the reorganisation,” he said.",
+      "“Gambling is a very sensitive issue, and that is the reason why, in my view, we are where we are.”",
+      "The stalemate matters because retail still accounts for roughly three-quarters of Italy’s gambling market, worth more than €21 billion. While the online sector is completing a sweeping overhaul , with new rules taking effect on 13 November, the land-based reform has yet to begin.",
+      "Mancini noted that the first reference to reorganising the network dates back to the 2016 Stability Law, “a good ten years ago”. The technical framework is largely agreed, he said: central government sets network size, density, opening hours and distances from sensitive sites, while regions and municipalities handle implementation."
+    ]
+  }
+}

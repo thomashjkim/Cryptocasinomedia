@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-lords-call-for-blanket-gambling-advertising-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-lords-call-for-blanket-gambling-advertising-ban-2026/data.json",
+  "title": "UK Lords call for blanket gambling advertising ban — CryptoCasinoMedia",
+  "description": "Peers argue that UK gambling advertising rules increasingly make it an outlier in Europe.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/425b95e9-d6da-4416-a14a-8c9419f32c10.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-lords-call-for-blanket-gambling-advertising-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK Lords call for blanket gambling advertising ban",
+        "description": "Peers argue that UK gambling advertising rules increasingly make it an outlier in Europe.",
+        "datePublished": "2026-09-17T14:24:28Z",
+        "dateModified": "2026-09-17T14:24:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-lords-call-for-blanket-gambling-advertising-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/425b95e9-d6da-4416-a14a-8c9419f32c10.jpg?v=3",
+          "caption": "UK Lords call for blanket gambling advertising ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Peers argue that UK gambling advertising rules increasingly make it an outlier in Europe. UK.- Members of the House of Lords Liaison Committee have called for a comprehensive ban on gambling advertising in the UK. The intervention follows a study from the Local Health and Global Profits (LHGP) research consortium and campaigning by local government authorities. The committee pointed to restrictions introduced in other countries, arguing that the UK has become a “comparative outlier” in its approach to gambling advertising. It highlighted the Netherlands, where there’s already a ban on non-targeted gambling ads and proposals now under consideration for a blanket ban. Led by Lord Foster of Bath , chair of Peers for Gambling Reform (PGR), the committee argues that “gambling should be tolerated but not stimulated”. “Up to a million and a half people in Britain experience problem gambling and the serious consequences this has on them, their families and the wider community,” Lord Foster said. “A ban on most gambling advertising would reduce gambling and therefore reduce problem gambling and the serious harm it causes. We are clear that this would shrink, rather than grow, the gambling sector and that this would make a positive difference to millions of people across the country.” The proposal would reverse key provisions introduced under the 2005 Gambling Act. Before that legislation came into force, television and radio advertising was largely limited to bingo, football pools, the National Lottery and social lotteries. The debate comes as the Department for Digital, Culture, Media and Sport (DCMS) continues consultations on a ban on unlicensed gambling sponsorship in sports as part of efforts to combat illegal gambling activity. While the Lords committee acknowledged concerns about the growth of the black market, it argued that such concerns should not prevent tougher restrictions on licensed operators.",
+        "dateline": "2026-09-17 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Peers argue that UK gambling advertising rules increasingly make it an outlier in Europe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Members of the House of Lords Liaison Committee have called for a comprehensive ban on gambling advertising in the UK. The intervention follows a study from the Local Health and Global Profits (LHGP) research consortium and campaigning by local government authorities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK Lords call for blanket gambling advertising ban",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-lords-call-for-blanket-gambling-advertising-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57202997",
+    "slug": "uk-lords-call-for-blanket-gambling-advertising-ban-2026",
+    "title": "UK Lords call for blanket gambling advertising ban",
+    "publishedAt": "2026-09-17T14:24:28Z",
+    "modifiedAt": "2026-09-17T14:24:28Z",
+    "dateline": "2026-09-17 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/uk-lords-call-for-blanket-advertising-ban",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/425b95e9-d6da-4416-a14a-8c9419f32c10.jpg?v=3",
+    "excerpt": "Peers argue that UK gambling advertising rules increasingly make it an outlier in Europe.",
+    "lede": "Peers argue that UK gambling advertising rules increasingly make it an outlier in Europe.",
+    "body": [
+      "Peers argue that UK gambling advertising rules increasingly make it an outlier in Europe.",
+      "UK.- Members of the House of Lords Liaison Committee have called for a comprehensive ban on gambling advertising in the UK. The intervention follows a study from the Local Health and Global Profits (LHGP) research consortium and campaigning by local government authorities.",
+      "The committee pointed to restrictions introduced in other countries, arguing that the UK has become a “comparative outlier” in its approach to gambling advertising. It highlighted the Netherlands, where there’s already a ban on non-targeted gambling ads and proposals now under consideration for a blanket ban. Led by Lord Foster of Bath , chair of Peers for Gambling Reform (PGR), the committee argues that “gambling should be tolerated but not stimulated”.",
+      "“Up to a million and a half people in Britain experience problem gambling and the serious consequences this has on them, their families and the wider community,” Lord Foster said. “A ban on most gambling advertising would reduce gambling and therefore reduce problem gambling and the serious harm it causes. We are clear that this would shrink, rather than grow, the gambling sector and that this would make a positive difference to millions of people across the country.”",
+      "The proposal would reverse key provisions introduced under the 2005 Gambling Act. Before that legislation came into force, television and radio advertising was largely limited to bingo, football pools, the National Lottery and social lotteries.",
+      "The debate comes as the Department for Digital, Culture, Media and Sport (DCMS) continues consultations on a ban on unlicensed gambling sponsorship in sports as part of efforts to combat illegal gambling activity. While the Lords committee acknowledged concerns about the growth of the black market, it argued that such concerns should not prevent tougher restrictions on licensed operators."
+    ]
+  }
+}

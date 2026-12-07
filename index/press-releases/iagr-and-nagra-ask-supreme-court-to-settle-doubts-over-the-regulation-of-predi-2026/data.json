@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iagr-and-nagra-ask-supreme-court-to-settle-doubts-over-the-regulation-of-predi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iagr-and-nagra-ask-supreme-court-to-settle-doubts-over-the-regulation-of-predi-2026/data.json",
+  "title": "IAGR and NAGRA ask Supreme Court to settle doubts over the regulation of prediction markets — CryptoCasinoMedia",
+  "description": "The associations cite conflicting rulings in cases involving Kalshi.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/e5c892a8-05c0-4b6a-8367-fa10ae17e30f.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iagr-and-nagra-ask-supreme-court-to-settle-doubts-over-the-regulation-of-predi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "IAGR and NAGRA ask Supreme Court to settle doubts over the regulation of prediction markets",
+        "description": "The associations cite conflicting rulings in cases involving Kalshi.",
+        "datePublished": "2026-10-05T16:00:46Z",
+        "dateModified": "2026-10-05T16:00:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iagr-and-nagra-ask-supreme-court-to-settle-doubts-over-the-regulation-of-predi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/e5c892a8-05c0-4b6a-8367-fa10ae17e30f.jpg?v=3",
+          "caption": "IAGR and NAGRA ask Supreme Court to settle doubts over the regulation of prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The associations cite conflicting rulings in cases involving Kalshi. US.- The International Association of Gaming Regulators (IAGR) and the North American Gaming Regulators Association (NAGRA) have asked the US Supreme Court to review whether federal commodities law prevents states from regulating sports event contracts offered through federally registered exchanges. The associations filed a joint amicus brief supporting New Jersey officials in their legal dispute with Kalshi . The associations argue that the Supreme Court should resolve whether the Commodity Exchange Act, as amended by Dodd-Frank, pre-empts state gambling laws when sports wagers are offered through a CFTC-registered exchange. The associations pointed to different rulings from federal appeals courts. The Third Circuit said Kalshi’s sports contracts were likely swaps under federal oversight, while the Ninth and Sixth Circuits reached the opposite view, finding that Kalshi had not shown that its contracts were swaps and that federal law did not prevent New Jersey, Ohio or Tennessee from enforcing their gambling laws. As a result, the same Kalshi contracts can face different rules depending on the state. Although the cases are still at an early stage, IAGR and NAGRA said the disagreement is already creating problems for regulators and licensed operators. The brief also mentions the context of tribal gaming. Under the Indian Gaming Regulatory Act (IGRA), sports betting is classified as Class III gaming on tribal lands and is generally governed through tribal-state compacts that establish how regulation is shared between the two sovereign entities. The associations note that some states have reserved part or all of their sports betting markets to tribes. Maine, for example, limits eligibility for mobile sports wagering licences to federally recognised tribes, while Michigan excludes internet sports betting conducted exclusively on Indian lands from its state framework. Nevada has also warned licensees that offering sports event contracts in a way that violates a tribal right established through a compact could result in disciplinary action.",
+        "dateline": "2026-10-05 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The associations cite conflicting rulings in cases involving Kalshi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The International Association of Gaming Regulators (IAGR) and the North American Gaming Regulators Association (NAGRA) have asked the US Supreme Court to review whether federal commodities law prevents states from regulating sports event contracts offered through federally registered exchanges. The associations filed a joint amicus brief supporting New Jersey officials in their legal dispute with Kalshi ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "IAGR and NAGRA ask Supreme Court to settle doubts over the regulation of prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/iagr-and-nagra-ask-supreme-court-to-settle-doubts-over-the-regulation-of-predi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62646240",
+    "slug": "iagr-and-nagra-ask-supreme-court-to-settle-doubts-over-the-regulation-of-predi-2026",
+    "title": "IAGR and NAGRA ask Supreme Court to settle doubts over the regulation of prediction markets",
+    "publishedAt": "2026-10-05T16:00:46Z",
+    "modifiedAt": "2026-10-05T16:00:46Z",
+    "dateline": "2026-10-05 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/iagr-nagra-supreme-court-kalshi",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/e5c892a8-05c0-4b6a-8367-fa10ae17e30f.jpg?v=3",
+    "excerpt": "The associations cite conflicting rulings in cases involving Kalshi.",
+    "lede": "The associations cite conflicting rulings in cases involving Kalshi.",
+    "body": [
+      "The associations cite conflicting rulings in cases involving Kalshi.",
+      "US.- The International Association of Gaming Regulators (IAGR) and the North American Gaming Regulators Association (NAGRA) have asked the US Supreme Court to review whether federal commodities law prevents states from regulating sports event contracts offered through federally registered exchanges. The associations filed a joint amicus brief supporting New Jersey officials in their legal dispute with Kalshi .",
+      "The associations argue that the Supreme Court should resolve whether the Commodity Exchange Act, as amended by Dodd-Frank, pre-empts state gambling laws when sports wagers are offered through a CFTC-registered exchange. The associations pointed to different rulings from federal appeals courts. The Third Circuit said Kalshi’s sports contracts were likely swaps under federal oversight, while the Ninth and Sixth Circuits reached the opposite view, finding that Kalshi had not shown that its contracts were swaps and that federal law did not prevent New Jersey, Ohio or Tennessee from enforcing their gambling laws.",
+      "As a result, the same Kalshi contracts can face different rules depending on the state. Although the cases are still at an early stage, IAGR and NAGRA said the disagreement is already creating problems for regulators and licensed operators.",
+      "The brief also mentions the context of tribal gaming. Under the Indian Gaming Regulatory Act (IGRA), sports betting is classified as Class III gaming on tribal lands and is generally governed through tribal-state compacts that establish how regulation is shared between the two sovereign entities.",
+      "The associations note that some states have reserved part or all of their sports betting markets to tribes. Maine, for example, limits eligibility for mobile sports wagering licences to federally recognised tribes, while Michigan excludes internet sports betting conducted exclusively on Indian lands from its state framework. Nevada has also warned licensees that offering sports event contracts in a way that violates a tribal right established through a compact could result in disciplinary action."
+    ]
+  }
+}

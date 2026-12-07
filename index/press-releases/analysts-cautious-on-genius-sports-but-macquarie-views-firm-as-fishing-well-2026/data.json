@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/data.json",
+  "title": "Analysts cautious on Genius Sports but Macquarie views firm as “fishing well” — CryptoCasinoMedia",
+  "description": "City analysts are still backing Genius Sports despite the firm’s stock falling and various investment firms lowering their target prices on Q3 results. The NYSE-listed sportstech group reported strong results in the quarter, raising its yearly revenue guidance",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Genius-Sports.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Analysts cautious on Genius Sports but Macquarie views firm as “fishing well”",
+        "description": "City analysts are still backing Genius Sports despite the firm’s stock falling and various investment firms lowering their target prices on Q3 results. The NYSE-listed sportstech group reported strong results in the quarter, raising its yearly revenue guidance",
+        "datePublished": "2026-11-11T10:12:42Z",
+        "dateModified": "2026-11-11T10:12:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Genius-Sports.jpg?v=3",
+          "caption": "Analysts cautious on Genius Sports but Macquarie views firm as “fishing well”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "City analysts are still backing Genius Sports despite the firm’s stock falling and various investment firms lowering their target prices on Q3 results. The NYSE -listed sportstech group reported strong results in the quarter , raising its yearly revenue guidance to the $1bn mark with adjusted EBITDA expected to stand at $287m/$297m. The positive outlook is underscored by the firm doubling its Q3 revenues to $270m and adjusted EBITDA to $87m. Further positives see leadership point to a period cash-flow of $54m, as CEO Matt Locke proclaims “Genius is demonstrating its cash-generating power”. Statements and metrics should please investors, yet Goldman Sachs , Stifel and Oppenheimer dropped their target prices on the company after these results , while Genius’ stock fell from over $7 to under $6 in the day following the release. The good vibes of Genius are not being heard by the markets. This raises the question of what is spooking optimism of the group, as it moves to expand its business into iGaming media and continues its aggressive commercialisation in US wagering. Perhaps as a key tech, data and content supplier, Genius is too exposed to the whims of the betting market, as clients feel the drags of cost controls and revise expenditures.",
+        "dateline": "2026-11-11 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "City analysts are still backing Genius Sports despite the firm’s stock falling and various investment firms lowering their target prices on Q3 results."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The NYSE -listed sportstech group reported strong results in the quarter , raising its yearly revenue guidance to the $1bn mark with adjusted EBITDA expected to stand at $287m/$297m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Analysts cautious on Genius Sports but Macquarie views firm as “fishing well”",
+            "item": "https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96956357",
+    "slug": "analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026",
+    "title": "Analysts cautious on Genius Sports but Macquarie views firm as “fishing well”",
+    "publishedAt": "2026-11-11T10:12:42Z",
+    "modifiedAt": "2026-11-11T10:12:42Z",
+    "dateline": "2026-11-11 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/11/11/genius-sports-city-view/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Genius-Sports.jpg?v=3",
+    "excerpt": "City analysts are still backing Genius Sports despite the firm’s stock falling and various investment firms lowering their target prices on Q3 results. The NYSE-listed sportstech group reported strong results in the quarter, raising its yearly revenue guidance",
+    "lede": "City analysts are still backing Genius Sports despite the firm’s stock falling and various investment firms lowering their target prices on Q3 results.",
+    "body": [
+      "City analysts are still backing Genius Sports despite the firm’s stock falling and various investment firms lowering their target prices on Q3 results.",
+      "The NYSE -listed sportstech group reported strong results in the quarter , raising its yearly revenue guidance to the $1bn mark with adjusted EBITDA expected to stand at $287m/$297m.",
+      "The positive outlook is underscored by the firm doubling its Q3 revenues to $270m and adjusted EBITDA to $87m. Further positives see leadership point to a period cash-flow of $54m, as CEO Matt Locke proclaims “Genius is demonstrating its cash-generating power”.",
+      "Statements and metrics should please investors, yet Goldman Sachs , Stifel and Oppenheimer dropped their target prices on the company after these results , while Genius’ stock fell from over $7 to under $6 in the day following the release.",
+      "The good vibes of Genius are not being heard by the markets. This raises the question of what is spooking optimism of the group, as it moves to expand its business into iGaming media and continues its aggressive commercialisation in US wagering.",
+      "Perhaps as a key tech, data and content supplier, Genius is too exposed to the whims of the betting market, as clients feel the drags of cost controls and revise expenditures."
+    ]
+  }
+}

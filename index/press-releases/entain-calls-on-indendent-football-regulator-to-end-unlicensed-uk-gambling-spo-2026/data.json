@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-calls-on-indendent-football-regulator-to-end-unlicensed-uk-gambling-spo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-calls-on-indendent-football-regulator-to-end-unlicensed-uk-gambling-spo-2026/data.json",
+  "title": "Entain calls on indendent football regulator to end unlicensed UK gambling sponsorships — CryptoCasinoMedia",
+  "description": "With six Premier League clubs currently sponsored by operators without a UK licence, Entain is calling for urgent action.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-aleksandar069-15510022-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-calls-on-indendent-football-regulator-to-end-unlicensed-uk-gambling-spo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain calls on indendent football regulator to end unlicensed UK gambling sponsorships",
+        "description": "With six Premier League clubs currently sponsored by operators without a UK licence, Entain is calling for urgent action.",
+        "datePublished": "2026-05-08T11:38:50Z",
+        "dateModified": "2026-05-08T11:38:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-calls-on-indendent-football-regulator-to-end-unlicensed-uk-gambling-spo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-aleksandar069-15510022-scaled.jpg?v=3",
+          "caption": "Entain calls on indendent football regulator to end unlicensed UK gambling sponsorships",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Entain has called upon the Independent Football Regulator (IFR) to halt clubs from accepting gambling sponsorships from operators not licensed in the UK. Ladbrokes and Coral owner Entain issued a statement on Thursday in response to the IFR’s Second Licensing Consultation . The consultation closed on Tuesday after seeking responses on a new club licensing regime for the top five leagues of English football. Entain has requested that the IFR confirms its ban on clubs accepting income “connected to serious criminal conduct” covers unlicensed gambling sponsorship. Operators without a local UK licence can currently sponsor UK teams through white label agreements with locally licensed companies, but there are also up to six operators without any UK licence or presence sponsoring clubs in the Premier League. Entain’s Ladbrokes is the official betting partner of Premier League giants Liverpool , while its Coral brand is the UK partner of second-tier side Birmingham City .",
+        "dateline": "2026-05-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain has called upon the Independent Football Regulator (IFR) to halt clubs from accepting gambling sponsorships from operators not licensed in the UK."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ladbrokes and Coral owner Entain issued a statement on Thursday in response to the IFR’s Second Licensing Consultation ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain calls on indendent football regulator to end unlicensed UK gambling sponsorships",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-calls-on-indendent-football-regulator-to-end-unlicensed-uk-gambling-spo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73169482",
+    "slug": "entain-calls-on-indendent-football-regulator-to-end-unlicensed-uk-gambling-spo-2026",
+    "title": "Entain calls on indendent football regulator to end unlicensed UK gambling sponsorships",
+    "publishedAt": "2026-05-08T11:38:50Z",
+    "modifiedAt": "2026-05-08T11:38:50Z",
+    "dateline": "2026-05-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/sponsorship/entain-unlicensed-betting-sponsorship-uk-football/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-aleksandar069-15510022-scaled.jpg?v=3",
+    "excerpt": "With six Premier League clubs currently sponsored by operators without a UK licence, Entain is calling for urgent action.",
+    "lede": "Entain has called upon the Independent Football Regulator (IFR) to halt clubs from accepting gambling sponsorships from operators not licensed in the UK.",
+    "body": [
+      "Entain has called upon the Independent Football Regulator (IFR) to halt clubs from accepting gambling sponsorships from operators not licensed in the UK.",
+      "Ladbrokes and Coral owner Entain issued a statement on Thursday in response to the IFR’s Second Licensing Consultation .",
+      "The consultation closed on Tuesday after seeking responses on a new club licensing regime for the top five leagues of English football.",
+      "Entain has requested that the IFR confirms its ban on clubs accepting income “connected to serious criminal conduct” covers unlicensed gambling sponsorship.",
+      "Operators without a local UK licence can currently sponsor UK teams through white label agreements with locally licensed companies, but there are also up to six operators without any UK licence or presence sponsoring clubs in the Premier League.",
+      "Entain’s Ladbrokes is the official betting partner of Premier League giants Liverpool , while its Coral brand is the UK partner of second-tier side Birmingham City ."
+    ]
+  }
+}

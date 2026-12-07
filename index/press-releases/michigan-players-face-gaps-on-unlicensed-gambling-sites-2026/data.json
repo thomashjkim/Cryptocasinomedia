@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/data.json",
+  "title": "Michigan Players Face Gaps on Unlicensed Gambling Sites — CryptoCasinoMedia",
+  "description": "Michigan regulators sent cease-and-desist letters to 33 offshore gambling operators, warning players about missing protections on unlicensed sites.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/michigan-unlicensed-gambling-sites.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Michigan Players Face Gaps on Unlicensed Gambling Sites",
+        "description": "Michigan regulators sent cease-and-desist letters to 33 offshore gambling operators, warning players about missing protections on unlicensed sites.",
+        "datePublished": "2026-10-09T08:11:16Z",
+        "dateModified": "2026-10-09T08:11:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/michigan-unlicensed-gambling-sites.webp?v=3",
+          "caption": "Michigan Players Face Gaps on Unlicensed Gambling Sites",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "The Michigan Gaming Control Board (MGCB) issued cease-and-desist letters on October 8 to 33 offshore gambling operators it says offered online casino games, sweepstakes-style games or sports betting to Michigan residents without a state licence. The action highlights a practical divide for players: unlicensed sites are not required to honor Michigan’s self-exclusion database or other protections mandated for licensed operators. The MGCB said its investigations found each named operator was offering casino-style games, sweepstakes-style games or sports betting to Michigan residents without a state licence. Under Michigan law, companies must be licensed by the regulator to provide internet gaming or sports wagering in the state. The letters went to Azartzona Casino, Basepoker, BingoMania, BitofGold, Cryptoplay, Del Oro Casino, Detective Slots, Donbet, Exclusive Casino, Genie Jackpot, Guangzhou Snail Interactive Technology Co., Ltd., Immersion Casino Online, iWild Casino, JacksPay, Jurassic Slots, L0tt0, Lucky Charm Sweep, Lucky Rebel and Magicianbet. The other recipients were mBit Casino, Odds Maker, Raging Bull Slots, Regal Casino and Sportsbook, also known as Wager Street, Ronin Slots, Runewager, Slot Paradise, Sloto Tribe, Sloto’Cash Online Casino, Spin Dinero, SpinsTopia, Stardust, SunnySpins Casino and The Online Casino. Licensed Michigan operators must check the Internet Gaming and Sports Betting Responsible Gaming Database , which allows people to voluntarily exclude themselves from online gambling. Offshore operators have no obligation to honor that database, so someone who has self-excluded may still be able to open an account, deposit funds and place bets on an unlicensed platform. MGCB Executive Director Henry Williams framed the letters as a warning that Michigan’s protections do not extend to offshore platforms. The regulator says those sites do not provide access to state self-exclusion, deposit limits or other responsible-gambling tools required of licensed operators.",
+        "dateline": "2026-10-09 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Michigan Gaming Control Board (MGCB) issued cease-and-desist letters on October 8 to 33 offshore gambling operators it says offered online casino games, sweepstakes-style games or sports betting to Michigan residents without a state licence. The action highlights a practical divide for players: unlicensed sites are not required to honor Michigan’s self-exclusion database or other protections mandated for licensed operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The MGCB said its investigations found each named operator was offering casino-style games, sweepstakes-style games or sports betting to Michigan residents without a state licence. Under Michigan law, companies must be licensed by the regulator to provide internet gaming or sports wagering in the state."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Michigan Players Face Gaps on Unlicensed Gambling Sites",
+            "item": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20101581",
+    "slug": "michigan-players-face-gaps-on-unlicensed-gambling-sites-2026",
+    "title": "Michigan Players Face Gaps on Unlicensed Gambling Sites",
+    "publishedAt": "2026-10-09T08:11:16Z",
+    "modifiedAt": "2026-10-09T08:11:16Z",
+    "dateline": "2026-10-09 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/09/offshore-gambling-operators-michigan/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/michigan-unlicensed-gambling-sites.webp?v=3",
+    "excerpt": "Michigan regulators sent cease-and-desist letters to 33 offshore gambling operators, warning players about missing protections on unlicensed sites.",
+    "lede": "The Michigan Gaming Control Board (MGCB) issued cease-and-desist letters on October 8 to 33 offshore gambling operators it says offered online casino games, sweepstakes-style games or sports betting to Michigan residents without a state licence. The action highlights a practical divide for players: unlicensed sites are not required to honor Michigan’s self-exclusion database or other protections mandated for licensed operators.",
+    "body": [
+      "The Michigan Gaming Control Board (MGCB) issued cease-and-desist letters on October 8 to 33 offshore gambling operators it says offered online casino games, sweepstakes-style games or sports betting to Michigan residents without a state licence. The action highlights a practical divide for players: unlicensed sites are not required to honor Michigan’s self-exclusion database or other protections mandated for licensed operators.",
+      "The MGCB said its investigations found each named operator was offering casino-style games, sweepstakes-style games or sports betting to Michigan residents without a state licence. Under Michigan law, companies must be licensed by the regulator to provide internet gaming or sports wagering in the state.",
+      "The letters went to Azartzona Casino, Basepoker, BingoMania, BitofGold, Cryptoplay, Del Oro Casino, Detective Slots, Donbet, Exclusive Casino, Genie Jackpot, Guangzhou Snail Interactive Technology Co., Ltd., Immersion Casino Online, iWild Casino, JacksPay, Jurassic Slots, L0tt0, Lucky Charm Sweep, Lucky Rebel and Magicianbet.",
+      "The other recipients were mBit Casino, Odds Maker, Raging Bull Slots, Regal Casino and Sportsbook, also known as Wager Street, Ronin Slots, Runewager, Slot Paradise, Sloto Tribe, Sloto’Cash Online Casino, Spin Dinero, SpinsTopia, Stardust, SunnySpins Casino and The Online Casino.",
+      "Licensed Michigan operators must check the Internet Gaming and Sports Betting Responsible Gaming Database , which allows people to voluntarily exclude themselves from online gambling. Offshore operators have no obligation to honor that database, so someone who has self-excluded may still be able to open an account, deposit funds and place bets on an unlicensed platform.",
+      "MGCB Executive Director Henry Williams framed the letters as a warning that Michigan’s protections do not extend to offshore platforms. The regulator says those sites do not provide access to state self-exclusion, deposit limits or other responsible-gambling tools required of licensed operators."
+    ]
+  }
+}

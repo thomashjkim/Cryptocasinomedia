@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/swaibu-eyes-transformative-move-to-us-after-launch-of-gamechanger360-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/swaibu-eyes-transformative-move-to-us-after-launch-of-gamechanger360-2026/data.json",
+  "title": "Swaibu eyes transformative move to US after launch of GameChanger360 — CryptoCasinoMedia",
+  "description": "Swaibu is launching the sports integrity tech company to help sports bodies move from reactive enforcement toward proactive prevention.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/moses-gc-part-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/swaibu-eyes-transformative-move-to-us-after-launch-of-gamechanger360-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Swaibu eyes transformative move to US after launch of GameChanger360",
+        "description": "Swaibu is launching the sports integrity tech company to help sports bodies move from reactive enforcement toward proactive prevention.",
+        "datePublished": "2026-09-24T21:07:45Z",
+        "dateModified": "2026-09-24T21:07:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/swaibu-eyes-transformative-move-to-us-after-launch-of-gamechanger360-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/moses-gc-part-2.jpg?v=3",
+          "caption": "Swaibu eyes transformative move to US after launch of GameChanger360",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In the wake of the first World Cup in North America in three decades, one of the world’s foremost anti-match fixing advocates is relocating to the US. For the better part of a decade, former English football defender Moses Swaibu has been on a Herculean journey to eradicate match manipulation from global football. Swaibu, a former prodigy at the Crystal Palace youth academy, has met with leading officials from the world’s top football associations to develop a comprehensive platform for integrity monitoring. GameChanger360 , a company founded by Swaibu, is conceived as the world’s first AI-driven large language model dedicated to combat match fixing. After months of work, Swaibu launched the GC360 website this week in the heart of the English Premier League season. The site went live on Wednesday night, ahead of Swaibu’s plans to bring the concept to the US in the coming months. Beyond integrity monitoring, Swaibu is committed to educating burgeoning players on the pitfalls of match manipulation, then fostering an environment of prevention. “GameChanger360 exists because integrity in sport cannot depend on enforcement alone. It must also be built through education, trust and clear ways for people to raise concerns,” said Swaibu in a statement. “My experience in professional football showed me how vulnerable individuals can be when they are exposed to manipulation and do not have the right support or safeguards around them. I have spent the years since turning that experience into education, advocacy and practical work to strengthen integrity across sport,” he added. Over a seven-year senior career, Swaibu spent time with a number of English clubs, including a three-year stint with Bromley FC from 2011-13. Swaibu admits to conspiring to rig several matches while at Bromley, leading to a 2015 conviction for match fixing.",
+        "dateline": "2026-09-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the wake of the first World Cup in North America in three decades, one of the world’s foremost anti-match fixing advocates is relocating to the US."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For the better part of a decade, former English football defender Moses Swaibu has been on a Herculean journey to eradicate match manipulation from global football. Swaibu, a former prodigy at the Crystal Palace youth academy, has met with leading officials from the world’s top football associations to develop a comprehensive platform for integrity monitoring. GameChanger360 , a company founded by Swaibu, is conceived as the world’s first AI-driven large language model dedicated to combat match fixing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Swaibu eyes transformative move to US after launch of GameChanger360",
+            "item": "https://cryptocasinomedia.com/press-releases/swaibu-eyes-transformative-move-to-us-after-launch-of-gamechanger360-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79610255",
+    "slug": "swaibu-eyes-transformative-move-to-us-after-launch-of-gamechanger360-2026",
+    "title": "Swaibu eyes transformative move to US after launch of GameChanger360",
+    "publishedAt": "2026-09-24T21:07:45Z",
+    "modifiedAt": "2026-09-24T21:07:45Z",
+    "dateline": "2026-09-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/swaibu-launches-gc360-integrity-monitoring-site/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/moses-gc-part-2.jpg?v=3",
+    "excerpt": "Swaibu is launching the sports integrity tech company to help sports bodies move from reactive enforcement toward proactive prevention.",
+    "lede": "In the wake of the first World Cup in North America in three decades, one of the world’s foremost anti-match fixing advocates is relocating to the US.",
+    "body": [
+      "In the wake of the first World Cup in North America in three decades, one of the world’s foremost anti-match fixing advocates is relocating to the US.",
+      "For the better part of a decade, former English football defender Moses Swaibu has been on a Herculean journey to eradicate match manipulation from global football. Swaibu, a former prodigy at the Crystal Palace youth academy, has met with leading officials from the world’s top football associations to develop a comprehensive platform for integrity monitoring. GameChanger360 , a company founded by Swaibu, is conceived as the world’s first AI-driven large language model dedicated to combat match fixing.",
+      "After months of work, Swaibu launched the GC360 website this week in the heart of the English Premier League season. The site went live on Wednesday night, ahead of Swaibu’s plans to bring the concept to the US in the coming months. Beyond integrity monitoring, Swaibu is committed to educating burgeoning players on the pitfalls of match manipulation, then fostering an environment of prevention.",
+      "“GameChanger360 exists because integrity in sport cannot depend on enforcement alone. It must also be built through education, trust and clear ways for people to raise concerns,” said Swaibu in a statement.",
+      "“My experience in professional football showed me how vulnerable individuals can be when they are exposed to manipulation and do not have the right support or safeguards around them. I have spent the years since turning that experience into education, advocacy and practical work to strengthen integrity across sport,” he added.",
+      "Over a seven-year senior career, Swaibu spent time with a number of English clubs, including a three-year stint with Bromley FC from 2011-13. Swaibu admits to conspiring to rig several matches while at Bromley, leading to a 2015 conviction for match fixing."
+    ]
+  }
+}

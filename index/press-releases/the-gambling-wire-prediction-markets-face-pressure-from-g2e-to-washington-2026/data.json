@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-face-pressure-from-g2e-to-washington-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-face-pressure-from-g2e-to-washington-2026/data.json",
+  "title": "The Gambling Wire: Prediction Markets Face Pressure From G2E to Washington — CryptoCasinoMedia",
+  "description": "Industry opposition intensified in Las Vegas as legal, congressional and regulatory scrutiny mounted around the fast-growing sector. Prediction markets dominated the conversation at G2E on Tuesday as some of the casino industry’s most prominent executives join",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/us-supreme-court-prediction-markets-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-face-pressure-from-g2e-to-washington-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Prediction Markets Face Pressure From G2E to Washington",
+        "description": "Industry opposition intensified in Las Vegas as legal, congressional and regulatory scrutiny mounted around the fast-growing sector. Prediction markets dominated the conversation at G2E on Tuesday as some of the casino industry’s most prominent executives join",
+        "datePublished": "2026-09-30T20:16:52Z",
+        "dateModified": "2026-09-30T20:16:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-face-pressure-from-g2e-to-washington-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/us-supreme-court-prediction-markets-.jpg?v=3",
+          "caption": "The Gambling Wire: Prediction Markets Face Pressure From G2E to Washington",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Industry opposition intensified in Las Vegas as legal, congressional and regulatory scrutiny mounted around the fast-growing sector. Prediction markets dominated the conversation at G2E on Tuesday as some of the casino industry’s most prominent executives joined the American Gaming Association in escalating criticism of the sector. Away from Las Vegas, the courts and the federal government are also turning their attention to the sector. The U.S. Supreme Court is reportedly considering whether to take up prediction-market cases, a House committee is expanding an insider-trading probe, and the CFTC is reportedly preparing action over promotional practices. After industry pushback on day one of G2E , day two delivered more debate on the topic. Casino executives, regulators, Tribal gaming leaders, lawmakers and other stakeholders continued debating sports event contracts, with much of the discussion critical of the sector. American Gaming Association President and CEO Bill Miller dedicated a significant portion of his keynote to the sector, arguing that prediction markets are using a regulatory “back door” to bypass state laws, taxes and Tribal sovereignty. He also argued that their recent legal setbacks suggest their strongest period may be behind them. MGM Resorts CEO Bill Hornbuckle said the company had been approached about entering prediction markets but declined. He cited regulatory and licensing concerns. Caesars Entertainment CEO Tom Reeg similarly warned that inadequate oversight could produce “something awful” that damages the reputation of the wider gaming industry.",
+        "dateline": "2026-09-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Industry opposition intensified in Las Vegas as legal, congressional and regulatory scrutiny mounted around the fast-growing sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets dominated the conversation at G2E on Tuesday as some of the casino industry’s most prominent executives joined the American Gaming Association in escalating criticism of the sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Prediction Markets Face Pressure From G2E to Washington",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-prediction-markets-face-pressure-from-g2e-to-washington-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23885715",
+    "slug": "the-gambling-wire-prediction-markets-face-pressure-from-g2e-to-washington-2026",
+    "title": "The Gambling Wire: Prediction Markets Face Pressure From G2E to Washington",
+    "publishedAt": "2026-09-30T20:16:52Z",
+    "modifiedAt": "2026-09-30T20:16:52Z",
+    "dateline": "2026-09-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196271/g2e-prediction-markets-supreme-court-cftc-congress",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/us-supreme-court-prediction-markets-.jpg?v=3",
+    "excerpt": "Industry opposition intensified in Las Vegas as legal, congressional and regulatory scrutiny mounted around the fast-growing sector. Prediction markets dominated the conversation at G2E on Tuesday as some of the casino industry’s most prominent executives join",
+    "lede": "Industry opposition intensified in Las Vegas as legal, congressional and regulatory scrutiny mounted around the fast-growing sector.",
+    "body": [
+      "Industry opposition intensified in Las Vegas as legal, congressional and regulatory scrutiny mounted around the fast-growing sector.",
+      "Prediction markets dominated the conversation at G2E on Tuesday as some of the casino industry’s most prominent executives joined the American Gaming Association in escalating criticism of the sector.",
+      "Away from Las Vegas, the courts and the federal government are also turning their attention to the sector. The U.S. Supreme Court is reportedly considering whether to take up prediction-market cases, a House committee is expanding an insider-trading probe, and the CFTC is reportedly preparing action over promotional practices.",
+      "After industry pushback on day one of G2E , day two delivered more debate on the topic. Casino executives, regulators, Tribal gaming leaders, lawmakers and other stakeholders continued debating sports event contracts, with much of the discussion critical of the sector.",
+      "American Gaming Association President and CEO Bill Miller dedicated a significant portion of his keynote to the sector, arguing that prediction markets are using a regulatory “back door” to bypass state laws, taxes and Tribal sovereignty. He also argued that their recent legal setbacks suggest their strongest period may be behind them.",
+      "MGM Resorts CEO Bill Hornbuckle said the company had been approached about entering prediction markets but declined. He cited regulatory and licensing concerns. Caesars Entertainment CEO Tom Reeg similarly warned that inadequate oversight could produce “something awful” that damages the reputation of the wider gaming industry."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/data.json",
+  "title": "Danish regulator targets gambling elements in children’s gaming — CryptoCasinoMedia",
+  "description": "Denmark’s Spillemyndigheden has launched a campaign urging parents to look at gambling-style mechanics in children’s video games, including Casino Kids shop fronts.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/denmark-gambling-elements-childrens-gaming-campaign.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Danish regulator targets gambling elements in children’s gaming",
+        "description": "Denmark’s Spillemyndigheden has launched a campaign urging parents to look at gambling-style mechanics in children’s video games, including Casino Kids shop fronts.",
+        "datePublished": "2026-10-27T08:42:38Z",
+        "dateModified": "2026-10-27T08:42:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/denmark-gambling-elements-childrens-gaming-campaign.jpg?v=3",
+          "caption": "Danish regulator targets gambling elements in children’s gaming",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Denmark’s gambling regulator Spillemyndigheden has turned its attention to the video games children play at home, launching a national awareness campaign on Monday 26 October about gambling-style mechanics in gaming. The campaign, titled “Kasino på børneværelset” (casino in the children’s room), is aimed squarely at parents rather than at the games industry. According to the regulator’s announcement , gaming has become an ordinary part of daily life for many young Danes, while a number of popular titles include features that resemble gambling. The authority wants mothers and fathers to take a closer look at what their children are actually playing and to talk about it at home. The centrepiece is a short film in which an ordinary child’s bedroom gradually turns into a casino. It is running on Meta, YouTube and TV2 Play, as well as on Folkeskolen.dk, the Danish news site for teachers. Spillemyndigheden has also taken the message onto the high street. Shop fronts in three cities have been dressed up to look like the launch of a new venue called “Casino Kids”: at Bruuns Galleri in Aarhus, on Vestergade in Odense and on Købmagergade in Copenhagen. No such venue is opening. The fake signage is designed to stop passers by and prompt them to think about the gambling elements their children may meet on screen. Director Anders Dorph argued that the public conversation about children and digital media tends to centre on screen time. In his view, parents should pay equal attention to what is inside the games and to the mechanics young players run into. The campaign directs families to StyrPåSpillet.dk, the authority’s information platform for parents and professionals. It covers gaming, gambling-like features and gambling addiction, and offers guidance on how adults can raise the topic with children and teenagers.",
+        "dateline": "2026-10-27 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Denmark’s gambling regulator Spillemyndigheden has turned its attention to the video games children play at home, launching a national awareness campaign on Monday 26 October about gambling-style mechanics in gaming. The campaign, titled “Kasino på børneværelset” (casino in the children’s room), is aimed squarely at parents rather than at the games industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to the regulator’s announcement , gaming has become an ordinary part of daily life for many young Danes, while a number of popular titles include features that resemble gambling. The authority wants mothers and fathers to take a closer look at what their children are actually playing and to talk about it at home."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Danish regulator targets gambling elements in children’s gaming",
+            "item": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76459183",
+    "slug": "danish-regulator-targets-gambling-elements-in-childrens-gaming-2026",
+    "title": "Danish regulator targets gambling elements in children’s gaming",
+    "publishedAt": "2026-10-27T08:42:38Z",
+    "modifiedAt": "2026-10-27T08:42:38Z",
+    "dateline": "2026-10-27 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/27/denmark-gambling-elements-childrens-gaming-campaign/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/denmark-gambling-elements-childrens-gaming-campaign.jpg?v=3",
+    "excerpt": "Denmark’s Spillemyndigheden has launched a campaign urging parents to look at gambling-style mechanics in children’s video games, including Casino Kids shop fronts.",
+    "lede": "Denmark’s gambling regulator Spillemyndigheden has turned its attention to the video games children play at home, launching a national awareness campaign on Monday 26 October about gambling-style mechanics in gaming. The campaign, titled “Kasino på børneværelset” (casino in the children’s room), is aimed squarely at parents rather than at the games industry.",
+    "body": [
+      "Denmark’s gambling regulator Spillemyndigheden has turned its attention to the video games children play at home, launching a national awareness campaign on Monday 26 October about gambling-style mechanics in gaming. The campaign, titled “Kasino på børneværelset” (casino in the children’s room), is aimed squarely at parents rather than at the games industry.",
+      "According to the regulator’s announcement , gaming has become an ordinary part of daily life for many young Danes, while a number of popular titles include features that resemble gambling. The authority wants mothers and fathers to take a closer look at what their children are actually playing and to talk about it at home.",
+      "The centrepiece is a short film in which an ordinary child’s bedroom gradually turns into a casino. It is running on Meta, YouTube and TV2 Play, as well as on Folkeskolen.dk, the Danish news site for teachers.",
+      "Spillemyndigheden has also taken the message onto the high street. Shop fronts in three cities have been dressed up to look like the launch of a new venue called “Casino Kids”: at Bruuns Galleri in Aarhus, on Vestergade in Odense and on Købmagergade in Copenhagen. No such venue is opening. The fake signage is designed to stop passers by and prompt them to think about the gambling elements their children may meet on screen.",
+      "Director Anders Dorph argued that the public conversation about children and digital media tends to centre on screen time. In his view, parents should pay equal attention to what is inside the games and to the mechanics young players run into.",
+      "The campaign directs families to StyrPåSpillet.dk, the authority’s information platform for parents and professionals. It covers gaming, gambling-like features and gambling addiction, and offers guidance on how adults can raise the topic with children and teenagers."
+    ]
+  }
+}

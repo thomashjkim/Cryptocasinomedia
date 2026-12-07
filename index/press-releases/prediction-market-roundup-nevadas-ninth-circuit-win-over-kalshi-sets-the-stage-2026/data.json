@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nevadas-ninth-circuit-win-over-kalshi-sets-the-stage-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nevadas-ninth-circuit-win-over-kalshi-sets-the-stage-2026/data.json",
+  "title": "Prediction market roundup: Nevada’s Ninth Circuit win over Kalshi sets the stage for potential SCOTUS review — CryptoCasinoMedia",
+  "description": "The stinging loss for Kalshi bolsters the chances that the Supreme Court will hear a case on event contracts, as the odds spiked above 60% on Friday.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/01/Las-Vegas-Fun-for-all-the-family.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nevadas-ninth-circuit-win-over-kalshi-sets-the-stage-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: Nevada’s Ninth Circuit win over Kalshi sets the stage for potential SCOTUS review",
+        "description": "The stinging loss for Kalshi bolsters the chances that the Supreme Court will hear a case on event contracts, as the odds spiked above 60% on Friday.",
+        "datePublished": "2026-08-28T22:52:11Z",
+        "dateModified": "2026-08-28T22:52:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nevadas-ninth-circuit-win-over-kalshi-sets-the-stage-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/01/Las-Vegas-Fun-for-all-the-family.jpg?v=3",
+          "caption": "Prediction market roundup: Nevada’s Ninth Circuit win over Kalshi sets the stage for potential SCOTUS review",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A federal appeals court unanimously ruled on Friday that Nevada can enforce its gambling laws against Kalshi, handing the prediction market operator a major loss that considerably lifts the odds of Supreme Court review by the start of the 2027 NFL season. In a 3-0 decision, the US Court of Appeals for the Ninth Circuit found that sports event contracts do not qualify as federally regulated swaps under the Commodity Exchange Act, quashing an injunction that limited Nevada gaming regulators from clamping down on the financial products. In a 50-page opinion, the three-judge panel found that the CEA likely does not preempt Nevada’s gaming regulations with regards to Kalshi’s sports event contracts. The substance of sports event contracts offered on Kalshi’s platform should be construed as “sports gambling”, regardless if Kalshi calls them “swaps”, wrote US Circuit Judge Ryan Nelson in the opinion. Nelson saw no distinction in a bet on the Las Vegas Raiders to win by 7.5 points at Caesars Sportsbook with a contract on the Raiders at Kalshi to win by the same spread. Nelson even invoked a line from William Shakespeare’s “Romeo and Juliet” to draw an analogy between event contracts and sports wagers: To “call a rose by any other name would smell as sweet”, the judge wrote. “For Kalshi to deny that its sports event contracts are sports bets under a reasonable person’s understanding is disingenuous,” Nelson opined. In a statement, Nevada Gaming Control Board Chair Mike Dreitzer said the ruling “completely vindicates what we have been saying all along: This is sports betting and needs to be properly regulated by the state.”",
+        "dateline": "2026-08-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal appeals court unanimously ruled on Friday that Nevada can enforce its gambling laws against Kalshi, handing the prediction market operator a major loss that considerably lifts the odds of Supreme Court review by the start of the 2027 NFL season."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a 3-0 decision, the US Court of Appeals for the Ninth Circuit found that sports event contracts do not qualify as federally regulated swaps under the Commodity Exchange Act, quashing an injunction that limited Nevada gaming regulators from clamping down on the financial products."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: Nevada’s Ninth Circuit win over Kalshi sets the stage for potential SCOTUS review",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nevadas-ninth-circuit-win-over-kalshi-sets-the-stage-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59491447",
+    "slug": "prediction-market-roundup-nevadas-ninth-circuit-win-over-kalshi-sets-the-stage-2026",
+    "title": "Prediction market roundup: Nevada’s Ninth Circuit win over Kalshi sets the stage for potential SCOTUS review",
+    "publishedAt": "2026-08-28T22:52:11Z",
+    "modifiedAt": "2026-08-28T22:52:11Z",
+    "dateline": "2026-08-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-82826/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/01/Las-Vegas-Fun-for-all-the-family.jpg?v=3",
+    "excerpt": "The stinging loss for Kalshi bolsters the chances that the Supreme Court will hear a case on event contracts, as the odds spiked above 60% on Friday.",
+    "lede": "A federal appeals court unanimously ruled on Friday that Nevada can enforce its gambling laws against Kalshi, handing the prediction market operator a major loss that considerably lifts the odds of Supreme Court review by the start of the 2027 NFL season.",
+    "body": [
+      "A federal appeals court unanimously ruled on Friday that Nevada can enforce its gambling laws against Kalshi, handing the prediction market operator a major loss that considerably lifts the odds of Supreme Court review by the start of the 2027 NFL season.",
+      "In a 3-0 decision, the US Court of Appeals for the Ninth Circuit found that sports event contracts do not qualify as federally regulated swaps under the Commodity Exchange Act, quashing an injunction that limited Nevada gaming regulators from clamping down on the financial products.",
+      "In a 50-page opinion, the three-judge panel found that the CEA likely does not preempt Nevada’s gaming regulations with regards to Kalshi’s sports event contracts. The substance of sports event contracts offered on Kalshi’s platform should be construed as “sports gambling”, regardless if Kalshi calls them “swaps”, wrote US Circuit Judge Ryan Nelson in the opinion. Nelson saw no distinction in a bet on the Las Vegas Raiders to win by 7.5 points at Caesars Sportsbook with a contract on the Raiders at Kalshi to win by the same spread.",
+      "Nelson even invoked a line from William Shakespeare’s “Romeo and Juliet” to draw an analogy between event contracts and sports wagers: To “call a rose by any other name would smell as sweet”, the judge wrote.",
+      "“For Kalshi to deny that its sports event contracts are sports bets under a reasonable person’s understanding is disingenuous,” Nelson opined.",
+      "In a statement, Nevada Gaming Control Board Chair Mike Dreitzer said the ruling “completely vindicates what we have been saying all along: This is sports betting and needs to be properly regulated by the state.”"
+    ]
+  }
+}

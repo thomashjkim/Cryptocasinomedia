@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kva-flags-google-search-autocomplete-link-to-illegal-online-casinos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kva-flags-google-search-autocomplete-link-to-illegal-online-casinos-2026/data.json",
+  "title": "KVA flags Google search autocomplete link to illegal online casinos — CryptoCasinoMedia",
+  "description": "Dutch affiliate watchdog KVA says Google’s search suggestions are pointing consumers straight towards unlicensed operators.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/amsterdam-street-view.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kva-flags-google-search-autocomplete-link-to-illegal-online-casinos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KVA flags Google search autocomplete link to illegal online casinos",
+        "description": "Dutch affiliate watchdog KVA says Google’s search suggestions are pointing consumers straight towards unlicensed operators.",
+        "datePublished": "2026-09-08T11:10:07Z",
+        "dateModified": "2026-09-08T11:10:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kva-flags-google-search-autocomplete-link-to-illegal-online-casinos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/amsterdam-street-view.jpg?v=3",
+          "caption": "KVA flags Google search autocomplete link to illegal online casinos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In a LinkedIn post on Monday, Keurmerk Verantwoorde Affiliates (KVA), the Dutch casino affiliate quality mark, voiced concerns about the role of Google search in directing Dutch consumers towards illegal online gambling sites. The group highlighted potential risks posed by Google’s organic search features beyond paid advertising, which include autocomplete and suggested queries. Using data collected primarily through Chrome’s incognito mode to exclude personalised search histories, the KVA identified several autocomplete and pre-fill search queries that directly suggested illegal gambling platforms to users. Examples included phrases like “online casino zonder Cruks” (online casino without CRUKS, the Dutch self-exclusion registry for problem gamblers) and “beste online casino buitenland” (best online casino abroad). KVA expressed concern over the potential manipulation of Google’s autocomplete function by unauthorised operators and websites primarily set up to redirect Dutch consumers to illegal gambling offers. While acknowledging Google’s cooperation in removing paid advertisements promoting illegal casinos, the KVA emphasised the need for the company to take more comprehensive measures addressing organic search results.",
+        "dateline": "2026-09-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a LinkedIn post on Monday, Keurmerk Verantwoorde Affiliates (KVA), the Dutch casino affiliate quality mark, voiced concerns about the role of Google search in directing Dutch consumers towards illegal online gambling sites."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The group highlighted potential risks posed by Google’s organic search features beyond paid advertising, which include autocomplete and suggested queries."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KVA flags Google search autocomplete link to illegal online casinos",
+            "item": "https://cryptocasinomedia.com/press-releases/kva-flags-google-search-autocomplete-link-to-illegal-online-casinos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40012601",
+    "slug": "kva-flags-google-search-autocomplete-link-to-illegal-online-casinos-2026",
+    "title": "KVA flags Google search autocomplete link to illegal online casinos",
+    "publishedAt": "2026-09-08T11:10:07Z",
+    "modifiedAt": "2026-09-08T11:10:07Z",
+    "dateline": "2026-09-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/kva-google-autocomplete-illegal-online-casinos/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/amsterdam-street-view.jpg?v=3",
+    "excerpt": "Dutch affiliate watchdog KVA says Google’s search suggestions are pointing consumers straight towards unlicensed operators.",
+    "lede": "In a LinkedIn post on Monday, Keurmerk Verantwoorde Affiliates (KVA), the Dutch casino affiliate quality mark, voiced concerns about the role of Google search in directing Dutch consumers towards illegal online gambling sites.",
+    "body": [
+      "In a LinkedIn post on Monday, Keurmerk Verantwoorde Affiliates (KVA), the Dutch casino affiliate quality mark, voiced concerns about the role of Google search in directing Dutch consumers towards illegal online gambling sites.",
+      "The group highlighted potential risks posed by Google’s organic search features beyond paid advertising, which include autocomplete and suggested queries.",
+      "Using data collected primarily through Chrome’s incognito mode to exclude personalised search histories, the KVA identified several autocomplete and pre-fill search queries that directly suggested illegal gambling platforms to users.",
+      "Examples included phrases like “online casino zonder Cruks” (online casino without CRUKS, the Dutch self-exclusion registry for problem gamblers) and “beste online casino buitenland” (best online casino abroad).",
+      "KVA expressed concern over the potential manipulation of Google’s autocomplete function by unauthorised operators and websites primarily set up to redirect Dutch consumers to illegal gambling offers.",
+      "While acknowledging Google’s cooperation in removing paid advertisements promoting illegal casinos, the KVA emphasised the need for the company to take more comprehensive measures addressing organic search results."
+    ]
+  }
+}

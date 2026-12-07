@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/heavily-criticised-gsgb-reveals-problem-gambling-rate-in-uk-for-2025-was-24-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/heavily-criticised-gsgb-reveals-problem-gambling-rate-in-uk-for-2025-was-24-2026/data.json",
+  "title": "Heavily-criticised GSGB reveals problem gambling rate in UK for 2025 was 2.4% — CryptoCasinoMedia",
+  "description": "Overall gambling participation in Great Britain dipped slightly in 2025, according to the latest Gambling Survey for Great Britain (GSGB). The Gambling Commission’s publication revealed that 59% of adults gambled in the past 12 months, down marginally from 60%",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/gambling-related-terms.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/heavily-criticised-gsgb-reveals-problem-gambling-rate-in-uk-for-2025-was-24-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Heavily-criticised GSGB reveals problem gambling rate in UK for 2025 was 2.4%",
+        "description": "Overall gambling participation in Great Britain dipped slightly in 2025, according to the latest Gambling Survey for Great Britain (GSGB). The Gambling Commission’s publication revealed that 59% of adults gambled in the past 12 months, down marginally from 60%",
+        "datePublished": "2026-07-16T12:15:19Z",
+        "dateModified": "2026-07-16T12:15:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/heavily-criticised-gsgb-reveals-problem-gambling-rate-in-uk-for-2025-was-24-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/gambling-related-terms.jpg?v=3",
+          "caption": "Heavily-criticised GSGB reveals problem gambling rate in UK for 2025 was 2.4%",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Overall gambling participation in Great Britain dipped slightly in 2025, according to the latest Gambling Survey for Great Britain (GSGB). The Gambling Commission ’s publication revealed that 59% of adults gambled in the past 12 months, down marginally from 60% a year earlier . Participation over the previous four weeks edged down from 48% to 47%, while online gambling remained unchanged at 38%. Excluding National Lottery -only players, gambling participation slipped from 41% to 40% over the past year, and down from 28% to 27% over the previous four weeks. The National Lottery remained the country’s most popular gambling product, with 31% of adults purchasing tickets, while participation in other charity lotteries held steady at 16%. Scratchcard participation fell slightly from 13% to 12%. One of the big talking points since the inaugural GSGB in 2023 has been the rate of problem gambling in the UK.",
+        "dateline": "2026-07-16 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Overall gambling participation in Great Britain dipped slightly in 2025, according to the latest Gambling Survey for Great Britain (GSGB)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission ’s publication revealed that 59% of adults gambled in the past 12 months, down marginally from 60% a year earlier ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Heavily-criticised GSGB reveals problem gambling rate in UK for 2025 was 2.4%",
+            "item": "https://cryptocasinomedia.com/press-releases/heavily-criticised-gsgb-reveals-problem-gambling-rate-in-uk-for-2025-was-24-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-44999073",
+    "slug": "heavily-criticised-gsgb-reveals-problem-gambling-rate-in-uk-for-2025-was-24-2026",
+    "title": "Heavily-criticised GSGB reveals problem gambling rate in UK for 2025 was 2.4%",
+    "publishedAt": "2026-07-16T12:15:19Z",
+    "modifiedAt": "2026-07-16T12:15:19Z",
+    "dateline": "2026-07-16 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/07/16/gsgb-for-2025-revealed/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/gambling-related-terms.jpg?v=3",
+    "excerpt": "Overall gambling participation in Great Britain dipped slightly in 2025, according to the latest Gambling Survey for Great Britain (GSGB). The Gambling Commission’s publication revealed that 59% of adults gambled in the past 12 months, down marginally from 60%",
+    "lede": "Overall gambling participation in Great Britain dipped slightly in 2025, according to the latest Gambling Survey for Great Britain (GSGB).",
+    "body": [
+      "Overall gambling participation in Great Britain dipped slightly in 2025, according to the latest Gambling Survey for Great Britain (GSGB).",
+      "The Gambling Commission ’s publication revealed that 59% of adults gambled in the past 12 months, down marginally from 60% a year earlier .",
+      "Participation over the previous four weeks edged down from 48% to 47%, while online gambling remained unchanged at 38%.",
+      "Excluding National Lottery -only players, gambling participation slipped from 41% to 40% over the past year, and down from 28% to 27% over the previous four weeks.",
+      "The National Lottery remained the country’s most popular gambling product, with 31% of adults purchasing tickets, while participation in other charity lotteries held steady at 16%. Scratchcard participation fell slightly from 13% to 12%.",
+      "One of the big talking points since the inaugural GSGB in 2023 has been the rate of problem gambling in the UK."
+    ]
+  }
+}

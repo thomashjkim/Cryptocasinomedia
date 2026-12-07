@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/borussia-dortmund-extends-integrity-partnership-with-sportradar-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/borussia-dortmund-extends-integrity-partnership-with-sportradar-2026/data.json",
+  "title": "Borussia Dortmund extends integrity partnership with Sportradar — CryptoCasinoMedia",
+  "description": "The agreement reinforces the club’s focus on reputational protection and long-term sustainable commercial relationships.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Sportiradar_Borussia-Dortmund.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/borussia-dortmund-extends-integrity-partnership-with-sportradar-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Borussia Dortmund extends integrity partnership with Sportradar",
+        "description": "The agreement reinforces the club’s focus on reputational protection and long-term sustainable commercial relationships.",
+        "datePublished": "2026-10-30T10:28:05Z",
+        "dateModified": "2026-10-30T10:28:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/borussia-dortmund-extends-integrity-partnership-with-sportradar-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Sportiradar_Borussia-Dortmund.jpg?v=3",
+          "caption": "Borussia Dortmund extends integrity partnership with Sportradar",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The agreement reinforces the club’s focus on reputational protection and long-term sustainable commercial relationships. Press release.- Sportradar Group AG and Borussia Dortmund (BVB) , one of Europe’s most iconic football clubs, today announced an extension of their integrity partnership. The agreement builds on a successful existing relationship and reflects the growing importance of robust due diligence processes in modern sport. Through comprehensive vetting of prospective commercial partners, Borussia Dortmund seeks to identify organisations that align with the Club’s values, protect its reputation and support long-term sustainable growth. Sportradar will continue to conduct detailed background investigations into potential sponsors and commercial partners. Its due diligence reports for the Club will include corporate structures, ownership and licensing arrangements, key personnel, business operations, regulatory compliance and any legal or criminal proceedings that may present potential reputational risks. Andreas Krannich , executive vice president, integrity services at Sportradar, said: “As the commercial landscape in sport continues to evolve, rights holders are looking beyond traditional sponsorship criteria and placing greater emphasis on long-term strategic fit. Borussia Dortmund recognises the importance of building partnerships that reflect the Club’s values, resonate with its supporters and create sustainable value for all parties involved. We are delighted to continue supporting the Club as it develops a strong ecosystem of trusted commercial relationships that contribute positively to its long-term ambitions.”",
+        "dateline": "2026-10-30 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The agreement reinforces the club’s focus on reputational protection and long-term sustainable commercial relationships."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Sportradar Group AG and Borussia Dortmund (BVB) , one of Europe’s most iconic football clubs, today announced an extension of their integrity partnership."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Borussia Dortmund extends integrity partnership with Sportradar",
+            "item": "https://cryptocasinomedia.com/press-releases/borussia-dortmund-extends-integrity-partnership-with-sportradar-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-27107718",
+    "slug": "borussia-dortmund-extends-integrity-partnership-with-sportradar-2026",
+    "title": "Borussia Dortmund extends integrity partnership with Sportradar",
+    "publishedAt": "2026-10-30T10:28:05Z",
+    "modifiedAt": "2026-10-30T10:28:05Z",
+    "dateline": "2026-10-30 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sportradar-borussia-dortmund-integrity",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Sportiradar_Borussia-Dortmund.jpg?v=3",
+    "excerpt": "The agreement reinforces the club’s focus on reputational protection and long-term sustainable commercial relationships.",
+    "lede": "The agreement reinforces the club’s focus on reputational protection and long-term sustainable commercial relationships.",
+    "body": [
+      "The agreement reinforces the club’s focus on reputational protection and long-term sustainable commercial relationships.",
+      "Press release.- Sportradar Group AG and Borussia Dortmund (BVB) , one of Europe’s most iconic football clubs, today announced an extension of their integrity partnership.",
+      "The agreement builds on a successful existing relationship and reflects the growing importance of robust due diligence processes in modern sport. Through comprehensive vetting of prospective commercial partners, Borussia Dortmund seeks to identify organisations that align with the Club’s values, protect its reputation and support long-term sustainable growth.",
+      "Sportradar will continue to conduct detailed background investigations into potential sponsors and commercial partners. Its due diligence reports for the Club will include corporate structures, ownership and licensing arrangements, key personnel, business operations, regulatory compliance and any legal or criminal proceedings that may present potential reputational risks.",
+      "Andreas Krannich , executive vice president, integrity services at Sportradar, said: “As the commercial landscape in sport continues to evolve, rights holders are looking beyond traditional sponsorship criteria and placing greater emphasis on long-term strategic fit. Borussia Dortmund recognises the importance of building partnerships that reflect the Club’s values, resonate with its supporters and create sustainable value for all parties involved. We are delighted to continue supporting the Club as it develops a strong ecosystem of trusted commercial relationships that contribute positively to its long-term ambitions.”"
+    ]
+  }
+}

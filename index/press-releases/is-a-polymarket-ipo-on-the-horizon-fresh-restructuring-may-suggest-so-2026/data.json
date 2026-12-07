@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/data.json",
+  "title": "Is a Polymarket IPO on the horizon? Fresh restructuring may suggest so — CryptoCasinoMedia",
+  "description": "A reorganisation of Polymarket’s leadership and wider workforce has further fueled rumours that the prediction markets platform is eyeing an IPO. Reported job cuts – over 50% of which affected contractors according to Reuters – follow the recent appointments o",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/IPO-concept.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Is a Polymarket IPO on the horizon? Fresh restructuring may suggest so",
+        "description": "A reorganisation of Polymarket’s leadership and wider workforce has further fueled rumours that the prediction markets platform is eyeing an IPO. Reported job cuts – over 50% of which affected contractors according to Reuters – follow the recent appointments o",
+        "datePublished": "2026-11-12T14:09:53Z",
+        "dateModified": "2026-11-12T14:09:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/IPO-concept.jpg?v=3",
+          "caption": "Is a Polymarket IPO on the horizon? Fresh restructuring may suggest so",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "A reorganisation of Polymarket ’s leadership and wider workforce has further fueled rumours that the prediction markets platform is eyeing an IPO. Reported job cuts – over 50% of which affected contractors according to Reuters – follow the recent appointments of two senior executives, one of which has a notable background with both listed companies and businesses launching on the stock market. Travis van Zenden was onboarded as Chief Growth Officer in August before Warren Jenson was hired as the company’s first Chief Financial Officer a month later. Jenson is a seasoned executive with a career spanning leadership roles at Electronic Arts (EA), Amazon , NBC and Delta Air Lines . His own LinkedIn page states that he has “took part-in [and] helped lead several IPOs”. While Polymarket denied rumours that the firm has made 30% of its staff redundant, according to Front Office Sports , it did state that “new leadership” hires played a part in the restructuring",
+        "dateline": "2026-11-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A reorganisation of Polymarket ’s leadership and wider workforce has further fueled rumours that the prediction markets platform is eyeing an IPO."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reported job cuts – over 50% of which affected contractors according to Reuters – follow the recent appointments of two senior executives, one of which has a notable background with both listed companies and businesses launching on the stock market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Is a Polymarket IPO on the horizon? Fresh restructuring may suggest so",
+            "item": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75693620",
+    "slug": "is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026",
+    "title": "Is a Polymarket IPO on the horizon? Fresh restructuring may suggest so",
+    "publishedAt": "2026-11-12T14:09:53Z",
+    "modifiedAt": "2026-11-12T14:09:53Z",
+    "dateline": "2026-11-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/11/12/polymarket-ipo-murmurings/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/IPO-concept.jpg?v=3",
+    "excerpt": "A reorganisation of Polymarket’s leadership and wider workforce has further fueled rumours that the prediction markets platform is eyeing an IPO. Reported job cuts – over 50% of which affected contractors according to Reuters – follow the recent appointments o",
+    "lede": "A reorganisation of Polymarket ’s leadership and wider workforce has further fueled rumours that the prediction markets platform is eyeing an IPO.",
+    "body": [
+      "A reorganisation of Polymarket ’s leadership and wider workforce has further fueled rumours that the prediction markets platform is eyeing an IPO.",
+      "Reported job cuts – over 50% of which affected contractors according to Reuters – follow the recent appointments of two senior executives, one of which has a notable background with both listed companies and businesses launching on the stock market.",
+      "Travis van Zenden was onboarded as Chief Growth Officer in August before Warren Jenson was hired as the company’s first Chief Financial Officer a month later.",
+      "Jenson is a seasoned executive with a career spanning leadership roles at Electronic Arts (EA), Amazon , NBC and Delta Air Lines .",
+      "His own LinkedIn page states that he has “took part-in [and] helped lead several IPOs”.",
+      "While Polymarket denied rumours that the firm has made 30% of its staff redundant, according to Front Office Sports , it did state that “new leadership” hires played a part in the restructuring"
+    ]
+  }
+}

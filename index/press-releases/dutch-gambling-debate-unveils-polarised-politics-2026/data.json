@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dutch-gambling-debate-unveils-polarised-politics-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-gambling-debate-unveils-polarised-politics-2026/data.json",
+  "title": "Dutch gambling debate unveils polarised politics — CryptoCasinoMedia",
+  "description": "Yesterday’s political debate on gambling in the Netherlands saw a myriad of opinions clash about the direction that the legislation should take moving forward. As a reminder, the Netherlands is still in the process of implementing a list of reforms to the Remo",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/09/shutterstock_2324459499.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dutch-gambling-debate-unveils-polarised-politics-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dutch gambling debate unveils polarised politics",
+        "description": "Yesterday’s political debate on gambling in the Netherlands saw a myriad of opinions clash about the direction that the legislation should take moving forward. As a reminder, the Netherlands is still in the process of implementing a list of reforms to the Remo",
+        "datePublished": "2026-09-04T10:10:00Z",
+        "dateModified": "2026-09-04T10:10:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dutch-gambling-debate-unveils-polarised-politics-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/09/shutterstock_2324459499.jpg?v=3",
+          "caption": "Dutch gambling debate unveils polarised politics",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Yesterday’s political debate on gambling in the Netherlands saw a myriad of opinions clash about the direction that the legislation should take moving forward. As a reminder, the Netherlands is still in the process of implementing a list of reforms to the Remote Gaming Act (KOA) mandated by previous governments. Still, yesterday’s debate proved that the state of online Dutch gambling is still causing division amongst the political elite. Covered in detail by Frank Op de Woerd for media outlet Casinonieuws , State Secretary of Justice Claudia van Bruggen was addressed by nine MPs who raised distinct points around player protection and how online gambling is being regulated. First to take to the stage was Mirjam Bikker , MP from ChristenUnie , who advocated for a broader advertising ban, faster blocking of illegal websites, and asked why the increase of the minimum gambling age to 21 has been delayed. The State Secretary agreed with Bikker’s position that illegal websites should be tackled more effectively, and explained that currently websites with the .nl domain are easily taken down, but those with foreign domains remain an issue as they fall out of the jurisdiction of the government to force domain blocking. Bruggen added that a draft law to introduce wider-reaching DNS blocking powers is currently in the works, scheduled to enter consultations sometime in early 2027.",
+        "dateline": "2026-09-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yesterday’s political debate on gambling in the Netherlands saw a myriad of opinions clash about the direction that the legislation should take moving forward."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As a reminder, the Netherlands is still in the process of implementing a list of reforms to the Remote Gaming Act (KOA) mandated by previous governments. Still, yesterday’s debate proved that the state of online Dutch gambling is still causing division amongst the political elite."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dutch gambling debate unveils polarised politics",
+            "item": "https://cryptocasinomedia.com/press-releases/dutch-gambling-debate-unveils-polarised-politics-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50074813",
+    "slug": "dutch-gambling-debate-unveils-polarised-politics-2026",
+    "title": "Dutch gambling debate unveils polarised politics",
+    "publishedAt": "2026-09-04T10:10:00Z",
+    "modifiedAt": "2026-09-04T10:10:00Z",
+    "dateline": "2026-09-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/04/dutch-gambling-debate/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/09/shutterstock_2324459499.jpg?v=3",
+    "excerpt": "Yesterday’s political debate on gambling in the Netherlands saw a myriad of opinions clash about the direction that the legislation should take moving forward. As a reminder, the Netherlands is still in the process of implementing a list of reforms to the Remo",
+    "lede": "Yesterday’s political debate on gambling in the Netherlands saw a myriad of opinions clash about the direction that the legislation should take moving forward.",
+    "body": [
+      "Yesterday’s political debate on gambling in the Netherlands saw a myriad of opinions clash about the direction that the legislation should take moving forward.",
+      "As a reminder, the Netherlands is still in the process of implementing a list of reforms to the Remote Gaming Act (KOA) mandated by previous governments. Still, yesterday’s debate proved that the state of online Dutch gambling is still causing division amongst the political elite.",
+      "Covered in detail by Frank Op de Woerd for media outlet Casinonieuws , State Secretary of Justice Claudia van Bruggen was addressed by nine MPs who raised distinct points around player protection and how online gambling is being regulated.",
+      "First to take to the stage was Mirjam Bikker , MP from ChristenUnie , who advocated for a broader advertising ban, faster blocking of illegal websites, and asked why the increase of the minimum gambling age to 21 has been delayed.",
+      "The State Secretary agreed with Bikker’s position that illegal websites should be tackled more effectively, and explained that currently websites with the .nl domain are easily taken down, but those with foreign domains remain an issue as they fall out of the jurisdiction of the government to force domain blocking.",
+      "Bruggen added that a draft law to introduce wider-reaching DNS blocking powers is currently in the works, scheduled to enter consultations sometime in early 2027."
+    ]
+  }
+}

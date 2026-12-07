@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/veikkaus-targets-denmark-launch-via-new-viabet-brand-in-july-2027/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/veikkaus-targets-denmark-launch-via-new-viabet-brand-in-july-2027/data.json",
+  "title": "Veikkaus targets Denmark launch via new Viabet brand in July 2027 — CryptoCasinoMedia",
+  "description": "Veikkaus OY aims to launch its new Viabet gambling brand in Denmark and Finland on 1 July 2027, marking the state-owned operator’s first move into international iGaming markets. The expansion will be supported by a commercial partnership with Viaplay’s Finnish",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Veikkaus-offices.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/veikkaus-targets-denmark-launch-via-new-viabet-brand-in-july-2027/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Veikkaus targets Denmark launch via new Viabet brand in July 2027",
+        "description": "Veikkaus OY aims to launch its new Viabet gambling brand in Denmark and Finland on 1 July 2027, marking the state-owned operator’s first move into international iGaming markets. The expansion will be supported by a commercial partnership with Viaplay’s Finnish",
+        "datePublished": "2026-10-29T09:54:13Z",
+        "dateModified": "2026-10-29T09:54:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/veikkaus-targets-denmark-launch-via-new-viabet-brand-in-july-2027/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Veikkaus-offices.jpg?v=3",
+          "caption": "Veikkaus targets Denmark launch via new Viabet brand in July 2027",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Veikkaus OY aims to launch its new Viabet gambling brand in Denmark and Finland on 1 July 2027 , marking the state-owned operator’s first move into international iGaming markets. The expansion will be supported by a commercial partnership with Viaplay ’s Finnish sports and entertainment OTT platform, combining the broadcaster’s sports content and market expertise with the tech and operations of Veikkaus’ B2B division Fennica Gaming . Viabet will be developed, owned and operated by Veikkaus International. The agreement extends an existing relationship between the companies to promote Finnish pro-sports leagues and fixtures to new audiences. For Chief Executive Officer Olli Sarekoski , the launch represents the latest evolution of Veikkaus as an international gambling brand, competing amongst European ranks: “Viabet is a significant strategic step for Veikkaus and a concrete demonstration of how we are advancing our international growth goals. “The partnership will help us build a distinctive offering, improve our competitiveness in the open market and create a stronger foundation for a scalable international consumer business based on Finnish expertise.” Under the agreement, Viabet will use selected Viaplay media content alongside Veikkaus’ capabilities in gambling, customer experience and player protection. Veikkaus will also contribute sports data and analytics to support Viaplay’s coverage.",
+        "dateline": "2026-10-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Veikkaus OY aims to launch its new Viabet gambling brand in Denmark and Finland on 1 July 2027 , marking the state-owned operator’s first move into international iGaming markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The expansion will be supported by a commercial partnership with Viaplay ’s Finnish sports and entertainment OTT platform, combining the broadcaster’s sports content and market expertise with the tech and operations of Veikkaus’ B2B division Fennica Gaming ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Veikkaus targets Denmark launch via new Viabet brand in July 2027",
+            "item": "https://cryptocasinomedia.com/press-releases/veikkaus-targets-denmark-launch-via-new-viabet-brand-in-july-2027/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99050852",
+    "slug": "veikkaus-targets-denmark-launch-via-new-viabet-brand-in-july-2027",
+    "title": "Veikkaus targets Denmark launch via new Viabet brand in July 2027",
+    "publishedAt": "2026-10-29T09:54:13Z",
+    "modifiedAt": "2026-10-29T09:54:13Z",
+    "dateline": "2026-10-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/10/29/veikkaus-denmark-july-2027/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Veikkaus-offices.jpg?v=3",
+    "excerpt": "Veikkaus OY aims to launch its new Viabet gambling brand in Denmark and Finland on 1 July 2027, marking the state-owned operator’s first move into international iGaming markets. The expansion will be supported by a commercial partnership with Viaplay’s Finnish",
+    "lede": "Veikkaus OY aims to launch its new Viabet gambling brand in Denmark and Finland on 1 July 2027 , marking the state-owned operator’s first move into international iGaming markets.",
+    "body": [
+      "Veikkaus OY aims to launch its new Viabet gambling brand in Denmark and Finland on 1 July 2027 , marking the state-owned operator’s first move into international iGaming markets.",
+      "The expansion will be supported by a commercial partnership with Viaplay ’s Finnish sports and entertainment OTT platform, combining the broadcaster’s sports content and market expertise with the tech and operations of Veikkaus’ B2B division Fennica Gaming .",
+      "Viabet will be developed, owned and operated by Veikkaus International. The agreement extends an existing relationship between the companies to promote Finnish pro-sports leagues and fixtures to new audiences.",
+      "For Chief Executive Officer Olli Sarekoski , the launch represents the latest evolution of Veikkaus as an international gambling brand, competing amongst European ranks: “Viabet is a significant strategic step for Veikkaus and a concrete demonstration of how we are advancing our international growth goals.",
+      "“The partnership will help us build a distinctive offering, improve our competitiveness in the open market and create a stronger foundation for a scalable international consumer business based on Finnish expertise.”",
+      "Under the agreement, Viabet will use selected Viaplay media content alongside Veikkaus’ capabilities in gambling, customer experience and player protection. Veikkaus will also contribute sports data and analytics to support Viaplay’s coverage."
+    ]
+  }
+}

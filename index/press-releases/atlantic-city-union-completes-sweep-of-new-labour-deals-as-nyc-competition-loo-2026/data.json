@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/atlantic-city-union-completes-sweep-of-new-labour-deals-as-nyc-competition-loo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/atlantic-city-union-completes-sweep-of-new-labour-deals-as-nyc-competition-loo-2026/data.json",
+  "title": "Atlantic City union completes sweep of new labour deals as NYC competition looms — CryptoCasinoMedia",
+  "description": "Shorter labour deals and new economic research are the latest indicators of the pressures bearing down on Atlantic City.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/08/atlantic-city-4023781_1920.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/atlantic-city-union-completes-sweep-of-new-labour-deals-as-nyc-competition-loo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Atlantic City union completes sweep of new labour deals as NYC competition looms",
+        "description": "Shorter labour deals and new economic research are the latest indicators of the pressures bearing down on Atlantic City.",
+        "datePublished": "2026-08-27T22:16:38Z",
+        "dateModified": "2026-08-27T22:16:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/atlantic-city-union-completes-sweep-of-new-labour-deals-as-nyc-competition-loo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/08/atlantic-city-4023781_1920.jpg?v=3",
+          "caption": "Atlantic City union completes sweep of new labour deals as NYC competition looms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Earlier this week, Atlantic City’s primary union UNITE HERE Local 54 agreed to a new labour deal with Bally’s Atlantic City, completing the latest round of negotiations with all nine of the city’s casino properties. All of the deals, including Bally’s, are for one year. The short contracts are another indication of the general uncertainty plaguing the market as it contends with rising competition from both the burgeoning New York City casino market as well as New Jersey’s sizeable online gaming industry. Most casino labour deals run for three or more years – the last round of negotiations was in 2022. “We are proud of our negotiating committee, our members and our staff who stood up and fought to maintain and improve the contractual pay, benefit and employment standards that make these jobs good union jobs,” Local 54 President Donna DeCaprio said in a statement. With regard to New York, a one-year pause on negotiations might give a clearer picture as to what the competitive landscape may look like. Resorts World NYC is currently the lone casino operating in the market, and is averaging about $30 million per week in gross gaming revenue through its first three months. That would pencil out to about $1.5 billion in GGR for a full year from just one property. For comparison, Atlantic City’s nine casinos generated $2.8 billion in GGR in 2025 and $1.5 billion in the first half of this year. While Resorts World is cause for concern for AC, the other two licensees, Metropolitan Park and Bally’s Bronx, could be farther off than previously thought. Both are projecting single-phase openings in 2030, but Metropolitan Park was behind schedule as of the spring and Bally’s is struggling to finance its project , tabbed at $4 billion. The development projections could change next year. This week’s shortened labour agreements came alongside the release of a startling new economic report for the region. The Greater Atlantic City Casino-Hotel Employment Exposure Assessment, released Tuesday by the Atlantic County Economic Alliance, posited that more than 8,000 jobs could be lost to NYC competition by 2035 under a “Stress”, or worst-case, scenario. That would represent more than a third of Atlantic City’s casino workforce given the current staffing levels of about 21,100.",
+        "dateline": "2026-08-27 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Earlier this week, Atlantic City’s primary union UNITE HERE Local 54 agreed to a new labour deal with Bally’s Atlantic City, completing the latest round of negotiations with all nine of the city’s casino properties. All of the deals, including Bally’s, are for one year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The short contracts are another indication of the general uncertainty plaguing the market as it contends with rising competition from both the burgeoning New York City casino market as well as New Jersey’s sizeable online gaming industry. Most casino labour deals run for three or more years – the last round of negotiations was in 2022."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Atlantic City union completes sweep of new labour deals as NYC competition looms",
+            "item": "https://cryptocasinomedia.com/press-releases/atlantic-city-union-completes-sweep-of-new-labour-deals-as-nyc-competition-loo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64490042",
+    "slug": "atlantic-city-union-completes-sweep-of-new-labour-deals-as-nyc-competition-loo-2026",
+    "title": "Atlantic City union completes sweep of new labour deals as NYC competition looms",
+    "publishedAt": "2026-08-27T22:16:38Z",
+    "modifiedAt": "2026-08-27T22:16:38Z",
+    "dateline": "2026-08-27 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/atlantic-city-union-completes-sweep-of-new-labour-deals-as-nyc-competition-looms/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/08/atlantic-city-4023781_1920.jpg?v=3",
+    "excerpt": "Shorter labour deals and new economic research are the latest indicators of the pressures bearing down on Atlantic City.",
+    "lede": "Earlier this week, Atlantic City’s primary union UNITE HERE Local 54 agreed to a new labour deal with Bally’s Atlantic City, completing the latest round of negotiations with all nine of the city’s casino properties. All of the deals, including Bally’s, are for one year.",
+    "body": [
+      "Earlier this week, Atlantic City’s primary union UNITE HERE Local 54 agreed to a new labour deal with Bally’s Atlantic City, completing the latest round of negotiations with all nine of the city’s casino properties. All of the deals, including Bally’s, are for one year.",
+      "The short contracts are another indication of the general uncertainty plaguing the market as it contends with rising competition from both the burgeoning New York City casino market as well as New Jersey’s sizeable online gaming industry. Most casino labour deals run for three or more years – the last round of negotiations was in 2022.",
+      "“We are proud of our negotiating committee, our members and our staff who stood up and fought to maintain and improve the contractual pay, benefit and employment standards that make these jobs good union jobs,” Local 54 President Donna DeCaprio said in a statement.",
+      "With regard to New York, a one-year pause on negotiations might give a clearer picture as to what the competitive landscape may look like. Resorts World NYC is currently the lone casino operating in the market, and is averaging about $30 million per week in gross gaming revenue through its first three months. That would pencil out to about $1.5 billion in GGR for a full year from just one property. For comparison, Atlantic City’s nine casinos generated $2.8 billion in GGR in 2025 and $1.5 billion in the first half of this year.",
+      "While Resorts World is cause for concern for AC, the other two licensees, Metropolitan Park and Bally’s Bronx, could be farther off than previously thought. Both are projecting single-phase openings in 2030, but Metropolitan Park was behind schedule as of the spring and Bally’s is struggling to finance its project , tabbed at $4 billion. The development projections could change next year.",
+      "This week’s shortened labour agreements came alongside the release of a startling new economic report for the region. The Greater Atlantic City Casino-Hotel Employment Exposure Assessment, released Tuesday by the Atlantic County Economic Alliance, posited that more than 8,000 jobs could be lost to NYC competition by 2035 under a “Stress”, or worst-case, scenario. That would represent more than a third of Atlantic City’s casino workforce given the current staffing levels of about 21,100."
+    ]
+  }
+}

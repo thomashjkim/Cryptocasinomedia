@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/data.json",
+  "title": "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential — CryptoCasinoMedia",
+  "description": "Playtech’s rapid U.S. growth and the arrival of IGT and Light & Wonder highlight the commercial potential of Hard Rock’s slot-style racing games. But could the concept expand beyond Florida? Playtech raised its 2026 earnings outlook in its November 10 trading ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/hard-rock-bet-huff-n-more-puff-pmr-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential",
+        "description": "Playtech’s rapid U.S. growth and the arrival of IGT and Light & Wonder highlight the commercial potential of Hard Rock’s slot-style racing games. But could the concept expand beyond Florida? Playtech raised its 2026 earnings outlook in its November 10 trading ",
+        "datePublished": "2026-11-11T16:45:24Z",
+        "dateModified": "2026-11-11T16:45:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/hard-rock-bet-huff-n-more-puff-pmr-.jpg?v=3",
+          "caption": "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Playtech’s rapid U.S. growth and the arrival of IGT and Light & Wonder highlight the commercial potential of Hard Rock’s slot-style racing games. But could the concept expand beyond Florida? Playtech raised its 2026 earnings outlook in its November 10 trading update, citing strong performance in the Americas, where an unusual gaming product offered through Hard Rock Bet in Florida has become a significant growth driver. The product, known as Real Money Games powered by Past Motor Racing (PMR), helped drive a 176% constant-currency increase in Playtech’s North American revenue during the first half of 2026. Its success has also attracted major casino suppliers IGT and Light & Wonder (LNW), which have recently introduced their own PMR versions of popular casino games. Unlike conventional online slots, PMR games use historical motor racing results to determine wagering outcomes, allowing Hard Rock to offer casino-style games through Florida’s sports betting framework. Since its October 2025 launch, Hard Rock has expanded its PMR library from 21 titles to 148 as of November 10, suggesting strong customer interest. However, Playtech warned that growing supplier competition could affect its revenue share in 2027, raising questions about the format’s longer-term commercial potential and whether it can expand beyond Florida.",
+        "dateline": "2026-11-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Playtech’s rapid U.S. growth and the arrival of IGT and Light & Wonder highlight the commercial potential of Hard Rock’s slot-style racing games. But could the concept expand beyond Florida?"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Playtech raised its 2026 earnings outlook in its November 10 trading update, citing strong performance in the Americas, where an unusual gaming product offered through Hard Rock Bet in Florida has become a significant growth driver."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential",
+            "item": "https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3397192",
+    "slug": "playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026",
+    "title": "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential",
+    "publishedAt": "2026-11-11T16:45:24Z",
+    "modifiedAt": "2026-11-11T16:45:24Z",
+    "dateline": "2026-11-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/203419/playtech-hard-rock-pmr-historical-racing-growth",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/hard-rock-bet-huff-n-more-puff-pmr-.jpg?v=3",
+    "excerpt": "Playtech’s rapid U.S. growth and the arrival of IGT and Light & Wonder highlight the commercial potential of Hard Rock’s slot-style racing games. But could the concept expand beyond Florida? Playtech raised its 2026 earnings outlook in its November 10 trading ",
+    "lede": "Playtech’s rapid U.S. growth and the arrival of IGT and Light & Wonder highlight the commercial potential of Hard Rock’s slot-style racing games. But could the concept expand beyond Florida?",
+    "body": [
+      "Playtech’s rapid U.S. growth and the arrival of IGT and Light & Wonder highlight the commercial potential of Hard Rock’s slot-style racing games. But could the concept expand beyond Florida?",
+      "Playtech raised its 2026 earnings outlook in its November 10 trading update, citing strong performance in the Americas, where an unusual gaming product offered through Hard Rock Bet in Florida has become a significant growth driver.",
+      "The product, known as Real Money Games powered by Past Motor Racing (PMR), helped drive a 176% constant-currency increase in Playtech’s North American revenue during the first half of 2026. Its success has also attracted major casino suppliers IGT and Light & Wonder (LNW), which have recently introduced their own PMR versions of popular casino games.",
+      "Unlike conventional online slots, PMR games use historical motor racing results to determine wagering outcomes, allowing Hard Rock to offer casino-style games through Florida’s sports betting framework.",
+      "Since its October 2025 launch, Hard Rock has expanded its PMR library from 21 titles to 148 as of November 10, suggesting strong customer interest.",
+      "However, Playtech warned that growing supplier competition could affect its revenue share in 2027, raising questions about the format’s longer-term commercial potential and whether it can expand beyond Florida."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/data.json",
+  "title": "Brazil supreme court justice orders stay of all lower-court lawsuits challenging ban on betting in Brazil — CryptoCasinoMedia",
+  "description": "Sunday’s ruling halts all ongoing proceedings in lower courts until the Direct Actions of Unconstitutionality are adjudicated by the Supreme Federal Court.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/3dm9cmr-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil supreme court justice orders stay of all lower-court lawsuits challenging ban on betting in Brazil",
+        "description": "Sunday’s ruling halts all ongoing proceedings in lower courts until the Direct Actions of Unconstitutionality are adjudicated by the Supreme Federal Court.",
+        "datePublished": "2026-11-10T10:29:35Z",
+        "dateModified": "2026-11-10T10:29:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/3dm9cmr-scaled.jpg?v=3",
+          "caption": "Brazil supreme court justice orders stay of all lower-court lawsuits challenging ban on betting in Brazil",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Justice Luiz Fux has ordered the stay of all ongoing lawsuits in lower courts concerning Provisional Measure No. 1,394, which banned fixed-odds betting platforms in Brazil. Serving as the Reporting Justice for the Direct Actions of Unconstitutionality (ADIs) before the Supreme Federal Court (STF), Fux granted a petition filed by Prosecutor General of the Republic Paulo Gonet, who argued that rulings issued by ordinary lower courts create “legal uncertainty and asymmetrical enforcement of the law”. Gonet cited the preliminary injunctions granted to operators Stake and CDA Gaming , which were subsequently overturned by the chief judge of the Federal Regional Court of the 3rd Region (TRF-3). The stay remains in effect until a final ruling is handed down on the four ADIs ( 8024 , 8027 , 8028 , and 8035 ) that challenge the constitutionality of PM 1,394. In his decision, Fux ordered the “suspension of ALL ongoing judicial proceedings in ordinary courts that address the constitutionality of PM 1,394/2026 until the final adjudication of the constitutional controversy by the Supreme Federal Court”. On 6 November, the Office of the Prosecutor General of the Republic (PGR) filed a petition signed by Prosecutor General Paulo Gonet seeking preliminary injunctive relief to stay all lawsuits challenging PM 1,394 nationwide.",
+        "dateline": "2026-11-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Justice Luiz Fux has ordered the stay of all ongoing lawsuits in lower courts concerning Provisional Measure No. 1,394, which banned fixed-odds betting platforms in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Serving as the Reporting Justice for the Direct Actions of Unconstitutionality (ADIs) before the Supreme Federal Court (STF), Fux granted a petition filed by Prosecutor General of the Republic Paulo Gonet, who argued that rulings issued by ordinary lower courts create “legal uncertainty and asymmetrical enforcement of the law”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil supreme court justice orders stay of all lower-court lawsuits challenging ban on betting in Brazil",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-42590173",
+    "slug": "brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026",
+    "title": "Brazil supreme court justice orders stay of all lower-court lawsuits challenging ban on betting in Brazil",
+    "publishedAt": "2026-11-10T10:29:35Z",
+    "modifiedAt": "2026-11-10T10:29:35Z",
+    "dateline": "2026-11-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazil-supreme-court-justice-halts-lawsuits-betting-ban/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/3dm9cmr-scaled.jpg?v=3",
+    "excerpt": "Sunday’s ruling halts all ongoing proceedings in lower courts until the Direct Actions of Unconstitutionality are adjudicated by the Supreme Federal Court.",
+    "lede": "Justice Luiz Fux has ordered the stay of all ongoing lawsuits in lower courts concerning Provisional Measure No. 1,394, which banned fixed-odds betting platforms in Brazil.",
+    "body": [
+      "Justice Luiz Fux has ordered the stay of all ongoing lawsuits in lower courts concerning Provisional Measure No. 1,394, which banned fixed-odds betting platforms in Brazil.",
+      "Serving as the Reporting Justice for the Direct Actions of Unconstitutionality (ADIs) before the Supreme Federal Court (STF), Fux granted a petition filed by Prosecutor General of the Republic Paulo Gonet, who argued that rulings issued by ordinary lower courts create “legal uncertainty and asymmetrical enforcement of the law”.",
+      "Gonet cited the preliminary injunctions granted to operators Stake and CDA Gaming , which were subsequently overturned by the chief judge of the Federal Regional Court of the 3rd Region (TRF-3).",
+      "The stay remains in effect until a final ruling is handed down on the four ADIs ( 8024 , 8027 , 8028 , and 8035 ) that challenge the constitutionality of PM 1,394.",
+      "In his decision, Fux ordered the “suspension of ALL ongoing judicial proceedings in ordinary courts that address the constitutionality of PM 1,394/2026 until the final adjudication of the constitutional controversy by the Supreme Federal Court”.",
+      "On 6 November, the Office of the Prosecutor General of the Republic (PGR) filed a petition signed by Prosecutor General Paulo Gonet seeking preliminary injunctive relief to stay all lawsuits challenging PM 1,394 nationwide."
+    ]
+  }
+}

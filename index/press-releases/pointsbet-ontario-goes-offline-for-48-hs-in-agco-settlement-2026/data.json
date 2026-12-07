@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pointsbet-ontario-goes-offline-for-48-hs-in-agco-settlement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pointsbet-ontario-goes-offline-for-48-hs-in-agco-settlement-2026/data.json",
+  "title": "PointsBet Ontario goes offline for 48 hs in AGCO settlement — CryptoCasinoMedia",
+  "description": "The deal replaces the five-day suspension the regulator proposed in February and adds an independent audit.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/334b351b-5104-4617-b3e0-e60e638381f1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pointsbet-ontario-goes-offline-for-48-hs-in-agco-settlement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PointsBet Ontario goes offline for 48 hs in AGCO settlement",
+        "description": "The deal replaces the five-day suspension the regulator proposed in February and adds an independent audit.",
+        "datePublished": "2026-10-22T16:46:52Z",
+        "dateModified": "2026-10-22T16:46:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pointsbet-ontario-goes-offline-for-48-hs-in-agco-settlement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/334b351b-5104-4617-b3e0-e60e638381f1.jpg?v=3",
+          "caption": "PointsBet Ontario goes offline for 48 hs in AGCO settlement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The deal replaces the five-day suspension the regulator proposed in February and adds an independent audit. Canada.- PointsBet Canada will take its Ontario online gambling platform offline for 48 hours under an agreement with the Alcohol and Gaming Commission of Ontario (AGCO). The settlement brings to a close a regulatory dispute over the operator’s handling of wagers linked to Jontay Porter, whose lifetime NBA ban in April 2024 followed violations of the league’s gambling rules. The dates for the suspension have not been set. The financial and operational review required under the settlement will be conducted by an independent auditor approved by AGCO, which must also approve the audit methodology. PointsBet will be required to fix any problems uncovered during the process, with an independent review to verify that the corrective measures have been implemented. The outcome is less severe than the penalty initially sought by the regulator. In February 2026, AGCO issued a Notice of Proposed Order recommending that PointsBet’s iGaming registration be suspended for five days . The operator contested that recommendation and requested a hearing before the Licence Appeal Tribunal on February 26, arguing that it had supplied accurate information promptly once it found the relevant data and had cooperated with the investigation. Former Toronto Raptors player Jontay Porter was charged with a federal felony as well as being banned for life by the National Basketball Association (NBA) in 2024 after an NBA investigation found that Porter violated league rules by disclosing confidential information on his health status to a sports bettor, limiting his participation in one or more games for betting purposes and betting on NBA games. AGCO’s investigation focused on whether PointsBet had flagged and reported unusual wagers involving Porter. As part of its inquiries, the regulator asked Ontario sportsbooks to confirm whether they had offered markets on the player or identified suspicious betting patterns.",
+        "dateline": "2026-10-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal replaces the five-day suspension the regulator proposed in February and adds an independent audit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- PointsBet Canada will take its Ontario online gambling platform offline for 48 hours under an agreement with the Alcohol and Gaming Commission of Ontario (AGCO). The settlement brings to a close a regulatory dispute over the operator’s handling of wagers linked to Jontay Porter, whose lifetime NBA ban in April 2024 followed violations of the league’s gambling rules. The dates for the suspension have not been set."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PointsBet Ontario goes offline for 48 hs in AGCO settlement",
+            "item": "https://cryptocasinomedia.com/press-releases/pointsbet-ontario-goes-offline-for-48-hs-in-agco-settlement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87410724",
+    "slug": "pointsbet-ontario-goes-offline-for-48-hs-in-agco-settlement-2026",
+    "title": "PointsBet Ontario goes offline for 48 hs in AGCO settlement",
+    "publishedAt": "2026-10-22T16:46:52Z",
+    "modifiedAt": "2026-10-22T16:46:52Z",
+    "dateline": "2026-10-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pointsbet-agco-settlement-jontay-porter",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/334b351b-5104-4617-b3e0-e60e638381f1.jpg?v=3",
+    "excerpt": "The deal replaces the five-day suspension the regulator proposed in February and adds an independent audit.",
+    "lede": "The deal replaces the five-day suspension the regulator proposed in February and adds an independent audit.",
+    "body": [
+      "The deal replaces the five-day suspension the regulator proposed in February and adds an independent audit.",
+      "Canada.- PointsBet Canada will take its Ontario online gambling platform offline for 48 hours under an agreement with the Alcohol and Gaming Commission of Ontario (AGCO). The settlement brings to a close a regulatory dispute over the operator’s handling of wagers linked to Jontay Porter, whose lifetime NBA ban in April 2024 followed violations of the league’s gambling rules. The dates for the suspension have not been set.",
+      "The financial and operational review required under the settlement will be conducted by an independent auditor approved by AGCO, which must also approve the audit methodology. PointsBet will be required to fix any problems uncovered during the process, with an independent review to verify that the corrective measures have been implemented.",
+      "The outcome is less severe than the penalty initially sought by the regulator. In February 2026, AGCO issued a Notice of Proposed Order recommending that PointsBet’s iGaming registration be suspended for five days . The operator contested that recommendation and requested a hearing before the Licence Appeal Tribunal on February 26, arguing that it had supplied accurate information promptly once it found the relevant data and had cooperated with the investigation.",
+      "Former Toronto Raptors player Jontay Porter was charged with a federal felony as well as being banned for life by the National Basketball Association (NBA) in 2024 after an NBA investigation found that Porter violated league rules by disclosing confidential information on his health status to a sports bettor, limiting his participation in one or more games for betting purposes and betting on NBA games.",
+      "AGCO’s investigation focused on whether PointsBet had flagged and reported unusual wagers involving Porter. As part of its inquiries, the regulator asked Ontario sportsbooks to confirm whether they had offered markets on the player or identified suspicious betting patterns."
+    ]
+  }
+}

@@ -11,12 +11,28 @@ const path = require("path");
 const { execSync } = require("child_process");
 
 const PROJECT_ROOT = path.resolve(__dirname, "..");
-const MASTER_JSON = path.join(PROJECT_ROOT, "data", "articles_master.json");
-const ARCHIVE_JSON = path.join(PROJECT_ROOT, "data", "articles_archive_1000.json");
+const DATA_DIR = path.join(PROJECT_ROOT, "data");
+const MASTER_JSON = path.join(DATA_DIR, "articles_master.json");
 
 function getAllArticles() {
   const master = fs.existsSync(MASTER_JSON) ? JSON.parse(fs.readFileSync(MASTER_JSON, "utf-8")) : [];
-  const archive = fs.existsSync(ARCHIVE_JSON) ? JSON.parse(fs.readFileSync(ARCHIVE_JSON, "utf-8")) : [];
+  const seen = new Set(master.map((a) => a.slug));
+  const archive = [];
+  if (fs.existsSync(DATA_DIR)) {
+    const archiveFiles = fs
+      .readdirSync(DATA_DIR)
+      .filter((f) => f.startsWith("articles_archive_") && f.endsWith(".json"))
+      .sort();
+    for (const file of archiveFiles) {
+      const items = JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf-8"));
+      for (const item of items) {
+        if (item.slug && !seen.has(item.slug)) {
+          seen.add(item.slug);
+          archive.push(item);
+        }
+      }
+    }
+  }
   return { master, archive, combined: [...master, ...archive] };
 }
 

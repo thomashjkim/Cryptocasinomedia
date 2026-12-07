@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-litigation-spreads-as-congress-joins-the-fig-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-litigation-spreads-as-congress-joins-the-fig-2026/data.json",
+  "title": "Prediction Markets Weekly Roundup: Litigation Spreads as Congress Joins the Fight — CryptoCasinoMedia",
+  "description": "New lawsuits, tribal intervention, and the first federal prediction market bill to advance from committee made for another eventful week. Prediction market litigation continued to expand across the U.S. this week, with the Commodity Futures Trading Commission ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-markets-weekly-roundup-cftc-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-litigation-spreads-as-congress-joins-the-fig-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Markets Weekly Roundup: Litigation Spreads as Congress Joins the Fight",
+        "description": "New lawsuits, tribal intervention, and the first federal prediction market bill to advance from committee made for another eventful week. Prediction market litigation continued to expand across the U.S. this week, with the Commodity Futures Trading Commission ",
+        "datePublished": "2026-06-26T09:16:58Z",
+        "dateModified": "2026-06-26T09:16:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-litigation-spreads-as-congress-joins-the-fig-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-markets-weekly-roundup-cftc-.jpg?v=3",
+          "caption": "Prediction Markets Weekly Roundup: Litigation Spreads as Congress Joins the Fight",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "New lawsuits, tribal intervention, and the first federal prediction market bill to advance from committee made for another eventful week. Prediction market litigation continued to expand across the U.S. this week, with the Commodity Futures Trading Commission (CFTC) suing Kentucky, Kalshi challenging Illinois’ recently enacted regulatory framework, and a federal judge remanding Michigan’s case against Kalshi back to state court. At the same time, Congress advanced the first prediction market bill of the year, tribal gaming organizations deepened their involvement in ongoing litigation, and several companies continued expanding despite mounting legal scrutiny. One of the biggest legal developments this week was in Kentucky. The CFTC sued the state in federal court following Kentucky’s recent enforcement actions against Kalshi and Polymarket, as well as its newly enacted prediction market law. The agency argued that Kentucky’s enforcement actions and recently enacted prediction market law interfere with the CFTC’s exclusive authority over federally regulated derivatives exchanges. The suit marked the ninth state the CFTC has challenged, and the first Republican-led one.",
+        "dateline": "2026-06-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New lawsuits, tribal intervention, and the first federal prediction market bill to advance from committee made for another eventful week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction market litigation continued to expand across the U.S. this week, with the Commodity Futures Trading Commission (CFTC) suing Kentucky, Kalshi challenging Illinois’ recently enacted regulatory framework, and a federal judge remanding Michigan’s case against Kalshi back to state court."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Markets Weekly Roundup: Litigation Spreads as Congress Joins the Fight",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-litigation-spreads-as-congress-joins-the-fig-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83842905",
+    "slug": "prediction-markets-weekly-roundup-litigation-spreads-as-congress-joins-the-fig-2026",
+    "title": "Prediction Markets Weekly Roundup: Litigation Spreads as Congress Joins the Fight",
+    "publishedAt": "2026-06-26T09:16:58Z",
+    "modifiedAt": "2026-06-26T09:16:58Z",
+    "dateline": "2026-06-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168633/prediction-markets-weekly-roundup-cftc-kentucky-congress-bill",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/prediction-markets-weekly-roundup-cftc-.jpg?v=3",
+    "excerpt": "New lawsuits, tribal intervention, and the first federal prediction market bill to advance from committee made for another eventful week. Prediction market litigation continued to expand across the U.S. this week, with the Commodity Futures Trading Commission ",
+    "lede": "New lawsuits, tribal intervention, and the first federal prediction market bill to advance from committee made for another eventful week.",
+    "body": [
+      "New lawsuits, tribal intervention, and the first federal prediction market bill to advance from committee made for another eventful week.",
+      "Prediction market litigation continued to expand across the U.S. this week, with the Commodity Futures Trading Commission (CFTC) suing Kentucky, Kalshi challenging Illinois’ recently enacted regulatory framework, and a federal judge remanding Michigan’s case against Kalshi back to state court.",
+      "At the same time, Congress advanced the first prediction market bill of the year, tribal gaming organizations deepened their involvement in ongoing litigation, and several companies continued expanding despite mounting legal scrutiny.",
+      "One of the biggest legal developments this week was in Kentucky. The CFTC sued the state in federal court following Kentucky’s recent enforcement actions against Kalshi and Polymarket, as well as its newly enacted prediction market law.",
+      "The agency argued that Kentucky’s enforcement actions and recently enacted prediction market law interfere with the CFTC’s exclusive authority over federally regulated derivatives exchanges.",
+      "The suit marked the ninth state the CFTC has challenged, and the first Republican-led one."
+    ]
+  }
+}

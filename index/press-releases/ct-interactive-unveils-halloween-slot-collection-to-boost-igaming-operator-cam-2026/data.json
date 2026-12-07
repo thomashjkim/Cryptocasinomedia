@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ct-interactive-unveils-halloween-slot-collection-to-boost-igaming-operator-cam-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-interactive-unveils-halloween-slot-collection-to-boost-igaming-operator-cam-2026/data.json",
+  "title": "CT Interactive unveils Halloween slot collection to boost igaming operator campaigns — CryptoCasinoMedia",
+  "description": "CT Interactive offers online casino operators a lineup of titles featuring dark fantasy and seasonal themes.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/CT-Interactive-Halloween.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ct-interactive-unveils-halloween-slot-collection-to-boost-igaming-operator-cam-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CT Interactive unveils Halloween slot collection to boost igaming operator campaigns",
+        "description": "CT Interactive offers online casino operators a lineup of titles featuring dark fantasy and seasonal themes.",
+        "datePublished": "2026-10-16T13:21:47Z",
+        "dateModified": "2026-10-16T13:21:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ct-interactive-unveils-halloween-slot-collection-to-boost-igaming-operator-cam-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/CT-Interactive-Halloween.jpg?v=3",
+          "caption": "CT Interactive unveils Halloween slot collection to boost igaming operator campaigns",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "CT Interactive offers online casino operators a lineup of titles featuring dark fantasy and seasonal themes. Press release.- CT Interactive is marking the Halloween season with a dedicated collection of slot games that combines seasonal themes, dark fantasy and engaging gameplay experiences for online casino audiences. The portfolio offers operators an opportunity to refresh their seasonal content selection with titles designed around the atmosphere and appeal of Halloween. The collection features TransilWinia , Bloody Princess , Halloween Hot , The Ma g ic Web , Halloween Double Hot , Halloween Fruits , Dark Woods , The Shining Globe , The Shining Globe Deluxe and Eye of Might . Spanning mysterious worlds, supernatural themes, magical adventures and classic Halloween imagery, the lineup offers a varied selection for operators preparing their seasonal casino campaigns. Dimitar Nikolov , chief product officer at CT Interactive, said: “Developing a diverse portfolio means offering content that reflects different themes and player preferences throughout the year. Our Halloween collection brings together distinctive settings and gameplay experiences, giving our partners a selection of titles suited to the seasonal demand.” From a marketing perspective, seasonal content also creates opportunities for operators to develop timely campaigns and keep their casino offerings relevant to key calendar events. Polina Georgieva , chief marketing officer at CT Interactive, added: “Seasonal campaigns give operators an opportunity to connect their content offering with moments that capture players’ attention. Halloween has a distinctive visual identity and atmosphere, making it a natural fit for themed promotions. Our collection provides partners with a range of titles they can incorporate into their seasonal marketing activities and use to create a more engaging Halloween experience for their audiences.”",
+        "dateline": "2026-10-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CT Interactive offers online casino operators a lineup of titles featuring dark fantasy and seasonal themes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- CT Interactive is marking the Halloween season with a dedicated collection of slot games that combines seasonal themes, dark fantasy and engaging gameplay experiences for online casino audiences. The portfolio offers operators an opportunity to refresh their seasonal content selection with titles designed around the atmosphere and appeal of Halloween."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CT Interactive unveils Halloween slot collection to boost igaming operator campaigns",
+            "item": "https://cryptocasinomedia.com/press-releases/ct-interactive-unveils-halloween-slot-collection-to-boost-igaming-operator-cam-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96725889",
+    "slug": "ct-interactive-unveils-halloween-slot-collection-to-boost-igaming-operator-cam-2026",
+    "title": "CT Interactive unveils Halloween slot collection to boost igaming operator campaigns",
+    "publishedAt": "2026-10-16T13:21:47Z",
+    "modifiedAt": "2026-10-16T13:21:47Z",
+    "dateline": "2026-10-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ct-interactive-halloween-slot-collection",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/CT-Interactive-Halloween.jpg?v=3",
+    "excerpt": "CT Interactive offers online casino operators a lineup of titles featuring dark fantasy and seasonal themes.",
+    "lede": "CT Interactive offers online casino operators a lineup of titles featuring dark fantasy and seasonal themes.",
+    "body": [
+      "CT Interactive offers online casino operators a lineup of titles featuring dark fantasy and seasonal themes.",
+      "Press release.- CT Interactive is marking the Halloween season with a dedicated collection of slot games that combines seasonal themes, dark fantasy and engaging gameplay experiences for online casino audiences. The portfolio offers operators an opportunity to refresh their seasonal content selection with titles designed around the atmosphere and appeal of Halloween.",
+      "The collection features TransilWinia , Bloody Princess , Halloween Hot , The Ma g ic Web , Halloween Double Hot , Halloween Fruits , Dark Woods , The Shining Globe , The Shining Globe Deluxe and Eye of Might . Spanning mysterious worlds, supernatural themes, magical adventures and classic Halloween imagery, the lineup offers a varied selection for operators preparing their seasonal casino campaigns.",
+      "Dimitar Nikolov , chief product officer at CT Interactive, said: “Developing a diverse portfolio means offering content that reflects different themes and player preferences throughout the year. Our Halloween collection brings together distinctive settings and gameplay experiences, giving our partners a selection of titles suited to the seasonal demand.”",
+      "From a marketing perspective, seasonal content also creates opportunities for operators to develop timely campaigns and keep their casino offerings relevant to key calendar events.",
+      "Polina Georgieva , chief marketing officer at CT Interactive, added: “Seasonal campaigns give operators an opportunity to connect their content offering with moments that capture players’ attention. Halloween has a distinctive visual identity and atmosphere, making it a natural fit for themed promotions. Our collection provides partners with a range of titles they can incorporate into their seasonal marketing activities and use to create a more engaging Halloween experience for their audiences.”"
+    ]
+  }
+}

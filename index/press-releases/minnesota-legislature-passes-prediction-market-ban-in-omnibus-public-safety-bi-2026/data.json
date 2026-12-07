@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/minnesota-legislature-passes-prediction-market-ban-in-omnibus-public-safety-bi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/minnesota-legislature-passes-prediction-market-ban-in-omnibus-public-safety-bi-2026/data.json",
+  "title": "Minnesota Legislature Passes Prediction Market Ban in Omnibus Public Safety Bill — CryptoCasinoMedia",
+  "description": "The Minnesota lawmakers approved a public safety omnibus bill that includes a ban on prediction markets, potentially setting up another legal clash between states, the CFTC, and prediction market operators. The Minnesota Legislature has passed SF 4760, an omni",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/minnesota-state-capitol-prediction-markets-159874.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/minnesota-legislature-passes-prediction-market-ban-in-omnibus-public-safety-bi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Minnesota Legislature Passes Prediction Market Ban in Omnibus Public Safety Bill",
+        "description": "The Minnesota lawmakers approved a public safety omnibus bill that includes a ban on prediction markets, potentially setting up another legal clash between states, the CFTC, and prediction market operators. The Minnesota Legislature has passed SF 4760, an omni",
+        "datePublished": "2026-05-13T10:30:23Z",
+        "dateModified": "2026-05-13T10:30:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/minnesota-legislature-passes-prediction-market-ban-in-omnibus-public-safety-bi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/minnesota-state-capitol-prediction-markets-159874.jpg?v=3",
+          "caption": "Minnesota Legislature Passes Prediction Market Ban in Omnibus Public Safety Bill",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The Minnesota lawmakers approved a public safety omnibus bill that includes a ban on prediction markets, potentially setting up another legal clash between states, the CFTC, and prediction market operators. The Minnesota Legislature has passed SF 4760, an omnibus public safety bill that includes broad restrictions on prediction markets, including felony penalties for operators, facilitators, payment providers, and advertisers tied to certain event-contract platforms. The original bill did not include language on prediction markets, although the Senate had separately passed standalone legislation targeting prediction markets earlier in the session. The House later amended SF 4760 to include prediction market provisions before passing the bill. When the amended version returned to the Senate, lawmakers refused to concur with the House amendments, sending the measure to a conference committee. Last Friday, the committee approved compromise language retaining the prediction market ban, sending the bill back to both chambers for final approval. The Senate later repassed the amended bill 57-9, while the House approved it 100-32. SF 4760 creates a new section of Minnesota law titled “Prediction Markets.”",
+        "dateline": "2026-05-13 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Minnesota lawmakers approved a public safety omnibus bill that includes a ban on prediction markets, potentially setting up another legal clash between states, the CFTC, and prediction market operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Minnesota Legislature has passed SF 4760, an omnibus public safety bill that includes broad restrictions on prediction markets, including felony penalties for operators, facilitators, payment providers, and advertisers tied to certain event-contract platforms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Minnesota Legislature Passes Prediction Market Ban in Omnibus Public Safety Bill",
+            "item": "https://cryptocasinomedia.com/press-releases/minnesota-legislature-passes-prediction-market-ban-in-omnibus-public-safety-bi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7894519",
+    "slug": "minnesota-legislature-passes-prediction-market-ban-in-omnibus-public-safety-bi-2026",
+    "title": "Minnesota Legislature Passes Prediction Market Ban in Omnibus Public Safety Bill",
+    "publishedAt": "2026-05-13T10:30:23Z",
+    "modifiedAt": "2026-05-13T10:30:23Z",
+    "dateline": "2026-05-13 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/159873/minnesota-passes-prediction-market-ban-omnibus-public-safety-bill",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/minnesota-state-capitol-prediction-markets-159874.jpg?v=3",
+    "excerpt": "The Minnesota lawmakers approved a public safety omnibus bill that includes a ban on prediction markets, potentially setting up another legal clash between states, the CFTC, and prediction market operators. The Minnesota Legislature has passed SF 4760, an omni",
+    "lede": "The Minnesota lawmakers approved a public safety omnibus bill that includes a ban on prediction markets, potentially setting up another legal clash between states, the CFTC, and prediction market operators.",
+    "body": [
+      "The Minnesota lawmakers approved a public safety omnibus bill that includes a ban on prediction markets, potentially setting up another legal clash between states, the CFTC, and prediction market operators.",
+      "The Minnesota Legislature has passed SF 4760, an omnibus public safety bill that includes broad restrictions on prediction markets, including felony penalties for operators, facilitators, payment providers, and advertisers tied to certain event-contract platforms.",
+      "The original bill did not include language on prediction markets, although the Senate had separately passed standalone legislation targeting prediction markets earlier in the session.",
+      "The House later amended SF 4760 to include prediction market provisions before passing the bill. When the amended version returned to the Senate, lawmakers refused to concur with the House amendments, sending the measure to a conference committee.",
+      "Last Friday, the committee approved compromise language retaining the prediction market ban, sending the bill back to both chambers for final approval. The Senate later repassed the amended bill 57-9, while the House approved it 100-32.",
+      "SF 4760 creates a new section of Minnesota law titled “Prediction Markets.”"
+    ]
+  }
+}

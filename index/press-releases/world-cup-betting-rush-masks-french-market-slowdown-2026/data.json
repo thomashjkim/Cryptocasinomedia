@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/world-cup-betting-rush-masks-french-market-slowdown-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-betting-rush-masks-french-market-slowdown-2026/data.json",
+  "title": "World Cup betting rush masks French market slowdown — CryptoCasinoMedia",
+  "description": "The 2026 FIFA World Cup appears to have saved France’s regulated gambling market from stalling, pushing total GGR for H1 to just over 0.5% more year-over-year. Between January-June, total market GGR excluding casinos came in at €5.66bn, which was a sharp decel",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/France-World-Cup-fans.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/world-cup-betting-rush-masks-french-market-slowdown-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "World Cup betting rush masks French market slowdown",
+        "description": "The 2026 FIFA World Cup appears to have saved France’s regulated gambling market from stalling, pushing total GGR for H1 to just over 0.5% more year-over-year. Between January-June, total market GGR excluding casinos came in at €5.66bn, which was a sharp decel",
+        "datePublished": "2026-10-16T12:50:07Z",
+        "dateModified": "2026-10-16T12:50:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/world-cup-betting-rush-masks-french-market-slowdown-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/France-World-Cup-fans.jpg?v=3",
+          "caption": "World Cup betting rush masks French market slowdown",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The 2026 FIFA World Cup appears to have saved France’s regulated gambling market from stalling, pushing total GGR for H1 to just over 0.5% more year-over-year . Between January-June, total market GGR excluding casinos came in at €5.66bn, which was a sharp deceleration compared to the same period in 2025 that saw a 4.1% growth YoY. Online GGR now appears to be the most significant growth engine, generating a total of €1.45bn or 11% more YoY. While online sports betting GGR wasn’t far behind at €995m and 11.6% more YoY, the numbers spiked in June in time for the World Cup kick-off. Stakes in June skyrocketed by 47% YoY, compared to the modest 4% growth for the January-May period. The total value of stakes for the reporting period amounted to €6.6bn. Meanwhile, poker also appeared to be an outlier. Online poker GGR went up 13.4% YoY to €290m following a near-flat, half-year period. Growth was seen throughout H1, with Active Player Accounts (APAs) jumping by 38.5% to 2.3 million.",
+        "dateline": "2026-10-16 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The 2026 FIFA World Cup appears to have saved France’s regulated gambling market from stalling, pushing total GGR for H1 to just over 0.5% more year-over-year ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Between January-June, total market GGR excluding casinos came in at €5.66bn, which was a sharp deceleration compared to the same period in 2025 that saw a 4.1% growth YoY."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "World Cup betting rush masks French market slowdown",
+            "item": "https://cryptocasinomedia.com/press-releases/world-cup-betting-rush-masks-french-market-slowdown-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67771480",
+    "slug": "world-cup-betting-rush-masks-french-market-slowdown-2026",
+    "title": "World Cup betting rush masks French market slowdown",
+    "publishedAt": "2026-10-16T12:50:07Z",
+    "modifiedAt": "2026-10-16T12:50:07Z",
+    "dateline": "2026-10-16 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/16/world-cup-betting-france/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/France-World-Cup-fans.jpg?v=3",
+    "excerpt": "The 2026 FIFA World Cup appears to have saved France’s regulated gambling market from stalling, pushing total GGR for H1 to just over 0.5% more year-over-year. Between January-June, total market GGR excluding casinos came in at €5.66bn, which was a sharp decel",
+    "lede": "The 2026 FIFA World Cup appears to have saved France’s regulated gambling market from stalling, pushing total GGR for H1 to just over 0.5% more year-over-year .",
+    "body": [
+      "The 2026 FIFA World Cup appears to have saved France’s regulated gambling market from stalling, pushing total GGR for H1 to just over 0.5% more year-over-year .",
+      "Between January-June, total market GGR excluding casinos came in at €5.66bn, which was a sharp deceleration compared to the same period in 2025 that saw a 4.1% growth YoY.",
+      "Online GGR now appears to be the most significant growth engine, generating a total of €1.45bn or 11% more YoY.",
+      "While online sports betting GGR wasn’t far behind at €995m and 11.6% more YoY, the numbers spiked in June in time for the World Cup kick-off.",
+      "Stakes in June skyrocketed by 47% YoY, compared to the modest 4% growth for the January-May period. The total value of stakes for the reporting period amounted to €6.6bn.",
+      "Meanwhile, poker also appeared to be an outlier. Online poker GGR went up 13.4% YoY to €290m following a near-flat, half-year period. Growth was seen throughout H1, with Active Player Accounts (APAs) jumping by 38.5% to 2.3 million."
+    ]
+  }
+}

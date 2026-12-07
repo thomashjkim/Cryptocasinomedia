@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-regulator-commits-to-publishing-fra-evidence-in-autumn-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-regulator-commits-to-publishing-fra-evidence-in-autumn-2026/data.json",
+  "title": "UK gambling regulator commits to publishing FRA evidence in Autumn — CryptoCasinoMedia",
+  "description": "Sarah Gardner, Acting Chief Executive (CEO) of the Gambling Commission, has committed to releasing the full dataset, evidence and methodology behind the decision to implement Financial Risk Assessments (FRAs) sometime this Autumn. The confirmation came as part",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/09/Westminster.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gambling-regulator-commits-to-publishing-fra-evidence-in-autumn-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK gambling regulator commits to publishing FRA evidence in Autumn",
+        "description": "Sarah Gardner, Acting Chief Executive (CEO) of the Gambling Commission, has committed to releasing the full dataset, evidence and methodology behind the decision to implement Financial Risk Assessments (FRAs) sometime this Autumn. The confirmation came as part",
+        "datePublished": "2026-07-27T15:26:20Z",
+        "dateModified": "2026-07-27T15:26:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gambling-regulator-commits-to-publishing-fra-evidence-in-autumn-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/09/Westminster.jpg?v=3",
+          "caption": "UK gambling regulator commits to publishing FRA evidence in Autumn",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sarah Gardner , Acting Chief Executive (CEO) of the Gambling Commission , has committed to releasing the full dataset, evidence and methodology behind the decision to implement Financial Risk Assessments (FRAs) sometime this Autumn. The confirmation came as part of an official response to a series of questions raised by the cross-party Culture, Media and Sport Committee earlier in July, asking Gardner to address multiple concerns from gambling stakeholders about the highly controversial phased rollout of FRAs. Gardner and the Commission have faced continuous scrutiny from the gambling sector, which has criticised the decision to go through with FRAs without publishing the evidence-based explanation behind it in full. As to why that was the case, Gardner told the Committee that the evidence was not published together with the decision’s announcement due to the implementation timetable that the Commission has set. This timetable includes summer consultation with implementation groups – consisting of gambling operators and credit reference agencies – created with the goal of informing the Commission’s FRA consultation response. In her response, Gardner said : “We plan to issue the consultation response in the Autumn which will set out this information, consistent with our usual practice of explaining our decisions in full.",
+        "dateline": "2026-07-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sarah Gardner , Acting Chief Executive (CEO) of the Gambling Commission , has committed to releasing the full dataset, evidence and methodology behind the decision to implement Financial Risk Assessments (FRAs) sometime this Autumn."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The confirmation came as part of an official response to a series of questions raised by the cross-party Culture, Media and Sport Committee earlier in July, asking Gardner to address multiple concerns from gambling stakeholders about the highly controversial phased rollout of FRAs."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK gambling regulator commits to publishing FRA evidence in Autumn",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gambling-regulator-commits-to-publishing-fra-evidence-in-autumn-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14249746",
+    "slug": "uk-gambling-regulator-commits-to-publishing-fra-evidence-in-autumn-2026",
+    "title": "UK gambling regulator commits to publishing FRA evidence in Autumn",
+    "publishedAt": "2026-07-27T15:26:20Z",
+    "modifiedAt": "2026-07-27T15:26:20Z",
+    "dateline": "2026-07-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/27/uk-fra-gambling/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/09/Westminster.jpg?v=3",
+    "excerpt": "Sarah Gardner, Acting Chief Executive (CEO) of the Gambling Commission, has committed to releasing the full dataset, evidence and methodology behind the decision to implement Financial Risk Assessments (FRAs) sometime this Autumn. The confirmation came as part",
+    "lede": "Sarah Gardner , Acting Chief Executive (CEO) of the Gambling Commission , has committed to releasing the full dataset, evidence and methodology behind the decision to implement Financial Risk Assessments (FRAs) sometime this Autumn.",
+    "body": [
+      "Sarah Gardner , Acting Chief Executive (CEO) of the Gambling Commission , has committed to releasing the full dataset, evidence and methodology behind the decision to implement Financial Risk Assessments (FRAs) sometime this Autumn.",
+      "The confirmation came as part of an official response to a series of questions raised by the cross-party Culture, Media and Sport Committee earlier in July, asking Gardner to address multiple concerns from gambling stakeholders about the highly controversial phased rollout of FRAs.",
+      "Gardner and the Commission have faced continuous scrutiny from the gambling sector, which has criticised the decision to go through with FRAs without publishing the evidence-based explanation behind it in full.",
+      "As to why that was the case, Gardner told the Committee that the evidence was not published together with the decision’s announcement due to the implementation timetable that the Commission has set.",
+      "This timetable includes summer consultation with implementation groups – consisting of gambling operators and credit reference agencies – created with the goal of informing the Commission’s FRA consultation response.",
+      "In her response, Gardner said : “We plan to issue the consultation response in the Autumn which will set out this information, consistent with our usual practice of explaining our decisions in full."
+    ]
+  }
+}

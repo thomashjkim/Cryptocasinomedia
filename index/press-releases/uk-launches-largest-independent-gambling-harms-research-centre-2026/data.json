@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-launches-largest-independent-gambling-harms-research-centre-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-launches-largest-independent-gambling-harms-research-centre-2026/data.json",
+  "title": "UK launches largest independent gambling-harms research centre — CryptoCasinoMedia",
+  "description": "The centre will be funded by UK Research and Innovation (UKRI) through a portion of the statutory levy, which came into effect last year.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/nick-fewings-d68vlyckzhs-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-launches-largest-independent-gambling-harms-research-centre-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK launches largest independent gambling-harms research centre",
+        "description": "The centre will be funded by UK Research and Innovation (UKRI) through a portion of the statutory levy, which came into effect last year.",
+        "datePublished": "2026-05-14T16:08:44Z",
+        "dateModified": "2026-05-14T16:08:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-launches-largest-independent-gambling-harms-research-centre-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/nick-fewings-d68vlyckzhs-unsplash-scaled.jpg?v=3",
+          "caption": "UK launches largest independent gambling-harms research centre",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The UK has inaugurated its largest independent centre dedicated to researching gambling-related harms. The centre, announced by the DCMS on Thursday , aims to fill long-standing gaps in evidence that have impeded effective policymaking, treatment, and prevention strategies. The Gambling Harms Research UK (GHR-UK) Evidence Centre will be supported by national funding agency UK Research and Innovation (UKRI), through a portion of the government-administered statutory levy. It will be led by a consortium of researchers comprising the Universities of Glasgow, Sheffield and Swansea and King’s College, London. The UKRI’s 20% allocation of the Gambling Levy will finance the centre. This amounts to £22.1 million for the fiscal year 2025-2026. The levy separately also invested £25.4 million in gambling-harm prevention organisations earlier this year. With government backing, GHR-UK intends to conduct a programme to investigate gambling harms, expand research capacity, collaborate with stakeholders and harness public data assets to generate new insights.",
+        "dateline": "2026-05-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK has inaugurated its largest independent centre dedicated to researching gambling-related harms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The centre, announced by the DCMS on Thursday , aims to fill long-standing gaps in evidence that have impeded effective policymaking, treatment, and prevention strategies."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK launches largest independent gambling-harms research centre",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-launches-largest-independent-gambling-harms-research-centre-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67374042",
+    "slug": "uk-launches-largest-independent-gambling-harms-research-centre-2026",
+    "title": "UK launches largest independent gambling-harms research centre",
+    "publishedAt": "2026-05-14T16:08:44Z",
+    "modifiedAt": "2026-05-14T16:08:44Z",
+    "dateline": "2026-05-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/uk-launches-largest-independent-gambling-harms-research-centre/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/nick-fewings-d68vlyckzhs-unsplash-scaled.jpg?v=3",
+    "excerpt": "The centre will be funded by UK Research and Innovation (UKRI) through a portion of the statutory levy, which came into effect last year.",
+    "lede": "The UK has inaugurated its largest independent centre dedicated to researching gambling-related harms.",
+    "body": [
+      "The UK has inaugurated its largest independent centre dedicated to researching gambling-related harms.",
+      "The centre, announced by the DCMS on Thursday , aims to fill long-standing gaps in evidence that have impeded effective policymaking, treatment, and prevention strategies.",
+      "The Gambling Harms Research UK (GHR-UK) Evidence Centre will be supported by national funding agency UK Research and Innovation (UKRI), through a portion of the government-administered statutory levy.",
+      "It will be led by a consortium of researchers comprising the Universities of Glasgow, Sheffield and Swansea and King’s College, London.",
+      "The UKRI’s 20% allocation of the Gambling Levy will finance the centre. This amounts to £22.1 million for the fiscal year 2025-2026. The levy separately also invested £25.4 million in gambling-harm prevention organisations earlier this year.",
+      "With government backing, GHR-UK intends to conduct a programme to investigate gambling harms, expand research capacity, collaborate with stakeholders and harness public data assets to generate new insights."
+    ]
+  }
+}

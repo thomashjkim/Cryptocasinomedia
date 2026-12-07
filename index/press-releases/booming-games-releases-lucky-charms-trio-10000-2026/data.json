@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/data.json",
+  "title": "Booming Games releases Lucky Charms Trio 10,000 — CryptoCasinoMedia",
+  "description": "The new release expands Booming Games’ slot portfolio with three bonus features that can operate separately or combine to increase potential payouts.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/BOoming-Games-Lucky-Charm-10000.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Booming Games releases Lucky Charms Trio 10,000",
+        "description": "The new release expands Booming Games’ slot portfolio with three bonus features that can operate separately or combine to increase potential payouts.",
+        "datePublished": "2026-09-03T11:26:12Z",
+        "dateModified": "2026-09-03T11:26:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/BOoming-Games-Lucky-Charm-10000.jpg?v=3",
+          "caption": "Booming Games releases Lucky Charms Trio 10,000",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The new release expands Booming Games’ slot portfolio with three bonus features that can operate separately or combine to increase potential payouts. Press release.- Booming Games has today launched Lucky Charms Trio 10,000 , an entertaining new slot game with a Lucky Pots feature and a Grand Prize worth 10,000x the bet amount. It boasts a 5×3 grid with 20 fixed paylines and a maximum win potential of 12,000x. In the base game, Mystery symbols can appear partially or fully, revealing matching symbols across the reels. Golden four-leaf clovers, horseshoes and top hats are collected into Boost, Multiply and Collect pots respectively, which can trigger a bonus game at any time. The bonus game awards three Respins and begins with five gold coins displaying prizes and either four-leaf clovers, horseshoes or top hats on the reels. Combinations of these symbols will appear when multiple pots are active, with values rising to 250x the bet amount. The 10,000x Grand Prize is awarded when all reel positions are filled by gold, blue, red and green coins and prize pots. The Lucky Pots feature can unlock up to seven variations of bonus features, like Boost, Multiply, Collect, or any combination of them. Each pot can award its own bonus alone or stack with others, and the ultimate payout comes when all three features activate together for the biggest rewards. The Boost Multiply Collect feature begins with five gold coins and one four-leaf clover, horseshoe and top hat fixed in position, while all other positions turn into spinning reels. Clovers flip over to build up a prize, before turning into a blue coin displaying the final prize amount. The horseshoe then multiplies all prizes on the five gold coins and one blue by up to 5x, before turning into a red coin with a prize amount. The top hat then collects all prizes and turns into a green coin.",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new release expands Booming Games’ slot portfolio with three bonus features that can operate separately or combine to increase potential payouts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Booming Games has today launched Lucky Charms Trio 10,000 , an entertaining new slot game with a Lucky Pots feature and a Grand Prize worth 10,000x the bet amount. It boasts a 5×3 grid with 20 fixed paylines and a maximum win potential of 12,000x."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Booming Games releases Lucky Charms Trio 10,000",
+            "item": "https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28501192",
+    "slug": "booming-games-releases-lucky-charms-trio-10000-2026",
+    "title": "Booming Games releases Lucky Charms Trio 10,000",
+    "publishedAt": "2026-09-03T11:26:12Z",
+    "modifiedAt": "2026-09-03T11:26:12Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/booming-games-releases-lucky-charms-trio-10000",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/BOoming-Games-Lucky-Charm-10000.jpg?v=3",
+    "excerpt": "The new release expands Booming Games’ slot portfolio with three bonus features that can operate separately or combine to increase potential payouts.",
+    "lede": "The new release expands Booming Games’ slot portfolio with three bonus features that can operate separately or combine to increase potential payouts.",
+    "body": [
+      "The new release expands Booming Games’ slot portfolio with three bonus features that can operate separately or combine to increase potential payouts.",
+      "Press release.- Booming Games has today launched Lucky Charms Trio 10,000 , an entertaining new slot game with a Lucky Pots feature and a Grand Prize worth 10,000x the bet amount. It boasts a 5×3 grid with 20 fixed paylines and a maximum win potential of 12,000x.",
+      "In the base game, Mystery symbols can appear partially or fully, revealing matching symbols across the reels. Golden four-leaf clovers, horseshoes and top hats are collected into Boost, Multiply and Collect pots respectively, which can trigger a bonus game at any time.",
+      "The bonus game awards three Respins and begins with five gold coins displaying prizes and either four-leaf clovers, horseshoes or top hats on the reels. Combinations of these symbols will appear when multiple pots are active, with values rising to 250x the bet amount. The 10,000x Grand Prize is awarded when all reel positions are filled by gold, blue, red and green coins and prize pots.",
+      "The Lucky Pots feature can unlock up to seven variations of bonus features, like Boost, Multiply, Collect, or any combination of them. Each pot can award its own bonus alone or stack with others, and the ultimate payout comes when all three features activate together for the biggest rewards.",
+      "The Boost Multiply Collect feature begins with five gold coins and one four-leaf clover, horseshoe and top hat fixed in position, while all other positions turn into spinning reels. Clovers flip over to build up a prize, before turning into a blue coin displaying the final prize amount. The horseshoe then multiplies all prizes on the five gold coins and one blue by up to 5x, before turning into a red coin with a prize amount. The top hat then collects all prizes and turns into a green coin."
+    ]
+  }
+}

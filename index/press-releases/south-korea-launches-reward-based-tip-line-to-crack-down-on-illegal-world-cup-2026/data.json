@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/south-korea-launches-reward-based-tip-line-to-crack-down-on-illegal-world-cup-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-korea-launches-reward-based-tip-line-to-crack-down-on-illegal-world-cup-2026/data.json",
+  "title": "South Korea launches reward-based tip line to crack down on illegal World Cup betting — CryptoCasinoMedia",
+  "description": "South Korean authorities are intensifying efforts to block illegal betting sites during the 2026 World Cup.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/hassan-ouajbir-iyu-ymmrm7s-unsplash-1-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/south-korea-launches-reward-based-tip-line-to-crack-down-on-illegal-world-cup-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "South Korea launches reward-based tip line to crack down on illegal World Cup betting",
+        "description": "South Korean authorities are intensifying efforts to block illegal betting sites during the 2026 World Cup.",
+        "datePublished": "2026-06-08T15:37:52Z",
+        "dateModified": "2026-06-08T15:37:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/south-korea-launches-reward-based-tip-line-to-crack-down-on-illegal-world-cup-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/hassan-ouajbir-iyu-ymmrm7s-unsplash-1-scaled.jpg?v=3",
+          "caption": "South Korea launches reward-based tip line to crack down on illegal World Cup betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The South Korean Gambling Control Commission (GCC) has initiated an intensive campaign aimed at combatting illegal online gambling ahead of the 2026 FIFA World Cup. The crackdown will run from 8 June to 31 July and encourages the public and industry stakeholders to report websites facilitating illegal betting that target South Korean residents. The commission has introduced a financial incentive scheme to reward tip-offs that successfully lead to site blocking. The Gambling Control Commission, an agency under the prime minister’s office chaired by Choi Byung‑hwan, has set up a dedicated reporting system through the “Illegal Gambling Industry Monitoring and Reporting Centre” website and a tipline telephone service. Reported cases will be handled in coordination with the National Police Agency and the Korea Communications Standards Commission (KCSC). The incentive programme offers rewards as follows:",
+        "dateline": "2026-06-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The South Korean Gambling Control Commission (GCC) has initiated an intensive campaign aimed at combatting illegal online gambling ahead of the 2026 FIFA World Cup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The crackdown will run from 8 June to 31 July and encourages the public and industry stakeholders to report websites facilitating illegal betting that target South Korean residents."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "South Korea launches reward-based tip line to crack down on illegal World Cup betting",
+            "item": "https://cryptocasinomedia.com/press-releases/south-korea-launches-reward-based-tip-line-to-crack-down-on-illegal-world-cup-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50617251",
+    "slug": "south-korea-launches-reward-based-tip-line-to-crack-down-on-illegal-world-cup-2026",
+    "title": "South Korea launches reward-based tip line to crack down on illegal World Cup betting",
+    "publishedAt": "2026-06-08T15:37:52Z",
+    "modifiedAt": "2026-06-08T15:37:52Z",
+    "dateline": "2026-06-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/south-korea-launch-reward-based-tip-line-crackdown-illegal-world-cup-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/hassan-ouajbir-iyu-ymmrm7s-unsplash-1-scaled.jpg?v=3",
+    "excerpt": "South Korean authorities are intensifying efforts to block illegal betting sites during the 2026 World Cup.",
+    "lede": "The South Korean Gambling Control Commission (GCC) has initiated an intensive campaign aimed at combatting illegal online gambling ahead of the 2026 FIFA World Cup.",
+    "body": [
+      "The South Korean Gambling Control Commission (GCC) has initiated an intensive campaign aimed at combatting illegal online gambling ahead of the 2026 FIFA World Cup.",
+      "The crackdown will run from 8 June to 31 July and encourages the public and industry stakeholders to report websites facilitating illegal betting that target South Korean residents.",
+      "The commission has introduced a financial incentive scheme to reward tip-offs that successfully lead to site blocking.",
+      "The Gambling Control Commission, an agency under the prime minister’s office chaired by Choi Byung‑hwan, has set up a dedicated reporting system through the “Illegal Gambling Industry Monitoring and Reporting Centre” website and a tipline telephone service.",
+      "Reported cases will be handled in coordination with the National Police Agency and the Korea Communications Standards Commission (KCSC).",
+      "The incentive programme offers rewards as follows:"
+    ]
+  }
+}

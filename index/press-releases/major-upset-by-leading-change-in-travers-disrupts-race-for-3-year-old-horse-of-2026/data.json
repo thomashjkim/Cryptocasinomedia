@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/major-upset-by-leading-change-in-travers-disrupts-race-for-3-year-old-horse-of-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/major-upset-by-leading-change-in-travers-disrupts-race-for-3-year-old-horse-of-2026/data.json",
+  "title": "Major upset by Leading Change in Travers disrupts race for 3-Year Old Horse of the Year — CryptoCasinoMedia",
+  "description": "Leading Change surprised the racing world with an upset of Golden Tempo, but still is not a certainty to enter the Breeders’ Cup Classic.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/leading-change-brad-cox-travers-presser-screenshot.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/major-upset-by-leading-change-in-travers-disrupts-race-for-3-year-old-horse-of-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Major upset by Leading Change in Travers disrupts race for 3-Year Old Horse of the Year",
+        "description": "Leading Change surprised the racing world with an upset of Golden Tempo, but still is not a certainty to enter the Breeders’ Cup Classic.",
+        "datePublished": "2026-08-31T20:05:07Z",
+        "dateModified": "2026-08-31T20:05:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/major-upset-by-leading-change-in-travers-disrupts-race-for-3-year-old-horse-of-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/leading-change-brad-cox-travers-presser-screenshot.jpg?v=3",
+          "caption": "Major upset by Leading Change in Travers disrupts race for 3-Year Old Horse of the Year",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "At the 2016 Travers Stakes, a lightly raced Arrogate demolished the field by 13 ½ lengths while setting a track record at 10 furlongs, the classic distance in thoroughbred racing. Listed at 11/1, Arrogate’s victory in his fifth career start proved to be a springboard for a pulsating win over California Chrome at the season-ending Breeders Cup Classic. On Saturday, Leading Change illustrated that a fast-developing horse with even less seasoning could capture The Midsummer Derby at historic Saratoga Race Course. Urged by the left-handed whip of jockey Manny Franco, Leading Change sprinted past front-running Napoleon Solo to defeat the reigning Preakness winner by half a length. The son of 2017 Horse of the Year Gun Runner also defeated Kentucky Derby winner Golden Tempo and multiple stakes winners in just his third career start. As with Arrogate, Leading Change triumphed at double-digit odds, returning $22.76 to win on a $2 wager. Trainer Brad Cox, who previously won the Travers in 2021 with Essential Quality, initially planned to run Leading Change last fall at Keeneland as a 2-year-old. But a minor bone bruise forced a scratch and stunted his development. Now, a perfect 3-for-3 lifetime, Leading Change broke his maiden in June with a 6 ½-length win at Churchill Downs around one turn. Leading Change followed with a narrow victory in July’s Indiana Derby, demonstrating to Cox and owner Wathnan Racing that he could handle two turns. Cox and Wathnan’s Case Clay were so confident that they entered Leading Change in the Travers over Commandment, another Cox trainee that finished second in the Jim Dandy. “We were very confident going in. And when I say we, I mean Brad’s confidence translated to my confidence,” said Clay, who serves as US racing manager for Wathnan Racing.",
+        "dateline": "2026-08-31 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At the 2016 Travers Stakes, a lightly raced Arrogate demolished the field by 13 ½ lengths while setting a track record at 10 furlongs, the classic distance in thoroughbred racing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Listed at 11/1, Arrogate’s victory in his fifth career start proved to be a springboard for a pulsating win over California Chrome at the season-ending Breeders Cup Classic. On Saturday, Leading Change illustrated that a fast-developing horse with even less seasoning could capture The Midsummer Derby at historic Saratoga Race Course."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Major upset by Leading Change in Travers disrupts race for 3-Year Old Horse of the Year",
+            "item": "https://cryptocasinomedia.com/press-releases/major-upset-by-leading-change-in-travers-disrupts-race-for-3-year-old-horse-of-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33142112",
+    "slug": "major-upset-by-leading-change-in-travers-disrupts-race-for-3-year-old-horse-of-2026",
+    "title": "Major upset by Leading Change in Travers disrupts race for 3-Year Old Horse of the Year",
+    "publishedAt": "2026-08-31T20:05:07Z",
+    "modifiedAt": "2026-08-31T20:05:07Z",
+    "dateline": "2026-08-31 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/major-upset-by-leading-change-2026-travers/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/leading-change-brad-cox-travers-presser-screenshot.jpg?v=3",
+    "excerpt": "Leading Change surprised the racing world with an upset of Golden Tempo, but still is not a certainty to enter the Breeders’ Cup Classic.",
+    "lede": "At the 2016 Travers Stakes, a lightly raced Arrogate demolished the field by 13 ½ lengths while setting a track record at 10 furlongs, the classic distance in thoroughbred racing.",
+    "body": [
+      "At the 2016 Travers Stakes, a lightly raced Arrogate demolished the field by 13 ½ lengths while setting a track record at 10 furlongs, the classic distance in thoroughbred racing.",
+      "Listed at 11/1, Arrogate’s victory in his fifth career start proved to be a springboard for a pulsating win over California Chrome at the season-ending Breeders Cup Classic. On Saturday, Leading Change illustrated that a fast-developing horse with even less seasoning could capture The Midsummer Derby at historic Saratoga Race Course.",
+      "Urged by the left-handed whip of jockey Manny Franco, Leading Change sprinted past front-running Napoleon Solo to defeat the reigning Preakness winner by half a length. The son of 2017 Horse of the Year Gun Runner also defeated Kentucky Derby winner Golden Tempo and multiple stakes winners in just his third career start.",
+      "As with Arrogate, Leading Change triumphed at double-digit odds, returning $22.76 to win on a $2 wager. Trainer Brad Cox, who previously won the Travers in 2021 with Essential Quality, initially planned to run Leading Change last fall at Keeneland as a 2-year-old. But a minor bone bruise forced a scratch and stunted his development.",
+      "Now, a perfect 3-for-3 lifetime, Leading Change broke his maiden in June with a 6 ½-length win at Churchill Downs around one turn. Leading Change followed with a narrow victory in July’s Indiana Derby, demonstrating to Cox and owner Wathnan Racing that he could handle two turns. Cox and Wathnan’s Case Clay were so confident that they entered Leading Change in the Travers over Commandment, another Cox trainee that finished second in the Jim Dandy.",
+      "“We were very confident going in. And when I say we, I mean Brad’s confidence translated to my confidence,” said Clay, who serves as US racing manager for Wathnan Racing."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-regulators-to-consider-slew-of-technical-standard-revisions-next-month-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulators-to-consider-slew-of-technical-standard-revisions-next-month-2026/data.json",
+  "title": "Nevada regulators to consider slew of technical standard revisions next month — CryptoCasinoMedia",
+  "description": "The NGCB has worked for several years to overhaul the state’s technical framework, and those changes are ready for review.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/03/NGCB.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-regulators-to-consider-slew-of-technical-standard-revisions-next-month-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada regulators to consider slew of technical standard revisions next month",
+        "description": "The NGCB has worked for several years to overhaul the state’s technical framework, and those changes are ready for review.",
+        "datePublished": "2026-09-11T18:01:35Z",
+        "dateModified": "2026-09-11T18:01:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-regulators-to-consider-slew-of-technical-standard-revisions-next-month-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/03/NGCB.jpg?v=3",
+          "caption": "Nevada regulators to consider slew of technical standard revisions next month",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Nevada Gaming Control Board will consider proposed revisions to several of the state’s Technical Standards for Gaming Devices and Associated Equipment at its next meeting on 7 October, spanning everything from slot systems to cashless wagering accounts, race and sportsbooks and more. A total of 10 standards are up for revision, and the draft dates for the proposals range from June to August. The board notified licensees about the compilation of revisions and the meeting date on 4 September. Interested parties may submit comments ahead of the hearing through 5 October. The extent of the revisions vary, but most are somewhat significant with regard to language that is being added or omitted. Proposed changes to Standard 9 (digital pari-mutuel systems), for instance, include mostly small additions, whereas Standard 3 (slot metering systems) has entire sections added and subtracted. Explanatory notes for the edits are frequent throughout all of the proposals. While Nevada is considered the top gaming state in the US, its regulatory framework related to technology has been seen as slow-moving and cluttered in comparison to other up-and-coming jurisdictions around the US. Ever since NGCB Chair Mike Dreitzer took over last June, modernisation has been a top priority, and these latest revisions are an extension of that. “We finally got to a point where we said, you know what, let’s drop all our other efforts right now and get these over the finish line and get them up for comment so that we can make sure that we’re current with things,” Jeremy Eberwein, chief of the board’s Technology Division, told iGB. The bulk of the work revolved around compiling and codifying the technical information in one place, Eberwein said. There were some existing Technical Standards, but other requirements lived in the state’s Minimum Internal Control Standards , which are a broad mix of technical and procedural requirements.",
+        "dateline": "2026-09-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Nevada Gaming Control Board will consider proposed revisions to several of the state’s Technical Standards for Gaming Devices and Associated Equipment at its next meeting on 7 October, spanning everything from slot systems to cashless wagering accounts, race and sportsbooks and more."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A total of 10 standards are up for revision, and the draft dates for the proposals range from June to August. The board notified licensees about the compilation of revisions and the meeting date on 4 September. Interested parties may submit comments ahead of the hearing through 5 October."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada regulators to consider slew of technical standard revisions next month",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-regulators-to-consider-slew-of-technical-standard-revisions-next-month-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49217787",
+    "slug": "nevada-regulators-to-consider-slew-of-technical-standard-revisions-next-month-2026",
+    "title": "Nevada regulators to consider slew of technical standard revisions next month",
+    "publishedAt": "2026-09-11T18:01:35Z",
+    "modifiedAt": "2026-09-11T18:01:35Z",
+    "dateline": "2026-09-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/ngcb-technical-standards/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/03/NGCB.jpg?v=3",
+    "excerpt": "The NGCB has worked for several years to overhaul the state’s technical framework, and those changes are ready for review.",
+    "lede": "The Nevada Gaming Control Board will consider proposed revisions to several of the state’s Technical Standards for Gaming Devices and Associated Equipment at its next meeting on 7 October, spanning everything from slot systems to cashless wagering accounts, race and sportsbooks and more.",
+    "body": [
+      "The Nevada Gaming Control Board will consider proposed revisions to several of the state’s Technical Standards for Gaming Devices and Associated Equipment at its next meeting on 7 October, spanning everything from slot systems to cashless wagering accounts, race and sportsbooks and more.",
+      "A total of 10 standards are up for revision, and the draft dates for the proposals range from June to August. The board notified licensees about the compilation of revisions and the meeting date on 4 September. Interested parties may submit comments ahead of the hearing through 5 October.",
+      "The extent of the revisions vary, but most are somewhat significant with regard to language that is being added or omitted. Proposed changes to Standard 9 (digital pari-mutuel systems), for instance, include mostly small additions, whereas Standard 3 (slot metering systems) has entire sections added and subtracted. Explanatory notes for the edits are frequent throughout all of the proposals.",
+      "While Nevada is considered the top gaming state in the US, its regulatory framework related to technology has been seen as slow-moving and cluttered in comparison to other up-and-coming jurisdictions around the US. Ever since NGCB Chair Mike Dreitzer took over last June, modernisation has been a top priority, and these latest revisions are an extension of that.",
+      "“We finally got to a point where we said, you know what, let’s drop all our other efforts right now and get these over the finish line and get them up for comment so that we can make sure that we’re current with things,” Jeremy Eberwein, chief of the board’s Technology Division, told iGB.",
+      "The bulk of the work revolved around compiling and codifying the technical information in one place, Eberwein said. There were some existing Technical Standards, but other requirements lived in the state’s Minimum Internal Control Standards , which are a broad mix of technical and procedural requirements."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-moves-to-shut-down-kalshi-as-prediction-market-legal-fight-escalates-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-moves-to-shut-down-kalshi-as-prediction-market-legal-fight-escalates-2026/data.json",
+  "title": "Nevada Moves to Shut Down Kalshi as Prediction Market Legal Fight Escalates — CryptoCasinoMedia",
+  "description": "Nevada is escalating its fight with Kalshi, announcing plans to file a civil enforcement action, accusing the prediction market platform of aggressive expansion while ignoring gaming regulations. Nevada’s Attorney General’s Office told the Ninth Circuit Court ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/nevada-state-seal-government-enforcement-110803.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-moves-to-shut-down-kalshi-as-prediction-market-legal-fight-escalates-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada Moves to Shut Down Kalshi as Prediction Market Legal Fight Escalates",
+        "description": "Nevada is escalating its fight with Kalshi, announcing plans to file a civil enforcement action, accusing the prediction market platform of aggressive expansion while ignoring gaming regulations. Nevada’s Attorney General’s Office told the Ninth Circuit Court ",
+        "datePublished": "2026-02-11T16:39:15Z",
+        "dateModified": "2026-02-11T16:39:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-moves-to-shut-down-kalshi-as-prediction-market-legal-fight-escalates-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/nevada-state-seal-government-enforcement-110803.jpg?v=3",
+          "caption": "Nevada Moves to Shut Down Kalshi as Prediction Market Legal Fight Escalates",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Nevada is escalating its fight with Kalshi, announcing plans to file a civil enforcement action, accusing the prediction market platform of aggressive expansion while ignoring gaming regulations. Nevada’s Attorney General’s Office told the Ninth Circuit Court of Appeals it will file a civil enforcement action against Kalshi in state court on Feb. 17, ending a temporary pause on enforcement while Kalshi pursued a legal “stay.” Nevada officials now say Kalshi failed to maintain the status quo. Instead, the company “continued to dramatically expand its business,” “massively increased its trading volumes,” and “aggressively (and wrongly) marketed its sports bets as ‘100% legal’ in ‘all 50 States,'” according to the filing. According to the filing , state officials believe Kalshi is the only prediction market currently operating in Nevada. They argue its continued operation “harms the State and the public every day.” Nevada says Kalshi offers sports betting while avoiding the “same rigorous regulations” required of licensed sportsbooks. The state contends this creates unfair competition and poses an “existential threat” to Nevada’s regulated gaming industry. Nevada stressed that no court order blocks the enforcement of state law against Kalshi. Officials say delaying action would effectively grant Kalshi the stay it requested on Dec. 17. This comes despite the district court already ruling that Kalshi is unlikely to succeed on the merits and continues to cause irreparable harm.",
+        "dateline": "2026-02-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nevada is escalating its fight with Kalshi, announcing plans to file a civil enforcement action, accusing the prediction market platform of aggressive expansion while ignoring gaming regulations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nevada’s Attorney General’s Office told the Ninth Circuit Court of Appeals it will file a civil enforcement action against Kalshi in state court on Feb. 17, ending a temporary pause on enforcement while Kalshi pursued a legal “stay.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada Moves to Shut Down Kalshi as Prediction Market Legal Fight Escalates",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-moves-to-shut-down-kalshi-as-prediction-market-legal-fight-escalates-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60342902",
+    "slug": "nevada-moves-to-shut-down-kalshi-as-prediction-market-legal-fight-escalates-2026",
+    "title": "Nevada Moves to Shut Down Kalshi as Prediction Market Legal Fight Escalates",
+    "publishedAt": "2026-02-11T16:39:15Z",
+    "modifiedAt": "2026-02-11T16:39:15Z",
+    "dateline": "2026-02-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110802/nevada-enforcement-action-kalshi-prediction-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/nevada-state-seal-government-enforcement-110803.jpg?v=3",
+    "excerpt": "Nevada is escalating its fight with Kalshi, announcing plans to file a civil enforcement action, accusing the prediction market platform of aggressive expansion while ignoring gaming regulations. Nevada’s Attorney General’s Office told the Ninth Circuit Court ",
+    "lede": "Nevada is escalating its fight with Kalshi, announcing plans to file a civil enforcement action, accusing the prediction market platform of aggressive expansion while ignoring gaming regulations.",
+    "body": [
+      "Nevada is escalating its fight with Kalshi, announcing plans to file a civil enforcement action, accusing the prediction market platform of aggressive expansion while ignoring gaming regulations.",
+      "Nevada’s Attorney General’s Office told the Ninth Circuit Court of Appeals it will file a civil enforcement action against Kalshi in state court on Feb. 17, ending a temporary pause on enforcement while Kalshi pursued a legal “stay.”",
+      "Nevada officials now say Kalshi failed to maintain the status quo. Instead, the company “continued to dramatically expand its business,” “massively increased its trading volumes,” and “aggressively (and wrongly) marketed its sports bets as ‘100% legal’ in ‘all 50 States,'” according to the filing.",
+      "According to the filing , state officials believe Kalshi is the only prediction market currently operating in Nevada. They argue its continued operation “harms the State and the public every day.”",
+      "Nevada says Kalshi offers sports betting while avoiding the “same rigorous regulations” required of licensed sportsbooks. The state contends this creates unfair competition and poses an “existential threat” to Nevada’s regulated gaming industry.",
+      "Nevada stressed that no court order blocks the enforcement of state law against Kalshi. Officials say delaying action would effectively grant Kalshi the stay it requested on Dec. 17. This comes despite the district court already ruling that Kalshi is unlikely to succeed on the merits and continues to cause irreparable harm."
+    ]
+  }
+}

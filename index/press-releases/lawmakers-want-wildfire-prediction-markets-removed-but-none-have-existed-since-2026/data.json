@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lawmakers-want-wildfire-prediction-markets-removed-but-none-have-existed-since-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lawmakers-want-wildfire-prediction-markets-removed-but-none-have-existed-since-2026/data.json",
+  "title": "Lawmakers Want Wildfire Prediction Markets Removed, But None Have Existed Since January 2025 — CryptoCasinoMedia",
+  "description": "Lawmakers are pressuring the CFTC to stop prediction markets from allowing users to trade on wildfires. However, no markets have been opened on wildfires since January last year. Even the markets that did exist were available only on Polymarket’s international",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/06/Wildfires.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lawmakers-want-wildfire-prediction-markets-removed-but-none-have-existed-since-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lawmakers Want Wildfire Prediction Markets Removed, But None Have Existed Since January 2025",
+        "description": "Lawmakers are pressuring the CFTC to stop prediction markets from allowing users to trade on wildfires. However, no markets have been opened on wildfires since January last year. Even the markets that did exist were available only on Polymarket’s international",
+        "datePublished": "2026-08-12T15:29:01Z",
+        "dateModified": "2026-08-12T15:29:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lawmakers-want-wildfire-prediction-markets-removed-but-none-have-existed-since-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/06/Wildfires.jpg?v=3",
+          "caption": "Lawmakers Want Wildfire Prediction Markets Removed, But None Have Existed Since January 2025",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Lawmakers are pressuring the CFTC to stop prediction markets from allowing users to trade on wildfires. However, no markets have been opened on wildfires since January last year. Even the markets that did exist were available only on Polymarket’s international platform, which is not subject to CFTC regulation. Polymarket only launched its US platform late last year. A Polymarket spokesperson confirmed with CasinoBeats via email that no wildfire markets have been available since January 2025. Nevertheless, a group of nine lawmakers wrote a letter to CFTC Chairman Michael Selig last week demanding that the agency take action. “Offering bets on destructive wildfires threatens to minimize communities’ suffering all so the rich and powerful can profit,” the letter stated . “There’s also the heightened risk — according to state and local fire officials — that individuals could be tempted to commit arson in order to make sure their bets are successful.” “When I heard that they were opening up betting on wildfires, I was astounded,” Sen. Jeff Merkley , one of the lawmakers who signed the letter, told The Washington Post . “You have the ability of human action to influence the outcome.”",
+        "dateline": "2026-08-12 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers are pressuring the CFTC to stop prediction markets from allowing users to trade on wildfires. However, no markets have been opened on wildfires since January last year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Even the markets that did exist were available only on Polymarket’s international platform, which is not subject to CFTC regulation. Polymarket only launched its US platform late last year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lawmakers Want Wildfire Prediction Markets Removed, But None Have Existed Since January 2025",
+            "item": "https://cryptocasinomedia.com/press-releases/lawmakers-want-wildfire-prediction-markets-removed-but-none-have-existed-since-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60080279",
+    "slug": "lawmakers-want-wildfire-prediction-markets-removed-but-none-have-existed-since-2026",
+    "title": "Lawmakers Want Wildfire Prediction Markets Removed, But None Have Existed Since January 2025",
+    "publishedAt": "2026-08-12T15:29:01Z",
+    "modifiedAt": "2026-08-12T15:29:01Z",
+    "dateline": "2026-08-12 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/12/lawmakers-want-wildfire-prediction-markets-removed-but-none-have-existed-since-january-2025/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/06/Wildfires.jpg?v=3",
+    "excerpt": "Lawmakers are pressuring the CFTC to stop prediction markets from allowing users to trade on wildfires. However, no markets have been opened on wildfires since January last year. Even the markets that did exist were available only on Polymarket’s international",
+    "lede": "Lawmakers are pressuring the CFTC to stop prediction markets from allowing users to trade on wildfires. However, no markets have been opened on wildfires since January last year.",
+    "body": [
+      "Lawmakers are pressuring the CFTC to stop prediction markets from allowing users to trade on wildfires. However, no markets have been opened on wildfires since January last year.",
+      "Even the markets that did exist were available only on Polymarket’s international platform, which is not subject to CFTC regulation. Polymarket only launched its US platform late last year.",
+      "A Polymarket spokesperson confirmed with CasinoBeats via email that no wildfire markets have been available since January 2025.",
+      "Nevertheless, a group of nine lawmakers wrote a letter to CFTC Chairman Michael Selig last week demanding that the agency take action.",
+      "“Offering bets on destructive wildfires threatens to minimize communities’ suffering all so the rich and powerful can profit,” the letter stated . “There’s also the heightened risk — according to state and local fire officials — that individuals could be tempted to commit arson in order to make sure their bets are successful.”",
+      "“When I heard that they were opening up betting on wildfires, I was astounded,” Sen. Jeff Merkley , one of the lawmakers who signed the letter, told The Washington Post . “You have the ability of human action to influence the outcome.”"
+    ]
+  }
+}

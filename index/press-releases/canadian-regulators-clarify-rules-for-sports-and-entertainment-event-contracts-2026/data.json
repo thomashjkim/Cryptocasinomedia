@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/canadian-regulators-clarify-rules-for-sports-and-entertainment-event-contracts-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/canadian-regulators-clarify-rules-for-sports-and-entertainment-event-contracts-2026/data.json",
+  "title": "Canadian regulators clarify rules for sports and entertainment event contracts — CryptoCasinoMedia",
+  "description": "The CSA and the CIRO have issued new guidance on prediction markets and certain types of event contracts.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2022/12/canada.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/canadian-regulators-clarify-rules-for-sports-and-entertainment-event-contracts-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Canadian regulators clarify rules for sports and entertainment event contracts",
+        "description": "The CSA and the CIRO have issued new guidance on prediction markets and certain types of event contracts.",
+        "datePublished": "2026-08-28T17:25:41Z",
+        "dateModified": "2026-08-28T17:25:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/canadian-regulators-clarify-rules-for-sports-and-entertainment-event-contracts-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2022/12/canada.jpg?v=3",
+          "caption": "Canadian regulators clarify rules for sports and entertainment event contracts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The CSA and the CIRO have issued new guidance on prediction markets and certain types of event contracts. Canada.- The Canadian Securities Administrators (CSA) and the Canadian Investment Regulatory Organization (CIRO) have published a joint notice clarifying their approach to event contracts linked to sports and entertainment activities or outcomes. The bodies clarified that investors and market participants should be aware that such contracts are outside Canada’s securities and derivatives framework. The CSA said such contracts should not be regulated under Canadian securities and derivatives legislation, while CIRO does not consider it appropriate for its dealer members to facilitate or approve applications to trade them. CSA Chair and CEO of the Alberta Securities Commission Stan Magidson said the guidance is intended to clarify the role of Canadian securities regulators. “It is important for investors and market participants to understand that event contracts based on sports- or entertainment-related activities or outcomes should not be regulated within securities and derivatives legislation. This notice provides important clarifications regarding the role and responsibility of Canadian securities regulators when it comes to certain types of event contracts,” he stated. The CSA coordinates securities regulation across Canada’s provinces and territories, while CIRO oversees investment dealers, mutual fund dealers and trading activity on Canadian debt and equity marketplaces. Two CIRO dealer members have so far been authorised to facilitate trading in a limited set of event contracts. These must comply with terms and conditions established by CIRO in consultation with the CSA, while the activity could face restrictions or changes in the future. Companies and individuals trading or facilitating event contracts that qualify as securities or derivatives must continue to comply with applicable securities and derivatives legislation.",
+        "dateline": "2026-08-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CSA and the CIRO have issued new guidance on prediction markets and certain types of event contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- The Canadian Securities Administrators (CSA) and the Canadian Investment Regulatory Organization (CIRO) have published a joint notice clarifying their approach to event contracts linked to sports and entertainment activities or outcomes. The bodies clarified that investors and market participants should be aware that such contracts are outside Canada’s securities and derivatives framework."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Canadian regulators clarify rules for sports and entertainment event contracts",
+            "item": "https://cryptocasinomedia.com/press-releases/canadian-regulators-clarify-rules-for-sports-and-entertainment-event-contracts-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23664123",
+    "slug": "canadian-regulators-clarify-rules-for-sports-and-entertainment-event-contracts-2026",
+    "title": "Canadian regulators clarify rules for sports and entertainment event contracts",
+    "publishedAt": "2026-08-28T17:25:41Z",
+    "modifiedAt": "2026-08-28T17:25:41Z",
+    "dateline": "2026-08-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/canadian-regulators-clarify-rules-for-sports-and-entertainment-event-contracts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2022/12/canada.jpg?v=3",
+    "excerpt": "The CSA and the CIRO have issued new guidance on prediction markets and certain types of event contracts.",
+    "lede": "The CSA and the CIRO have issued new guidance on prediction markets and certain types of event contracts.",
+    "body": [
+      "The CSA and the CIRO have issued new guidance on prediction markets and certain types of event contracts.",
+      "Canada.- The Canadian Securities Administrators (CSA) and the Canadian Investment Regulatory Organization (CIRO) have published a joint notice clarifying their approach to event contracts linked to sports and entertainment activities or outcomes. The bodies clarified that investors and market participants should be aware that such contracts are outside Canada’s securities and derivatives framework.",
+      "The CSA said such contracts should not be regulated under Canadian securities and derivatives legislation, while CIRO does not consider it appropriate for its dealer members to facilitate or approve applications to trade them.",
+      "CSA Chair and CEO of the Alberta Securities Commission Stan Magidson said the guidance is intended to clarify the role of Canadian securities regulators. “It is important for investors and market participants to understand that event contracts based on sports- or entertainment-related activities or outcomes should not be regulated within securities and derivatives legislation. This notice provides important clarifications regarding the role and responsibility of Canadian securities regulators when it comes to certain types of event contracts,” he stated.",
+      "The CSA coordinates securities regulation across Canada’s provinces and territories, while CIRO oversees investment dealers, mutual fund dealers and trading activity on Canadian debt and equity marketplaces.",
+      "Two CIRO dealer members have so far been authorised to facilitate trading in a limited set of event contracts. These must comply with terms and conditions established by CIRO in consultation with the CSA, while the activity could face restrictions or changes in the future. Companies and individuals trading or facilitating event contracts that qualify as securities or derivatives must continue to comply with applicable securities and derivatives legislation."
+    ]
+  }
+}

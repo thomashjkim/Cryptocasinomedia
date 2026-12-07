@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summits-igaming-product-track-explores-invisible-kyc-and-ai-powered-design-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summits-igaming-product-track-explores-invisible-kyc-and-ai-powered-design-2026/data.json",
+  "title": "SBC Summit’s iGaming product track explores invisible KYC and AI-powered design — CryptoCasinoMedia",
+  "description": "SBC Summit will examine how operators can craft smoother, smarter and more engaging experiences for casino players through its dedicated iGaming Product & Design track. Taking place on Wednesday, 30 September on the Tech & Innovation Stage, the track will brin",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Summit-KYC-AI-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summits-igaming-product-track-explores-invisible-kyc-and-ai-powered-design-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit’s iGaming product track explores invisible KYC and AI-powered design",
+        "description": "SBC Summit will examine how operators can craft smoother, smarter and more engaging experiences for casino players through its dedicated iGaming Product & Design track. Taking place on Wednesday, 30 September on the Tech & Innovation Stage, the track will brin",
+        "datePublished": "2026-07-29T13:00:22Z",
+        "dateModified": "2026-07-29T13:00:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summits-igaming-product-track-explores-invisible-kyc-and-ai-powered-design-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Summit-KYC-AI-2.jpg?v=3",
+          "caption": "SBC Summit’s iGaming product track explores invisible KYC and AI-powered design",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "SBC Summit will examine how operators can craft smoother, smarter and more engaging experiences for casino players through its dedicated iGaming Product & Design track. Taking place on Wednesday, 30 September on the Tech & Innovation Stage , the track will bring together leading casino operators, game developers and technology experts to explore what makes a casino product stand out in an increasingly competitive market. Across the sessions, delegates will follow the player journey from first registration through to long-term retention, examining how smarter onboarding, AI-powered game design, seamless cross-platform experiences and evolving loyalty strategies can improve both player engagement and commercial performance. Rasmus Sojmark , CEO and Founder of SBC, said: “Casino players judge a product by how simple, intuitive and entertaining it feels. They do not see the compliance systems, data infrastructure or commercial decisions operating behind the experience, but each of those elements influences whether players register, continue playing and remain loyal to a brand. “The iGaming Product & Design track will examine how those behind-the-scenes systems and decisions can work together to remove unnecessary friction, support more informed product development and create casino experiences that deliver genuine long-term value for both players and operators.” The track will open with RegTech: Is “invisible KYC” actually achievable or just another industry fantasy? . With the sign-up process remaining one of the biggest points of player drop-off, the session will examine whether invisible KYC can deliver a faster, smoother onboarding experience without weakening compliance standards. Panellists Elen Barber (Managing Director – Online, SkyCity), Matteo Iannucci (Business Dev Europe, GeoComply) and Giorgi Tsamalaidze (CLO, Random Systems Georgia) Will break down the technology driving onboarding innovation, and whether it can truly satisfy the needs of players, operators and regulators",
+        "dateline": "2026-07-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit will examine how operators can craft smoother, smarter and more engaging experiences for casino players through its dedicated iGaming Product & Design track."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place on Wednesday, 30 September on the Tech & Innovation Stage , the track will bring together leading casino operators, game developers and technology experts to explore what makes a casino product stand out in an increasingly competitive market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit’s iGaming product track explores invisible KYC and AI-powered design",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summits-igaming-product-track-explores-invisible-kyc-and-ai-powered-design-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7938684",
+    "slug": "sbc-summits-igaming-product-track-explores-invisible-kyc-and-ai-powered-design-2026",
+    "title": "SBC Summit’s iGaming product track explores invisible KYC and AI-powered design",
+    "publishedAt": "2026-07-29T13:00:22Z",
+    "modifiedAt": "2026-07-29T13:00:22Z",
+    "dateline": "2026-07-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/07/29/sbc-summit-kyc-ai/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/SBC-Summit-KYC-AI-2.jpg?v=3",
+    "excerpt": "SBC Summit will examine how operators can craft smoother, smarter and more engaging experiences for casino players through its dedicated iGaming Product & Design track. Taking place on Wednesday, 30 September on the Tech & Innovation Stage, the track will brin",
+    "lede": "SBC Summit will examine how operators can craft smoother, smarter and more engaging experiences for casino players through its dedicated iGaming Product & Design track.",
+    "body": [
+      "SBC Summit will examine how operators can craft smoother, smarter and more engaging experiences for casino players through its dedicated iGaming Product & Design track.",
+      "Taking place on Wednesday, 30 September on the Tech & Innovation Stage , the track will bring together leading casino operators, game developers and technology experts to explore what makes a casino product stand out in an increasingly competitive market.",
+      "Across the sessions, delegates will follow the player journey from first registration through to long-term retention, examining how smarter onboarding, AI-powered game design, seamless cross-platform experiences and evolving loyalty strategies can improve both player engagement and commercial performance.",
+      "Rasmus Sojmark , CEO and Founder of SBC, said: “Casino players judge a product by how simple, intuitive and entertaining it feels. They do not see the compliance systems, data infrastructure or commercial decisions operating behind the experience, but each of those elements influences whether players register, continue playing and remain loyal to a brand.",
+      "“The iGaming Product & Design track will examine how those behind-the-scenes systems and decisions can work together to remove unnecessary friction, support more informed product development and create casino experiences that deliver genuine long-term value for both players and operators.”",
+      "The track will open with RegTech: Is “invisible KYC” actually achievable or just another industry fantasy? . With the sign-up process remaining one of the biggest points of player drop-off, the session will examine whether invisible KYC can deliver a faster, smoother onboarding experience without weakening compliance standards. Panellists Elen Barber (Managing Director – Online, SkyCity), Matteo Iannucci (Business Dev Europe, GeoComply) and Giorgi Tsamalaidze (CLO, Random Systems Georgia) Will break down the technology driving onboarding innovation, and whether it can truly satisfy the needs of players, operators and regulators"
+    ]
+  }
+}

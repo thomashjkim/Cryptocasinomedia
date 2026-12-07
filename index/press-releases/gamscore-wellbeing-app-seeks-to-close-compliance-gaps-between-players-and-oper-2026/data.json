@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gamscore-wellbeing-app-seeks-to-close-compliance-gaps-between-players-and-oper-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamscore-wellbeing-app-seeks-to-close-compliance-gaps-between-players-and-oper-2026/data.json",
+  "title": "GamScore ‘wellbeing’ app seeks to close compliance gaps between players and operators — CryptoCasinoMedia",
+  "description": "Users of the GamScore app will be able to keep on top of compliance requirements across UK operators.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/05/smartphone-mobile-hand-person-people-technology-595792-pxhere.com1_.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gamscore-wellbeing-app-seeks-to-close-compliance-gaps-between-players-and-oper-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GamScore ‘wellbeing’ app seeks to close compliance gaps between players and operators",
+        "description": "Users of the GamScore app will be able to keep on top of compliance requirements across UK operators.",
+        "datePublished": "2026-05-08T11:34:11Z",
+        "dateModified": "2026-05-08T11:34:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gamscore-wellbeing-app-seeks-to-close-compliance-gaps-between-players-and-oper-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/05/smartphone-mobile-hand-person-people-technology-595792-pxhere.com1_.jpg?v=3",
+          "caption": "GamScore ‘wellbeing’ app seeks to close compliance gaps between players and operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A new mobile app that has sought to “support both consumer protection and market sustainability” in the UK is primed for launch in October. GamScore, developed by ex-Betfair and Rewards4Racing executive Josh Apiafi and Phill Adams, founder of AI powered UKGC-licensed B2C esports tote Punt, has been marketed as a well-being app for gamblers, which provides real-time insights into their activity. The app pledges to identify early-stage risk, using proprietary AI-driven behavioural science, insights and educational tips. A statement announcing the product on Friday, said GamScore, which will update throughout the day in real-time, would also seek to educate players on their black-market activity and the risks of using offshore products. Later iterations of the app will also enable users to track their compliance activity across operators, enabling them to keep up to date with required regulatory documents, to prevent the desire to move offshore. Developers have said GamScore has “answered the UKGC’s call for innovative technical solutions that the whole industry can support”. “GamScore believes this will support the government’s aims of balancing consumer protection with the long-term health of the domestic betting and gaming industries,” it said.",
+        "dateline": "2026-05-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new mobile app that has sought to “support both consumer protection and market sustainability” in the UK is primed for launch in October."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GamScore, developed by ex-Betfair and Rewards4Racing executive Josh Apiafi and Phill Adams, founder of AI powered UKGC-licensed B2C esports tote Punt, has been marketed as a well-being app for gamblers, which provides real-time insights into their activity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GamScore ‘wellbeing’ app seeks to close compliance gaps between players and operators",
+            "item": "https://cryptocasinomedia.com/press-releases/gamscore-wellbeing-app-seeks-to-close-compliance-gaps-between-players-and-oper-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-32342705",
+    "slug": "gamscore-wellbeing-app-seeks-to-close-compliance-gaps-between-players-and-oper-2026",
+    "title": "GamScore ‘wellbeing’ app seeks to close compliance gaps between players and operators",
+    "publishedAt": "2026-05-08T11:34:11Z",
+    "modifiedAt": "2026-05-08T11:34:11Z",
+    "dateline": "2026-05-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/gamscore-wellbeing-app-compliance-uk/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/05/smartphone-mobile-hand-person-people-technology-595792-pxhere.com1_.jpg?v=3",
+    "excerpt": "Users of the GamScore app will be able to keep on top of compliance requirements across UK operators.",
+    "lede": "A new mobile app that has sought to “support both consumer protection and market sustainability” in the UK is primed for launch in October.",
+    "body": [
+      "A new mobile app that has sought to “support both consumer protection and market sustainability” in the UK is primed for launch in October.",
+      "GamScore, developed by ex-Betfair and Rewards4Racing executive Josh Apiafi and Phill Adams, founder of AI powered UKGC-licensed B2C esports tote Punt, has been marketed as a well-being app for gamblers, which provides real-time insights into their activity.",
+      "The app pledges to identify early-stage risk, using proprietary AI-driven behavioural science, insights and educational tips. A statement announcing the product on Friday, said GamScore, which will update throughout the day in real-time, would also seek to educate players on their black-market activity and the risks of using offshore products.",
+      "Later iterations of the app will also enable users to track their compliance activity across operators, enabling them to keep up to date with required regulatory documents, to prevent the desire to move offshore.",
+      "Developers have said GamScore has “answered the UKGC’s call for innovative technical solutions that the whole industry can support”.",
+      "“GamScore believes this will support the government’s aims of balancing consumer protection with the long-term health of the domestic betting and gaming industries,” it said."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-renews-call-for-unlicensed-sponsorship-ban-after-dcms-consultation-clos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-renews-call-for-unlicensed-sponsorship-ban-after-dcms-consultation-clos-2026/data.json",
+  "title": "Entain renews call for unlicensed sponsorship ban after DCMS consultation closes — CryptoCasinoMedia",
+  "description": "Entain has urged the government to act “without delay” after identifying 11 Premier League clubs with unlicensed sponsorship arrangements.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-gina-bichsel-366533903-14433620-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-renews-call-for-unlicensed-sponsorship-ban-after-dcms-consultation-clos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain renews call for unlicensed sponsorship ban after DCMS consultation closes",
+        "description": "Entain has urged the government to act “without delay” after identifying 11 Premier League clubs with unlicensed sponsorship arrangements.",
+        "datePublished": "2026-09-18T10:55:47Z",
+        "dateModified": "2026-09-18T10:55:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-renews-call-for-unlicensed-sponsorship-ban-after-dcms-consultation-clos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-gina-bichsel-366533903-14433620-scaled.jpg?v=3",
+          "caption": "Entain renews call for unlicensed sponsorship ban after DCMS consultation closes",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Entain has once again called upon the UK government to immediately ban sports sponsorship deals involving unlicensed gambling operators. In a press release on Friday, Ladbrokes and Coral owner Entain urged the government to “close the loophole without delay” in response to a Department for Culture, Media and Sport consultation on the matter. The second consultation , which ran from 15 July to 9 September, followed an initial review in February . But Entain warned the current timeline, which would enforce the ban by August 2027, was not timely enough, allowing unlicensed operators to sponsor Premier League clubs for another full season. Premier League clubs are prohibited from any form of gambling front-of-shirt sponsor, after a voluntary ban came in from the start of the 2026-27 campaign . But Entain found 11 of the current 20 Premier League clubs still hold sponsorship or advertising arrangements with operators that don’t hold a UK licence, up from the government’s estimate of eight.",
+        "dateline": "2026-09-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain has once again called upon the UK government to immediately ban sports sponsorship deals involving unlicensed gambling operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a press release on Friday, Ladbrokes and Coral owner Entain urged the government to “close the loophole without delay” in response to a Department for Culture, Media and Sport consultation on the matter."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain renews call for unlicensed sponsorship ban after DCMS consultation closes",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-renews-call-for-unlicensed-sponsorship-ban-after-dcms-consultation-clos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36039767",
+    "slug": "entain-renews-call-for-unlicensed-sponsorship-ban-after-dcms-consultation-clos-2026",
+    "title": "Entain renews call for unlicensed sponsorship ban after DCMS consultation closes",
+    "publishedAt": "2026-09-18T10:55:47Z",
+    "modifiedAt": "2026-09-18T10:55:47Z",
+    "dateline": "2026-09-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/sponsorship/entain-immediate-ban-unlicensed-sponsorships-uk-sport/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-gina-bichsel-366533903-14433620-scaled.jpg?v=3",
+    "excerpt": "Entain has urged the government to act “without delay” after identifying 11 Premier League clubs with unlicensed sponsorship arrangements.",
+    "lede": "Entain has once again called upon the UK government to immediately ban sports sponsorship deals involving unlicensed gambling operators.",
+    "body": [
+      "Entain has once again called upon the UK government to immediately ban sports sponsorship deals involving unlicensed gambling operators.",
+      "In a press release on Friday, Ladbrokes and Coral owner Entain urged the government to “close the loophole without delay” in response to a Department for Culture, Media and Sport consultation on the matter.",
+      "The second consultation , which ran from 15 July to 9 September, followed an initial review in February .",
+      "But Entain warned the current timeline, which would enforce the ban by August 2027, was not timely enough, allowing unlicensed operators to sponsor Premier League clubs for another full season.",
+      "Premier League clubs are prohibited from any form of gambling front-of-shirt sponsor, after a voluntary ban came in from the start of the 2026-27 campaign .",
+      "But Entain found 11 of the current 20 Premier League clubs still hold sponsorship or advertising arrangements with operators that don’t hold a UK licence, up from the government’s estimate of eight."
+    ]
+  }
+}

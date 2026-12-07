@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/data.json",
+  "title": "Greentube brings “Two Teams One Voice” to SBC Summit and G2E Las Vegas — CryptoCasinoMedia",
+  "description": "Greentube has announced its participation in the upcoming SBC Summit in Lisbon and G2E Las Vegas under its “Two Teams One Voice” strategy to drive global growth.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Markus-Antl-Greentube-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Greentube brings “Two Teams One Voice” to SBC Summit and G2E Las Vegas",
+        "description": "Greentube has announced its participation in the upcoming SBC Summit in Lisbon and G2E Las Vegas under its “Two Teams One Voice” strategy to drive global growth.",
+        "datePublished": "2026-09-21T09:35:40Z",
+        "dateModified": "2026-09-21T09:35:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Markus-Antl-Greentube-1.jpg?v=3",
+          "caption": "Greentube brings “Two Teams One Voice” to SBC Summit and G2E Las Vegas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Greentube has announced its participation in the upcoming SBC Summit in Lisbon and G2E Las Vegas under its “Two Teams One Voice” strategy to drive global growth. Press release.- Greentube , the NOVOMATIC Digital Gaming and Entertainment division, is preparing to embrace the seasonal return of the industry’s major events with a concerted ‘Two Teams One Voice’ mantra at both the upcoming SBC Summit and G2E Las Vegas shows. As the event calendar accelerates following the end of summer breaks, the provider has big, double-fronted plans to showcase its latest product prowess at two of the most anticipated gatherings of the year, with the latest iteration of its hit game family, Piggy Prizes Ghost of Gambini , leading the way. Supporting its growth in Europe, SBC Summit , from September 29 to October 1 in Lisbon, is where Greentube will welcome visitors onto stand A325 , where it will present its latest Piggy Prizes title and a host of equally strong complementary content. Meanwhile, momentum is mirrored on the other side of the globe, with the G2E Las Vegas exhibition floor open on the same dates as the Lisbon show, shifting focus to the expanding North American market. Greentube’s stateside team at NOVOMATIC booth 1259 will showcase its _Ghost of Gambini_-led portfolio to delegates in a region where the supplier’s tailored games sit alongside its strong global titles and continue to resonate with players. The dual show presence reflects Greentube’s ambitions across both regions, building on its established European base while continuing to grow its footprint in North America, further reinforcing the company’s reputation as the Home of Games.",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Greentube has announced its participation in the upcoming SBC Summit in Lisbon and G2E Las Vegas under its “Two Teams One Voice” strategy to drive global growth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Greentube , the NOVOMATIC Digital Gaming and Entertainment division, is preparing to embrace the seasonal return of the industry’s major events with a concerted ‘Two Teams One Voice’ mantra at both the upcoming SBC Summit and G2E Las Vegas shows."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Greentube brings “Two Teams One Voice” to SBC Summit and G2E Las Vegas",
+            "item": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-30221341",
+    "slug": "greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026",
+    "title": "Greentube brings “Two Teams One Voice” to SBC Summit and G2E Las Vegas",
+    "publishedAt": "2026-09-21T09:35:40Z",
+    "modifiedAt": "2026-09-21T09:35:40Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Markus-Antl-Greentube-1.jpg?v=3",
+    "excerpt": "Greentube has announced its participation in the upcoming SBC Summit in Lisbon and G2E Las Vegas under its “Two Teams One Voice” strategy to drive global growth.",
+    "lede": "Greentube has announced its participation in the upcoming SBC Summit in Lisbon and G2E Las Vegas under its “Two Teams One Voice” strategy to drive global growth.",
+    "body": [
+      "Greentube has announced its participation in the upcoming SBC Summit in Lisbon and G2E Las Vegas under its “Two Teams One Voice” strategy to drive global growth.",
+      "Press release.- Greentube , the NOVOMATIC Digital Gaming and Entertainment division, is preparing to embrace the seasonal return of the industry’s major events with a concerted ‘Two Teams One Voice’ mantra at both the upcoming SBC Summit and G2E Las Vegas shows.",
+      "As the event calendar accelerates following the end of summer breaks, the provider has big, double-fronted plans to showcase its latest product prowess at two of the most anticipated gatherings of the year, with the latest iteration of its hit game family, Piggy Prizes Ghost of Gambini , leading the way.",
+      "Supporting its growth in Europe, SBC Summit , from September 29 to October 1 in Lisbon, is where Greentube will welcome visitors onto stand A325 , where it will present its latest Piggy Prizes title and a host of equally strong complementary content.",
+      "Meanwhile, momentum is mirrored on the other side of the globe, with the G2E Las Vegas exhibition floor open on the same dates as the Lisbon show, shifting focus to the expanding North American market. Greentube’s stateside team at NOVOMATIC booth 1259 will showcase its _Ghost of Gambini_-led portfolio to delegates in a region where the supplier’s tailored games sit alongside its strong global titles and continue to resonate with players.",
+      "The dual show presence reflects Greentube’s ambitions across both regions, building on its established European base while continuing to grow its footprint in North America, further reinforcing the company’s reputation as the Home of Games."
+    ]
+  }
+}

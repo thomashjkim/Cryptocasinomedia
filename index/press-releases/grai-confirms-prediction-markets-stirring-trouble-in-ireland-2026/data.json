@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/grai-confirms-prediction-markets-stirring-trouble-in-ireland-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/grai-confirms-prediction-markets-stirring-trouble-in-ireland-2026/data.json",
+  "title": "GRAI confirms prediction markets stirring trouble in Ireland — CryptoCasinoMedia",
+  "description": "An unnamed prediction markets platform could find itself in legal trouble with Ireland’s High Court sooner rather than later, the Gambling Regulatory Authority of Ireland (GRA) has confirmed. In an interview with RTÉ This Week, GRAI’s Chief Executive Officer A",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/01/Ireland.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/grai-confirms-prediction-markets-stirring-trouble-in-ireland-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GRAI confirms prediction markets stirring trouble in Ireland",
+        "description": "An unnamed prediction markets platform could find itself in legal trouble with Ireland’s High Court sooner rather than later, the Gambling Regulatory Authority of Ireland (GRA) has confirmed. In an interview with RTÉ This Week, GRAI’s Chief Executive Officer A",
+        "datePublished": "2026-07-20T13:00:00Z",
+        "dateModified": "2026-07-20T13:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/grai-confirms-prediction-markets-stirring-trouble-in-ireland-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/01/Ireland.jpg?v=3",
+          "caption": "GRAI confirms prediction markets stirring trouble in Ireland",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "An unnamed prediction markets platform could find itself in legal trouble with Ireland’s High Court sooner rather than later, the Gambling Regulatory Authority of Ireland (GRA) has confirmed. In an interview with RTÉ This Week , GRAI’s Chief Executive Officer Anne Marie Caulfield noted that the regulator might go ahead and file legal proceedings with the High Court against “one of the largest prediction market operators in the world” over illegally targeting Irish consumers. This, however, is the exemption rather than the norm. Caulfield added: “For the vast majority of cases where we’ve intervened, they [global prediction market companies] have withdrawn their sites. “But in the instance where they don’t do so, we can go to the High Court and get a blocking order for them, a blocking order for access to the site and also in relation to the funding involved.” Ireland’s gambling market went through a major reform with the introduction of the Gambling Regulation Act 2024, which paved the way for the creation of GRAI in 2025. The regulator recently took charge of the licensing process for online gambling.",
+        "dateline": "2026-07-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An unnamed prediction markets platform could find itself in legal trouble with Ireland’s High Court sooner rather than later, the Gambling Regulatory Authority of Ireland (GRA) has confirmed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an interview with RTÉ This Week , GRAI’s Chief Executive Officer Anne Marie Caulfield noted that the regulator might go ahead and file legal proceedings with the High Court against “one of the largest prediction market operators in the world” over illegally targeting Irish consumers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GRAI confirms prediction markets stirring trouble in Ireland",
+            "item": "https://cryptocasinomedia.com/press-releases/grai-confirms-prediction-markets-stirring-trouble-in-ireland-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5721482",
+    "slug": "grai-confirms-prediction-markets-stirring-trouble-in-ireland-2026",
+    "title": "GRAI confirms prediction markets stirring trouble in Ireland",
+    "publishedAt": "2026-07-20T13:00:00Z",
+    "modifiedAt": "2026-07-20T13:00:00Z",
+    "dateline": "2026-07-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/07/20/ireland-prediction-markets/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/01/Ireland.jpg?v=3",
+    "excerpt": "An unnamed prediction markets platform could find itself in legal trouble with Ireland’s High Court sooner rather than later, the Gambling Regulatory Authority of Ireland (GRA) has confirmed. In an interview with RTÉ This Week, GRAI’s Chief Executive Officer A",
+    "lede": "An unnamed prediction markets platform could find itself in legal trouble with Ireland’s High Court sooner rather than later, the Gambling Regulatory Authority of Ireland (GRA) has confirmed.",
+    "body": [
+      "An unnamed prediction markets platform could find itself in legal trouble with Ireland’s High Court sooner rather than later, the Gambling Regulatory Authority of Ireland (GRA) has confirmed.",
+      "In an interview with RTÉ This Week , GRAI’s Chief Executive Officer Anne Marie Caulfield noted that the regulator might go ahead and file legal proceedings with the High Court against “one of the largest prediction market operators in the world” over illegally targeting Irish consumers.",
+      "This, however, is the exemption rather than the norm.",
+      "Caulfield added: “For the vast majority of cases where we’ve intervened, they [global prediction market companies] have withdrawn their sites.",
+      "“But in the instance where they don’t do so, we can go to the High Court and get a blocking order for them, a blocking order for access to the site and also in relation to the funding involved.”",
+      "Ireland’s gambling market went through a major reform with the introduction of the Gambling Regulation Act 2024, which paved the way for the creation of GRAI in 2025. The regulator recently took charge of the licensing process for online gambling."
+    ]
+  }
+}

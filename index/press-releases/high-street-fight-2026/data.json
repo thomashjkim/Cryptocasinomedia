@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/high-street-fight-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/high-street-fight-2026/data.json",
+  "title": "High-street fight — CryptoCasinoMedia",
+  "description": "Gambling industry’s furious response to Andy Burnham’s attack on “dodgy businesses” reveals a sector tired of being cast as a convenient villain. But anger alone will not win the political argument.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/fmjew5-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/high-street-fight-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "High-street fight",
+        "description": "Gambling industry’s furious response to Andy Burnham’s attack on “dodgy businesses” reveals a sector tired of being cast as a convenient villain. But anger alone will not win the political argument.",
+        "datePublished": "2026-08-19T09:06:14Z",
+        "dateModified": "2026-08-19T09:06:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/high-street-fight-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/fmjew5-scaled.jpg?v=3",
+          "caption": "High-street fight",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "It’s no surprise that the gambling industry reacted angrily when Prime Minister Andy Burnham placed betting shops alongside vape shops and rogue operators in his diagnosis of Britain’s failing high streets. Burnham’s government intends to remove the “aim to permit” principle from the Gambling Act 2005, giving local authorities greater freedom to reject applications for gambling premises. New adult gaming centres will also require planning permission. But it was the language surrounding the announcement that caused the greatest offence. Burnham claimed betting and vape shops had replaced the shops, services and community spaces people wanted, while the policy was presented as a means of reining in “dodgy businesses”. For the bookmakers, the obvious objection is that the story being told – some might say fabricated – bears little resemblance to the facts on the ground. Britain has fewer than 5,900 betting shops, compared with nearly 9,000 in 2015. Rather than spreading unchecked, the retail sector has been contracting for more than a decade. JenningsBet chief executive Greg Knight described the comparison as an insult to both employees and customers. “What sort of ‘dodgy’ business provides employment for 40,000 people, finances the entire British horseracing industry… and pays billions in taxes and rates?” he asked. His own business neatly illustrates the disparity between the rhetoric and the reality. JenningsBet has opened four shops this year but closed three, producing organic growth of precisely one outlet. Most of its expansion has come through acquisition.",
+        "dateline": "2026-08-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s no surprise that the gambling industry reacted angrily when Prime Minister Andy Burnham placed betting shops alongside vape shops and rogue operators in his diagnosis of Britain’s failing high streets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Burnham’s government intends to remove the “aim to permit” principle from the Gambling Act 2005, giving local authorities greater freedom to reject applications for gambling premises. New adult gaming centres will also require planning permission."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "High-street fight",
+            "item": "https://cryptocasinomedia.com/press-releases/high-street-fight-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87913008",
+    "slug": "high-street-fight-2026",
+    "title": "High-street fight",
+    "publishedAt": "2026-08-19T09:06:14Z",
+    "modifiedAt": "2026-08-19T09:06:14Z",
+    "dateline": "2026-08-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/uk-betting-shops-andy-burnham/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/fmjew5-scaled.jpg?v=3",
+    "excerpt": "Gambling industry’s furious response to Andy Burnham’s attack on “dodgy businesses” reveals a sector tired of being cast as a convenient villain. But anger alone will not win the political argument.",
+    "lede": "It’s no surprise that the gambling industry reacted angrily when Prime Minister Andy Burnham placed betting shops alongside vape shops and rogue operators in his diagnosis of Britain’s failing high streets.",
+    "body": [
+      "It’s no surprise that the gambling industry reacted angrily when Prime Minister Andy Burnham placed betting shops alongside vape shops and rogue operators in his diagnosis of Britain’s failing high streets.",
+      "Burnham’s government intends to remove the “aim to permit” principle from the Gambling Act 2005, giving local authorities greater freedom to reject applications for gambling premises. New adult gaming centres will also require planning permission.",
+      "But it was the language surrounding the announcement that caused the greatest offence. Burnham claimed betting and vape shops had replaced the shops, services and community spaces people wanted, while the policy was presented as a means of reining in “dodgy businesses”.",
+      "For the bookmakers, the obvious objection is that the story being told – some might say fabricated – bears little resemblance to the facts on the ground. Britain has fewer than 5,900 betting shops, compared with nearly 9,000 in 2015. Rather than spreading unchecked, the retail sector has been contracting for more than a decade.",
+      "JenningsBet chief executive Greg Knight described the comparison as an insult to both employees and customers. “What sort of ‘dodgy’ business provides employment for 40,000 people, finances the entire British horseracing industry… and pays billions in taxes and rates?” he asked.",
+      "His own business neatly illustrates the disparity between the rhetoric and the reality. JenningsBet has opened four shops this year but closed three, producing organic growth of precisely one outlet. Most of its expansion has come through acquisition."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-trade-bodies-call-for-supreme-court-to-suspend-betting-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-trade-bodies-call-for-supreme-court-to-suspend-betting-ban-2026/data.json",
+  "title": "Brazil trade bodies call for Supreme Court to suspend betting ban — CryptoCasinoMedia",
+  "description": "The National Association of Games and Lotteries and the Brazilian Institute of Responsible Gaming have filed a “Statement on Supervening Fact” with the Supreme Federal Court, outlining why the provisional measure could be unconstitutional.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-nomundodejr-31878096-scaled-e1790612303415.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-trade-bodies-call-for-supreme-court-to-suspend-betting-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil trade bodies call for Supreme Court to suspend betting ban",
+        "description": "The National Association of Games and Lotteries and the Brazilian Institute of Responsible Gaming have filed a “Statement on Supervening Fact” with the Supreme Federal Court, outlining why the provisional measure could be unconstitutional.",
+        "datePublished": "2026-09-29T09:02:29Z",
+        "dateModified": "2026-09-29T09:02:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-trade-bodies-call-for-supreme-court-to-suspend-betting-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-nomundodejr-31878096-scaled-e1790612303415.jpg?v=3",
+          "caption": "Brazil trade bodies call for Supreme Court to suspend betting ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The National Association of Games and Lotteries (ANJL) and the Brazilian Institute of Responsible Gaming (IBJR) sent a statement to Supreme Court judge, Minister Luiz Fux requesting the immediate suspension of the ban on online betting in Brazil. The trade bodies are calling for the suspension of Provisional Measure 1.394 , introduced on Friday, which immediately prohibited the operation of betting sites. According to the organisations, this is an “opportunistic and extremely serious” act that violates constitutional principles and threatens to cause irreversible damage to the sector. The organisations are acting as amici curiae or “friends of the court”, by providing third party support in ADIs 7.721, 7.723, and 7.749. One of their main arguments is there is no notable evidence of “urgency”, which is a constitutional requirement for the issuance of a Provisional Measure. ANJL and IBJR assert that there has been no new fact that would justify the government’s immediate intervention.",
+        "dateline": "2026-09-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The National Association of Games and Lotteries (ANJL) and the Brazilian Institute of Responsible Gaming (IBJR) sent a statement to Supreme Court judge, Minister Luiz Fux requesting the immediate suspension of the ban on online betting in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The trade bodies are calling for the suspension of Provisional Measure 1.394 , introduced on Friday, which immediately prohibited the operation of betting sites."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil trade bodies call for Supreme Court to suspend betting ban",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-trade-bodies-call-for-supreme-court-to-suspend-betting-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71416562",
+    "slug": "brazil-trade-bodies-call-for-supreme-court-to-suspend-betting-ban-2026",
+    "title": "Brazil trade bodies call for Supreme Court to suspend betting ban",
+    "publishedAt": "2026-09-29T09:02:29Z",
+    "modifiedAt": "2026-09-29T09:02:29Z",
+    "dateline": "2026-09-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/brazil-trade-bodies-supreme-court-suspend-ban-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-nomundodejr-31878096-scaled-e1790612303415.jpg?v=3",
+    "excerpt": "The National Association of Games and Lotteries and the Brazilian Institute of Responsible Gaming have filed a “Statement on Supervening Fact” with the Supreme Federal Court, outlining why the provisional measure could be unconstitutional.",
+    "lede": "The National Association of Games and Lotteries (ANJL) and the Brazilian Institute of Responsible Gaming (IBJR) sent a statement to Supreme Court judge, Minister Luiz Fux requesting the immediate suspension of the ban on online betting in Brazil.",
+    "body": [
+      "The National Association of Games and Lotteries (ANJL) and the Brazilian Institute of Responsible Gaming (IBJR) sent a statement to Supreme Court judge, Minister Luiz Fux requesting the immediate suspension of the ban on online betting in Brazil.",
+      "The trade bodies are calling for the suspension of Provisional Measure 1.394 , introduced on Friday, which immediately prohibited the operation of betting sites.",
+      "According to the organisations, this is an “opportunistic and extremely serious” act that violates constitutional principles and threatens to cause irreversible damage to the sector.",
+      "The organisations are acting as amici curiae or “friends of the court”, by providing third party support in ADIs 7.721, 7.723, and 7.749.",
+      "One of their main arguments is there is no notable evidence of “urgency”, which is a constitutional requirement for the issuance of a Provisional Measure.",
+      "ANJL and IBJR assert that there has been no new fact that would justify the government’s immediate intervention."
+    ]
+  }
+}

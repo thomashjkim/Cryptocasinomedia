@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/chicago-aldermen-question-ballys-over-river-west-casino-construction-pause-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/chicago-aldermen-question-ballys-over-river-west-casino-construction-pause-2026/data.json",
+  "title": "Chicago aldermen question Bally’s over River West casino construction pause — CryptoCasinoMedia",
+  "description": "Bally’s says the City Council’s video gambling vote forced a reset of hotel and amenity work, while aldermen accuse the operator of using the dispute to mask financial strain.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/08/Ballys.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/chicago-aldermen-question-ballys-over-river-west-casino-construction-pause-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chicago aldermen question Bally’s over River West casino construction pause",
+        "description": "Bally’s says the City Council’s video gambling vote forced a reset of hotel and amenity work, while aldermen accuse the operator of using the dispute to mask financial strain.",
+        "datePublished": "2026-09-11T06:51:56Z",
+        "dateModified": "2026-09-11T06:51:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/chicago-aldermen-question-ballys-over-river-west-casino-construction-pause-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/08/Ballys.jpg?v=3",
+          "caption": "Chicago aldermen question Bally’s over River West casino construction pause",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bally’s says the City Council’s video gambling vote forced a reset of hotel and amenity work, while aldermen accuse the operator of using the dispute to mask financial strain. US.- Chicago aldermen have questioned senior Bally’s executives over a pause in the construction of non-gaming amenities at the company’s $1.7bn River West casino . The operator said the City Council’s legalisation of video gambling terminals forced it to reset parts of the project, while aldermen accuse the operator of using the dispute to mask financial strain. The Licence and Consumer Protection Committee hearing at City Hall on Wednesday lasted more than three hours. George Papanier , Bally’s president and interim chief financial officer, and Kim Barker, executive vice president and chief legal officer, appeared for the company. Bally’s told the Chicago Community Builders Collective in August that it was resetting the pace of work on the planned hotel, event space, restaurants and other amenities. The company said the core casino remains scheduled to open in early 2027. Papanier said Chicago’s inclusion of VGTs in the 2026 budget had changed the project’s financial assumptions by possibly “adding several casinos within the marketplace where we thought we had a form of exclusivity in.” He said VGTs could have “anywhere from a 30 to a 50 per cent impact on top line revenue” and that it would be “irresponsible” to proceed with non-required amenities until the market is clearer. He said Bally’s would still deliver the event centre, 100 of the planned 500 hotel rooms and the required food and beverage components.",
+        "dateline": "2026-09-11 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s says the City Council’s video gambling vote forced a reset of hotel and amenity work, while aldermen accuse the operator of using the dispute to mask financial strain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Chicago aldermen have questioned senior Bally’s executives over a pause in the construction of non-gaming amenities at the company’s $1.7bn River West casino . The operator said the City Council’s legalisation of video gambling terminals forced it to reset parts of the project, while aldermen accuse the operator of using the dispute to mask financial strain."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chicago aldermen question Bally’s over River West casino construction pause",
+            "item": "https://cryptocasinomedia.com/press-releases/chicago-aldermen-question-ballys-over-river-west-casino-construction-pause-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75957946",
+    "slug": "chicago-aldermen-question-ballys-over-river-west-casino-construction-pause-2026",
+    "title": "Chicago aldermen question Bally’s over River West casino construction pause",
+    "publishedAt": "2026-09-11T06:51:56Z",
+    "modifiedAt": "2026-09-11T06:51:56Z",
+    "dateline": "2026-09-11 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/chicago-aldermen-grill-ballys-over-river-west-casino-construction-pause",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/08/Ballys.jpg?v=3",
+    "excerpt": "Bally’s says the City Council’s video gambling vote forced a reset of hotel and amenity work, while aldermen accuse the operator of using the dispute to mask financial strain.",
+    "lede": "Bally’s says the City Council’s video gambling vote forced a reset of hotel and amenity work, while aldermen accuse the operator of using the dispute to mask financial strain.",
+    "body": [
+      "Bally’s says the City Council’s video gambling vote forced a reset of hotel and amenity work, while aldermen accuse the operator of using the dispute to mask financial strain.",
+      "US.- Chicago aldermen have questioned senior Bally’s executives over a pause in the construction of non-gaming amenities at the company’s $1.7bn River West casino . The operator said the City Council’s legalisation of video gambling terminals forced it to reset parts of the project, while aldermen accuse the operator of using the dispute to mask financial strain.",
+      "The Licence and Consumer Protection Committee hearing at City Hall on Wednesday lasted more than three hours. George Papanier , Bally’s president and interim chief financial officer, and Kim Barker, executive vice president and chief legal officer, appeared for the company.",
+      "Bally’s told the Chicago Community Builders Collective in August that it was resetting the pace of work on the planned hotel, event space, restaurants and other amenities. The company said the core casino remains scheduled to open in early 2027.",
+      "Papanier said Chicago’s inclusion of VGTs in the 2026 budget had changed the project’s financial assumptions by possibly “adding several casinos within the marketplace where we thought we had a form of exclusivity in.” He said VGTs could have “anywhere from a 30 to a 50 per cent impact on top line revenue” and that it would be “irresponsible” to proceed with non-required amenities until the market is clearer.",
+      "He said Bally’s would still deliver the event centre, 100 of the planned 500 hotel rooms and the required food and beverage components."
+    ]
+  }
+}

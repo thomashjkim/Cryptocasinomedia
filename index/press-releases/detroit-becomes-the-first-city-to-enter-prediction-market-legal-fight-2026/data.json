@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/detroit-becomes-the-first-city-to-enter-prediction-market-legal-fight-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/detroit-becomes-the-first-city-to-enter-prediction-market-legal-fight-2026/data.json",
+  "title": "Detroit Becomes the First City to Enter Prediction Market Legal Fight — CryptoCasinoMedia",
+  "description": "Detroit plans to join the Coinbase-Michigan case, becoming the first U.S. city to enter the growing legal battle over prediction markets. The City of Detroit is poised to become the first municipality to intervene in litigation against prediction markets, plan",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/detroit-skyline-prediction-markets-legal-151173.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/detroit-becomes-the-first-city-to-enter-prediction-market-legal-fight-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Detroit Becomes the First City to Enter Prediction Market Legal Fight",
+        "description": "Detroit plans to join the Coinbase-Michigan case, becoming the first U.S. city to enter the growing legal battle over prediction markets. The City of Detroit is poised to become the first municipality to intervene in litigation against prediction markets, plan",
+        "datePublished": "2026-03-27T13:43:20Z",
+        "dateModified": "2026-03-27T13:43:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/detroit-becomes-the-first-city-to-enter-prediction-market-legal-fight-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/detroit-skyline-prediction-markets-legal-151173.jpg?v=3",
+          "caption": "Detroit Becomes the First City to Enter Prediction Market Legal Fight",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Detroit plans to join the Coinbase-Michigan case, becoming the first U.S. city to enter the growing legal battle over prediction markets. The City of Detroit is poised to become the first municipality to intervene in litigation against prediction markets, planning to file an amicus curiae brief in the ongoing case between Coinbase and Michigan officials. According to the March 26 filing , Detroit has requested permission to submit its brief by April 3. That indicates that the city sees a direct interest in how prediction markets are treated under state law. Detroit’s involvement may be related to its position as a major gaming hub. The city is home to Michigan’s three commercial casinos. According to data from the Michigan Gaming Control Board, those casinos generated more than $100 million in monthly revenue in both January and February. The state collected more than $24 million in taxes . The amicus brief suggests the city may view the expansion of unlicensed or federally preempted event contracts as a potential competitive threat to state-regulated gambling operators. As those products increasingly resemble traditional betting formats, municipalities with significant gaming exposure may seek a more active role in shaping how they are treated alongside existing gambling frameworks.",
+        "dateline": "2026-03-27 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Detroit plans to join the Coinbase-Michigan case, becoming the first U.S. city to enter the growing legal battle over prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The City of Detroit is poised to become the first municipality to intervene in litigation against prediction markets, planning to file an amicus curiae brief in the ongoing case between Coinbase and Michigan officials."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Detroit Becomes the First City to Enter Prediction Market Legal Fight",
+            "item": "https://cryptocasinomedia.com/press-releases/detroit-becomes-the-first-city-to-enter-prediction-market-legal-fight-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75637619",
+    "slug": "detroit-becomes-the-first-city-to-enter-prediction-market-legal-fight-2026",
+    "title": "Detroit Becomes the First City to Enter Prediction Market Legal Fight",
+    "publishedAt": "2026-03-27T13:43:20Z",
+    "modifiedAt": "2026-03-27T13:43:20Z",
+    "dateline": "2026-03-27 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/151170/detroit-prediction-markets-coinbase-michigan",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/detroit-skyline-prediction-markets-legal-151173.jpg?v=3",
+    "excerpt": "Detroit plans to join the Coinbase-Michigan case, becoming the first U.S. city to enter the growing legal battle over prediction markets. The City of Detroit is poised to become the first municipality to intervene in litigation against prediction markets, plan",
+    "lede": "Detroit plans to join the Coinbase-Michigan case, becoming the first U.S. city to enter the growing legal battle over prediction markets.",
+    "body": [
+      "Detroit plans to join the Coinbase-Michigan case, becoming the first U.S. city to enter the growing legal battle over prediction markets.",
+      "The City of Detroit is poised to become the first municipality to intervene in litigation against prediction markets, planning to file an amicus curiae brief in the ongoing case between Coinbase and Michigan officials.",
+      "According to the March 26 filing , Detroit has requested permission to submit its brief by April 3. That indicates that the city sees a direct interest in how prediction markets are treated under state law.",
+      "Detroit’s involvement may be related to its position as a major gaming hub. The city is home to Michigan’s three commercial casinos. According to data from the Michigan Gaming Control Board, those casinos generated more than $100 million in monthly revenue in both January and February. The state collected more than $24 million in taxes .",
+      "The amicus brief suggests the city may view the expansion of unlicensed or federally preempted event contracts as a potential competitive threat to state-regulated gambling operators.",
+      "As those products increasingly resemble traditional betting formats, municipalities with significant gaming exposure may seek a more active role in shaping how they are treated alongside existing gambling frameworks."
+    ]
+  }
+}

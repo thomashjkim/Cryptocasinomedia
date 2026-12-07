@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/africa-summit-at-igb-lve-2026-experts-unpack-tax-localisation-and-growth-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/africa-summit-at-igb-lve-2026-experts-unpack-tax-localisation-and-growth-2026/data.json",
+  "title": "Africa Summit at iGB L!VE 2026: Experts unpack tax, localisation and growth — CryptoCasinoMedia",
+  "description": "The Africa Summit’s debut at iGB L!VE 2026 brought together key stakeholders from the industry, with operators and regulators from across the continent present to discuss the exciting future of the region.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/010726-igb-0963-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/africa-summit-at-igb-lve-2026-experts-unpack-tax-localisation-and-growth-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Africa Summit at iGB L!VE 2026: Experts unpack tax, localisation and growth",
+        "description": "The Africa Summit’s debut at iGB L!VE 2026 brought together key stakeholders from the industry, with operators and regulators from across the continent present to discuss the exciting future of the region.",
+        "datePublished": "2026-07-22T15:34:55Z",
+        "dateModified": "2026-07-22T15:34:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/africa-summit-at-igb-lve-2026-experts-unpack-tax-localisation-and-growth-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/010726-igb-0963-scaled.jpg?v=3",
+          "caption": "Africa Summit at iGB L!VE 2026: Experts unpack tax, localisation and growth",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Panel discussions ranged from the importance of localisation, collaboration among the sector and payments, as well as the future of sports betting and the fight against the illegal market. The first panel of the day, moderated by iGamingBusiness’ Global Content Director Robin Harrison, featured the South African National Gambling Board CEO Lungile Dukwana, Lagos State Lotteries and Gaming Authority CEO Bashir Are and Olabimpe Akingba, head of responsible gaming at pawaTech. The discussion focused on regional harmonisation, regulatory cooperation and balanced taxation within Africa’s gaming sector. Akingba emphasised that operators must stay flexible because “there’s really no one size fit all” across the continent. The panellists advocated for collaborative regional networks on low-hanging fruit. Dukwana suggested the simplest route to harmonisation is “sharing the standards on the simpler issues like consumer protection.” The speakers warned that overly aggressive fiscal policies are counterproductive, with Are pointing out: “When you have a regime in which the taxes are very high, the market will not survive.”",
+        "dateline": "2026-07-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Panel discussions ranged from the importance of localisation, collaboration among the sector and payments, as well as the future of sports betting and the fight against the illegal market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first panel of the day, moderated by iGamingBusiness’ Global Content Director Robin Harrison, featured the South African National Gambling Board CEO Lungile Dukwana, Lagos State Lotteries and Gaming Authority CEO Bashir Are and Olabimpe Akingba, head of responsible gaming at pawaTech."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Africa Summit at iGB L!VE 2026: Experts unpack tax, localisation and growth",
+            "item": "https://cryptocasinomedia.com/press-releases/africa-summit-at-igb-lve-2026-experts-unpack-tax-localisation-and-growth-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57406328",
+    "slug": "africa-summit-at-igb-lve-2026-experts-unpack-tax-localisation-and-growth-2026",
+    "title": "Africa Summit at iGB L!VE 2026: Experts unpack tax, localisation and growth",
+    "publishedAt": "2026-07-22T15:34:55Z",
+    "modifiedAt": "2026-07-22T15:34:55Z",
+    "dateline": "2026-07-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/africa-summit-igb-live-2026-experts-unpack-tax-localisation-and-growth/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/010726-igb-0963-scaled.jpg?v=3",
+    "excerpt": "The Africa Summit’s debut at iGB L!VE 2026 brought together key stakeholders from the industry, with operators and regulators from across the continent present to discuss the exciting future of the region.",
+    "lede": "Panel discussions ranged from the importance of localisation, collaboration among the sector and payments, as well as the future of sports betting and the fight against the illegal market.",
+    "body": [
+      "Panel discussions ranged from the importance of localisation, collaboration among the sector and payments, as well as the future of sports betting and the fight against the illegal market.",
+      "The first panel of the day, moderated by iGamingBusiness’ Global Content Director Robin Harrison, featured the South African National Gambling Board CEO Lungile Dukwana, Lagos State Lotteries and Gaming Authority CEO Bashir Are and Olabimpe Akingba, head of responsible gaming at pawaTech.",
+      "The discussion focused on regional harmonisation, regulatory cooperation and balanced taxation within Africa’s gaming sector.",
+      "Akingba emphasised that operators must stay flexible because “there’s really no one size fit all” across the continent.",
+      "The panellists advocated for collaborative regional networks on low-hanging fruit. Dukwana suggested the simplest route to harmonisation is “sharing the standards on the simpler issues like consumer protection.”",
+      "The speakers warned that overly aggressive fiscal policies are counterproductive, with Are pointing out: “When you have a regime in which the taxes are very high, the market will not survive.”"
+    ]
+  }
+}

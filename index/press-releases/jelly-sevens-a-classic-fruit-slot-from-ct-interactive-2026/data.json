@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/jelly-sevens-a-classic-fruit-slot-from-ct-interactive-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/jelly-sevens-a-classic-fruit-slot-from-ct-interactive-2026/data.json",
+  "title": "Jelly Sevens: A classic fruit slot from CT Interactive — CryptoCasinoMedia",
+  "description": "The new online slot pairs familiar fruit symbols with Seven Wild multipliers and a maximum potential win of 1,600x the total bet.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/CT-INTERACTIVE-Jelly-Sevens.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/jelly-sevens-a-classic-fruit-slot-from-ct-interactive-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Jelly Sevens: A classic fruit slot from CT Interactive",
+        "description": "The new online slot pairs familiar fruit symbols with Seven Wild multipliers and a maximum potential win of 1,600x the total bet.",
+        "datePublished": "2026-11-04T12:03:01Z",
+        "dateModified": "2026-11-04T12:03:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/jelly-sevens-a-classic-fruit-slot-from-ct-interactive-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/CT-INTERACTIVE-Jelly-Sevens.jpg?v=3",
+          "caption": "Jelly Sevens: A classic fruit slot from CT Interactive",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The new online slot pairs familiar fruit symbols with Seven Wild multipliers and a maximum potential win of 1,600x the total bet. Press release.- CT Interactive presents Jelly Sevens , a colourful online slot featuring familiar fruit symbols, engaging gameplay, and dynamic multiplier mechanics. Combining simple rules with exciting features, the game offers an entertaining experience with an RTP of 95.20 per cent and a volatility rating of *** . Jelly Sevens features a collection of classic symbols, including Cherry, Plum, Lemon, Orange, Watermelon, Ball, Star, Heart, Crown Scatter, and Seven Wild . Seven Wild substitutes for all other symbols, except for Crown Scatter. It appears on 2nd, 3rd, and 4th reels only. If 1 Seven Wild symbol appears on screen, all winnings are multiplied x2. If 2 Seven Wild symbols appear on screen, all winnings are multiplied x4. If 3 Seven Wild symbols appear on screen, all winnings are multiplied x8. Landing 3, 4, or 5 Crown Scatter symbols awards a win. The game offers a maximum potential win of up to 1,600x the total bet , combining its traditional fruit-machine appeal with powerful Wild multipliers.",
+        "dateline": "2026-11-04 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new online slot pairs familiar fruit symbols with Seven Wild multipliers and a maximum potential win of 1,600x the total bet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- CT Interactive presents Jelly Sevens , a colourful online slot featuring familiar fruit symbols, engaging gameplay, and dynamic multiplier mechanics. Combining simple rules with exciting features, the game offers an entertaining experience with an RTP of 95.20 per cent and a volatility rating of *** ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Jelly Sevens: A classic fruit slot from CT Interactive",
+            "item": "https://cryptocasinomedia.com/press-releases/jelly-sevens-a-classic-fruit-slot-from-ct-interactive-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82113478",
+    "slug": "jelly-sevens-a-classic-fruit-slot-from-ct-interactive-2026",
+    "title": "Jelly Sevens: A classic fruit slot from CT Interactive",
+    "publishedAt": "2026-11-04T12:03:01Z",
+    "modifiedAt": "2026-11-04T12:03:01Z",
+    "dateline": "2026-11-04 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ct-interactive-jelly-sevens-slot",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/CT-INTERACTIVE-Jelly-Sevens.jpg?v=3",
+    "excerpt": "The new online slot pairs familiar fruit symbols with Seven Wild multipliers and a maximum potential win of 1,600x the total bet.",
+    "lede": "The new online slot pairs familiar fruit symbols with Seven Wild multipliers and a maximum potential win of 1,600x the total bet.",
+    "body": [
+      "The new online slot pairs familiar fruit symbols with Seven Wild multipliers and a maximum potential win of 1,600x the total bet.",
+      "Press release.- CT Interactive presents Jelly Sevens , a colourful online slot featuring familiar fruit symbols, engaging gameplay, and dynamic multiplier mechanics. Combining simple rules with exciting features, the game offers an entertaining experience with an RTP of 95.20 per cent and a volatility rating of *** .",
+      "Jelly Sevens features a collection of classic symbols, including Cherry, Plum, Lemon, Orange, Watermelon, Ball, Star, Heart, Crown Scatter, and Seven Wild .",
+      "Seven Wild substitutes for all other symbols, except for Crown Scatter. It appears on 2nd, 3rd, and 4th reels only. If 1 Seven Wild symbol appears on screen, all winnings are multiplied x2. If 2 Seven Wild symbols appear on screen, all winnings are multiplied x4. If 3 Seven Wild symbols appear on screen, all winnings are multiplied x8.",
+      "Landing 3, 4, or 5 Crown Scatter symbols awards a win.",
+      "The game offers a maximum potential win of up to 1,600x the total bet , combining its traditional fruit-machine appeal with powerful Wild multipliers."
+    ]
+  }
+}

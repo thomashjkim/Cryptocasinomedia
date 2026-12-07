@@ -1,0 +1,169 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/building-the-right-platform-stack-for-latam-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/building-the-right-platform-stack-for-latam-2026/data.json",
+  "title": "Building the right platform stack for LatAm — CryptoCasinoMedia",
+  "description": "A new iGB and GR8_TECH Playbook explores the technology choices operators need to launch, adapt and grow across Latin America’s diverse markets.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/igb-playbooks-x-gr8tech-2112x1188-1.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/building-the-right-platform-stack-for-latam-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Building the right platform stack for LatAm",
+        "description": "A new iGB and GR8_TECH Playbook explores the technology choices operators need to launch, adapt and grow across Latin America’s diverse markets.",
+        "datePublished": "2026-10-08T15:37:21Z",
+        "dateModified": "2026-10-08T15:37:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/building-the-right-platform-stack-for-latam-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/igb-playbooks-x-gr8tech-2112x1188-1.png?v=3",
+          "caption": "Building the right platform stack for LatAm",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "iGB has released a new Playbook in partnership with GR8 TECH , exploring what operators need from their platform stack to launch and grow across Latin America. Latin America iGaming platform stack – “Speed and flexibility to the fore” – looks at how technology can help operators navigate the region’s mix of local regulations, payment preferences and player expectations. Speed is a central theme, covering everything from platform performance to how quickly operators can enter a market and respond to change. The Playbook also explores how to balance standardised infrastructure with the flexibility to meet local requirements, alongside the choices between turnkey, white-label and proprietary solutions. With mobile dominating player activity across the region, the Playbook examines what it takes to deliver a smooth mobile experience. It also looks at how locally optimised payments can improve conversion and retention, and how operators can adapt content, CRM and promotions to keep players coming back. Sign up below to download the Playbook to explore how operators can build a platform stack that meets local needs and supports growth across the region.",
+        "dateline": "2026-10-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iGB has released a new Playbook in partnership with GR8 TECH , exploring what operators need from their platform stack to launch and grow across Latin America. Latin America iGaming platform stack – “Speed and flexibility to the fore” – looks at how technology can help operators navigate the region’s mix of local regulations, payment preferences and player expectations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speed is a central theme, covering everything from platform performance to how quickly operators can enter a market and respond to change. The Playbook also explores how to balance standardised infrastructure with the flexibility to meet local requirements, alongside the choices between turnkey, white-label and proprietary solutions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Building the right platform stack for LatAm",
+            "item": "https://cryptocasinomedia.com/press-releases/building-the-right-platform-stack-for-latam-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39496156",
+    "slug": "building-the-right-platform-stack-for-latam-2026",
+    "title": "Building the right platform stack for LatAm",
+    "publishedAt": "2026-10-08T15:37:21Z",
+    "modifiedAt": "2026-10-08T15:37:21Z",
+    "dateline": "2026-10-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/igaming/building-right-platform-stack-latam/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/igb-playbooks-x-gr8tech-2112x1188-1.png?v=3",
+    "excerpt": "A new iGB and GR8_TECH Playbook explores the technology choices operators need to launch, adapt and grow across Latin America’s diverse markets.",
+    "lede": "iGB has released a new Playbook in partnership with GR8 TECH , exploring what operators need from their platform stack to launch and grow across Latin America. Latin America iGaming platform stack – “Speed and flexibility to the fore” – looks at how technology can help operators navigate the region’s mix of local regulations, payment preferences and player expectations.",
+    "body": [
+      "iGB has released a new Playbook in partnership with GR8 TECH , exploring what operators need from their platform stack to launch and grow across Latin America. Latin America iGaming platform stack – “Speed and flexibility to the fore” – looks at how technology can help operators navigate the region’s mix of local regulations, payment preferences and player expectations.",
+      "Speed is a central theme, covering everything from platform performance to how quickly operators can enter a market and respond to change. The Playbook also explores how to balance standardised infrastructure with the flexibility to meet local requirements, alongside the choices between turnkey, white-label and proprietary solutions.",
+      "With mobile dominating player activity across the region, the Playbook examines what it takes to deliver a smooth mobile experience. It also looks at how locally optimised payments can improve conversion and retention, and how operators can adapt content, CRM and promotions to keep players coming back.",
+      "Sign up below to download the Playbook to explore how operators can build a platform stack that meets local needs and supports growth across the region."
+    ]
+  }
+}

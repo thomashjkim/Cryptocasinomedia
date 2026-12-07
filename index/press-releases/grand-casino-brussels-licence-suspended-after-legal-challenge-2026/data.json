@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/grand-casino-brussels-licence-suspended-after-legal-challenge-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/grand-casino-brussels-licence-suspended-after-legal-challenge-2026/data.json",
+  "title": "Grand Casino Brussels licence suspended after legal challenge — CryptoCasinoMedia",
+  "description": "The incumbent operator claims the selection process for the Brussels casino licence contained errors and lacked justification.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/85c259be-ab04-46d2-8a7b-8a6431b0e7d7.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/grand-casino-brussels-licence-suspended-after-legal-challenge-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Grand Casino Brussels licence suspended after legal challenge",
+        "description": "The incumbent operator claims the selection process for the Brussels casino licence contained errors and lacked justification.",
+        "datePublished": "2026-09-03T23:05:33Z",
+        "dateModified": "2026-09-03T23:05:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/grand-casino-brussels-licence-suspended-after-legal-challenge-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/85c259be-ab04-46d2-8a7b-8a6431b0e7d7.jpg?v=3",
+          "caption": "Grand Casino Brussels licence suspended after legal challenge",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The incumbent operator claims the selection process for the Brussels casino licence contained errors and lacked justification. Belgium.- The Belgian Council of State has suspended the new 15-year licence awarded to Napoleon Games to operate the Grand Casino Brussels, following a legal challenge brought by incumbent operator Viage . According to Belgian media, Viage, which has run the Brussels casino since 2010 and narrowly finished second among five bidders in the most recent competition, had contested the decision on several grounds. Viage argued that the selection process failed to properly apply criteria, lacked sufficient justification and contained what it described as significant errors in assessment. It also claimed that there could be a potential conflict of interest involving Brussels mayor Philippe Close because he sits on the board of directors of Anderlecht football club, with which Napoleon Games has a partnership. He reportedly did not withdraw from discussions surrounding the awarding of the €750m Brussels casino concession. After reviewing Viage’s request for suspension, the Council of State ruled in favour of the existing licence holder. In its judgment, the court identified a number of issues with the tender process, particularly concerning the explanation provided for the decision and adherence to European regulatory requirements . It concluded that “not all elements of the tender specifications had been adequately taken into account” and that some of the considerations used in the assessment “do not appear to be relevant”. The court also determined that obligations arising from European rules governing foreign subsidies that distort the internal market had not been respected. “We’re pleased that the Council of State has ruled in our favour,” Viage spokesperson Siham Makrache is quoted as saying. “We expect the case, on which we have worked for years, to be reviewed and for this to be done correctly.”",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The incumbent operator claims the selection process for the Brussels casino licence contained errors and lacked justification."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Belgium.- The Belgian Council of State has suspended the new 15-year licence awarded to Napoleon Games to operate the Grand Casino Brussels, following a legal challenge brought by incumbent operator Viage . According to Belgian media, Viage, which has run the Brussels casino since 2010 and narrowly finished second among five bidders in the most recent competition, had contested the decision on several grounds."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Grand Casino Brussels licence suspended after legal challenge",
+            "item": "https://cryptocasinomedia.com/press-releases/grand-casino-brussels-licence-suspended-after-legal-challenge-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4263355",
+    "slug": "grand-casino-brussels-licence-suspended-after-legal-challenge-2026",
+    "title": "Grand Casino Brussels licence suspended after legal challenge",
+    "publishedAt": "2026-09-03T23:05:33Z",
+    "modifiedAt": "2026-09-03T23:05:33Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/grand-casino-brussels-licence-suspended-after-legal-challenge",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/85c259be-ab04-46d2-8a7b-8a6431b0e7d7.jpg?v=3",
+    "excerpt": "The incumbent operator claims the selection process for the Brussels casino licence contained errors and lacked justification.",
+    "lede": "The incumbent operator claims the selection process for the Brussels casino licence contained errors and lacked justification.",
+    "body": [
+      "The incumbent operator claims the selection process for the Brussels casino licence contained errors and lacked justification.",
+      "Belgium.- The Belgian Council of State has suspended the new 15-year licence awarded to Napoleon Games to operate the Grand Casino Brussels, following a legal challenge brought by incumbent operator Viage . According to Belgian media, Viage, which has run the Brussels casino since 2010 and narrowly finished second among five bidders in the most recent competition, had contested the decision on several grounds.",
+      "Viage argued that the selection process failed to properly apply criteria, lacked sufficient justification and contained what it described as significant errors in assessment. It also claimed that there could be a potential conflict of interest involving Brussels mayor Philippe Close because he sits on the board of directors of Anderlecht football club, with which Napoleon Games has a partnership. He reportedly did not withdraw from discussions surrounding the awarding of the €750m Brussels casino concession.",
+      "After reviewing Viage’s request for suspension, the Council of State ruled in favour of the existing licence holder. In its judgment, the court identified a number of issues with the tender process, particularly concerning the explanation provided for the decision and adherence to European regulatory requirements . It concluded that “not all elements of the tender specifications had been adequately taken into account” and that some of the considerations used in the assessment “do not appear to be relevant”.",
+      "The court also determined that obligations arising from European rules governing foreign subsidies that distort the internal market had not been respected.",
+      "“We’re pleased that the Council of State has ruled in our favour,” Viage spokesperson Siham Makrache is quoted as saying. “We expect the case, on which we have worked for years, to be reviewed and for this to be done correctly.”"
+    ]
+  }
+}

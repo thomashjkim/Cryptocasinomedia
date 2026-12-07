@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/veikkaus-appoints-chris-armes-as-executive-vp-of-gaming-technologies-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/veikkaus-appoints-chris-armes-as-executive-vp-of-gaming-technologies-2026/data.json",
+  "title": "Veikkaus appoints Chris Armes as executive VP of Gaming Technologies — CryptoCasinoMedia",
+  "description": "Armes boasts an extensive career, having been a force behind Scientific Games’ (now Light & Wonder) integration of NYX Gaming Group in 2018.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/09/veikkaus_1600x0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/veikkaus-appoints-chris-armes-as-executive-vp-of-gaming-technologies-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Veikkaus appoints Chris Armes as executive VP of Gaming Technologies",
+        "description": "Armes boasts an extensive career, having been a force behind Scientific Games’ (now Light & Wonder) integration of NYX Gaming Group in 2018.",
+        "datePublished": "2026-08-17T12:48:23Z",
+        "dateModified": "2026-08-17T12:48:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/veikkaus-appoints-chris-armes-as-executive-vp-of-gaming-technologies-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/09/veikkaus_1600x0.jpg?v=3",
+          "caption": "Veikkaus appoints Chris Armes as executive VP of Gaming Technologies",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Finland’s state-owned gaming operator Veikkaus has announced the appointment of Chris Armes as executive vice president of Gaming Technologies, and a member of its executive team. The appointment, revealed on Monday , marks Veikkaus’ preparation to adapt to market changes driven by the liberalisation of Finland’s gambling industry. Armes is set to take up his new role in the autumn of 2026, leading Veikkaus’ technology organisation from its Helsinki headquarters. Veikkaus president and CEO Olli Sarekoski highlighted Armes’ proven expertise in transforming iGaming technology and leading operations in heavily regulated international markets as key factors behind his recruitment. “Chris Armes’ strong commitment to responsible gaming and security is well aligned with our values,” Sarekoski said. He added that Armes would be instrumental in helping Veikkaus develop “first-class customer experiences and technological innovation.” The company is focusing on modernising its digital platforms and expanding internationally to maintain competitiveness against emerging private operators following regulatory reforms.",
+        "dateline": "2026-08-17 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Finland’s state-owned gaming operator Veikkaus has announced the appointment of Chris Armes as executive vice president of Gaming Technologies, and a member of its executive team."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The appointment, revealed on Monday , marks Veikkaus’ preparation to adapt to market changes driven by the liberalisation of Finland’s gambling industry."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Veikkaus appoints Chris Armes as executive VP of Gaming Technologies",
+            "item": "https://cryptocasinomedia.com/press-releases/veikkaus-appoints-chris-armes-as-executive-vp-of-gaming-technologies-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60811944",
+    "slug": "veikkaus-appoints-chris-armes-as-executive-vp-of-gaming-technologies-2026",
+    "title": "Veikkaus appoints Chris Armes as executive VP of Gaming Technologies",
+    "publishedAt": "2026-08-17T12:48:23Z",
+    "modifiedAt": "2026-08-17T12:48:23Z",
+    "dateline": "2026-08-17 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/veikkaus-appoints-chris-armes-executive-vp-gaming-technologies/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/09/veikkaus_1600x0.jpg?v=3",
+    "excerpt": "Armes boasts an extensive career, having been a force behind Scientific Games’ (now Light & Wonder) integration of NYX Gaming Group in 2018.",
+    "lede": "Finland’s state-owned gaming operator Veikkaus has announced the appointment of Chris Armes as executive vice president of Gaming Technologies, and a member of its executive team.",
+    "body": [
+      "Finland’s state-owned gaming operator Veikkaus has announced the appointment of Chris Armes as executive vice president of Gaming Technologies, and a member of its executive team.",
+      "The appointment, revealed on Monday , marks Veikkaus’ preparation to adapt to market changes driven by the liberalisation of Finland’s gambling industry.",
+      "Armes is set to take up his new role in the autumn of 2026, leading Veikkaus’ technology organisation from its Helsinki headquarters.",
+      "Veikkaus president and CEO Olli Sarekoski highlighted Armes’ proven expertise in transforming iGaming technology and leading operations in heavily regulated international markets as key factors behind his recruitment.",
+      "“Chris Armes’ strong commitment to responsible gaming and security is well aligned with our values,” Sarekoski said. He added that Armes would be instrumental in helping Veikkaus develop “first-class customer experiences and technological innovation.”",
+      "The company is focusing on modernising its digital platforms and expanding internationally to maintain competitiveness against emerging private operators following regulatory reforms."
+    ]
+  }
+}

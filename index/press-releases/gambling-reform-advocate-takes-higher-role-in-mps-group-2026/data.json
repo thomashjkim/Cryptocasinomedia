@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-reform-advocate-takes-higher-role-in-mps-group-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-reform-advocate-takes-higher-role-in-mps-group-2026/data.json",
+  "title": "Gambling reform advocate takes higher role in MPs group — CryptoCasinoMedia",
+  "description": "Dawn Butler, Labour MP for Brent East, has been announced as the new Vice Chair of the Gambling Reform All-Party Parliamentary Group (GR APPG), amid a flurry of lobbying around UK gambling taxes. Butler has been one of the main voices campaigning for more gove",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Dawn-Butler-MP.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-reform-advocate-takes-higher-role-in-mps-group-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling reform advocate takes higher role in MPs group",
+        "description": "Dawn Butler, Labour MP for Brent East, has been announced as the new Vice Chair of the Gambling Reform All-Party Parliamentary Group (GR APPG), amid a flurry of lobbying around UK gambling taxes. Butler has been one of the main voices campaigning for more gove",
+        "datePublished": "2026-10-22T12:36:52Z",
+        "dateModified": "2026-10-22T12:36:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-reform-advocate-takes-higher-role-in-mps-group-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Dawn-Butler-MP.jpg?v=3",
+          "caption": "Gambling reform advocate takes higher role in MPs group",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Dawn Butler , Labour MP for Brent East, has been announced as the new Vice Chair of the Gambling Reform All-Party Parliamentary Group (GR APPG), amid a flurry of lobbying around UK gambling taxes. Butler has been one of the main voices campaigning for more government intervention in the UK gambling sector, primarily revolving around player protection and with a particular focus on retail gaming. She was an instrumental figure in the lobbying against the ‘Aim to Permit’ rule, which was later scrapped by PM Andy Burnham to give local authorities more control over the licensing of land-based venues within their constituencies. “We are delighted to have Dawn take on this new role and look forward to continuing our work together to deliver stronger protections for individuals, families and communities across the UK,” the APPG said in a statement. Butler raises through the APPG ranks at a time when the cross-party group is mounting pressure on the government, with the group’s Co-Chair, Alex Ballinger MP, writing a letter co-signed by 90 Labour MPs urging Chancellor of the Exchequer John Healey to raise the Machine Games Duty (MGD) with next week’s Budget. The main argument is that the social impact of gambling harms must be addressed by raising public service revenues. And while the gambling sector has continuously acknowledged problem gambling by incorporating safer play by design, the industry has argued back that higher taxes – on top of those introduced in 2025 – will be detrimental for not only thousands of gambling employees, but also for the entire high street economy.",
+        "dateline": "2026-10-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dawn Butler , Labour MP for Brent East, has been announced as the new Vice Chair of the Gambling Reform All-Party Parliamentary Group (GR APPG), amid a flurry of lobbying around UK gambling taxes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Butler has been one of the main voices campaigning for more government intervention in the UK gambling sector, primarily revolving around player protection and with a particular focus on retail gaming."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling reform advocate takes higher role in MPs group",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-reform-advocate-takes-higher-role-in-mps-group-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55212557",
+    "slug": "gambling-reform-advocate-takes-higher-role-in-mps-group-2026",
+    "title": "Gambling reform advocate takes higher role in MPs group",
+    "publishedAt": "2026-10-22T12:36:52Z",
+    "modifiedAt": "2026-10-22T12:36:52Z",
+    "dateline": "2026-10-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/10/22/dawn-butler-appg-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Dawn-Butler-MP.jpg?v=3",
+    "excerpt": "Dawn Butler, Labour MP for Brent East, has been announced as the new Vice Chair of the Gambling Reform All-Party Parliamentary Group (GR APPG), amid a flurry of lobbying around UK gambling taxes. Butler has been one of the main voices campaigning for more gove",
+    "lede": "Dawn Butler , Labour MP for Brent East, has been announced as the new Vice Chair of the Gambling Reform All-Party Parliamentary Group (GR APPG), amid a flurry of lobbying around UK gambling taxes.",
+    "body": [
+      "Dawn Butler , Labour MP for Brent East, has been announced as the new Vice Chair of the Gambling Reform All-Party Parliamentary Group (GR APPG), amid a flurry of lobbying around UK gambling taxes.",
+      "Butler has been one of the main voices campaigning for more government intervention in the UK gambling sector, primarily revolving around player protection and with a particular focus on retail gaming.",
+      "She was an instrumental figure in the lobbying against the ‘Aim to Permit’ rule, which was later scrapped by PM Andy Burnham to give local authorities more control over the licensing of land-based venues within their constituencies.",
+      "“We are delighted to have Dawn take on this new role and look forward to continuing our work together to deliver stronger protections for individuals, families and communities across the UK,” the APPG said in a statement.",
+      "Butler raises through the APPG ranks at a time when the cross-party group is mounting pressure on the government, with the group’s Co-Chair, Alex Ballinger MP, writing a letter co-signed by 90 Labour MPs urging Chancellor of the Exchequer John Healey to raise the Machine Games Duty (MGD) with next week’s Budget.",
+      "The main argument is that the social impact of gambling harms must be addressed by raising public service revenues. And while the gambling sector has continuously acknowledged problem gambling by incorporating safer play by design, the industry has argued back that higher taxes – on top of those introduced in 2025 – will be detrimental for not only thousands of gambling employees, but also for the entire high street economy."
+    ]
+  }
+}

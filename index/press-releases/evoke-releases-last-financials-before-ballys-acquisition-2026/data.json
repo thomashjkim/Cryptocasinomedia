@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/data.json",
+  "title": "evoke releases last financials before Bally’s acquisition — CryptoCasinoMedia",
+  "description": "The release of evoke plc’s H1 results has raised fresh questions over the future of the business as it prepares for its acquisition by Bally’s Intralot. On this episode of iGaming Daily, host Fernando Noodt sat down with SBC editor-at-large Ted Menmuir and SBC",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/maxresdefault-6a7ebaa84132d-6ae072d75f64e.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "evoke releases last financials before Bally’s acquisition",
+        "description": "The release of evoke plc’s H1 results has raised fresh questions over the future of the business as it prepares for its acquisition by Bally’s Intralot. On this episode of iGaming Daily, host Fernando Noodt sat down with SBC editor-at-large Ted Menmuir and SBC",
+        "datePublished": "2026-08-13T15:30:00Z",
+        "dateModified": "2026-08-13T15:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/maxresdefault-6a7ebaa84132d-6ae072d75f64e.jpg?v=3",
+          "caption": "evoke releases last financials before Bally’s acquisition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The release of evoke plc’s H1 results has raised fresh questions over the future of the business as it prepares for its acquisition by Bally’s Intralot . On this episode of iGaming Daily , host Fernando Noodt sat down with SBC editor-at-large Ted Menmuir and SBC News editor Ted Orme-Claye to unpack Evoke’s H1 performance and what it means as the company prepares to be acquired by Bally’s Intralot. The panel examined flat revenue, declining profitability and evoke’s £1.9bn debt pile, alongside the impact of higher gambling taxes across its key European markets. The discussion also looked at evoke’s cost-cutting efforts, including the closure of around 270 William Hill shops, and whether the business has done enough to prepare for the merger. With William Hill, 888 and Mr Green all set to form part of Bally’s enlarged portfolio, the panel considered how the brands could be integrated and where Bally’s may look for synergies. As the merger moves closer, questions remain over how Bally’s will reshape the business and whether it can turn around evoke’s fortunes.",
+        "dateline": "2026-08-13 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The release of evoke plc’s H1 results has raised fresh questions over the future of the business as it prepares for its acquisition by Bally’s Intralot ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On this episode of iGaming Daily , host Fernando Noodt sat down with SBC editor-at-large Ted Menmuir and SBC News editor Ted Orme-Claye to unpack Evoke’s H1 performance and what it means as the company prepares to be acquired by Bally’s Intralot."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "evoke releases last financials before Bally’s acquisition",
+            "item": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79284075",
+    "slug": "evoke-releases-last-financials-before-ballys-acquisition-2026",
+    "title": "evoke releases last financials before Bally’s acquisition",
+    "publishedAt": "2026-08-13T15:30:00Z",
+    "modifiedAt": "2026-08-13T15:30:00Z",
+    "dateline": "2026-08-13 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/08/13/evoke-releases-last-financials-before-ballys-acquisition/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/maxresdefault-6a7ebaa84132d-6ae072d75f64e.jpg?v=3",
+    "excerpt": "The release of evoke plc’s H1 results has raised fresh questions over the future of the business as it prepares for its acquisition by Bally’s Intralot. On this episode of iGaming Daily, host Fernando Noodt sat down with SBC editor-at-large Ted Menmuir and SBC",
+    "lede": "The release of evoke plc’s H1 results has raised fresh questions over the future of the business as it prepares for its acquisition by Bally’s Intralot .",
+    "body": [
+      "The release of evoke plc’s H1 results has raised fresh questions over the future of the business as it prepares for its acquisition by Bally’s Intralot .",
+      "On this episode of iGaming Daily , host Fernando Noodt sat down with SBC editor-at-large Ted Menmuir and SBC News editor Ted Orme-Claye to unpack Evoke’s H1 performance and what it means as the company prepares to be acquired by Bally’s Intralot.",
+      "The panel examined flat revenue, declining profitability and evoke’s £1.9bn debt pile, alongside the impact of higher gambling taxes across its key European markets.",
+      "The discussion also looked at evoke’s cost-cutting efforts, including the closure of around 270 William Hill shops, and whether the business has done enough to prepare for the merger.",
+      "With William Hill, 888 and Mr Green all set to form part of Bally’s enlarged portfolio, the panel considered how the brands could be integrated and where Bally’s may look for synergies.",
+      "As the merger moves closer, questions remain over how Bally’s will reshape the business and whether it can turn around evoke’s fortunes."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/data.json",
+  "title": "The Gambling Wire: Utah Sues Kalshi as Flutter Plans 1,400 Job Cuts — CryptoCasinoMedia",
+  "description": "Utah has become the latest state to request that Kalshi geofence its borders, seeking to recover up to $61.2 million in fees it allegedly collected. Utah has sued Kalshi in state court, seeking to block the prediction market platform and recover millions in al",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/utah-welcome-sign-kalshi-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Utah Sues Kalshi as Flutter Plans 1,400 Job Cuts",
+        "description": "Utah has become the latest state to request that Kalshi geofence its borders, seeking to recover up to $61.2 million in fees it allegedly collected. Utah has sued Kalshi in state court, seeking to block the prediction market platform and recover millions in al",
+        "datePublished": "2026-10-21T11:27:02Z",
+        "dateModified": "2026-10-21T11:27:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/utah-welcome-sign-kalshi-.jpg?v=3",
+          "caption": "The Gambling Wire: Utah Sues Kalshi as Flutter Plans 1,400 Job Cuts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Utah has become the latest state to request that Kalshi geofence its borders, seeking to recover up to $61.2 million in fees it allegedly collected. Utah has sued Kalshi in state court, seeking to block the prediction market platform and recover millions in alleged illegal gambling proceeds. The lawsuit arrived more than two months after the state secured a favorable court ruling rejecting Kalshi’s argument that federal law prevents Utah from enforcing its gambling restrictions. Elsewhere, Flutter is preparing to lay off up to 1,400 employees in the U.K. and Ireland, New Jersey has become the first state to introduce mandatory data-driven responsible gaming requirements, and a Wisconsin radio host has challenged election betting restrictions. Utah Attorney General Derek Brown has filed a 63-page lawsuit against Kalshi and two Susquehanna market maker firms. The state seeks preliminary and permanent injunctions blocking Kalshi’s sports, elections, politics, culture and mentions-based contracts in Utah, enforced through a third-party geolocation provider. If successful, Utah would join Nevada, Michigan and Washington, where court orders have forced Kalshi to restrict certain event contracts. Utah also seeks restitution, damages and disgorgement of profits, alongside public nuisance and civil conspiracy claims.",
+        "dateline": "2026-10-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Utah has become the latest state to request that Kalshi geofence its borders, seeking to recover up to $61.2 million in fees it allegedly collected."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Utah has sued Kalshi in state court, seeking to block the prediction market platform and recover millions in alleged illegal gambling proceeds. The lawsuit arrived more than two months after the state secured a favorable court ruling rejecting Kalshi’s argument that federal law prevents Utah from enforcing its gambling restrictions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Utah Sues Kalshi as Flutter Plans 1,400 Job Cuts",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47830746",
+    "slug": "the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026",
+    "title": "The Gambling Wire: Utah Sues Kalshi as Flutter Plans 1,400 Job Cuts",
+    "publishedAt": "2026-10-21T11:27:02Z",
+    "modifiedAt": "2026-10-21T11:27:02Z",
+    "dateline": "2026-10-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197319/utah-sues-kalshi-flutter-1400-job-cuts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/utah-welcome-sign-kalshi-.jpg?v=3",
+    "excerpt": "Utah has become the latest state to request that Kalshi geofence its borders, seeking to recover up to $61.2 million in fees it allegedly collected. Utah has sued Kalshi in state court, seeking to block the prediction market platform and recover millions in al",
+    "lede": "Utah has become the latest state to request that Kalshi geofence its borders, seeking to recover up to $61.2 million in fees it allegedly collected.",
+    "body": [
+      "Utah has become the latest state to request that Kalshi geofence its borders, seeking to recover up to $61.2 million in fees it allegedly collected.",
+      "Utah has sued Kalshi in state court, seeking to block the prediction market platform and recover millions in alleged illegal gambling proceeds. The lawsuit arrived more than two months after the state secured a favorable court ruling rejecting Kalshi’s argument that federal law prevents Utah from enforcing its gambling restrictions.",
+      "Elsewhere, Flutter is preparing to lay off up to 1,400 employees in the U.K. and Ireland, New Jersey has become the first state to introduce mandatory data-driven responsible gaming requirements, and a Wisconsin radio host has challenged election betting restrictions.",
+      "Utah Attorney General Derek Brown has filed a 63-page lawsuit against Kalshi and two Susquehanna market maker firms.",
+      "The state seeks preliminary and permanent injunctions blocking Kalshi’s sports, elections, politics, culture and mentions-based contracts in Utah, enforced through a third-party geolocation provider. If successful, Utah would join Nevada, Michigan and Washington, where court orders have forced Kalshi to restrict certain event contracts.",
+      "Utah also seeks restitution, damages and disgorgement of profits, alongside public nuisance and civil conspiracy claims."
+    ]
+  }
+}

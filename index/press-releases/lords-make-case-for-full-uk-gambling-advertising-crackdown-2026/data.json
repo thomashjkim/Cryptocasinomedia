@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lords-make-case-for-full-uk-gambling-advertising-crackdown-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lords-make-case-for-full-uk-gambling-advertising-crackdown-2026/data.json",
+  "title": "Lords make case for full UK gambling advertising crackdown — CryptoCasinoMedia",
+  "description": "Members of the House of Lords are calling for a full scale ban on gambling advertising across the UK in the latest political push against the sector. It comes just days after the Local Health and Global Profits (LHGP) research consortium made the same pleas as",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/police.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lords-make-case-for-full-uk-gambling-advertising-crackdown-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lords make case for full UK gambling advertising crackdown",
+        "description": "Members of the House of Lords are calling for a full scale ban on gambling advertising across the UK in the latest political push against the sector. It comes just days after the Local Health and Global Profits (LHGP) research consortium made the same pleas as",
+        "datePublished": "2026-09-17T09:30:39Z",
+        "dateModified": "2026-09-17T09:30:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lords-make-case-for-full-uk-gambling-advertising-crackdown-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/police.jpg?v=3",
+          "caption": "Lords make case for full UK gambling advertising crackdown",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Members of the House of Lords are calling for a full scale ban on gambling advertising across the UK in the latest political push against the sector. It comes just days after the Local Health and Global Profits (LHGP) research consortium made the same pleas as the UK public continues to show concern around the promotion of the gambling sector. The House of Lords Liaison Committee has leant on the moves against gambling advertising in “several other jurisdictions” – moves it argues have left the UK behind as a “comparative outlier”. For example, the Netherlands recently introduced plans for a blanket ban on gambling advertising , while in Australia, a jurisdiction where politicians have been under major pressure to implement reforms, gambling adverts have now been limited to three-per-hour . Lords, led by the Chair of Peers for Gambling Reform (PGR), Lord Foster of Bath , wants to see advertising return to a status where it was “restricted on the basis that gambling should be tolerated but not stimulated”. “Up to a million and a half people in Britain experience problem gambling and the serious consequences this has on them, their families and the wider community,” Lord Foster said.",
+        "dateline": "2026-09-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Members of the House of Lords are calling for a full scale ban on gambling advertising across the UK in the latest political push against the sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It comes just days after the Local Health and Global Profits (LHGP) research consortium made the same pleas as the UK public continues to show concern around the promotion of the gambling sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lords make case for full UK gambling advertising crackdown",
+            "item": "https://cryptocasinomedia.com/press-releases/lords-make-case-for-full-uk-gambling-advertising-crackdown-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53577122",
+    "slug": "lords-make-case-for-full-uk-gambling-advertising-crackdown-2026",
+    "title": "Lords make case for full UK gambling advertising crackdown",
+    "publishedAt": "2026-09-17T09:30:39Z",
+    "modifiedAt": "2026-09-17T09:30:39Z",
+    "dateline": "2026-09-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/09/17/lords-gambling-ad-ban/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/police.jpg?v=3",
+    "excerpt": "Members of the House of Lords are calling for a full scale ban on gambling advertising across the UK in the latest political push against the sector. It comes just days after the Local Health and Global Profits (LHGP) research consortium made the same pleas as",
+    "lede": "Members of the House of Lords are calling for a full scale ban on gambling advertising across the UK in the latest political push against the sector.",
+    "body": [
+      "Members of the House of Lords are calling for a full scale ban on gambling advertising across the UK in the latest political push against the sector.",
+      "It comes just days after the Local Health and Global Profits (LHGP) research consortium made the same pleas as the UK public continues to show concern around the promotion of the gambling sector.",
+      "The House of Lords Liaison Committee has leant on the moves against gambling advertising in “several other jurisdictions” – moves it argues have left the UK behind as a “comparative outlier”.",
+      "For example, the Netherlands recently introduced plans for a blanket ban on gambling advertising , while in Australia, a jurisdiction where politicians have been under major pressure to implement reforms, gambling adverts have now been limited to three-per-hour .",
+      "Lords, led by the Chair of Peers for Gambling Reform (PGR), Lord Foster of Bath , wants to see advertising return to a status where it was “restricted on the basis that gambling should be tolerated but not stimulated”.",
+      "“Up to a million and a half people in Britain experience problem gambling and the serious consequences this has on them, their families and the wider community,” Lord Foster said."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-2026-its-time-we-take-off-the-gloves-with-meta-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-2026-its-time-we-take-off-the-gloves-with-meta-2026/data.json",
+  "title": "Gaming in Germany 2026: “It’s time we take off the gloves with Meta” — CryptoCasinoMedia",
+  "description": "Germany was one of the most followed gambling markets in Europe last year, and all because of the wrong reasons. Our coverage of the 2025 Gaming in Germany conference showcased a compromised licensed offer, an undermined gambling authority, and a regulatory fr",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Gaming-in-Germany-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-2026-its-time-we-take-off-the-gloves-with-meta-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gaming in Germany 2026: “It’s time we take off the gloves with Meta”",
+        "description": "Germany was one of the most followed gambling markets in Europe last year, and all because of the wrong reasons. Our coverage of the 2025 Gaming in Germany conference showcased a compromised licensed offer, an undermined gambling authority, and a regulatory fr",
+        "datePublished": "2026-11-10T17:00:00Z",
+        "dateModified": "2026-11-10T17:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-2026-its-time-we-take-off-the-gloves-with-meta-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Gaming-in-Germany-2026.jpg?v=3",
+          "caption": "Gaming in Germany 2026: “It’s time we take off the gloves with Meta”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Germany was one of the most followed gambling markets in Europe last year, and all because of the wrong reasons. Our coverage of the 2025 Gaming in Germany conference showcased a compromised licensed offer, an undermined gambling authority, and a regulatory framework awaiting review. One year on, how has the market fared? Join SBC News as we land in Berlin once again for the annual Gaming in Germany conference, held at the Doubletree Hilton Ku’damm . Some of the most important discussions today will shed light on the GlüStV 2021 evaluation progress, the legality around prediction markets entering Europe, and the latest around Meta vs the licensed sector. Coverage from SBC News’ Senior Journalist, Viktor Kayed , will begin around 09:00am GMT/ 10:00am Berlin time, and will continue until the conference ends this evening, at 4:30pm GMT/ 5:30pm local time. And that’s that – Gaming in Germany 2026 has come to a close. The German market has been at a crossroads for some time, with a still relatively young regulator asserting its control, an industry contending with tough new regulations and taxes, and a seemingly never ending – and tough to win – battle against the black market. So where do Gaming in Germany speakers think the market is heading?",
+        "dateline": "2026-11-10 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Germany was one of the most followed gambling markets in Europe last year, and all because of the wrong reasons. Our coverage of the 2025 Gaming in Germany conference showcased a compromised licensed offer, an undermined gambling authority, and a regulatory framework awaiting review. One year on, how has the market fared?"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Join SBC News as we land in Berlin once again for the annual Gaming in Germany conference, held at the Doubletree Hilton Ku’damm . Some of the most important discussions today will shed light on the GlüStV 2021 evaluation progress, the legality around prediction markets entering Europe, and the latest around Meta vs the licensed sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gaming in Germany 2026: “It’s time we take off the gloves with Meta”",
+            "item": "https://cryptocasinomedia.com/press-releases/gaming-in-germany-2026-its-time-we-take-off-the-gloves-with-meta-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94397463",
+    "slug": "gaming-in-germany-2026-its-time-we-take-off-the-gloves-with-meta-2026",
+    "title": "Gaming in Germany 2026: “It’s time we take off the gloves with Meta”",
+    "publishedAt": "2026-11-10T17:00:00Z",
+    "modifiedAt": "2026-11-10T17:00:00Z",
+    "dateline": "2026-11-10 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/11/10/gaming-in-germany-live/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Gaming-in-Germany-2026.jpg?v=3",
+    "excerpt": "Germany was one of the most followed gambling markets in Europe last year, and all because of the wrong reasons. Our coverage of the 2025 Gaming in Germany conference showcased a compromised licensed offer, an undermined gambling authority, and a regulatory fr",
+    "lede": "Germany was one of the most followed gambling markets in Europe last year, and all because of the wrong reasons. Our coverage of the 2025 Gaming in Germany conference showcased a compromised licensed offer, an undermined gambling authority, and a regulatory framework awaiting review. One year on, how has the market fared?",
+    "body": [
+      "Germany was one of the most followed gambling markets in Europe last year, and all because of the wrong reasons. Our coverage of the 2025 Gaming in Germany conference showcased a compromised licensed offer, an undermined gambling authority, and a regulatory framework awaiting review. One year on, how has the market fared?",
+      "Join SBC News as we land in Berlin once again for the annual Gaming in Germany conference, held at the Doubletree Hilton Ku’damm . Some of the most important discussions today will shed light on the GlüStV 2021 evaluation progress, the legality around prediction markets entering Europe, and the latest around Meta vs the licensed sector.",
+      "Coverage from SBC News’ Senior Journalist, Viktor Kayed , will begin around 09:00am GMT/ 10:00am Berlin time, and will continue until the conference ends this evening, at 4:30pm GMT/ 5:30pm local time.",
+      "And that’s that – Gaming in Germany 2026 has come to a close.",
+      "The German market has been at a crossroads for some time, with a still relatively young regulator asserting its control, an industry contending with tough new regulations and taxes, and a seemingly never ending – and tough to win – battle against the black market.",
+      "So where do Gaming in Germany speakers think the market is heading?"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/third-party-powerball-uk-betting-looks-set-to-be-banned-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/third-party-powerball-uk-betting-looks-set-to-be-banned-2026/data.json",
+  "title": "Third-party Powerball UK betting looks set to be banned — CryptoCasinoMedia",
+  "description": "The UK government plans to close a legislative gap to ban British betting operators from accepting wagers on the National Lottery’s newly introduced Powerball game.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/b13474ac-8cd3-434e-aa96-411c979a9ee3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/third-party-powerball-uk-betting-looks-set-to-be-banned-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Third-party Powerball UK betting looks set to be banned",
+        "description": "The UK government plans to close a legislative gap to ban British betting operators from accepting wagers on the National Lottery’s newly introduced Powerball game.",
+        "datePublished": "2026-09-25T17:28:40Z",
+        "dateModified": "2026-09-25T17:28:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/third-party-powerball-uk-betting-looks-set-to-be-banned-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/b13474ac-8cd3-434e-aa96-411c979a9ee3.jpg?v=3",
+          "caption": "Third-party Powerball UK betting looks set to be banned",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The UK government plans to close a legislative gap to ban British betting operators from accepting wagers on the National Lottery’s newly introduced Powerball game. UK.- The UK government has launched plans that could see British betting operators prohibited from accepting wagers on the National Lottery’s newly introduced Powerball game . The move is designed to bring the product into line with existing lottery regulations. Powerball UK was introduced by Allwyn UK, the operator of the National Lottery, in June. The game is based on the popular US Powerball format, which is known for generating large jackpots. In the United States, prizes have reached into the billions, with the largest jackpot on record standing at $2bn, won in November 2022. The Department for Digital, Culture, Media and Sport (DCMS) has opened a consultation on a proposal to ban third-party betting on Powerball UK to close a gap in current legislation. Under Section 95 of the Gambling Act 2005, betting companies are allowed to offer wagers on the outcomes of overseas lotteries, such as the original US Powerball draw. However, they are not permitted to offer betting on National Lottery products. However, because Powerball UK is a newer addition to the National Lottery portfolio, it is not explicitly covered by the wording of the current rules, which refer only to the original range of lottery games. The DCMS believes the legislation should be updated to address this situation. Vicky Foxcroft , Under-Secretary of State at the Department for Digital, Culture, Media and Sport (DCMS), said the proposal to amend Section 95 “seeks to preserve the distinction between betting and the National Lottery” and prevent “customer confusion and threats to the additional good causes expected to be raised from Powerball”.",
+        "dateline": "2026-09-25 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK government plans to close a legislative gap to ban British betting operators from accepting wagers on the National Lottery’s newly introduced Powerball game."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The UK government has launched plans that could see British betting operators prohibited from accepting wagers on the National Lottery’s newly introduced Powerball game . The move is designed to bring the product into line with existing lottery regulations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Third-party Powerball UK betting looks set to be banned",
+            "item": "https://cryptocasinomedia.com/press-releases/third-party-powerball-uk-betting-looks-set-to-be-banned-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6200545",
+    "slug": "third-party-powerball-uk-betting-looks-set-to-be-banned-2026",
+    "title": "Third-party Powerball UK betting looks set to be banned",
+    "publishedAt": "2026-09-25T17:28:40Z",
+    "modifiedAt": "2026-09-25T17:28:40Z",
+    "dateline": "2026-09-25 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/third-party-powerball-uk-betting-looks-set-to-be-banned",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/b13474ac-8cd3-434e-aa96-411c979a9ee3.jpg?v=3",
+    "excerpt": "The UK government plans to close a legislative gap to ban British betting operators from accepting wagers on the National Lottery’s newly introduced Powerball game.",
+    "lede": "The UK government plans to close a legislative gap to ban British betting operators from accepting wagers on the National Lottery’s newly introduced Powerball game.",
+    "body": [
+      "The UK government plans to close a legislative gap to ban British betting operators from accepting wagers on the National Lottery’s newly introduced Powerball game.",
+      "UK.- The UK government has launched plans that could see British betting operators prohibited from accepting wagers on the National Lottery’s newly introduced Powerball game . The move is designed to bring the product into line with existing lottery regulations.",
+      "Powerball UK was introduced by Allwyn UK, the operator of the National Lottery, in June. The game is based on the popular US Powerball format, which is known for generating large jackpots. In the United States, prizes have reached into the billions, with the largest jackpot on record standing at $2bn, won in November 2022.",
+      "The Department for Digital, Culture, Media and Sport (DCMS) has opened a consultation on a proposal to ban third-party betting on Powerball UK to close a gap in current legislation. Under Section 95 of the Gambling Act 2005, betting companies are allowed to offer wagers on the outcomes of overseas lotteries, such as the original US Powerball draw. However, they are not permitted to offer betting on National Lottery products.",
+      "However, because Powerball UK is a newer addition to the National Lottery portfolio, it is not explicitly covered by the wording of the current rules, which refer only to the original range of lottery games. The DCMS believes the legislation should be updated to address this situation.",
+      "Vicky Foxcroft , Under-Secretary of State at the Department for Digital, Culture, Media and Sport (DCMS), said the proposal to amend Section 95 “seeks to preserve the distinction between betting and the National Lottery” and prevent “customer confusion and threats to the additional good causes expected to be raised from Powerball”."
+    ]
+  }
+}

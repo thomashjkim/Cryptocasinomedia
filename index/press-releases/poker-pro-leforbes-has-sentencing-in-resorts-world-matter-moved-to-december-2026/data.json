@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/poker-pro-leforbes-has-sentencing-in-resorts-world-matter-moved-to-december-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/poker-pro-leforbes-has-sentencing-in-resorts-world-matter-moved-to-december-2026/data.json",
+  "title": "Poker pro Leforbes has sentencing in Resorts World matter moved to December — CryptoCasinoMedia",
+  "description": "The government has recommended probation for Leforbes on money laundering and illegal gambling charges, but he will have to wait a few more weeks to learn his fate.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/leforbes-2-oct-2026.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/poker-pro-leforbes-has-sentencing-in-resorts-world-matter-moved-to-december-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Poker pro Leforbes has sentencing in Resorts World matter moved to December",
+        "description": "The government has recommended probation for Leforbes on money laundering and illegal gambling charges, but he will have to wait a few more weeks to learn his fate.",
+        "datePublished": "2026-10-21T23:20:52Z",
+        "dateModified": "2026-10-21T23:20:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/poker-pro-leforbes-has-sentencing-in-resorts-world-matter-moved-to-december-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/leforbes-2-oct-2026.png?v=3",
+          "caption": "Poker pro Leforbes has sentencing in Resorts World matter moved to December",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A year ago this autumn, Matt Bowyer reported to prison in Southern California for a short stay at FCI Lompoc, a federal penitentiary outside Santa Barbara. Bowyer, the bookmaker to Shohei Ohtani’s former interpreter, pleaded guilty to charges in connection with laundering millions at Resorts World Las Vegas. Last week, another bookie ensnared in the Resorts World investigation, was scheduled to be sentenced on comparable charges. Instead, Damien Leforbes, a professional poker player, will have to wait a few more weeks before learning his fate. At a brief hearing on 15 October, US District Judge Monica Ramirez Almadani pushed Leforbes’ sentencing hearing by nearly two months. Prior to last week’s sentencing, Leforbes struck an agreement with the US Attorney’s Office for the Central District of California where prosecutors recommended a period of probation. The joint agreement would spare Leforbes from serving any time in prison. During a 16-month period through December 2023, Leforbes lost in excess of $10 million at RWLV, according to a 2025 Nevada regulatory complaint. Leforbes, a former baseball player at UNLV, pleaded guilty to money laundering and operating an illegal gambling business in August 2024. Under the agreement recommended by Kerry Quinn, an assistant US Attorney, Leforbes would spend the first four months of his sentence in home confinement. But Almadani ordered the parties to provide her with additional terms on the agreement before she considers a probationary sentence.",
+        "dateline": "2026-10-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A year ago this autumn, Matt Bowyer reported to prison in Southern California for a short stay at FCI Lompoc, a federal penitentiary outside Santa Barbara."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bowyer, the bookmaker to Shohei Ohtani’s former interpreter, pleaded guilty to charges in connection with laundering millions at Resorts World Las Vegas. Last week, another bookie ensnared in the Resorts World investigation, was scheduled to be sentenced on comparable charges. Instead, Damien Leforbes, a professional poker player, will have to wait a few more weeks before learning his fate."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Poker pro Leforbes has sentencing in Resorts World matter moved to December",
+            "item": "https://cryptocasinomedia.com/press-releases/poker-pro-leforbes-has-sentencing-in-resorts-world-matter-moved-to-december-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22887304",
+    "slug": "poker-pro-leforbes-has-sentencing-in-resorts-world-matter-moved-to-december-2026",
+    "title": "Poker pro Leforbes has sentencing in Resorts World matter moved to December",
+    "publishedAt": "2026-10-21T23:20:52Z",
+    "modifiedAt": "2026-10-21T23:20:52Z",
+    "dateline": "2026-10-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/leforbes-sentencing-moved-to-december-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/leforbes-2-oct-2026.png?v=3",
+    "excerpt": "The government has recommended probation for Leforbes on money laundering and illegal gambling charges, but he will have to wait a few more weeks to learn his fate.",
+    "lede": "A year ago this autumn, Matt Bowyer reported to prison in Southern California for a short stay at FCI Lompoc, a federal penitentiary outside Santa Barbara.",
+    "body": [
+      "A year ago this autumn, Matt Bowyer reported to prison in Southern California for a short stay at FCI Lompoc, a federal penitentiary outside Santa Barbara.",
+      "Bowyer, the bookmaker to Shohei Ohtani’s former interpreter, pleaded guilty to charges in connection with laundering millions at Resorts World Las Vegas. Last week, another bookie ensnared in the Resorts World investigation, was scheduled to be sentenced on comparable charges. Instead, Damien Leforbes, a professional poker player, will have to wait a few more weeks before learning his fate.",
+      "At a brief hearing on 15 October, US District Judge Monica Ramirez Almadani pushed Leforbes’ sentencing hearing by nearly two months.",
+      "Prior to last week’s sentencing, Leforbes struck an agreement with the US Attorney’s Office for the Central District of California where prosecutors recommended a period of probation. The joint agreement would spare Leforbes from serving any time in prison.",
+      "During a 16-month period through December 2023, Leforbes lost in excess of $10 million at RWLV, according to a 2025 Nevada regulatory complaint. Leforbes, a former baseball player at UNLV, pleaded guilty to money laundering and operating an illegal gambling business in August 2024.",
+      "Under the agreement recommended by Kerry Quinn, an assistant US Attorney, Leforbes would spend the first four months of his sentence in home confinement. But Almadani ordered the parties to provide her with additional terms on the agreement before she considers a probationary sentence."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/thai-govt-unveils-details-of-591m-sports-betting-crackdown-arrests-85-year-old-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/thai-govt-unveils-details-of-591m-sports-betting-crackdown-arrests-85-year-old-2026/data.json",
+  "title": "Thai Gov’t Unveils Details of $591M Sports Betting Crackdown, Arrests 85-Year-Old Gambler — CryptoCasinoMedia",
+  "description": "A Thai sports-betting crackdown has led the government to shut down 4,576 World Cup-themed soccer gambling websites. The websites generated some 20 billion baht ($591 million) worth of gambling funds, per an official government release. Officials say that now ",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/07/Thai-Govt-Unveil-Details-of-591M-Sports-Betting-Crackdown-Arrest-85-Year-Old-‘Gambler.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/thai-govt-unveils-details-of-591m-sports-betting-crackdown-arrests-85-year-old-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Thai Gov’t Unveils Details of $591M Sports Betting Crackdown, Arrests 85-Year-Old Gambler",
+        "description": "A Thai sports-betting crackdown has led the government to shut down 4,576 World Cup-themed soccer gambling websites. The websites generated some 20 billion baht ($591 million) worth of gambling funds, per an official government release. Officials say that now ",
+        "datePublished": "2026-07-31T15:19:22Z",
+        "dateModified": "2026-07-31T15:19:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/thai-govt-unveils-details-of-591m-sports-betting-crackdown-arrests-85-year-old-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/07/Thai-Govt-Unveil-Details-of-591M-Sports-Betting-Crackdown-Arrest-85-Year-Old-‘Gambler.jpg?v=3",
+          "caption": "Thai Gov’t Unveils Details of $591M Sports Betting Crackdown, Arrests 85-Year-Old Gambler",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A Thai sports-betting crackdown has led the government to shut down 4,576 World Cup-themed soccer gambling websites. The websites generated some 20 billion baht ($591 million) worth of gambling funds, per an official government release . Officials say that now that the World Cup is over, they will concentrate on other sports, with a particular focus on illegal online horse racing betting. “The Royal Thai Police and the Bank of Thailand are joining forces to crack down on and disrupt online gambling networks,” said a spokesperson for the Prime Minister’s Office. There has been a rise in sports-betting sites catering to Thai speakers, despite a nationwide ban. However, snooker stars say Thailand must change its betting laws to ensure it does not stifle the potential of young athletes. The government says its crackdown on World Cup-related betting began on June 6 and ended on July 19. Officials said they took control of 4,576 websites and almost 558,000 URLs.",
+        "dateline": "2026-07-31 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Thai sports-betting crackdown has led the government to shut down 4,576 World Cup-themed soccer gambling websites."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The websites generated some 20 billion baht ($591 million) worth of gambling funds, per an official government release ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Thai Gov’t Unveils Details of $591M Sports Betting Crackdown, Arrests 85-Year-Old Gambler",
+            "item": "https://cryptocasinomedia.com/press-releases/thai-govt-unveils-details-of-591m-sports-betting-crackdown-arrests-85-year-old-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87077661",
+    "slug": "thai-govt-unveils-details-of-591m-sports-betting-crackdown-arrests-85-year-old-2026",
+    "title": "Thai Gov’t Unveils Details of $591M Sports Betting Crackdown, Arrests 85-Year-Old Gambler",
+    "publishedAt": "2026-07-31T15:19:22Z",
+    "modifiedAt": "2026-07-31T15:19:22Z",
+    "dateline": "2026-07-31 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/07/31/thai-govt-unveils-details-of-591m-sports-betting-crackdown-arrests-85-year-old-gambler/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/07/Thai-Govt-Unveil-Details-of-591M-Sports-Betting-Crackdown-Arrest-85-Year-Old-‘Gambler.jpg?v=3",
+    "excerpt": "A Thai sports-betting crackdown has led the government to shut down 4,576 World Cup-themed soccer gambling websites. The websites generated some 20 billion baht ($591 million) worth of gambling funds, per an official government release. Officials say that now ",
+    "lede": "A Thai sports-betting crackdown has led the government to shut down 4,576 World Cup-themed soccer gambling websites.",
+    "body": [
+      "A Thai sports-betting crackdown has led the government to shut down 4,576 World Cup-themed soccer gambling websites.",
+      "The websites generated some 20 billion baht ($591 million) worth of gambling funds, per an official government release .",
+      "Officials say that now that the World Cup is over, they will concentrate on other sports, with a particular focus on illegal online horse racing betting.",
+      "“The Royal Thai Police and the Bank of Thailand are joining forces to crack down on and disrupt online gambling networks,” said a spokesperson for the Prime Minister’s Office.",
+      "There has been a rise in sports-betting sites catering to Thai speakers, despite a nationwide ban. However, snooker stars say Thailand must change its betting laws to ensure it does not stifle the potential of young athletes.",
+      "The government says its crackdown on World Cup-related betting began on June 6 and ended on July 19. Officials said they took control of 4,576 websites and almost 558,000 URLs."
+    ]
+  }
+}

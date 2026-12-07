@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/data.json",
+  "title": "Seminole Tribe sued over alleged fall at Hard Rock Hollywood — CryptoCasinoMedia",
+  "description": "A Broward greeter filed suit after a post-concert slip on the casino floor. The tribe’s claims handler has already rejected the claim.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2022/01/1643624330Hard-Rock.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Seminole Tribe sued over alleged fall at Hard Rock Hollywood",
+        "description": "A Broward greeter filed suit after a post-concert slip on the casino floor. The tribe’s claims handler has already rejected the claim.",
+        "datePublished": "2026-09-16T07:46:33Z",
+        "dateModified": "2026-09-16T07:46:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2022/01/1643624330Hard-Rock.jpg?v=3",
+          "caption": "Seminole Tribe sued over alleged fall at Hard Rock Hollywood",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A Broward greeter filed suit after a post-concert slip on the casino floor. The tribe’s claims handler has already rejected the claim. US.- The Seminole Tribe of Florida has been sued over an alleged slip and fall on the casino floor at Seminole Hard Rock Hotel & Casino Hollywood. Jeanne O’Grady of Broward County filed the complaint in the 17th Judicial Circuit. The case is Jeanne O’Grady v. Seminole Tribe of Florida d/b/a Seminole Hard Rock Hotel & Casino-Hollywood, Case No. CACE-26-014731. Judge Keathan B. Frink is assigned. O’Grady says she was working as a greeter at a Hard Rock Live concert in May 2025. The filing describes a mass exit through a corridor that runs past the sportsbook and onto the casino floor. O’Grady says she stepped in liquid, lost her footing and fell and was taken by ambulance to Memorial Regional Hospital. The suit accuses the tribe of failing to staff the exit properly, inspect the route, clear the substance or warn people about it. Hard Rock Live and the casino floor both sell drinks, the complaint says, and patrons are allowed to carry open containers along the same path. O’Grady’s lawyers argue the tribe knew, or should have known, that spills and unmanaged crowds on that route were a recurring problem. She is seeking more than $50,000 plus costs, and has asked for a jury trial. Patron injury claims against the tribe’s casinos fall under Part VI of the Gaming Compact with the State of Florida. See also: Florida poker player arrested for allegedly running illegal sports betting",
+        "dateline": "2026-09-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Broward greeter filed suit after a post-concert slip on the casino floor. The tribe’s claims handler has already rejected the claim."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The Seminole Tribe of Florida has been sued over an alleged slip and fall on the casino floor at Seminole Hard Rock Hotel & Casino Hollywood. Jeanne O’Grady of Broward County filed the complaint in the 17th Judicial Circuit. The case is Jeanne O’Grady v. Seminole Tribe of Florida d/b/a Seminole Hard Rock Hotel & Casino-Hollywood, Case No. CACE-26-014731. Judge Keathan B. Frink is assigned."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Seminole Tribe sued over alleged fall at Hard Rock Hollywood",
+            "item": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-9211213",
+    "slug": "seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026",
+    "title": "Seminole Tribe sued over alleged fall at Hard Rock Hollywood",
+    "publishedAt": "2026-09-16T07:46:33Z",
+    "modifiedAt": "2026-09-16T07:46:33Z",
+    "dateline": "2026-09-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2022/01/1643624330Hard-Rock.jpg?v=3",
+    "excerpt": "A Broward greeter filed suit after a post-concert slip on the casino floor. The tribe’s claims handler has already rejected the claim.",
+    "lede": "A Broward greeter filed suit after a post-concert slip on the casino floor. The tribe’s claims handler has already rejected the claim.",
+    "body": [
+      "A Broward greeter filed suit after a post-concert slip on the casino floor. The tribe’s claims handler has already rejected the claim.",
+      "US.- The Seminole Tribe of Florida has been sued over an alleged slip and fall on the casino floor at Seminole Hard Rock Hotel & Casino Hollywood. Jeanne O’Grady of Broward County filed the complaint in the 17th Judicial Circuit. The case is Jeanne O’Grady v. Seminole Tribe of Florida d/b/a Seminole Hard Rock Hotel & Casino-Hollywood, Case No. CACE-26-014731. Judge Keathan B. Frink is assigned.",
+      "O’Grady says she was working as a greeter at a Hard Rock Live concert in May 2025. The filing describes a mass exit through a corridor that runs past the sportsbook and onto the casino floor. O’Grady says she stepped in liquid, lost her footing and fell and was taken by ambulance to Memorial Regional Hospital.",
+      "The suit accuses the tribe of failing to staff the exit properly, inspect the route, clear the substance or warn people about it. Hard Rock Live and the casino floor both sell drinks, the complaint says, and patrons are allowed to carry open containers along the same path. O’Grady’s lawyers argue the tribe knew, or should have known, that spills and unmanaged crowds on that route were a recurring problem.",
+      "She is seeking more than $50,000 plus costs, and has asked for a jury trial. Patron injury claims against the tribe’s casinos fall under Part VI of the Gaming Compact with the State of Florida.",
+      "See also: Florida poker player arrested for allegedly running illegal sports betting"
+    ]
+  }
+}

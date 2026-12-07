@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/former-boxer-mike-tyson-faces-15m-lawsuit-over-gambling-sponsorship-dispute-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-boxer-mike-tyson-faces-15m-lawsuit-over-gambling-sponsorship-dispute-2026/data.json",
+  "title": "Former boxer Mike Tyson faces £1.5m lawsuit over gambling sponsorship dispute — CryptoCasinoMedia",
+  "description": "A gambling operator accuses Tyson and his company of having backed out of a sponsorship agreement due to a more lucrative arrangement with Netflix.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/6736de08-b3e9-4a24-80e2-540aa6474baa.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/former-boxer-mike-tyson-faces-15m-lawsuit-over-gambling-sponsorship-dispute-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Former boxer Mike Tyson faces £1.5m lawsuit over gambling sponsorship dispute",
+        "description": "A gambling operator accuses Tyson and his company of having backed out of a sponsorship agreement due to a more lucrative arrangement with Netflix.",
+        "datePublished": "2026-10-15T19:43:44Z",
+        "dateModified": "2026-10-15T19:43:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/former-boxer-mike-tyson-faces-15m-lawsuit-over-gambling-sponsorship-dispute-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/6736de08-b3e9-4a24-80e2-540aa6474baa.jpg?v=3",
+          "caption": "Former boxer Mike Tyson faces £1.5m lawsuit over gambling sponsorship dispute",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A gambling operator accuses Tyson and his company of having backed out of a sponsorship agreement due to a more lucrative arrangement with Netflix. UK.- The former heavyweight boxing champion Mike Tyson and his wife are facing a £1.5m lawsuit in London’s High Court over a dispute around a sponsorship agreement with online gaming brand Rabona . The claim has been brought by Rabona operator Medier Ltd , which alleges that Tyson, 60, and his company Tyrannic LLC, controlled by his wife Lakiha Spicer, breached a contract relating to an allegedly frustrated sponsorship deal signed in January 2024. Under the terms of the agreement, Tyson was reportedly expected to attend a public relations event at a major gambling industry conference in Amsterdam between July 16 and 19 2024. However, according to court filings, Tyson is accused of withdrawing from the agreement after entering a more lucrative deal to fight YouTuber-turned-boxer Jake Paul in an exhibition bout reportedly worth £15m. Tyson later lost the contest to Paul in a fight streamed globally on Netflix in November 2024. Representing Medier, barrister Ali Reza Sinai said that Tyson and Tyrannic became concerned that this participation may have conflicted with the terms of the former boxer’s agreement with Netflix, which allegedly restricted non-fight sponsorship activity in the run-up to the contest. As such, they subsequently distanced themselves from the Rabona campaign. Sinai told the court: “Thus the defendants simply lost interest in the service agreement once the more rewarding exhibition fight was firmly agreed. The performance of the service agreement became inconvenient for Tyrannic and Mr Tyson.” Mr Justice Richards heard that the agreement provided for a staged payment structure worth £1.5m in total, payable to Tyrannic. Tyson is said to have received almost £145,000 before the relationship between the parties broke down.",
+        "dateline": "2026-10-15 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A gambling operator accuses Tyson and his company of having backed out of a sponsorship agreement due to a more lucrative arrangement with Netflix."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The former heavyweight boxing champion Mike Tyson and his wife are facing a £1.5m lawsuit in London’s High Court over a dispute around a sponsorship agreement with online gaming brand Rabona . The claim has been brought by Rabona operator Medier Ltd , which alleges that Tyson, 60, and his company Tyrannic LLC, controlled by his wife Lakiha Spicer, breached a contract relating to an allegedly frustrated sponsorship deal signed in January 2024."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Former boxer Mike Tyson faces £1.5m lawsuit over gambling sponsorship dispute",
+            "item": "https://cryptocasinomedia.com/press-releases/former-boxer-mike-tyson-faces-15m-lawsuit-over-gambling-sponsorship-dispute-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87181384",
+    "slug": "former-boxer-mike-tyson-faces-15m-lawsuit-over-gambling-sponsorship-dispute-2026",
+    "title": "Former boxer Mike Tyson faces £1.5m lawsuit over gambling sponsorship dispute",
+    "publishedAt": "2026-10-15T19:43:44Z",
+    "modifiedAt": "2026-10-15T19:43:44Z",
+    "dateline": "2026-10-15 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/former-boxer-mike-tyson-faces-1-5m-lawsuit-over-gambling-sponsorship-dispute",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/6736de08-b3e9-4a24-80e2-540aa6474baa.jpg?v=3",
+    "excerpt": "A gambling operator accuses Tyson and his company of having backed out of a sponsorship agreement due to a more lucrative arrangement with Netflix.",
+    "lede": "A gambling operator accuses Tyson and his company of having backed out of a sponsorship agreement due to a more lucrative arrangement with Netflix.",
+    "body": [
+      "A gambling operator accuses Tyson and his company of having backed out of a sponsorship agreement due to a more lucrative arrangement with Netflix.",
+      "UK.- The former heavyweight boxing champion Mike Tyson and his wife are facing a £1.5m lawsuit in London’s High Court over a dispute around a sponsorship agreement with online gaming brand Rabona . The claim has been brought by Rabona operator Medier Ltd , which alleges that Tyson, 60, and his company Tyrannic LLC, controlled by his wife Lakiha Spicer, breached a contract relating to an allegedly frustrated sponsorship deal signed in January 2024.",
+      "Under the terms of the agreement, Tyson was reportedly expected to attend a public relations event at a major gambling industry conference in Amsterdam between July 16 and 19 2024. However, according to court filings, Tyson is accused of withdrawing from the agreement after entering a more lucrative deal to fight YouTuber-turned-boxer Jake Paul in an exhibition bout reportedly worth £15m. Tyson later lost the contest to Paul in a fight streamed globally on Netflix in November 2024.",
+      "Representing Medier, barrister Ali Reza Sinai said that Tyson and Tyrannic became concerned that this participation may have conflicted with the terms of the former boxer’s agreement with Netflix, which allegedly restricted non-fight sponsorship activity in the run-up to the contest. As such, they subsequently distanced themselves from the Rabona campaign.",
+      "Sinai told the court: “Thus the defendants simply lost interest in the service agreement once the more rewarding exhibition fight was firmly agreed. The performance of the service agreement became inconvenient for Tyrannic and Mr Tyson.”",
+      "Mr Justice Richards heard that the agreement provided for a staged payment structure worth £1.5m in total, payable to Tyrannic. Tyson is said to have received almost £145,000 before the relationship between the parties broke down."
+    ]
+  }
+}

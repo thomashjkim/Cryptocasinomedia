@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-judge-allows-stake-to-temporarily-remain-operational-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-judge-allows-stake-to-temporarily-remain-operational-2026/data.json",
+  "title": "Brazil judge allows Stake to temporarily remain operational — CryptoCasinoMedia",
+  "description": "Stake has been granted a preliminary injunction by the Federal Court of São Paulo to keep its Brazil website live until 25 October. Judge Cristiane Farias Rodrigues dos Santos issued the ruling, which sets a precedent in the post-gambling ban timeline set in m",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Federal-Court-of-Sao-Paulo.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-judge-allows-stake-to-temporarily-remain-operational-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil judge allows Stake to temporarily remain operational",
+        "description": "Stake has been granted a preliminary injunction by the Federal Court of São Paulo to keep its Brazil website live until 25 October. Judge Cristiane Farias Rodrigues dos Santos issued the ruling, which sets a precedent in the post-gambling ban timeline set in m",
+        "datePublished": "2026-10-09T09:45:00Z",
+        "dateModified": "2026-10-09T09:45:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-judge-allows-stake-to-temporarily-remain-operational-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Federal-Court-of-Sao-Paulo.jpg?v=3",
+          "caption": "Brazil judge allows Stake to temporarily remain operational",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Stake has been granted a preliminary injunction by the Federal Court of São Paulo to keep its Brazil website live until 25 October. Judge Cristiane Farias Rodrigues dos Santos issued the ruling, which sets a precedent in the post-gambling ban timeline set in motion by President Lula da Silva . Under the decree enforced by the Head of State on 25 September, all types of gambling were banned overnight, with operators given until 6 October to fully wind down their footprint in Brazil, including their digital presence . The motion is yet to be reviewed by Congress and the Supreme Court, which have reserved the right to respond after the ongoing Presidential election cycle concludes on 25 October. Naturally, the measure has created major rifts between business and government. Brazil’s Attorney General Office and the Federal Prosecution Office have backed the decree of President Lula – the man who himself brought licensed gambling to Brazil in 2024 – on the premise that it is in the public interest.",
+        "dateline": "2026-10-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stake has been granted a preliminary injunction by the Federal Court of São Paulo to keep its Brazil website live until 25 October."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Judge Cristiane Farias Rodrigues dos Santos issued the ruling, which sets a precedent in the post-gambling ban timeline set in motion by President Lula da Silva ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil judge allows Stake to temporarily remain operational",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-judge-allows-stake-to-temporarily-remain-operational-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33580500",
+    "slug": "brazil-judge-allows-stake-to-temporarily-remain-operational-2026",
+    "title": "Brazil judge allows Stake to temporarily remain operational",
+    "publishedAt": "2026-10-09T09:45:00Z",
+    "modifiedAt": "2026-10-09T09:45:00Z",
+    "dateline": "2026-10-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/09/stake-brazil-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Federal-Court-of-Sao-Paulo.jpg?v=3",
+    "excerpt": "Stake has been granted a preliminary injunction by the Federal Court of São Paulo to keep its Brazil website live until 25 October. Judge Cristiane Farias Rodrigues dos Santos issued the ruling, which sets a precedent in the post-gambling ban timeline set in m",
+    "lede": "Stake has been granted a preliminary injunction by the Federal Court of São Paulo to keep its Brazil website live until 25 October.",
+    "body": [
+      "Stake has been granted a preliminary injunction by the Federal Court of São Paulo to keep its Brazil website live until 25 October.",
+      "Judge Cristiane Farias Rodrigues dos Santos issued the ruling, which sets a precedent in the post-gambling ban timeline set in motion by President Lula da Silva .",
+      "Under the decree enforced by the Head of State on 25 September, all types of gambling were banned overnight, with operators given until 6 October to fully wind down their footprint in Brazil, including their digital presence .",
+      "The motion is yet to be reviewed by Congress and the Supreme Court, which have reserved the right to respond after the ongoing Presidential election cycle concludes on 25 October.",
+      "Naturally, the measure has created major rifts between business and government.",
+      "Brazil’s Attorney General Office and the Federal Prosecution Office have backed the decree of President Lula – the man who himself brought licensed gambling to Brazil in 2024 – on the premise that it is in the public interest."
+    ]
+  }
+}

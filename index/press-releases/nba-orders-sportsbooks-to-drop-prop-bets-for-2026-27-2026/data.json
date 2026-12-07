@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nba-orders-sportsbooks-to-drop-prop-bets-for-2026-27-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nba-orders-sportsbooks-to-drop-prop-bets-for-2026-27-2026/data.json",
+  "title": "NBA orders sportsbooks to drop prop bets for 2026-27 — CryptoCasinoMedia",
+  "description": "The league says it is balancing integrity concerns against the risk of pushing bettors towards illegal operators.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/effbd8b1-8c81-4390-82a4-010cb8db4520.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nba-orders-sportsbooks-to-drop-prop-bets-for-2026-27-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NBA orders sportsbooks to drop prop bets for 2026-27",
+        "description": "The league says it is balancing integrity concerns against the risk of pushing bettors towards illegal operators.",
+        "datePublished": "2026-10-19T13:20:15Z",
+        "dateModified": "2026-10-19T13:20:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nba-orders-sportsbooks-to-drop-prop-bets-for-2026-27-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/effbd8b1-8c81-4390-82a4-010cb8db4520.jpg?v=3",
+          "caption": "NBA orders sportsbooks to drop prop bets for 2026-27",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The league says it is balancing integrity concerns against the risk of pushing bettors towards illegal operators. US.- The NBA has instructed its authorised sportsbook partners to stop offering several types of bets for the 2026-27 season, including parlays built around multiple statistics for the same player . The restrictions, detailed in a league memo distributed to operators on Friday, also cover bets on the opening tip winner, players missing specific shots and under wagers on players expected to play fewer than 12 minutes. The NBA can impose restrictions on markets offered by its authorised operators through its commercial agreements. The league estimates those partners account for more than 99 per cent of the US sports betting market. It said the measures aim to restrain betting markets that could be exploited without pushing customers towards illegal operators. “There’s a balance between ensuring that we are removing problematic bet types but also ensuring that we don’t just move activity into the illegal market,” NBA executive vice president Scott Kaufman-Ross told ESPN. “And where we landed right now, we think, is the right balance of those two objectives.” The NBA said it considered the broader betting landscape, including prediction markets, when setting the restrictions. However, it has not announced formal partnerships with prediction market operators, and Kaufman-Ross acknowledged that enforcing the rules on those platforms could be more difficult without agreements in place. See also: Study finds young adults view sports betting as socially acceptable",
+        "dateline": "2026-10-19 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The league says it is balancing integrity concerns against the risk of pushing bettors towards illegal operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- The NBA has instructed its authorised sportsbook partners to stop offering several types of bets for the 2026-27 season, including parlays built around multiple statistics for the same player . The restrictions, detailed in a league memo distributed to operators on Friday, also cover bets on the opening tip winner, players missing specific shots and under wagers on players expected to play fewer than 12 minutes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NBA orders sportsbooks to drop prop bets for 2026-27",
+            "item": "https://cryptocasinomedia.com/press-releases/nba-orders-sportsbooks-to-drop-prop-bets-for-2026-27-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79792141",
+    "slug": "nba-orders-sportsbooks-to-drop-prop-bets-for-2026-27-2026",
+    "title": "NBA orders sportsbooks to drop prop bets for 2026-27",
+    "publishedAt": "2026-10-19T13:20:15Z",
+    "modifiedAt": "2026-10-19T13:20:15Z",
+    "dateline": "2026-10-19 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/nba-sportsbook-bet-restrictions",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/effbd8b1-8c81-4390-82a4-010cb8db4520.jpg?v=3",
+    "excerpt": "The league says it is balancing integrity concerns against the risk of pushing bettors towards illegal operators.",
+    "lede": "The league says it is balancing integrity concerns against the risk of pushing bettors towards illegal operators.",
+    "body": [
+      "The league says it is balancing integrity concerns against the risk of pushing bettors towards illegal operators.",
+      "US.- The NBA has instructed its authorised sportsbook partners to stop offering several types of bets for the 2026-27 season, including parlays built around multiple statistics for the same player . The restrictions, detailed in a league memo distributed to operators on Friday, also cover bets on the opening tip winner, players missing specific shots and under wagers on players expected to play fewer than 12 minutes.",
+      "The NBA can impose restrictions on markets offered by its authorised operators through its commercial agreements. The league estimates those partners account for more than 99 per cent of the US sports betting market. It said the measures aim to restrain betting markets that could be exploited without pushing customers towards illegal operators.",
+      "“There’s a balance between ensuring that we are removing problematic bet types but also ensuring that we don’t just move activity into the illegal market,” NBA executive vice president Scott Kaufman-Ross told ESPN. “And where we landed right now, we think, is the right balance of those two objectives.”",
+      "The NBA said it considered the broader betting landscape, including prediction markets, when setting the restrictions. However, it has not announced formal partnerships with prediction market operators, and Kaufman-Ross acknowledged that enforcing the rules on those platforms could be more difficult without agreements in place.",
+      "See also: Study finds young adults view sports betting as socially acceptable"
+    ]
+  }
+}

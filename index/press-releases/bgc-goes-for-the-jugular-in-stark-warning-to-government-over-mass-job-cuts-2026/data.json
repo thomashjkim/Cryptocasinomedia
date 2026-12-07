@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/data.json",
+  "title": "BGC goes for the jugular in stark warning to government over mass job cuts — CryptoCasinoMedia",
+  "description": "The Betting and Gaming Council (BGC) has made a direct warning to the UK government about the loss of thousands of jobs, should Machine Games Duty (MGD) rise to 40%. In the BGC’s latest statement, the wording is cutthroat from the off, stating that “thousands ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/A-UK-Grosvenor-Casino-closing.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BGC goes for the jugular in stark warning to government over mass job cuts",
+        "description": "The Betting and Gaming Council (BGC) has made a direct warning to the UK government about the loss of thousands of jobs, should Machine Games Duty (MGD) rise to 40%. In the BGC’s latest statement, the wording is cutthroat from the off, stating that “thousands ",
+        "datePublished": "2026-10-12T13:20:46Z",
+        "dateModified": "2026-10-12T13:20:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/A-UK-Grosvenor-Casino-closing.jpg?v=3",
+          "caption": "BGC goes for the jugular in stark warning to government over mass job cuts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Betting and Gaming Council (BGC) has made a direct warning to the UK government about the loss of thousands of jobs, should Machine Games Duty (MGD) rise to 40%. In the BGC’s latest statement , the wording is cutthroat from the off, stating that “thousands of casino workers face losing their jobs and venues across Britain could close for good if the Chancellor presses ahead with a fresh tax raid”. It comes off the back of rumours that Chancellor John Healey is pondering doubling the three levels of MGD in his inaugural Autumn Budget , which is set to be announced in just over two weeks time. Up to 3,800 jobs would be put at risk should this occur, the BGC has said. In prior warnings regarding tax hikes, much of the BGC’s focus has been on warning the government that they could lead players towards the black market. Granted, the physical illegal gambling market is of a much smaller scale in the UK compared to the online one, but there is no mention of pushing players towards unlicensed operators at all.",
+        "dateline": "2026-10-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Betting and Gaming Council (BGC) has made a direct warning to the UK government about the loss of thousands of jobs, should Machine Games Duty (MGD) rise to 40%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the BGC’s latest statement , the wording is cutthroat from the off, stating that “thousands of casino workers face losing their jobs and venues across Britain could close for good if the Chancellor presses ahead with a fresh tax raid”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BGC goes for the jugular in stark warning to government over mass job cuts",
+            "item": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-95087349",
+    "slug": "bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026",
+    "title": "BGC goes for the jugular in stark warning to government over mass job cuts",
+    "publishedAt": "2026-10-12T13:20:46Z",
+    "modifiedAt": "2026-10-12T13:20:46Z",
+    "dateline": "2026-10-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/10/12/bgc-warns-of-mgd-rise/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/A-UK-Grosvenor-Casino-closing.jpg?v=3",
+    "excerpt": "The Betting and Gaming Council (BGC) has made a direct warning to the UK government about the loss of thousands of jobs, should Machine Games Duty (MGD) rise to 40%. In the BGC’s latest statement, the wording is cutthroat from the off, stating that “thousands ",
+    "lede": "The Betting and Gaming Council (BGC) has made a direct warning to the UK government about the loss of thousands of jobs, should Machine Games Duty (MGD) rise to 40%.",
+    "body": [
+      "The Betting and Gaming Council (BGC) has made a direct warning to the UK government about the loss of thousands of jobs, should Machine Games Duty (MGD) rise to 40%.",
+      "In the BGC’s latest statement , the wording is cutthroat from the off, stating that “thousands of casino workers face losing their jobs and venues across Britain could close for good if the Chancellor presses ahead with a fresh tax raid”.",
+      "It comes off the back of rumours that Chancellor John Healey is pondering doubling the three levels of MGD in his inaugural Autumn Budget , which is set to be announced in just over two weeks time.",
+      "Up to 3,800 jobs would be put at risk should this occur, the BGC has said.",
+      "In prior warnings regarding tax hikes, much of the BGC’s focus has been on warning the government that they could lead players towards the black market.",
+      "Granted, the physical illegal gambling market is of a much smaller scale in the UK compared to the online one, but there is no mention of pushing players towards unlicensed operators at all."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-states-left-us43m-in-problem-gambling-funds-unspent-despite-rise-in-demand-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-states-left-us43m-in-problem-gambling-funds-unspent-despite-rise-in-demand-2026/data.json",
+  "title": "US states left US$43m in problem gambling funds unspent despite rise in demand — CryptoCasinoMedia",
+  "description": "Procurement delays and staff shortages left prevention, treatment and helpline money unused.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/49425ea2-ea5f-4672-a952-cc3a57cef879.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-states-left-us43m-in-problem-gambling-funds-unspent-despite-rise-in-demand-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US states left US$43m in problem gambling funds unspent despite rise in demand",
+        "description": "Procurement delays and staff shortages left prevention, treatment and helpline money unused.",
+        "datePublished": "2026-10-14T09:10:25Z",
+        "dateModified": "2026-10-14T09:10:25Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-states-left-us43m-in-problem-gambling-funds-unspent-despite-rise-in-demand-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/49425ea2-ea5f-4672-a952-cc3a57cef879.jpg?v=3",
+          "caption": "US states left US$43m in problem gambling funds unspent despite rise in demand",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Procurement delays and staff shortages left prevention, treatment and helpline money unused. U.S.- The National Council on Problem Gambling (NCPG) has warned that nearly half of the US states that reported their spending on problem gambling services used less than their allocated budgets in fiscal year 2025. That’s according to a July report by the National Association of Administrators for Disordered Gambling Services (NAADGS). While states allocated a combined US$188m, they spent only US$145m, leaving a gap of around US$43m. The report attributes the gap largely to administrative and operational barriers, including procurement delays, slow contracting processes, staff shortages and funding arriving too late in the fiscal year . The report warns that underspending should not be interpreted as evidence of low demand. Instead but a lack of the infrastructure and workforce needed to put allocated funds to use. Nearly 48 per cent of reporting states spent at least 5 per cent below their allocations, while only 2 per cent exceeded their budgets. The NAADGS report cautions that repeated underspending can also shape future budget decisions. Legislators may interpret unspent funds as evidence that the money was unnecessary, rather than recognising the staffing and administrative barriers preventing its use. The District of Columbia shows the potential consequences. Its dedicated problem gambling budget went unspent for several years before being eliminated in FY2024 . The Department of Behavioral Health continues to provide treatment, but doubt has been cast on the extent of those services. Without dedicated funding, , the city has limited capacity to expand treatment, train clinicians, support peer-recovery programmes or promote government services, the report says. Unlike substance use and alcohol use disorders, gambling disorder has no dedicated federal agency responsible for funding, coordinating and overseeing services. The NCPG also highlighted the absence of a national monitoring system comparable to the National Survey on Drug Use and Health, as well as a consistent workforce development pipeline.",
+        "dateline": "2026-10-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Procurement delays and staff shortages left prevention, treatment and helpline money unused."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The National Council on Problem Gambling (NCPG) has warned that nearly half of the US states that reported their spending on problem gambling services used less than their allocated budgets in fiscal year 2025. That’s according to a July report by the National Association of Administrators for Disordered Gambling Services (NAADGS). While states allocated a combined US$188m, they spent only US$145m, leaving a gap of around US$43m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US states left US$43m in problem gambling funds unspent despite rise in demand",
+            "item": "https://cryptocasinomedia.com/press-releases/us-states-left-us43m-in-problem-gambling-funds-unspent-despite-rise-in-demand-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63128361",
+    "slug": "us-states-left-us43m-in-problem-gambling-funds-unspent-despite-rise-in-demand-2026",
+    "title": "US states left US$43m in problem gambling funds unspent despite rise in demand",
+    "publishedAt": "2026-10-14T09:10:25Z",
+    "modifiedAt": "2026-10-14T09:10:25Z",
+    "dateline": "2026-10-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/problem-gambling-funding-underspending-states",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/49425ea2-ea5f-4672-a952-cc3a57cef879.jpg?v=3",
+    "excerpt": "Procurement delays and staff shortages left prevention, treatment and helpline money unused.",
+    "lede": "Procurement delays and staff shortages left prevention, treatment and helpline money unused.",
+    "body": [
+      "Procurement delays and staff shortages left prevention, treatment and helpline money unused.",
+      "U.S.- The National Council on Problem Gambling (NCPG) has warned that nearly half of the US states that reported their spending on problem gambling services used less than their allocated budgets in fiscal year 2025. That’s according to a July report by the National Association of Administrators for Disordered Gambling Services (NAADGS). While states allocated a combined US$188m, they spent only US$145m, leaving a gap of around US$43m.",
+      "The report attributes the gap largely to administrative and operational barriers, including procurement delays, slow contracting processes, staff shortages and funding arriving too late in the fiscal year . The report warns that underspending should not be interpreted as evidence of low demand. Instead but a lack of the infrastructure and workforce needed to put allocated funds to use. Nearly 48 per cent of reporting states spent at least 5 per cent below their allocations, while only 2 per cent exceeded their budgets.",
+      "The NAADGS report cautions that repeated underspending can also shape future budget decisions. Legislators may interpret unspent funds as evidence that the money was unnecessary, rather than recognising the staffing and administrative barriers preventing its use.",
+      "The District of Columbia shows the potential consequences. Its dedicated problem gambling budget went unspent for several years before being eliminated in FY2024 . The Department of Behavioral Health continues to provide treatment, but doubt has been cast on the extent of those services. Without dedicated funding, , the city has limited capacity to expand treatment, train clinicians, support peer-recovery programmes or promote government services, the report says.",
+      "Unlike substance use and alcohol use disorders, gambling disorder has no dedicated federal agency responsible for funding, coordinating and overseeing services. The NCPG also highlighted the absence of a national monitoring system comparable to the National Survey on Drug Use and Health, as well as a consistent workforce development pipeline."
+    ]
+  }
+}

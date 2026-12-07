@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/data.json",
+  "title": "Altenar to highlight flexible sportsbook solutions at SBC Summit Lisbon 2026 — CryptoCasinoMedia",
+  "description": "Altenar prepares to present its adaptable sportsbook solutions and executive insights in Lisbon, highlighting technology tailored for operator growth across regulated markets.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/PR_Dinos_Stranomitis_SBC_Lisbon_1200x800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Altenar to highlight flexible sportsbook solutions at SBC Summit Lisbon 2026",
+        "description": "Altenar prepares to present its adaptable sportsbook solutions and executive insights in Lisbon, highlighting technology tailored for operator growth across regulated markets.",
+        "datePublished": "2026-09-25T11:48:16Z",
+        "dateModified": "2026-09-25T11:48:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/PR_Dinos_Stranomitis_SBC_Lisbon_1200x800.jpg?v=3",
+          "caption": "Altenar to highlight flexible sportsbook solutions at SBC Summit Lisbon 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Altenar prepares to present its adaptable sportsbook solutions and executive insights in Lisbon, highlighting technology tailored for operator growth across regulated markets. Press release.- Altenar will join the global betting and gaming community at SBC Summit 2026 Lisbon , where it will highlight its flexible sportsbook technology and solutions designed to support operator growth across diverse regulated markets. SBC Summit 2026 is set to bring together 40,000 industry professionals, with 800+ exhibitors and 600+ speakers representing markets and disciplines from across the global gaming ecosystem. Altenar’s high-performance sportsbook is designed to enable scalable growth through strong trading, proven stability, flexible architecture and rapid delivery. At SBC Summit, the company will demonstrate how its technology can help operators adapt their sportsbook offering to local market requirements while maintaining the flexibility needed to compete in increasingly complex environments. Dinos Stranomitis , COO at Altenar, will also take to the SBC Summit Super Stage on Wednesday, September 30, at 11 am, joining the Super CEO Panel: The Industry Speaks . The panel will bring together senior industry leaders to debate key questions around the role of technology in the gambling industry, from AI and innovation to regulation and the future of betting.",
+        "dateline": "2026-09-25 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Altenar prepares to present its adaptable sportsbook solutions and executive insights in Lisbon, highlighting technology tailored for operator growth across regulated markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Altenar will join the global betting and gaming community at SBC Summit 2026 Lisbon , where it will highlight its flexible sportsbook technology and solutions designed to support operator growth across diverse regulated markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Altenar to highlight flexible sportsbook solutions at SBC Summit Lisbon 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3637064",
+    "slug": "altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026",
+    "title": "Altenar to highlight flexible sportsbook solutions at SBC Summit Lisbon 2026",
+    "publishedAt": "2026-09-25T11:48:16Z",
+    "modifiedAt": "2026-09-25T11:48:16Z",
+    "dateline": "2026-09-25 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/PR_Dinos_Stranomitis_SBC_Lisbon_1200x800.jpg?v=3",
+    "excerpt": "Altenar prepares to present its adaptable sportsbook solutions and executive insights in Lisbon, highlighting technology tailored for operator growth across regulated markets.",
+    "lede": "Altenar prepares to present its adaptable sportsbook solutions and executive insights in Lisbon, highlighting technology tailored for operator growth across regulated markets.",
+    "body": [
+      "Altenar prepares to present its adaptable sportsbook solutions and executive insights in Lisbon, highlighting technology tailored for operator growth across regulated markets.",
+      "Press release.- Altenar will join the global betting and gaming community at SBC Summit 2026 Lisbon , where it will highlight its flexible sportsbook technology and solutions designed to support operator growth across diverse regulated markets.",
+      "SBC Summit 2026 is set to bring together 40,000 industry professionals, with 800+ exhibitors and 600+ speakers representing markets and disciplines from across the global gaming ecosystem.",
+      "Altenar’s high-performance sportsbook is designed to enable scalable growth through strong trading, proven stability, flexible architecture and rapid delivery.",
+      "At SBC Summit, the company will demonstrate how its technology can help operators adapt their sportsbook offering to local market requirements while maintaining the flexibility needed to compete in increasingly complex environments.",
+      "Dinos Stranomitis , COO at Altenar, will also take to the SBC Summit Super Stage on Wednesday, September 30, at 11 am, joining the Super CEO Panel: The Industry Speaks . The panel will bring together senior industry leaders to debate key questions around the role of technology in the gambling industry, from AI and innovation to regulation and the future of betting."
+    ]
+  }
+}

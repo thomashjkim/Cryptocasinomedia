@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gr8tech-shares-the-trends-shaping-igaming-in-2027-after-sigma-world-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-shares-the-trends-shaping-igaming-in-2027-after-sigma-world-2026/data.json",
+  "title": "GR8_TECH shares the trends shaping igaming in 2027 after SiGMA World — CryptoCasinoMedia",
+  "description": "Sergey Ghazaryan says AI, speed and personalisation will define the next phase of igaming, as operators shift focus from acquisition to retention.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/3x2-GR8_TECH-Shares-the-Trends-Shaping-iGaming-in-2027-following-SiGMA-World.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gr8tech-shares-the-trends-shaping-igaming-in-2027-after-sigma-world-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GR8_TECH shares the trends shaping igaming in 2027 after SiGMA World",
+        "description": "Sergey Ghazaryan says AI, speed and personalisation will define the next phase of igaming, as operators shift focus from acquisition to retention.",
+        "datePublished": "2026-11-10T11:13:31Z",
+        "dateModified": "2026-11-10T11:13:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gr8tech-shares-the-trends-shaping-igaming-in-2027-after-sigma-world-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/3x2-GR8_TECH-Shares-the-Trends-Shaping-iGaming-in-2027-following-SiGMA-World.jpg?v=3",
+          "caption": "GR8_TECH shares the trends shaping igaming in 2027 after SiGMA World",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Sergey Ghazaryan says AI, speed and personalisation will define the next phase of igaming, as operators shift focus from acquisition to retention. Press release.- GR8_TECH wrapped up SiGMA World 2026 in Rome with insights into what changed across igaming this year and what operators should prepare for next. Across conversations with operators, partners and industry experts, the same themes kept coming back: AI is making technology cheaper and easier to build, speed is becoming a basic requirement, and competition is shifting towards personalisation, retention and execution. Sergey Ghazaryan , CRO at GR8_TECH, said: “It was a very productive few days for us in Rome. We had strong conversations with operators, got a sense of what the industry is prioritising for 2027, and came away with plenty to build on. “With SiGMA World moving to May next year, we won’t have to wait long to continue those conversations. See you back in Rome.” One of the biggest changes was the economics of software. Solutions that once required large teams and major investment can increasingly be built by much smaller teams; in some cases, a full platform can now be developed by five people. The value of tech increasingly comes from what software alone can’t provide: market knowledge, strong ideas, execution, operational expertise and the ability to translate technology into better business outcomes.",
+        "dateline": "2026-11-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sergey Ghazaryan says AI, speed and personalisation will define the next phase of igaming, as operators shift focus from acquisition to retention."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- GR8_TECH wrapped up SiGMA World 2026 in Rome with insights into what changed across igaming this year and what operators should prepare for next. Across conversations with operators, partners and industry experts, the same themes kept coming back: AI is making technology cheaper and easier to build, speed is becoming a basic requirement, and competition is shifting towards personalisation, retention and execution."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GR8_TECH shares the trends shaping igaming in 2027 after SiGMA World",
+            "item": "https://cryptocasinomedia.com/press-releases/gr8tech-shares-the-trends-shaping-igaming-in-2027-after-sigma-world-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35226120",
+    "slug": "gr8tech-shares-the-trends-shaping-igaming-in-2027-after-sigma-world-2026",
+    "title": "GR8_TECH shares the trends shaping igaming in 2027 after SiGMA World",
+    "publishedAt": "2026-11-10T11:13:31Z",
+    "modifiedAt": "2026-11-10T11:13:31Z",
+    "dateline": "2026-11-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/gr8-tech-igaming-trends-2027",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/3x2-GR8_TECH-Shares-the-Trends-Shaping-iGaming-in-2027-following-SiGMA-World.jpg?v=3",
+    "excerpt": "Sergey Ghazaryan says AI, speed and personalisation will define the next phase of igaming, as operators shift focus from acquisition to retention.",
+    "lede": "Sergey Ghazaryan says AI, speed and personalisation will define the next phase of igaming, as operators shift focus from acquisition to retention.",
+    "body": [
+      "Sergey Ghazaryan says AI, speed and personalisation will define the next phase of igaming, as operators shift focus from acquisition to retention.",
+      "Press release.- GR8_TECH wrapped up SiGMA World 2026 in Rome with insights into what changed across igaming this year and what operators should prepare for next. Across conversations with operators, partners and industry experts, the same themes kept coming back: AI is making technology cheaper and easier to build, speed is becoming a basic requirement, and competition is shifting towards personalisation, retention and execution.",
+      "Sergey Ghazaryan , CRO at GR8_TECH, said: “It was a very productive few days for us in Rome. We had strong conversations with operators, got a sense of what the industry is prioritising for 2027, and came away with plenty to build on.",
+      "“With SiGMA World moving to May next year, we won’t have to wait long to continue those conversations. See you back in Rome.”",
+      "One of the biggest changes was the economics of software. Solutions that once required large teams and major investment can increasingly be built by much smaller teams; in some cases, a full platform can now be developed by five people.",
+      "The value of tech increasingly comes from what software alone can’t provide: market knowledge, strong ideas, execution, operational expertise and the ability to translate technology into better business outcomes."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/igb-lve-is-coming-home-to-amsterdam-with-evolved-and-improved-format-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/igb-lve-is-coming-home-to-amsterdam-with-evolved-and-improved-format-2026/data.json",
+  "title": "iGB L!VE is coming home to Amsterdam with evolved and improved format — CryptoCasinoMedia",
+  "description": "The igaming event is heading back to its original home for a more intimate and commercially driven format.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/iGB-LVE-2027.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/igb-lve-is-coming-home-to-amsterdam-with-evolved-and-improved-format-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "iGB L!VE is coming home to Amsterdam with evolved and improved format",
+        "description": "The igaming event is heading back to its original home for a more intimate and commercially driven format.",
+        "datePublished": "2026-11-03T13:24:32Z",
+        "dateModified": "2026-11-03T13:24:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/igb-lve-is-coming-home-to-amsterdam-with-evolved-and-improved-format-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/iGB-LVE-2027.jpg?v=3",
+          "caption": "iGB L!VE is coming home to Amsterdam with evolved and improved format",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The igaming event is heading back to its original home for a more intimate and commercially driven format. Press release.- Renowned industry show iGB L!VE will return to its home in Amsterdam in 2027 , following industry feedback and a shared vision to deliver a sharper, more focused, and deeply intimate gathering, built around real commercial outcomes. Driven by open dialogue with operators, affiliates, and technology partners, iGB L!VE 2.0 will be a complete, purpose-built evolution rather than just a venue change. The upgraded show model strips away standard trade show noise to prioritise buyer quality, executive density, and meaningful, closed-door deal-making , and is a direct response to the feedback of those who build, power, and scale the global industry every day. Supported by leading industry ambassadors, iGB L!VE will pair high-level strategic exchange with tailored peer-to-peer networking across Amsterdam’s iconic backdrop. From hyper-localised online casino content and sports betting tech to advanced SEO strategies, automated compliance, and premium CPA/RevShare deals, the event that is built specifically for senior-level operators, high-volume traffic drivers, and tier-one B2B suppliers will unify the entire igaming ecosystem under one roof.",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The igaming event is heading back to its original home for a more intimate and commercially driven format."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Renowned industry show iGB L!VE will return to its home in Amsterdam in 2027 , following industry feedback and a shared vision to deliver a sharper, more focused, and deeply intimate gathering, built around real commercial outcomes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "iGB L!VE is coming home to Amsterdam with evolved and improved format",
+            "item": "https://cryptocasinomedia.com/press-releases/igb-lve-is-coming-home-to-amsterdam-with-evolved-and-improved-format-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12665590",
+    "slug": "igb-lve-is-coming-home-to-amsterdam-with-evolved-and-improved-format-2026",
+    "title": "iGB L!VE is coming home to Amsterdam with evolved and improved format",
+    "publishedAt": "2026-11-03T13:24:32Z",
+    "modifiedAt": "2026-11-03T13:24:32Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/igb-live-returns-amsterdam-2027",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/iGB-LVE-2027.jpg?v=3",
+    "excerpt": "The igaming event is heading back to its original home for a more intimate and commercially driven format.",
+    "lede": "The igaming event is heading back to its original home for a more intimate and commercially driven format.",
+    "body": [
+      "The igaming event is heading back to its original home for a more intimate and commercially driven format.",
+      "Press release.- Renowned industry show iGB L!VE will return to its home in Amsterdam in 2027 , following industry feedback and a shared vision to deliver a sharper, more focused, and deeply intimate gathering, built around real commercial outcomes.",
+      "Driven by open dialogue with operators, affiliates, and technology partners, iGB L!VE 2.0 will be a complete, purpose-built evolution rather than just a venue change.",
+      "The upgraded show model strips away standard trade show noise to prioritise buyer quality, executive density, and meaningful, closed-door deal-making , and is a direct response to the feedback of those who build, power, and scale the global industry every day.",
+      "Supported by leading industry ambassadors, iGB L!VE will pair high-level strategic exchange with tailored peer-to-peer networking across Amsterdam’s iconic backdrop.",
+      "From hyper-localised online casino content and sports betting tech to advanced SEO strategies, automated compliance, and premium CPA/RevShare deals, the event that is built specifically for senior-level operators, high-volume traffic drivers, and tier-one B2B suppliers will unify the entire igaming ecosystem under one roof."
+    ]
+  }
+}

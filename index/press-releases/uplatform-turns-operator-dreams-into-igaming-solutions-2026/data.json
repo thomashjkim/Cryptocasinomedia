@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uplatform-turns-operator-dreams-into-igaming-solutions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uplatform-turns-operator-dreams-into-igaming-solutions-2026/data.json",
+  "title": "Uplatform turns operator dreams into igaming solutions — CryptoCasinoMedia",
+  "description": "Uplatform used its SBC Summit stand to connect operators’ expansion plans with its platform, sportsbook and casino technology.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/What-Operators-Dream-Of-And-How-Uplatform-Delivers_1200x800-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uplatform-turns-operator-dreams-into-igaming-solutions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Uplatform turns operator dreams into igaming solutions",
+        "description": "Uplatform used its SBC Summit stand to connect operators’ expansion plans with its platform, sportsbook and casino technology.",
+        "datePublished": "2026-10-08T15:53:11Z",
+        "dateModified": "2026-10-08T15:53:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uplatform-turns-operator-dreams-into-igaming-solutions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/What-Operators-Dream-Of-And-How-Uplatform-Delivers_1200x800-1.jpg?v=3",
+          "caption": "Uplatform turns operator dreams into igaming solutions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Uplatform used its SBC Summit stand to connect operators’ expansion plans with its platform, sportsbook and casino technology. Press release.- A dream can have an address. At SBC Summit 2026 in Lisbon, Uplatform ’s was Stand D215, Hall 4. You could recognise it by the purple, the candy floss and the visitors pausing to capture all of it. From 29 September to 1 October, the company’s “Your Dreams. Our Platform” campaign took the shape of a place people could step into. The idea carried through the design and the details, inviting attendees to enjoy themselves while thinking about what they wanted their businesses to become. The stand caught attention across the exhibition floor. Visitors stopped for photographs and videos, finding their own ways to record the experience. Candy floss became an attraction in its own right, while the bar gave people a chance to enjoy a drink and spend time in the space. There was a steady flow of visitors throughout the event. For anyone ready to leave a small part of the afternoon to chance, the Wheel of Fortune was waiting. It drew strong participation and registrations as visitors tried their luck. A giant dice game brought another point of interest, and the activities gave attendees something to join in with as they explored the stand. The slippers deserve a mention of their own. Among Uplatform’s merchandise, they attracted particular attention and positive feedback. They also fitted the dream rather well: a practical little souvenir from a stand devoted to imagining something bigger.",
+        "dateline": "2026-10-08 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Uplatform used its SBC Summit stand to connect operators’ expansion plans with its platform, sportsbook and casino technology."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- A dream can have an address. At SBC Summit 2026 in Lisbon, Uplatform ’s was Stand D215, Hall 4. You could recognise it by the purple, the candy floss and the visitors pausing to capture all of it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Uplatform turns operator dreams into igaming solutions",
+            "item": "https://cryptocasinomedia.com/press-releases/uplatform-turns-operator-dreams-into-igaming-solutions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86335078",
+    "slug": "uplatform-turns-operator-dreams-into-igaming-solutions-2026",
+    "title": "Uplatform turns operator dreams into igaming solutions",
+    "publishedAt": "2026-10-08T15:53:11Z",
+    "modifiedAt": "2026-10-08T15:53:11Z",
+    "dateline": "2026-10-08 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/uplatform-sbc-summit-igaming-solutions",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/What-Operators-Dream-Of-And-How-Uplatform-Delivers_1200x800-1.jpg?v=3",
+    "excerpt": "Uplatform used its SBC Summit stand to connect operators’ expansion plans with its platform, sportsbook and casino technology.",
+    "lede": "Uplatform used its SBC Summit stand to connect operators’ expansion plans with its platform, sportsbook and casino technology.",
+    "body": [
+      "Uplatform used its SBC Summit stand to connect operators’ expansion plans with its platform, sportsbook and casino technology.",
+      "Press release.- A dream can have an address. At SBC Summit 2026 in Lisbon, Uplatform ’s was Stand D215, Hall 4. You could recognise it by the purple, the candy floss and the visitors pausing to capture all of it.",
+      "From 29 September to 1 October, the company’s “Your Dreams. Our Platform” campaign took the shape of a place people could step into. The idea carried through the design and the details, inviting attendees to enjoy themselves while thinking about what they wanted their businesses to become.",
+      "The stand caught attention across the exhibition floor. Visitors stopped for photographs and videos, finding their own ways to record the experience. Candy floss became an attraction in its own right, while the bar gave people a chance to enjoy a drink and spend time in the space. There was a steady flow of visitors throughout the event.",
+      "For anyone ready to leave a small part of the afternoon to chance, the Wheel of Fortune was waiting. It drew strong participation and registrations as visitors tried their luck. A giant dice game brought another point of interest, and the activities gave attendees something to join in with as they explored the stand.",
+      "The slippers deserve a mention of their own. Among Uplatform’s merchandise, they attracted particular attention and positive feedback. They also fitted the dream rather well: a practical little souvenir from a stand devoted to imagining something bigger."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/data.json",
+  "title": "EGBA welcomes Super on its Board of Directors — CryptoCasinoMedia",
+  "description": "Romanian gambling international Super Technologies (Super) has taken a seat at the European Gaming and Betting Association’s (EGBA) Board of Directors. This comes as a natural progression for Super, since Super – operator of SuperBet – joined EGBA as a member ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/09/SuperBet.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGBA welcomes Super on its Board of Directors",
+        "description": "Romanian gambling international Super Technologies (Super) has taken a seat at the European Gaming and Betting Association’s (EGBA) Board of Directors. This comes as a natural progression for Super, since Super – operator of SuperBet – joined EGBA as a member ",
+        "datePublished": "2026-07-17T11:02:31Z",
+        "dateModified": "2026-07-17T11:02:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/09/SuperBet.jpg?v=3",
+          "caption": "EGBA welcomes Super on its Board of Directors",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Romanian gambling international Super Technologies (Super) has taken a seat at the European Gaming and Betting Association ’s (EGBA) Board of Directors. This comes as a natural progression for Super, since Super – operator of SuperBet – joined EGBA as a member back in October 2024, strengthening the association’s European representation. Maarten Haijer , Secretary General of EGBA, said: “Since joining EGBA, Super has been an active and committed member, and we’re delighted to welcome them to our Board. Their perspective and market expertise will be a valuable addition as we continue to promote high industry standards and a safe, competitive and well-regulated online gambling environment in Europe.” When it first joined , the company made full commitment to supporting EGBA’s work towards progressing pan-European responsible gambling initiatives, safer gambling advertising, and creating guidelines for the then-newly implemented EU-wide anti-money laundering rules. Super will now take this commitment to the next level with its seat on EGBA’s Board of Directors, with both organisations advancing their vision for improved industry standards and fairer gambling regulations across Europe. Adding additional context to the news, Borut Petek , Chief Global Affairs Officer at Super, said: “Joining the EGBA Board is an important milestone for Super. More importantly, it reflects our belief that a strong and trusted industry can only thrive within a robust and well-functioning regulatory framework.",
+        "dateline": "2026-07-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Romanian gambling international Super Technologies (Super) has taken a seat at the European Gaming and Betting Association ’s (EGBA) Board of Directors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This comes as a natural progression for Super, since Super – operator of SuperBet – joined EGBA as a member back in October 2024, strengthening the association’s European representation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGBA welcomes Super on its Board of Directors",
+            "item": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99363754",
+    "slug": "egba-welcomes-super-on-its-board-of-directors-2026",
+    "title": "EGBA welcomes Super on its Board of Directors",
+    "publishedAt": "2026-07-17T11:02:31Z",
+    "modifiedAt": "2026-07-17T11:02:31Z",
+    "dateline": "2026-07-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/17/super-egba/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/09/SuperBet.jpg?v=3",
+    "excerpt": "Romanian gambling international Super Technologies (Super) has taken a seat at the European Gaming and Betting Association’s (EGBA) Board of Directors. This comes as a natural progression for Super, since Super – operator of SuperBet – joined EGBA as a member ",
+    "lede": "Romanian gambling international Super Technologies (Super) has taken a seat at the European Gaming and Betting Association ’s (EGBA) Board of Directors.",
+    "body": [
+      "Romanian gambling international Super Technologies (Super) has taken a seat at the European Gaming and Betting Association ’s (EGBA) Board of Directors.",
+      "This comes as a natural progression for Super, since Super – operator of SuperBet – joined EGBA as a member back in October 2024, strengthening the association’s European representation.",
+      "Maarten Haijer , Secretary General of EGBA, said: “Since joining EGBA, Super has been an active and committed member, and we’re delighted to welcome them to our Board. Their perspective and market expertise will be a valuable addition as we continue to promote high industry standards and a safe, competitive and well-regulated online gambling environment in Europe.”",
+      "When it first joined , the company made full commitment to supporting EGBA’s work towards progressing pan-European responsible gambling initiatives, safer gambling advertising, and creating guidelines for the then-newly implemented EU-wide anti-money laundering rules.",
+      "Super will now take this commitment to the next level with its seat on EGBA’s Board of Directors, with both organisations advancing their vision for improved industry standards and fairer gambling regulations across Europe.",
+      "Adding additional context to the news, Borut Petek , Chief Global Affairs Officer at Super, said: “Joining the EGBA Board is an important milestone for Super. More importantly, it reflects our belief that a strong and trusted industry can only thrive within a robust and well-functioning regulatory framework."
+    ]
+  }
+}

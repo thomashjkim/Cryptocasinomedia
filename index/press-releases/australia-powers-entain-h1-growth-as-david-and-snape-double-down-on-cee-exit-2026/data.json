@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/australia-powers-entain-h1-growth-as-david-and-snape-double-down-on-cee-exit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/australia-powers-entain-h1-growth-as-david-and-snape-double-down-on-cee-exit-2026/data.json",
+  "title": "Australia powers Entain H1 growth as David and Snape double down on CEE exit — CryptoCasinoMedia",
+  "description": "CEO Stella David and Michael Snape highlighted the CEE exit as an opportunity to de-lever, unlock and return capital to shareholders.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/04/Stella-David-e1745908394797.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/australia-powers-entain-h1-growth-as-david-and-snape-double-down-on-cee-exit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Australia powers Entain H1 growth as David and Snape double down on CEE exit",
+        "description": "CEO Stella David and Michael Snape highlighted the CEE exit as an opportunity to de-lever, unlock and return capital to shareholders.",
+        "datePublished": "2026-08-13T12:03:55Z",
+        "dateModified": "2026-08-13T12:03:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/australia-powers-entain-h1-growth-as-david-and-snape-double-down-on-cee-exit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/04/Stella-David-e1745908394797.jpg?v=3",
+          "caption": "Australia powers Entain H1 growth as David and Snape double down on CEE exit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Entain’s Australian business was highlighted as a standout growth driver during the operator’s H1 earnings call on Thursday, as online revenue for the region ticked up 13% year-on-year on a constant currency basis. Its New Zealand revenue was also up 21% in H1. Entain CEO Stella David and new CFO Michael Snape said the operator had experienced market share gains in Australia due to a number of measures taken across the business, including enhancing its bet builder offering and native apps. It launched its sports-first digital Betcha brand in New Zealand in August 2024 to complement its TAB racing betting partnership in the region. A new Australia and NZ CEO was appointed to the company in August 2025, with Andrew Vouris bringing 17 years of local gambling sector experience to the firm. David told analysts on Thursday: “If you take Australia, we’re in healthy, double-digit growth because of changes that we’ve made to the way that we operate. So we think that is sustainable based on good inputs, focusing on more broad sports, a less exclusive focus on racing, for example, streamlining the way that we operate, focusing in on the things that really move the dial.",
+        "dateline": "2026-08-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain’s Australian business was highlighted as a standout growth driver during the operator’s H1 earnings call on Thursday, as online revenue for the region ticked up 13% year-on-year on a constant currency basis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entain CEO Stella David and new CFO Michael Snape said the operator had experienced market share gains in Australia due to a number of measures taken across the business, including enhancing its bet builder offering and native apps."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Australia powers Entain H1 growth as David and Snape double down on CEE exit",
+            "item": "https://cryptocasinomedia.com/press-releases/australia-powers-entain-h1-growth-as-david-and-snape-double-down-on-cee-exit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89626453",
+    "slug": "australia-powers-entain-h1-growth-as-david-and-snape-double-down-on-cee-exit-2026",
+    "title": "Australia powers Entain H1 growth as David and Snape double down on CEE exit",
+    "publishedAt": "2026-08-13T12:03:55Z",
+    "modifiedAt": "2026-08-13T12:03:55Z",
+    "dateline": "2026-08-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/australia-entain-h1-growth-cee-exit/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/04/Stella-David-e1745908394797.jpg?v=3",
+    "excerpt": "CEO Stella David and Michael Snape highlighted the CEE exit as an opportunity to de-lever, unlock and return capital to shareholders.",
+    "lede": "Entain’s Australian business was highlighted as a standout growth driver during the operator’s H1 earnings call on Thursday, as online revenue for the region ticked up 13% year-on-year on a constant currency basis.",
+    "body": [
+      "Entain’s Australian business was highlighted as a standout growth driver during the operator’s H1 earnings call on Thursday, as online revenue for the region ticked up 13% year-on-year on a constant currency basis.",
+      "Its New Zealand revenue was also up 21% in H1.",
+      "Entain CEO Stella David and new CFO Michael Snape said the operator had experienced market share gains in Australia due to a number of measures taken across the business, including enhancing its bet builder offering and native apps.",
+      "It launched its sports-first digital Betcha brand in New Zealand in August 2024 to complement its TAB racing betting partnership in the region.",
+      "A new Australia and NZ CEO was appointed to the company in August 2025, with Andrew Vouris bringing 17 years of local gambling sector experience to the firm.",
+      "David told analysts on Thursday: “If you take Australia, we’re in healthy, double-digit growth because of changes that we’ve made to the way that we operate. So we think that is sustainable based on good inputs, focusing on more broad sports, a less exclusive focus on racing, for example, streamlining the way that we operate, focusing in on the things that really move the dial."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/data.json",
+  "title": "Codere Online CEO cautious despite 30% revenue rise in Q3 — CryptoCasinoMedia",
+  "description": "Codere Online’s leadership remains cautious of the global challenges facing the gambling industry despite the firm’s significant progress during Q3 2026. The third quarter was a positive one for Codere Online, with the online sportsbook and iGaming group decla",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Aviv-Sher.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Codere Online CEO cautious despite 30% revenue rise in Q3",
+        "description": "Codere Online’s leadership remains cautious of the global challenges facing the gambling industry despite the firm’s significant progress during Q3 2026. The third quarter was a positive one for Codere Online, with the online sportsbook and iGaming group decla",
+        "datePublished": "2026-11-12T16:22:13Z",
+        "dateModified": "2026-11-12T16:22:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Aviv-Sher.jpg?v=3",
+          "caption": "Codere Online CEO cautious despite 30% revenue rise in Q3",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Codere Online ’s leadership remains cautious of the global challenges facing the gambling industry despite the firm’s significant progress during Q3 2026. The third quarter was a positive one for Codere Online, with the online sportsbook and iGaming group declaring a 30% increase in net gaming revenue to €67.1m (£56m). With the business benefiting from the closing stages of the 2026 World Cup during the quarter, Chief Executive Officer, Aviv Sher , emphasised the importance of treating that event “as an anomaly”. Codere Online reaped the rewards of the tournament as adjusted EBITDA increased 45% year-on-year to €4.2m and net income increased to €5.5m (Q3 2025: €1.4m). However, Codere Online’s expectations for the year-end remain tempered. The company has not raised revenue or EBITDA expectations, reiterating respective targets of €255-265m and €20-25m. New regulations in Spain , the firm’s home market, and a slowdown in trading following the World Cup are key reasons behind Codere Online’s cautiousness.",
+        "dateline": "2026-11-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Codere Online ’s leadership remains cautious of the global challenges facing the gambling industry despite the firm’s significant progress during Q3 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The third quarter was a positive one for Codere Online, with the online sportsbook and iGaming group declaring a 30% increase in net gaming revenue to €67.1m (£56m)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Codere Online CEO cautious despite 30% revenue rise in Q3",
+            "item": "https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49037017",
+    "slug": "codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026",
+    "title": "Codere Online CEO cautious despite 30% revenue rise in Q3",
+    "publishedAt": "2026-11-12T16:22:13Z",
+    "modifiedAt": "2026-11-12T16:22:13Z",
+    "dateline": "2026-11-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/11/12/codere-online-q3/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Aviv-Sher.jpg?v=3",
+    "excerpt": "Codere Online’s leadership remains cautious of the global challenges facing the gambling industry despite the firm’s significant progress during Q3 2026. The third quarter was a positive one for Codere Online, with the online sportsbook and iGaming group decla",
+    "lede": "Codere Online ’s leadership remains cautious of the global challenges facing the gambling industry despite the firm’s significant progress during Q3 2026.",
+    "body": [
+      "Codere Online ’s leadership remains cautious of the global challenges facing the gambling industry despite the firm’s significant progress during Q3 2026.",
+      "The third quarter was a positive one for Codere Online, with the online sportsbook and iGaming group declaring a 30% increase in net gaming revenue to €67.1m (£56m).",
+      "With the business benefiting from the closing stages of the 2026 World Cup during the quarter, Chief Executive Officer, Aviv Sher , emphasised the importance of treating that event “as an anomaly”.",
+      "Codere Online reaped the rewards of the tournament as adjusted EBITDA increased 45% year-on-year to €4.2m and net income increased to €5.5m (Q3 2025: €1.4m).",
+      "However, Codere Online’s expectations for the year-end remain tempered. The company has not raised revenue or EBITDA expectations, reiterating respective targets of €255-265m and €20-25m.",
+      "New regulations in Spain , the firm’s home market, and a slowdown in trading following the World Cup are key reasons behind Codere Online’s cautiousness."
+    ]
+  }
+}

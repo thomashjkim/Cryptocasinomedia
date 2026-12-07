@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illinois-gov-pritzker-signs-bill-classifying-gambling-disorder-as-addiction-op-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-gov-pritzker-signs-bill-classifying-gambling-disorder-as-addiction-op-2026/data.json",
+  "title": "Illinois Gov. Pritzker Signs Bill Classifying Gambling Disorder as Addiction, Opening Door to New Treatment Options — CryptoCasinoMedia",
+  "description": "Senate Bill 2749 is lauded by responsible gaming advocates. Illinois Governor J.B. Pritzker has ratified Senate Bill 2749, which recognizes gambling disorder as an addiction under state law. A win for problem gambling advocates, the new classification, effecti",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/jb-pritzker-wikimedia-1200.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illinois-gov-pritzker-signs-bill-classifying-gambling-disorder-as-addiction-op-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illinois Gov. Pritzker Signs Bill Classifying Gambling Disorder as Addiction, Opening Door to New Treatment Options",
+        "description": "Senate Bill 2749 is lauded by responsible gaming advocates. Illinois Governor J.B. Pritzker has ratified Senate Bill 2749, which recognizes gambling disorder as an addiction under state law. A win for problem gambling advocates, the new classification, effecti",
+        "datePublished": "2026-07-28T21:40:06Z",
+        "dateModified": "2026-07-28T21:40:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illinois-gov-pritzker-signs-bill-classifying-gambling-disorder-as-addiction-op-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/jb-pritzker-wikimedia-1200.png?v=3",
+          "caption": "Illinois Gov. Pritzker Signs Bill Classifying Gambling Disorder as Addiction, Opening Door to New Treatment Options",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Senate Bill 2749 is lauded by responsible gaming advocates. Illinois Governor J.B. Pritzker has ratified Senate Bill 2749, which recognizes gambling disorder as an addiction under state law. A win for problem gambling advocates, the new classification, effective immediately upon Pritzker’s signature on July 24, permits more robust state-level problem gambling supports. Practically, Pritzker’s signature allows the Illinois Department of Human Services’ (IDHS) behavioral health division to extend outreach, training, and recovery programs to those affected by gambling harms. The bill’s sponsor, Sen. Julie Morrison , believes the recognition allows the state to assist those negatively impacted by gambling more easily. Per Capital News Illinois (CNI), Morrison said: We see people who have alcohol dependencies, people who have drug addictions. I think we recognize those as disorders, and it’s in statute, and we are providing different granting mechanisms, different ways to help those people across the state. We haven’t done that with gambling, and that’s what this bill is about. It’s just recognizing the fact this is also another addiction disorder, and those people also need the help.” Data from the IDHS indicates roughly 3.8% of adult Illinoisans are considered to have a gambling problem. An additional 7.7% are at risk of eventually developing one.",
+        "dateline": "2026-07-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Senate Bill 2749 is lauded by responsible gaming advocates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Illinois Governor J.B. Pritzker has ratified Senate Bill 2749, which recognizes gambling disorder as an addiction under state law."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illinois Gov. Pritzker Signs Bill Classifying Gambling Disorder as Addiction, Opening Door to New Treatment Options",
+            "item": "https://cryptocasinomedia.com/press-releases/illinois-gov-pritzker-signs-bill-classifying-gambling-disorder-as-addiction-op-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22270378",
+    "slug": "illinois-gov-pritzker-signs-bill-classifying-gambling-disorder-as-addiction-op-2026",
+    "title": "Illinois Gov. Pritzker Signs Bill Classifying Gambling Disorder as Addiction, Opening Door to New Treatment Options",
+    "publishedAt": "2026-07-28T21:40:06Z",
+    "modifiedAt": "2026-07-28T21:40:06Z",
+    "dateline": "2026-07-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/179027/illinois-gov-pritzker-signs-bill-gambling-disorder-addiction",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/jb-pritzker-wikimedia-1200.png?v=3",
+    "excerpt": "Senate Bill 2749 is lauded by responsible gaming advocates. Illinois Governor J.B. Pritzker has ratified Senate Bill 2749, which recognizes gambling disorder as an addiction under state law. A win for problem gambling advocates, the new classification, effecti",
+    "lede": "Senate Bill 2749 is lauded by responsible gaming advocates.",
+    "body": [
+      "Senate Bill 2749 is lauded by responsible gaming advocates.",
+      "Illinois Governor J.B. Pritzker has ratified Senate Bill 2749, which recognizes gambling disorder as an addiction under state law.",
+      "A win for problem gambling advocates, the new classification, effective immediately upon Pritzker’s signature on July 24, permits more robust state-level problem gambling supports. Practically, Pritzker’s signature allows the Illinois Department of Human Services’ (IDHS) behavioral health division to extend outreach, training, and recovery programs to those affected by gambling harms.",
+      "The bill’s sponsor, Sen. Julie Morrison , believes the recognition allows the state to assist those negatively impacted by gambling more easily. Per Capital News Illinois (CNI), Morrison said:",
+      "We see people who have alcohol dependencies, people who have drug addictions. I think we recognize those as disorders, and it’s in statute, and we are providing different granting mechanisms, different ways to help those people across the state. We haven’t done that with gambling, and that’s what this bill is about. It’s just recognizing the fact this is also another addiction disorder, and those people also need the help.”",
+      "Data from the IDHS indicates roughly 3.8% of adult Illinoisans are considered to have a gambling problem. An additional 7.7% are at risk of eventually developing one."
+    ]
+  }
+}

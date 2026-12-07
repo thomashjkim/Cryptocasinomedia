@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illegal-betting-traffic-surges-despite-uk-enforcement-crackdown-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illegal-betting-traffic-surges-despite-uk-enforcement-crackdown-2026/data.json",
+  "title": "Illegal betting traffic surges despite UK enforcement crackdown — CryptoCasinoMedia",
+  "description": "New research suggests black-market betting engagement continues to grow even as regulators intensify disruption efforts.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/07/finance-8037839_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illegal-betting-traffic-surges-despite-uk-enforcement-crackdown-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illegal betting traffic surges despite UK enforcement crackdown",
+        "description": "New research suggests black-market betting engagement continues to grow even as regulators intensify disruption efforts.",
+        "datePublished": "2026-11-09T17:27:57Z",
+        "dateModified": "2026-11-09T17:27:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illegal-betting-traffic-surges-despite-uk-enforcement-crackdown-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/07/finance-8037839_1280.jpg?v=3",
+          "caption": "Illegal betting traffic surges despite UK enforcement crackdown",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "New research suggests black-market betting engagement continues to grow even as regulators intensify disruption efforts. Traffic to illegal betting websites used by British consumers has increased sharply in recent years, according to new research from the International Federation of Horseracing Authorities’ Council on Anti-Illegal Betting and Related Crime. The findings suggest that unlicensed operators continue to attract growing levels of consumer engagement despite increased enforcement activity and regulatory changes affecting the licensed gambling market. UK.- Monthly traffic to unlicensed betting websites used by British consumers surged from 1.8m unique visits in 2022 to more than 25m in 2025 , according to new research published by the International Federation of Horseracing Authorities’ (IFHA) Council on Anti-Illegal Betting and Related Crime. The study examined traffic across more than 300 betting websites used in Britain, covering 74 licensed operators and 227 illegal or unlicensed sites . Its findings suggest the black market has continued to expand despite heightened enforcement activity and a series of regulatory reforms affecting the legal gambling sector. According to the report, illegal operators attracted 19.4 visits for every 100 visits to licensed betting websites during the first seven months of 2026, meaning nearly one in five visits were directed to unlicensed platforms. Engagement levels on those sites have also increased. Between October 2024 and July 2026, average visit duration rose by 32 per cent, climbing from five minutes and 38 seconds to seven minutes and 25 seconds. Over the same period, the average number of pages viewed during each visit increased by 34 per cent, rising from 5.19 to 6.98. The research also tracked 32 illegal and unlicensed operators that offer betting on British horseracing and had been included in an earlier IFHA study. Between January and July 2026, those websites attracted 6.8 visits for every 100 visits to licensed operators, almost seven times higher than the 0.97 ratio recorded in late 2021.",
+        "dateline": "2026-11-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New research suggests black-market betting engagement continues to grow even as regulators intensify disruption efforts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Traffic to illegal betting websites used by British consumers has increased sharply in recent years, according to new research from the International Federation of Horseracing Authorities’ Council on Anti-Illegal Betting and Related Crime. The findings suggest that unlicensed operators continue to attract growing levels of consumer engagement despite increased enforcement activity and regulatory changes affecting the licensed gambling market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illegal betting traffic surges despite UK enforcement crackdown",
+            "item": "https://cryptocasinomedia.com/press-releases/illegal-betting-traffic-surges-despite-uk-enforcement-crackdown-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73703091",
+    "slug": "illegal-betting-traffic-surges-despite-uk-enforcement-crackdown-2026",
+    "title": "Illegal betting traffic surges despite UK enforcement crackdown",
+    "publishedAt": "2026-11-09T17:27:57Z",
+    "modifiedAt": "2026-11-09T17:27:57Z",
+    "dateline": "2026-11-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/illegal-betting-traffic-uk-study",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/07/finance-8037839_1280.jpg?v=3",
+    "excerpt": "New research suggests black-market betting engagement continues to grow even as regulators intensify disruption efforts.",
+    "lede": "New research suggests black-market betting engagement continues to grow even as regulators intensify disruption efforts.",
+    "body": [
+      "New research suggests black-market betting engagement continues to grow even as regulators intensify disruption efforts.",
+      "Traffic to illegal betting websites used by British consumers has increased sharply in recent years, according to new research from the International Federation of Horseracing Authorities’ Council on Anti-Illegal Betting and Related Crime. The findings suggest that unlicensed operators continue to attract growing levels of consumer engagement despite increased enforcement activity and regulatory changes affecting the licensed gambling market.",
+      "UK.- Monthly traffic to unlicensed betting websites used by British consumers surged from 1.8m unique visits in 2022 to more than 25m in 2025 , according to new research published by the International Federation of Horseracing Authorities’ (IFHA) Council on Anti-Illegal Betting and Related Crime.",
+      "The study examined traffic across more than 300 betting websites used in Britain, covering 74 licensed operators and 227 illegal or unlicensed sites . Its findings suggest the black market has continued to expand despite heightened enforcement activity and a series of regulatory reforms affecting the legal gambling sector. According to the report, illegal operators attracted 19.4 visits for every 100 visits to licensed betting websites during the first seven months of 2026, meaning nearly one in five visits were directed to unlicensed platforms.",
+      "Engagement levels on those sites have also increased. Between October 2024 and July 2026, average visit duration rose by 32 per cent, climbing from five minutes and 38 seconds to seven minutes and 25 seconds. Over the same period, the average number of pages viewed during each visit increased by 34 per cent, rising from 5.19 to 6.98.",
+      "The research also tracked 32 illegal and unlicensed operators that offer betting on British horseracing and had been included in an earlier IFHA study. Between January and July 2026, those websites attracted 6.8 visits for every 100 visits to licensed operators, almost seven times higher than the 0.97 ratio recorded in late 2021."
+    ]
+  }
+}

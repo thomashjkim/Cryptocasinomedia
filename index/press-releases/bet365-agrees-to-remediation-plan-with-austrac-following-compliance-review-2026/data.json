@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bet365-agrees-to-remediation-plan-with-austrac-following-compliance-review-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-agrees-to-remediation-plan-with-austrac-following-compliance-review-2026/data.json",
+  "title": "Bet365 agrees to remediation plan with Austrac following compliance review — CryptoCasinoMedia",
+  "description": "Austrac first raised concerns over Bet365’s AML processes in August of 2022 and an external audit was mandated later in the year.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/01/Bet365_Logo.svg_.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bet365-agrees-to-remediation-plan-with-austrac-following-compliance-review-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bet365 agrees to remediation plan with Austrac following compliance review",
+        "description": "Austrac first raised concerns over Bet365’s AML processes in August of 2022 and an external audit was mandated later in the year.",
+        "datePublished": "2026-07-06T13:59:21Z",
+        "dateModified": "2026-07-06T13:59:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bet365-agrees-to-remediation-plan-with-austrac-following-compliance-review-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/01/Bet365_Logo.svg_.png?v=3",
+          "caption": "Bet365 agrees to remediation plan with Austrac following compliance review",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Bet365’s Australian arm, Hillside (Australia New Media) Pty Ltd, has agreed to address identified deficiencies in its anti-money laundering and counter-terrorism financing (AML/CTF) controls, following an investigation by the Australian Transaction Reports and Analysis Centre (Austrac). This will lead to a remediation plan which has been agreed by both parties, Austrac reported last week. The enforceable undertaking , accepted by Austrac’s chief executive Brendan Thomas in early July 2025, follows a compliance assessment and external audits which examined Bet365’s AML/CTF practices, between 1 July 2016 and 2 November 2022. Austrac first raised concerns about the company in August 2022, mandating an external audit by November 2022 . At the time of the audit, Austrac chief executive said: “Corporate bookmakers must have robust systems in place to ensure they can manage and mitigate risks associated with money laundering and terrorism financing. “Businesses without adequate processes in place to manage those risks leave themselves vulnerable to exploitation by criminals.”",
+        "dateline": "2026-07-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bet365’s Australian arm, Hillside (Australia New Media) Pty Ltd, has agreed to address identified deficiencies in its anti-money laundering and counter-terrorism financing (AML/CTF) controls, following an investigation by the Australian Transaction Reports and Analysis Centre (Austrac)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This will lead to a remediation plan which has been agreed by both parties, Austrac reported last week."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bet365 agrees to remediation plan with Austrac following compliance review",
+            "item": "https://cryptocasinomedia.com/press-releases/bet365-agrees-to-remediation-plan-with-austrac-following-compliance-review-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71138037",
+    "slug": "bet365-agrees-to-remediation-plan-with-austrac-following-compliance-review-2026",
+    "title": "Bet365 agrees to remediation plan with Austrac following compliance review",
+    "publishedAt": "2026-07-06T13:59:21Z",
+    "modifiedAt": "2026-07-06T13:59:21Z",
+    "dateline": "2026-07-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/bet365-agrees-remediation-plan-austrac-following-compliance-review/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/01/Bet365_Logo.svg_.png?v=3",
+    "excerpt": "Austrac first raised concerns over Bet365’s AML processes in August of 2022 and an external audit was mandated later in the year.",
+    "lede": "Bet365’s Australian arm, Hillside (Australia New Media) Pty Ltd, has agreed to address identified deficiencies in its anti-money laundering and counter-terrorism financing (AML/CTF) controls, following an investigation by the Australian Transaction Reports and Analysis Centre (Austrac).",
+    "body": [
+      "Bet365’s Australian arm, Hillside (Australia New Media) Pty Ltd, has agreed to address identified deficiencies in its anti-money laundering and counter-terrorism financing (AML/CTF) controls, following an investigation by the Australian Transaction Reports and Analysis Centre (Austrac).",
+      "This will lead to a remediation plan which has been agreed by both parties, Austrac reported last week.",
+      "The enforceable undertaking , accepted by Austrac’s chief executive Brendan Thomas in early July 2025, follows a compliance assessment and external audits which examined Bet365’s AML/CTF practices, between 1 July 2016 and 2 November 2022.",
+      "Austrac first raised concerns about the company in August 2022, mandating an external audit by November 2022 .",
+      "At the time of the audit, Austrac chief executive said: “Corporate bookmakers must have robust systems in place to ensure they can manage and mitigate risks associated with money laundering and terrorism financing.",
+      "“Businesses without adequate processes in place to manage those risks leave themselves vulnerable to exploitation by criminals.”"
+    ]
+  }
+}

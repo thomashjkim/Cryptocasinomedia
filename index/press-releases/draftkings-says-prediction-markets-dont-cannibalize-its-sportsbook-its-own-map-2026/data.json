@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-2026/data.json",
+  "title": "DraftKings Says Prediction Markets Don’t Cannibalize Its Sportsbook. Its Own Map Shows Why They Can’t — CryptoCasinoMedia",
+  "description": "The company sells sports event contracts in the 18 states where it has no online sportsbook, and in none of the 27 where it does. That design is what lets it tell investors the products barely touch, tell the NFL its ads never cross the line, and tell fans it’",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/draftkings_50_state_map.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings Says Prediction Markets Don’t Cannibalize Its Sportsbook. Its Own Map Shows Why They Can’t",
+        "description": "The company sells sports event contracts in the 18 states where it has no online sportsbook, and in none of the 27 where it does. That design is what lets it tell investors the products barely touch, tell the NFL its ads never cross the line, and tell fans it’",
+        "datePublished": "2026-09-16T17:13:11Z",
+        "dateModified": "2026-09-16T17:13:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/draftkings_50_state_map.jpg?v=3",
+          "caption": "DraftKings Says Prediction Markets Don’t Cannibalize Its Sportsbook. Its Own Map Shows Why They Can’t",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The company sells sports event contracts in the 18 states where it has no online sportsbook, and in none of the 27 where it does. That design is what lets it tell investors the products barely touch, tell the NFL its ads never cross the line, and tell fans it’s in all 50 states. It also rests on an assumption the Supreme Court has been asked to settle: that a contract on a Cowboys spread, sold in Texas, is not sports betting . “DraftKings is now available in all 50 states, meaning no fan is left out.” That was the premise of the “Take Your Game Anywhere” campaign that launched Aug. 31, in the words of Chris Mendez, creative director of the agency Translation, who told Clios it was achieved “through their sportsbook and predictions offering.” The claim is true, and the way it is true is the more interesting fact. DraftKings’ availability page — headed “DraftKings is available nationwide for sports” — assigns each state to exactly one of three lists. “Online sports betting” covers 27 states plus Washington, D.C., and Puerto Rico. “Prediction sports markets” covers 18 states: Alabama, Alaska, California, Delaware, Florida, Georgia, Hawaii, Idaho, Minnesota, Nebraska, New Mexico, North Dakota, Oklahoma, Rhode Island, South Carolina, South Dakota, Texas, and Utah. “Free-to-play sports contests” take the remaining five: Mississippi, Montana, Nevada, Washington, and Wisconsin. No state appears on two lists. Stephen Miraglia, DraftKings’ senior director of communications, put it plainly to Gambling Insider: the company does not operate predictions where it has an online sportsbook, and where the sportsbook is not allowed, it has predictions, and daily fantasy besides. DraftKings’ June 26 announcement of its in-house exchange, DKeX , says the same in corporate language: “The DraftKings Sports experience is available nationally, including sports event contracts in 18 states.” ESPN, reporting the NFL partnership on Aug. 27, described DraftKings, FanDuel, and Fanatics as offering prediction markets “in states without legal sports betting.”",
+        "dateline": "2026-09-16 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company sells sports event contracts in the 18 states where it has no online sportsbook, and in none of the 27 where it does. That design is what lets it tell investors the products barely touch, tell the NFL its ads never cross the line, and tell fans it’s in all 50 states. It also rests on an assumption the Supreme Court has been asked to settle: that a contract on a Cowboys spread, sold in Texas, is not sports betting ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“DraftKings is now available in all 50 states, meaning no fan is left out.” That was the premise of the “Take Your Game Anywhere” campaign that launched Aug. 31, in the words of Chris Mendez, creative director of the agency Translation, who told Clios it was achieved “through their sportsbook and predictions offering.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings Says Prediction Markets Don’t Cannibalize Its Sportsbook. Its Own Map Shows Why They Can’t",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46474465",
+    "slug": "draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-2026",
+    "title": "DraftKings Says Prediction Markets Don’t Cannibalize Its Sportsbook. Its Own Map Shows Why They Can’t",
+    "publishedAt": "2026-09-16T17:13:11Z",
+    "modifiedAt": "2026-09-16T17:13:11Z",
+    "dateline": "2026-09-16 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195453/draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-shows-why-they-cant",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/draftkings_50_state_map.jpg?v=3",
+    "excerpt": "The company sells sports event contracts in the 18 states where it has no online sportsbook, and in none of the 27 where it does. That design is what lets it tell investors the products barely touch, tell the NFL its ads never cross the line, and tell fans it’",
+    "lede": "The company sells sports event contracts in the 18 states where it has no online sportsbook, and in none of the 27 where it does. That design is what lets it tell investors the products barely touch, tell the NFL its ads never cross the line, and tell fans it’s in all 50 states. It also rests on an assumption the Supreme Court has been asked to settle: that a contract on a Cowboys spread, sold in Texas, is not sports betting .",
+    "body": [
+      "The company sells sports event contracts in the 18 states where it has no online sportsbook, and in none of the 27 where it does. That design is what lets it tell investors the products barely touch, tell the NFL its ads never cross the line, and tell fans it’s in all 50 states. It also rests on an assumption the Supreme Court has been asked to settle: that a contract on a Cowboys spread, sold in Texas, is not sports betting .",
+      "“DraftKings is now available in all 50 states, meaning no fan is left out.” That was the premise of the “Take Your Game Anywhere” campaign that launched Aug. 31, in the words of Chris Mendez, creative director of the agency Translation, who told Clios it was achieved “through their sportsbook and predictions offering.”",
+      "The claim is true, and the way it is true is the more interesting fact. DraftKings’ availability page — headed “DraftKings is available nationwide for sports” — assigns each state to exactly one of three lists.",
+      "“Online sports betting” covers 27 states plus Washington, D.C., and Puerto Rico. “Prediction sports markets” covers 18 states: Alabama, Alaska, California, Delaware, Florida, Georgia, Hawaii, Idaho, Minnesota, Nebraska, New Mexico, North Dakota, Oklahoma, Rhode Island, South Carolina, South Dakota, Texas, and Utah. “Free-to-play sports contests” take the remaining five: Mississippi, Montana, Nevada, Washington, and Wisconsin. No state appears on two lists.",
+      "Stephen Miraglia, DraftKings’ senior director of communications, put it plainly to Gambling Insider: the company does not operate predictions where it has an online sportsbook, and where the sportsbook is not allowed, it has predictions, and daily fantasy besides.",
+      "DraftKings’ June 26 announcement of its in-house exchange, DKeX , says the same in corporate language: “The DraftKings Sports experience is available nationally, including sports event contracts in 18 states.” ESPN, reporting the NFL partnership on Aug. 27, described DraftKings, FanDuel, and Fanatics as offering prediction markets “in states without legal sports betting.”"
+    ]
+  }
+}

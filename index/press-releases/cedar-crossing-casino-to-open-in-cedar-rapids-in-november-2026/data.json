@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cedar-crossing-casino-to-open-in-cedar-rapids-in-november-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cedar-crossing-casino-to-open-in-cedar-rapids-in-november-2026/data.json",
+  "title": "Cedar Crossing Casino to open in Cedar Rapids in November — CryptoCasinoMedia",
+  "description": "Regulators are checking software and security controls on all 700 slot machines.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/15b3c596-f2a3-4994-a66d-a6f0d3c99eb5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cedar-crossing-casino-to-open-in-cedar-rapids-in-november-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cedar Crossing Casino to open in Cedar Rapids in November",
+        "description": "Regulators are checking software and security controls on all 700 slot machines.",
+        "datePublished": "2026-10-20T16:40:17Z",
+        "dateModified": "2026-10-20T16:40:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cedar-crossing-casino-to-open-in-cedar-rapids-in-november-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/15b3c596-f2a3-4994-a66d-a6f0d3c99eb5.jpg?v=3",
+          "caption": "Cedar Crossing Casino to open in Cedar Rapids in November",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Regulators are checking software and security controls on all 700 slot machines. U.S.- Cedar Crossing Casino in Cedar Rapids, Iowa, is scheduled to open on November 19. Iowa Racing and Gaming Administrator Tina Eick said construction is largely finished and officials are now checking the casino’s 700 slot machines, including their software and security controls. “We are looking at every slot machine that goes onto that floor,” Eick said, explaining that regulators verify software approvals and inspect internal safeguards to ensure that no unauthorised changes can be made without their review. The inspection process also covers table games, floor layouts and other technical aspects of the facility. According to Eick, the casino has submitted a security plan outlining its policies and procedures, while recruitment and training for security personnel are underway. The preparations mark the culmination of a long campaign to establish a casino in Cedar Rapids. The Iowa Racing and Gaming Commission rejected licence applications for the city in 2014 and 2017 before approving the Cedar Crossing project in February 2025 . The administrator also warned that an online scammer has been using the new casino’s name to mislead the public, and stressed that the website claiming to be Cedar Crossing’s online casino is fraudulent , as Iowa does not permit online casino gambling. The casino’s operators have published information on their website to distance themselves from the scam. Eick urged consumers not to share personal information or send money to unauthorised platforms claiming to offer online casino games in Iowa.",
+        "dateline": "2026-10-20 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Regulators are checking software and security controls on all 700 slot machines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Cedar Crossing Casino in Cedar Rapids, Iowa, is scheduled to open on November 19. Iowa Racing and Gaming Administrator Tina Eick said construction is largely finished and officials are now checking the casino’s 700 slot machines, including their software and security controls."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cedar Crossing Casino to open in Cedar Rapids in November",
+            "item": "https://cryptocasinomedia.com/press-releases/cedar-crossing-casino-to-open-in-cedar-rapids-in-november-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75912430",
+    "slug": "cedar-crossing-casino-to-open-in-cedar-rapids-in-november-2026",
+    "title": "Cedar Crossing Casino to open in Cedar Rapids in November",
+    "publishedAt": "2026-10-20T16:40:17Z",
+    "modifiedAt": "2026-10-20T16:40:17Z",
+    "dateline": "2026-10-20 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/cedar-crossing-casino-opening-cedar-rapids",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/15b3c596-f2a3-4994-a66d-a6f0d3c99eb5.jpg?v=3",
+    "excerpt": "Regulators are checking software and security controls on all 700 slot machines.",
+    "lede": "Regulators are checking software and security controls on all 700 slot machines.",
+    "body": [
+      "Regulators are checking software and security controls on all 700 slot machines.",
+      "U.S.- Cedar Crossing Casino in Cedar Rapids, Iowa, is scheduled to open on November 19. Iowa Racing and Gaming Administrator Tina Eick said construction is largely finished and officials are now checking the casino’s 700 slot machines, including their software and security controls.",
+      "“We are looking at every slot machine that goes onto that floor,” Eick said, explaining that regulators verify software approvals and inspect internal safeguards to ensure that no unauthorised changes can be made without their review. The inspection process also covers table games, floor layouts and other technical aspects of the facility.",
+      "According to Eick, the casino has submitted a security plan outlining its policies and procedures, while recruitment and training for security personnel are underway.",
+      "The preparations mark the culmination of a long campaign to establish a casino in Cedar Rapids. The Iowa Racing and Gaming Commission rejected licence applications for the city in 2014 and 2017 before approving the Cedar Crossing project in February 2025 .",
+      "The administrator also warned that an online scammer has been using the new casino’s name to mislead the public, and stressed that the website claiming to be Cedar Crossing’s online casino is fraudulent , as Iowa does not permit online casino gambling. The casino’s operators have published information on their website to distance themselves from the scam. Eick urged consumers not to share personal information or send money to unauthorised platforms claiming to offer online casino games in Iowa."
+    ]
+  }
+}

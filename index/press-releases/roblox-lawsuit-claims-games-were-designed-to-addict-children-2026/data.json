@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/roblox-lawsuit-claims-games-were-designed-to-addict-children-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/roblox-lawsuit-claims-games-were-designed-to-addict-children-2026/data.json",
+  "title": "Roblox Lawsuit Claims Games Were Designed to Addict Children — CryptoCasinoMedia",
+  "description": "A new federal lawsuit targets Roblox, Epic Games, Microsoft, and Mojang over claims that their games deliberately addict young players. A federal lawsuit alleges Roblox, Fortnite, and Minecraft were deliberately designed to addict children, marking the latest ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/child-playing-video-games-controller-151395.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/roblox-lawsuit-claims-games-were-designed-to-addict-children-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Roblox Lawsuit Claims Games Were Designed to Addict Children",
+        "description": "A new federal lawsuit targets Roblox, Epic Games, Microsoft, and Mojang over claims that their games deliberately addict young players. A federal lawsuit alleges Roblox, Fortnite, and Minecraft were deliberately designed to addict children, marking the latest ",
+        "datePublished": "2026-03-30T16:27:55Z",
+        "dateModified": "2026-03-30T16:27:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/roblox-lawsuit-claims-games-were-designed-to-addict-children-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/child-playing-video-games-controller-151395.jpg?v=3",
+          "caption": "Roblox Lawsuit Claims Games Were Designed to Addict Children",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A new federal lawsuit targets Roblox, Epic Games, Microsoft, and Mojang over claims that their games deliberately addict young players. A federal lawsuit alleges Roblox, Fortnite, and Minecraft were deliberately designed to addict children, marking the latest escalation in legal challenges targeting behavioral design across digital platforms. The complaint, filed in the Northern District of California on March 27 on behalf of Jordan Duncan, an 18-year-old Michigan resident, alleges that Roblox, Fortnite, and Minecraft caused him to develop a debilitating video game addiction that began when he was just nine years old. The case arrives at a time when the gaming industry faces mounting scrutiny over monetization practices that critics argue prioritize engagement and spending over child safety. The case centers on a core allegation that the defendants deliberately incorporated psychological manipulation into their games. They include operant conditioning, personalized algorithms, and variable reward schedules. The complaint argues these systems’ design maximizes time spent in-game and user spending, rather than improving gameplay.",
+        "dateline": "2026-03-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new federal lawsuit targets Roblox, Epic Games, Microsoft, and Mojang over claims that their games deliberately addict young players."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal lawsuit alleges Roblox, Fortnite, and Minecraft were deliberately designed to addict children, marking the latest escalation in legal challenges targeting behavioral design across digital platforms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Roblox Lawsuit Claims Games Were Designed to Addict Children",
+            "item": "https://cryptocasinomedia.com/press-releases/roblox-lawsuit-claims-games-were-designed-to-addict-children-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92441752",
+    "slug": "roblox-lawsuit-claims-games-were-designed-to-addict-children-2026",
+    "title": "Roblox Lawsuit Claims Games Were Designed to Addict Children",
+    "publishedAt": "2026-03-30T16:27:55Z",
+    "modifiedAt": "2026-03-30T16:27:55Z",
+    "dateline": "2026-03-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/151365/roblox-lawsuit-games-designed-to-addict-children",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/child-playing-video-games-controller-151395.jpg?v=3",
+    "excerpt": "A new federal lawsuit targets Roblox, Epic Games, Microsoft, and Mojang over claims that their games deliberately addict young players. A federal lawsuit alleges Roblox, Fortnite, and Minecraft were deliberately designed to addict children, marking the latest ",
+    "lede": "A new federal lawsuit targets Roblox, Epic Games, Microsoft, and Mojang over claims that their games deliberately addict young players.",
+    "body": [
+      "A new federal lawsuit targets Roblox, Epic Games, Microsoft, and Mojang over claims that their games deliberately addict young players.",
+      "A federal lawsuit alleges Roblox, Fortnite, and Minecraft were deliberately designed to addict children, marking the latest escalation in legal challenges targeting behavioral design across digital platforms.",
+      "The complaint, filed in the Northern District of California on March 27 on behalf of Jordan Duncan, an 18-year-old Michigan resident, alleges that Roblox, Fortnite, and Minecraft caused him to develop a debilitating video game addiction that began when he was just nine years old.",
+      "The case arrives at a time when the gaming industry faces mounting scrutiny over monetization practices that critics argue prioritize engagement and spending over child safety.",
+      "The case centers on a core allegation that the defendants deliberately incorporated psychological manipulation into their games. They include operant conditioning, personalized algorithms, and variable reward schedules.",
+      "The complaint argues these systems’ design maximizes time spent in-game and user spending, rather than improving gameplay."
+    ]
+  }
+}

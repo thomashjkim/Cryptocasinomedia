@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dutch-gambling-trade-group-sues-meta-over-illegal-gambling-ads-files-eu-compla-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-gambling-trade-group-sues-meta-over-illegal-gambling-ads-files-eu-compla-2026/data.json",
+  "title": "Dutch Gambling Trade Group Sues Meta Over Illegal Gambling Ads, Files EU Complaint — CryptoCasinoMedia",
+  "description": "The trade body alleges Facebook and Instagram have become major distribution channels for illegal gambling advertisements and are helping fuel the growth of the Dutch black market. Dutch gambling trade association VNLOK is pursuing legal action against Meta an",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/meta-social-media-platforms-illegal-gambling-ads-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dutch-gambling-trade-group-sues-meta-over-illegal-gambling-ads-files-eu-compla-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dutch Gambling Trade Group Sues Meta Over Illegal Gambling Ads, Files EU Complaint",
+        "description": "The trade body alleges Facebook and Instagram have become major distribution channels for illegal gambling advertisements and are helping fuel the growth of the Dutch black market. Dutch gambling trade association VNLOK is pursuing legal action against Meta an",
+        "datePublished": "2026-06-23T13:20:04Z",
+        "dateModified": "2026-06-23T13:20:04Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dutch-gambling-trade-group-sues-meta-over-illegal-gambling-ads-files-eu-compla-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/meta-social-media-platforms-illegal-gambling-ads-.jpg?v=3",
+          "caption": "Dutch Gambling Trade Group Sues Meta Over Illegal Gambling Ads, Files EU Complaint",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The trade body alleges Facebook and Instagram have become major distribution channels for illegal gambling advertisements and are helping fuel the growth of the Dutch black market. Dutch gambling trade association VNLOK is pursuing legal action against Meta and filed a complaint with the European Commission. VNLOK alleges the company has failed to prevent large-scale promotion of illegal gambling operators on Facebook and Instagram. The association represents licensed online gambling operators in the Netherlands. It claims Meta has failed to comply with obligations under the European Union’s Digital Services Act (DSA) despite repeated warnings about illegal gambling advertisements appearing on its platforms. VNLOK’s research found that in the last quarter of 2025, an average of 70,000 gambling ads targeting Dutch consumers appeared on Meta platforms. The group claims more than 95% of those advertisements promoted unlicensed gambling operators and that Meta removed fewer than 5%. VNLOK Chairman Björn Fuchs said the issue extends beyond competition with licensed operators. This is not only an economic problem, but above all a major risk to consumer protection. Illegal providers do not adhere to rules regarding addiction prevention and actively target vulnerable groups such as minors and problem gamblers.”",
+        "dateline": "2026-06-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The trade body alleges Facebook and Instagram have become major distribution channels for illegal gambling advertisements and are helping fuel the growth of the Dutch black market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dutch gambling trade association VNLOK is pursuing legal action against Meta and filed a complaint with the European Commission. VNLOK alleges the company has failed to prevent large-scale promotion of illegal gambling operators on Facebook and Instagram."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dutch Gambling Trade Group Sues Meta Over Illegal Gambling Ads, Files EU Complaint",
+            "item": "https://cryptocasinomedia.com/press-releases/dutch-gambling-trade-group-sues-meta-over-illegal-gambling-ads-files-eu-compla-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35686272",
+    "slug": "dutch-gambling-trade-group-sues-meta-over-illegal-gambling-ads-files-eu-compla-2026",
+    "title": "Dutch Gambling Trade Group Sues Meta Over Illegal Gambling Ads, Files EU Complaint",
+    "publishedAt": "2026-06-23T13:20:04Z",
+    "modifiedAt": "2026-06-23T13:20:04Z",
+    "dateline": "2026-06-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168226/vnlok-meta-lawsuit-illegal-gambling",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/meta-social-media-platforms-illegal-gambling-ads-.jpg?v=3",
+    "excerpt": "The trade body alleges Facebook and Instagram have become major distribution channels for illegal gambling advertisements and are helping fuel the growth of the Dutch black market. Dutch gambling trade association VNLOK is pursuing legal action against Meta an",
+    "lede": "The trade body alleges Facebook and Instagram have become major distribution channels for illegal gambling advertisements and are helping fuel the growth of the Dutch black market.",
+    "body": [
+      "The trade body alleges Facebook and Instagram have become major distribution channels for illegal gambling advertisements and are helping fuel the growth of the Dutch black market.",
+      "Dutch gambling trade association VNLOK is pursuing legal action against Meta and filed a complaint with the European Commission. VNLOK alleges the company has failed to prevent large-scale promotion of illegal gambling operators on Facebook and Instagram.",
+      "The association represents licensed online gambling operators in the Netherlands. It claims Meta has failed to comply with obligations under the European Union’s Digital Services Act (DSA) despite repeated warnings about illegal gambling advertisements appearing on its platforms.",
+      "VNLOK’s research found that in the last quarter of 2025, an average of 70,000 gambling ads targeting Dutch consumers appeared on Meta platforms. The group claims more than 95% of those advertisements promoted unlicensed gambling operators and that Meta removed fewer than 5%.",
+      "VNLOK Chairman Björn Fuchs said the issue extends beyond competition with licensed operators.",
+      "This is not only an economic problem, but above all a major risk to consumer protection. Illegal providers do not adhere to rules regarding addiction prevention and actively target vulnerable groups such as minors and problem gamblers.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-orders-direct-bank-controls-to-stop-illegal-gambling-flows-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-orders-direct-bank-controls-to-stop-illegal-gambling-flows-2026/data.json",
+  "title": "Brazil orders direct bank controls to stop illegal gambling flows — CryptoCasinoMedia",
+  "description": "The Secretariat for Prizes and Betting (SPA) will apply new measures to identify and disrupt financial transactions linked to unlicensed operators targeting Brazil’s online gambling market. Published on 14 September, Ordinance SPA/MF No. 2,750/2026 establishes",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-16-at-11.00.31-e1789553395393.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-orders-direct-bank-controls-to-stop-illegal-gambling-flows-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil orders direct bank controls to stop illegal gambling flows",
+        "description": "The Secretariat for Prizes and Betting (SPA) will apply new measures to identify and disrupt financial transactions linked to unlicensed operators targeting Brazil’s online gambling market. Published on 14 September, Ordinance SPA/MF No. 2,750/2026 establishes",
+        "datePublished": "2026-09-16T10:20:00Z",
+        "dateModified": "2026-09-16T10:20:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-orders-direct-bank-controls-to-stop-illegal-gambling-flows-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-16-at-11.00.31-e1789553395393.jpg?v=3",
+          "caption": "Brazil orders direct bank controls to stop illegal gambling flows",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Secretariat for Prizes and Betting (SPA) will apply new measures to identify and disrupt financial transactions linked to unlicensed operators targeting Brazil’s online gambling market. Published on 14 September, Ordinance SPA/MF No. 2,750/2026 e stablishes procedures to tackle the financial flows supporting illegal gambling. The strategy places directives on the response and cooperation of all licensed financial institutions and services such as banks, payment processors, intermediaries and online wallets handling individual transactions linked to gambling. Financial service providers must monitor suspicious transactions, report evidence of illegal betting to SPA, comply with account-blocking notifications and introduce mechanisms to prevent further payments from directly or indirectly financing unauthorised activities. The monitoring provisions identify several warning signs: The measures require institutions to look beyond individual transactions and identify changes in payment activity that could indicate attempts to circumvent restrictions.",
+        "dateline": "2026-09-16 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Secretariat for Prizes and Betting (SPA) will apply new measures to identify and disrupt financial transactions linked to unlicensed operators targeting Brazil’s online gambling market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Published on 14 September, Ordinance SPA/MF No. 2,750/2026 e stablishes procedures to tackle the financial flows supporting illegal gambling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil orders direct bank controls to stop illegal gambling flows",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-orders-direct-bank-controls-to-stop-illegal-gambling-flows-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7493615",
+    "slug": "brazil-orders-direct-bank-controls-to-stop-illegal-gambling-flows-2026",
+    "title": "Brazil orders direct bank controls to stop illegal gambling flows",
+    "publishedAt": "2026-09-16T10:20:00Z",
+    "modifiedAt": "2026-09-16T10:20:00Z",
+    "dateline": "2026-09-16 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/09/16/brazil-flows-payments/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-16-at-11.00.31-e1789553395393.jpg?v=3",
+    "excerpt": "The Secretariat for Prizes and Betting (SPA) will apply new measures to identify and disrupt financial transactions linked to unlicensed operators targeting Brazil’s online gambling market. Published on 14 September, Ordinance SPA/MF No. 2,750/2026 establishes",
+    "lede": "The Secretariat for Prizes and Betting (SPA) will apply new measures to identify and disrupt financial transactions linked to unlicensed operators targeting Brazil’s online gambling market.",
+    "body": [
+      "The Secretariat for Prizes and Betting (SPA) will apply new measures to identify and disrupt financial transactions linked to unlicensed operators targeting Brazil’s online gambling market.",
+      "Published on 14 September, Ordinance SPA/MF No. 2,750/2026 e stablishes procedures to tackle the financial flows supporting illegal gambling.",
+      "The strategy places directives on the response and cooperation of all licensed financial institutions and services such as banks, payment processors, intermediaries and online wallets handling individual transactions linked to gambling.",
+      "Financial service providers must monitor suspicious transactions, report evidence of illegal betting to SPA, comply with account-blocking notifications and introduce mechanisms to prevent further payments from directly or indirectly financing unauthorised activities.",
+      "The monitoring provisions identify several warning signs:",
+      "The measures require institutions to look beyond individual transactions and identify changes in payment activity that could indicate attempts to circumvent restrictions."
+    ]
+  }
+}

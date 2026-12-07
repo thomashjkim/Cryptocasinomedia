@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bos-calls-for-hard-reset-on-swedish-gambling-and-regulation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bos-calls-for-hard-reset-on-swedish-gambling-and-regulation-2026/data.json",
+  "title": "BOS calls for hard reset on Swedish gambling and regulation — CryptoCasinoMedia",
+  "description": "Ahead of his attendance at SBC Summit in September, Gustaf Hoffstedt, Chief Executive Officer of Swedish online gambling trade body BOS, tells SBC News that he thinks it’s time for a rethink of the gambling sector in Sweden. Hoffstedt’s main issues lay with ho",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/04/shutterstock_2501744721.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bos-calls-for-hard-reset-on-swedish-gambling-and-regulation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BOS calls for hard reset on Swedish gambling and regulation",
+        "description": "Ahead of his attendance at SBC Summit in September, Gustaf Hoffstedt, Chief Executive Officer of Swedish online gambling trade body BOS, tells SBC News that he thinks it’s time for a rethink of the gambling sector in Sweden. Hoffstedt’s main issues lay with ho",
+        "datePublished": "2026-08-19T09:30:00Z",
+        "dateModified": "2026-08-19T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bos-calls-for-hard-reset-on-swedish-gambling-and-regulation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/04/shutterstock_2501744721.jpg?v=3",
+          "caption": "BOS calls for hard reset on Swedish gambling and regulation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Ahead of his attendance at SBC Summit in September, Gustaf Hoffstedt , Chief Executive Officer of Swedish online gambling trade body BOS , tells SBC News that he thinks it’s time for a rethink of the gambling sector in Sweden. Hoffstedt’s main issues lay with how the government has handled the market since it re-regulated in 2019, and the state’s direct involvement in it through the state-owned operator Svenska Spel . “It is tricky that the government, in addition to proposing new laws on the gambling market and through its authority supervising the gambling market, also runs its own commercial gambling company,” he said. “There are no watertight partitions between the legislative and judicial powers and the state-owned company. Therefore, the government-owned gambling company will always be given positive discrimination. “I hope that the state sells its commercial gambling company and instead focuses on its unique role, namely, to make laws and ensure that gambling companies follow these laws. I also hope that the entire gambling market is then reregulated, so that competition is also allowed into the lottery market.” Despite Hoffstedt’s comments that Svenska Spel benefits structurally from being state-owned, history has shown that the operator is no less a target for regulatory scrutiny than its private competitors – most recently illustrated by its legal entanglement with gambling authority Spelinspektionen .",
+        "dateline": "2026-08-19 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ahead of his attendance at SBC Summit in September, Gustaf Hoffstedt , Chief Executive Officer of Swedish online gambling trade body BOS , tells SBC News that he thinks it’s time for a rethink of the gambling sector in Sweden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hoffstedt’s main issues lay with how the government has handled the market since it re-regulated in 2019, and the state’s direct involvement in it through the state-owned operator Svenska Spel ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BOS calls for hard reset on Swedish gambling and regulation",
+            "item": "https://cryptocasinomedia.com/press-releases/bos-calls-for-hard-reset-on-swedish-gambling-and-regulation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96522791",
+    "slug": "bos-calls-for-hard-reset-on-swedish-gambling-and-regulation-2026",
+    "title": "BOS calls for hard reset on Swedish gambling and regulation",
+    "publishedAt": "2026-08-19T09:30:00Z",
+    "modifiedAt": "2026-08-19T09:30:00Z",
+    "dateline": "2026-08-19 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/08/19/bos-sweden-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/04/shutterstock_2501744721.jpg?v=3",
+    "excerpt": "Ahead of his attendance at SBC Summit in September, Gustaf Hoffstedt, Chief Executive Officer of Swedish online gambling trade body BOS, tells SBC News that he thinks it’s time for a rethink of the gambling sector in Sweden. Hoffstedt’s main issues lay with ho",
+    "lede": "Ahead of his attendance at SBC Summit in September, Gustaf Hoffstedt , Chief Executive Officer of Swedish online gambling trade body BOS , tells SBC News that he thinks it’s time for a rethink of the gambling sector in Sweden.",
+    "body": [
+      "Ahead of his attendance at SBC Summit in September, Gustaf Hoffstedt , Chief Executive Officer of Swedish online gambling trade body BOS , tells SBC News that he thinks it’s time for a rethink of the gambling sector in Sweden.",
+      "Hoffstedt’s main issues lay with how the government has handled the market since it re-regulated in 2019, and the state’s direct involvement in it through the state-owned operator Svenska Spel .",
+      "“It is tricky that the government, in addition to proposing new laws on the gambling market and through its authority supervising the gambling market, also runs its own commercial gambling company,” he said.",
+      "“There are no watertight partitions between the legislative and judicial powers and the state-owned company. Therefore, the government-owned gambling company will always be given positive discrimination.",
+      "“I hope that the state sells its commercial gambling company and instead focuses on its unique role, namely, to make laws and ensure that gambling companies follow these laws. I also hope that the entire gambling market is then reregulated, so that competition is also allowed into the lottery market.”",
+      "Despite Hoffstedt’s comments that Svenska Spel benefits structurally from being state-owned, history has shown that the operator is no less a target for regulatory scrutiny than its private competitors – most recently illustrated by its legal entanglement with gambling authority Spelinspektionen ."
+    ]
+  }
+}

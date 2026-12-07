@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/arizona-files-criminal-charges-against-kalshi-as-federal-judge-raises-abstenti-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/arizona-files-criminal-charges-against-kalshi-as-federal-judge-raises-abstenti-2026/data.json",
+  "title": "Arizona Files Criminal Charges Against Kalshi as Federal Judge Raises Abstention Question — CryptoCasinoMedia",
+  "description": "Arizona has filed criminal charges against Kalshi, while a federal judge has questioned whether he should even hear the company’s complaint against the state. Arizona became the first state to file criminal charges against a prediction market platform on Tuesd",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/arizona-state-sign-kalshi-criminal-118054.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/arizona-files-criminal-charges-against-kalshi-as-federal-judge-raises-abstenti-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Arizona Files Criminal Charges Against Kalshi as Federal Judge Raises Abstention Question",
+        "description": "Arizona has filed criminal charges against Kalshi, while a federal judge has questioned whether he should even hear the company’s complaint against the state. Arizona became the first state to file criminal charges against a prediction market platform on Tuesd",
+        "datePublished": "2026-03-18T11:01:13Z",
+        "dateModified": "2026-03-18T11:01:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/arizona-files-criminal-charges-against-kalshi-as-federal-judge-raises-abstenti-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/arizona-state-sign-kalshi-criminal-118054.jpg?v=3",
+          "caption": "Arizona Files Criminal Charges Against Kalshi as Federal Judge Raises Abstention Question",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Arizona has filed criminal charges against Kalshi, while a federal judge has questioned whether he should even hear the company’s complaint against the state. Arizona became the first state to file criminal charges against a prediction market platform on Tuesday, accusing Kalshi of running an illegal gambling operation, which prompted a federal judge to immediately question whether he can even hear the company’s attempt to stop it. “Kalshi may brand itself as a ‘prediction market,’ but what it’s actually doing is running an illegal gambling operation and taking bets on Arizona elections, both of which violate Arizona law,” said Attorney General Mayes. “No company gets to decide for itself which laws to follow.” The 20-count criminal information accuses Kalshi of accepting bets from Arizona residents on various events in violation of state law. These events include professional and college sporting contests, proposition bets on individual player performance, and whether the SAVE Act would become law. Among the charges are four counts of election wagering, including bets on the 2028 presidential race, the 2026 Arizona gubernatorial race, the 2026 Arizona Republican gubernatorial primary, and the 2026 Arizona Secretary of State race",
+        "dateline": "2026-03-18 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Arizona has filed criminal charges against Kalshi, while a federal judge has questioned whether he should even hear the company’s complaint against the state."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Arizona became the first state to file criminal charges against a prediction market platform on Tuesday, accusing Kalshi of running an illegal gambling operation, which prompted a federal judge to immediately question whether he can even hear the company’s attempt to stop it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Arizona Files Criminal Charges Against Kalshi as Federal Judge Raises Abstention Question",
+            "item": "https://cryptocasinomedia.com/press-releases/arizona-files-criminal-charges-against-kalshi-as-federal-judge-raises-abstenti-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55826370",
+    "slug": "arizona-files-criminal-charges-against-kalshi-as-federal-judge-raises-abstenti-2026",
+    "title": "Arizona Files Criminal Charges Against Kalshi as Federal Judge Raises Abstention Question",
+    "publishedAt": "2026-03-18T11:01:13Z",
+    "modifiedAt": "2026-03-18T11:01:13Z",
+    "dateline": "2026-03-18 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/118046/arizona-criminal-charges-kalshi-prediction-market",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/arizona-state-sign-kalshi-criminal-118054.jpg?v=3",
+    "excerpt": "Arizona has filed criminal charges against Kalshi, while a federal judge has questioned whether he should even hear the company’s complaint against the state. Arizona became the first state to file criminal charges against a prediction market platform on Tuesd",
+    "lede": "Arizona has filed criminal charges against Kalshi, while a federal judge has questioned whether he should even hear the company’s complaint against the state.",
+    "body": [
+      "Arizona has filed criminal charges against Kalshi, while a federal judge has questioned whether he should even hear the company’s complaint against the state.",
+      "Arizona became the first state to file criminal charges against a prediction market platform on Tuesday, accusing Kalshi of running an illegal gambling operation, which prompted a federal judge to immediately question whether he can even hear the company’s attempt to stop it.",
+      "“Kalshi may brand itself as a ‘prediction market,’ but what it’s actually doing is running an illegal gambling operation and taking bets on Arizona elections, both of which violate Arizona law,” said Attorney General Mayes. “No company gets to decide for itself which laws to follow.”",
+      "The 20-count criminal information accuses Kalshi of accepting bets from Arizona residents on various events in violation of state law.",
+      "These events include professional and college sporting contests, proposition bets on individual player performance, and whether the SAVE Act would become law.",
+      "Among the charges are four counts of election wagering, including bets on the 2028 presidential race, the 2026 Arizona gubernatorial race, the 2026 Arizona Republican gubernatorial primary, and the 2026 Arizona Secretary of State race"
+    ]
+  }
+}

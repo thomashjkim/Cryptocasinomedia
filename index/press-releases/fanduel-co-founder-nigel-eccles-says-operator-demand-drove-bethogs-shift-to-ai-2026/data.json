@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fanduel-co-founder-nigel-eccles-says-operator-demand-drove-bethogs-shift-to-ai-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanduel-co-founder-nigel-eccles-says-operator-demand-drove-bethogs-shift-to-ai-2026/data.json",
+  "title": "FanDuel Co-Founder Nigel Eccles Says Operator Demand Drove BetHog’s Shift to AI Dealers — CryptoCasinoMedia",
+  "description": "The company will close the crypto casino on July 30 after growing demand for its Sentient Studios AI dealer technology convinced management to shift all resources toward the B2B business. BetHog is shutting down its crypto casino and sportsbook to focus exclus",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/sentient-studios-ai-blackjack-baccarat-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fanduel-co-founder-nigel-eccles-says-operator-demand-drove-bethogs-shift-to-ai-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FanDuel Co-Founder Nigel Eccles Says Operator Demand Drove BetHog’s Shift to AI Dealers",
+        "description": "The company will close the crypto casino on July 30 after growing demand for its Sentient Studios AI dealer technology convinced management to shift all resources toward the B2B business. BetHog is shutting down its crypto casino and sportsbook to focus exclus",
+        "datePublished": "2026-07-20T13:51:51Z",
+        "dateModified": "2026-07-20T13:51:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fanduel-co-founder-nigel-eccles-says-operator-demand-drove-bethogs-shift-to-ai-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/sentient-studios-ai-blackjack-baccarat-.jpg?v=3",
+          "caption": "FanDuel Co-Founder Nigel Eccles Says Operator Demand Drove BetHog’s Shift to AI Dealers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The company will close the crypto casino on July 30 after growing demand for its Sentient Studios AI dealer technology convinced management to shift all resources toward the B2B business. BetHog is shutting down its crypto casino and sportsbook to focus exclusively on Sentient Studios, its AI dealer business. CEO Nigel Eccles told Gambling Insider that growing operator demand prompted the company to pivot away from consumer gambling. The company notified customers today that BetHog will cease operations on July 30 , after which users will no longer be able to place bets or play casino games. Customers will have until Aug. 31 to withdraw their funds. After that date, they must contact customer support directly. The move comes just three months after BetHog raised $10 million in Series A funding and launched Sentient Studios, a B2B platform bringing AI-powered live dealers to online casino operators. At the time, in a Gambling Insider Q&A , Eccles said that the company intended to operate both its consumer platform and supplier business. He also discussed plans to expand beyond blackjack into baccarat and roulette. Eccles told Gambling Insider via email that a growing commercial interest in its AI dealer technology, rather than weak casino performance, was the reason for the decision.",
+        "dateline": "2026-07-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "FanDuel",
+            "sameAs": "https://www.fanduel.com/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company will close the crypto casino on July 30 after growing demand for its Sentient Studios AI dealer technology convinced management to shift all resources toward the B2B business."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetHog is shutting down its crypto casino and sportsbook to focus exclusively on Sentient Studios, its AI dealer business. CEO Nigel Eccles told Gambling Insider that growing operator demand prompted the company to pivot away from consumer gambling."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FanDuel Co-Founder Nigel Eccles Says Operator Demand Drove BetHog’s Shift to AI Dealers",
+            "item": "https://cryptocasinomedia.com/press-releases/fanduel-co-founder-nigel-eccles-says-operator-demand-drove-bethogs-shift-to-ai-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33565765",
+    "slug": "fanduel-co-founder-nigel-eccles-says-operator-demand-drove-bethogs-shift-to-ai-2026",
+    "title": "FanDuel Co-Founder Nigel Eccles Says Operator Demand Drove BetHog’s Shift to AI Dealers",
+    "publishedAt": "2026-07-20T13:51:51Z",
+    "modifiedAt": "2026-07-20T13:51:51Z",
+    "dateline": "2026-07-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/175721/bethog-shutdown-ai-dealer-pivot",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/sentient-studios-ai-blackjack-baccarat-.jpg?v=3",
+    "excerpt": "The company will close the crypto casino on July 30 after growing demand for its Sentient Studios AI dealer technology convinced management to shift all resources toward the B2B business. BetHog is shutting down its crypto casino and sportsbook to focus exclus",
+    "lede": "The company will close the crypto casino on July 30 after growing demand for its Sentient Studios AI dealer technology convinced management to shift all resources toward the B2B business.",
+    "body": [
+      "The company will close the crypto casino on July 30 after growing demand for its Sentient Studios AI dealer technology convinced management to shift all resources toward the B2B business.",
+      "BetHog is shutting down its crypto casino and sportsbook to focus exclusively on Sentient Studios, its AI dealer business. CEO Nigel Eccles told Gambling Insider that growing operator demand prompted the company to pivot away from consumer gambling.",
+      "The company notified customers today that BetHog will cease operations on July 30 , after which users will no longer be able to place bets or play casino games. Customers will have until Aug. 31 to withdraw their funds. After that date, they must contact customer support directly.",
+      "The move comes just three months after BetHog raised $10 million in Series A funding and launched Sentient Studios, a B2B platform bringing AI-powered live dealers to online casino operators.",
+      "At the time, in a Gambling Insider Q&A , Eccles said that the company intended to operate both its consumer platform and supplier business. He also discussed plans to expand beyond blackjack into baccarat and roulette.",
+      "Eccles told Gambling Insider via email that a growing commercial interest in its AI dealer technology, rather than weak casino performance, was the reason for the decision."
+    ]
+  }
+}

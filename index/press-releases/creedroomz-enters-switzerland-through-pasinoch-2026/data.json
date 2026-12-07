@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/data.json",
+  "title": "CreedRoomz enters Switzerland through PASINO.ch — CryptoCasinoMedia",
+  "description": "The first live dealer tables are expected to launch in Q1 2027, subject to Swiss regulatory approval.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/CreedRoomz-PASINO.ch_.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CreedRoomz enters Switzerland through PASINO.ch",
+        "description": "The first live dealer tables are expected to launch in Q1 2027, subject to Swiss regulatory approval.",
+        "datePublished": "2026-10-01T14:33:06Z",
+        "dateModified": "2026-10-01T14:33:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/CreedRoomz-PASINO.ch_.jpg?v=3",
+          "caption": "CreedRoomz enters Switzerland through PASINO.ch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The first live dealer tables are expected to launch in Q1 2027, subject to Swiss regulatory approval. Press release.- Groupe Partouche’s Casino du Lac Meyrin , in Geneva, has signed a strategic partnership with CreedRoomz , the live casino brand of the SoftConstruct group, to bring its live dealer games to PASINO.ch, the casino’s licensed online platform. The agreement was formalised at SBC Summit Lisbon 2026 , with the first CreedRoomz tables expected to go live on PASINO.ch in Q1 2027, subject to the approval of the Swiss Federal Gaming Board (ESBK/CFMJ). The partnership further strengthens PASINO.ch’s games ecosystem and reflects Groupe Partouche’s continued ambition to work with partners who bring real value to the Swiss market. Through CreedRoomz, Swiss players will gain access to a selection of live tables, including blackjack, roulette, baccarat and game shows, streamed from CreedRoomz’s studios and integrated into the PASINO.ch experience. CreedRoomz has built its reputation on a strong focus on innovation and on the breadth of the SoftConstruct group, whose presence spans multiple gaming verticals from live casino and RNG games to sportsbook and platform technology. For PASINO.ch, this combination creates new opportunities to enrich its portfolio and to explore differentiated player experiences, while meeting the requirements of one of Europe’s most tightly regulated online casino markets. Matthieu Leboucher , Online Gaming Director – Groupe Partouche, said: “We are very pleased to open this new chapter with SoftConstruct. What makes this partnership particularly exciting is CreedRoomz’s focus on innovation, backed by a group with a presence across so many gaming verticals. It gives us new ways to enrich PASINO.ch and to offer our Swiss players a live casino experience that stands out. We look forward to what we will build together.” David Ozararat, administrator of SoftConstruct Switzerland, said: “Groupe Partouche is one of the most respected names in European casino gaming, and Switzerland is a market where quality and compliance come first. Bringing CreedRoomz to PASINO.ch is a strong signal of what our live casino can deliver for historic casino operators moving further into online. We are proud of the trust Casino du Lac Meyrin has placed in us, and we look forward to building a lasting partnership for Swiss players.”",
+        "dateline": "2026-10-01 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first live dealer tables are expected to launch in Q1 2027, subject to Swiss regulatory approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Groupe Partouche’s Casino du Lac Meyrin , in Geneva, has signed a strategic partnership with CreedRoomz , the live casino brand of the SoftConstruct group, to bring its live dealer games to PASINO.ch, the casino’s licensed online platform. The agreement was formalised at SBC Summit Lisbon 2026 , with the first CreedRoomz tables expected to go live on PASINO.ch in Q1 2027, subject to the approval of the Swiss Federal Gaming Board (ESBK/CFMJ)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CreedRoomz enters Switzerland through PASINO.ch",
+            "item": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67248887",
+    "slug": "creedroomz-enters-switzerland-through-pasinoch-2026",
+    "title": "CreedRoomz enters Switzerland through PASINO.ch",
+    "publishedAt": "2026-10-01T14:33:06Z",
+    "modifiedAt": "2026-10-01T14:33:06Z",
+    "dateline": "2026-10-01 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/creedroomz-enters-switzerland-through-pasino-ch",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/CreedRoomz-PASINO.ch_.jpg?v=3",
+    "excerpt": "The first live dealer tables are expected to launch in Q1 2027, subject to Swiss regulatory approval.",
+    "lede": "The first live dealer tables are expected to launch in Q1 2027, subject to Swiss regulatory approval.",
+    "body": [
+      "The first live dealer tables are expected to launch in Q1 2027, subject to Swiss regulatory approval.",
+      "Press release.- Groupe Partouche’s Casino du Lac Meyrin , in Geneva, has signed a strategic partnership with CreedRoomz , the live casino brand of the SoftConstruct group, to bring its live dealer games to PASINO.ch, the casino’s licensed online platform. The agreement was formalised at SBC Summit Lisbon 2026 , with the first CreedRoomz tables expected to go live on PASINO.ch in Q1 2027, subject to the approval of the Swiss Federal Gaming Board (ESBK/CFMJ).",
+      "The partnership further strengthens PASINO.ch’s games ecosystem and reflects Groupe Partouche’s continued ambition to work with partners who bring real value to the Swiss market. Through CreedRoomz, Swiss players will gain access to a selection of live tables, including blackjack, roulette, baccarat and game shows, streamed from CreedRoomz’s studios and integrated into the PASINO.ch experience.",
+      "CreedRoomz has built its reputation on a strong focus on innovation and on the breadth of the SoftConstruct group, whose presence spans multiple gaming verticals from live casino and RNG games to sportsbook and platform technology. For PASINO.ch, this combination creates new opportunities to enrich its portfolio and to explore differentiated player experiences, while meeting the requirements of one of Europe’s most tightly regulated online casino markets.",
+      "Matthieu Leboucher , Online Gaming Director – Groupe Partouche, said: “We are very pleased to open this new chapter with SoftConstruct. What makes this partnership particularly exciting is CreedRoomz’s focus on innovation, backed by a group with a presence across so many gaming verticals. It gives us new ways to enrich PASINO.ch and to offer our Swiss players a live casino experience that stands out. We look forward to what we will build together.”",
+      "David Ozararat, administrator of SoftConstruct Switzerland, said: “Groupe Partouche is one of the most respected names in European casino gaming, and Switzerland is a market where quality and compliance come first. Bringing CreedRoomz to PASINO.ch is a strong signal of what our live casino can deliver for historic casino operators moving further into online. We are proud of the trust Casino du Lac Meyrin has placed in us, and we look forward to building a lasting partnership for Swiss players.”"
+    ]
+  }
+}

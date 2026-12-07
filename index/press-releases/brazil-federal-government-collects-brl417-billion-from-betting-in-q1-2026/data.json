@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-federal-government-collects-brl417-billion-from-betting-in-q1-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-federal-government-collects-brl417-billion-from-betting-in-q1-2026/data.json",
+  "title": "Brazil federal government collects BRL4.17 billion from betting in Q1 — CryptoCasinoMedia",
+  "description": "The information was provided by the Federal Revenue Service based on official tax collection documents. The figures detail the amount that went into the public coffers between January and March of this year.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/bets-e-p4f.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-federal-government-collects-brl417-billion-from-betting-in-q1-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil federal government collects BRL4.17 billion from betting in Q1",
+        "description": "The information was provided by the Federal Revenue Service based on official tax collection documents. The figures detail the amount that went into the public coffers between January and March of this year.",
+        "datePublished": "2026-05-19T11:43:34Z",
+        "dateModified": "2026-05-19T11:43:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-federal-government-collects-brl417-billion-from-betting-in-q1-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/bets-e-p4f.jpg?v=3",
+          "caption": "Brazil federal government collects BRL4.17 billion from betting in Q1",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Data obtained through the Freedom of Information Act and compiled by Pay4Fun show that the federal government collected BRL4.17 billion ($834 million) in the first quarter of 2026 from gaming and betting. Of that total, more than BRL1.15 billion came from online fixed-odds betting, known as “bets”. “The data shows that betting already plays a significant role in both tax revenue and economic activity, generating more than BRL1.15 billion in the first quarter within a growing market,” says Leonardo Baptista, CEO and co-founder of Pay4Fun. “This growth is directly linked to regulatory progress, which has brought greater transparency and predictability to the sector. The next step is to make progress in combatting the illegal market, which still accounts for a significant share, as well as to strengthen responsible gaming practices, user protection, and initiatives that curb the illegal market, to ensure that this growth occurs in a sustainable manner and in line with the public interest.” Online sports betting already accounts for a significant portion of revenue. On its own, it generated approximately BRL1.15 billion in the quarter. This amount is divided into three main categories: The data shows a decline in total revenue over the months:",
+        "dateline": "2026-05-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Data obtained through the Freedom of Information Act and compiled by Pay4Fun show that the federal government collected BRL4.17 billion ($834 million) in the first quarter of 2026 from gaming and betting. Of that total, more than BRL1.15 billion came from online fixed-odds betting, known as “bets”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“The data shows that betting already plays a significant role in both tax revenue and economic activity, generating more than BRL1.15 billion in the first quarter within a growing market,” says Leonardo Baptista, CEO and co-founder of Pay4Fun."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil federal government collects BRL4.17 billion from betting in Q1",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-federal-government-collects-brl417-billion-from-betting-in-q1-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23695363",
+    "slug": "brazil-federal-government-collects-brl417-billion-from-betting-in-q1-2026",
+    "title": "Brazil federal government collects BRL4.17 billion from betting in Q1",
+    "publishedAt": "2026-05-19T11:43:34Z",
+    "modifiedAt": "2026-05-19T11:43:34Z",
+    "dateline": "2026-05-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/brazil-governments-collection-betting-q1/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/bets-e-p4f.jpg?v=3",
+    "excerpt": "The information was provided by the Federal Revenue Service based on official tax collection documents. The figures detail the amount that went into the public coffers between January and March of this year.",
+    "lede": "Data obtained through the Freedom of Information Act and compiled by Pay4Fun show that the federal government collected BRL4.17 billion ($834 million) in the first quarter of 2026 from gaming and betting. Of that total, more than BRL1.15 billion came from online fixed-odds betting, known as “bets”.",
+    "body": [
+      "Data obtained through the Freedom of Information Act and compiled by Pay4Fun show that the federal government collected BRL4.17 billion ($834 million) in the first quarter of 2026 from gaming and betting. Of that total, more than BRL1.15 billion came from online fixed-odds betting, known as “bets”.",
+      "“The data shows that betting already plays a significant role in both tax revenue and economic activity, generating more than BRL1.15 billion in the first quarter within a growing market,” says Leonardo Baptista, CEO and co-founder of Pay4Fun.",
+      "“This growth is directly linked to regulatory progress, which has brought greater transparency and predictability to the sector. The next step is to make progress in combatting the illegal market, which still accounts for a significant share, as well as to strengthen responsible gaming practices, user protection, and initiatives that curb the illegal market, to ensure that this growth occurs in a sustainable manner and in line with the public interest.”",
+      "Online sports betting already accounts for a significant portion of revenue. On its own, it generated approximately BRL1.15 billion in the quarter.",
+      "This amount is divided into three main categories:",
+      "The data shows a decline in total revenue over the months:"
+    ]
+  }
+}

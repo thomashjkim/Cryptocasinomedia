@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/openbet-ready-for-nikos-konstakis-to-take-over-leadership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/openbet-ready-for-nikos-konstakis-to-take-over-leadership-2026/data.json",
+  "title": "OpenBet ready for Nikos Konstakis to take over leadership — CryptoCasinoMedia",
+  "description": "OpenBet’s Chief Product Officer, Nikos Konstakis, will step up to become the gambling tech firm’s Chief Executive Officer at the end of 2026. Acting Group CEO Jordan Levin will instead transition to a Chairman role, maintaining his commitment to help shape the",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2022/07/shutterstock_62573920-e1790158793189.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/openbet-ready-for-nikos-konstakis-to-take-over-leadership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "OpenBet ready for Nikos Konstakis to take over leadership",
+        "description": "OpenBet’s Chief Product Officer, Nikos Konstakis, will step up to become the gambling tech firm’s Chief Executive Officer at the end of 2026. Acting Group CEO Jordan Levin will instead transition to a Chairman role, maintaining his commitment to help shape the",
+        "datePublished": "2026-09-22T15:30:00Z",
+        "dateModified": "2026-09-22T15:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/openbet-ready-for-nikos-konstakis-to-take-over-leadership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2022/07/shutterstock_62573920-e1790158793189.jpg?v=3",
+          "caption": "OpenBet ready for Nikos Konstakis to take over leadership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "OpenBet ’s Chief Product Officer, Nikos Konstakis , will step up to become the gambling tech firm’s Chief Executive Officer at the end of 2026. Acting Group CEO Jordan Levin will instead transition to a Chairman role, maintaining his commitment to help shape the company’s long-term strategy. Konstakis will move away from leading OpenBet’s operational and commercial execution to instead take on leadership of the tech provider’s vision and day-to-day business, focusing on growth delivery and target prioritisation. He added: “I want to thank Jordan for his leadership and the foundation he has built at OpenBet. It’s a privilege to take on this role and lead the business at such an exciting time. “We have an exceptional customer base, a great team and significant opportunities ahead of us. My focus will be on building on those strengths, bringing even greater pace and focus to the business and making sure we continue to set the standard in the markets we serve. “I’m excited about what we can achieve from here and look forward to working with Jordan in his new role, and with our teams around the world, as we take OpenBet forward.”",
+        "dateline": "2026-09-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OpenBet ’s Chief Product Officer, Nikos Konstakis , will step up to become the gambling tech firm’s Chief Executive Officer at the end of 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Acting Group CEO Jordan Levin will instead transition to a Chairman role, maintaining his commitment to help shape the company’s long-term strategy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "OpenBet ready for Nikos Konstakis to take over leadership",
+            "item": "https://cryptocasinomedia.com/press-releases/openbet-ready-for-nikos-konstakis-to-take-over-leadership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80276927",
+    "slug": "openbet-ready-for-nikos-konstakis-to-take-over-leadership-2026",
+    "title": "OpenBet ready for Nikos Konstakis to take over leadership",
+    "publishedAt": "2026-09-22T15:30:00Z",
+    "modifiedAt": "2026-09-22T15:30:00Z",
+    "dateline": "2026-09-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/22/openbet-new-ceo/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2022/07/shutterstock_62573920-e1790158793189.jpg?v=3",
+    "excerpt": "OpenBet’s Chief Product Officer, Nikos Konstakis, will step up to become the gambling tech firm’s Chief Executive Officer at the end of 2026. Acting Group CEO Jordan Levin will instead transition to a Chairman role, maintaining his commitment to help shape the",
+    "lede": "OpenBet ’s Chief Product Officer, Nikos Konstakis , will step up to become the gambling tech firm’s Chief Executive Officer at the end of 2026.",
+    "body": [
+      "OpenBet ’s Chief Product Officer, Nikos Konstakis , will step up to become the gambling tech firm’s Chief Executive Officer at the end of 2026.",
+      "Acting Group CEO Jordan Levin will instead transition to a Chairman role, maintaining his commitment to help shape the company’s long-term strategy.",
+      "Konstakis will move away from leading OpenBet’s operational and commercial execution to instead take on leadership of the tech provider’s vision and day-to-day business, focusing on growth delivery and target prioritisation.",
+      "He added: “I want to thank Jordan for his leadership and the foundation he has built at OpenBet. It’s a privilege to take on this role and lead the business at such an exciting time.",
+      "“We have an exceptional customer base, a great team and significant opportunities ahead of us. My focus will be on building on those strengths, bringing even greater pace and focus to the business and making sure we continue to set the standard in the markets we serve.",
+      "“I’m excited about what we can achieve from here and look forward to working with Jordan in his new role, and with our teams around the world, as we take OpenBet forward.”"
+    ]
+  }
+}

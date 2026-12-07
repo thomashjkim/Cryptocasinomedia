@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flavor-flav-mgm-announce-three-day-she-got-game-vegas-event-to-honor-team-usa-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flavor-flav-mgm-announce-three-day-she-got-game-vegas-event-to-honor-team-usa-2026/data.json",
+  "title": "Flavor Flav, MGM Announce Three-Day, ‘She Got Game’ Vegas Event to Honor Team USA — CryptoCasinoMedia",
+  "description": "Vegas-based personality Flavor Flav, MGM Resorts, and The Gist are preparing to honor Team USA’s female Olympians at a three-day, ‘She Got Game’ celebration in Vegas this July. Rapper Flavor Flav and MGM Resorts will host a three-day “She Got Game” celebration",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/flavor-flav-performing-red-ball-cap-red-ny-jersey-white-clock.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flavor-flav-mgm-announce-three-day-she-got-game-vegas-event-to-honor-team-usa-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flavor Flav, MGM Announce Three-Day, ‘She Got Game’ Vegas Event to Honor Team USA",
+        "description": "Vegas-based personality Flavor Flav, MGM Resorts, and The Gist are preparing to honor Team USA’s female Olympians at a three-day, ‘She Got Game’ celebration in Vegas this July. Rapper Flavor Flav and MGM Resorts will host a three-day “She Got Game” celebration",
+        "datePublished": "2026-02-28T00:31:54Z",
+        "dateModified": "2026-02-28T00:31:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flavor-flav-mgm-announce-three-day-she-got-game-vegas-event-to-honor-team-usa-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/flavor-flav-performing-red-ball-cap-red-ny-jersey-white-clock.jpg?v=3",
+          "caption": "Flavor Flav, MGM Announce Three-Day, ‘She Got Game’ Vegas Event to Honor Team USA",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Vegas-based personality Flavor Flav, MGM Resorts, and The Gist are preparing to honor Team USA’s female Olympians at a three-day, ‘She Got Game’ celebration in Vegas this July. Rapper Flavor Flav and MGM Resorts will host a three-day “She Got Game” celebration in honor of Team USA’s female Olympians in Vegas this July. The Gist, a women-led sports and media branding company, has signed on as the event’s official media sponsor. Planning for the event kicked off after Team USA declined President Donald Trump ’s State of the Union invitation. In response, Flavor Flav extended an invitation to the US Women’s Hockey Team for a “real celebration” on X. If the USA Women’s Hockey team wants a real celebration and invite… I’ll host them in Las Vegas.” Further backlash followed a video of the Men’s Olympic Hockey Team on a call with Trump after its gold medal win. During the phone call, the men’s team accepted the SOTU invite while Trump treated the women’s team as a joke. The women’s team, in a statement, officially declined the invite citing timing and logistics issues. The women’s hockey gold medal victory took place on Feb. 19, three days ahead of the men’s game. The women’s team’s professional players were due to report back to their teams, and its college athletes were scheduled to resume classes earlier in the week.",
+        "dateline": "2026-02-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vegas-based personality Flavor Flav, MGM Resorts, and The Gist are preparing to honor Team USA’s female Olympians at a three-day, ‘She Got Game’ celebration in Vegas this July."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rapper Flavor Flav and MGM Resorts will host a three-day “She Got Game” celebration in honor of Team USA’s female Olympians in Vegas this July. The Gist, a women-led sports and media branding company, has signed on as the event’s official media sponsor."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flavor Flav, MGM Announce Three-Day, ‘She Got Game’ Vegas Event to Honor Team USA",
+            "item": "https://cryptocasinomedia.com/press-releases/flavor-flav-mgm-announce-three-day-she-got-game-vegas-event-to-honor-team-usa-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17392848",
+    "slug": "flavor-flav-mgm-announce-three-day-she-got-game-vegas-event-to-honor-team-usa-2026",
+    "title": "Flavor Flav, MGM Announce Three-Day, ‘She Got Game’ Vegas Event to Honor Team USA",
+    "publishedAt": "2026-02-28T00:31:54Z",
+    "modifiedAt": "2026-02-28T00:31:54Z",
+    "dateline": "2026-02-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114910/flavor-flav-mgm-announce-she-got-game-vegas-honor-team-usa-women",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/flavor-flav-performing-red-ball-cap-red-ny-jersey-white-clock.jpg?v=3",
+    "excerpt": "Vegas-based personality Flavor Flav, MGM Resorts, and The Gist are preparing to honor Team USA’s female Olympians at a three-day, ‘She Got Game’ celebration in Vegas this July. Rapper Flavor Flav and MGM Resorts will host a three-day “She Got Game” celebration",
+    "lede": "Vegas-based personality Flavor Flav, MGM Resorts, and The Gist are preparing to honor Team USA’s female Olympians at a three-day, ‘She Got Game’ celebration in Vegas this July.",
+    "body": [
+      "Vegas-based personality Flavor Flav, MGM Resorts, and The Gist are preparing to honor Team USA’s female Olympians at a three-day, ‘She Got Game’ celebration in Vegas this July.",
+      "Rapper Flavor Flav and MGM Resorts will host a three-day “She Got Game” celebration in honor of Team USA’s female Olympians in Vegas this July. The Gist, a women-led sports and media branding company, has signed on as the event’s official media sponsor.",
+      "Planning for the event kicked off after Team USA declined President Donald Trump ’s State of the Union invitation. In response, Flavor Flav extended an invitation to the US Women’s Hockey Team for a “real celebration” on X.",
+      "If the USA Women’s Hockey team wants a real celebration and invite… I’ll host them in Las Vegas.”",
+      "Further backlash followed a video of the Men’s Olympic Hockey Team on a call with Trump after its gold medal win.",
+      "During the phone call, the men’s team accepted the SOTU invite while Trump treated the women’s team as a joke. The women’s team, in a statement, officially declined the invite citing timing and logistics issues. The women’s hockey gold medal victory took place on Feb. 19, three days ahead of the men’s game. The women’s team’s professional players were due to report back to their teams, and its college athletes were scheduled to resume classes earlier in the week."
+    ]
+  }
+}

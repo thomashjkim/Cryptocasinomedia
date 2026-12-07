@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gr8tech-over-40-of-punters-backed-four-specific-world-cup-teams-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-over-40-of-punters-backed-four-specific-world-cup-teams-2026/data.json",
+  "title": "GR8_TECH: Over 40% of punters backed four specific World Cup teams — CryptoCasinoMedia",
+  "description": "Bettor interest in the 2026 FIFA World Cup was concentrated around matches featuring Argentina, England, France and Spain, according to GR8_TECH. The Cyprus-based betting and gaming tech company has released some early data from its World Cup trading, with pla",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/World-Cup-trophy.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gr8tech-over-40-of-punters-backed-four-specific-world-cup-teams-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GR8_TECH: Over 40% of punters backed four specific World Cup teams",
+        "description": "Bettor interest in the 2026 FIFA World Cup was concentrated around matches featuring Argentina, England, France and Spain, according to GR8_TECH. The Cyprus-based betting and gaming tech company has released some early data from its World Cup trading, with pla",
+        "datePublished": "2026-07-23T11:37:17Z",
+        "dateModified": "2026-07-23T11:37:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gr8tech-over-40-of-punters-backed-four-specific-world-cup-teams-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/World-Cup-trophy.jpg?v=3",
+          "caption": "GR8_TECH: Over 40% of punters backed four specific World Cup teams",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Bettor interest in the 2026 FIFA World Cup was concentrated around matches featuring Argentina, England, France and Spain, according to GR8_TECH. The Cyprus-based betting and gaming tech company has released some early data from its World Cup trading, with plans to release the full set in August. Perhaps unsurprisingly given the four teams made it to the semi-finals of this year’s tournament, 42% of GR8_TECH’s total World Cup turnover was around matches featuring Argentina, England, France or Spain. Runner-up Argentina was the most bet-on team with 12.5% of bets, though eventual champions Spain – who beat Argentina 1-0 in extra time in the final on Sunday 18 July – were just 0.09 percentage points behind their competitor. “The World Cup generates a huge amount of data, but the value comes from understanding what sits behind it,” said Dinos Doxiadis , Head of Sportsbook Business at GR8_TECH. “This session is about identifying the patterns operators might miss in their own reporting, challenging assumptions, and turning one month of World Cup activity into better decisions for future events.”",
+        "dateline": "2026-07-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bettor interest in the 2026 FIFA World Cup was concentrated around matches featuring Argentina, England, France and Spain, according to GR8_TECH."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Cyprus-based betting and gaming tech company has released some early data from its World Cup trading, with plans to release the full set in August."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GR8_TECH: Over 40% of punters backed four specific World Cup teams",
+            "item": "https://cryptocasinomedia.com/press-releases/gr8tech-over-40-of-punters-backed-four-specific-world-cup-teams-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-87794268",
+    "slug": "gr8tech-over-40-of-punters-backed-four-specific-world-cup-teams-2026",
+    "title": "GR8_TECH: Over 40% of punters backed four specific World Cup teams",
+    "publishedAt": "2026-07-23T11:37:17Z",
+    "modifiedAt": "2026-07-23T11:37:17Z",
+    "dateline": "2026-07-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/23/world-cup-betting-teams/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/World-Cup-trophy.jpg?v=3",
+    "excerpt": "Bettor interest in the 2026 FIFA World Cup was concentrated around matches featuring Argentina, England, France and Spain, according to GR8_TECH. The Cyprus-based betting and gaming tech company has released some early data from its World Cup trading, with pla",
+    "lede": "Bettor interest in the 2026 FIFA World Cup was concentrated around matches featuring Argentina, England, France and Spain, according to GR8_TECH.",
+    "body": [
+      "Bettor interest in the 2026 FIFA World Cup was concentrated around matches featuring Argentina, England, France and Spain, according to GR8_TECH.",
+      "The Cyprus-based betting and gaming tech company has released some early data from its World Cup trading, with plans to release the full set in August.",
+      "Perhaps unsurprisingly given the four teams made it to the semi-finals of this year’s tournament, 42% of GR8_TECH’s total World Cup turnover was around matches featuring Argentina, England, France or Spain.",
+      "Runner-up Argentina was the most bet-on team with 12.5% of bets, though eventual champions Spain – who beat Argentina 1-0 in extra time in the final on Sunday 18 July – were just 0.09 percentage points behind their competitor.",
+      "“The World Cup generates a huge amount of data, but the value comes from understanding what sits behind it,” said Dinos Doxiadis , Head of Sportsbook Business at GR8_TECH.",
+      "“This session is about identifying the patterns operators might miss in their own reporting, challenging assumptions, and turning one month of World Cup activity into better decisions for future events.”"
+    ]
+  }
+}

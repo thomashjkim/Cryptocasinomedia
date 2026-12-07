@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tech-race-summit-streams-a-full-day-of-technology-insights-to-igaming-leaders-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tech-race-summit-streams-a-full-day-of-technology-insights-to-igaming-leaders-2026/data.json",
+  "title": "Tech Race Summit streams a full day of technology insights to igaming leaders worldwide — CryptoCasinoMedia",
+  "description": "The SOFTSWISS-organised Tech Race Summit will stream live on September 10, bringing over 40 tech and igaming experts together to discuss AI, infrastructure and real-time data solutions.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Online-Tickets_Last-Call_1200х800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tech-race-summit-streams-a-full-day-of-technology-insights-to-igaming-leaders-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tech Race Summit streams a full day of technology insights to igaming leaders worldwide",
+        "description": "The SOFTSWISS-organised Tech Race Summit will stream live on September 10, bringing over 40 tech and igaming experts together to discuss AI, infrastructure and real-time data solutions.",
+        "datePublished": "2026-09-02T10:41:26Z",
+        "dateModified": "2026-09-02T10:41:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tech-race-summit-streams-a-full-day-of-technology-insights-to-igaming-leaders-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Online-Tickets_Last-Call_1200х800.jpg?v=3",
+          "caption": "Tech Race Summit streams a full day of technology insights to igaming leaders worldwide",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The SOFTSWISS-organised Tech Race Summit will stream live on September 10, bringing over 40 tech and igaming experts together to discuss AI, infrastructure and real-time data solutions. Press release.- AI is changing software development, infrastructure demands are growing, and user attention spans are shrinking. For igaming leaders, keeping pace with these shifts is becoming essential to making informed technology and business decisions. On September 10, Tech Race Summit will offer a global online audience a concentrated day of insights from experts across igaming and the wider technology sector. Organised by SOFTSWISS , the summit brings more than 40 speakers from igaming and broader tech industries together across three stages: the Vision Track, Experiment Track, and Solution Track. While the offline event in Warsaw is sold out, professionals worldwide can still join selected sessions live online and access recordings for 14 days after the summit. Tech Race Summit is built around knowledge that technology and business leaders can apply to the challenges shaping their companies. During the day, the three tracks cover major technology shifts, hands-on case studies and the systems and tools behind them. Dmitry Starostenkov , CEO of Evenbeter, will examine the micro-attention economy and how changing user behaviour affects digital products. Igor Borzunov , CTO of Maincard, will share how his team built an autonomous AI Ops agent and reduced incident reaction time to 30 seconds. Entertainment and gamification will have a dedicated panel with experts from Hub88, SOFTSWISS, The Playa, FinteqHub, and TrueLabel. BGaming will share their experience of building an AI fraud detection system in three months.",
+        "dateline": "2026-09-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The SOFTSWISS-organised Tech Race Summit will stream live on September 10, bringing over 40 tech and igaming experts together to discuss AI, infrastructure and real-time data solutions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- AI is changing software development, infrastructure demands are growing, and user attention spans are shrinking. For igaming leaders, keeping pace with these shifts is becoming essential to making informed technology and business decisions. On September 10, Tech Race Summit will offer a global online audience a concentrated day of insights from experts across igaming and the wider technology sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tech Race Summit streams a full day of technology insights to igaming leaders worldwide",
+            "item": "https://cryptocasinomedia.com/press-releases/tech-race-summit-streams-a-full-day-of-technology-insights-to-igaming-leaders-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3490366",
+    "slug": "tech-race-summit-streams-a-full-day-of-technology-insights-to-igaming-leaders-2026",
+    "title": "Tech Race Summit streams a full day of technology insights to igaming leaders worldwide",
+    "publishedAt": "2026-09-02T10:41:26Z",
+    "modifiedAt": "2026-09-02T10:41:26Z",
+    "dateline": "2026-09-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/tech-race-summit-streams-a-full-day-of-technology-insights-to-igaming-leaders-worldwide",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Online-Tickets_Last-Call_1200х800.jpg?v=3",
+    "excerpt": "The SOFTSWISS-organised Tech Race Summit will stream live on September 10, bringing over 40 tech and igaming experts together to discuss AI, infrastructure and real-time data solutions.",
+    "lede": "The SOFTSWISS-organised Tech Race Summit will stream live on September 10, bringing over 40 tech and igaming experts together to discuss AI, infrastructure and real-time data solutions.",
+    "body": [
+      "The SOFTSWISS-organised Tech Race Summit will stream live on September 10, bringing over 40 tech and igaming experts together to discuss AI, infrastructure and real-time data solutions.",
+      "Press release.- AI is changing software development, infrastructure demands are growing, and user attention spans are shrinking. For igaming leaders, keeping pace with these shifts is becoming essential to making informed technology and business decisions. On September 10, Tech Race Summit will offer a global online audience a concentrated day of insights from experts across igaming and the wider technology sector.",
+      "Organised by SOFTSWISS , the summit brings more than 40 speakers from igaming and broader tech industries together across three stages: the Vision Track, Experiment Track, and Solution Track. While the offline event in Warsaw is sold out, professionals worldwide can still join selected sessions live online and access recordings for 14 days after the summit.",
+      "Tech Race Summit is built around knowledge that technology and business leaders can apply to the challenges shaping their companies. During the day, the three tracks cover major technology shifts, hands-on case studies and the systems and tools behind them.",
+      "Dmitry Starostenkov , CEO of Evenbeter, will examine the micro-attention economy and how changing user behaviour affects digital products. Igor Borzunov , CTO of Maincard, will share how his team built an autonomous AI Ops agent and reduced incident reaction time to 30 seconds.",
+      "Entertainment and gamification will have a dedicated panel with experts from Hub88, SOFTSWISS, The Playa, FinteqHub, and TrueLabel. BGaming will share their experience of building an AI fraud detection system in three months."
+    ]
+  }
+}

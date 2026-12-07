@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/data.json",
+  "title": "Booming Games announces Darja Roos as new Chief Financial Officer — CryptoCasinoMedia",
+  "description": "Rapidly expanding software provider continues to strengthen its C-level team by appointing an experienced financial leader to a key executive role.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/Booming-Games-Darja-Roos.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Booming Games announces Darja Roos as new Chief Financial Officer",
+        "description": "Rapidly expanding software provider continues to strengthen its C-level team by appointing an experienced financial leader to a key executive role.",
+        "datePublished": "2026-11-04T11:19:30Z",
+        "dateModified": "2026-11-04T11:19:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/Booming-Games-Darja-Roos.jpg?v=3",
+          "caption": "Booming Games announces Darja Roos as new Chief Financial Officer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Rapidly expanding software provider continues to strengthen its C-level team by appointing an experienced financial leader to a key executive role. Malta-based software provider Booming Games has appointed Darja Roos as chief financial officer, adding an executive with experience across igaming, fintech and international business to its C-level team. She most recently served as CFO of Yolo Group and will lead the company’s financial function, including accounting, reporting, auditing and compliance. The appointment follows Ally McIvor’s move to Chief of Sales and reflects the company’s strategy of bringing experienced people into key roles. Press release.- Booming Games has welcomed Darja Roos to its growing C-level team as chief financial officer (CFO). A vastly experienced name in the world of igaming, fintech and international businesses, Darja joins the company having already held a number of senior finance and board-level positions, enabling her to add extensive knowledge of governance, reporting and regulations to the new role. Having most recently served as CFO of Yolo Group , following a senior finance role at GAN/Coolbet , Darja brings a strong combination of operational finance expertise and international business experience that will prove invaluable to Booming Games’ ongoing growth. As new CFO, Darja will be responsible for leading the company’s financial function while also overseeing accounting, reporting, auditing and compliance. She will work closely with Eric Saliba and the wider Finance team in Malta, partnering with other members of the senior leadership team to support sound financial decision-making and the continued expansion of the business. With Darja’s appointment following hot on the heels of Ally McIvor taking over as chief of sales, the move is reflective of Booming Games ’ strategy of bringing experienced people into key roles, and further reinforces the company’s ambition to build a stronger, more sustainable organisation.",
+        "dateline": "2026-11-04 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rapidly expanding software provider continues to strengthen its C-level team by appointing an experienced financial leader to a key executive role."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Malta-based software provider Booming Games has appointed Darja Roos as chief financial officer, adding an executive with experience across igaming, fintech and international business to its C-level team. She most recently served as CFO of Yolo Group and will lead the company’s financial function, including accounting, reporting, auditing and compliance. The appointment follows Ally McIvor’s move to Chief of Sales and reflects the company’s strategy of bringing experienced people into key roles."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Booming Games announces Darja Roos as new Chief Financial Officer",
+            "item": "https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83864305",
+    "slug": "booming-games-announces-darja-roos-as-new-chief-financial-officer-2026",
+    "title": "Booming Games announces Darja Roos as new Chief Financial Officer",
+    "publishedAt": "2026-11-04T11:19:30Z",
+    "modifiedAt": "2026-11-04T11:19:30Z",
+    "dateline": "2026-11-04 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/booming-games-darja-roos-cfo",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/Booming-Games-Darja-Roos.jpg?v=3",
+    "excerpt": "Rapidly expanding software provider continues to strengthen its C-level team by appointing an experienced financial leader to a key executive role.",
+    "lede": "Rapidly expanding software provider continues to strengthen its C-level team by appointing an experienced financial leader to a key executive role.",
+    "body": [
+      "Rapidly expanding software provider continues to strengthen its C-level team by appointing an experienced financial leader to a key executive role.",
+      "Malta-based software provider Booming Games has appointed Darja Roos as chief financial officer, adding an executive with experience across igaming, fintech and international business to its C-level team. She most recently served as CFO of Yolo Group and will lead the company’s financial function, including accounting, reporting, auditing and compliance. The appointment follows Ally McIvor’s move to Chief of Sales and reflects the company’s strategy of bringing experienced people into key roles.",
+      "Press release.- Booming Games has welcomed Darja Roos to its growing C-level team as chief financial officer (CFO). A vastly experienced name in the world of igaming, fintech and international businesses, Darja joins the company having already held a number of senior finance and board-level positions, enabling her to add extensive knowledge of governance, reporting and regulations to the new role.",
+      "Having most recently served as CFO of Yolo Group , following a senior finance role at GAN/Coolbet , Darja brings a strong combination of operational finance expertise and international business experience that will prove invaluable to Booming Games’ ongoing growth.",
+      "As new CFO, Darja will be responsible for leading the company’s financial function while also overseeing accounting, reporting, auditing and compliance. She will work closely with Eric Saliba and the wider Finance team in Malta, partnering with other members of the senior leadership team to support sound financial decision-making and the continued expansion of the business.",
+      "With Darja’s appointment following hot on the heels of Ally McIvor taking over as chief of sales, the move is reflective of Booming Games ’ strategy of bringing experienced people into key roles, and further reinforces the company’s ambition to build a stronger, more sustainable organisation."
+    ]
+  }
+}

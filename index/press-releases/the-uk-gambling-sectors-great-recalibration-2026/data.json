@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-uk-gambling-sectors-great-recalibration-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-uk-gambling-sectors-great-recalibration-2026/data.json",
+  "title": "The UK gambling sector’s great recalibration — CryptoCasinoMedia",
+  "description": "Martyn Hannah, co-founder and CEO of Comparasino, looks at how the 40% RGD and 10x wagering caps are reshaping the UK online casino market.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/06/IMG_7903-scaled.jpeg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-uk-gambling-sectors-great-recalibration-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The UK gambling sector’s great recalibration",
+        "description": "Martyn Hannah, co-founder and CEO of Comparasino, looks at how the 40% RGD and 10x wagering caps are reshaping the UK online casino market.",
+        "datePublished": "2026-05-15T10:11:20Z",
+        "dateModified": "2026-05-15T10:11:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-uk-gambling-sectors-great-recalibration-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/06/IMG_7903-scaled.jpeg?v=3",
+          "caption": "The UK gambling sector’s great recalibration",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The past six months have presented the UK’s regulated online casino market with a perfect storm. The January updates, specifically the 10x capped wagering requirements and the ban on mixed product promotions, followed by the 40% Remote Gaming Duty (RGD) hike on 1 April, have acted like a tidal wave crashing down on the industry. For many this has been a frantic period of treading water. When margins are squeezed by double digits and the promotional ‘handbook’ is effectively rewritten the instinct is to retreat. However, there’s a life-raft: the sheer, unyielding demand of the British player. Let me be clear – the UK market isn’t shrinking, but it is recalibrating. As part of this, we’re witnessing the death of the high-margin, high-wagering ‘churn’ model. To thrive in this new era, operators must stop viewing customers through the lens of raw acquisition and start treating LTV and player experience as the only metrics that matter. Despite what some may think, the survivors won’t be those with the biggest budgets, it’ll be those with the most surgical precision when it comes to acquisition and those that can deliver unrivalled value to ensure retention at scale. The 40% RGD and the 10x wagering cap have acted as a catalyst, separating the market into two very different camps. How an operator reacts to these pressures reveals its long-term conviction in the UK landscape. For a significant portion of the market, the instinctive response has been defensive. These operators see the 40% RGD as a direct hit to the bottom line that must be offset by immediate and severe cost cutting.",
+        "dateline": "2026-05-15 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The past six months have presented the UK’s regulated online casino market with a perfect storm. The January updates, specifically the 10x capped wagering requirements and the ban on mixed product promotions, followed by the 40% Remote Gaming Duty (RGD) hike on 1 April, have acted like a tidal wave crashing down on the industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For many this has been a frantic period of treading water. When margins are squeezed by double digits and the promotional ‘handbook’ is effectively rewritten the instinct is to retreat. However, there’s a life-raft: the sheer, unyielding demand of the British player."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The UK gambling sector’s great recalibration",
+            "item": "https://cryptocasinomedia.com/press-releases/the-uk-gambling-sectors-great-recalibration-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63828975",
+    "slug": "the-uk-gambling-sectors-great-recalibration-2026",
+    "title": "The UK gambling sector’s great recalibration",
+    "publishedAt": "2026-05-15T10:11:20Z",
+    "modifiedAt": "2026-05-15T10:11:20Z",
+    "dateline": "2026-05-15 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/marketing-regulation/uk-gambling-sectors-great-recalibration/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/06/IMG_7903-scaled.jpeg?v=3",
+    "excerpt": "Martyn Hannah, co-founder and CEO of Comparasino, looks at how the 40% RGD and 10x wagering caps are reshaping the UK online casino market.",
+    "lede": "The past six months have presented the UK’s regulated online casino market with a perfect storm. The January updates, specifically the 10x capped wagering requirements and the ban on mixed product promotions, followed by the 40% Remote Gaming Duty (RGD) hike on 1 April, have acted like a tidal wave crashing down on the industry.",
+    "body": [
+      "The past six months have presented the UK’s regulated online casino market with a perfect storm. The January updates, specifically the 10x capped wagering requirements and the ban on mixed product promotions, followed by the 40% Remote Gaming Duty (RGD) hike on 1 April, have acted like a tidal wave crashing down on the industry.",
+      "For many this has been a frantic period of treading water. When margins are squeezed by double digits and the promotional ‘handbook’ is effectively rewritten the instinct is to retreat. However, there’s a life-raft: the sheer, unyielding demand of the British player.",
+      "Let me be clear – the UK market isn’t shrinking, but it is recalibrating. As part of this, we’re witnessing the death of the high-margin, high-wagering ‘churn’ model. To thrive in this new era, operators must stop viewing customers through the lens of raw acquisition and start treating LTV and player experience as the only metrics that matter.",
+      "Despite what some may think, the survivors won’t be those with the biggest budgets, it’ll be those with the most surgical precision when it comes to acquisition and those that can deliver unrivalled value to ensure retention at scale.",
+      "The 40% RGD and the 10x wagering cap have acted as a catalyst, separating the market into two very different camps. How an operator reacts to these pressures reveals its long-term conviction in the UK landscape.",
+      "For a significant portion of the market, the instinctive response has been defensive. These operators see the 40% RGD as a direct hit to the bottom line that must be offset by immediate and severe cost cutting."
+    ]
+  }
+}

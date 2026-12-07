@@ -1,0 +1,169 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/founder-life-isnt-what-linkedin-shows-you-leo-judkins-on-the-reality-of-buildi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/founder-life-isnt-what-linkedin-shows-you-leo-judkins-on-the-reality-of-buildi-2026/data.json",
+  "title": "Founder life isn’t what LinkedIn shows you: Leo Judkins on the reality of building a business — CryptoCasinoMedia",
+  "description": "Behind every customer-facing iGaming success story is a version of events far messier than the ‘about section’ might suggest. On today’s episode of the iGaming Daily Podcast, Charlie Horner and iGaming Leader founder Leo Judkins dug into the iGaming Leader sto",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a6b6d543fa79.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/founder-life-isnt-what-linkedin-shows-you-leo-judkins-on-the-reality-of-buildi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Founder life isn’t what LinkedIn shows you: Leo Judkins on the reality of building a business",
+        "description": "Behind every customer-facing iGaming success story is a version of events far messier than the ‘about section’ might suggest. On today’s episode of the iGaming Daily Podcast, Charlie Horner and iGaming Leader founder Leo Judkins dug into the iGaming Leader sto",
+        "datePublished": "2026-07-30T15:27:26Z",
+        "dateModified": "2026-07-30T15:27:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/founder-life-isnt-what-linkedin-shows-you-leo-judkins-on-the-reality-of-buildi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a6b6d543fa79.jpg?v=3",
+          "caption": "Founder life isn’t what LinkedIn shows you: Leo Judkins on the reality of building a business",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Behind every customer-facing iGaming success story is a version of events far messier than the ‘about section’ might suggest. On today’s episode of the iGaming Daily Podcast, Charlie Horner and iGaming Leader founder Leo Judkins dug into the iGaming Leader story. Judkins, who walked away from a secure directorship at 38 to bet on himself, doesn’t sugarcoat the experience: months of financial planning with his wife before taking the leap, stretches “days away from being completely broke” and the isolating reality of leading a business with no one to talk to who truly gets it. From testing whether an idea is actually worth pursuing to why he thinks burnout has nothing to do with hours worked and everything to do with the emotional weight behind them, this is a rare, honest look at what founding and scaling really demands.",
+        "dateline": "2026-07-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Behind every customer-facing iGaming success story is a version of events far messier than the ‘about section’ might suggest."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On today’s episode of the iGaming Daily Podcast, Charlie Horner and iGaming Leader founder Leo Judkins dug into the iGaming Leader story."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Founder life isn’t what LinkedIn shows you: Leo Judkins on the reality of building a business",
+            "item": "https://cryptocasinomedia.com/press-releases/founder-life-isnt-what-linkedin-shows-you-leo-judkins-on-the-reality-of-buildi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-37488781",
+    "slug": "founder-life-isnt-what-linkedin-shows-you-leo-judkins-on-the-reality-of-buildi-2026",
+    "title": "Founder life isn’t what LinkedIn shows you: Leo Judkins on the reality of building a business",
+    "publishedAt": "2026-07-30T15:27:26Z",
+    "modifiedAt": "2026-07-30T15:27:26Z",
+    "dateline": "2026-07-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/07/30/judkins-success-igaming/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/maxresdefault-6a6b6d543fa79.jpg?v=3",
+    "excerpt": "Behind every customer-facing iGaming success story is a version of events far messier than the ‘about section’ might suggest. On today’s episode of the iGaming Daily Podcast, Charlie Horner and iGaming Leader founder Leo Judkins dug into the iGaming Leader sto",
+    "lede": "Behind every customer-facing iGaming success story is a version of events far messier than the ‘about section’ might suggest.",
+    "body": [
+      "Behind every customer-facing iGaming success story is a version of events far messier than the ‘about section’ might suggest.",
+      "On today’s episode of the iGaming Daily Podcast, Charlie Horner and iGaming Leader founder Leo Judkins dug into the iGaming Leader story.",
+      "Judkins, who walked away from a secure directorship at 38 to bet on himself, doesn’t sugarcoat the experience: months of financial planning with his wife before taking the leap, stretches “days away from being completely broke” and the isolating reality of leading a business with no one to talk to who truly gets it.",
+      "From testing whether an idea is actually worth pursuing to why he thinks burnout has nothing to do with hours worked and everything to do with the emotional weight behind them, this is a rare, honest look at what founding and scaling really demands."
+    ]
+  }
+}

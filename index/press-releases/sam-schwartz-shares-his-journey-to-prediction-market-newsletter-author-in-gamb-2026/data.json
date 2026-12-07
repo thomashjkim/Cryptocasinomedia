@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sam-schwartz-shares-his-journey-to-prediction-market-newsletter-author-in-gamb-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sam-schwartz-shares-his-journey-to-prediction-market-newsletter-author-in-gamb-2026/data.json",
+  "title": "Sam Schwartz Shares His Journey to Prediction Market Newsletter Author in Gambling Insider Q&A — CryptoCasinoMedia",
+  "description": "From Georgetown to investment banking to prediction market startup to industry newsletter, Sam Schwartz sits down for a wide-ranging conversation. Prediction markets caught the eye of Sam Schwartz soon after he left his investment banking analyst position with",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/sam-schwartz-1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sam-schwartz-shares-his-journey-to-prediction-market-newsletter-author-in-gamb-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sam Schwartz Shares His Journey to Prediction Market Newsletter Author in Gambling Insider Q&A",
+        "description": "From Georgetown to investment banking to prediction market startup to industry newsletter, Sam Schwartz sits down for a wide-ranging conversation. Prediction markets caught the eye of Sam Schwartz soon after he left his investment banking analyst position with",
+        "datePublished": "2026-08-05T17:38:49Z",
+        "dateModified": "2026-08-05T17:38:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sam-schwartz-shares-his-journey-to-prediction-market-newsletter-author-in-gamb-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/sam-schwartz-1200.jpg?v=3",
+          "caption": "Sam Schwartz Shares His Journey to Prediction Market Newsletter Author in Gambling Insider Q&A",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "From Georgetown to investment banking to prediction market startup to industry newsletter, Sam Schwartz sits down for a wide-ranging conversation. Prediction markets caught the eye of Sam Schwartz soon after he left his investment banking analyst position with HSBC in June 2024, not necessarily knowing what was next. “I was excited about pursuing different opportunities or different industries that I was really interested and passionate about,” Schwartz says. “Shortly after that, I came across Kalshi leading up to the presidential election in the fall of 2024. This was my first time hearing about this new topic of prediction markets.” With a keen interest in markets ranging from stocks to sports, Schwartz’s curiosity piqued when Kalshi announced in January 2025 that it was self-certifying sports event contracts. His exploration led him to ProphetX and Novig , sports-focused exchanges that were both approved by the CFTC this year as DCMs (Designated Contract Market, an exchange where event contracts are listed and traded) and DCOs (Derivatives Clearing Organization, which guarantees trades are settled). Schwartz, a 2022 Georgetown graduate, decided he wanted to work for one of these three companies – Kalshi, ProphetX or Novig – and after meeting founders Jake Benzaquen and Dean Sisun , Schwartz was hired as an operations associate at ProphetX in June 2025.",
+        "dateline": "2026-08-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From Georgetown to investment banking to prediction market startup to industry newsletter, Sam Schwartz sits down for a wide-ranging conversation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets caught the eye of Sam Schwartz soon after he left his investment banking analyst position with HSBC in June 2024, not necessarily knowing what was next."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sam Schwartz Shares His Journey to Prediction Market Newsletter Author in Gambling Insider Q&A",
+            "item": "https://cryptocasinomedia.com/press-releases/sam-schwartz-shares-his-journey-to-prediction-market-newsletter-author-in-gamb-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20891718",
+    "slug": "sam-schwartz-shares-his-journey-to-prediction-market-newsletter-author-in-gamb-2026",
+    "title": "Sam Schwartz Shares His Journey to Prediction Market Newsletter Author in Gambling Insider Q&A",
+    "publishedAt": "2026-08-05T17:38:49Z",
+    "modifiedAt": "2026-08-05T17:38:49Z",
+    "dateline": "2026-08-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/182038/sam-schwartz-prediction-market-newsletter-author",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/sam-schwartz-1200.jpg?v=3",
+    "excerpt": "From Georgetown to investment banking to prediction market startup to industry newsletter, Sam Schwartz sits down for a wide-ranging conversation. Prediction markets caught the eye of Sam Schwartz soon after he left his investment banking analyst position with",
+    "lede": "From Georgetown to investment banking to prediction market startup to industry newsletter, Sam Schwartz sits down for a wide-ranging conversation.",
+    "body": [
+      "From Georgetown to investment banking to prediction market startup to industry newsletter, Sam Schwartz sits down for a wide-ranging conversation.",
+      "Prediction markets caught the eye of Sam Schwartz soon after he left his investment banking analyst position with HSBC in June 2024, not necessarily knowing what was next.",
+      "“I was excited about pursuing different opportunities or different industries that I was really interested and passionate about,” Schwartz says. “Shortly after that, I came across Kalshi leading up to the presidential election in the fall of 2024. This was my first time hearing about this new topic of prediction markets.”",
+      "With a keen interest in markets ranging from stocks to sports, Schwartz’s curiosity piqued when Kalshi announced in January 2025 that it was self-certifying sports event contracts.",
+      "His exploration led him to ProphetX and Novig , sports-focused exchanges that were both approved by the CFTC this year as DCMs (Designated Contract Market, an exchange where event contracts are listed and traded) and DCOs (Derivatives Clearing Organization, which guarantees trades are settled).",
+      "Schwartz, a 2022 Georgetown graduate, decided he wanted to work for one of these three companies – Kalshi, ProphetX or Novig – and after meeting founders Jake Benzaquen and Dean Sisun , Schwartz was hired as an operations associate at ProphetX in June 2025."
+    ]
+  }
+}

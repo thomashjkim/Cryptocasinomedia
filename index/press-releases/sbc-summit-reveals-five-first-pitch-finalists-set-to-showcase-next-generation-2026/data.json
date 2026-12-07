@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-reveals-five-first-pitch-finalists-set-to-showcase-next-generation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-reveals-five-first-pitch-finalists-set-to-showcase-next-generation-2026/data.json",
+  "title": "SBC Summit reveals five First Pitch finalists set to showcase next-generation gaming tech — CryptoCasinoMedia",
+  "description": "SBC has revealed the five startups that will compete in the 2026 edition of First Pitch, in partnership with BettingStartups, with this year’s shortlist showcasing a new generation of businesses using innovative technology to tackle some of betting and gaming’",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-First-Pitch.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-reveals-five-first-pitch-finalists-set-to-showcase-next-generation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit reveals five First Pitch finalists set to showcase next-generation gaming tech",
+        "description": "SBC has revealed the five startups that will compete in the 2026 edition of First Pitch, in partnership with BettingStartups, with this year’s shortlist showcasing a new generation of businesses using innovative technology to tackle some of betting and gaming’",
+        "datePublished": "2026-08-26T09:19:19Z",
+        "dateModified": "2026-08-26T09:19:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-reveals-five-first-pitch-finalists-set-to-showcase-next-generation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-First-Pitch.jpg?v=3",
+          "caption": "SBC Summit reveals five First Pitch finalists set to showcase next-generation gaming tech",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "SBC has revealed the five startups that will compete in the 2026 edition of First Pitch , in partnership with BettingStartups , with this year’s shortlist showcasing a new generation of businesses using innovative technology to tackle some of betting and gaming’s biggest challenges. Taking place on Thursday, 1 October, on the Product Innovation Showcase Stage at SBC Summit 2026 , the competition will give five emerging companies the opportunity to present their products and growth plans in front of investors, operators and industry decision-makers. Each finalist will have three minutes to pitch, followed by a three-minute Q&A with the judging panel, as they compete for a prize package valued at €139,400, designed to accelerate the winning company’s next stage of growth. The competition forms part of SBC Summit’s expanded Startup Hub , hosted by BettingStartups , which brings together exhibition space, networking opportunities and startup-focused content to connect emerging businesses with investors, operators and potential commercial partners. The Product Innovation Showcase Stage will be dedicated entirely to startups on Thursday, culminating in the First Pitch final. Paul Mills , Senior Event Director, SBC, said: “What stands out about this year’s finalists is the range of problems they’re trying to solve — from player retention to transaction monitoring and competitive intelligence. Each one is tackling a genuine industry challenge, but from a completely different angle. “One thing’s for sure, the judges are going to have their work cut out for them given the amount of talent on stage this year.”",
+        "dateline": "2026-08-26 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC has revealed the five startups that will compete in the 2026 edition of First Pitch , in partnership with BettingStartups , with this year’s shortlist showcasing a new generation of businesses using innovative technology to tackle some of betting and gaming’s biggest challenges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place on Thursday, 1 October, on the Product Innovation Showcase Stage at SBC Summit 2026 , the competition will give five emerging companies the opportunity to present their products and growth plans in front of investors, operators and industry decision-makers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit reveals five First Pitch finalists set to showcase next-generation gaming tech",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-reveals-five-first-pitch-finalists-set-to-showcase-next-generation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81777290",
+    "slug": "sbc-summit-reveals-five-first-pitch-finalists-set-to-showcase-next-generation-2026",
+    "title": "SBC Summit reveals five First Pitch finalists set to showcase next-generation gaming tech",
+    "publishedAt": "2026-08-26T09:19:19Z",
+    "modifiedAt": "2026-08-26T09:19:19Z",
+    "dateline": "2026-08-26 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/08/26/sbc-summit-first-pitch/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/SBC-Summit-First-Pitch.jpg?v=3",
+    "excerpt": "SBC has revealed the five startups that will compete in the 2026 edition of First Pitch, in partnership with BettingStartups, with this year’s shortlist showcasing a new generation of businesses using innovative technology to tackle some of betting and gaming’",
+    "lede": "SBC has revealed the five startups that will compete in the 2026 edition of First Pitch , in partnership with BettingStartups , with this year’s shortlist showcasing a new generation of businesses using innovative technology to tackle some of betting and gaming’s biggest challenges.",
+    "body": [
+      "SBC has revealed the five startups that will compete in the 2026 edition of First Pitch , in partnership with BettingStartups , with this year’s shortlist showcasing a new generation of businesses using innovative technology to tackle some of betting and gaming’s biggest challenges.",
+      "Taking place on Thursday, 1 October, on the Product Innovation Showcase Stage at SBC Summit 2026 , the competition will give five emerging companies the opportunity to present their products and growth plans in front of investors, operators and industry decision-makers.",
+      "Each finalist will have three minutes to pitch, followed by a three-minute Q&A with the judging panel, as they compete for a prize package valued at €139,400, designed to accelerate the winning company’s next stage of growth.",
+      "The competition forms part of SBC Summit’s expanded Startup Hub , hosted by BettingStartups , which brings together exhibition space, networking opportunities and startup-focused content to connect emerging businesses with investors, operators and potential commercial partners. The Product Innovation Showcase Stage will be dedicated entirely to startups on Thursday, culminating in the First Pitch final.",
+      "Paul Mills , Senior Event Director, SBC, said: “What stands out about this year’s finalists is the range of problems they’re trying to solve — from player retention to transaction monitoring and competitive intelligence. Each one is tackling a genuine industry challenge, but from a completely different angle.",
+      "“One thing’s for sure, the judges are going to have their work cut out for them given the amount of talent on stage this year.”"
+    ]
+  }
+}

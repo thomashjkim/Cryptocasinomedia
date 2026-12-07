@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/data.json",
+  "title": "Alea bags exclusive sportsbook deal with FIRST.bet — CryptoCasinoMedia",
+  "description": "FIRST.bet has become the exclusive sportsbook technology partner of game aggregator Alea to grow the latter’s product offering. The deal will see FIRST’stier-one sportsbook tech focusing on localisation, trading and player engagement being delivered to Alea’s ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/08/shutterstock_2249889569.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alea bags exclusive sportsbook deal with FIRST.bet",
+        "description": "FIRST.bet has become the exclusive sportsbook technology partner of game aggregator Alea to grow the latter’s product offering. The deal will see FIRST’stier-one sportsbook tech focusing on localisation, trading and player engagement being delivered to Alea’s ",
+        "datePublished": "2026-09-07T12:11:42Z",
+        "dateModified": "2026-09-07T12:11:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/08/shutterstock_2249889569.jpg?v=3",
+          "caption": "Alea bags exclusive sportsbook deal with FIRST.bet",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "FIRST.bet has become the exclusive sportsbook technology partner of game aggregator Alea to grow the latter’s product offering. The deal will see FIRST’stier-one sportsbook tech focusing on localisation, trading and player engagement being delivered to Alea’s partnership network. Alea has opted for the streamlined choice of a single sportsbook provider rather than diluting its network by relying on several partners. Tom Light , Founder and CEO, FIRST.bet, said: “Alea’s operators trust the platform for a good reason, and it shows in how deliberately the company has grown, from aggregation into jackpot and payments. “Sportsbook is the next step in that story, and we’re proud FIRST.bet is the one building it with them. Their operators are getting a sportsbook built for the markets they actually operate in.” Game aggregation will remain at the heart of Alea’s operations, but the firm is steadily expanding its broader product offering as demand for a tailored sportsbook experience grows across markets. The expansion is already evident across the game aggregator’s product lineup through Alea Jackpot, Alea Pay and its sweepstakes catalogue, with the FIRST-powered sportsbook now the newest addition to that lineup.",
+        "dateline": "2026-09-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FIRST.bet has become the exclusive sportsbook technology partner of game aggregator Alea to grow the latter’s product offering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal will see FIRST’stier-one sportsbook tech focusing on localisation, trading and player engagement being delivered to Alea’s partnership network. Alea has opted for the streamlined choice of a single sportsbook provider rather than diluting its network by relying on several partners."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alea bags exclusive sportsbook deal with FIRST.bet",
+            "item": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41127267",
+    "slug": "alea-bags-exclusive-sportsbook-deal-with-firstbet-2026",
+    "title": "Alea bags exclusive sportsbook deal with FIRST.bet",
+    "publishedAt": "2026-09-07T12:11:42Z",
+    "modifiedAt": "2026-09-07T12:11:42Z",
+    "dateline": "2026-09-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/07/alea-first-sportsbook/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/08/shutterstock_2249889569.jpg?v=3",
+    "excerpt": "FIRST.bet has become the exclusive sportsbook technology partner of game aggregator Alea to grow the latter’s product offering. The deal will see FIRST’stier-one sportsbook tech focusing on localisation, trading and player engagement being delivered to Alea’s ",
+    "lede": "FIRST.bet has become the exclusive sportsbook technology partner of game aggregator Alea to grow the latter’s product offering.",
+    "body": [
+      "FIRST.bet has become the exclusive sportsbook technology partner of game aggregator Alea to grow the latter’s product offering.",
+      "The deal will see FIRST’stier-one sportsbook tech focusing on localisation, trading and player engagement being delivered to Alea’s partnership network. Alea has opted for the streamlined choice of a single sportsbook provider rather than diluting its network by relying on several partners.",
+      "Tom Light , Founder and CEO, FIRST.bet, said: “Alea’s operators trust the platform for a good reason, and it shows in how deliberately the company has grown, from aggregation into jackpot and payments.",
+      "“Sportsbook is the next step in that story, and we’re proud FIRST.bet is the one building it with them. Their operators are getting a sportsbook built for the markets they actually operate in.”",
+      "Game aggregation will remain at the heart of Alea’s operations, but the firm is steadily expanding its broader product offering as demand for a tailored sportsbook experience grows across markets.",
+      "The expansion is already evident across the game aggregator’s product lineup through Alea Jackpot, Alea Pay and its sweepstakes catalogue, with the FIRST-powered sportsbook now the newest addition to that lineup."
+    ]
+  }
+}

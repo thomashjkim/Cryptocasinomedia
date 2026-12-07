@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-partners-with-four-tribes-as-coinbase-exits-michigan-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-partners-with-four-tribes-as-coinbase-exits-michigan-2026/data.json",
+  "title": "The Gambling Wire: Kalshi Partners With Four Tribes as Coinbase Exits Michigan — CryptoCasinoMedia",
+  "description": "Tribal prediction-market partnerships deepen the divide within the industry. Meanwhile, states pressed the Supreme Court to review prediction markets, and lawmakers widened their scrutiny of betting operators. Prediction markets dominated another day of gambli",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-tribal-partnerships-coinbase-michigan-supreme-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-partners-with-four-tribes-as-coinbase-exits-michigan-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Kalshi Partners With Four Tribes as Coinbase Exits Michigan",
+        "description": "Tribal prediction-market partnerships deepen the divide within the industry. Meanwhile, states pressed the Supreme Court to review prediction markets, and lawmakers widened their scrutiny of betting operators. Prediction markets dominated another day of gambli",
+        "datePublished": "2026-10-08T11:01:35Z",
+        "dateModified": "2026-10-08T11:01:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-partners-with-four-tribes-as-coinbase-exits-michigan-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-tribal-partnerships-coinbase-michigan-supreme-.jpg?v=3",
+          "caption": "The Gambling Wire: Kalshi Partners With Four Tribes as Coinbase Exits Michigan",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tribal prediction-market partnerships deepen the divide within the industry. Meanwhile, states pressed the Supreme Court to review prediction markets, and lawmakers widened their scrutiny of betting operators. Prediction markets dominated another day of gambling industry developments. In the biggest story, Kalshi announced partnerships with four Native American tribes to launch prediction market apps. Meanwhile, Coinbase has agreed to halt sports event contracts in Michigan, and 39 states and Washington, D.C., are urging the Supreme Court to review a ruling favoring Kalshi in New Jersey. Elsewhere, Sen. Richard Blumenthal plans to expand his gambling VIP inquiry, two sports stars have signed betting-related endorsement deals, and Macquarie forecasts mixed third-quarter results across the gaming industry. Four Native American tribes have partnered with Kalshi to launch prediction-market apps, breaking with many tribal gaming groups that are fighting the company in court over its sports-event contracts. The Alabama-Quassarte Tribal Town in Oklahoma and three California tribes – Greenville Rancheria, Kletsel Dehe Wintun Nation and Alturas Indian Rancheria – will each own their customer-facing platforms, controlling branding, marketing and customer relationships. Meanwhile, Kalshi will provide the trading infrastructure and liquidity. The agreements follow Kalshi’s September partnership with Louisiana’s Tunica-Biloxi Tribe . For the participating tribes, the appeal is primarily economic, particularly for those with limited access to traditional casino revenue.",
+        "dateline": "2026-10-08 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Coinbase",
+            "sameAs": "https://en.wikipedia.org/wiki/Coinbase"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tribal prediction-market partnerships deepen the divide within the industry. Meanwhile, states pressed the Supreme Court to review prediction markets, and lawmakers widened their scrutiny of betting operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets dominated another day of gambling industry developments. In the biggest story, Kalshi announced partnerships with four Native American tribes to launch prediction market apps. Meanwhile, Coinbase has agreed to halt sports event contracts in Michigan, and 39 states and Washington, D.C., are urging the Supreme Court to review a ruling favoring Kalshi in New Jersey."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Kalshi Partners With Four Tribes as Coinbase Exits Michigan",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-partners-with-four-tribes-as-coinbase-exits-michigan-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49761947",
+    "slug": "the-gambling-wire-kalshi-partners-with-four-tribes-as-coinbase-exits-michigan-2026",
+    "title": "The Gambling Wire: Kalshi Partners With Four Tribes as Coinbase Exits Michigan",
+    "publishedAt": "2026-10-08T11:01:35Z",
+    "modifiedAt": "2026-10-08T11:01:35Z",
+    "dateline": "2026-10-08 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196804/kalshi-tribes-partnerships-coinbase-michigan-exit",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-tribal-partnerships-coinbase-michigan-supreme-.jpg?v=3",
+    "excerpt": "Tribal prediction-market partnerships deepen the divide within the industry. Meanwhile, states pressed the Supreme Court to review prediction markets, and lawmakers widened their scrutiny of betting operators. Prediction markets dominated another day of gambli",
+    "lede": "Tribal prediction-market partnerships deepen the divide within the industry. Meanwhile, states pressed the Supreme Court to review prediction markets, and lawmakers widened their scrutiny of betting operators.",
+    "body": [
+      "Tribal prediction-market partnerships deepen the divide within the industry. Meanwhile, states pressed the Supreme Court to review prediction markets, and lawmakers widened their scrutiny of betting operators.",
+      "Prediction markets dominated another day of gambling industry developments. In the biggest story, Kalshi announced partnerships with four Native American tribes to launch prediction market apps. Meanwhile, Coinbase has agreed to halt sports event contracts in Michigan, and 39 states and Washington, D.C., are urging the Supreme Court to review a ruling favoring Kalshi in New Jersey.",
+      "Elsewhere, Sen. Richard Blumenthal plans to expand his gambling VIP inquiry, two sports stars have signed betting-related endorsement deals, and Macquarie forecasts mixed third-quarter results across the gaming industry.",
+      "Four Native American tribes have partnered with Kalshi to launch prediction-market apps, breaking with many tribal gaming groups that are fighting the company in court over its sports-event contracts.",
+      "The Alabama-Quassarte Tribal Town in Oklahoma and three California tribes – Greenville Rancheria, Kletsel Dehe Wintun Nation and Alturas Indian Rancheria – will each own their customer-facing platforms, controlling branding, marketing and customer relationships. Meanwhile, Kalshi will provide the trading infrastructure and liquidity.",
+      "The agreements follow Kalshi’s September partnership with Louisiana’s Tunica-Biloxi Tribe . For the participating tribes, the appeal is primarily economic, particularly for those with limited access to traditional casino revenue."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/utah-seeks-us612m-from-kalshi-over-betting-laws-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/utah-seeks-us612m-from-kalshi-over-betting-laws-2026/data.json",
+  "title": "Utah seeks US$61.2m from Kalshi over betting laws — CryptoCasinoMedia",
+  "description": "The state is seeking to block sports, political and cultural event contracts for Utah residents as the dispute over federal oversight continues.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2020/08/Norway-submits-new-Gambling-legislation-to-EC.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/utah-seeks-us612m-from-kalshi-over-betting-laws-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Utah seeks US$61.2m from Kalshi over betting laws",
+        "description": "The state is seeking to block sports, political and cultural event contracts for Utah residents as the dispute over federal oversight continues.",
+        "datePublished": "2026-10-22T17:18:42Z",
+        "dateModified": "2026-10-22T17:18:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/utah-seeks-us612m-from-kalshi-over-betting-laws-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2020/08/Norway-submits-new-Gambling-legislation-to-EC.jpg?v=3",
+          "caption": "Utah seeks US$61.2m from Kalshi over betting laws",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The state is seeking to block sports, political and cultural event contracts for Utah residents as the dispute over federal oversight continues. U.S.- Utah Attorney General Derek Brown has filed a new complaint against prediction market operator Kalshi , an affiliate and two Susquehanna trading firms, accusing them of violating state gambling laws. Submitted on October 20 to Utah’s Third District Court, the action seeks up to US$61.2m in restitution and other financial remedies, alongside measures to prevent the companies from continuing the alleged unlawful activity. The state wants Kalshi to stop offering event contracts related to sports, politics, elections and culture to Utah residents. Brown’s office is also seeking geographic restrictions on access to the platform and the recovery of profits it says were obtained through illegal transactions. According to the complaint, Kalshi generated between US$30.6m and US$61.2m in fees from accounts in Utah, where users placed trades worth a combined US$3bn. The filing states that at least 32,000 residents have used the platform. Brown’s office alleges that Kalshi began offering markets to Utah users by September 2024, despite knowing that the activity violated state law. The attorney general reiterated the state’s longstanding opposition to gambling, saying it has maintained that position since becoming a state in 1896. Kalshi has rejected Utah’s position , arguing that the platform operates under federal financial regulation and should not be subject to the state’s interpretation of gambling law. “Kalshi is a federally regulated financial exchange, like the stock market. Our customers trade with each other and set the prices. As a national derivatives market overseen by the CFTC, the company answers to federal law, and no single state should have a veto over it,” a company spokesperson said.",
+        "dateline": "2026-10-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The state is seeking to block sports, political and cultural event contracts for Utah residents as the dispute over federal oversight continues."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Utah Attorney General Derek Brown has filed a new complaint against prediction market operator Kalshi , an affiliate and two Susquehanna trading firms, accusing them of violating state gambling laws. Submitted on October 20 to Utah’s Third District Court, the action seeks up to US$61.2m in restitution and other financial remedies, alongside measures to prevent the companies from continuing the alleged unlawful activity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Utah seeks US$61.2m from Kalshi over betting laws",
+            "item": "https://cryptocasinomedia.com/press-releases/utah-seeks-us612m-from-kalshi-over-betting-laws-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88780016",
+    "slug": "utah-seeks-us612m-from-kalshi-over-betting-laws-2026",
+    "title": "Utah seeks US$61.2m from Kalshi over betting laws",
+    "publishedAt": "2026-10-22T17:18:42Z",
+    "modifiedAt": "2026-10-22T17:18:42Z",
+    "dateline": "2026-10-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/utah-kalshi-gambling-laws-lawsuit",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2020/08/Norway-submits-new-Gambling-legislation-to-EC.jpg?v=3",
+    "excerpt": "The state is seeking to block sports, political and cultural event contracts for Utah residents as the dispute over federal oversight continues.",
+    "lede": "The state is seeking to block sports, political and cultural event contracts for Utah residents as the dispute over federal oversight continues.",
+    "body": [
+      "The state is seeking to block sports, political and cultural event contracts for Utah residents as the dispute over federal oversight continues.",
+      "U.S.- Utah Attorney General Derek Brown has filed a new complaint against prediction market operator Kalshi , an affiliate and two Susquehanna trading firms, accusing them of violating state gambling laws. Submitted on October 20 to Utah’s Third District Court, the action seeks up to US$61.2m in restitution and other financial remedies, alongside measures to prevent the companies from continuing the alleged unlawful activity.",
+      "The state wants Kalshi to stop offering event contracts related to sports, politics, elections and culture to Utah residents. Brown’s office is also seeking geographic restrictions on access to the platform and the recovery of profits it says were obtained through illegal transactions.",
+      "According to the complaint, Kalshi generated between US$30.6m and US$61.2m in fees from accounts in Utah, where users placed trades worth a combined US$3bn. The filing states that at least 32,000 residents have used the platform.",
+      "Brown’s office alleges that Kalshi began offering markets to Utah users by September 2024, despite knowing that the activity violated state law. The attorney general reiterated the state’s longstanding opposition to gambling, saying it has maintained that position since becoming a state in 1896.",
+      "Kalshi has rejected Utah’s position , arguing that the platform operates under federal financial regulation and should not be subject to the state’s interpretation of gambling law. “Kalshi is a federally regulated financial exchange, like the stock market. Our customers trade with each other and set the prices. As a national derivatives market overseen by the CFTC, the company answers to federal law, and no single state should have a veto over it,” a company spokesperson said."
+    ]
+  }
+}

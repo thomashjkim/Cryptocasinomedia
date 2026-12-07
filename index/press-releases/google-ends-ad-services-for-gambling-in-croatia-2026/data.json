@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/google-ends-ad-services-for-gambling-in-croatia-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/google-ends-ad-services-for-gambling-in-croatia-2026/data.json",
+  "title": "Google ends ad services for gambling in Croatia — CryptoCasinoMedia",
+  "description": "Google will no longer allow affiliates and media platforms to use its ad services to publish gambling content/promotions to audiences in Croatia. The restriction will be applied as of 7 October and was confirmed via Google updating its country-specific terms f",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Google-search.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/google-ends-ad-services-for-gambling-in-croatia-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Google ends ad services for gambling in Croatia",
+        "description": "Google will no longer allow affiliates and media platforms to use its ad services to publish gambling content/promotions to audiences in Croatia. The restriction will be applied as of 7 October and was confirmed via Google updating its country-specific terms f",
+        "datePublished": "2026-09-14T10:54:05Z",
+        "dateModified": "2026-09-14T10:54:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/google-ends-ad-services-for-gambling-in-croatia-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Google-search.jpg?v=3",
+          "caption": "Google ends ad services for gambling in Croatia",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Google will no longer allow affiliates and media platforms to use its ad services to publish gambling content/promotions to audiences in Croatia. The restriction will be applied as of 7 October and was confirmed via Google updating its country-specific terms for Croatia of its Google Ad services. From 7 October, Google will revoke all existing Google Ad certifications for online gambling-promotional content in Croatia and will no longer accept new advertisers for online gambling. The notice detailed: “On October 7, 2026, Google Ads will update the country-specific information for Croatia in the Gambling and Gaming policy. “Under the updated policy, all promotion of content related to online gambling and targeting Croatia will be prohibited effective October 7, 2026. All existing certifications for advertisers of content promoting online gambling will be revoked, and applications for these certifications will no longer be accepted.” The measure is expected to affect affiliate websites and media portals that use paid advertising to direct customers towards gambling platforms.",
+        "dateline": "2026-09-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google will no longer allow affiliates and media platforms to use its ad services to publish gambling content/promotions to audiences in Croatia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The restriction will be applied as of 7 October and was confirmed via Google updating its country-specific terms for Croatia of its Google Ad services."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Google ends ad services for gambling in Croatia",
+            "item": "https://cryptocasinomedia.com/press-releases/google-ends-ad-services-for-gambling-in-croatia-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40865016",
+    "slug": "google-ends-ad-services-for-gambling-in-croatia-2026",
+    "title": "Google ends ad services for gambling in Croatia",
+    "publishedAt": "2026-09-14T10:54:05Z",
+    "modifiedAt": "2026-09-14T10:54:05Z",
+    "dateline": "2026-09-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/09/14/google-croatia-ads-gaming/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Google-search.jpg?v=3",
+    "excerpt": "Google will no longer allow affiliates and media platforms to use its ad services to publish gambling content/promotions to audiences in Croatia. The restriction will be applied as of 7 October and was confirmed via Google updating its country-specific terms f",
+    "lede": "Google will no longer allow affiliates and media platforms to use its ad services to publish gambling content/promotions to audiences in Croatia.",
+    "body": [
+      "Google will no longer allow affiliates and media platforms to use its ad services to publish gambling content/promotions to audiences in Croatia.",
+      "The restriction will be applied as of 7 October and was confirmed via Google updating its country-specific terms for Croatia of its Google Ad services.",
+      "From 7 October, Google will revoke all existing Google Ad certifications for online gambling-promotional content in Croatia and will no longer accept new advertisers for online gambling.",
+      "The notice detailed: “On October 7, 2026, Google Ads will update the country-specific information for Croatia in the Gambling and Gaming policy.",
+      "“Under the updated policy, all promotion of content related to online gambling and targeting Croatia will be prohibited effective October 7, 2026. All existing certifications for advertisers of content promoting online gambling will be revoked, and applications for these certifications will no longer be accepted.”",
+      "The measure is expected to affect affiliate websites and media portals that use paid advertising to direct customers towards gambling platforms."
+    ]
+  }
+}

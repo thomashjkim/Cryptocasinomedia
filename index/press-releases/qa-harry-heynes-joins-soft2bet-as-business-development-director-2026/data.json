@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/qa-harry-heynes-joins-soft2bet-as-business-development-director-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/qa-harry-heynes-joins-soft2bet-as-business-development-director-2026/data.json",
+  "title": "Q&A: Harry Heynes joins Soft2Bet as Business Development Director — CryptoCasinoMedia",
+  "description": "Soft2Bet has unveiled Harry Heynes as its new Business Development Director, who will work on growing the commercial capabilities of the B2C and B2B company. As he joins the company, Heynes speaks to SBC News about why he joined the company, what challenges he",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Soft2Bet-Harry-Heynes.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/qa-harry-heynes-joins-soft2bet-as-business-development-director-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Q&A: Harry Heynes joins Soft2Bet as Business Development Director",
+        "description": "Soft2Bet has unveiled Harry Heynes as its new Business Development Director, who will work on growing the commercial capabilities of the B2C and B2B company. As he joins the company, Heynes speaks to SBC News about why he joined the company, what challenges he",
+        "datePublished": "2026-09-22T09:00:00Z",
+        "dateModified": "2026-09-22T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/qa-harry-heynes-joins-soft2bet-as-business-development-director-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Soft2Bet-Harry-Heynes.jpg?v=3",
+          "caption": "Q&A: Harry Heynes joins Soft2Bet as Business Development Director",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Soft2Bet has unveiled Harry Heynes as its new Business Development Director, who will work on growing the commercial capabilities of the B2C and B2B company. As he joins the company, Heynes speaks to SBC News about why he joined the company, what challenges he wants to help operators solve and his ambitions in his new role. What drew you to Soft2Bet at this stage of its B2B growth? The timing was perfect because Soft2Bet is investing so much on building what a true B2B partnership should look like, complementing a very powerful proprietary suite of solutions that directly answers the biggest challenges operators face today. Having been a part of B2B commercial teams in iGaming for years, I immediately recognised the immense value in what Soft2Bet has created. I joined now because I see a unique opportunity to take a platform that is already performing at an industry-leading level and make it the go-to standard for top-tier operators globally. Where do you see an overlooked opportunity for Soft2Bet’s turnkey solutions? A business may have a strong brand and loyal customers, yet struggle to enter another market or improve its player experience with its current setup, and Soft2Bet’s turnkey offering can support that expansion. For me, the opportunity is to help those operators build on what already works, with technology adapted to their brand and the markets they want to serve.",
+        "dateline": "2026-09-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Soft2Bet has unveiled Harry Heynes as its new Business Development Director, who will work on growing the commercial capabilities of the B2C and B2B company. As he joins the company, Heynes speaks to SBC News about why he joined the company, what challenges he wants to help operators solve and his ambitions in his new role."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The timing was perfect because Soft2Bet is investing so much on building what a true B2B partnership should look like, complementing a very powerful proprietary suite of solutions that directly answers the biggest challenges operators face today."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Q&A: Harry Heynes joins Soft2Bet as Business Development Director",
+            "item": "https://cryptocasinomedia.com/press-releases/qa-harry-heynes-joins-soft2bet-as-business-development-director-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74559728",
+    "slug": "qa-harry-heynes-joins-soft2bet-as-business-development-director-2026",
+    "title": "Q&A: Harry Heynes joins Soft2Bet as Business Development Director",
+    "publishedAt": "2026-09-22T09:00:00Z",
+    "modifiedAt": "2026-09-22T09:00:00Z",
+    "dateline": "2026-09-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/09/22/harry-heynes-soft2bet-business-development/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Soft2Bet-Harry-Heynes.jpg?v=3",
+    "excerpt": "Soft2Bet has unveiled Harry Heynes as its new Business Development Director, who will work on growing the commercial capabilities of the B2C and B2B company. As he joins the company, Heynes speaks to SBC News about why he joined the company, what challenges he",
+    "lede": "Soft2Bet has unveiled Harry Heynes as its new Business Development Director, who will work on growing the commercial capabilities of the B2C and B2B company. As he joins the company, Heynes speaks to SBC News about why he joined the company, what challenges he wants to help operators solve and his ambitions in his new role.",
+    "body": [
+      "Soft2Bet has unveiled Harry Heynes as its new Business Development Director, who will work on growing the commercial capabilities of the B2C and B2B company. As he joins the company, Heynes speaks to SBC News about why he joined the company, what challenges he wants to help operators solve and his ambitions in his new role.",
+      "What drew you to Soft2Bet at this stage of its B2B growth?",
+      "The timing was perfect because Soft2Bet is investing so much on building what a true B2B partnership should look like, complementing a very powerful proprietary suite of solutions that directly answers the biggest challenges operators face today.",
+      "Having been a part of B2B commercial teams in iGaming for years, I immediately recognised the immense value in what Soft2Bet has created. I joined now because I see a unique opportunity to take a platform that is already performing at an industry-leading level and make it the go-to standard for top-tier operators globally.",
+      "Where do you see an overlooked opportunity for Soft2Bet’s turnkey solutions?",
+      "A business may have a strong brand and loyal customers, yet struggle to enter another market or improve its player experience with its current setup, and Soft2Bet’s turnkey offering can support that expansion. For me, the opportunity is to help those operators build on what already works, with technology adapted to their brand and the markets they want to serve."
+    ]
+  }
+}

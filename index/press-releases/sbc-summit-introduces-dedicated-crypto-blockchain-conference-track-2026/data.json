@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-summit-introduces-dedicated-crypto-blockchain-conference-track-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-summit-introduces-dedicated-crypto-blockchain-conference-track-2026/data.json",
+  "title": "SBC Summit introduces dedicated Crypto & Blockchain conference track — CryptoCasinoMedia",
+  "description": "SBC Summit will explore how the gambling industry is putting digital assets and blockchain technology into practice with the introduction of a dedicated ‘Crypto & Blockchain’ conference track. Taking place on Thursday, 1 October 2026, at the Feira Internaciona",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Summit-crypto-blockchain.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-summit-introduces-dedicated-crypto-blockchain-conference-track-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Summit introduces dedicated Crypto & Blockchain conference track",
+        "description": "SBC Summit will explore how the gambling industry is putting digital assets and blockchain technology into practice with the introduction of a dedicated ‘Crypto & Blockchain’ conference track. Taking place on Thursday, 1 October 2026, at the Feira Internaciona",
+        "datePublished": "2026-09-14T09:19:40Z",
+        "dateModified": "2026-09-14T09:19:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-summit-introduces-dedicated-crypto-blockchain-conference-track-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Summit-crypto-blockchain.jpg?v=3",
+          "caption": "SBC Summit introduces dedicated Crypto & Blockchain conference track",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "SBC Summit will explore how the gambling industry is putting digital assets and blockchain technology into practice with the introduction of a dedicated ‘ Crypto & Blockchain ’ conference track. Taking place on Thursday, 1 October 2026 , at the Feira Internacional de Lisboa, the track will bring together operators, payments leaders, fintech specialists, blockchain professionals and Web3 experts to examine where these technologies are delivering real-world value, the challenges surrounding their adoption and what comes next for their use across the industry. The Crypto & Blockchain track will feature as part of the Payment Expert Summit stage , alongside tracks covering Fintech (Tuesday, 29 September) and Global Payment Compliance (Wednesday, 30 September). Throughout the day, sessions will explore how operators can safely integrate crypto payments, the technologies enabling faster and more secure transactions, and what the wider industry can learn from crypto brands about acquisition, engagement and loyalty. “For a long time, conversations around crypto and blockchain were dominated by what the technology might eventually make possible. We are now at a point where the industry can have a much more practical conversation about where it actually works,” said Rasmus Sojmark , Founder and CEO of SBC. “Faster payments and new approaches to engagement are exciting, but adoption also brings questions around compliance, security and regulation that operators cannot ignore. We want this track to look at both sides: where the genuine opportunities lie and what needs to happen for businesses to take advantage of them responsibly.”",
+        "dateline": "2026-09-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SBC Summit will explore how the gambling industry is putting digital assets and blockchain technology into practice with the introduction of a dedicated ‘ Crypto & Blockchain ’ conference track."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Taking place on Thursday, 1 October 2026 , at the Feira Internacional de Lisboa, the track will bring together operators, payments leaders, fintech specialists, blockchain professionals and Web3 experts to examine where these technologies are delivering real-world value, the challenges surrounding their adoption and what comes next for their use across the industry."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Summit introduces dedicated Crypto & Blockchain conference track",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-summit-introduces-dedicated-crypto-blockchain-conference-track-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67989053",
+    "slug": "sbc-summit-introduces-dedicated-crypto-blockchain-conference-track-2026",
+    "title": "SBC Summit introduces dedicated Crypto & Blockchain conference track",
+    "publishedAt": "2026-09-14T09:19:40Z",
+    "modifiedAt": "2026-09-14T09:19:40Z",
+    "dateline": "2026-09-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/events/sbcevents/2026/09/14/sbc-summit-crypto/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/SBC-Summit-crypto-blockchain.jpg?v=3",
+    "excerpt": "SBC Summit will explore how the gambling industry is putting digital assets and blockchain technology into practice with the introduction of a dedicated ‘Crypto & Blockchain’ conference track. Taking place on Thursday, 1 October 2026, at the Feira Internaciona",
+    "lede": "SBC Summit will explore how the gambling industry is putting digital assets and blockchain technology into practice with the introduction of a dedicated ‘ Crypto & Blockchain ’ conference track.",
+    "body": [
+      "SBC Summit will explore how the gambling industry is putting digital assets and blockchain technology into practice with the introduction of a dedicated ‘ Crypto & Blockchain ’ conference track.",
+      "Taking place on Thursday, 1 October 2026 , at the Feira Internacional de Lisboa, the track will bring together operators, payments leaders, fintech specialists, blockchain professionals and Web3 experts to examine where these technologies are delivering real-world value, the challenges surrounding their adoption and what comes next for their use across the industry.",
+      "The Crypto & Blockchain track will feature as part of the Payment Expert Summit stage , alongside tracks covering Fintech (Tuesday, 29 September) and Global Payment Compliance (Wednesday, 30 September).",
+      "Throughout the day, sessions will explore how operators can safely integrate crypto payments, the technologies enabling faster and more secure transactions, and what the wider industry can learn from crypto brands about acquisition, engagement and loyalty.",
+      "“For a long time, conversations around crypto and blockchain were dominated by what the technology might eventually make possible. We are now at a point where the industry can have a much more practical conversation about where it actually works,” said Rasmus Sojmark , Founder and CEO of SBC.",
+      "“Faster payments and new approaches to engagement are exciting, but adoption also brings questions around compliance, security and regulation that operators cannot ignore. We want this track to look at both sides: where the genuine opportunities lie and what needs to happen for businesses to take advantage of them responsibly.”"
+    ]
+  }
+}

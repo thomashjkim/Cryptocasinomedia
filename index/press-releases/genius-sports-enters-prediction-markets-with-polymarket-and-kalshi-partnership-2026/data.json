@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026/data.json",
+  "title": "Genius Sports enters prediction markets with Polymarket and Kalshi partnerships — CryptoCasinoMedia",
+  "description": "Genius joins Sportradar which also recently signed two multi-year partnerships with the leading prediction markets operators.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2021/05/GENIUS_SPORTS_VERTICAL_BLUE_RGB.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Genius Sports enters prediction markets with Polymarket and Kalshi partnerships",
+        "description": "Genius joins Sportradar which also recently signed two multi-year partnerships with the leading prediction markets operators.",
+        "datePublished": "2026-08-06T11:59:05Z",
+        "dateModified": "2026-08-06T11:59:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2021/05/GENIUS_SPORTS_VERTICAL_BLUE_RGB.png?v=3",
+          "caption": "Genius Sports enters prediction markets with Polymarket and Kalshi partnerships",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "This week, Genius Sports announced two separate partnerships with US-regulated prediction market operators Polymarket and Kalshi, aiming to bolster the provision of official sports data. Both deals mark the sports data provider’s entry into the prediction markets fold. Announced on Tuesday , the sports data provider will supply Polymarket, which operates under the regulation of the US Commodity Futures Trading Commission (CFTC), with official, real-time event data and league integrity services. It will also provide exclusive live streaming rights for selected competitions, notably Italy’s Serie A, specifically for US audiences and support for digital marketing via Genius Sports’ media properties owned by Legend. The collaboration is designed to connect the live streaming of Serie A matches with “related real-time event contracts”, thereby linking fan engagement with prediction market offerings. Polymarket highlighted that the partnership enables sports leagues to monitor prediction market activity in real time and to identify irregular trading patterns.",
+        "dateline": "2026-08-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This week, Genius Sports announced two separate partnerships with US-regulated prediction market operators Polymarket and Kalshi, aiming to bolster the provision of official sports data."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both deals mark the sports data provider’s entry into the prediction markets fold."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Genius Sports enters prediction markets with Polymarket and Kalshi partnerships",
+            "item": "https://cryptocasinomedia.com/press-releases/genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5111994",
+    "slug": "genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026",
+    "title": "Genius Sports enters prediction markets with Polymarket and Kalshi partnerships",
+    "publishedAt": "2026-08-06T11:59:05Z",
+    "modifiedAt": "2026-08-06T11:59:05Z",
+    "dateline": "2026-08-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/genius-sports-enters-prediction-markets-polymarket-kalshi-partnerships/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2021/05/GENIUS_SPORTS_VERTICAL_BLUE_RGB.png?v=3",
+    "excerpt": "Genius joins Sportradar which also recently signed two multi-year partnerships with the leading prediction markets operators.",
+    "lede": "This week, Genius Sports announced two separate partnerships with US-regulated prediction market operators Polymarket and Kalshi, aiming to bolster the provision of official sports data.",
+    "body": [
+      "This week, Genius Sports announced two separate partnerships with US-regulated prediction market operators Polymarket and Kalshi, aiming to bolster the provision of official sports data.",
+      "Both deals mark the sports data provider’s entry into the prediction markets fold.",
+      "Announced on Tuesday , the sports data provider will supply Polymarket, which operates under the regulation of the US Commodity Futures Trading Commission (CFTC), with official, real-time event data and league integrity services.",
+      "It will also provide exclusive live streaming rights for selected competitions, notably Italy’s Serie A, specifically for US audiences and support for digital marketing via Genius Sports’ media properties owned by Legend.",
+      "The collaboration is designed to connect the live streaming of Serie A matches with “related real-time event contracts”, thereby linking fan engagement with prediction market offerings.",
+      "Polymarket highlighted that the partnership enables sports leagues to monitor prediction market activity in real time and to identify irregular trading patterns."
+    ]
+  }
+}

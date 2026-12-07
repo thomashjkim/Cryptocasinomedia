@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dieter-john-feg-ceo-vision-is-nothing-without-the-engine-behind-it-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dieter-john-feg-ceo-vision-is-nothing-without-the-engine-behind-it-2026/data.json",
+  "title": "Dieter John, FEG CEO: vision is nothing without the engine behind it — CryptoCasinoMedia",
+  "description": "“Heritage is an asset, not an anchor,” asserts Dieter John, Chief Executive Officer of FEG (Fortuna Entertainment Group), as the Central and Eastern Europe (CEE) gambling group readies itself for what it believes is a coming wave of consolidation in the region",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Dieter_Small_7-6ac661ea5969d.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dieter-john-feg-ceo-vision-is-nothing-without-the-engine-behind-it-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dieter John, FEG CEO: vision is nothing without the engine behind it",
+        "description": "“Heritage is an asset, not an anchor,” asserts Dieter John, Chief Executive Officer of FEG (Fortuna Entertainment Group), as the Central and Eastern Europe (CEE) gambling group readies itself for what it believes is a coming wave of consolidation in the region",
+        "datePublished": "2026-10-08T09:30:00Z",
+        "dateModified": "2026-10-08T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dieter-john-feg-ceo-vision-is-nothing-without-the-engine-behind-it-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Dieter_Small_7-6ac661ea5969d.jpg?v=3",
+          "caption": "Dieter John, FEG CEO: vision is nothing without the engine behind it",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "“Heritage is an asset, not an anchor,” asserts Dieter John , Chief Executive Officer of FEG (Fortuna Entertainment Group), as the Central and Eastern Europe (CEE) gambling group readies itself for what it believes is a coming wave of consolidation in the region. The CEE markets have caught a lot of attention in recent years. Entain , the UK-based multinational, set up its Entain CEE division back in 2023, although it is now withdrawing from the joint venture. Flutter , another global giant, has been actively expanding. With regional and international competitors aplenty, FEG has set itself an ambitious goal of local leadership in its five core markets. John believes FEG stands to reap the rewards of a forthcoming consolidation, with the firm’s heritage, five year vision under the ‘FEG 2.0’ strategy, and focus on international talent boosting leadership’s confidence in success. “We see that consolidation is happening in the eastern and southeastern region,” John remarked in Lisbon. “We are the natural consolidator. If you look at our history, it’s a proven track record of M&A in many markets. “We started in Czechia in 1990, and moved into Slovakia in 1991. In 2005 we entered Poland, in 2015 we entered Romania, and in 2017, Croatia. Then there was an eight year pause because we had to fix the bases. We had to build our tech stack, invest in our product.” FEG has a lot of faith in its heritage as a CEE-founded, M&A driven group.",
+        "dateline": "2026-10-08 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“Heritage is an asset, not an anchor,” asserts Dieter John , Chief Executive Officer of FEG (Fortuna Entertainment Group), as the Central and Eastern Europe (CEE) gambling group readies itself for what it believes is a coming wave of consolidation in the region."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CEE markets have caught a lot of attention in recent years. Entain , the UK-based multinational, set up its Entain CEE division back in 2023, although it is now withdrawing from the joint venture. Flutter , another global giant, has been actively expanding."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dieter John, FEG CEO: vision is nothing without the engine behind it",
+            "item": "https://cryptocasinomedia.com/press-releases/dieter-john-feg-ceo-vision-is-nothing-without-the-engine-behind-it-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29889483",
+    "slug": "dieter-john-feg-ceo-vision-is-nothing-without-the-engine-behind-it-2026",
+    "title": "Dieter John, FEG CEO: vision is nothing without the engine behind it",
+    "publishedAt": "2026-10-08T09:30:00Z",
+    "modifiedAt": "2026-10-08T09:30:00Z",
+    "dateline": "2026-10-08 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/10/08/dieter-john-feg-ceo-entain-cee/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Dieter_Small_7-6ac661ea5969d.jpg?v=3",
+    "excerpt": "“Heritage is an asset, not an anchor,” asserts Dieter John, Chief Executive Officer of FEG (Fortuna Entertainment Group), as the Central and Eastern Europe (CEE) gambling group readies itself for what it believes is a coming wave of consolidation in the region",
+    "lede": "“Heritage is an asset, not an anchor,” asserts Dieter John , Chief Executive Officer of FEG (Fortuna Entertainment Group), as the Central and Eastern Europe (CEE) gambling group readies itself for what it believes is a coming wave of consolidation in the region.",
+    "body": [
+      "“Heritage is an asset, not an anchor,” asserts Dieter John , Chief Executive Officer of FEG (Fortuna Entertainment Group), as the Central and Eastern Europe (CEE) gambling group readies itself for what it believes is a coming wave of consolidation in the region.",
+      "The CEE markets have caught a lot of attention in recent years. Entain , the UK-based multinational, set up its Entain CEE division back in 2023, although it is now withdrawing from the joint venture. Flutter , another global giant, has been actively expanding.",
+      "With regional and international competitors aplenty, FEG has set itself an ambitious goal of local leadership in its five core markets. John believes FEG stands to reap the rewards of a forthcoming consolidation, with the firm’s heritage, five year vision under the ‘FEG 2.0’ strategy, and focus on international talent boosting leadership’s confidence in success.",
+      "“We see that consolidation is happening in the eastern and southeastern region,” John remarked in Lisbon. “We are the natural consolidator. If you look at our history, it’s a proven track record of M&A in many markets.",
+      "“We started in Czechia in 1990, and moved into Slovakia in 1991. In 2005 we entered Poland, in 2015 we entered Romania, and in 2017, Croatia. Then there was an eight year pause because we had to fix the bases. We had to build our tech stack, invest in our product.”",
+      "FEG has a lot of faith in its heritage as a CEE-founded, M&A driven group."
+    ]
+  }
+}

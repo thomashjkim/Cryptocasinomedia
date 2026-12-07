@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/data.json",
+  "title": "Blueprint Gaming brings the fire of Westeros to life in House of the Dragon — CryptoCasinoMedia",
+  "description": "The release introduces a range of modifiers, collect features and enhancements designed to add variety to the gameplay experience.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Blueprint-Gaming-House-of-the-Dragon.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Blueprint Gaming brings the fire of Westeros to life in House of the Dragon",
+        "description": "The release introduces a range of modifiers, collect features and enhancements designed to add variety to the gameplay experience.",
+        "datePublished": "2026-09-24T09:17:36Z",
+        "dateModified": "2026-09-24T09:17:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Blueprint-Gaming-House-of-the-Dragon.jpg?v=3",
+          "caption": "Blueprint Gaming brings the fire of Westeros to life in House of the Dragon",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The release introduces a range of modifiers, collect features and enhancements designed to add variety to the gameplay experience. Press release.- Blueprint Gaming has unleashed the power of House Targaryen with the launch of its House of the Dragon slot, bringing the iconic HBO series to life through an enriched collect model and a bonus experience powered by an array of fiery modifiers. Developed in partnership with Warner Bros. Discovery Global Experiences, the latest addition to Blueprint’s HBO-inspired roadmap follows the record-breaking launch of Game of Thrones , which became the studio’s strongest-ever global launch in seven of its top 10 markets. Building on that momentum, House of the Dragon brings the world of Westeros to life from a new Targaryen perspective. The Dragon’s Wheel introduces a base and bonus money collect experience, triggered when a Dragon’s Wheel scatter symbol lands alongside a collect. Landing Dragon Emblems on a mini wheel awards cash values of up to 150x, plus additional spins. If the top prize is awarded, access is granted to the Dance of the Dragon Spins Bonus, where all Dragon Pots are in play. Coin symbols that randomly land during the main game or Dance of the Dragon Spins can also awaken Syrax, with the legendary dragon then awarding one of several modifiers. These can add bonus scatter symbols, cash prize and collect symbols, wilds, or trigger a cascading sequence to guarantee winning combinations if none have occurred on a previous spin. Dragon egg bonus scatters that land during base play are collected by their respective pot placed above the grid. Landing three or more bonus scatters opens the Dance of the Dragons Spins bonus, which initially grants 10 spins and at least one of five egg enhancements from the pots.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The release introduces a range of modifiers, collect features and enhancements designed to add variety to the gameplay experience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Blueprint Gaming has unleashed the power of House Targaryen with the launch of its House of the Dragon slot, bringing the iconic HBO series to life through an enriched collect model and a bonus experience powered by an array of fiery modifiers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blueprint Gaming brings the fire of Westeros to life in House of the Dragon",
+            "item": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97865028",
+    "slug": "blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026",
+    "title": "Blueprint Gaming brings the fire of Westeros to life in House of the Dragon",
+    "publishedAt": "2026-09-24T09:17:36Z",
+    "modifiedAt": "2026-09-24T09:17:36Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Blueprint-Gaming-House-of-the-Dragon.jpg?v=3",
+    "excerpt": "The release introduces a range of modifiers, collect features and enhancements designed to add variety to the gameplay experience.",
+    "lede": "The release introduces a range of modifiers, collect features and enhancements designed to add variety to the gameplay experience.",
+    "body": [
+      "The release introduces a range of modifiers, collect features and enhancements designed to add variety to the gameplay experience.",
+      "Press release.- Blueprint Gaming has unleashed the power of House Targaryen with the launch of its House of the Dragon slot, bringing the iconic HBO series to life through an enriched collect model and a bonus experience powered by an array of fiery modifiers.",
+      "Developed in partnership with Warner Bros. Discovery Global Experiences, the latest addition to Blueprint’s HBO-inspired roadmap follows the record-breaking launch of Game of Thrones , which became the studio’s strongest-ever global launch in seven of its top 10 markets. Building on that momentum, House of the Dragon brings the world of Westeros to life from a new Targaryen perspective.",
+      "The Dragon’s Wheel introduces a base and bonus money collect experience, triggered when a Dragon’s Wheel scatter symbol lands alongside a collect. Landing Dragon Emblems on a mini wheel awards cash values of up to 150x, plus additional spins. If the top prize is awarded, access is granted to the Dance of the Dragon Spins Bonus, where all Dragon Pots are in play.",
+      "Coin symbols that randomly land during the main game or Dance of the Dragon Spins can also awaken Syrax, with the legendary dragon then awarding one of several modifiers. These can add bonus scatter symbols, cash prize and collect symbols, wilds, or trigger a cascading sequence to guarantee winning combinations if none have occurred on a previous spin.",
+      "Dragon egg bonus scatters that land during base play are collected by their respective pot placed above the grid. Landing three or more bonus scatters opens the Dance of the Dragons Spins bonus, which initially grants 10 spins and at least one of five egg enhancements from the pots."
+    ]
+  }
+}

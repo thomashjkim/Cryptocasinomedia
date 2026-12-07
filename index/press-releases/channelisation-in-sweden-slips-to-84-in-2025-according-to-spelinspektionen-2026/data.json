@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/data.json",
+  "title": "Channelisation in Sweden slips to 84% in 2025, according to Spelinspektionen — CryptoCasinoMedia",
+  "description": "However, when excluding the player survey method used to assess channelisation, the figure slipped to 78%.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/cartist-xzekyfpi6s8-unsplash-1-1-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Channelisation in Sweden slips to 84% in 2025, according to Spelinspektionen",
+        "description": "However, when excluding the player survey method used to assess channelisation, the figure slipped to 78%.",
+        "datePublished": "2026-06-16T11:35:16Z",
+        "dateModified": "2026-06-16T11:35:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/cartist-xzekyfpi6s8-unsplash-1-1-scaled.jpg?v=3",
+          "caption": "Channelisation in Sweden slips to 84% in 2025, according to Spelinspektionen",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Sweden’s Spelinspektionen has estimated that channelisation for online gambling slipped 1% to 84% in 2025. However, when excluding the player survey method used to assess channelisation, the figure slipped to 78%. This rate was based on traffic to licensed operators and subsequent turnover estimates. The 84% figure represents a slight drop from the regulator’s 2024 assessment and a further decline from the 86% rate it reported in 2023. The report, published on 15 June , combined data from two key sources – a comprehensive player survey and an internet-traffic-based turnover estimate. This methodology was first used for the 2024 report. The player survey, conducted by Verian between February and March, asked respondents about their most recent gambling activity and whether it had occurred with a licensed operator. A sample of 6,744 respondents, with 4,175 having gambled in the past 12 months, was used.",
+        "dateline": "2026-06-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sweden’s Spelinspektionen has estimated that channelisation for online gambling slipped 1% to 84% in 2025."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "However, when excluding the player survey method used to assess channelisation, the figure slipped to 78%. This rate was based on traffic to licensed operators and subsequent turnover estimates."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Channelisation in Sweden slips to 84% in 2025, according to Spelinspektionen",
+            "item": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17872396",
+    "slug": "channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026",
+    "title": "Channelisation in Sweden slips to 84% in 2025, according to Spelinspektionen",
+    "publishedAt": "2026-06-16T11:35:16Z",
+    "modifiedAt": "2026-06-16T11:35:16Z",
+    "dateline": "2026-06-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/swedish-channelisation-slips-84-2025-spelinspektionen-reports/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/cartist-xzekyfpi6s8-unsplash-1-1-scaled.jpg?v=3",
+    "excerpt": "However, when excluding the player survey method used to assess channelisation, the figure slipped to 78%.",
+    "lede": "Sweden’s Spelinspektionen has estimated that channelisation for online gambling slipped 1% to 84% in 2025.",
+    "body": [
+      "Sweden’s Spelinspektionen has estimated that channelisation for online gambling slipped 1% to 84% in 2025.",
+      "However, when excluding the player survey method used to assess channelisation, the figure slipped to 78%. This rate was based on traffic to licensed operators and subsequent turnover estimates.",
+      "The 84% figure represents a slight drop from the regulator’s 2024 assessment and a further decline from the 86% rate it reported in 2023.",
+      "The report, published on 15 June , combined data from two key sources – a comprehensive player survey and an internet-traffic-based turnover estimate. This methodology was first used for the 2024 report.",
+      "The player survey, conducted by Verian between February and March, asked respondents about their most recent gambling activity and whether it had occurred with a licensed operator.",
+      "A sample of 6,744 respondents, with 4,175 having gambled in the past 12 months, was used."
+    ]
+  }
+}

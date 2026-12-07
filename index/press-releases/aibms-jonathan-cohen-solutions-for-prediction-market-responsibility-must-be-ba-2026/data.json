@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/aibms-jonathan-cohen-solutions-for-prediction-market-responsibility-must-be-ba-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/aibms-jonathan-cohen-solutions-for-prediction-market-responsibility-must-be-ba-2026/data.json",
+  "title": "AIBM’s Jonathan Cohen: Solutions for Prediction Market Responsibility Must Be Backed by Data — CryptoCasinoMedia",
+  "description": "In a Gambling Insider Q&A, AIBM sports betting policy lead Jonathan Cohen discusses his advocacy group’s mission, the deterioration of American trust, gambling’s need for better guardrails, and the “gravitational pull of prediction markets.” “A regulated [gamb",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/jonathan-cohen-aibm-bts-pbs-break-the-deadlock-gambling-with-your-lifewith-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/aibms-jonathan-cohen-solutions-for-prediction-market-responsibility-must-be-ba-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "AIBM’s Jonathan Cohen: Solutions for Prediction Market Responsibility Must Be Backed by Data",
+        "description": "In a Gambling Insider Q&A, AIBM sports betting policy lead Jonathan Cohen discusses his advocacy group’s mission, the deterioration of American trust, gambling’s need for better guardrails, and the “gravitational pull of prediction markets.” “A regulated [gamb",
+        "datePublished": "2026-05-06T16:14:51Z",
+        "dateModified": "2026-05-06T16:14:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/aibms-jonathan-cohen-solutions-for-prediction-market-responsibility-must-be-ba-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/jonathan-cohen-aibm-bts-pbs-break-the-deadlock-gambling-with-your-lifewith-.jpg?v=3",
+          "caption": "AIBM’s Jonathan Cohen: Solutions for Prediction Market Responsibility Must Be Backed by Data",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In a Gambling Insider Q&A, AIBM sports betting policy lead Jonathan Cohen discusses his advocacy group’s mission, the deterioration of American trust, gambling’s need for better guardrails, and the “gravitational pull of prediction markets.” “A regulated [gambling] market is better than an unregulated market,” the American Institute for Boys and Men ’s (AIBM) Jonathan Cohen told Gambling Insider during a wide-ranging interview in late April. While even regulated gambling has its downsides, DraftKings and FanDuel have an accountability that “is far and away better than some of the alternatives” in the black and gray markets, Cohen believes. “We are trying to set a standard for advocates to care about the illegal market. If you care about the well-being of boys and men… you have to care about Stake and Fliff [ examples of sweepstakes operators that have been banned in several states ]. Because without a doubt, these offshore or illegal providers are harming young men.” A few months into a 2-year stint as AIBM’s sports betting policy lead, Cohen is an advocate, an academic, and the author of two books about US gambling policy . Well-known in the gambling industry, he is increasingly part of mainstream coverage of the US’s exponential gambling growth. In March, Cohen played a featured role in PBS’ Breaking the Deadlock: Gambling With Your Life episode. The Brookings Institution also included him in its first prediction market discussion, alongside former commissioners of the Commodity Futures Trading Commission and the Administration for Native Americans.",
+        "dateline": "2026-05-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a Gambling Insider Q&A, AIBM sports betting policy lead Jonathan Cohen discusses his advocacy group’s mission, the deterioration of American trust, gambling’s need for better guardrails, and the “gravitational pull of prediction markets.”"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“A regulated [gambling] market is better than an unregulated market,” the American Institute for Boys and Men ’s (AIBM) Jonathan Cohen told Gambling Insider during a wide-ranging interview in late April."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AIBM’s Jonathan Cohen: Solutions for Prediction Market Responsibility Must Be Backed by Data",
+            "item": "https://cryptocasinomedia.com/press-releases/aibms-jonathan-cohen-solutions-for-prediction-market-responsibility-must-be-ba-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3116324",
+    "slug": "aibms-jonathan-cohen-solutions-for-prediction-market-responsibility-must-be-ba-2026",
+    "title": "AIBM’s Jonathan Cohen: Solutions for Prediction Market Responsibility Must Be Backed by Data",
+    "publishedAt": "2026-05-06T16:14:51Z",
+    "modifiedAt": "2026-05-06T16:14:51Z",
+    "dateline": "2026-05-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/158528/aibm-jonthan-cohen-prediction-markets-sports-betting-sweepstakes-casinos",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/jonathan-cohen-aibm-bts-pbs-break-the-deadlock-gambling-with-your-lifewith-.jpg?v=3",
+    "excerpt": "In a Gambling Insider Q&A, AIBM sports betting policy lead Jonathan Cohen discusses his advocacy group’s mission, the deterioration of American trust, gambling’s need for better guardrails, and the “gravitational pull of prediction markets.” “A regulated [gamb",
+    "lede": "In a Gambling Insider Q&A, AIBM sports betting policy lead Jonathan Cohen discusses his advocacy group’s mission, the deterioration of American trust, gambling’s need for better guardrails, and the “gravitational pull of prediction markets.”",
+    "body": [
+      "In a Gambling Insider Q&A, AIBM sports betting policy lead Jonathan Cohen discusses his advocacy group’s mission, the deterioration of American trust, gambling’s need for better guardrails, and the “gravitational pull of prediction markets.”",
+      "“A regulated [gambling] market is better than an unregulated market,” the American Institute for Boys and Men ’s (AIBM) Jonathan Cohen told Gambling Insider during a wide-ranging interview in late April.",
+      "While even regulated gambling has its downsides, DraftKings and FanDuel have an accountability that “is far and away better than some of the alternatives” in the black and gray markets, Cohen believes.",
+      "“We are trying to set a standard for advocates to care about the illegal market. If you care about the well-being of boys and men… you have to care about Stake and Fliff [ examples of sweepstakes operators that have been banned in several states ]. Because without a doubt, these offshore or illegal providers are harming young men.”",
+      "A few months into a 2-year stint as AIBM’s sports betting policy lead, Cohen is an advocate, an academic, and the author of two books about US gambling policy .",
+      "Well-known in the gambling industry, he is increasingly part of mainstream coverage of the US’s exponential gambling growth. In March, Cohen played a featured role in PBS’ Breaking the Deadlock: Gambling With Your Life episode. The Brookings Institution also included him in its first prediction market discussion, alongside former commissioners of the Commodity Futures Trading Commission and the Administration for Native Americans."
+    ]
+  }
+}

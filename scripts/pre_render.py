@@ -223,16 +223,25 @@ def is_article_published(article):
 # Filter published articles; scheduled un-published articles remain hidden until published
 articles_published = [a for a in articles_data if is_article_published(a)]
 
-# Load 1,000 historical wire archive articles
-archive_json_path = os.path.join(PROJECT_ROOT, "data", "articles_archive_1000.json")
-if os.path.exists(archive_json_path):
+# Load all historical wire archive files (data/articles_archive_*.json)
+import glob as _glob
+seen_pre_slugs = {a.get("slug") for a in articles_published if a.get("slug")}
+total_archive_loaded = 0
+for archive_json_path in sorted(_glob.glob(os.path.join(PROJECT_ROOT, "data", "articles_archive_*.json"))):
     try:
         with open(archive_json_path, "r", encoding="utf-8") as arf:
             archive_articles = json.load(arf)
-            articles_published.extend(archive_articles)
-            print(f"Loaded {len(archive_articles)} archive articles. Total in pre_render: {len(articles_published)}")
+            added_here = 0
+            for aa in archive_articles:
+                s = aa.get("slug")
+                if s and s not in seen_pre_slugs:
+                    seen_pre_slugs.add(s)
+                    articles_published.append(aa)
+                    added_here += 1
+            total_archive_loaded += added_here
     except Exception as e:
-        print(f"Warning loading archive in pre_render: {e}")
+        print(f"Warning loading archive {archive_json_path} in pre_render: {e}")
+print(f"Loaded {total_archive_loaded} archive articles. Total in pre_render: {len(articles_published)}")
 
 articles_sorted = sorted(articles_published, key=lambda x: x.get('firstPublishedAt') or x['publishedAt'], reverse=True)
 

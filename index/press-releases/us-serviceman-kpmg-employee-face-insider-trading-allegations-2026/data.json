@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-serviceman-kpmg-employee-face-insider-trading-allegations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-serviceman-kpmg-employee-face-insider-trading-allegations-2026/data.json",
+  "title": "US Serviceman & KPMG Employee Face Insider Trading Allegations — CryptoCasinoMedia",
+  "description": "A fresh batch of criminal charges is coming against several individuals alleged to have used insider information to trade on prediction markets. The cases include a US service member who traded on military actions and a KPMG employee who traded on public compa",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/Insider-Trading.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-serviceman-kpmg-employee-face-insider-trading-allegations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US Serviceman & KPMG Employee Face Insider Trading Allegations",
+        "description": "A fresh batch of criminal charges is coming against several individuals alleged to have used insider information to trade on prediction markets. The cases include a US service member who traded on military actions and a KPMG employee who traded on public compa",
+        "datePublished": "2026-08-28T12:36:32Z",
+        "dateModified": "2026-08-28T12:36:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-serviceman-kpmg-employee-face-insider-trading-allegations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/Insider-Trading.jpg?v=3",
+          "caption": "US Serviceman & KPMG Employee Face Insider Trading Allegations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A fresh batch of criminal charges is coming against several individuals alleged to have used insider information to trade on prediction markets. The cases include a US service member who traded on military actions and a KPMG employee who traded on public company earnings. The Wall Street Journal reported that the serviceman placed successful bets on Polymarket related to military action in Iran and Venezuela . The KPMG employee, meanwhile, is accused of using privileged information to wager on whether a specific public company would beat the consensus estimate for quarterly earnings. KPMG is an accounting firm, and the employee may have had access to company financial details before any public release of the data. The company has not commented on the case. If the charges are filed, it would add to two ongoing criminal cases in the US against American soldier Gannon Ken Van Dyke and Google engineer Michele Spagnuolo . Both are accused of using insider information to profit on markets on Polymarket. Additionally, two Israeli military officers have been arrested in their home country for trading on markets related to the conflict in the Middle East on Polymarket.",
+        "dateline": "2026-08-28 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A fresh batch of criminal charges is coming against several individuals alleged to have used insider information to trade on prediction markets. The cases include a US service member who traded on military actions and a KPMG employee who traded on public company earnings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Wall Street Journal reported that the serviceman placed successful bets on Polymarket related to military action in Iran and Venezuela ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US Serviceman & KPMG Employee Face Insider Trading Allegations",
+            "item": "https://cryptocasinomedia.com/press-releases/us-serviceman-kpmg-employee-face-insider-trading-allegations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56483810",
+    "slug": "us-serviceman-kpmg-employee-face-insider-trading-allegations-2026",
+    "title": "US Serviceman & KPMG Employee Face Insider Trading Allegations",
+    "publishedAt": "2026-08-28T12:36:32Z",
+    "modifiedAt": "2026-08-28T12:36:32Z",
+    "dateline": "2026-08-28 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/28/us-serviceman-kpmg-employee-face-insider-trading-allegations/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/Insider-Trading.jpg?v=3",
+    "excerpt": "A fresh batch of criminal charges is coming against several individuals alleged to have used insider information to trade on prediction markets. The cases include a US service member who traded on military actions and a KPMG employee who traded on public compa",
+    "lede": "A fresh batch of criminal charges is coming against several individuals alleged to have used insider information to trade on prediction markets. The cases include a US service member who traded on military actions and a KPMG employee who traded on public company earnings.",
+    "body": [
+      "A fresh batch of criminal charges is coming against several individuals alleged to have used insider information to trade on prediction markets. The cases include a US service member who traded on military actions and a KPMG employee who traded on public company earnings.",
+      "The Wall Street Journal reported that the serviceman placed successful bets on Polymarket related to military action in Iran and Venezuela .",
+      "The KPMG employee, meanwhile, is accused of using privileged information to wager on whether a specific public company would beat the consensus estimate for quarterly earnings.",
+      "KPMG is an accounting firm, and the employee may have had access to company financial details before any public release of the data. The company has not commented on the case.",
+      "If the charges are filed, it would add to two ongoing criminal cases in the US against American soldier Gannon Ken Van Dyke and Google engineer Michele Spagnuolo . Both are accused of using insider information to profit on markets on Polymarket.",
+      "Additionally, two Israeli military officers have been arrested in their home country for trading on markets related to the conflict in the Middle East on Polymarket."
+    ]
+  }
+}

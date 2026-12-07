@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/greece-stands-by-player-tax-increase-on-gambling-winnings-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/greece-stands-by-player-tax-increase-on-gambling-winnings-2026/data.json",
+  "title": "Greece stands by player tax increase on gambling winnings — CryptoCasinoMedia",
+  "description": "Kyriakos Pierrakakis, Greece’s Finance Minister, has stood by the decision to increase taxes on online casino game winnings as a means to “grow revenues for public services”. Figures published in October show that taxes withheld from gambling winnings were €36",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Kyriakos-Pierrakaki-Greece-Finance-minister-e1793708524465.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/greece-stands-by-player-tax-increase-on-gambling-winnings-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Greece stands by player tax increase on gambling winnings",
+        "description": "Kyriakos Pierrakakis, Greece’s Finance Minister, has stood by the decision to increase taxes on online casino game winnings as a means to “grow revenues for public services”. Figures published in October show that taxes withheld from gambling winnings were €36",
+        "datePublished": "2026-11-03T12:30:00Z",
+        "dateModified": "2026-11-03T12:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/greece-stands-by-player-tax-increase-on-gambling-winnings-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Kyriakos-Pierrakaki-Greece-Finance-minister-e1793708524465.jpg?v=3",
+          "caption": "Greece stands by player tax increase on gambling winnings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Kyriakos Pierrakakis , Greece’s Finance Minister, has stood by the decision to increase taxes on online casino game winnings as a means to “grow revenues for public services”. Figures published in October show that taxes withheld from gambling winnings were €369m (£307m) between January-August 2026, up 27.3% on year comparatives of €290m. Total GGR was up 4.2% to €2.06bn and state participation receipts from operators were up 7.9% to €484.5m. The figures cover the wider gambling market and do not isolate the contribution of July’s player tax increase. The tax raise (introduced on 1 July) increased the rate on online casino winnings (€100–500) from 15% to 20% and above €500 from 20% to 30%. Winnings up to €100 remain exempt. The policy was first announced by Pierrakakis on 23 March. Pierrakakis identified online casino winnings as another source of revenue to fund support for households and businesses where energy costs are rising. “This intervention will increase public revenue by about €100m a year,” he said, according to the Finance Ministry’s official transcript.",
+        "dateline": "2026-11-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kyriakos Pierrakakis , Greece’s Finance Minister, has stood by the decision to increase taxes on online casino game winnings as a means to “grow revenues for public services”."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Figures published in October show that taxes withheld from gambling winnings were €369m (£307m) between January-August 2026, up 27.3% on year comparatives of €290m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Greece stands by player tax increase on gambling winnings",
+            "item": "https://cryptocasinomedia.com/press-releases/greece-stands-by-player-tax-increase-on-gambling-winnings-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75069776",
+    "slug": "greece-stands-by-player-tax-increase-on-gambling-winnings-2026",
+    "title": "Greece stands by player tax increase on gambling winnings",
+    "publishedAt": "2026-11-03T12:30:00Z",
+    "modifiedAt": "2026-11-03T12:30:00Z",
+    "dateline": "2026-11-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/11/03/greece-gambling-winnings-tax/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Kyriakos-Pierrakaki-Greece-Finance-minister-e1793708524465.jpg?v=3",
+    "excerpt": "Kyriakos Pierrakakis, Greece’s Finance Minister, has stood by the decision to increase taxes on online casino game winnings as a means to “grow revenues for public services”. Figures published in October show that taxes withheld from gambling winnings were €36",
+    "lede": "Kyriakos Pierrakakis , Greece’s Finance Minister, has stood by the decision to increase taxes on online casino game winnings as a means to “grow revenues for public services”.",
+    "body": [
+      "Kyriakos Pierrakakis , Greece’s Finance Minister, has stood by the decision to increase taxes on online casino game winnings as a means to “grow revenues for public services”.",
+      "Figures published in October show that taxes withheld from gambling winnings were €369m (£307m) between January-August 2026, up 27.3% on year comparatives of €290m.",
+      "Total GGR was up 4.2% to €2.06bn and state participation receipts from operators were up 7.9% to €484.5m. The figures cover the wider gambling market and do not isolate the contribution of July’s player tax increase.",
+      "The tax raise (introduced on 1 July) increased the rate on online casino winnings (€100–500) from 15% to 20% and above €500 from 20% to 30%. Winnings up to €100 remain exempt.",
+      "The policy was first announced by Pierrakakis on 23 March. Pierrakakis identified online casino winnings as another source of revenue to fund support for households and businesses where energy costs are rising.",
+      "“This intervention will increase public revenue by about €100m a year,” he said, according to the Finance Ministry’s official transcript."
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-launching-parlays-in-us-as-kalshi-looks-to-cash-in-on-combos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-launching-parlays-in-us-as-kalshi-looks-to-cash-in-on-combos-2026/data.json",
+  "title": "Polymarket Launching Parlays in US, as Kalshi Looks to Cash in on Combos — CryptoCasinoMedia",
+  "description": "Polymarket has been slow to launch its US platform since gaining regulatory approval last year. It stayed in beta mode for around six months before going fully live in May. The platform could start to catch up to its rivals now, as it prepares to launch parlay",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/pexels-7947714.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-launching-parlays-in-us-as-kalshi-looks-to-cash-in-on-combos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket Launching Parlays in US, as Kalshi Looks to Cash in on Combos",
+        "description": "Polymarket has been slow to launch its US platform since gaining regulatory approval last year. It stayed in beta mode for around six months before going fully live in May. The platform could start to catch up to its rivals now, as it prepares to launch parlay",
+        "datePublished": "2026-08-18T13:10:54Z",
+        "dateModified": "2026-08-18T13:10:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-launching-parlays-in-us-as-kalshi-looks-to-cash-in-on-combos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/pexels-7947714.jpg?v=3",
+          "caption": "Polymarket Launching Parlays in US, as Kalshi Looks to Cash in on Combos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Polymarket has been slow to launch its US platform since gaining regulatory approval last year. It stayed in beta mode for around six months before going fully live in May. The platform could start to catch up to its rivals now, as it prepares to launch parlays, which are currently the most-traded markets on Kalshi. Kalshi is now looking to monetize the growth of its combos. The operator will start charging fees from August 20. Polymarket first self-certified parlays in May, or as they named them, “ Combinatoric Athletic Outcome Contracts .” The company has not yet released the markets to the general public, but thousands of multi-leg trades were placed last week on its beta platform. The first parlay was processed on August 5. Since then, combos have attracted around $7.4 million in volume . According to Polymarket US’s API documentation, the markets are still in beta testing. Currently, users on the site’s beta can make parlays of up to 10 legs. Kalshi offers users the chance to make combos involving more than 30 legs. The vertical has taken off in the past few months and, in the last seven days, has led the site in trading volume. Combos attracted $3.5 billion in trading over the past week, more than individual sports markets ($2.9 billion) and crypto ($1.5 billion). Since the start of the year, parlays have accounted for just over 30% of the volume, totaling $47.9 billion.",
+        "dateline": "2026-08-18 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Polymarket has been slow to launch its US platform since gaining regulatory approval last year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It stayed in beta mode for around six months before going fully live in May. The platform could start to catch up to its rivals now, as it prepares to launch parlays, which are currently the most-traded markets on Kalshi. Kalshi is now looking to monetize the growth of its combos. The operator will start charging fees from August 20."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket Launching Parlays in US, as Kalshi Looks to Cash in on Combos",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-launching-parlays-in-us-as-kalshi-looks-to-cash-in-on-combos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40761438",
+    "slug": "polymarket-launching-parlays-in-us-as-kalshi-looks-to-cash-in-on-combos-2026",
+    "title": "Polymarket Launching Parlays in US, as Kalshi Looks to Cash in on Combos",
+    "publishedAt": "2026-08-18T13:10:54Z",
+    "modifiedAt": "2026-08-18T13:10:54Z",
+    "dateline": "2026-08-18 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/18/polymarket-launching-parlays-in-us-as-kalshi-looks-to-cash-in-on-combos/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/pexels-7947714.jpg?v=3",
+    "excerpt": "Polymarket has been slow to launch its US platform since gaining regulatory approval last year. It stayed in beta mode for around six months before going fully live in May. The platform could start to catch up to its rivals now, as it prepares to launch parlay",
+    "lede": "Polymarket has been slow to launch its US platform since gaining regulatory approval last year.",
+    "body": [
+      "Polymarket has been slow to launch its US platform since gaining regulatory approval last year.",
+      "It stayed in beta mode for around six months before going fully live in May. The platform could start to catch up to its rivals now, as it prepares to launch parlays, which are currently the most-traded markets on Kalshi. Kalshi is now looking to monetize the growth of its combos. The operator will start charging fees from August 20.",
+      "Polymarket first self-certified parlays in May, or as they named them, “ Combinatoric Athletic Outcome Contracts .” The company has not yet released the markets to the general public, but thousands of multi-leg trades were placed last week on its beta platform.",
+      "The first parlay was processed on August 5. Since then, combos have attracted around $7.4 million in volume . According to Polymarket US’s API documentation, the markets are still in beta testing. Currently, users on the site’s beta can make parlays of up to 10 legs.",
+      "Kalshi offers users the chance to make combos involving more than 30 legs. The vertical has taken off in the past few months and, in the last seven days, has led the site in trading volume.",
+      "Combos attracted $3.5 billion in trading over the past week, more than individual sports markets ($2.9 billion) and crypto ($1.5 billion). Since the start of the year, parlays have accounted for just over 30% of the volume, totaling $47.9 billion."
+    ]
+  }
+}

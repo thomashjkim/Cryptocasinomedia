@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-warns-prediction-markets-to-drop-sportsbook-style-odds-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-warns-prediction-markets-to-drop-sportsbook-style-odds-2026/data.json",
+  "title": "CFTC Warns Prediction Markets to Drop Sportsbook-Style Odds — CryptoCasinoMedia",
+  "description": "The federal regulator says pricing displays that obscure market depth or mislead traders could violate federal rules against manipulative practices. The Commodity Futures Trading Commission (CFTC) has warned the prediction market industry against displaying ev",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/cftc-headquarters-prediction-markets-american-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-warns-prediction-markets-to-drop-sportsbook-style-odds-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC Warns Prediction Markets to Drop Sportsbook-Style Odds",
+        "description": "The federal regulator says pricing displays that obscure market depth or mislead traders could violate federal rules against manipulative practices. The Commodity Futures Trading Commission (CFTC) has warned the prediction market industry against displaying ev",
+        "datePublished": "2026-08-10T15:21:57Z",
+        "dateModified": "2026-08-10T15:21:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-warns-prediction-markets-to-drop-sportsbook-style-odds-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/cftc-headquarters-prediction-markets-american-.jpg?v=3",
+          "caption": "CFTC Warns Prediction Markets to Drop Sportsbook-Style Odds",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The federal regulator says pricing displays that obscure market depth or mislead traders could violate federal rules against manipulative practices. The Commodity Futures Trading Commission (CFTC) has warned the prediction market industry against displaying event-contract prices using the American odds format made familiar by sportsbooks. This is the latest flashpoint as the agency defends federally regulated event contracts against a growing number of lawsuits that call the platforms illegal gambling in disguise. In a letter issued jointly by the CFTC’s Division of Market Oversight and its Market Participants Division , the agency reminded exchanges, brokers, and other regulated firms that they must display clear and accurate pricing and avoid misleading consumers about what they’re buying. The regulator singled out the plus-and-minus odds format in particular. It said that the format could confuse traders about the nature of the transactions they are entering into. Displaying pricing information for derivatives products in bookmaker-style odds is likely to mislead market participants about the nature of the transaction into which they are entering and may deprive users of access to indicia of market depth and pricing impact,” the CFTC divisions said. American odds show the odds for a wager, using a plus or minus sign followed by a number. Positive odds indicate the profit on a $100 stake. Meanwhile, negative odds indicate how much bettors must wager to make $100 in profit. For example, a sportsbook might list a favorite at -110 and an underdog at +200.",
+        "dateline": "2026-08-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The federal regulator says pricing displays that obscure market depth or mislead traders could violate federal rules against manipulative practices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Commodity Futures Trading Commission (CFTC) has warned the prediction market industry against displaying event-contract prices using the American odds format made familiar by sportsbooks. This is the latest flashpoint as the agency defends federally regulated event contracts against a growing number of lawsuits that call the platforms illegal gambling in disguise."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC Warns Prediction Markets to Drop Sportsbook-Style Odds",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-warns-prediction-markets-to-drop-sportsbook-style-odds-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22439860",
+    "slug": "cftc-warns-prediction-markets-to-drop-sportsbook-style-odds-2026",
+    "title": "CFTC Warns Prediction Markets to Drop Sportsbook-Style Odds",
+    "publishedAt": "2026-08-10T15:21:57Z",
+    "modifiedAt": "2026-08-10T15:21:57Z",
+    "dateline": "2026-08-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/185168/cftc-prediction-markets-sportsbook-american-odds",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/cftc-headquarters-prediction-markets-american-.jpg?v=3",
+    "excerpt": "The federal regulator says pricing displays that obscure market depth or mislead traders could violate federal rules against manipulative practices. The Commodity Futures Trading Commission (CFTC) has warned the prediction market industry against displaying ev",
+    "lede": "The federal regulator says pricing displays that obscure market depth or mislead traders could violate federal rules against manipulative practices.",
+    "body": [
+      "The federal regulator says pricing displays that obscure market depth or mislead traders could violate federal rules against manipulative practices.",
+      "The Commodity Futures Trading Commission (CFTC) has warned the prediction market industry against displaying event-contract prices using the American odds format made familiar by sportsbooks. This is the latest flashpoint as the agency defends federally regulated event contracts against a growing number of lawsuits that call the platforms illegal gambling in disguise.",
+      "In a letter issued jointly by the CFTC’s Division of Market Oversight and its Market Participants Division , the agency reminded exchanges, brokers, and other regulated firms that they must display clear and accurate pricing and avoid misleading consumers about what they’re buying.",
+      "The regulator singled out the plus-and-minus odds format in particular. It said that the format could confuse traders about the nature of the transactions they are entering into.",
+      "Displaying pricing information for derivatives products in bookmaker-style odds is likely to mislead market participants about the nature of the transaction into which they are entering and may deprive users of access to indicia of market depth and pricing impact,” the CFTC divisions said.",
+      "American odds show the odds for a wager, using a plus or minus sign followed by a number. Positive odds indicate the profit on a $100 stake. Meanwhile, negative odds indicate how much bettors must wager to make $100 in profit. For example, a sportsbook might list a favorite at -110 and an underdog at +200."
+    ]
+  }
+}

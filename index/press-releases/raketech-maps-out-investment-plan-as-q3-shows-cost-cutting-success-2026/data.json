@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/data.json",
+  "title": "Raketech maps out investment plan as Q3 shows cost cutting success — CryptoCasinoMedia",
+  "description": "International iGaming affiliate network Raketech has earmarked Sweden, Denmark and Italy as key markets for investment, though budgets may be tight as it presses on with a cost reduction programme. The Malta-based firm has been facing difficulties for much of ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Compass-on-a-map.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Raketech maps out investment plan as Q3 shows cost cutting success",
+        "description": "International iGaming affiliate network Raketech has earmarked Sweden, Denmark and Italy as key markets for investment, though budgets may be tight as it presses on with a cost reduction programme. The Malta-based firm has been facing difficulties for much of ",
+        "datePublished": "2026-11-05T12:21:22Z",
+        "dateModified": "2026-11-05T12:21:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Compass-on-a-map.jpg?v=3",
+          "caption": "Raketech maps out investment plan as Q3 shows cost cutting success",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "International iGaming affiliate network Raketech has earmarked Sweden, Denmark and Italy as key markets for investment, though budgets may be tight as it presses on with a cost reduction programme. The Malta-based firm has been facing difficulties for much of 2025 and 2026, with revenue having dropped across several successive quarters. This prompted the company to initiate wide-ranging cost optimisation measures. Recent quarterly reports suggest this is paying off. The firm’s latest update, covering Q3, revealed stable adjusted EBITDA of €1.2m, down slightly year-over-year from €1.3m in Q3 2025 but remaining the same as in Q2 2026 . This was despite revenue from continued operations declining year-over-year once again, falling from €6.2m in Q3 2025 to €5m this year. This followed a trend seen in both Q1 and Q2 this year , with the former seeing revenue of €5.6m (Q1 2025: €6.8m) and the latter revenue of €8.3m (€4.6m). Raketech leadership has attributed the revenue declines largely to the phase-out of its Paid Publisher Network, part of the group’s DisAffiliation business segment. This is a long-running process, one which has impacted revenue in previous quarters. Softer revenue in its Affiliation Marketing division’s non-core markets was also cited in Q3.",
+        "dateline": "2026-11-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "International iGaming affiliate network Raketech has earmarked Sweden, Denmark and Italy as key markets for investment, though budgets may be tight as it presses on with a cost reduction programme."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Malta-based firm has been facing difficulties for much of 2025 and 2026, with revenue having dropped across several successive quarters. This prompted the company to initiate wide-ranging cost optimisation measures."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Raketech maps out investment plan as Q3 shows cost cutting success",
+            "item": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63640440",
+    "slug": "raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026",
+    "title": "Raketech maps out investment plan as Q3 shows cost cutting success",
+    "publishedAt": "2026-11-05T12:21:22Z",
+    "modifiedAt": "2026-11-05T12:21:22Z",
+    "dateline": "2026-11-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/11/05/raketech-investment-targets/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Compass-on-a-map.jpg?v=3",
+    "excerpt": "International iGaming affiliate network Raketech has earmarked Sweden, Denmark and Italy as key markets for investment, though budgets may be tight as it presses on with a cost reduction programme. The Malta-based firm has been facing difficulties for much of ",
+    "lede": "International iGaming affiliate network Raketech has earmarked Sweden, Denmark and Italy as key markets for investment, though budgets may be tight as it presses on with a cost reduction programme.",
+    "body": [
+      "International iGaming affiliate network Raketech has earmarked Sweden, Denmark and Italy as key markets for investment, though budgets may be tight as it presses on with a cost reduction programme.",
+      "The Malta-based firm has been facing difficulties for much of 2025 and 2026, with revenue having dropped across several successive quarters. This prompted the company to initiate wide-ranging cost optimisation measures.",
+      "Recent quarterly reports suggest this is paying off. The firm’s latest update, covering Q3, revealed stable adjusted EBITDA of €1.2m, down slightly year-over-year from €1.3m in Q3 2025 but remaining the same as in Q2 2026 .",
+      "This was despite revenue from continued operations declining year-over-year once again, falling from €6.2m in Q3 2025 to €5m this year. This followed a trend seen in both Q1 and Q2 this year , with the former seeing revenue of €5.6m (Q1 2025: €6.8m) and the latter revenue of €8.3m (€4.6m).",
+      "Raketech leadership has attributed the revenue declines largely to the phase-out of its Paid Publisher Network, part of the group’s DisAffiliation business segment. This is a long-running process, one which has impacted revenue in previous quarters.",
+      "Softer revenue in its Affiliation Marketing division’s non-core markets was also cited in Q3."
+    ]
+  }
+}

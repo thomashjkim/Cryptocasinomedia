@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/firstbet-brings-the-first-cigar-lounge-to-sigma-world-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/firstbet-brings-the-first-cigar-lounge-to-sigma-world-2026/data.json",
+  "title": "FIRST.bet brings the FIRST Cigar Lounge to SiGMA World — CryptoCasinoMedia",
+  "description": "The outdoor lounge will offer cigars, whisky, rum and tattoo artists, with meeting space for operators and partners throughout the expo.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/FIRST-PR-SigmaRome-1200x800-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/firstbet-brings-the-first-cigar-lounge-to-sigma-world-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FIRST.bet brings the FIRST Cigar Lounge to SiGMA World",
+        "description": "The outdoor lounge will offer cigars, whisky, rum and tattoo artists, with meeting space for operators and partners throughout the expo.",
+        "datePublished": "2026-10-21T10:48:21Z",
+        "dateModified": "2026-10-21T10:48:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/firstbet-brings-the-first-cigar-lounge-to-sigma-world-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/FIRST-PR-SigmaRome-1200x800-1.jpg?v=3",
+          "caption": "FIRST.bet brings the FIRST Cigar Lounge to SiGMA World",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The outdoor lounge will offer cigars, whisky, rum and tattoo artists, with meeting space for operators and partners throughout the expo. Press release.- FIRST.bet will host the first cigar lounge in SiGMA’s history at SiGMA World in Rome this November. The FIRST.bet cigar lounge sits outdoors between Hall 4 and Hall 6 and will be open every day of the expo. Delegates will find cigars, whisky, rum and comfortable seating, set apart from the noise of the show floor. The lounge is marked on the SiGMA World floor map. The tattoo artists are back too. At SBC Summit Lisbon, more than 200 delegates left the FIRST.bet stand with a new tattoo. In Rome, two artists will be working in the lounge throughout the show, for anyone who wants a souvenir that lasts. The FIRST.bet team will be based in the lounge for the whole show, hosting meetings with operators and partners. The FIRST.bet Cigar Lounge is open to all delegates throughout SiGMA World Rome. Operators and platform partners are encouraged to book meetings in advance to secure priority seating, as availability is limited.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The outdoor lounge will offer cigars, whisky, rum and tattoo artists, with meeting space for operators and partners throughout the expo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- FIRST.bet will host the first cigar lounge in SiGMA’s history at SiGMA World in Rome this November."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FIRST.bet brings the FIRST Cigar Lounge to SiGMA World",
+            "item": "https://cryptocasinomedia.com/press-releases/firstbet-brings-the-first-cigar-lounge-to-sigma-world-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48655533",
+    "slug": "firstbet-brings-the-first-cigar-lounge-to-sigma-world-2026",
+    "title": "FIRST.bet brings the FIRST Cigar Lounge to SiGMA World",
+    "publishedAt": "2026-10-21T10:48:21Z",
+    "modifiedAt": "2026-10-21T10:48:21Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/firstbet-sigma-cigar-lounge",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/FIRST-PR-SigmaRome-1200x800-1.jpg?v=3",
+    "excerpt": "The outdoor lounge will offer cigars, whisky, rum and tattoo artists, with meeting space for operators and partners throughout the expo.",
+    "lede": "The outdoor lounge will offer cigars, whisky, rum and tattoo artists, with meeting space for operators and partners throughout the expo.",
+    "body": [
+      "The outdoor lounge will offer cigars, whisky, rum and tattoo artists, with meeting space for operators and partners throughout the expo.",
+      "Press release.- FIRST.bet will host the first cigar lounge in SiGMA’s history at SiGMA World in Rome this November.",
+      "The FIRST.bet cigar lounge sits outdoors between Hall 4 and Hall 6 and will be open every day of the expo. Delegates will find cigars, whisky, rum and comfortable seating, set apart from the noise of the show floor. The lounge is marked on the SiGMA World floor map.",
+      "The tattoo artists are back too. At SBC Summit Lisbon, more than 200 delegates left the FIRST.bet stand with a new tattoo. In Rome, two artists will be working in the lounge throughout the show, for anyone who wants a souvenir that lasts.",
+      "The FIRST.bet team will be based in the lounge for the whole show, hosting meetings with operators and partners.",
+      "The FIRST.bet Cigar Lounge is open to all delegates throughout SiGMA World Rome. Operators and platform partners are encouraged to book meetings in advance to secure priority seating, as availability is limited."
+    ]
+  }
+}

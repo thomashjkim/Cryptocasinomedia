@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/indonesia-tightens-scrutiny-on-foreign-visitors-following-gambling-raid-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/indonesia-tightens-scrutiny-on-foreign-visitors-following-gambling-raid-2026/data.json",
+  "title": "Indonesia tightens scrutiny on foreign visitors following gambling raid — CryptoCasinoMedia",
+  "description": "The Ministry of Immigration and Corrections intends to coordinate more efficiently with the Indonesian National Police to monitor further suspicious activities.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/nick-agus-arya-5i3oyorojvk-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/indonesia-tightens-scrutiny-on-foreign-visitors-following-gambling-raid-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Indonesia tightens scrutiny on foreign visitors following gambling raid",
+        "description": "The Ministry of Immigration and Corrections intends to coordinate more efficiently with the Indonesian National Police to monitor further suspicious activities.",
+        "datePublished": "2026-05-20T08:24:08Z",
+        "dateModified": "2026-05-20T08:24:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/indonesia-tightens-scrutiny-on-foreign-visitors-following-gambling-raid-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/nick-agus-arya-5i3oyorojvk-unsplash-scaled.jpg?v=3",
+          "caption": "Indonesia tightens scrutiny on foreign visitors following gambling raid",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Indonesian authorities have intensified their monitoring of foreign visitors after a significant police raid in the capital uncovered an extensive online gambling network involving 320 foreign nationals. The operation, first reported by state news agency ANTARA , has prompted government officials to heighten surveillance of potential venues used for illegal gambling activities. Speaking in Bekasi, West Java, Immigration and Corrections Minister Agus Andrianto confirmed that his ministry was expanding scrutiny to prevent similar operations from flourishing. “I have instructed the Director General to increase surveillance at all locations that could potentially be used to host similar activities,” he said. The detainees, comprising individuals from Vietnam, China, Myanmar, Laos, Thailand, Malaysia, and Cambodia, have been transferred to immigration authorities. Investigations focus on possible immigration violations, including abuse of stay permits and visa regulations. According to a local report, the syndicate operated with a structured hierarchy in a commercial building in West Jakarta. Police officers arrested the suspects while actively conducting illegal online gambling activities.",
+        "dateline": "2026-05-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Indonesian authorities have intensified their monitoring of foreign visitors after a significant police raid in the capital uncovered an extensive online gambling network involving 320 foreign nationals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The operation, first reported by state news agency ANTARA , has prompted government officials to heighten surveillance of potential venues used for illegal gambling activities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Indonesia tightens scrutiny on foreign visitors following gambling raid",
+            "item": "https://cryptocasinomedia.com/press-releases/indonesia-tightens-scrutiny-on-foreign-visitors-following-gambling-raid-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71680005",
+    "slug": "indonesia-tightens-scrutiny-on-foreign-visitors-following-gambling-raid-2026",
+    "title": "Indonesia tightens scrutiny on foreign visitors following gambling raid",
+    "publishedAt": "2026-05-20T08:24:08Z",
+    "modifiedAt": "2026-05-20T08:24:08Z",
+    "dateline": "2026-05-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/indonesia-tightens-scrutiny-on-foreign-visitors-following-gambling-raid/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/nick-agus-arya-5i3oyorojvk-unsplash-scaled.jpg?v=3",
+    "excerpt": "The Ministry of Immigration and Corrections intends to coordinate more efficiently with the Indonesian National Police to monitor further suspicious activities.",
+    "lede": "Indonesian authorities have intensified their monitoring of foreign visitors after a significant police raid in the capital uncovered an extensive online gambling network involving 320 foreign nationals.",
+    "body": [
+      "Indonesian authorities have intensified their monitoring of foreign visitors after a significant police raid in the capital uncovered an extensive online gambling network involving 320 foreign nationals.",
+      "The operation, first reported by state news agency ANTARA , has prompted government officials to heighten surveillance of potential venues used for illegal gambling activities.",
+      "Speaking in Bekasi, West Java, Immigration and Corrections Minister Agus Andrianto confirmed that his ministry was expanding scrutiny to prevent similar operations from flourishing.",
+      "“I have instructed the Director General to increase surveillance at all locations that could potentially be used to host similar activities,” he said.",
+      "The detainees, comprising individuals from Vietnam, China, Myanmar, Laos, Thailand, Malaysia, and Cambodia, have been transferred to immigration authorities. Investigations focus on possible immigration violations, including abuse of stay permits and visa regulations.",
+      "According to a local report, the syndicate operated with a structured hierarchy in a commercial building in West Jakarta. Police officers arrested the suspects while actively conducting illegal online gambling activities."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstgaming-strengthens-latam-presence-with-gm-mexico-sponsorship-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstgaming-strengthens-latam-presence-with-gm-mexico-sponsorship-2026/data.json",
+  "title": "DSTGAMING strengthens LatAm presence with G&M Mexico sponsorship — CryptoCasinoMedia",
+  "description": "The provider will join the fifth edition of the Mexico City event, connecting with land-based and online gaming industry professionals.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200px-x-800px.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstgaming-strengthens-latam-presence-with-gm-mexico-sponsorship-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTGAMING strengthens LatAm presence with G&M Mexico sponsorship",
+        "description": "The provider will join the fifth edition of the Mexico City event, connecting with land-based and online gaming industry professionals.",
+        "datePublished": "2026-11-03T10:42:31Z",
+        "dateModified": "2026-11-03T10:42:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstgaming-strengthens-latam-presence-with-gm-mexico-sponsorship-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200px-x-800px.jpg?v=3",
+          "caption": "DSTGAMING strengthens LatAm presence with G&M Mexico sponsorship",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The provider will join the fifth edition of the Mexico City event, connecting with land-based and online gaming industry professionals. DSTGAMING will join G&M Events Mexico 2026 as a Gold Sponsor, reinforcing its engagement with the Latin American gaming industry. Taking place on November 4-5 in Mexico City, the fifth edition will bring together land-based and online gaming professionals to discuss technology, market developments and business opportunities, with sessions hosted at Google’s and Oracle’s offices. Press release.- DSTGAMING will participate as a Gold Sponsor of G&M Events Mexico 2026 , taking place on November 4-5 in Mexico City . The two-day event will bring together professionals from the land-based and online gaming sectors to discuss technology, industry developments, and business opportunities in Mexico and across Latin America. G&M Events Mexico’s fifth edition will be hosted at Google and Oracle’s offices in Mexico City. Its programme is designed to connect gaming operators and industry professionals with technology and business perspectives relevant to the market’s development. As Gold Sponsor, DSTGAMING will support the event’s role in bringing together stakeholders from across the gaming industry. The sponsorship also adds to the company’s continued involvement in industry gatherings throughout Latin America and other international markets. DSTGAMING is a B2B igaming platform provider offering white-label and turnkey casino solutions, game aggregation, and casino payment solutions. Its technology and services are designed to help operators establish and manage online casino businesses, with access to platform infrastructure and a broad selection of gaming content and payment methods.",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The provider will join the fifth edition of the Mexico City event, connecting with land-based and online gaming industry professionals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DSTGAMING will join G&M Events Mexico 2026 as a Gold Sponsor, reinforcing its engagement with the Latin American gaming industry. Taking place on November 4-5 in Mexico City, the fifth edition will bring together land-based and online gaming professionals to discuss technology, market developments and business opportunities, with sessions hosted at Google’s and Oracle’s offices."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTGAMING strengthens LatAm presence with G&M Mexico sponsorship",
+            "item": "https://cryptocasinomedia.com/press-releases/dstgaming-strengthens-latam-presence-with-gm-mexico-sponsorship-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71359723",
+    "slug": "dstgaming-strengthens-latam-presence-with-gm-mexico-sponsorship-2026",
+    "title": "DSTGAMING strengthens LatAm presence with G&M Mexico sponsorship",
+    "publishedAt": "2026-11-03T10:42:31Z",
+    "modifiedAt": "2026-11-03T10:42:31Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstgaming-gm-events-mexico-sponsorship",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200px-x-800px.jpg?v=3",
+    "excerpt": "The provider will join the fifth edition of the Mexico City event, connecting with land-based and online gaming industry professionals.",
+    "lede": "The provider will join the fifth edition of the Mexico City event, connecting with land-based and online gaming industry professionals.",
+    "body": [
+      "The provider will join the fifth edition of the Mexico City event, connecting with land-based and online gaming industry professionals.",
+      "DSTGAMING will join G&M Events Mexico 2026 as a Gold Sponsor, reinforcing its engagement with the Latin American gaming industry. Taking place on November 4-5 in Mexico City, the fifth edition will bring together land-based and online gaming professionals to discuss technology, market developments and business opportunities, with sessions hosted at Google’s and Oracle’s offices.",
+      "Press release.- DSTGAMING will participate as a Gold Sponsor of G&M Events Mexico 2026 , taking place on November 4-5 in Mexico City . The two-day event will bring together professionals from the land-based and online gaming sectors to discuss technology, industry developments, and business opportunities in Mexico and across Latin America.",
+      "G&M Events Mexico’s fifth edition will be hosted at Google and Oracle’s offices in Mexico City. Its programme is designed to connect gaming operators and industry professionals with technology and business perspectives relevant to the market’s development.",
+      "As Gold Sponsor, DSTGAMING will support the event’s role in bringing together stakeholders from across the gaming industry. The sponsorship also adds to the company’s continued involvement in industry gatherings throughout Latin America and other international markets.",
+      "DSTGAMING is a B2B igaming platform provider offering white-label and turnkey casino solutions, game aggregation, and casino payment solutions. Its technology and services are designed to help operators establish and manage online casino businesses, with access to platform infrastructure and a broad selection of gaming content and payment methods."
+    ]
+  }
+}

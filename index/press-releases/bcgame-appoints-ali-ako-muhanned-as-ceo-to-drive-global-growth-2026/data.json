@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bcgame-appoints-ali-ako-muhanned-as-ceo-to-drive-global-growth-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bcgame-appoints-ali-ako-muhanned-as-ceo-to-drive-global-growth-2026/data.json",
+  "title": "BC.GAME appoints Ali “Ako” Muhanned as CEO to drive global growth — CryptoCasinoMedia",
+  "description": "Muhanned says player feedback will become a more direct part of how BC.GAME identifies problems, backed by an escalation team that reports to the CEO.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/BC.GAME-Ako-Muhanned-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bcgame-appoints-ali-ako-muhanned-as-ceo-to-drive-global-growth-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BC.GAME appoints Ali “Ako” Muhanned as CEO to drive global growth",
+        "description": "Muhanned says player feedback will become a more direct part of how BC.GAME identifies problems, backed by an escalation team that reports to the CEO.",
+        "datePublished": "2026-10-27T12:52:05Z",
+        "dateModified": "2026-10-27T12:52:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bcgame-appoints-ali-ako-muhanned-as-ceo-to-drive-global-growth-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/BC.GAME-Ako-Muhanned-.jpg?v=3",
+          "caption": "BC.GAME appoints Ali “Ako” Muhanned as CEO to drive global growth",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Muhanned says player feedback will become a more direct part of how BC.GAME identifies problems, backed by an escalation team that reports to the CEO. Press release.- BC.GAME has formally introduced Ali “Ako” Muhanned as chief executive officer , building on his longstanding involvement in the company’s brand strategy, international partnerships and development. The appointment brings Ako into a more public role within a business he has helped shape over several years. As CEO, he will lead BC.GAME’s next phase of development, with a focus on strengthening player trust, improving the platform experience, and guiding international growth. Ako said: “For me, this is the next step in a business I’ve been deeply involved in for years. Much of my work has happened behind the scenes, working with our people, developing relationships and helping shape where BC.GAME goes next. Now I want our community to have a more direct connection with me and a clearer understanding of what we’re building.” Through his work across brand strategy and international partnerships , Ako has helped develop BC.GAME’s presence and relationships across markets. His appointment as CEO builds on that involvement and establishes a clear public role leading the wider business. “I’ve cared deeply about BC.GAME since it was founded when I was 19,” Ako said. “It has always been about thinking beyond the next campaign or announcement. It’s about making decisions we can stand behind, building a strong team and delivering an experience that gives players a reason to stay with us. My commitment to that has been there for a long time.”",
+        "dateline": "2026-10-27 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BC.GAME",
+            "sameAs": "https://bc.game/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Muhanned says player feedback will become a more direct part of how BC.GAME identifies problems, backed by an escalation team that reports to the CEO."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BC.GAME has formally introduced Ali “Ako” Muhanned as chief executive officer , building on his longstanding involvement in the company’s brand strategy, international partnerships and development."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BC.GAME appoints Ali “Ako” Muhanned as CEO to drive global growth",
+            "item": "https://cryptocasinomedia.com/press-releases/bcgame-appoints-ali-ako-muhanned-as-ceo-to-drive-global-growth-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17144074",
+    "slug": "bcgame-appoints-ali-ako-muhanned-as-ceo-to-drive-global-growth-2026",
+    "title": "BC.GAME appoints Ali “Ako” Muhanned as CEO to drive global growth",
+    "publishedAt": "2026-10-27T12:52:05Z",
+    "modifiedAt": "2026-10-27T12:52:05Z",
+    "dateline": "2026-10-27 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bc-game-ceo-appointment-player-commitments",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/BC.GAME-Ako-Muhanned-.jpg?v=3",
+    "excerpt": "Muhanned says player feedback will become a more direct part of how BC.GAME identifies problems, backed by an escalation team that reports to the CEO.",
+    "lede": "Muhanned says player feedback will become a more direct part of how BC.GAME identifies problems, backed by an escalation team that reports to the CEO.",
+    "body": [
+      "Muhanned says player feedback will become a more direct part of how BC.GAME identifies problems, backed by an escalation team that reports to the CEO.",
+      "Press release.- BC.GAME has formally introduced Ali “Ako” Muhanned as chief executive officer , building on his longstanding involvement in the company’s brand strategy, international partnerships and development.",
+      "The appointment brings Ako into a more public role within a business he has helped shape over several years. As CEO, he will lead BC.GAME’s next phase of development, with a focus on strengthening player trust, improving the platform experience, and guiding international growth.",
+      "Ako said: “For me, this is the next step in a business I’ve been deeply involved in for years. Much of my work has happened behind the scenes, working with our people, developing relationships and helping shape where BC.GAME goes next. Now I want our community to have a more direct connection with me and a clearer understanding of what we’re building.”",
+      "Through his work across brand strategy and international partnerships , Ako has helped develop BC.GAME’s presence and relationships across markets. His appointment as CEO builds on that involvement and establishes a clear public role leading the wider business.",
+      "“I’ve cared deeply about BC.GAME since it was founded when I was 19,” Ako said. “It has always been about thinking beyond the next campaign or announcement. It’s about making decisions we can stand behind, building a strong team and delivering an experience that gives players a reason to stay with us. My commitment to that has been there for a long time.”"
+    ]
+  }
+}

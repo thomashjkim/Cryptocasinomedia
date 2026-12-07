@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-gaming-chair-challenges-cftc-on-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-gaming-chair-challenges-cftc-on-prediction-markets-2026/data.json",
+  "title": "Nevada Gaming chair challenges CFTC on prediction markets — CryptoCasinoMedia",
+  "description": "Mike Dreitzer also questions whether retail users trade against peers, noting hedge funds and affiliated firms can take the other side.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/e04ee695-e270-4f21-ae26-7fdeb6cbe5d6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-gaming-chair-challenges-cftc-on-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada Gaming chair challenges CFTC on prediction markets",
+        "description": "Mike Dreitzer also questions whether retail users trade against peers, noting hedge funds and affiliated firms can take the other side.",
+        "datePublished": "2026-10-16T13:08:27Z",
+        "dateModified": "2026-10-16T13:08:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-gaming-chair-challenges-cftc-on-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/e04ee695-e270-4f21-ae26-7fdeb6cbe5d6.jpg?v=3",
+          "caption": "Nevada Gaming chair challenges CFTC on prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Mike Dreitzer also questions whether retail users trade against peers, noting hedge funds and affiliated firms can take the other side. U.S.- Nevada Gaming Control Board Chairman Mike Dreitzer has again challenged the CFTC’s argument that prediction markets should be treated differently from sportsbooks, saying contracts tied to sports results function like conventional bets. Speaking during an Indian Gaming Association webinar on October 14, he criticised the Commodity Futures Trading Commission’s (CFTC) efforts to establish a distinct regulatory approach for event contracts. For Dreitzer, the format in which a wager is offered does not change its underlying nature. He compared a US$10 bet on an NFL game with a US$10 contract on the same outcome, arguing that the transactions are effectively identical . He also noted that the ability to exit a position before a match ends isn’t unique to prediction markets, since online sportsbooks have long offered cash-out features. Dreitzer also touched on two other arguments used to distinguish prediction markets from traditional gambling: that participants trade directly against one another and that these platforms support price discovery . Poker, horse racing and bingo also involve competition between participants, he said, yet that structure does not automatically place them outside gambling laws. He also questioned whether customers are always trading against other individuals. Hedge funds, designated contract markets and affiliated trading firms may take positions against retail participants , potentially giving sophisticated players an advantage rather than ensuring a level playing field, he said. Consumer safeguards are another concern for the Nevada regulator. Some prediction market platforms accept users aged 18 .",
+        "dateline": "2026-10-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mike Dreitzer also questions whether retail users trade against peers, noting hedge funds and affiliated firms can take the other side."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Nevada Gaming Control Board Chairman Mike Dreitzer has again challenged the CFTC’s argument that prediction markets should be treated differently from sportsbooks, saying contracts tied to sports results function like conventional bets. Speaking during an Indian Gaming Association webinar on October 14, he criticised the Commodity Futures Trading Commission’s (CFTC) efforts to establish a distinct regulatory approach for event contracts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada Gaming chair challenges CFTC on prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-gaming-chair-challenges-cftc-on-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35171852",
+    "slug": "nevada-gaming-chair-challenges-cftc-on-prediction-markets-2026",
+    "title": "Nevada Gaming chair challenges CFTC on prediction markets",
+    "publishedAt": "2026-10-16T13:08:27Z",
+    "modifiedAt": "2026-10-16T13:08:27Z",
+    "dateline": "2026-10-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/nevada-dreitzer-prediction-markets-bets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/e04ee695-e270-4f21-ae26-7fdeb6cbe5d6.jpg?v=3",
+    "excerpt": "Mike Dreitzer also questions whether retail users trade against peers, noting hedge funds and affiliated firms can take the other side.",
+    "lede": "Mike Dreitzer also questions whether retail users trade against peers, noting hedge funds and affiliated firms can take the other side.",
+    "body": [
+      "Mike Dreitzer also questions whether retail users trade against peers, noting hedge funds and affiliated firms can take the other side.",
+      "U.S.- Nevada Gaming Control Board Chairman Mike Dreitzer has again challenged the CFTC’s argument that prediction markets should be treated differently from sportsbooks, saying contracts tied to sports results function like conventional bets. Speaking during an Indian Gaming Association webinar on October 14, he criticised the Commodity Futures Trading Commission’s (CFTC) efforts to establish a distinct regulatory approach for event contracts.",
+      "For Dreitzer, the format in which a wager is offered does not change its underlying nature. He compared a US$10 bet on an NFL game with a US$10 contract on the same outcome, arguing that the transactions are effectively identical . He also noted that the ability to exit a position before a match ends isn’t unique to prediction markets, since online sportsbooks have long offered cash-out features.",
+      "Dreitzer also touched on two other arguments used to distinguish prediction markets from traditional gambling: that participants trade directly against one another and that these platforms support price discovery . Poker, horse racing and bingo also involve competition between participants, he said, yet that structure does not automatically place them outside gambling laws.",
+      "He also questioned whether customers are always trading against other individuals. Hedge funds, designated contract markets and affiliated trading firms may take positions against retail participants , potentially giving sophisticated players an advantage rather than ensuring a level playing field, he said.",
+      "Consumer safeguards are another concern for the Nevada regulator. Some prediction market platforms accept users aged 18 ."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/eyes-down-uk-bingos-licensing-identity-crisis-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/eyes-down-uk-bingos-licensing-identity-crisis-2026/data.json",
+  "title": "Eyes down: UK bingo’s licensing identity crisis — CryptoCasinoMedia",
+  "description": "Gaming machines now generate almost twice as much revenue as bingo in the UK. But with some high-street venues deriving virtually nothing from bingo itself, the government faces a difficult question – when is a bingo hall really an adult gaming centre?",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/640px-Bingo-media.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/eyes-down-uk-bingos-licensing-identity-crisis-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Eyes down: UK bingo’s licensing identity crisis",
+        "description": "Gaming machines now generate almost twice as much revenue as bingo in the UK. But with some high-street venues deriving virtually nothing from bingo itself, the government faces a difficult question – when is a bingo hall really an adult gaming centre?",
+        "datePublished": "2026-09-28T08:40:44Z",
+        "dateModified": "2026-09-28T08:40:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/eyes-down-uk-bingos-licensing-identity-crisis-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/640px-Bingo-media.jpg?v=3",
+          "caption": "Eyes down: UK bingo’s licensing identity crisis",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "When the UK’s gambling statistics recorded another sharp increase in gaming machine revenue from licensed bingo premises, critics were quick to identify a troubling trend with one gambling harm campaigner suggesting bingo was a ‘trojan horse’ for gaming machine operations. Indeed, according to the latest Gambling Commission figures released recently , gaming machines generated £461.7 million in gross gambling yield for bingo operators during the year to March 2026, compared with £242.1 million from bingo games. Machines therefore provided almost two-thirds of the sector’s combined £703.8 million in GGY. The divergence has become increasingly pronounced. Bingo premises machine GGY has risen from approximately £293 million in 2019-20 to £462 million in 2025-26, an increase of 57%. Revenue from Category B machines, the higher-stake products available in bingo premises, climbed from approximately £197 million to £361 million over the same period. Category B consequently accounted for approximately 78% of bingo machine GGY in the latest financial year, up from around 67% in 2019-20. Viewed in isolation, the figures might suggest that gaming machines have simply become more important to traditional bingo clubs. Machines have long helped large, labour-intensive venues meet their property, staffing and energy costs, particularly as attendances and the number of conventional clubs have declined. But the aggregate data conceals a more fundamental change in the composition of the sector. A growing number of premises carry bingo licences while appearing, and operating, much more like adult gaming centres (AGCs).",
+        "dateline": "2026-09-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When the UK’s gambling statistics recorded another sharp increase in gaming machine revenue from licensed bingo premises, critics were quick to identify a troubling trend with one gambling harm campaigner suggesting bingo was a ‘trojan horse’ for gaming machine operations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Indeed, according to the latest Gambling Commission figures released recently , gaming machines generated £461.7 million in gross gambling yield for bingo operators during the year to March 2026, compared with £242.1 million from bingo games. Machines therefore provided almost two-thirds of the sector’s combined £703.8 million in GGY."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Eyes down: UK bingo’s licensing identity crisis",
+            "item": "https://cryptocasinomedia.com/press-releases/eyes-down-uk-bingos-licensing-identity-crisis-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55850418",
+    "slug": "eyes-down-uk-bingos-licensing-identity-crisis-2026",
+    "title": "Eyes down: UK bingo’s licensing identity crisis",
+    "publishedAt": "2026-09-28T08:40:44Z",
+    "modifiedAt": "2026-09-28T08:40:44Z",
+    "dateline": "2026-09-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/uncategorized/eyes-down-uk-bingos-licensing-identity-crisis/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/640px-Bingo-media.jpg?v=3",
+    "excerpt": "Gaming machines now generate almost twice as much revenue as bingo in the UK. But with some high-street venues deriving virtually nothing from bingo itself, the government faces a difficult question – when is a bingo hall really an adult gaming centre?",
+    "lede": "When the UK’s gambling statistics recorded another sharp increase in gaming machine revenue from licensed bingo premises, critics were quick to identify a troubling trend with one gambling harm campaigner suggesting bingo was a ‘trojan horse’ for gaming machine operations.",
+    "body": [
+      "When the UK’s gambling statistics recorded another sharp increase in gaming machine revenue from licensed bingo premises, critics were quick to identify a troubling trend with one gambling harm campaigner suggesting bingo was a ‘trojan horse’ for gaming machine operations.",
+      "Indeed, according to the latest Gambling Commission figures released recently , gaming machines generated £461.7 million in gross gambling yield for bingo operators during the year to March 2026, compared with £242.1 million from bingo games. Machines therefore provided almost two-thirds of the sector’s combined £703.8 million in GGY.",
+      "The divergence has become increasingly pronounced. Bingo premises machine GGY has risen from approximately £293 million in 2019-20 to £462 million in 2025-26, an increase of 57%. Revenue from Category B machines, the higher-stake products available in bingo premises, climbed from approximately £197 million to £361 million over the same period.",
+      "Category B consequently accounted for approximately 78% of bingo machine GGY in the latest financial year, up from around 67% in 2019-20.",
+      "Viewed in isolation, the figures might suggest that gaming machines have simply become more important to traditional bingo clubs. Machines have long helped large, labour-intensive venues meet their property, staffing and energy costs, particularly as attendances and the number of conventional clubs have declined.",
+      "But the aggregate data conceals a more fundamental change in the composition of the sector. A growing number of premises carry bingo licences while appearing, and operating, much more like adult gaming centres (AGCs)."
+    ]
+  }
+}

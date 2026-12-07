@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-ready-for-september-launch-of-gambling-dispute-platform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-ready-for-september-launch-of-gambling-dispute-platform-2026/data.json",
+  "title": "Italy ready for September launch of gambling dispute platform — CryptoCasinoMedia",
+  "description": "The ADM, Italy’s Customs and Monopolies Agency, will launch a new central complaints portal for online gambling disputes on 10 September. The launch of the new portal was announced by the ADM on 3 August, as the agency completes a further directive of the reor",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Landscape-of-Rome-e1786097602134.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-ready-for-september-launch-of-gambling-dispute-platform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy ready for September launch of gambling dispute platform",
+        "description": "The ADM, Italy’s Customs and Monopolies Agency, will launch a new central complaints portal for online gambling disputes on 10 September. The launch of the new portal was announced by the ADM on 3 August, as the agency completes a further directive of the reor",
+        "datePublished": "2026-08-07T10:04:50Z",
+        "dateModified": "2026-08-07T10:04:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-ready-for-september-launch-of-gambling-dispute-platform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Landscape-of-Rome-e1786097602134.jpg?v=3",
+          "caption": "Italy ready for September launch of gambling dispute platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The ADM , Italy’s Customs and Monopolies Agency , will launch a new central complaints portal for online gambling disputes on 10 September. The launch of the new portal was announced by the ADM on 3 August, as the agency completes a further directive of the reorganisation of Italy’s online gambling sector, focused on strengthening consumer protection and player safety. Named the “Portale delle segnalazioni”, the ADM has created a central system to track disputes between customers and licensed online gambling operators. Under the new requirements, operators have 72 working hours to respond to a customer complaint, with the period calculated according to working days and excluding public holidays. Should a customer fail to reach a resolution or believe that the response provided by the operator is unsatisfactory, they will be able to escalate the matter for review by the ADM. Users of the portal must register complaints using SPID or Italy’s electronic identity card (CIE) and provide details of their player account and the operator concerned.",
+        "dateline": "2026-08-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ADM , Italy’s Customs and Monopolies Agency , will launch a new central complaints portal for online gambling disputes on 10 September."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The launch of the new portal was announced by the ADM on 3 August, as the agency completes a further directive of the reorganisation of Italy’s online gambling sector, focused on strengthening consumer protection and player safety."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy ready for September launch of gambling dispute platform",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-ready-for-september-launch-of-gambling-dispute-platform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-95731381",
+    "slug": "italy-ready-for-september-launch-of-gambling-dispute-platform-2026",
+    "title": "Italy ready for September launch of gambling dispute platform",
+    "publishedAt": "2026-08-07T10:04:50Z",
+    "modifiedAt": "2026-08-07T10:04:50Z",
+    "dateline": "2026-08-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/08/07/italy-gambling-disputes/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Landscape-of-Rome-e1786097602134.jpg?v=3",
+    "excerpt": "The ADM, Italy’s Customs and Monopolies Agency, will launch a new central complaints portal for online gambling disputes on 10 September. The launch of the new portal was announced by the ADM on 3 August, as the agency completes a further directive of the reor",
+    "lede": "The ADM , Italy’s Customs and Monopolies Agency , will launch a new central complaints portal for online gambling disputes on 10 September.",
+    "body": [
+      "The ADM , Italy’s Customs and Monopolies Agency , will launch a new central complaints portal for online gambling disputes on 10 September.",
+      "The launch of the new portal was announced by the ADM on 3 August, as the agency completes a further directive of the reorganisation of Italy’s online gambling sector, focused on strengthening consumer protection and player safety.",
+      "Named the “Portale delle segnalazioni”, the ADM has created a central system to track disputes between customers and licensed online gambling operators.",
+      "Under the new requirements, operators have 72 working hours to respond to a customer complaint, with the period calculated according to working days and excluding public holidays.",
+      "Should a customer fail to reach a resolution or believe that the response provided by the operator is unsatisfactory, they will be able to escalate the matter for review by the ADM.",
+      "Users of the portal must register complaints using SPID or Italy’s electronic identity card (CIE) and provide details of their player account and the operator concerned."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egypt-parliament-moves-to-criminalise-online-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egypt-parliament-moves-to-criminalise-online-betting-2026/data.json",
+  "title": "Egypt parliament moves to criminalise online betting — CryptoCasinoMedia",
+  "description": "Egypt’s parliament is preparing amendments to the Cybercrime Law that would explicitly criminalise online betting applications, with penalties that, according to senior MPs, could reach life imprisonment in the most serious cases.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-qibili-18291196-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egypt-parliament-moves-to-criminalise-online-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Egypt parliament moves to criminalise online betting",
+        "description": "Egypt’s parliament is preparing amendments to the Cybercrime Law that would explicitly criminalise online betting applications, with penalties that, according to senior MPs, could reach life imprisonment in the most serious cases.",
+        "datePublished": "2026-06-23T09:24:30Z",
+        "dateModified": "2026-06-23T09:24:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egypt-parliament-moves-to-criminalise-online-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-qibili-18291196-scaled.jpg?v=3",
+          "caption": "Egypt parliament moves to criminalise online betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Egypt has long prohibited gambling for its own citizens, but its rules were written for physical venues, not for online betting. The Civil Code voids gambling contracts, the Penal Code criminalises gambling activity and hotel-casino legislation allows only a narrow exception for foreign passport holders in licensed casinos. Online gambling remains illegal for locals, but enforcement has lagged. Many Egyptians still use offshore sportsbooks through VPNs and foreign payment channels. Existing laws do not address online gambling directly, and that gap has been the focus of years of parliamentary complaints about Arabic-language platforms operating from foreign licences. In May 2026, Ahmed Badawi, chair of the House Communications and Information Technology Committee, said the government is expected to submit amendments to the Cybercrime Law and that those amendments would explicitly criminalise online betting applications. The proposed amendments will name electronic gambling explicitly and introduce much tougher penalties, with maximum sentences that, in the most serious cases involving organised criminal networks and large-scale fraud, could reach life imprisonment. In February 2026, Badawi said the National Telecommunications Regulatory Authority and the Supreme Council for Media Regulation were working to block about 80% of online betting applications, based on technical reports prepared with his committee.",
+        "dateline": "2026-06-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Egypt has long prohibited gambling for its own citizens, but its rules were written for physical venues, not for online betting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Civil Code voids gambling contracts, the Penal Code criminalises gambling activity and hotel-casino legislation allows only a narrow exception for foreign passport holders in licensed casinos."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Egypt parliament moves to criminalise online betting",
+            "item": "https://cryptocasinomedia.com/press-releases/egypt-parliament-moves-to-criminalise-online-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92570506",
+    "slug": "egypt-parliament-moves-to-criminalise-online-betting-2026",
+    "title": "Egypt parliament moves to criminalise online betting",
+    "publishedAt": "2026-06-23T09:24:30Z",
+    "modifiedAt": "2026-06-23T09:24:30Z",
+    "dateline": "2026-06-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/legal/egypt-parliament-moves-to-criminalise-online-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-qibili-18291196-scaled.jpg?v=3",
+    "excerpt": "Egypt’s parliament is preparing amendments to the Cybercrime Law that would explicitly criminalise online betting applications, with penalties that, according to senior MPs, could reach life imprisonment in the most serious cases.",
+    "lede": "Egypt has long prohibited gambling for its own citizens, but its rules were written for physical venues, not for online betting.",
+    "body": [
+      "Egypt has long prohibited gambling for its own citizens, but its rules were written for physical venues, not for online betting.",
+      "The Civil Code voids gambling contracts, the Penal Code criminalises gambling activity and hotel-casino legislation allows only a narrow exception for foreign passport holders in licensed casinos.",
+      "Online gambling remains illegal for locals, but enforcement has lagged. Many Egyptians still use offshore sportsbooks through VPNs and foreign payment channels. Existing laws do not address online gambling directly, and that gap has been the focus of years of parliamentary complaints about Arabic-language platforms operating from foreign licences.",
+      "In May 2026, Ahmed Badawi, chair of the House Communications and Information Technology Committee, said the government is expected to submit amendments to the Cybercrime Law and that those amendments would explicitly criminalise online betting applications.",
+      "The proposed amendments will name electronic gambling explicitly and introduce much tougher penalties, with maximum sentences that, in the most serious cases involving organised criminal networks and large-scale fraud, could reach life imprisonment.",
+      "In February 2026, Badawi said the National Telecommunications Regulatory Authority and the Supreme Council for Media Regulation were working to block about 80% of online betting applications, based on technical reports prepared with his committee."
+    ]
+  }
+}

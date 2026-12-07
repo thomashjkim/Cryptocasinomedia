@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fintrac-fines-new-brunswick-and-nova-scotia-gaming-corporations-over-aml-breac-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fintrac-fines-new-brunswick-and-nova-scotia-gaming-corporations-over-aml-breac-2026/data.json",
+  "title": "FINTRAC fines New Brunswick and Nova Scotia gaming corporations over AML breaches — CryptoCasinoMedia",
+  "description": "The two provincial casino-sector entities have paid a combined CA$631,538.50 after examinations found failures to file suspicious transaction reports.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/cd33bf3e-382c-40be-b0b2-50f91b9f62ac.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fintrac-fines-new-brunswick-and-nova-scotia-gaming-corporations-over-aml-breac-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FINTRAC fines New Brunswick and Nova Scotia gaming corporations over AML breaches",
+        "description": "The two provincial casino-sector entities have paid a combined CA$631,538.50 after examinations found failures to file suspicious transaction reports.",
+        "datePublished": "2026-09-07T17:22:47Z",
+        "dateModified": "2026-09-07T17:22:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fintrac-fines-new-brunswick-and-nova-scotia-gaming-corporations-over-aml-breac-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/cd33bf3e-382c-40be-b0b2-50f91b9f62ac.jpg?v=3",
+          "caption": "FINTRAC fines New Brunswick and Nova Scotia gaming corporations over AML breaches",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The two provincial casino-sector entities have paid a combined CA$631,538.50 after examinations found failures to file suspicious transaction reports. Canada.- FINTRAC, the Financial Transactions and Reports Analysis Centre of Canada, has imposed administrative monetary penalties totalling CA$631,538.50 (US$457,200) on the New Brunswick Lotteries and Gaming Corporation and the Nova Scotia Gaming Corporation for violating federal anti-money laundering and terrorist financing laws. The cases followed compliance examinations. New Brunswick Lotteries and Gaming Corporation was fined CA$399,712.50 (US$289,400) for failing to report suspicious transactions that indicated possible connections to money laundering or terrorism financing. The Nova Scotia Gaming Corporation was fined CA$231,826 (US$167,800) in relation to three administrative mistakes. One of these was not reporting suspicious transactions that might have been linked to money laundering or terrorist financing. The corporation also failed to create and use updated written policies for compliance and did not assess and record the risks of money laundering or terrorist financing considering required factors. FINTRAC said: “Canada’s Anti-Money Laundering and Anti-Terrorist Financing Regime is in place to protect the safety of Canadians, the security of Canadian businesses and the integrity of Canada’s financial system. The obligations in the Act deter criminals and terrorists from operating in the legitimate economy and ensure that FINTRAC receives the reporting needed to generate actionable financial intelligence in support of law enforcement and national security investigations. We will take firm action, when it is required, to ensure that businesses do their part and fulfil these obligations.” In 2025–26, FINTRAC issued 35 notices of violation of non-compliance to businesses, for a total of more than CA$247m (US$179m). See also: Venetian owners fined $7.2m over AML failures linked to bookmaker",
+        "dateline": "2026-09-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The two provincial casino-sector entities have paid a combined CA$631,538.50 after examinations found failures to file suspicious transaction reports."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- FINTRAC, the Financial Transactions and Reports Analysis Centre of Canada, has imposed administrative monetary penalties totalling CA$631,538.50 (US$457,200) on the New Brunswick Lotteries and Gaming Corporation and the Nova Scotia Gaming Corporation for violating federal anti-money laundering and terrorist financing laws. The cases followed compliance examinations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FINTRAC fines New Brunswick and Nova Scotia gaming corporations over AML breaches",
+            "item": "https://cryptocasinomedia.com/press-releases/fintrac-fines-new-brunswick-and-nova-scotia-gaming-corporations-over-aml-breac-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66643585",
+    "slug": "fintrac-fines-new-brunswick-and-nova-scotia-gaming-corporations-over-aml-breac-2026",
+    "title": "FINTRAC fines New Brunswick and Nova Scotia gaming corporations over AML breaches",
+    "publishedAt": "2026-09-07T17:22:47Z",
+    "modifiedAt": "2026-09-07T17:22:47Z",
+    "dateline": "2026-09-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/fintrac-fines-new-brunswick-and-nova-scotia-gaming-corporations-over-aml-breaches",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/cd33bf3e-382c-40be-b0b2-50f91b9f62ac.jpg?v=3",
+    "excerpt": "The two provincial casino-sector entities have paid a combined CA$631,538.50 after examinations found failures to file suspicious transaction reports.",
+    "lede": "The two provincial casino-sector entities have paid a combined CA$631,538.50 after examinations found failures to file suspicious transaction reports.",
+    "body": [
+      "The two provincial casino-sector entities have paid a combined CA$631,538.50 after examinations found failures to file suspicious transaction reports.",
+      "Canada.- FINTRAC, the Financial Transactions and Reports Analysis Centre of Canada, has imposed administrative monetary penalties totalling CA$631,538.50 (US$457,200) on the New Brunswick Lotteries and Gaming Corporation and the Nova Scotia Gaming Corporation for violating federal anti-money laundering and terrorist financing laws. The cases followed compliance examinations.",
+      "New Brunswick Lotteries and Gaming Corporation was fined CA$399,712.50 (US$289,400) for failing to report suspicious transactions that indicated possible connections to money laundering or terrorism financing. The Nova Scotia Gaming Corporation was fined CA$231,826 (US$167,800) in relation to three administrative mistakes. One of these was not reporting suspicious transactions that might have been linked to money laundering or terrorist financing. The corporation also failed to create and use updated written policies for compliance and did not assess and record the risks of money laundering or terrorist financing considering required factors.",
+      "FINTRAC said: “Canada’s Anti-Money Laundering and Anti-Terrorist Financing Regime is in place to protect the safety of Canadians, the security of Canadian businesses and the integrity of Canada’s financial system. The obligations in the Act deter criminals and terrorists from operating in the legitimate economy and ensure that FINTRAC receives the reporting needed to generate actionable financial intelligence in support of law enforcement and national security investigations. We will take firm action, when it is required, to ensure that businesses do their part and fulfil these obligations.”",
+      "In 2025–26, FINTRAC issued 35 notices of violation of non-compliance to businesses, for a total of more than CA$247m (US$179m).",
+      "See also: Venetian owners fined $7.2m over AML failures linked to bookmaker"
+    ]
+  }
+}

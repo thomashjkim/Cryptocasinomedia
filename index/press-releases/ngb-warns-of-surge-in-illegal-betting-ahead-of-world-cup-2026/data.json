@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ngb-warns-of-surge-in-illegal-betting-ahead-of-world-cup-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ngb-warns-of-surge-in-illegal-betting-ahead-of-world-cup-2026/data.json",
+  "title": "NGB warns of surge in illegal betting ahead of World Cup — CryptoCasinoMedia",
+  "description": "The regulator urged consumers to adopt cautious betting practices, especially during the World Cup period.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/marcos-moraes-rfehnp5wn4q-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ngb-warns-of-surge-in-illegal-betting-ahead-of-world-cup-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NGB warns of surge in illegal betting ahead of World Cup",
+        "description": "The regulator urged consumers to adopt cautious betting practices, especially during the World Cup period.",
+        "datePublished": "2026-06-03T11:28:30Z",
+        "dateModified": "2026-06-03T11:28:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ngb-warns-of-surge-in-illegal-betting-ahead-of-world-cup-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/marcos-moraes-rfehnp5wn4q-unsplash-scaled.jpg?v=3",
+          "caption": "NGB warns of surge in illegal betting ahead of World Cup",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "South Africa’s National Gambling Board (NGB) this week issued a public warning regarding a notable increase in illegal online gambling platforms and counterfeit betting applications targeting South African punters ahead of the 2026 Fifa World Cup. The Pretoria-based regulator expressed concern that the excitement surrounding major sporting events is frequently exploited by criminals to promote fraudulent betting schemes. In a statement released on Monday , the NGB highlighted that global sporting events, such as the upcoming World Cup, traditionally see a rise in betting activity. Criminal elements reportedly capitalise on this surge by distributing fake betting platforms designed to deceive consumers. Lungile Dukwana, acting CEO of the NGB, explained that these illegal operators use a variety of digital channels. “Once payment is made, victims either lose communication with the operators or are pressured into making further payments. The illegal operators mainly target victims through Facebook advertisements, WhatsApp messages, Telegram groups, SMS push links, fake social media pages and mobile applications downloaded outside official app stores,” Dukwana said. NGB warned that these fraudulent schemes mimic legitimate bookmakers by misappropriating names, logos and branding related to reputable operators. Users often see inflated account balances or fabricated wins after depositing funds. However, to withdraw these winnings, customers are then asked to pay various fees , including taxes, charges, or sums purporting to be for verification.",
+        "dateline": "2026-06-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "South Africa’s National Gambling Board (NGB) this week issued a public warning regarding a notable increase in illegal online gambling platforms and counterfeit betting applications targeting South African punters ahead of the 2026 Fifa World Cup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Pretoria-based regulator expressed concern that the excitement surrounding major sporting events is frequently exploited by criminals to promote fraudulent betting schemes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NGB warns of surge in illegal betting ahead of World Cup",
+            "item": "https://cryptocasinomedia.com/press-releases/ngb-warns-of-surge-in-illegal-betting-ahead-of-world-cup-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-81832061",
+    "slug": "ngb-warns-of-surge-in-illegal-betting-ahead-of-world-cup-2026",
+    "title": "NGB warns of surge in illegal betting ahead of World Cup",
+    "publishedAt": "2026-06-03T11:28:30Z",
+    "modifiedAt": "2026-06-03T11:28:30Z",
+    "dateline": "2026-06-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/ngb-warn-surge-illegal-betting-ahead-2026-fifa-world-cup/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/marcos-moraes-rfehnp5wn4q-unsplash-scaled.jpg?v=3",
+    "excerpt": "The regulator urged consumers to adopt cautious betting practices, especially during the World Cup period.",
+    "lede": "South Africa’s National Gambling Board (NGB) this week issued a public warning regarding a notable increase in illegal online gambling platforms and counterfeit betting applications targeting South African punters ahead of the 2026 Fifa World Cup.",
+    "body": [
+      "South Africa’s National Gambling Board (NGB) this week issued a public warning regarding a notable increase in illegal online gambling platforms and counterfeit betting applications targeting South African punters ahead of the 2026 Fifa World Cup.",
+      "The Pretoria-based regulator expressed concern that the excitement surrounding major sporting events is frequently exploited by criminals to promote fraudulent betting schemes.",
+      "In a statement released on Monday , the NGB highlighted that global sporting events, such as the upcoming World Cup, traditionally see a rise in betting activity.",
+      "Criminal elements reportedly capitalise on this surge by distributing fake betting platforms designed to deceive consumers. Lungile Dukwana, acting CEO of the NGB, explained that these illegal operators use a variety of digital channels.",
+      "“Once payment is made, victims either lose communication with the operators or are pressured into making further payments. The illegal operators mainly target victims through Facebook advertisements, WhatsApp messages, Telegram groups, SMS push links, fake social media pages and mobile applications downloaded outside official app stores,” Dukwana said.",
+      "NGB warned that these fraudulent schemes mimic legitimate bookmakers by misappropriating names, logos and branding related to reputable operators. Users often see inflated account balances or fabricated wins after depositing funds. However, to withdraw these winnings, customers are then asked to pay various fees , including taxes, charges, or sums purporting to be for verification."
+    ]
+  }
+}

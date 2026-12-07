@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-crypto-volume-scrutiny-as-prediction-markets-hi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-crypto-volume-scrutiny-as-prediction-markets-hi-2026/data.json",
+  "title": "The Gambling Wire: Kalshi Faces Crypto Volume Scrutiny as Prediction Markets Hit $7.64B Weekend — CryptoCasinoMedia",
+  "description": "As prediction markets continue to report record activity, fresh questions are emerging about how headline trading volume is generated and counted. Scrutiny of Kalshi’s crypto-perpetual trading intensified after a quantitative analyst flagged $539 million in 24",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/kalshi-crypto-trading-volume-prediction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-crypto-volume-scrutiny-as-prediction-markets-hi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Kalshi Faces Crypto Volume Scrutiny as Prediction Markets Hit $7.64B Weekend",
+        "description": "As prediction markets continue to report record activity, fresh questions are emerging about how headline trading volume is generated and counted. Scrutiny of Kalshi’s crypto-perpetual trading intensified after a quantitative analyst flagged $539 million in 24",
+        "datePublished": "2026-09-22T13:24:16Z",
+        "dateModified": "2026-09-22T13:24:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-crypto-volume-scrutiny-as-prediction-markets-hi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/kalshi-crypto-trading-volume-prediction-.jpg?v=3",
+          "caption": "The Gambling Wire: Kalshi Faces Crypto Volume Scrutiny as Prediction Markets Hit $7.64B Weekend",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "As prediction markets continue to report record activity, fresh questions are emerging about how headline trading volume is generated and counted. Scrutiny of Kalshi’s crypto-perpetual trading intensified after a quantitative analyst flagged $539 million in 24-hour Ethereum volume against just $3.1 million in open interest. Meanwhile, Missouri’s attorney general followed through on plans to target prediction markets, a Senate committee prepared for another discussion on the sector and California tribes continued work toward a potential sports betting ballot measure. Kalshi is facing allegations that some of its reported trading volume may be artificially inflated after a quantitative analyst raised questions over activity in the exchange’s recently launched cryptocurrency perpetual futures. Beni , co-founder of Stealth Neolab, highlighted on X about $539 million in 24-hour Ethereum perpetual trading volume despite just $3.1 million in open interest – the value of positions that remained outstanding. That put 24-hour trading volume at roughly 174 times open interest. He also identified a recurring trade size of about $5,500, which he said accounted for 48% to 58% of ETH perpetual volume across four separate days. Beni wrote, “Kalshi fakes their crypto volume and I can prove it.” This thread is 100% gonna blow up and I am gonna look like a salty c****again but @icobeast pissed me off so now it's gonna get ugly Kalshi fakes their crypto volume and I can prove it NOTHING pisses me off more than watching a company treat its own customers like complete… https://t.co/1LWMVGVaeU",
+        "dateline": "2026-09-22 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As prediction markets continue to report record activity, fresh questions are emerging about how headline trading volume is generated and counted."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Scrutiny of Kalshi’s crypto-perpetual trading intensified after a quantitative analyst flagged $539 million in 24-hour Ethereum volume against just $3.1 million in open interest. Meanwhile, Missouri’s attorney general followed through on plans to target prediction markets, a Senate committee prepared for another discussion on the sector and California tribes continued work toward a potential sports betting ballot measure."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Kalshi Faces Crypto Volume Scrutiny as Prediction Markets Hit $7.64B Weekend",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-crypto-volume-scrutiny-as-prediction-markets-hi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69046036",
+    "slug": "the-gambling-wire-kalshi-faces-crypto-volume-scrutiny-as-prediction-markets-hi-2026",
+    "title": "The Gambling Wire: Kalshi Faces Crypto Volume Scrutiny as Prediction Markets Hit $7.64B Weekend",
+    "publishedAt": "2026-09-22T13:24:16Z",
+    "modifiedAt": "2026-09-22T13:24:16Z",
+    "dateline": "2026-09-22 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/195798/kalshi-crypto-volume-scrutiny-prediction-markets-record-volume",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/kalshi-crypto-trading-volume-prediction-.jpg?v=3",
+    "excerpt": "As prediction markets continue to report record activity, fresh questions are emerging about how headline trading volume is generated and counted. Scrutiny of Kalshi’s crypto-perpetual trading intensified after a quantitative analyst flagged $539 million in 24",
+    "lede": "As prediction markets continue to report record activity, fresh questions are emerging about how headline trading volume is generated and counted.",
+    "body": [
+      "As prediction markets continue to report record activity, fresh questions are emerging about how headline trading volume is generated and counted.",
+      "Scrutiny of Kalshi’s crypto-perpetual trading intensified after a quantitative analyst flagged $539 million in 24-hour Ethereum volume against just $3.1 million in open interest. Meanwhile, Missouri’s attorney general followed through on plans to target prediction markets, a Senate committee prepared for another discussion on the sector and California tribes continued work toward a potential sports betting ballot measure.",
+      "Kalshi is facing allegations that some of its reported trading volume may be artificially inflated after a quantitative analyst raised questions over activity in the exchange’s recently launched cryptocurrency perpetual futures.",
+      "Beni , co-founder of Stealth Neolab, highlighted on X about $539 million in 24-hour Ethereum perpetual trading volume despite just $3.1 million in open interest – the value of positions that remained outstanding. That put 24-hour trading volume at roughly 174 times open interest.",
+      "He also identified a recurring trade size of about $5,500, which he said accounted for 48% to 58% of ETH perpetual volume across four separate days. Beni wrote, “Kalshi fakes their crypto volume and I can prove it.”",
+      "This thread is 100% gonna blow up and I am gonna look like a salty c****again but @icobeast pissed me off so now it's gonna get ugly Kalshi fakes their crypto volume and I can prove it NOTHING pisses me off more than watching a company treat its own customers like complete… https://t.co/1LWMVGVaeU"
+    ]
+  }
+}

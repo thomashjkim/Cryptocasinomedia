@@ -1,0 +1,169 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gamesvalley-the-aggregator-looking-to-help-operators-drive-revenue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamesvalley-the-aggregator-looking-to-help-operators-drive-revenue-2026/data.json",
+  "title": "GamesValley: The aggregator looking to help operators drive revenue — CryptoCasinoMedia",
+  "description": "GamesValley CEO Ariel Reem caught up with the iGB team at iGB L!VE 2026 at the Excel London.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/600x315-1.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gamesvalley-the-aggregator-looking-to-help-operators-drive-revenue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GamesValley: The aggregator looking to help operators drive revenue",
+        "description": "GamesValley CEO Ariel Reem caught up with the iGB team at iGB L!VE 2026 at the Excel London.",
+        "datePublished": "2026-07-10T09:17:53Z",
+        "dateModified": "2026-07-10T09:17:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gamesvalley-the-aggregator-looking-to-help-operators-drive-revenue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/600x315-1.png?v=3",
+          "caption": "GamesValley: The aggregator looking to help operators drive revenue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "GamesValley CEO Ariel Reem caught up with the iGB team at iGB L!VE 2026 at the Excel London. Describing his business as the “next generation of revenue intelligence platforms”, Reem explains how GamesValley are doing more than a typical aggregator, and going beyond providing games to operators. Reem also touches on “invisible friction”, speeding up integration times and the controlled environment GamesValley can offer operators to try their functionality alongside existing aggregators. Click the video above to watch the full interview.",
+        "dateline": "2026-07-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GamesValley CEO Ariel Reem caught up with the iGB team at iGB L!VE 2026 at the Excel London."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Describing his business as the “next generation of revenue intelligence platforms”, Reem explains how GamesValley are doing more than a typical aggregator, and going beyond providing games to operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GamesValley: The aggregator looking to help operators drive revenue",
+            "item": "https://cryptocasinomedia.com/press-releases/gamesvalley-the-aggregator-looking-to-help-operators-drive-revenue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78766038",
+    "slug": "gamesvalley-the-aggregator-looking-to-help-operators-drive-revenue-2026",
+    "title": "GamesValley: The aggregator looking to help operators drive revenue",
+    "publishedAt": "2026-07-10T09:17:53Z",
+    "modifiedAt": "2026-07-10T09:17:53Z",
+    "dateline": "2026-07-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/online-casino/gamesvalley-aggregator-revenue-generation/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/600x315-1.png?v=3",
+    "excerpt": "GamesValley CEO Ariel Reem caught up with the iGB team at iGB L!VE 2026 at the Excel London.",
+    "lede": "GamesValley CEO Ariel Reem caught up with the iGB team at iGB L!VE 2026 at the Excel London.",
+    "body": [
+      "GamesValley CEO Ariel Reem caught up with the iGB team at iGB L!VE 2026 at the Excel London.",
+      "Describing his business as the “next generation of revenue intelligence platforms”, Reem explains how GamesValley are doing more than a typical aggregator, and going beyond providing games to operators.",
+      "Reem also touches on “invisible friction”, speeding up integration times and the controlled environment GamesValley can offer operators to try their functionality alongside existing aggregators.",
+      "Click the video above to watch the full interview."
+    ]
+  }
+}

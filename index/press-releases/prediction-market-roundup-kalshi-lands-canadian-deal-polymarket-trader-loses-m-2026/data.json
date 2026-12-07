@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-kalshi-lands-canadian-deal-polymarket-trader-loses-m-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-kalshi-lands-canadian-deal-polymarket-trader-loses-m-2026/data.json",
+  "title": "Prediction market roundup: Kalshi lands Canadian deal, Polymarket trader loses millions on World Cup — CryptoCasinoMedia",
+  "description": "The week includes further Canadian expansion by Kalshi, as well as a shocking World Cup result that rocked soccer markets worldwide.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/spain-cv-image.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-kalshi-lands-canadian-deal-polymarket-trader-loses-m-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: Kalshi lands Canadian deal, Polymarket trader loses millions on World Cup",
+        "description": "The week includes further Canadian expansion by Kalshi, as well as a shocking World Cup result that rocked soccer markets worldwide.",
+        "datePublished": "2026-06-19T21:16:46Z",
+        "dateModified": "2026-06-19T21:16:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-kalshi-lands-canadian-deal-polymarket-trader-loses-m-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/spain-cv-image.jpg?v=3",
+          "caption": "Prediction market roundup: Kalshi lands Canadian deal, Polymarket trader loses millions on World Cup",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Hours before Canada’s World Cup match on Thursday versus Qatar, Kalshi announced the launch of a new prediction market north of the US border. Approximately three months after receiving authorisation from Canadian regulators to offer event and forecast contract trading, Wealthsimple introduced Wealthsimple Predict on 18 June. Under the partnership announced with Kalshi, Wealthsimple will provide users with the ability to trade Kalshi-based event contracts in numerous categories. Through the predictions app, Toronto-based Wealthsimple will offer users nearly 4,000 Kalshi-based event contracts on the standalone Wealthsimple Predict app, according to a joint statement from the companies. In March, the Canadian Investment Regulatory Organization (CIRO) authorised Wealthsimple to offer certain event contracts with a 30-day settlement period or longer. Wealthsimple plans to go live with the predictions app at some point this summer. Wealthsimple is the second investment dealer to receive regulatory approval from CIRO for prediction markets, behind Interactive Brokers, which gained approval in 2025. While the regulator authorised Wealthsimple to offer contracts on financial markets, climate and economic indicators, two other offerings — sports and election contracts — are prohibited under local regulations. Kalshi is authorised to offer event contracts in the US, with federal authority from the US Commodity Futures Trading Commission (CFTC). Through its recent expansion, Kalshi offers event contracts to users in 140 countries.",
+        "dateline": "2026-06-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hours before Canada’s World Cup match on Thursday versus Qatar, Kalshi announced the launch of a new prediction market north of the US border."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Approximately three months after receiving authorisation from Canadian regulators to offer event and forecast contract trading, Wealthsimple introduced Wealthsimple Predict on 18 June. Under the partnership announced with Kalshi, Wealthsimple will provide users with the ability to trade Kalshi-based event contracts in numerous categories."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: Kalshi lands Canadian deal, Polymarket trader loses millions on World Cup",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-kalshi-lands-canadian-deal-polymarket-trader-loses-m-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8466931",
+    "slug": "prediction-market-roundup-kalshi-lands-canadian-deal-polymarket-trader-loses-m-2026",
+    "title": "Prediction market roundup: Kalshi lands Canadian deal, Polymarket trader loses millions on World Cup",
+    "publishedAt": "2026-06-19T21:16:46Z",
+    "modifiedAt": "2026-06-19T21:16:46Z",
+    "dateline": "2026-06-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-62026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/spain-cv-image.jpg?v=3",
+    "excerpt": "The week includes further Canadian expansion by Kalshi, as well as a shocking World Cup result that rocked soccer markets worldwide.",
+    "lede": "Hours before Canada’s World Cup match on Thursday versus Qatar, Kalshi announced the launch of a new prediction market north of the US border.",
+    "body": [
+      "Hours before Canada’s World Cup match on Thursday versus Qatar, Kalshi announced the launch of a new prediction market north of the US border.",
+      "Approximately three months after receiving authorisation from Canadian regulators to offer event and forecast contract trading, Wealthsimple introduced Wealthsimple Predict on 18 June. Under the partnership announced with Kalshi, Wealthsimple will provide users with the ability to trade Kalshi-based event contracts in numerous categories.",
+      "Through the predictions app, Toronto-based Wealthsimple will offer users nearly 4,000 Kalshi-based event contracts on the standalone Wealthsimple Predict app, according to a joint statement from the companies.",
+      "In March, the Canadian Investment Regulatory Organization (CIRO) authorised Wealthsimple to offer certain event contracts with a 30-day settlement period or longer. Wealthsimple plans to go live with the predictions app at some point this summer.",
+      "Wealthsimple is the second investment dealer to receive regulatory approval from CIRO for prediction markets, behind Interactive Brokers, which gained approval in 2025. While the regulator authorised Wealthsimple to offer contracts on financial markets, climate and economic indicators, two other offerings — sports and election contracts — are prohibited under local regulations.",
+      "Kalshi is authorised to offer event contracts in the US, with federal authority from the US Commodity Futures Trading Commission (CFTC). Through its recent expansion, Kalshi offers event contracts to users in 140 countries."
+    ]
+  }
+}

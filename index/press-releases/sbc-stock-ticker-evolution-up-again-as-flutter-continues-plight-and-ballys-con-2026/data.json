@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-evolution-up-again-as-flutter-continues-plight-and-ballys-con-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-evolution-up-again-as-flutter-continues-plight-and-ballys-con-2026/data.json",
+  "title": "SBC Stock Ticker: Evolution up again as Flutter continues plight and Bally’s concerns emerge — CryptoCasinoMedia",
+  "description": "August was a relatively positive month for gambling companies on the world’s various stock markets as many PLCs began to unveil the rewards reaped from the early stages of the 2026 World Cup. A whole host of businesses, including Entain, Super Group and Flutte",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/06/SBC-Stock-Ticker-visual.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-evolution-up-again-as-flutter-continues-plight-and-ballys-con-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SBC Stock Ticker: Evolution up again as Flutter continues plight and Bally’s concerns emerge",
+        "description": "August was a relatively positive month for gambling companies on the world’s various stock markets as many PLCs began to unveil the rewards reaped from the early stages of the 2026 World Cup. A whole host of businesses, including Entain, Super Group and Flutte",
+        "datePublished": "2026-09-01T09:00:00Z",
+        "dateModified": "2026-09-01T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-evolution-up-again-as-flutter-continues-plight-and-ballys-con-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/06/SBC-Stock-Ticker-visual.jpg?v=3",
+          "caption": "SBC Stock Ticker: Evolution up again as Flutter continues plight and Bally’s concerns emerge",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "August was a relatively positive month for gambling companies on the world’s various stock markets as many PLCs began to unveil the rewards reaped from the early stages of the 2026 World Cup . A whole host of businesses, including Entain , Super Group and Flutter Entertainment , mentioned the positives brought about by the tournament as they announced their respective Q2 results. It was a supplier which carried through its momentum from its positive Q2s in July that continued to see its shares rise during August, though. Evolution , which has been the subject of a tame mandatory takeover offer from bullish gambling investor Kenneth Dart ’s investment vehicle Candle Lake , was up by over 14% over the course of the month. The firm’s share price closed the month at SEK832.60 and has now risen by around 33% so far this year. It looks like a Candle Lake takeover is very unlikely , with both businesses on the same page – Candle Lake does not want a full takeover and Evolution’s board has already advised shareholders to reject the offer – but the company’s stock has continued to rise nonetheless.",
+        "dateline": "2026-09-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "August was a relatively positive month for gambling companies on the world’s various stock markets as many PLCs began to unveil the rewards reaped from the early stages of the 2026 World Cup ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A whole host of businesses, including Entain , Super Group and Flutter Entertainment , mentioned the positives brought about by the tournament as they announced their respective Q2 results."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SBC Stock Ticker: Evolution up again as Flutter continues plight and Bally’s concerns emerge",
+            "item": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-evolution-up-again-as-flutter-continues-plight-and-ballys-con-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5827403",
+    "slug": "sbc-stock-ticker-evolution-up-again-as-flutter-continues-plight-and-ballys-con-2026",
+    "title": "SBC Stock Ticker: Evolution up again as Flutter continues plight and Bally’s concerns emerge",
+    "publishedAt": "2026-09-01T09:00:00Z",
+    "modifiedAt": "2026-09-01T09:00:00Z",
+    "dateline": "2026-09-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/09/01/flutter-evolution-ballys-stock-in-august/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/06/SBC-Stock-Ticker-visual.jpg?v=3",
+    "excerpt": "August was a relatively positive month for gambling companies on the world’s various stock markets as many PLCs began to unveil the rewards reaped from the early stages of the 2026 World Cup. A whole host of businesses, including Entain, Super Group and Flutte",
+    "lede": "August was a relatively positive month for gambling companies on the world’s various stock markets as many PLCs began to unveil the rewards reaped from the early stages of the 2026 World Cup .",
+    "body": [
+      "August was a relatively positive month for gambling companies on the world’s various stock markets as many PLCs began to unveil the rewards reaped from the early stages of the 2026 World Cup .",
+      "A whole host of businesses, including Entain , Super Group and Flutter Entertainment , mentioned the positives brought about by the tournament as they announced their respective Q2 results.",
+      "It was a supplier which carried through its momentum from its positive Q2s in July that continued to see its shares rise during August, though.",
+      "Evolution , which has been the subject of a tame mandatory takeover offer from bullish gambling investor Kenneth Dart ’s investment vehicle Candle Lake , was up by over 14% over the course of the month.",
+      "The firm’s share price closed the month at SEK832.60 and has now risen by around 33% so far this year.",
+      "It looks like a Candle Lake takeover is very unlikely , with both businesses on the same page – Candle Lake does not want a full takeover and Evolution’s board has already advised shareholders to reject the offer – but the company’s stock has continued to rise nonetheless."
+    ]
+  }
+}

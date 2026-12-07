@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/data.json",
+  "title": "Confusion reigns in Altenar v Sportradar antitrust dispute — CryptoCasinoMedia",
+  "description": "Sportradar has accused rival company Altenar of attempting to “inflame the news agenda” amid claims the legal dispute between the two has been taken to antitrust authorities in the UK and European Union (EU). Altenar and Sportradar are involved in a long-runni",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/scales-of-justice-e1792056267769.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Confusion reigns in Altenar v Sportradar antitrust dispute",
+        "description": "Sportradar has accused rival company Altenar of attempting to “inflame the news agenda” amid claims the legal dispute between the two has been taken to antitrust authorities in the UK and European Union (EU). Altenar and Sportradar are involved in a long-runni",
+        "datePublished": "2026-10-15T09:26:03Z",
+        "dateModified": "2026-10-15T09:26:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/scales-of-justice-e1792056267769.jpg?v=3",
+          "caption": "Confusion reigns in Altenar v Sportradar antitrust dispute",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sportradar has accused rival company Altenar of attempting to “inflame the news agenda” amid claims the legal dispute between the two has been taken to antitrust authorities in the UK and European Union (EU). Altenar and Sportradar are involved in a long-running dispute , with the former accusing the latter of breaching antitrust principles via its exclusive control of US sports data rights. The case has so far largely taken place in the District Court of New Jersey , though Altenar did also file claims with the High Court in London when the case first began in April 2026 . This week, SBC News was informed that Altenar had sent complaints to both the European Commission (EC) and the UK’s Competition and Markets Authority (CMA). SBC News understands that a complaint has been received by the CMA, but that no investigation is yet underway. It is unclear whether the CMA will decide to proceed with an investigation or not at this stage. The situation regarding complaints to the European Commission is even more unclear.",
+        "dateline": "2026-10-15 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the European MiCA regulatory regime impact crypto gaming transactions and licensing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportradar has accused rival company Altenar of attempting to “inflame the news agenda” amid claims the legal dispute between the two has been taken to antitrust authorities in the UK and European Union (EU)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Altenar and Sportradar are involved in a long-running dispute , with the former accusing the latter of breaching antitrust principles via its exclusive control of US sports data rights."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Confusion reigns in Altenar v Sportradar antitrust dispute",
+            "item": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57153779",
+    "slug": "confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026",
+    "title": "Confusion reigns in Altenar v Sportradar antitrust dispute",
+    "publishedAt": "2026-10-15T09:26:03Z",
+    "modifiedAt": "2026-10-15T09:26:03Z",
+    "dateline": "2026-10-15 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/15/altenar-sportradar-antitrust/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/scales-of-justice-e1792056267769.jpg?v=3",
+    "excerpt": "Sportradar has accused rival company Altenar of attempting to “inflame the news agenda” amid claims the legal dispute between the two has been taken to antitrust authorities in the UK and European Union (EU). Altenar and Sportradar are involved in a long-runni",
+    "lede": "Sportradar has accused rival company Altenar of attempting to “inflame the news agenda” amid claims the legal dispute between the two has been taken to antitrust authorities in the UK and European Union (EU).",
+    "body": [
+      "Sportradar has accused rival company Altenar of attempting to “inflame the news agenda” amid claims the legal dispute between the two has been taken to antitrust authorities in the UK and European Union (EU).",
+      "Altenar and Sportradar are involved in a long-running dispute , with the former accusing the latter of breaching antitrust principles via its exclusive control of US sports data rights.",
+      "The case has so far largely taken place in the District Court of New Jersey , though Altenar did also file claims with the High Court in London when the case first began in April 2026 .",
+      "This week, SBC News was informed that Altenar had sent complaints to both the European Commission (EC) and the UK’s Competition and Markets Authority (CMA).",
+      "SBC News understands that a complaint has been received by the CMA, but that no investigation is yet underway. It is unclear whether the CMA will decide to proceed with an investigation or not at this stage.",
+      "The situation regarding complaints to the European Commission is even more unclear."
+    ]
+  }
+}

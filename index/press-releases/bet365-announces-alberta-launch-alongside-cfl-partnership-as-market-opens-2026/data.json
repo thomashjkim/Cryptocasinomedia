@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bet365-announces-alberta-launch-alongside-cfl-partnership-as-market-opens-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-announces-alberta-launch-alongside-cfl-partnership-as-market-opens-2026/data.json",
+  "title": "bet365 announces Alberta launch alongside CFL partnership as market opens — CryptoCasinoMedia",
+  "description": "UK gambling giant bet365 has confirmed its participation in Alberta’s iGaming market as the operator continues to expand its regulated presence across Canada. The launch will extend bet365’s Canadian operations beyond Ontario, with Alberta customers gaining ac",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2022/11/Blank-660-x-330-12.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bet365-announces-alberta-launch-alongside-cfl-partnership-as-market-opens-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "bet365 announces Alberta launch alongside CFL partnership as market opens",
+        "description": "UK gambling giant bet365 has confirmed its participation in Alberta’s iGaming market as the operator continues to expand its regulated presence across Canada. The launch will extend bet365’s Canadian operations beyond Ontario, with Alberta customers gaining ac",
+        "datePublished": "2026-07-13T14:10:21Z",
+        "dateModified": "2026-07-13T14:10:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bet365-announces-alberta-launch-alongside-cfl-partnership-as-market-opens-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2022/11/Blank-660-x-330-12.jpg?v=3",
+          "caption": "bet365 announces Alberta launch alongside CFL partnership as market opens",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "UK gambling giant bet365 has confirmed its participation in Alberta’s iGaming market as the operator continues to expand its regulated presence across Canada. The launch will extend bet365’s Canadian operations beyond Ontario , with Alberta customers gaining access to the operator’s sportsbook and online casino products. It becomes one of several European players to launch in Alberta’s newly-established gambling market, which went live today (13 July). As many as 70 operator sites have expressed interest in being in the market, with the Alberta iGaming Corporation set to publish a definitive list of active operators later today. It was confirmed that bet365 was among a number of companies, including Caesars Entertainment , DraftKings , PENN Entertainment and Rush Street Interactive , live and taking bets by 7:00am MT. DAZN Bet has confirmed that it has officially launched in Alberta too, offering residents “a sportsbook customised to local preferences along with a growing casino experience featuring popular games, live casino, slots, and table games”.",
+        "dateline": "2026-07-13 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK gambling giant bet365 has confirmed its participation in Alberta’s iGaming market as the operator continues to expand its regulated presence across Canada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The launch will extend bet365’s Canadian operations beyond Ontario , with Alberta customers gaining access to the operator’s sportsbook and online casino products."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "bet365 announces Alberta launch alongside CFL partnership as market opens",
+            "item": "https://cryptocasinomedia.com/press-releases/bet365-announces-alberta-launch-alongside-cfl-partnership-as-market-opens-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-85258477",
+    "slug": "bet365-announces-alberta-launch-alongside-cfl-partnership-as-market-opens-2026",
+    "title": "bet365 announces Alberta launch alongside CFL partnership as market opens",
+    "publishedAt": "2026-07-13T14:10:21Z",
+    "modifiedAt": "2026-07-13T14:10:21Z",
+    "dateline": "2026-07-13 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/13/bet365-launches-in-alberta/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2022/11/Blank-660-x-330-12.jpg?v=3",
+    "excerpt": "UK gambling giant bet365 has confirmed its participation in Alberta’s iGaming market as the operator continues to expand its regulated presence across Canada. The launch will extend bet365’s Canadian operations beyond Ontario, with Alberta customers gaining ac",
+    "lede": "UK gambling giant bet365 has confirmed its participation in Alberta’s iGaming market as the operator continues to expand its regulated presence across Canada.",
+    "body": [
+      "UK gambling giant bet365 has confirmed its participation in Alberta’s iGaming market as the operator continues to expand its regulated presence across Canada.",
+      "The launch will extend bet365’s Canadian operations beyond Ontario , with Alberta customers gaining access to the operator’s sportsbook and online casino products.",
+      "It becomes one of several European players to launch in Alberta’s newly-established gambling market, which went live today (13 July).",
+      "As many as 70 operator sites have expressed interest in being in the market, with the Alberta iGaming Corporation set to publish a definitive list of active operators later today.",
+      "It was confirmed that bet365 was among a number of companies, including Caesars Entertainment , DraftKings , PENN Entertainment and Rush Street Interactive , live and taking bets by 7:00am MT.",
+      "DAZN Bet has confirmed that it has officially launched in Alberta too, offering residents “a sportsbook customised to local preferences along with a growing casino experience featuring popular games, live casino, slots, and table games”."
+    ]
+  }
+}

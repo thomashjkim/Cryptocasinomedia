@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-on-how-data-can-move-suppliers-up-the-igaming-v-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-on-how-data-can-move-suppliers-up-the-igaming-v-2026/data.json",
+  "title": "EveryMatrix co-CEO Jonas Groes on how data can move suppliers up the iGaming value chain — CryptoCasinoMedia",
+  "description": "iGB caught up with EveryMatrix in its Copenhagen offices as Jonas Groes discussed how it is using player data to shift its position towards being a consulting partner as well as a supplier.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/jonas-groes-scaled-e1791468126235.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-on-how-data-can-move-suppliers-up-the-igaming-v-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EveryMatrix co-CEO Jonas Groes on how data can move suppliers up the iGaming value chain",
+        "description": "iGB caught up with EveryMatrix in its Copenhagen offices as Jonas Groes discussed how it is using player data to shift its position towards being a consulting partner as well as a supplier.",
+        "datePublished": "2026-10-09T09:21:33Z",
+        "dateModified": "2026-10-09T09:21:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-on-how-data-can-move-suppliers-up-the-igaming-v-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/jonas-groes-scaled-e1791468126235.jpg?v=3",
+          "caption": "EveryMatrix co-CEO Jonas Groes on how data can move suppliers up the iGaming value chain",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "EveryMatrix co-CEO Jonas Groes welcomed iGB to Copenhagen as part of its media day for a conversation on how data has become central to the company’s offering. Groes, who joined the business at the start of 2026 following over a decade with professional services firm EY, believes successful use of data is allowing EveryMatrix to push on and do more than supply products to iGaming operators. Speaking to iGB, he explains that EveryMatrix can now be seen as more “on the consulting side” as well as being a supplier, and help clients realise the value they seek within their target markets. In the video above, Groes details how data can shape more relevant iGaming products and act as a route to operator growth. “From having more of a supplier role, we can lift ourselves in the value chain,” he says. “We look at clients’ businesses and their player behaviours and ask how we can help them to understand those players better.” Asked how data is shaping the partnerships conversation in LatAm right now, Groes’ colleague Matias Montero, managing director (Latin America), adds: “Data by itself doesn’t make that much of a difference. It’s what you are able to extract out of that data and how you proceed about it.”",
+        "dateline": "2026-10-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EveryMatrix co-CEO Jonas Groes welcomed iGB to Copenhagen as part of its media day for a conversation on how data has become central to the company’s offering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Groes, who joined the business at the start of 2026 following over a decade with professional services firm EY, believes successful use of data is allowing EveryMatrix to push on and do more than supply products to iGaming operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EveryMatrix co-CEO Jonas Groes on how data can move suppliers up the iGaming value chain",
+            "item": "https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-on-how-data-can-move-suppliers-up-the-igaming-v-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-93408585",
+    "slug": "everymatrix-co-ceo-jonas-groes-on-how-data-can-move-suppliers-up-the-igaming-v-2026",
+    "title": "EveryMatrix co-CEO Jonas Groes on how data can move suppliers up the iGaming value chain",
+    "publishedAt": "2026-10-09T09:21:33Z",
+    "modifiedAt": "2026-10-09T09:21:33Z",
+    "dateline": "2026-10-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/product-technology/everymatrix-jonas-groes-ceo-interview-igaming-suppliers/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/jonas-groes-scaled-e1791468126235.jpg?v=3",
+    "excerpt": "iGB caught up with EveryMatrix in its Copenhagen offices as Jonas Groes discussed how it is using player data to shift its position towards being a consulting partner as well as a supplier.",
+    "lede": "EveryMatrix co-CEO Jonas Groes welcomed iGB to Copenhagen as part of its media day for a conversation on how data has become central to the company’s offering.",
+    "body": [
+      "EveryMatrix co-CEO Jonas Groes welcomed iGB to Copenhagen as part of its media day for a conversation on how data has become central to the company’s offering.",
+      "Groes, who joined the business at the start of 2026 following over a decade with professional services firm EY, believes successful use of data is allowing EveryMatrix to push on and do more than supply products to iGaming operators.",
+      "Speaking to iGB, he explains that EveryMatrix can now be seen as more “on the consulting side” as well as being a supplier, and help clients realise the value they seek within their target markets.",
+      "In the video above, Groes details how data can shape more relevant iGaming products and act as a route to operator growth.",
+      "“From having more of a supplier role, we can lift ourselves in the value chain,” he says. “We look at clients’ businesses and their player behaviours and ask how we can help them to understand those players better.”",
+      "Asked how data is shaping the partnerships conversation in LatAm right now, Groes’ colleague Matias Montero, managing director (Latin America), adds: “Data by itself doesn’t make that much of a difference. It’s what you are able to extract out of that data and how you proceed about it.”"
+    ]
+  }
+}

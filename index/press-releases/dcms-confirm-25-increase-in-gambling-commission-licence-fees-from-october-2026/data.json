@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dcms-confirm-25-increase-in-gambling-commission-licence-fees-from-october-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dcms-confirm-25-increase-in-gambling-commission-licence-fees-from-october-2026/data.json",
+  "title": "DCMS confirm 25% increase in Gambling Commission licence fees from October — CryptoCasinoMedia",
+  "description": "The Department of Culture, Media and Sport (DCMS) ran a consultation for the intended fee hike in Q1 of this year.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/04/uk-parliament-westminster.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dcms-confirm-25-increase-in-gambling-commission-licence-fees-from-october-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DCMS confirm 25% increase in Gambling Commission licence fees from October",
+        "description": "The Department of Culture, Media and Sport (DCMS) ran a consultation for the intended fee hike in Q1 of this year.",
+        "datePublished": "2026-07-02T09:32:36Z",
+        "dateModified": "2026-07-02T09:32:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dcms-confirm-25-increase-in-gambling-commission-licence-fees-from-october-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/04/uk-parliament-westminster.jpg?v=3",
+          "caption": "DCMS confirm 25% increase in Gambling Commission licence fees from October",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The government’s Department for Culture, Media and Sport has announced a revised package of Gambling Commission licence and application fee increases, set to take effect from 1 October 2026. The decision, announced on Tuesday , abandoned the three options previously consulted on earlier this year, settling on a headline 25% uplift across most licence categories. This will be alongside a small number of targeted exceptions, including society lotteries. A public-run consultation from 27 January to 30 March generated 47 responses primarily from gambling operators, suppliers and sector representatives. The department said in January that any intended increase would plug funding shortfalls and strengthen enforcement, including against illegal operators. But the move lands only months after the government announced steep tax rises that have raised the cost of doing business substantially. After receiving pushback from the sector, DCMS opted against its initially proposed options of a 30% rise; a 20% rise; or a 20% rise plus an additional 10% ringfenced for illegal-market enforcement.",
+        "dateline": "2026-07-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The government’s Department for Culture, Media and Sport has announced a revised package of Gambling Commission licence and application fee increases, set to take effect from 1 October 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The decision, announced on Tuesday , abandoned the three options previously consulted on earlier this year, settling on a headline 25% uplift across most licence categories. This will be alongside a small number of targeted exceptions, including society lotteries."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DCMS confirm 25% increase in Gambling Commission licence fees from October",
+            "item": "https://cryptocasinomedia.com/press-releases/dcms-confirm-25-increase-in-gambling-commission-licence-fees-from-october-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55910171",
+    "slug": "dcms-confirm-25-increase-in-gambling-commission-licence-fees-from-october-2026",
+    "title": "DCMS confirm 25% increase in Gambling Commission licence fees from October",
+    "publishedAt": "2026-07-02T09:32:36Z",
+    "modifiedAt": "2026-07-02T09:32:36Z",
+    "dateline": "2026-07-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/licensing/dcms-confirm-25-increase-gambling-commission-licence-fees-october/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/04/uk-parliament-westminster.jpg?v=3",
+    "excerpt": "The Department of Culture, Media and Sport (DCMS) ran a consultation for the intended fee hike in Q1 of this year.",
+    "lede": "The government’s Department for Culture, Media and Sport has announced a revised package of Gambling Commission licence and application fee increases, set to take effect from 1 October 2026.",
+    "body": [
+      "The government’s Department for Culture, Media and Sport has announced a revised package of Gambling Commission licence and application fee increases, set to take effect from 1 October 2026.",
+      "The decision, announced on Tuesday , abandoned the three options previously consulted on earlier this year, settling on a headline 25% uplift across most licence categories. This will be alongside a small number of targeted exceptions, including society lotteries.",
+      "A public-run consultation from 27 January to 30 March generated 47 responses primarily from gambling operators, suppliers and sector representatives.",
+      "The department said in January that any intended increase would plug funding shortfalls and strengthen enforcement, including against illegal operators.",
+      "But the move lands only months after the government announced steep tax rises that have raised the cost of doing business substantially.",
+      "After receiving pushback from the sector, DCMS opted against its initially proposed options of a 30% rise; a 20% rise; or a 20% rise plus an additional 10% ringfenced for illegal-market enforcement."
+    ]
+  }
+}

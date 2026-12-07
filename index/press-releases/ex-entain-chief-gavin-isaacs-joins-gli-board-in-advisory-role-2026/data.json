@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/data.json",
+  "title": "Ex-Entain chief Gavin Isaacs joins GLI board in advisory role — CryptoCasinoMedia",
+  "description": "Isaacs stepped down as CEO of Entain last year after only five months.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/01/Screenshot-2025-01-22-at-11.57.22.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ex-Entain chief Gavin Isaacs joins GLI board in advisory role",
+        "description": "Isaacs stepped down as CEO of Entain last year after only five months.",
+        "datePublished": "2026-09-28T20:34:10Z",
+        "dateModified": "2026-09-28T20:34:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/01/Screenshot-2025-01-22-at-11.57.22.png?v=3",
+          "caption": "Ex-Entain chief Gavin Isaacs joins GLI board in advisory role",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Monday, Gaming Laboratories International (GLI) announced the appointment of industry veteran Gavin Isaacs to its board in an advisory capacity. The move is pending regulatory review and approval. Isaacs, a prominent figure with over 25 years of experience in gaming, iGaming, sports betting and lotteries, will join GLI alongside representatives from private equity firm CVC Capital Partners. GLI has described the role as advisory and has not disclosed an effective start date, remuneration, or any equity arrangements connected to Isaacs’ appointment. Throughout his extensive career, Isaacs has held senior executive and board positions and played key roles in mergers and acquisitions valued at over $10 billion. His past roles have ranged from a seat at the board of directors at Galaxy Gaming to a stint as CEO of Entain which lasted five months. He was inducted into the American Gaming Association Hall of Fame in 2022 in recognition of his contributions to the sector. Expressing enthusiasm about his new role, Isaacs stated: “I am excited to join the board of GLI as it embarks on its next stage of growth. I look forward to working with James Maida and CVC as we build upon the incredible business built by James (GLI CEO) and his team over the past 37 years.”",
+        "dateline": "2026-09-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Monday, Gaming Laboratories International (GLI) announced the appointment of industry veteran Gavin Isaacs to its board in an advisory capacity. The move is pending regulatory review and approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Isaacs, a prominent figure with over 25 years of experience in gaming, iGaming, sports betting and lotteries, will join GLI alongside representatives from private equity firm CVC Capital Partners."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ex-Entain chief Gavin Isaacs joins GLI board in advisory role",
+            "item": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59716989",
+    "slug": "ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026",
+    "title": "Ex-Entain chief Gavin Isaacs joins GLI board in advisory role",
+    "publishedAt": "2026-09-28T20:34:10Z",
+    "modifiedAt": "2026-09-28T20:34:10Z",
+    "dateline": "2026-09-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/gavin-isaacs-joins-gaming-laboratories-international-board/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/01/Screenshot-2025-01-22-at-11.57.22.png?v=3",
+    "excerpt": "Isaacs stepped down as CEO of Entain last year after only five months.",
+    "lede": "On Monday, Gaming Laboratories International (GLI) announced the appointment of industry veteran Gavin Isaacs to its board in an advisory capacity. The move is pending regulatory review and approval.",
+    "body": [
+      "On Monday, Gaming Laboratories International (GLI) announced the appointment of industry veteran Gavin Isaacs to its board in an advisory capacity. The move is pending regulatory review and approval.",
+      "Isaacs, a prominent figure with over 25 years of experience in gaming, iGaming, sports betting and lotteries, will join GLI alongside representatives from private equity firm CVC Capital Partners.",
+      "GLI has described the role as advisory and has not disclosed an effective start date, remuneration, or any equity arrangements connected to Isaacs’ appointment.",
+      "Throughout his extensive career, Isaacs has held senior executive and board positions and played key roles in mergers and acquisitions valued at over $10 billion. His past roles have ranged from a seat at the board of directors at Galaxy Gaming to a stint as CEO of Entain which lasted five months.",
+      "He was inducted into the American Gaming Association Hall of Fame in 2022 in recognition of his contributions to the sector.",
+      "Expressing enthusiasm about his new role, Isaacs stated: “I am excited to join the board of GLI as it embarks on its next stage of growth. I look forward to working with James Maida and CVC as we build upon the incredible business built by James (GLI CEO) and his team over the past 37 years.”"
+    ]
+  }
+}

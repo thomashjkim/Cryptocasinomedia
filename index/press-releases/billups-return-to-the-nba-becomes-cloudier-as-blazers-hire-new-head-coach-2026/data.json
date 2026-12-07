@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/billups-return-to-the-nba-becomes-cloudier-as-blazers-hire-new-head-coach-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/billups-return-to-the-nba-becomes-cloudier-as-blazers-hire-new-head-coach-2026/data.json",
+  "title": "Billups’ return to the NBA becomes cloudier as Blazers hire new head coach — CryptoCasinoMedia",
+  "description": "As the NBA offseason kicks into high gear, it looks increasingly unlikely that Chauncey Billups’ case will be resolved by the start of the 2026-27 season.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/billups-brooklyn.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/billups-return-to-the-nba-becomes-cloudier-as-blazers-hire-new-head-coach-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Billups’ return to the NBA becomes cloudier as Blazers hire new head coach",
+        "description": "As the NBA offseason kicks into high gear, it looks increasingly unlikely that Chauncey Billups’ case will be resolved by the start of the 2026-27 season.",
+        "datePublished": "2026-06-25T20:22:10Z",
+        "dateModified": "2026-06-25T20:22:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/billups-return-to-the-nba-becomes-cloudier-as-blazers-hire-new-head-coach-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/billups-brooklyn.png?v=3",
+          "caption": "Billups’ return to the NBA becomes cloudier as Blazers hire new head coach",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Since becoming the head coach of the Portland Trail Blazers in 2021, Chauncey Billups has typically spent the final weeks of June intensely focused on the NBA Draft, a period in which the Blazers have added several key pieces for the overhaul of its young roster. But Billups, who has been on leave from the club since October, was nowhere near the Blazers’ war room at this week’s NBA Draft. On Tuesday, the Blazers hired former Minnesota Timberwolves assistant Micah Nori as the team’s new head coach. The hiring transpired after former Blazers interim coach Tiago Splitter left this month to take the head coaching job with the Chicago Bulls. For all intents and purposes, the hire of Nori effectively signals the end of Billups’ tenure with the Blazers. The Western Conference team, which reached the playoffs this year for the first time since 2021, placed Billups on leave following his arrest in a high-profile illegal poker case that made national headlines last fall. As the trial dates for the comprehensive case approach in the coming months, it is all but certain that Billups will not return to the league for the start of the 2026-27 season. Billups, a five-time NBA All-Star, played for seven teams in his illustrious NBA career, including a brief stint with the New York Knicks in 2011. On 10 June, the Knicks erased a 29-point third-quarter deficit en route to the largest comeback in NBA Finals history. On the following afternoon, Billups returned to a Brooklyn federal courthouse for his latest status conference in the case. Last October, a federal grand jury returned indictments against 31 defendants , including Billups, in the sweeping gambling case. Weeks later, he made an initial appearance at the Brooklyn courthouse where he pleaded not guilty to several felony charges. Billups, 49, is facing charges of money laundering conspiracy and wire fraud conspiracy in connection with the poker scheme. In total, the defendants defrauded poker victims of at least $7 million through a sophisticated scheme that involved multiple cheating devices, according to federal prosecutors. A series of so-called “cheating teams” utilised advanced wireless technologies, including x-ray devices and specialised contact lenses, to read the cards dealt in each hand, prosecutors stated in court filings.",
+        "dateline": "2026-06-25 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since becoming the head coach of the Portland Trail Blazers in 2021, Chauncey Billups has typically spent the final weeks of June intensely focused on the NBA Draft, a period in which the Blazers have added several key pieces for the overhaul of its young roster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "But Billups, who has been on leave from the club since October, was nowhere near the Blazers’ war room at this week’s NBA Draft. On Tuesday, the Blazers hired former Minnesota Timberwolves assistant Micah Nori as the team’s new head coach. The hiring transpired after former Blazers interim coach Tiago Splitter left this month to take the head coaching job with the Chicago Bulls."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Billups’ return to the NBA becomes cloudier as Blazers hire new head coach",
+            "item": "https://cryptocasinomedia.com/press-releases/billups-return-to-the-nba-becomes-cloudier-as-blazers-hire-new-head-coach-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78885916",
+    "slug": "billups-return-to-the-nba-becomes-cloudier-as-blazers-hire-new-head-coach-2026",
+    "title": "Billups’ return to the NBA becomes cloudier as Blazers hire new head coach",
+    "publishedAt": "2026-06-25T20:22:10Z",
+    "modifiedAt": "2026-06-25T20:22:10Z",
+    "dateline": "2026-06-25 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/legal/billups-return-to-the-nba-becomes-cloudier-june-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/billups-brooklyn.png?v=3",
+    "excerpt": "As the NBA offseason kicks into high gear, it looks increasingly unlikely that Chauncey Billups’ case will be resolved by the start of the 2026-27 season.",
+    "lede": "Since becoming the head coach of the Portland Trail Blazers in 2021, Chauncey Billups has typically spent the final weeks of June intensely focused on the NBA Draft, a period in which the Blazers have added several key pieces for the overhaul of its young roster.",
+    "body": [
+      "Since becoming the head coach of the Portland Trail Blazers in 2021, Chauncey Billups has typically spent the final weeks of June intensely focused on the NBA Draft, a period in which the Blazers have added several key pieces for the overhaul of its young roster.",
+      "But Billups, who has been on leave from the club since October, was nowhere near the Blazers’ war room at this week’s NBA Draft. On Tuesday, the Blazers hired former Minnesota Timberwolves assistant Micah Nori as the team’s new head coach. The hiring transpired after former Blazers interim coach Tiago Splitter left this month to take the head coaching job with the Chicago Bulls.",
+      "For all intents and purposes, the hire of Nori effectively signals the end of Billups’ tenure with the Blazers. The Western Conference team, which reached the playoffs this year for the first time since 2021, placed Billups on leave following his arrest in a high-profile illegal poker case that made national headlines last fall. As the trial dates for the comprehensive case approach in the coming months, it is all but certain that Billups will not return to the league for the start of the 2026-27 season.",
+      "Billups, a five-time NBA All-Star, played for seven teams in his illustrious NBA career, including a brief stint with the New York Knicks in 2011. On 10 June, the Knicks erased a 29-point third-quarter deficit en route to the largest comeback in NBA Finals history. On the following afternoon, Billups returned to a Brooklyn federal courthouse for his latest status conference in the case.",
+      "Last October, a federal grand jury returned indictments against 31 defendants , including Billups, in the sweeping gambling case. Weeks later, he made an initial appearance at the Brooklyn courthouse where he pleaded not guilty to several felony charges. Billups, 49, is facing charges of money laundering conspiracy and wire fraud conspiracy in connection with the poker scheme.",
+      "In total, the defendants defrauded poker victims of at least $7 million through a sophisticated scheme that involved multiple cheating devices, according to federal prosecutors. A series of so-called “cheating teams” utilised advanced wireless technologies, including x-ray devices and specialised contact lenses, to read the cards dealt in each hand, prosecutors stated in court filings."
+    ]
+  }
+}

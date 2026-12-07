@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/with-chicago-construction-in-limbo-whats-next-for-ballys-las-vegas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/with-chicago-construction-in-limbo-whats-next-for-ballys-las-vegas-2026/data.json",
+  "title": "With Chicago construction in limbo, what’s next for Bally’s Las Vegas? — CryptoCasinoMedia",
+  "description": "What will the Bally’s Las Vegas project look like when the A’s debut in 2028? Right now, that’s very much unclear.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/09/Ballys-las-vegas.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/with-chicago-construction-in-limbo-whats-next-for-ballys-las-vegas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "With Chicago construction in limbo, what’s next for Bally’s Las Vegas?",
+        "description": "What will the Bally’s Las Vegas project look like when the A’s debut in 2028? Right now, that’s very much unclear.",
+        "datePublished": "2026-08-12T22:09:35Z",
+        "dateModified": "2026-08-12T22:09:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/with-chicago-construction-in-limbo-whats-next-for-ballys-las-vegas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/09/Ballys-las-vegas.png?v=3",
+          "caption": "With Chicago construction in limbo, what’s next for Bally’s Las Vegas?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Earlier this week, Bally’s Corp paused construction of the non-gaming elements of its $1.7 billion Chicago casino, which puts immense bargaining pressure on the city after its latest budget lifted a ban on video gambling terminals. But across the country in Las Vegas, Bally’s looks to be the one feeling the heat. In April 2021, Bally’s purchased the operations of the former Tropicana Las Vegas for $148 million, with the transaction closing in September 2022. Bally’s and landlord Gaming and Leisure Properties (GLPI) subsequently agreed to demolish the property in 2024 to help make way for the Athletics’ MLB stadium project on the site, in exchange for the right to develop a new resort on the remaining acreage. For nearly a year after demolition, the operator gave few indications about its plans for the site. During that time, Bally’s was pursuing several other developments, including a New York City casino project and a buyout of Australian operator Star Entertainment. Wheels started turning last September, when Bally’s announced plans for a mixed-use complex with 3,000 hotel rooms across two towers, a 2,500-seat entertainment venue and “more than 500,000 square feet of retail, dining and entertainment offerings”. The lone rendering for the project shows it essentially circling the A’s stadium. Subsequent filings to Clark County in December called for a four-phase buildout with a December 2030 completion date and a cost of $1.19 billion. Now, as the A’s stadium progresses on schedule toward a spring 2028 debut for that year’s MLB season, there are questions as to what Bally’s portion of the site will look like, and whether the operator can afford to finish it. Since the start of the year, Bally’s has emphasised that the construction priorities for the project are geared toward the retail-entertainment district (RED) aspects rather than the casino and hotel. Chairman Soo Kim said at the ICE Barcelona conference in January that his company is “actually more focused on developing an RED”, even “before we build our integrated resort and casino”.",
+        "dateline": "2026-08-12 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Earlier this week, Bally’s Corp paused construction of the non-gaming elements of its $1.7 billion Chicago casino, which puts immense bargaining pressure on the city after its latest budget lifted a ban on video gambling terminals. But across the country in Las Vegas, Bally’s looks to be the one feeling the heat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In April 2021, Bally’s purchased the operations of the former Tropicana Las Vegas for $148 million, with the transaction closing in September 2022. Bally’s and landlord Gaming and Leisure Properties (GLPI) subsequently agreed to demolish the property in 2024 to help make way for the Athletics’ MLB stadium project on the site, in exchange for the right to develop a new resort on the remaining acreage."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "With Chicago construction in limbo, what’s next for Bally’s Las Vegas?",
+            "item": "https://cryptocasinomedia.com/press-releases/with-chicago-construction-in-limbo-whats-next-for-ballys-las-vegas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76334732",
+    "slug": "with-chicago-construction-in-limbo-whats-next-for-ballys-las-vegas-2026",
+    "title": "With Chicago construction in limbo, what’s next for Bally’s Las Vegas?",
+    "publishedAt": "2026-08-12T22:09:35Z",
+    "modifiedAt": "2026-08-12T22:09:35Z",
+    "dateline": "2026-08-12 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/ballys-las-vegas-update/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/09/Ballys-las-vegas.png?v=3",
+    "excerpt": "What will the Bally’s Las Vegas project look like when the A’s debut in 2028? Right now, that’s very much unclear.",
+    "lede": "Earlier this week, Bally’s Corp paused construction of the non-gaming elements of its $1.7 billion Chicago casino, which puts immense bargaining pressure on the city after its latest budget lifted a ban on video gambling terminals. But across the country in Las Vegas, Bally’s looks to be the one feeling the heat.",
+    "body": [
+      "Earlier this week, Bally’s Corp paused construction of the non-gaming elements of its $1.7 billion Chicago casino, which puts immense bargaining pressure on the city after its latest budget lifted a ban on video gambling terminals. But across the country in Las Vegas, Bally’s looks to be the one feeling the heat.",
+      "In April 2021, Bally’s purchased the operations of the former Tropicana Las Vegas for $148 million, with the transaction closing in September 2022. Bally’s and landlord Gaming and Leisure Properties (GLPI) subsequently agreed to demolish the property in 2024 to help make way for the Athletics’ MLB stadium project on the site, in exchange for the right to develop a new resort on the remaining acreage.",
+      "For nearly a year after demolition, the operator gave few indications about its plans for the site. During that time, Bally’s was pursuing several other developments, including a New York City casino project and a buyout of Australian operator Star Entertainment.",
+      "Wheels started turning last September, when Bally’s announced plans for a mixed-use complex with 3,000 hotel rooms across two towers, a 2,500-seat entertainment venue and “more than 500,000 square feet of retail, dining and entertainment offerings”. The lone rendering for the project shows it essentially circling the A’s stadium. Subsequent filings to Clark County in December called for a four-phase buildout with a December 2030 completion date and a cost of $1.19 billion.",
+      "Now, as the A’s stadium progresses on schedule toward a spring 2028 debut for that year’s MLB season, there are questions as to what Bally’s portion of the site will look like, and whether the operator can afford to finish it.",
+      "Since the start of the year, Bally’s has emphasised that the construction priorities for the project are geared toward the retail-entertainment district (RED) aspects rather than the casino and hotel. Chairman Soo Kim said at the ICE Barcelona conference in January that his company is “actually more focused on developing an RED”, even “before we build our integrated resort and casino”."
+    ]
+  }
+}

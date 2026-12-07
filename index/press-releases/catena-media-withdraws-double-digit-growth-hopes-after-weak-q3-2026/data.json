@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/data.json",
+  "title": "Catena Media withdraws double-digit growth hopes after “weak” Q3 — CryptoCasinoMedia",
+  "description": "Catena Media no longer expects to hit its 2026 target of double-digit organic growth in group revenue and adjusted EBITDA following a “weak” Q3. The publicly-listed gambling media group has released its preliminary results for the quarter, showing that it expe",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Catena-Media.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Catena Media withdraws double-digit growth hopes after “weak” Q3",
+        "description": "Catena Media no longer expects to hit its 2026 target of double-digit organic growth in group revenue and adjusted EBITDA following a “weak” Q3. The publicly-listed gambling media group has released its preliminary results for the quarter, showing that it expe",
+        "datePublished": "2026-10-19T13:15:00Z",
+        "dateModified": "2026-10-19T13:15:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Catena-Media.jpg?v=3",
+          "caption": "Catena Media withdraws double-digit growth hopes after “weak” Q3",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Catena Media no longer expects to hit its 2026 target of double-digit organic growth in group revenue and adjusted EBITDA following a “weak” Q3. The publicly-listed gambling media group has released its preliminary results for the quarter , showing that it experienced a 29% year-on-year drop in revenue from €11.6m (£9.76m) to €8.3m. Adjusted EBITDA dropped significantly, falling by over 75% from €2.9m to €0.7m YoY, including a reversal of €0.7m of accruals made earlier in the year for the 2026 employee bonus programme. The Malta-headquartered business, which is in the process of becoming solely North America-focused, is still lagging behind the position it was in last year nine months into 2026, despite displaying signs of what looked to be a recovery in late 2025 and early 2026 . Total adjusted EBITDA for 2026 is now at €4.6m (nine months into 2025: €5.2m) as a year which started on a positive note in Q1 has seemed to unravel later down the line due to a variety of challenges. Catena cited search rankings declining due to AI and shifts in search engines, and a reduction of operators’ marketing revenue in the current climate as some of the main reasons for this downturn in performance.",
+        "dateline": "2026-10-19 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Catena Media no longer expects to hit its 2026 target of double-digit organic growth in group revenue and adjusted EBITDA following a “weak” Q3."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The publicly-listed gambling media group has released its preliminary results for the quarter , showing that it experienced a 29% year-on-year drop in revenue from €11.6m (£9.76m) to €8.3m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Catena Media withdraws double-digit growth hopes after “weak” Q3",
+            "item": "https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-13596377",
+    "slug": "catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026",
+    "title": "Catena Media withdraws double-digit growth hopes after “weak” Q3",
+    "publishedAt": "2026-10-19T13:15:00Z",
+    "modifiedAt": "2026-10-19T13:15:00Z",
+    "dateline": "2026-10-19 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/10/19/catena-ceo-on-weak-q3/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Catena-Media.jpg?v=3",
+    "excerpt": "Catena Media no longer expects to hit its 2026 target of double-digit organic growth in group revenue and adjusted EBITDA following a “weak” Q3. The publicly-listed gambling media group has released its preliminary results for the quarter, showing that it expe",
+    "lede": "Catena Media no longer expects to hit its 2026 target of double-digit organic growth in group revenue and adjusted EBITDA following a “weak” Q3.",
+    "body": [
+      "Catena Media no longer expects to hit its 2026 target of double-digit organic growth in group revenue and adjusted EBITDA following a “weak” Q3.",
+      "The publicly-listed gambling media group has released its preliminary results for the quarter , showing that it experienced a 29% year-on-year drop in revenue from €11.6m (£9.76m) to €8.3m.",
+      "Adjusted EBITDA dropped significantly, falling by over 75% from €2.9m to €0.7m YoY, including a reversal of €0.7m of accruals made earlier in the year for the 2026 employee bonus programme.",
+      "The Malta-headquartered business, which is in the process of becoming solely North America-focused, is still lagging behind the position it was in last year nine months into 2026, despite displaying signs of what looked to be a recovery in late 2025 and early 2026 .",
+      "Total adjusted EBITDA for 2026 is now at €4.6m (nine months into 2025: €5.2m) as a year which started on a positive note in Q1 has seemed to unravel later down the line due to a variety of challenges.",
+      "Catena cited search rankings declining due to AI and shifts in search engines, and a reduction of operators’ marketing revenue in the current climate as some of the main reasons for this downturn in performance."
+    ]
+  }
+}

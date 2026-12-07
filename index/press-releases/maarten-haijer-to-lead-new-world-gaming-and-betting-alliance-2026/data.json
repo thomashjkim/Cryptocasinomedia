@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/maarten-haijer-to-lead-new-world-gaming-and-betting-alliance-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/maarten-haijer-to-lead-new-world-gaming-and-betting-alliance-2026/data.json",
+  "title": "Maarten Haijer to lead new World Gaming and Betting Alliance — CryptoCasinoMedia",
+  "description": "The Geneva-based WGBA is planning a formal launch later this year with the publication of a flagship report on the global gambling sector.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/f2bfafc2-2a05-47fc-8b34-c8d933a9e828.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/maarten-haijer-to-lead-new-world-gaming-and-betting-alliance-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Maarten Haijer to lead new World Gaming and Betting Alliance",
+        "description": "The Geneva-based WGBA is planning a formal launch later this year with the publication of a flagship report on the global gambling sector.",
+        "datePublished": "2026-10-12T22:31:54Z",
+        "dateModified": "2026-10-12T22:31:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/maarten-haijer-to-lead-new-world-gaming-and-betting-alliance-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/f2bfafc2-2a05-47fc-8b34-c8d933a9e828.jpg?v=3",
+          "caption": "Maarten Haijer to lead new World Gaming and Betting Alliance",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Geneva-based WGBA is planning a formal launch later this year with the publication of a flagship report on the global gambling sector. Switzerland.- Maarten Haijer has been appointed as the first director general of the World Gaming and Betting Alliance (WGBA). He takes the helm of the new Geneva-based gambling industry organisation as it prepares for its formal launch later this year. The announcement comes a little over a month after Haijer stepped down as secretary general at the European Gaming and Betting Association (EGBA), a post he occupied for more than 13 years. He has since been at Algonquin Consulting , while Pierre Tournier took the helm as interim secretary general at the EGBA. The WGBA was formed in July 2026 and counts the major gambling operators bet365 , FDJ United , Flutter and Entain among its members. The organisation’s objectives include combating the black market, advancing policy and advocacy efforts for a more sustainable gambling sector and raising consumer protection standards. It will operate through a governance structure consisting of a general assembly, board and secretariat. It said that under Haijer’s leadership, “the organisation will drive a worldwide initiative focused on engaging policymakers and enhancing the evidence base that underpins gambling regulation”. Haijer’s career previously included positions at the Dutch Ministry of Economic Affairs and the Netherlands’ Permanent Representation to the European Union. In a statement posted on LinkedIn, he said the WGBA aims to bring together the global gaming and betting industry around the principles of “effective regulation, high industry standards and evidence-led policy”. He also stressed that gambling should remain “a lawful, safe form of entertainment” for the majority of adults.",
+        "dateline": "2026-10-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Geneva-based WGBA is planning a formal launch later this year with the publication of a flagship report on the global gambling sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switzerland.- Maarten Haijer has been appointed as the first director general of the World Gaming and Betting Alliance (WGBA). He takes the helm of the new Geneva-based gambling industry organisation as it prepares for its formal launch later this year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Maarten Haijer to lead new World Gaming and Betting Alliance",
+            "item": "https://cryptocasinomedia.com/press-releases/maarten-haijer-to-lead-new-world-gaming-and-betting-alliance-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99170503",
+    "slug": "maarten-haijer-to-lead-new-world-gaming-and-betting-alliance-2026",
+    "title": "Maarten Haijer to lead new World Gaming and Betting Alliance",
+    "publishedAt": "2026-10-12T22:31:54Z",
+    "modifiedAt": "2026-10-12T22:31:54Z",
+    "dateline": "2026-10-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/maarten-haijer-to-lead-new-world-gaming-and-betting-alliance",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/f2bfafc2-2a05-47fc-8b34-c8d933a9e828.jpg?v=3",
+    "excerpt": "The Geneva-based WGBA is planning a formal launch later this year with the publication of a flagship report on the global gambling sector.",
+    "lede": "The Geneva-based WGBA is planning a formal launch later this year with the publication of a flagship report on the global gambling sector.",
+    "body": [
+      "The Geneva-based WGBA is planning a formal launch later this year with the publication of a flagship report on the global gambling sector.",
+      "Switzerland.- Maarten Haijer has been appointed as the first director general of the World Gaming and Betting Alliance (WGBA). He takes the helm of the new Geneva-based gambling industry organisation as it prepares for its formal launch later this year.",
+      "The announcement comes a little over a month after Haijer stepped down as secretary general at the European Gaming and Betting Association (EGBA), a post he occupied for more than 13 years. He has since been at Algonquin Consulting , while Pierre Tournier took the helm as interim secretary general at the EGBA.",
+      "The WGBA was formed in July 2026 and counts the major gambling operators bet365 , FDJ United , Flutter and Entain among its members. The organisation’s objectives include combating the black market, advancing policy and advocacy efforts for a more sustainable gambling sector and raising consumer protection standards. It will operate through a governance structure consisting of a general assembly, board and secretariat.",
+      "It said that under Haijer’s leadership, “the organisation will drive a worldwide initiative focused on engaging policymakers and enhancing the evidence base that underpins gambling regulation”.",
+      "Haijer’s career previously included positions at the Dutch Ministry of Economic Affairs and the Netherlands’ Permanent Representation to the European Union. In a statement posted on LinkedIn, he said the WGBA aims to bring together the global gaming and betting industry around the principles of “effective regulation, high industry standards and evidence-led policy”. He also stressed that gambling should remain “a lawful, safe form of entertainment” for the majority of adults."
+    ]
+  }
+}

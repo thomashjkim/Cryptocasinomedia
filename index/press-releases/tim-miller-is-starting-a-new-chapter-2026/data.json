@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tim-miller-is-starting-a-new-chapter-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tim-miller-is-starting-a-new-chapter-2026/data.json",
+  "title": "Tim Miller is starting a new chapter — CryptoCasinoMedia",
+  "description": "The Gambling Commission’s former executive director of policy and research tells iGB why he left, why financial risk assessments became a lightning rod and why he sees no conflict in his new advisory work.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tim-miller-is-starting-a-new-chapter-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tim Miller is starting a new chapter",
+        "description": "The Gambling Commission’s former executive director of policy and research tells iGB why he left, why financial risk assessments became a lightning rod and why he sees no conflict in his new advisory work.",
+        "datePublished": "2026-10-13T11:21:01Z",
+        "dateModified": "2026-10-13T11:21:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tim-miller-is-starting-a-new-chapter-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+          "caption": "Tim Miller is starting a new chapter",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tim Miller spent ten years at the UK’s Gambling Commission, leading delivery of the 2023 white paper reforms – from age verification and game design to marketing controls and financial risk checks – and overseeing the launch of the Gambling Survey for Great Britain (GSGB). His proudest achievement is the National Strategy to Reduce Gambling Harms, which brought the financial services sector into harm prevention and helped prompt challenger banks such as Starling to introduce gambling blocks. But in June he announced his exit. It was completed last month, and he now runs GamReg Consulting, whose early clients include Gaming Compliance International (GCI), the provider of transaction and market monitoring tools to regulators, and Spectrum Gaming Group. Miller says the reaction since launching, including at G2E in Las Vegas recently, has been “absolutely fantastic”. Miller’s departure came at a sensitive time for the Commission. Chief executive Andrew Rhodes had stepped down at the end of April, financial risk assessments (FRAs) were confirmed in July and full implementation is still to come. Miller insists nothing about the Commission’s direction pushed him out. “I wasn’t looking to escape the Commission, I was just ready for the next challenge.” Although his name was mentioned as a possible successor to Rhodes, he never considered the role. “If you’re going to do that job, you need to be willing to commit for at least three years or more, and I’d been clear for some time that that wasn’t what I wanted to do,” he says.",
+        "dateline": "2026-10-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tim Miller spent ten years at the UK’s Gambling Commission, leading delivery of the 2023 white paper reforms – from age verification and game design to marketing controls and financial risk checks – and overseeing the launch of the Gambling Survey for Great Britain (GSGB)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "His proudest achievement is the National Strategy to Reduce Gambling Harms, which brought the financial services sector into harm prevention and helped prompt challenger banks such as Starling to introduce gambling blocks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tim Miller is starting a new chapter",
+            "item": "https://cryptocasinomedia.com/press-releases/tim-miller-is-starting-a-new-chapter-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-14112771",
+    "slug": "tim-miller-is-starting-a-new-chapter-2026",
+    "title": "Tim Miller is starting a new chapter",
+    "publishedAt": "2026-10-13T11:21:01Z",
+    "modifiedAt": "2026-10-13T11:21:01Z",
+    "dateline": "2026-10-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/tim-miller-is-starting-a-new-chapter/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/TimMiller.jpg?v=3",
+    "excerpt": "The Gambling Commission’s former executive director of policy and research tells iGB why he left, why financial risk assessments became a lightning rod and why he sees no conflict in his new advisory work.",
+    "lede": "Tim Miller spent ten years at the UK’s Gambling Commission, leading delivery of the 2023 white paper reforms – from age verification and game design to marketing controls and financial risk checks – and overseeing the launch of the Gambling Survey for Great Britain (GSGB).",
+    "body": [
+      "Tim Miller spent ten years at the UK’s Gambling Commission, leading delivery of the 2023 white paper reforms – from age verification and game design to marketing controls and financial risk checks – and overseeing the launch of the Gambling Survey for Great Britain (GSGB).",
+      "His proudest achievement is the National Strategy to Reduce Gambling Harms, which brought the financial services sector into harm prevention and helped prompt challenger banks such as Starling to introduce gambling blocks.",
+      "But in June he announced his exit. It was completed last month, and he now runs GamReg Consulting, whose early clients include Gaming Compliance International (GCI), the provider of transaction and market monitoring tools to regulators, and Spectrum Gaming Group. Miller says the reaction since launching, including at G2E in Las Vegas recently, has been “absolutely fantastic”.",
+      "Miller’s departure came at a sensitive time for the Commission. Chief executive Andrew Rhodes had stepped down at the end of April, financial risk assessments (FRAs) were confirmed in July and full implementation is still to come.",
+      "Miller insists nothing about the Commission’s direction pushed him out. “I wasn’t looking to escape the Commission, I was just ready for the next challenge.”",
+      "Although his name was mentioned as a possible successor to Rhodes, he never considered the role. “If you’re going to do that job, you need to be willing to commit for at least three years or more, and I’d been clear for some time that that wasn’t what I wanted to do,” he says."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/will-gulf-war-delay-opening-of-wynn-uae-resort-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/will-gulf-war-delay-opening-of-wynn-uae-resort-2026/data.json",
+  "title": "Will Gulf War delay opening of Wynn UAE resort? — CryptoCasinoMedia",
+  "description": "Wynn Resorts may push back the 2027 opening of Wynn Al Marjan Island in the United Arab Emirates.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/wynn-al-marjan-island-wynn-bridge.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/will-gulf-war-delay-opening-of-wynn-uae-resort-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Will Gulf War delay opening of Wynn UAE resort?",
+        "description": "Wynn Resorts may push back the 2027 opening of Wynn Al Marjan Island in the United Arab Emirates.",
+        "datePublished": "2026-05-06T21:09:21Z",
+        "dateModified": "2026-05-06T21:09:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/will-gulf-war-delay-opening-of-wynn-uae-resort-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/wynn-al-marjan-island-wynn-bridge.jpg?v=3",
+          "caption": "Will Gulf War delay opening of Wynn UAE resort?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Escalating hostilities in the Middle East could delay the 2027 grand opening of Wynn Al Marjan Island , a US$5.1 billion integrated resort in the United Arab Emirates. The IR is currently under construction in Ras Al Khaimah, UAE – right in the crosshairs of the ongoing Gulf War. Site work paused briefly on 28 February, after US and Israeli forces attacked Iran in the military action dubbed Operation Epic Fury. At the time, Wynn advised employees in the region to work from abroad “if their home embassy recommends”. Construction resumed in March , but tensions are rising as the war rages on. On Monday, a senior UAE official reportedly told Israel it was prepared to retaliate after Iran launched missiles and drones at targets in the Middle Eastern country. “The Iranian regime has begun attacking us,” the official reportedly told Israeli news outlet N12. “We will strike back.” Located on more than 60 hectares (142 acres) overlooking the Arabian Gulf, Wynn Al Marjan Island has been touted as “the ultimate resort destination”, with “sumptuously designed rooms and suites, outstanding dining experiences, world-renowned designer boutiques and activities that include expansive poolscapes, private beach and deepwater marina”. All will cater to Wynn’s target market: the rich and super-rich who already patronise its properties in Las Vegas and Macau. Last December, in a significant milestone, crews marked the topping off of the IR’s 70-story hotel tower. Now it seems guests may have to wait to sample the accommodations, as Iran continues attacking UAE ports, airports and commercial districts. According to Reuters , consultancy Tourism Economics says tourism arrivals to the Middle East could drop by as much as 38 million due to the conflict, with a potential loss of up to $56 billion.",
+        "dateline": "2026-05-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Escalating hostilities in the Middle East could delay the 2027 grand opening of Wynn Al Marjan Island , a US$5.1 billion integrated resort in the United Arab Emirates. The IR is currently under construction in Ras Al Khaimah, UAE – right in the crosshairs of the ongoing Gulf War."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Site work paused briefly on 28 February, after US and Israeli forces attacked Iran in the military action dubbed Operation Epic Fury. At the time, Wynn advised employees in the region to work from abroad “if their home embassy recommends”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Will Gulf War delay opening of Wynn UAE resort?",
+            "item": "https://cryptocasinomedia.com/press-releases/will-gulf-war-delay-opening-of-wynn-uae-resort-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67930746",
+    "slug": "will-gulf-war-delay-opening-of-wynn-uae-resort-2026",
+    "title": "Will Gulf War delay opening of Wynn UAE resort?",
+    "publishedAt": "2026-05-06T21:09:21Z",
+    "modifiedAt": "2026-05-06T21:09:21Z",
+    "dateline": "2026-05-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/will-gulf-war-delay-opening-of-wynn-uae-resort/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/wynn-al-marjan-island-wynn-bridge.jpg?v=3",
+    "excerpt": "Wynn Resorts may push back the 2027 opening of Wynn Al Marjan Island in the United Arab Emirates.",
+    "lede": "Escalating hostilities in the Middle East could delay the 2027 grand opening of Wynn Al Marjan Island , a US$5.1 billion integrated resort in the United Arab Emirates. The IR is currently under construction in Ras Al Khaimah, UAE – right in the crosshairs of the ongoing Gulf War.",
+    "body": [
+      "Escalating hostilities in the Middle East could delay the 2027 grand opening of Wynn Al Marjan Island , a US$5.1 billion integrated resort in the United Arab Emirates. The IR is currently under construction in Ras Al Khaimah, UAE – right in the crosshairs of the ongoing Gulf War.",
+      "Site work paused briefly on 28 February, after US and Israeli forces attacked Iran in the military action dubbed Operation Epic Fury. At the time, Wynn advised employees in the region to work from abroad “if their home embassy recommends”.",
+      "Construction resumed in March , but tensions are rising as the war rages on. On Monday, a senior UAE official reportedly told Israel it was prepared to retaliate after Iran launched missiles and drones at targets in the Middle Eastern country. “The Iranian regime has begun attacking us,” the official reportedly told Israeli news outlet N12. “We will strike back.”",
+      "Located on more than 60 hectares (142 acres) overlooking the Arabian Gulf, Wynn Al Marjan Island has been touted as “the ultimate resort destination”, with “sumptuously designed rooms and suites, outstanding dining experiences, world-renowned designer boutiques and activities that include expansive poolscapes, private beach and deepwater marina”.",
+      "All will cater to Wynn’s target market: the rich and super-rich who already patronise its properties in Las Vegas and Macau. Last December, in a significant milestone, crews marked the topping off of the IR’s 70-story hotel tower.",
+      "Now it seems guests may have to wait to sample the accommodations, as Iran continues attacking UAE ports, airports and commercial districts. According to Reuters , consultancy Tourism Economics says tourism arrivals to the Middle East could drop by as much as 38 million due to the conflict, with a potential loss of up to $56 billion."
+    ]
+  }
+}

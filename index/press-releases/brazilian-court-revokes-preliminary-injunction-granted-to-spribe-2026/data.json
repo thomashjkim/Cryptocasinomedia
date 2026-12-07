@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/data.json",
+  "title": "Brazilian court revokes preliminary injunction granted to Spribe — CryptoCasinoMedia",
+  "description": "The Federal Court in Brasília has provisionally suspended the legal effects of Spribe’s registration of the AVIATOR trademark in Brazil. It also ordered the company to refrain from claiming exclusivity based on that registration until the federal invalidation ",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/pexels-ekaterina-bolovtsova-6077326-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazilian court revokes preliminary injunction granted to Spribe",
+        "description": "The Federal Court in Brasília has provisionally suspended the legal effects of Spribe’s registration of the AVIATOR trademark in Brazil. It also ordered the company to refrain from claiming exclusivity based on that registration until the federal invalidation ",
+        "datePublished": "2026-07-08T09:26:44Z",
+        "dateModified": "2026-07-08T09:26:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/pexels-ekaterina-bolovtsova-6077326-scaled.jpg?v=3",
+          "caption": "Brazilian court revokes preliminary injunction granted to Spribe",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Pernambuco Court of Justice has revoked the preliminary injunction previously granted to Spribe OÜ in an ongoing dispute over the use of the AVIATOR trademark in Brazil. This follows a significant change in the legal circumstances that formed the basis of the previous decision. In a decision issued by Judge Andrea Epaminondas Tenorio de Brito, the court concluded that the factual and legal basis supporting the previous preliminary injunction no longer exists. The decision follows a ruling by the Federal Court in Brasília, which provisionally suspended the legal effects of Spribe’s registration of the AVIATOR trademark in Brazil. The Court ordered the company to refrain from claiming exclusivity based on that registration until the federal invalidation proceeding is resolved. The Pernambuco Court emphasised that its previous decision was based on the presumption that Spribe’s trademark registration with the Brazilian Property and Trademarks Office was fully valid and effective. Since the Federal Court subsequently suspended the legal effects of that registration, the Court held that the grounds for the preliminary injunction had undergone a substantial change, requiring its revocation pursuant to Article 296 of the Brazilian Code of Civil Procedure. In June, the Public Prosecutor’s Office of the Federal District and Territories opened an inquiry to investigate abusive practices by the game developer regarding misleading advertising and unfair commercial practices. It alleged, among other things, a discrepancy between the advertised and actual RTP (Return to Player). The Prosecutor’s Office recommended that the Secretariat of Prizes and Bets immediately suspend the technical certification of Spribe’s games and ban them from licensed operators.",
+        "dateline": "2026-07-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Pernambuco Court of Justice has revoked the preliminary injunction previously granted to Spribe OÜ in an ongoing dispute over the use of the AVIATOR trademark in Brazil. This follows a significant change in the legal circumstances that formed the basis of the previous decision."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a decision issued by Judge Andrea Epaminondas Tenorio de Brito, the court concluded that the factual and legal basis supporting the previous preliminary injunction no longer exists. The decision follows a ruling by the Federal Court in Brasília, which provisionally suspended the legal effects of Spribe’s registration of the AVIATOR trademark in Brazil."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazilian court revokes preliminary injunction granted to Spribe",
+            "item": "https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1579961",
+    "slug": "brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026",
+    "title": "Brazilian court revokes preliminary injunction granted to Spribe",
+    "publishedAt": "2026-07-08T09:26:44Z",
+    "modifiedAt": "2026-07-08T09:26:44Z",
+    "dateline": "2026-07-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/legal/brazil-court-revokes-preliminary-injunction-spribe/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/pexels-ekaterina-bolovtsova-6077326-scaled.jpg?v=3",
+    "excerpt": "The Federal Court in Brasília has provisionally suspended the legal effects of Spribe’s registration of the AVIATOR trademark in Brazil. It also ordered the company to refrain from claiming exclusivity based on that registration until the federal invalidation ",
+    "lede": "The Pernambuco Court of Justice has revoked the preliminary injunction previously granted to Spribe OÜ in an ongoing dispute over the use of the AVIATOR trademark in Brazil. This follows a significant change in the legal circumstances that formed the basis of the previous decision.",
+    "body": [
+      "The Pernambuco Court of Justice has revoked the preliminary injunction previously granted to Spribe OÜ in an ongoing dispute over the use of the AVIATOR trademark in Brazil. This follows a significant change in the legal circumstances that formed the basis of the previous decision.",
+      "In a decision issued by Judge Andrea Epaminondas Tenorio de Brito, the court concluded that the factual and legal basis supporting the previous preliminary injunction no longer exists. The decision follows a ruling by the Federal Court in Brasília, which provisionally suspended the legal effects of Spribe’s registration of the AVIATOR trademark in Brazil.",
+      "The Court ordered the company to refrain from claiming exclusivity based on that registration until the federal invalidation proceeding is resolved.",
+      "The Pernambuco Court emphasised that its previous decision was based on the presumption that Spribe’s trademark registration with the Brazilian Property and Trademarks Office was fully valid and effective.",
+      "Since the Federal Court subsequently suspended the legal effects of that registration, the Court held that the grounds for the preliminary injunction had undergone a substantial change, requiring its revocation pursuant to Article 296 of the Brazilian Code of Civil Procedure.",
+      "In June, the Public Prosecutor’s Office of the Federal District and Territories opened an inquiry to investigate abusive practices by the game developer regarding misleading advertising and unfair commercial practices. It alleged, among other things, a discrepancy between the advertised and actual RTP (Return to Player). The Prosecutor’s Office recommended that the Secretariat of Prizes and Bets immediately suspend the technical certification of Spribe’s games and ban them from licensed operators."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/maria-uplatform-the-philosophy-behind-zoom-in-is-dont-rely-on-one-source-or-on-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/maria-uplatform-the-philosophy-behind-zoom-in-is-dont-rely-on-one-source-or-on-2026/data.json",
+  "title": "Maria, Uplatform: “The philosophy behind Zoom In is: don’t rely on one source or one headline number” — CryptoCasinoMedia",
+  "description": "Maria, Head of Marketing at Uplatform, spoke to Focus Gaming News about the company’s Zoom In series and how it uses detailed player insights to help operators understand market-specific behaviour, payments and acquisition triggers beyond traditional market da",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Interview-Maria-Uplatform.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/maria-uplatform-the-philosophy-behind-zoom-in-is-dont-rely-on-one-source-or-on-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Maria, Uplatform: “The philosophy behind Zoom In is: don’t rely on one source or one headline number”",
+        "description": "Maria, Head of Marketing at Uplatform, spoke to Focus Gaming News about the company’s Zoom In series and how it uses detailed player insights to help operators understand market-specific behaviour, payments and acquisition triggers beyond traditional market da",
+        "datePublished": "2026-09-22T11:01:45Z",
+        "dateModified": "2026-09-22T11:01:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/maria-uplatform-the-philosophy-behind-zoom-in-is-dont-rely-on-one-source-or-on-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Interview-Maria-Uplatform.jpg?v=3",
+          "caption": "Maria, Uplatform: “The philosophy behind Zoom In is: don’t rely on one source or one headline number”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Maria, Head of Marketing at Uplatform, spoke to Focus Gaming News about the company’s Zoom In series and how it uses detailed player insights to help operators understand market-specific behaviour, payments and acquisition triggers beyond traditional market data. Exclusive interview.- Market entry decisions are often built around headline figures such as regulation, market size and GGR forecasts, but understanding how players behave can reveal the details that determine whether an operator can compete successfully. Uplatform is taking a more granular approach with its Zoom In series , combining first-hand research, player surveys, public and third-party data and industry insights to examine the motivations, payment preferences, acquisition triggers and behaviours shaping individual markets. The first reports cover Turkey, Argentina, and Malaysia , highlighting how assumptions about players can change when the analysis moves beyond traditional market indicators. In this exclusive interview with Focus Gaming News, Maria , head of marketing at Uplatform, explains the thinking behind Zoom In and how its three report formats are designed to support operators at different stages of market development. She also discusses what the research reveals about payments, trust and player behaviour in Argentina, Turkey, and Malaysia, the risks of applying a single strategy across Latin America and how Uplatform is selecting the markets it will explore next. Most market reports describe countries at a surface level: demographics, GGR projections, regulatory status. What made Uplatform decide to go deeper, and what does “zoom in” actually mean in practice for an operator making a real entry decision? The concept is quite literally in the name: we want to zoom past the surface level. Demographics, market size, and regulation are important starting points, but they don’t tell an operator enough about what it actually takes to build a competitive product in that market.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Maria, Head of Marketing at Uplatform, spoke to Focus Gaming News about the company’s Zoom In series and how it uses detailed player insights to help operators understand market-specific behaviour, payments and acquisition triggers beyond traditional market data."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Exclusive interview.- Market entry decisions are often built around headline figures such as regulation, market size and GGR forecasts, but understanding how players behave can reveal the details that determine whether an operator can compete successfully."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Maria, Uplatform: “The philosophy behind Zoom In is: don’t rely on one source or one headline number”",
+            "item": "https://cryptocasinomedia.com/press-releases/maria-uplatform-the-philosophy-behind-zoom-in-is-dont-rely-on-one-source-or-on-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94453210",
+    "slug": "maria-uplatform-the-philosophy-behind-zoom-in-is-dont-rely-on-one-source-or-on-2026",
+    "title": "Maria, Uplatform: “The philosophy behind Zoom In is: don’t rely on one source or one headline number”",
+    "publishedAt": "2026-09-22T11:01:45Z",
+    "modifiedAt": "2026-09-22T11:01:45Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/maria-uplatform-the-philosophy-behind-zoom-in-is-dont-rely-on-one-source-or-one-headline-number",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Interview-Maria-Uplatform.jpg?v=3",
+    "excerpt": "Maria, Head of Marketing at Uplatform, spoke to Focus Gaming News about the company’s Zoom In series and how it uses detailed player insights to help operators understand market-specific behaviour, payments and acquisition triggers beyond traditional market da",
+    "lede": "Maria, Head of Marketing at Uplatform, spoke to Focus Gaming News about the company’s Zoom In series and how it uses detailed player insights to help operators understand market-specific behaviour, payments and acquisition triggers beyond traditional market data.",
+    "body": [
+      "Maria, Head of Marketing at Uplatform, spoke to Focus Gaming News about the company’s Zoom In series and how it uses detailed player insights to help operators understand market-specific behaviour, payments and acquisition triggers beyond traditional market data.",
+      "Exclusive interview.- Market entry decisions are often built around headline figures such as regulation, market size and GGR forecasts, but understanding how players behave can reveal the details that determine whether an operator can compete successfully.",
+      "Uplatform is taking a more granular approach with its Zoom In series , combining first-hand research, player surveys, public and third-party data and industry insights to examine the motivations, payment preferences, acquisition triggers and behaviours shaping individual markets. The first reports cover Turkey, Argentina, and Malaysia , highlighting how assumptions about players can change when the analysis moves beyond traditional market indicators.",
+      "In this exclusive interview with Focus Gaming News, Maria , head of marketing at Uplatform, explains the thinking behind Zoom In and how its three report formats are designed to support operators at different stages of market development. She also discusses what the research reveals about payments, trust and player behaviour in Argentina, Turkey, and Malaysia, the risks of applying a single strategy across Latin America and how Uplatform is selecting the markets it will explore next.",
+      "Most market reports describe countries at a surface level: demographics, GGR projections, regulatory status. What made Uplatform decide to go deeper, and what does “zoom in” actually mean in practice for an operator making a real entry decision?",
+      "The concept is quite literally in the name: we want to zoom past the surface level. Demographics, market size, and regulation are important starting points, but they don’t tell an operator enough about what it actually takes to build a competitive product in that market."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-soars-in-q3-as-firm-capitalises-on-fan-engagement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-soars-in-q3-as-firm-capitalises-on-fan-engagement-2026/data.json",
+  "title": "Sportradar revenue soars in Q3 as firm capitalises on fan engagement — CryptoCasinoMedia",
+  "description": "Sportradar has reported 24% year-on-year revenue growth in Q3 2026 as the figure reached €363m (Q3 2025: €296m). Growth was driven by the firm’s operations in its home market of the US, where revenue surged 47% YoY from €67m to €98m. Sportradar’s profit rose 2",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Sportradar.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-soars-in-q3-as-firm-capitalises-on-fan-engagement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sportradar revenue soars in Q3 as firm capitalises on fan engagement",
+        "description": "Sportradar has reported 24% year-on-year revenue growth in Q3 2026 as the figure reached €363m (Q3 2025: €296m). Growth was driven by the firm’s operations in its home market of the US, where revenue surged 47% YoY from €67m to €98m. Sportradar’s profit rose 2",
+        "datePublished": "2026-11-03T14:34:19Z",
+        "dateModified": "2026-11-03T14:34:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-soars-in-q3-as-firm-capitalises-on-fan-engagement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Sportradar.jpg?v=3",
+          "caption": "Sportradar revenue soars in Q3 as firm capitalises on fan engagement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sportradar has reported 24% year-on-year revenue growth in Q3 2026 as the figure reached €363m (Q3 2025: €296m). Growth was driven by the firm’s operations in its home market of the US, where revenue surged 47% YoY from €67m to €98m. Sportradar’s profit rose 20% to €27m as adjusted EBITDA went up 21% YoY from €85m to €102m. “Sportradar delivered another strong quarter of double-digit growth, once again demonstrating the value of our role as a key technology and content partner to the global sports ecosystem,” said Carsten Koerl , Chief Executive Officer of Sportradar. “Our performance was driven by strong demand for our premium content portfolio, deep data and innovative technology solutions, including further monetisation of the acquired IMG ARENA rights and significant contributions from across the prediction markets landscape.” Rest of the World revenue for Sportradar grew 17% YoY to €265m, representing 73% of total company revenue.",
+        "dateline": "2026-11-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportradar has reported 24% year-on-year revenue growth in Q3 2026 as the figure reached €363m (Q3 2025: €296m)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Growth was driven by the firm’s operations in its home market of the US, where revenue surged 47% YoY from €67m to €98m."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sportradar revenue soars in Q3 as firm capitalises on fan engagement",
+            "item": "https://cryptocasinomedia.com/press-releases/sportradar-revenue-soars-in-q3-as-firm-capitalises-on-fan-engagement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84275295",
+    "slug": "sportradar-revenue-soars-in-q3-as-firm-capitalises-on-fan-engagement-2026",
+    "title": "Sportradar revenue soars in Q3 as firm capitalises on fan engagement",
+    "publishedAt": "2026-11-03T14:34:19Z",
+    "modifiedAt": "2026-11-03T14:34:19Z",
+    "dateline": "2026-11-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/11/03/sportradar-q3-results/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Sportradar.jpg?v=3",
+    "excerpt": "Sportradar has reported 24% year-on-year revenue growth in Q3 2026 as the figure reached €363m (Q3 2025: €296m). Growth was driven by the firm’s operations in its home market of the US, where revenue surged 47% YoY from €67m to €98m. Sportradar’s profit rose 2",
+    "lede": "Sportradar has reported 24% year-on-year revenue growth in Q3 2026 as the figure reached €363m (Q3 2025: €296m).",
+    "body": [
+      "Sportradar has reported 24% year-on-year revenue growth in Q3 2026 as the figure reached €363m (Q3 2025: €296m).",
+      "Growth was driven by the firm’s operations in its home market of the US, where revenue surged 47% YoY from €67m to €98m.",
+      "Sportradar’s profit rose 20% to €27m as adjusted EBITDA went up 21% YoY from €85m to €102m.",
+      "“Sportradar delivered another strong quarter of double-digit growth, once again demonstrating the value of our role as a key technology and content partner to the global sports ecosystem,” said Carsten Koerl , Chief Executive Officer of Sportradar.",
+      "“Our performance was driven by strong demand for our premium content portfolio, deep data and innovative technology solutions, including further monetisation of the acquired IMG ARENA rights and significant contributions from across the prediction markets landscape.”",
+      "Rest of the World revenue for Sportradar grew 17% YoY to €265m, representing 73% of total company revenue."
+    ]
+  }
+}

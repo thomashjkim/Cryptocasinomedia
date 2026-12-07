@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/data.json",
+  "title": "The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas — CryptoCasinoMedia",
+  "description": "A Louisiana judge blocks 10 prediction market operators, while the CFTC challenges Arkansas’ authority to regulate federally supervised exchanges. State and federal authorities moved in opposite directions on Thursday in the growing prediction market legal bat",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/louisiana-ag-liz-murrill-prediction-market-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas",
+        "description": "A Louisiana judge blocks 10 prediction market operators, while the CFTC challenges Arkansas’ authority to regulate federally supervised exchanges. State and federal authorities moved in opposite directions on Thursday in the growing prediction market legal bat",
+        "datePublished": "2026-11-13T11:37:14Z",
+        "dateModified": "2026-11-13T11:37:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/louisiana-ag-liz-murrill-prediction-market-.jpg?v=3",
+          "caption": "The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A Louisiana judge blocks 10 prediction market operators, while the CFTC challenges Arkansas’ authority to regulate federally supervised exchanges. State and federal authorities moved in opposite directions on Thursday in the growing prediction market legal battle. Louisiana sued and secured a sweeping temporary restraining order in state court against 10 operators on the same day. In contrast, the Commodity Futures Trading Commission (CFTC) sued Arkansas to stop its enforcement efforts against Kalshi. Elsewhere, Kalshi has reportedly ended its advisory relationship with Donald Trump Jr. while seeking another funding round, and Underdog introduced new live sports trading features. Louisiana obtained a temporary restraining order (TRO) against Kalshi, Polymarket and eight other prediction market operators Thursday, just hours after filing a sweeping lawsuit accusing them of violating state gambling laws. Attorney General Liz Murrill filed the lawsuit in the 21st Judicial District Court in Tangipahoa Parish, targeting nearly every major prediction market platform in a single enforcement action. Alongside Kalshi and Polymarket, the defendants include Robinhood, Crypto.com, Coinbase, Novig, Underdog, Gemini, ForecastEx and ProphetX. District Judge Jeffrey Johnson granted the TRO, banning the companies from offering event contracts in Louisiana for 10 days without the required state licenses.",
+        "dateline": "2026-11-13 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Louisiana judge blocks 10 prediction market operators, while the CFTC challenges Arkansas’ authority to regulate federally supervised exchanges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "State and federal authorities moved in opposite directions on Thursday in the growing prediction market legal battle. Louisiana sued and secured a sweeping temporary restraining order in state court against 10 operators on the same day. In contrast, the Commodity Futures Trading Commission (CFTC) sued Arkansas to stop its enforcement efforts against Kalshi."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-53577205",
+    "slug": "the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026",
+    "title": "The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas",
+    "publishedAt": "2026-11-13T11:37:14Z",
+    "modifiedAt": "2026-11-13T11:37:14Z",
+    "dateline": "2026-11-13 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/203952/louisiana-prediction-markets-tro-cftc-arkansas",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/louisiana-ag-liz-murrill-prediction-market-.jpg?v=3",
+    "excerpt": "A Louisiana judge blocks 10 prediction market operators, while the CFTC challenges Arkansas’ authority to regulate federally supervised exchanges. State and federal authorities moved in opposite directions on Thursday in the growing prediction market legal bat",
+    "lede": "A Louisiana judge blocks 10 prediction market operators, while the CFTC challenges Arkansas’ authority to regulate federally supervised exchanges.",
+    "body": [
+      "A Louisiana judge blocks 10 prediction market operators, while the CFTC challenges Arkansas’ authority to regulate federally supervised exchanges.",
+      "State and federal authorities moved in opposite directions on Thursday in the growing prediction market legal battle. Louisiana sued and secured a sweeping temporary restraining order in state court against 10 operators on the same day. In contrast, the Commodity Futures Trading Commission (CFTC) sued Arkansas to stop its enforcement efforts against Kalshi.",
+      "Elsewhere, Kalshi has reportedly ended its advisory relationship with Donald Trump Jr. while seeking another funding round, and Underdog introduced new live sports trading features.",
+      "Louisiana obtained a temporary restraining order (TRO) against Kalshi, Polymarket and eight other prediction market operators Thursday, just hours after filing a sweeping lawsuit accusing them of violating state gambling laws.",
+      "Attorney General Liz Murrill filed the lawsuit in the 21st Judicial District Court in Tangipahoa Parish, targeting nearly every major prediction market platform in a single enforcement action. Alongside Kalshi and Polymarket, the defendants include Robinhood, Crypto.com, Coinbase, Novig, Underdog, Gemini, ForecastEx and ProphetX.",
+      "District Judge Jeffrey Johnson granted the TRO, banning the companies from offering event contracts in Louisiana for 10 days without the required state licenses."
+    ]
+  }
+}

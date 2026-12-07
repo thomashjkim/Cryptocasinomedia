@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fertitta-execs-licensed-in-nevada-but-few-details-known-about-state-of-caesars-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fertitta-execs-licensed-in-nevada-but-few-details-known-about-state-of-caesars-2026/data.json",
+  "title": "Fertitta execs licensed in Nevada, but few details known about state of Caesars deal — CryptoCasinoMedia",
+  "description": "Two executives from Fertitta Entertainment have now been licensed in connection to its Caesars acquisition, but neither side has said virtually anything about the transaction.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/fertitta-ngc.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fertitta-execs-licensed-in-nevada-but-few-details-known-about-state-of-caesars-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fertitta execs licensed in Nevada, but few details known about state of Caesars deal",
+        "description": "Two executives from Fertitta Entertainment have now been licensed in connection to its Caesars acquisition, but neither side has said virtually anything about the transaction.",
+        "datePublished": "2026-07-23T23:10:12Z",
+        "dateModified": "2026-07-23T23:10:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fertitta-execs-licensed-in-nevada-but-few-details-known-about-state-of-caesars-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/fertitta-ngc.png?v=3",
+          "caption": "Fertitta execs licensed in Nevada, but few details known about state of Caesars deal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Nevada Gaming Commission unanimously approved the licensing of two executives from Fertitta Entertainment on Thursday, as the company looks to move forward with its $17.6 billion acquisition and take-private of Caesars Entertainment. Richard Liem and Steven Scheinthal, Fertitta’s CFO and general counsel, respectively, were both approved for this latest licensing round, although both have been licensed in the state many times since 2005, when Fertitta first acquired Golden Nugget Casinos. But while the Caesars acquisition was the focal point of the discussion, there were few concrete details about how things will play out from here. To this point, neither company has released any statements regarding the transaction other than an announcement without further explanation from any executives. A go-shop period that allowed Caesars to solicit competing bids expired on 11 July. Carl Icahn, an investor with previous experience with Caesars, was said to be drumming up a last-minute bid but no news has emerged on that front since the go-shop window closed. When asked by commissioners whether the deal was in fact finalised after 11 July, Liem gave a somewhat terse response. “I would say when it comes to Caesars, and that transaction, Caesars is a public company, and so Caesars will make whatever public announcements that they need to make,” he told commissioners. Caesars, in turn, declined to comment on the deal when reached by iGB on Thursday.",
+        "dateline": "2026-07-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Nevada Gaming Commission unanimously approved the licensing of two executives from Fertitta Entertainment on Thursday, as the company looks to move forward with its $17.6 billion acquisition and take-private of Caesars Entertainment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Richard Liem and Steven Scheinthal, Fertitta’s CFO and general counsel, respectively, were both approved for this latest licensing round, although both have been licensed in the state many times since 2005, when Fertitta first acquired Golden Nugget Casinos."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fertitta execs licensed in Nevada, but few details known about state of Caesars deal",
+            "item": "https://cryptocasinomedia.com/press-releases/fertitta-execs-licensed-in-nevada-but-few-details-known-about-state-of-caesars-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76178236",
+    "slug": "fertitta-execs-licensed-in-nevada-but-few-details-known-about-state-of-caesars-2026",
+    "title": "Fertitta execs licensed in Nevada, but few details known about state of Caesars deal",
+    "publishedAt": "2026-07-23T23:10:12Z",
+    "modifiedAt": "2026-07-23T23:10:12Z",
+    "dateline": "2026-07-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/fertitta-caesars-acquisition-licensing/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/fertitta-ngc.png?v=3",
+    "excerpt": "Two executives from Fertitta Entertainment have now been licensed in connection to its Caesars acquisition, but neither side has said virtually anything about the transaction.",
+    "lede": "The Nevada Gaming Commission unanimously approved the licensing of two executives from Fertitta Entertainment on Thursday, as the company looks to move forward with its $17.6 billion acquisition and take-private of Caesars Entertainment.",
+    "body": [
+      "The Nevada Gaming Commission unanimously approved the licensing of two executives from Fertitta Entertainment on Thursday, as the company looks to move forward with its $17.6 billion acquisition and take-private of Caesars Entertainment.",
+      "Richard Liem and Steven Scheinthal, Fertitta’s CFO and general counsel, respectively, were both approved for this latest licensing round, although both have been licensed in the state many times since 2005, when Fertitta first acquired Golden Nugget Casinos.",
+      "But while the Caesars acquisition was the focal point of the discussion, there were few concrete details about how things will play out from here. To this point, neither company has released any statements regarding the transaction other than an announcement without further explanation from any executives.",
+      "A go-shop period that allowed Caesars to solicit competing bids expired on 11 July. Carl Icahn, an investor with previous experience with Caesars, was said to be drumming up a last-minute bid but no news has emerged on that front since the go-shop window closed. When asked by commissioners whether the deal was in fact finalised after 11 July, Liem gave a somewhat terse response.",
+      "“I would say when it comes to Caesars, and that transaction, Caesars is a public company, and so Caesars will make whatever public announcements that they need to make,” he told commissioners.",
+      "Caesars, in turn, declined to comment on the deal when reached by iGB on Thursday."
+    ]
+  }
+}

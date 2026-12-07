@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betr-acquires-nfa-registered-broker-to-accelerate-prediction-market-entry-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betr-acquires-nfa-registered-broker-to-accelerate-prediction-market-entry-2026/data.json",
+  "title": "Betr Acquires NFA-Registered Broker to Accelerate Prediction Market Entry — CryptoCasinoMedia",
+  "description": "Betr has acquired a CFTC-registered introducing broker, allowing the company to fast-track plans to launch prediction markets powered by Polymarket. Betr has acquired Ascent Capital Management Inc., securing National Futures Association (NFA) and Commodity Fut",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/betr-prediction-markets-super-app-162247.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betr-acquires-nfa-registered-broker-to-accelerate-prediction-market-entry-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betr Acquires NFA-Registered Broker to Accelerate Prediction Market Entry",
+        "description": "Betr has acquired a CFTC-registered introducing broker, allowing the company to fast-track plans to launch prediction markets powered by Polymarket. Betr has acquired Ascent Capital Management Inc., securing National Futures Association (NFA) and Commodity Fut",
+        "datePublished": "2026-05-22T09:11:26Z",
+        "dateModified": "2026-05-22T09:11:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betr-acquires-nfa-registered-broker-to-accelerate-prediction-market-entry-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/betr-prediction-markets-super-app-162247.jpg?v=3",
+          "caption": "Betr Acquires NFA-Registered Broker to Accelerate Prediction Market Entry",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Betr has acquired a CFTC-registered introducing broker, allowing the company to fast-track plans to launch prediction markets powered by Polymarket. Betr has acquired Ascent Capital Management Inc., securing National Futures Association (NFA) and Commodity Futures Trading Commission (CFTC) registration to fast-track its planned entry into the prediction market sector. Through the acquisition, Betr becomes a CFTC-registered introducing broker (IB). That allows the company to distribute federally regulated event contracts through designated contract markets (DCMs). The company said the transaction will accelerate its plans and expects to launch prediction markets within the Betr super app later this year. Betr plans to offer contracts tied to sports, politics, culture, and other events. The contracts will be integrated alongside its Picks, Sportsbook, Casino, and Arcade products through a single wallet and app. In a press release , Joey Levy, Founder and CEO of Betr, said: Prediction markets represent one of the most exciting evolutions in interactive entertainment and financial technology.”",
+        "dateline": "2026-05-22 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betr has acquired a CFTC-registered introducing broker, allowing the company to fast-track plans to launch prediction markets powered by Polymarket."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betr has acquired Ascent Capital Management Inc., securing National Futures Association (NFA) and Commodity Futures Trading Commission (CFTC) registration to fast-track its planned entry into the prediction market sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betr Acquires NFA-Registered Broker to Accelerate Prediction Market Entry",
+            "item": "https://cryptocasinomedia.com/press-releases/betr-acquires-nfa-registered-broker-to-accelerate-prediction-market-entry-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1856182",
+    "slug": "betr-acquires-nfa-registered-broker-to-accelerate-prediction-market-entry-2026",
+    "title": "Betr Acquires NFA-Registered Broker to Accelerate Prediction Market Entry",
+    "publishedAt": "2026-05-22T09:11:26Z",
+    "modifiedAt": "2026-05-22T09:11:26Z",
+    "dateline": "2026-05-22 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/162240/betr-acquires-nfa-registered-broker-prediction-markets",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/betr-prediction-markets-super-app-162247.jpg?v=3",
+    "excerpt": "Betr has acquired a CFTC-registered introducing broker, allowing the company to fast-track plans to launch prediction markets powered by Polymarket. Betr has acquired Ascent Capital Management Inc., securing National Futures Association (NFA) and Commodity Fut",
+    "lede": "Betr has acquired a CFTC-registered introducing broker, allowing the company to fast-track plans to launch prediction markets powered by Polymarket.",
+    "body": [
+      "Betr has acquired a CFTC-registered introducing broker, allowing the company to fast-track plans to launch prediction markets powered by Polymarket.",
+      "Betr has acquired Ascent Capital Management Inc., securing National Futures Association (NFA) and Commodity Futures Trading Commission (CFTC) registration to fast-track its planned entry into the prediction market sector.",
+      "Through the acquisition, Betr becomes a CFTC-registered introducing broker (IB). That allows the company to distribute federally regulated event contracts through designated contract markets (DCMs). The company said the transaction will accelerate its plans and expects to launch prediction markets within the Betr super app later this year.",
+      "Betr plans to offer contracts tied to sports, politics, culture, and other events. The contracts will be integrated alongside its Picks, Sportsbook, Casino, and Arcade products through a single wallet and app.",
+      "In a press release , Joey Levy, Founder and CEO of Betr, said:",
+      "Prediction markets represent one of the most exciting evolutions in interactive entertainment and financial technology.”"
+    ]
+  }
+}

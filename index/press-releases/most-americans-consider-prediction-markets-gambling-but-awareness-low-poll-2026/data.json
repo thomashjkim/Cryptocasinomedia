@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/most-americans-consider-prediction-markets-gambling-but-awareness-low-poll-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/most-americans-consider-prediction-markets-gambling-but-awareness-low-poll-2026/data.json",
+  "title": "Most Americans Consider Prediction Markets Gambling, But Awareness Low: Poll — CryptoCasinoMedia",
+  "description": "A new poll reveals that Americans believe prediction markets are much like gambling, and even the stock market is ripe for corruption. A new Ipsos survey conducted for the American Institute for Boys and Men (AIBM) has revealed that, despite prediction markets",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/blue-green-yellow-pie-chart-center-left-against-dark-blue-gray-background.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/most-americans-consider-prediction-markets-gambling-but-awareness-low-poll-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Most Americans Consider Prediction Markets Gambling, But Awareness Low: Poll",
+        "description": "A new poll reveals that Americans believe prediction markets are much like gambling, and even the stock market is ripe for corruption. A new Ipsos survey conducted for the American Institute for Boys and Men (AIBM) has revealed that, despite prediction markets",
+        "datePublished": "2026-03-19T12:13:42Z",
+        "dateModified": "2026-03-19T12:13:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/most-americans-consider-prediction-markets-gambling-but-awareness-low-poll-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/blue-green-yellow-pie-chart-center-left-against-dark-blue-gray-background.jpg?v=3",
+          "caption": "Most Americans Consider Prediction Markets Gambling, But Awareness Low: Poll",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A new poll reveals that Americans believe prediction markets are much like gambling, and even the stock market is ripe for corruption . A new Ipsos survey conducted for the American Institute for Boys and Men (AIBM) has revealed that, despite prediction markets positioning themselves as investments, the majority of Americans (and men aged 18 to 24) consider the platforms more akin to gambling than investing (61% versus 8%). AIBM commissioned the poll to better understand where prediction markets exist within the American psyche and the broader gambling landscape. Ipsos used a nationally representative sample of 2,363 adults, including an oversample of 447 men ages 18–24, for the study. The results also revealed that Americans have little confidence that even established financial tools, in addition to sportsbooks and prediction markets, can successfully prevent corruption. Just 9% of respondents—and 27% of prediction market users—say they are confident that prediction markets could prevent individuals with non-public information from unfairly profiting on the platforms (13% of all respondents were confident in online sports betting platforms, and 30% were confident in the stock market).” AIBM policy lead Jonathan Cohen told Gambling Insider that the stock market was included in the study as a baseline. But when the numbers were crunched, even that result was lower than expected.",
+        "dateline": "2026-03-19 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new poll reveals that Americans believe prediction markets are much like gambling, and even the stock market is ripe for corruption ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new Ipsos survey conducted for the American Institute for Boys and Men (AIBM) has revealed that, despite prediction markets positioning themselves as investments, the majority of Americans (and men aged 18 to 24) consider the platforms more akin to gambling than investing (61% versus 8%)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Most Americans Consider Prediction Markets Gambling, But Awareness Low: Poll",
+            "item": "https://cryptocasinomedia.com/press-releases/most-americans-consider-prediction-markets-gambling-but-awareness-low-poll-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26903515",
+    "slug": "most-americans-consider-prediction-markets-gambling-but-awareness-low-poll-2026",
+    "title": "Most Americans Consider Prediction Markets Gambling, But Awareness Low: Poll",
+    "publishedAt": "2026-03-19T12:13:42Z",
+    "modifiedAt": "2026-03-19T12:13:42Z",
+    "dateline": "2026-03-19 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/118221/most-americans-consider-prediction-markets-gambling-but-awareness-low-poll",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/blue-green-yellow-pie-chart-center-left-against-dark-blue-gray-background.jpg?v=3",
+    "excerpt": "A new poll reveals that Americans believe prediction markets are much like gambling, and even the stock market is ripe for corruption. A new Ipsos survey conducted for the American Institute for Boys and Men (AIBM) has revealed that, despite prediction markets",
+    "lede": "A new poll reveals that Americans believe prediction markets are much like gambling, and even the stock market is ripe for corruption .",
+    "body": [
+      "A new poll reveals that Americans believe prediction markets are much like gambling, and even the stock market is ripe for corruption .",
+      "A new Ipsos survey conducted for the American Institute for Boys and Men (AIBM) has revealed that, despite prediction markets positioning themselves as investments, the majority of Americans (and men aged 18 to 24) consider the platforms more akin to gambling than investing (61% versus 8%).",
+      "AIBM commissioned the poll to better understand where prediction markets exist within the American psyche and the broader gambling landscape. Ipsos used a nationally representative sample of 2,363 adults, including an oversample of 447 men ages 18–24, for the study.",
+      "The results also revealed that Americans have little confidence that even established financial tools, in addition to sportsbooks and prediction markets, can successfully prevent corruption.",
+      "Just 9% of respondents—and 27% of prediction market users—say they are confident that prediction markets could prevent individuals with non-public information from unfairly profiting on the platforms (13% of all respondents were confident in online sports betting platforms, and 30% were confident in the stock market).”",
+      "AIBM policy lead Jonathan Cohen told Gambling Insider that the stock market was included in the study as a baseline. But when the numbers were crunched, even that result was lower than expected."
+    ]
+  }
+}

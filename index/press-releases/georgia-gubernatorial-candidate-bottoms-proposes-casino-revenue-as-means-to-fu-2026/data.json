@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/data.json",
+  "title": "Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education — CryptoCasinoMedia",
+  "description": "Former Atlanta Mayor Keisha Lance Bottoms, who is running for governor of Georgia, suggests casino revenue should be used to fund expansion of early childhood education. A proposal to put casino revenue toward funding an expansion of early childhood education ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/atlanta-mayor-keisha-lance-bottoms-2019-climate-change-conference.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education",
+        "description": "Former Atlanta Mayor Keisha Lance Bottoms, who is running for governor of Georgia, suggests casino revenue should be used to fund expansion of early childhood education. A proposal to put casino revenue toward funding an expansion of early childhood education ",
+        "datePublished": "2026-04-14T14:37:37Z",
+        "dateModified": "2026-04-14T14:37:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/atlanta-mayor-keisha-lance-bottoms-2019-climate-change-conference.jpg?v=3",
+          "caption": "Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Former Atlanta Mayor Keisha Lance Bottoms, who is running for governor of Georgia, suggests casino revenue should be used to fund expansion of early childhood education. A proposal to put casino revenue toward funding an expansion of early childhood education has garnered renewed attention for Georgia gubernatorial candidate Keisha Lance Bottoms , the former mayor of Atlanta. Bottoms, the favorite to be the Democratic nominee for governor, suggested that gambling could bring in up to $300 million annually. The extra money would be a ”game changer” for the state, she told WJCL last weekend. In this state of Georgia, education needs to be a priority for us. We are number one in business in the country, but in the bottom half in education.” Bottoms’ casino proposal comes as candidates from both parties ramp up their campaigns for a final push ahead of the May 19 primary. Early voting opens in two weeks with local, state, and federal races on the ballot. Among the Democratic candidates for governor, campaigns center heavily on education, health care, the economy, and basic affordability.",
+        "dateline": "2026-04-14 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Former Atlanta Mayor Keisha Lance Bottoms, who is running for governor of Georgia, suggests casino revenue should be used to fund expansion of early childhood education."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A proposal to put casino revenue toward funding an expansion of early childhood education has garnered renewed attention for Georgia gubernatorial candidate Keisha Lance Bottoms , the former mayor of Atlanta."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education",
+            "item": "https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22527897",
+    "slug": "georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026",
+    "title": "Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education",
+    "publishedAt": "2026-04-14T14:37:37Z",
+    "modifiedAt": "2026-04-14T14:37:37Z",
+    "dateline": "2026-04-14 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/153663/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-to-fund-education",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/atlanta-mayor-keisha-lance-bottoms-2019-climate-change-conference.jpg?v=3",
+    "excerpt": "Former Atlanta Mayor Keisha Lance Bottoms, who is running for governor of Georgia, suggests casino revenue should be used to fund expansion of early childhood education. A proposal to put casino revenue toward funding an expansion of early childhood education ",
+    "lede": "Former Atlanta Mayor Keisha Lance Bottoms, who is running for governor of Georgia, suggests casino revenue should be used to fund expansion of early childhood education.",
+    "body": [
+      "Former Atlanta Mayor Keisha Lance Bottoms, who is running for governor of Georgia, suggests casino revenue should be used to fund expansion of early childhood education.",
+      "A proposal to put casino revenue toward funding an expansion of early childhood education has garnered renewed attention for Georgia gubernatorial candidate Keisha Lance Bottoms , the former mayor of Atlanta.",
+      "Bottoms, the favorite to be the Democratic nominee for governor, suggested that gambling could bring in up to $300 million annually. The extra money would be a ”game changer” for the state, she told WJCL last weekend.",
+      "In this state of Georgia, education needs to be a priority for us. We are number one in business in the country, but in the bottom half in education.”",
+      "Bottoms’ casino proposal comes as candidates from both parties ramp up their campaigns for a final push ahead of the May 19 primary. Early voting opens in two weeks with local, state, and federal races on the ballot.",
+      "Among the Democratic candidates for governor, campaigns center heavily on education, health care, the economy, and basic affordability."
+    ]
+  }
+}

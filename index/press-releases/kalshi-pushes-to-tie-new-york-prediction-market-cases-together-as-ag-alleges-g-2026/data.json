@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-to-tie-new-york-prediction-market-cases-together-as-ag-alleges-g-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-to-tie-new-york-prediction-market-cases-together-as-ag-alleges-g-2026/data.json",
+  "title": "Kalshi Pushes to Tie New York Prediction Market Cases Together as AG Alleges “Gamesmanship” — CryptoCasinoMedia",
+  "description": "Kalshi is seeking to consolidate multiple New York prediction market lawsuits under a single judge. Meanwhile, the state argues the move is an attempt to sidestep another federal judge’s procedural rulings. Kalshi is attempting to tie several major New York pr",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/kalshi-new-york-court-prediction-market-160388.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-to-tie-new-york-prediction-market-cases-together-as-ag-alleges-g-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi Pushes to Tie New York Prediction Market Cases Together as AG Alleges “Gamesmanship”",
+        "description": "Kalshi is seeking to consolidate multiple New York prediction market lawsuits under a single judge. Meanwhile, the state argues the move is an attempt to sidestep another federal judge’s procedural rulings. Kalshi is attempting to tie several major New York pr",
+        "datePublished": "2026-05-15T12:38:32Z",
+        "dateModified": "2026-05-15T12:38:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-to-tie-new-york-prediction-market-cases-together-as-ag-alleges-g-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/kalshi-new-york-court-prediction-market-160388.jpg?v=3",
+          "caption": "Kalshi Pushes to Tie New York Prediction Market Cases Together as AG Alleges “Gamesmanship”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Kalshi is seeking to consolidate multiple New York prediction market lawsuits under a single judge . Meanwhile , the state argues the move is an attempt to sidestep another federal judge’s procedural rulings. Kalshi is attempting to tie several major New York prediction market cases before a single federal judge. New York regulators have pushed back, accusing the company of trying to circumvent another judge’s procedural rulings. In a May 13 filing in the Southern District of New York, Kalshi asked Judge Analisa Torres to designate three recently filed cases as “related” to its ongoing lawsuit against New York regulators. The request covers the Commodity Futures Trading Commission (CFTC) lawsuit against New York , as well as the lawsuits by New York Attorney General Letitia James against Coinbase and Gemini . Kalshi argued the cases all center on the same core issue: whether the Commodity Exchange Act (CEA) preempts New York from applying state gambling laws to federally regulated event contracts traded on designated contract markets (DCMs). The filing also warned of a “significant risk of conflicting orders” if separate judges independently rule on the same federal preemption question, especially as plaintiffs are seeking the identical relief.",
+        "dateline": "2026-05-15 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi is seeking to consolidate multiple New York prediction market lawsuits under a single judge . Meanwhile , the state argues the move is an attempt to sidestep another federal judge’s procedural rulings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi is attempting to tie several major New York prediction market cases before a single federal judge. New York regulators have pushed back, accusing the company of trying to circumvent another judge’s procedural rulings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi Pushes to Tie New York Prediction Market Cases Together as AG Alleges “Gamesmanship”",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-to-tie-new-york-prediction-market-cases-together-as-ag-alleges-g-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-51622571",
+    "slug": "kalshi-pushes-to-tie-new-york-prediction-market-cases-together-as-ag-alleges-g-2026",
+    "title": "Kalshi Pushes to Tie New York Prediction Market Cases Together as AG Alleges “Gamesmanship”",
+    "publishedAt": "2026-05-15T12:38:32Z",
+    "modifiedAt": "2026-05-15T12:38:32Z",
+    "dateline": "2026-05-15 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/160385/kalshi-new-york-prediction-market-cases-related-consolidation",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/kalshi-new-york-court-prediction-market-160388.jpg?v=3",
+    "excerpt": "Kalshi is seeking to consolidate multiple New York prediction market lawsuits under a single judge. Meanwhile, the state argues the move is an attempt to sidestep another federal judge’s procedural rulings. Kalshi is attempting to tie several major New York pr",
+    "lede": "Kalshi is seeking to consolidate multiple New York prediction market lawsuits under a single judge . Meanwhile , the state argues the move is an attempt to sidestep another federal judge’s procedural rulings.",
+    "body": [
+      "Kalshi is seeking to consolidate multiple New York prediction market lawsuits under a single judge . Meanwhile , the state argues the move is an attempt to sidestep another federal judge’s procedural rulings.",
+      "Kalshi is attempting to tie several major New York prediction market cases before a single federal judge. New York regulators have pushed back, accusing the company of trying to circumvent another judge’s procedural rulings.",
+      "In a May 13 filing in the Southern District of New York, Kalshi asked Judge Analisa Torres to designate three recently filed cases as “related” to its ongoing lawsuit against New York regulators.",
+      "The request covers the Commodity Futures Trading Commission (CFTC) lawsuit against New York , as well as the lawsuits by New York Attorney General Letitia James against Coinbase and Gemini .",
+      "Kalshi argued the cases all center on the same core issue: whether the Commodity Exchange Act (CEA) preempts New York from applying state gambling laws to federally regulated event contracts traded on designated contract markets (DCMs).",
+      "The filing also warned of a “significant risk of conflicting orders” if separate judges independently rule on the same federal preemption question, especially as plaintiffs are seeking the identical relief."
+    ]
+  }
+}

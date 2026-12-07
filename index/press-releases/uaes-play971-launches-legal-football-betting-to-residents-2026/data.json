@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uaes-play971-launches-legal-football-betting-to-residents-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uaes-play971-launches-legal-football-betting-to-residents-2026/data.json",
+  "title": "UAE’s Play971 launches legal football betting to residents — CryptoCasinoMedia",
+  "description": "Play971 became the first iGaming site to be licensed in UAE back in November.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/play971-banner-withlogo.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uaes-play971-launches-legal-football-betting-to-residents-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UAE’s Play971 launches legal football betting to residents",
+        "description": "Play971 became the first iGaming site to be licensed in UAE back in November.",
+        "datePublished": "2026-06-05T06:25:49Z",
+        "dateModified": "2026-06-05T06:25:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uaes-play971-launches-legal-football-betting-to-residents-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/play971-banner-withlogo.jpg?v=3",
+          "caption": "UAE’s Play971 launches legal football betting to residents",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Play971, the United Arab Emirates’ first licensed sports wagering and iGaming operator, has this week launched its football betting offering to UAE-based customers. The offering complements its iGaming offering, launched back in November , and first reported by iGB. Play971’s site is operated by Coin Technology Projects LLC, which forms part of the Momentum Group in Abu Dhabi, the business behind The UAE Lottery . Going live on Thursday via a domestically licensed platform, the product provides residents with access to international sporting fixtures for the first time. Betting will be available to locally-based international residents aged 21 and older, through its Play971.ae website. While the site is available across the UAE, geo-blocking could be enforced in future to prevent local access in specific emirates or regions, however there has been no indication of the likelihood of this at this stage. In addition to international events, regionally focused markets such as local football and horse racing have been made available. Beyond sports betting, the site offers casino-style games and live-dealer tables streamed from an Abu Dhabi studio licensed by the gaming regulator, the General Commercial Gaming Regulatory Authority (GCGRA).",
+        "dateline": "2026-06-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Play971, the United Arab Emirates’ first licensed sports wagering and iGaming operator, has this week launched its football betting offering to UAE-based customers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The offering complements its iGaming offering, launched back in November , and first reported by iGB. Play971’s site is operated by Coin Technology Projects LLC, which forms part of the Momentum Group in Abu Dhabi, the business behind The UAE Lottery ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UAE’s Play971 launches legal football betting to residents",
+            "item": "https://cryptocasinomedia.com/press-releases/uaes-play971-launches-legal-football-betting-to-residents-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96512351",
+    "slug": "uaes-play971-launches-legal-football-betting-to-residents-2026",
+    "title": "UAE’s Play971 launches legal football betting to residents",
+    "publishedAt": "2026-06-05T06:25:49Z",
+    "modifiedAt": "2026-06-05T06:25:49Z",
+    "dateline": "2026-06-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/uaes-play971-launch-legal-football-wagering-to-residents/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/play971-banner-withlogo.jpg?v=3",
+    "excerpt": "Play971 became the first iGaming site to be licensed in UAE back in November.",
+    "lede": "Play971, the United Arab Emirates’ first licensed sports wagering and iGaming operator, has this week launched its football betting offering to UAE-based customers.",
+    "body": [
+      "Play971, the United Arab Emirates’ first licensed sports wagering and iGaming operator, has this week launched its football betting offering to UAE-based customers.",
+      "The offering complements its iGaming offering, launched back in November , and first reported by iGB. Play971’s site is operated by Coin Technology Projects LLC, which forms part of the Momentum Group in Abu Dhabi, the business behind The UAE Lottery .",
+      "Going live on Thursday via a domestically licensed platform, the product provides residents with access to international sporting fixtures for the first time. Betting will be available to locally-based international residents aged 21 and older, through its Play971.ae website.",
+      "While the site is available across the UAE, geo-blocking could be enforced in future to prevent local access in specific emirates or regions, however there has been no indication of the likelihood of this at this stage.",
+      "In addition to international events, regionally focused markets such as local football and horse racing have been made available.",
+      "Beyond sports betting, the site offers casino-style games and live-dealer tables streamed from an Abu Dhabi studio licensed by the gaming regulator, the General Commercial Gaming Regulatory Authority (GCGRA)."
+    ]
+  }
+}

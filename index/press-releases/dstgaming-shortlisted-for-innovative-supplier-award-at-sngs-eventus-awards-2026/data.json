@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-innovative-supplier-award-at-sngs-eventus-awards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-innovative-supplier-award-at-sngs-eventus-awards-2026/data.json",
+  "title": "DSTGAMING shortlisted for Innovative Supplier Award at SNGS Eventus Awards — CryptoCasinoMedia",
+  "description": "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/dstgaming-1200-x-800-3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-innovative-supplier-award-at-sngs-eventus-awards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTGAMING shortlisted for Innovative Supplier Award at SNGS Eventus Awards",
+        "description": "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency.",
+        "datePublished": "2026-10-21T11:02:52Z",
+        "dateModified": "2026-10-21T11:02:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-innovative-supplier-award-at-sngs-eventus-awards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/dstgaming-1200-x-800-3.jpg?v=3",
+          "caption": "DSTGAMING shortlisted for Innovative Supplier Award at SNGS Eventus Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency. Press release.- DSTGAMING has been shortlisted for the Innovative Supplier Award at the SNGS Eventus Awards , recognising the company’s work in developing technology solutions for businesses operating across the igaming sector. The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency. As businesses adapt to changing market conditions, suppliers that can bring together essential services and technology components remain important to the wider gaming ecosystem. DSTGAMING provides B2B solutions for online gaming operators, with a portfolio spanning white-label and turnkey casino platforms, game aggregation, payment technology, and crypto casino solutions. These offerings are designed to help businesses access the technology infrastructure required to establish and manage online gaming operations. A key component of the company’s platform is its game aggregation offering, which connects operators with more than 100 game providers and a catalogue of over 10,000 games. Bringing content from multiple providers into one integrated environment can simplify the process of managing a broad gaming portfolio and give operators greater choice when planning their offerings. DSTGAMING also provides payment technology through a network of more than 30 payment partners and over 100 payment methods, including support for selected cryptocurrencies. Alongside these services, its platform includes features such as API integration, bonus system functionality, back-office tools, and technical support.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DSTGAMING has been shortlisted for the Innovative Supplier Award at the SNGS Eventus Awards , recognising the company’s work in developing technology solutions for businesses operating across the igaming sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTGAMING shortlisted for Innovative Supplier Award at SNGS Eventus Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-innovative-supplier-award-at-sngs-eventus-awards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56201769",
+    "slug": "dstgaming-shortlisted-for-innovative-supplier-award-at-sngs-eventus-awards-2026",
+    "title": "DSTGAMING shortlisted for Innovative Supplier Award at SNGS Eventus Awards",
+    "publishedAt": "2026-10-21T11:02:52Z",
+    "modifiedAt": "2026-10-21T11:02:52Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstgaming-innovative-supplier-award",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/dstgaming-1200-x-800-3.jpg?v=3",
+    "excerpt": "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency.",
+    "lede": "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency.",
+    "body": [
+      "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency.",
+      "Press release.- DSTGAMING has been shortlisted for the Innovative Supplier Award at the SNGS Eventus Awards , recognising the company’s work in developing technology solutions for businesses operating across the igaming sector.",
+      "The nomination highlights the role of technology suppliers in an industry where operators face evolving demands around platform functionality, content integration, payment options, and operational efficiency. As businesses adapt to changing market conditions, suppliers that can bring together essential services and technology components remain important to the wider gaming ecosystem.",
+      "DSTGAMING provides B2B solutions for online gaming operators, with a portfolio spanning white-label and turnkey casino platforms, game aggregation, payment technology, and crypto casino solutions. These offerings are designed to help businesses access the technology infrastructure required to establish and manage online gaming operations.",
+      "A key component of the company’s platform is its game aggregation offering, which connects operators with more than 100 game providers and a catalogue of over 10,000 games. Bringing content from multiple providers into one integrated environment can simplify the process of managing a broad gaming portfolio and give operators greater choice when planning their offerings.",
+      "DSTGAMING also provides payment technology through a network of more than 30 payment partners and over 100 payment methods, including support for selected cryptocurrencies. Alongside these services, its platform includes features such as API integration, bonus system functionality, back-office tools, and technical support."
+    ]
+  }
+}

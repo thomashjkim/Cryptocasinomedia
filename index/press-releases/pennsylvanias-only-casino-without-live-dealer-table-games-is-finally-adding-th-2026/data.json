@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pennsylvanias-only-casino-without-live-dealer-table-games-is-finally-adding-th-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvanias-only-casino-without-live-dealer-table-games-is-finally-adding-th-2026/data.json",
+  "title": "Pennsylvania’s Only Casino Without Live Dealer Table Games Is Finally Adding Them — CryptoCasinoMedia",
+  "description": "Parx Casino Shippensburg is preparing to launch live dealer table games, ending its long-standing status as the only Pennsylvania casino operating without traditional dealer-run tables. The rollout comes after regulatory testing this week and follows a year in",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/live-dealer-blackjack-table-pennsylvania-107273.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pennsylvanias-only-casino-without-live-dealer-table-games-is-finally-adding-th-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pennsylvania’s Only Casino Without Live Dealer Table Games Is Finally Adding Them",
+        "description": "Parx Casino Shippensburg is preparing to launch live dealer table games, ending its long-standing status as the only Pennsylvania casino operating without traditional dealer-run tables. The rollout comes after regulatory testing this week and follows a year in",
+        "datePublished": "2026-01-28T15:09:43Z",
+        "dateModified": "2026-01-28T15:09:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pennsylvanias-only-casino-without-live-dealer-table-games-is-finally-adding-th-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/live-dealer-blackjack-table-pennsylvania-107273.jpg?v=3",
+          "caption": "Pennsylvania’s Only Casino Without Live Dealer Table Games Is Finally Adding Them",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Parx Casino Shippensburg is preparing to launch live dealer table games, ending its long-standing status as the only Pennsylvania casino operating without traditional dealer-run tables. The rollout comes after regulatory testing this week and follows a year in which the property posted the steepest decline in table-game revenue among all Pennsylvania casinos. Parx Shippensburg has already entered the final phase of implementation. The new live dealer tables underwent testing overseen by the Pennsylvania Gaming Control Board earlier this week, clearing the final regulatory hurdle ahead of public play. The casino is planning a soft launch of live table games beginning Jan. 30, pending final approval, with a formal grand opening weekend expected on Feb. 6. The live dealer area will feature 12 traditional tables offering Blackjack, Roulette, Ultimate Texas Hold ’em, and Three Card Poker. Since opening, Parx Shippensburg has operated electronic table games rather than conventional live-dealer tables. While those games use real cards and roulette wheels, wagering is conducted through terminals rather than at physical tables. That model made Shippensburg an outlier in Pennsylvania’s casino market — and the 2025 revenue data suggests it has struggled to compete.",
+        "dateline": "2026-01-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Parx Casino Shippensburg is preparing to launch live dealer table games, ending its long-standing status as the only Pennsylvania casino operating without traditional dealer-run tables. The rollout comes after regulatory testing this week and follows a year in which the property posted the steepest decline in table-game revenue among all Pennsylvania casinos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new live dealer tables underwent testing overseen by the Pennsylvania Gaming Control Board earlier this week, clearing the final regulatory hurdle ahead of public play. The casino is planning a soft launch of live table games beginning Jan. 30, pending final approval, with a formal grand opening weekend expected on Feb. 6."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pennsylvania’s Only Casino Without Live Dealer Table Games Is Finally Adding Them",
+            "item": "https://cryptocasinomedia.com/press-releases/pennsylvanias-only-casino-without-live-dealer-table-games-is-finally-adding-th-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69108716",
+    "slug": "pennsylvanias-only-casino-without-live-dealer-table-games-is-finally-adding-th-2026",
+    "title": "Pennsylvania’s Only Casino Without Live Dealer Table Games Is Finally Adding Them",
+    "publishedAt": "2026-01-28T15:09:43Z",
+    "modifiedAt": "2026-01-28T15:09:43Z",
+    "dateline": "2026-01-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/107263/pa-only-casino-without-live-dealer-tables-adding-them",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/01/live-dealer-blackjack-table-pennsylvania-107273.jpg?v=3",
+    "excerpt": "Parx Casino Shippensburg is preparing to launch live dealer table games, ending its long-standing status as the only Pennsylvania casino operating without traditional dealer-run tables. The rollout comes after regulatory testing this week and follows a year in",
+    "lede": "Parx Casino Shippensburg is preparing to launch live dealer table games, ending its long-standing status as the only Pennsylvania casino operating without traditional dealer-run tables. The rollout comes after regulatory testing this week and follows a year in which the property posted the steepest decline in table-game revenue among all Pennsylvania casinos.",
+    "body": [
+      "Parx Casino Shippensburg is preparing to launch live dealer table games, ending its long-standing status as the only Pennsylvania casino operating without traditional dealer-run tables. The rollout comes after regulatory testing this week and follows a year in which the property posted the steepest decline in table-game revenue among all Pennsylvania casinos.",
+      "Parx Shippensburg has already entered the final phase of implementation.",
+      "The new live dealer tables underwent testing overseen by the Pennsylvania Gaming Control Board earlier this week, clearing the final regulatory hurdle ahead of public play. The casino is planning a soft launch of live table games beginning Jan. 30, pending final approval, with a formal grand opening weekend expected on Feb. 6.",
+      "The live dealer area will feature 12 traditional tables offering Blackjack, Roulette, Ultimate Texas Hold ’em, and Three Card Poker.",
+      "Since opening, Parx Shippensburg has operated electronic table games rather than conventional live-dealer tables. While those games use real cards and roulette wheels, wagering is conducted through terminals rather than at physical tables.",
+      "That model made Shippensburg an outlier in Pennsylvania’s casino market — and the 2025 revenue data suggests it has struggled to compete."
+    ]
+  }
+}

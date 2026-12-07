@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/study-finds-almost-half-of-norsk-tipping-care-call-recipients-reduced-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/study-finds-almost-half-of-norsk-tipping-care-call-recipients-reduced-gambling-2026/data.json",
+  "title": "Study finds almost half of Norsk Tipping ‘care call’ recipients reduced gambling loss limits — CryptoCasinoMedia",
+  "description": "The study compared gambling behaviour over 12 weeks before and after a care call was attempted.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/berkeley-communications-weddt-u3q3o-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/study-finds-almost-half-of-norsk-tipping-care-call-recipients-reduced-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Study finds almost half of Norsk Tipping ‘care call’ recipients reduced gambling loss limits",
+        "description": "The study compared gambling behaviour over 12 weeks before and after a care call was attempted.",
+        "datePublished": "2026-07-30T13:33:13Z",
+        "dateModified": "2026-07-30T13:33:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/study-finds-almost-half-of-norsk-tipping-care-call-recipients-reduced-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/berkeley-communications-weddt-u3q3o-unsplash-scaled.jpg?v=3",
+          "caption": "Study finds almost half of Norsk Tipping ‘care call’ recipients reduced gambling loss limits",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "A Norwegian study has revealed that tailored proactive calls to at-risk gamblers can significantly decrease gambling activity, especially when early problem behaviour warning signs are acted upon. The study , released by Norsk Tipping analysed player account data for 4,752 of its customers targeted for duty-of-care calls between 2022 to 2024. NT, Norway’s state-run gambling monopoly has been conducting care calls since 2015. The researchers compared gambling behaviour over the 12 weeks before and after call attempts. Around 68.2% of customers answered at least one call attempt with 57.3% completing a successful call. Across the full sample, significant reductions were seen post-call in several gambling indicators. These included days gambled, total wagers, net losses, theoretical loss and number of deposits. The effect sizes were small to moderate but consistent. The greatest reductions were found across number of days gambled, net losses and theoretical loss. Stronger effects were found for players flagged by the operator’s risk-assessment tool Spillepuls – young big losers, new customers with large losses and those recently escalating to high-risk.",
+        "dateline": "2026-07-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Norwegian study has revealed that tailored proactive calls to at-risk gamblers can significantly decrease gambling activity, especially when early problem behaviour warning signs are acted upon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The study , released by Norsk Tipping analysed player account data for 4,752 of its customers targeted for duty-of-care calls between 2022 to 2024. NT, Norway’s state-run gambling monopoly has been conducting care calls since 2015."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Study finds almost half of Norsk Tipping ‘care call’ recipients reduced gambling loss limits",
+            "item": "https://cryptocasinomedia.com/press-releases/study-finds-almost-half-of-norsk-tipping-care-call-recipients-reduced-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88337572",
+    "slug": "study-finds-almost-half-of-norsk-tipping-care-call-recipients-reduced-gambling-2026",
+    "title": "Study finds almost half of Norsk Tipping ‘care call’ recipients reduced gambling loss limits",
+    "publishedAt": "2026-07-30T13:33:13Z",
+    "modifiedAt": "2026-07-30T13:33:13Z",
+    "dateline": "2026-07-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/care-calls-linked-reduced-gambling-among-norsk-tipping-customers-study-finds/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/berkeley-communications-weddt-u3q3o-unsplash-scaled.jpg?v=3",
+    "excerpt": "The study compared gambling behaviour over 12 weeks before and after a care call was attempted.",
+    "lede": "A Norwegian study has revealed that tailored proactive calls to at-risk gamblers can significantly decrease gambling activity, especially when early problem behaviour warning signs are acted upon.",
+    "body": [
+      "A Norwegian study has revealed that tailored proactive calls to at-risk gamblers can significantly decrease gambling activity, especially when early problem behaviour warning signs are acted upon.",
+      "The study , released by Norsk Tipping analysed player account data for 4,752 of its customers targeted for duty-of-care calls between 2022 to 2024. NT, Norway’s state-run gambling monopoly has been conducting care calls since 2015.",
+      "The researchers compared gambling behaviour over the 12 weeks before and after call attempts. Around 68.2% of customers answered at least one call attempt with 57.3% completing a successful call.",
+      "Across the full sample, significant reductions were seen post-call in several gambling indicators. These included days gambled, total wagers, net losses, theoretical loss and number of deposits. The effect sizes were small to moderate but consistent.",
+      "The greatest reductions were found across number of days gambled, net losses and theoretical loss.",
+      "Stronger effects were found for players flagged by the operator’s risk-assessment tool Spillepuls – young big losers, new customers with large losses and those recently escalating to high-risk."
+    ]
+  }
+}

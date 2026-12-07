@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-commission-makes-final-decision-on-where-regulatory-settlements-shoul-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-commission-makes-final-decision-on-where-regulatory-settlements-shoul-2026/data.json",
+  "title": "Gambling Commission makes final decision on where regulatory settlements should be spent — CryptoCasinoMedia",
+  "description": "Repondents to a Gambling Commission consultation pushed back against its plans to send regulatory settlement funding to the government’s central bank account.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/Gambling-Commission-sign.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-commission-makes-final-decision-on-where-regulatory-settlements-shoul-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Commission makes final decision on where regulatory settlements should be spent",
+        "description": "Repondents to a Gambling Commission consultation pushed back against its plans to send regulatory settlement funding to the government’s central bank account.",
+        "datePublished": "2026-07-24T11:05:32Z",
+        "dateModified": "2026-07-24T11:05:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-commission-makes-final-decision-on-where-regulatory-settlements-shoul-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/Gambling-Commission-sign.jpg?v=3",
+          "caption": "Gambling Commission makes final decision on where regulatory settlements should be spent",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The Gambling Commission has confirmed that funds from regulatory settlements will be paid into the government’s consolidated fund, meaning the administration can decide whether to spend the funding on tackling gambling-related harm or for other purposes. The final decision was detailed in an update on Wednesday , and followed a public consultation in which stakeholders raised concerns around how the funds would be used, if they left the gambling ecosystem. Previously, settlements made between licence holders and the commission would fund GambleAware projects to support the research into problem gambling. But the charity ceased trading in March , following the introduction of the Statutory Levy. Under the levy, mandatory industry funding for gambling-related harm research and prevention efforts is received by the government’s Office for Health Improvement and Disparities (OHID). Within its consultation, which ran to April, the commission asked stakeholders whether they thought the settlement funding should indeed be submitted to the consolidated fund. The consultation received 28 responses, spanning operators, trade bodies, gambling harms charities and members of the public. Half of the respondents disagreed with the Gambling Commission’s suggestion, and argued that funds would be leaving the gambling ecosystem and would be used by government for non-gambling priorities.",
+        "dateline": "2026-07-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission has confirmed that funds from regulatory settlements will be paid into the government’s consolidated fund, meaning the administration can decide whether to spend the funding on tackling gambling-related harm or for other purposes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The final decision was detailed in an update on Wednesday , and followed a public consultation in which stakeholders raised concerns around how the funds would be used, if they left the gambling ecosystem."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Commission makes final decision on where regulatory settlements should be spent",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-commission-makes-final-decision-on-where-regulatory-settlements-shoul-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97993506",
+    "slug": "gambling-commission-makes-final-decision-on-where-regulatory-settlements-shoul-2026",
+    "title": "Gambling Commission makes final decision on where regulatory settlements should be spent",
+    "publishedAt": "2026-07-24T11:05:32Z",
+    "modifiedAt": "2026-07-24T11:05:32Z",
+    "dateline": "2026-07-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/gambling-commission-regulatory-settlement-funding/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/Gambling-Commission-sign.jpg?v=3",
+    "excerpt": "Repondents to a Gambling Commission consultation pushed back against its plans to send regulatory settlement funding to the government’s central bank account.",
+    "lede": "The Gambling Commission has confirmed that funds from regulatory settlements will be paid into the government’s consolidated fund, meaning the administration can decide whether to spend the funding on tackling gambling-related harm or for other purposes.",
+    "body": [
+      "The Gambling Commission has confirmed that funds from regulatory settlements will be paid into the government’s consolidated fund, meaning the administration can decide whether to spend the funding on tackling gambling-related harm or for other purposes.",
+      "The final decision was detailed in an update on Wednesday , and followed a public consultation in which stakeholders raised concerns around how the funds would be used, if they left the gambling ecosystem.",
+      "Previously, settlements made between licence holders and the commission would fund GambleAware projects to support the research into problem gambling. But the charity ceased trading in March , following the introduction of the Statutory Levy.",
+      "Under the levy, mandatory industry funding for gambling-related harm research and prevention efforts is received by the government’s Office for Health Improvement and Disparities (OHID).",
+      "Within its consultation, which ran to April, the commission asked stakeholders whether they thought the settlement funding should indeed be submitted to the consolidated fund. The consultation received 28 responses, spanning operators, trade bodies, gambling harms charities and members of the public.",
+      "Half of the respondents disagreed with the Gambling Commission’s suggestion, and argued that funds would be leaving the gambling ecosystem and would be used by government for non-gambling priorities."
+    ]
+  }
+}

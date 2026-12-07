@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/data.json",
+  "title": "UK regulator “expects operators to learn” from QuinnBet enforcement — CryptoCasinoMedia",
+  "description": "Gibraltar-based operator QuinnBet, which counts the UK and Ireland as core markets, has agreed to a £609,104 settlement with the UK Gambling Commission. According to the gambling regulator, the settlement is in relation to identified social responsibility and ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/note.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK regulator “expects operators to learn” from QuinnBet enforcement",
+        "description": "Gibraltar-based operator QuinnBet, which counts the UK and Ireland as core markets, has agreed to a £609,104 settlement with the UK Gambling Commission. According to the gambling regulator, the settlement is in relation to identified social responsibility and ",
+        "datePublished": "2026-08-20T09:01:43Z",
+        "dateModified": "2026-08-20T09:01:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/note.jpg?v=3",
+          "caption": "UK regulator “expects operators to learn” from QuinnBet enforcement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Gibraltar-based operator QuinnBet , which counts the UK and Ireland as core markets, has agreed to a £609,104 settlement with the UK Gambling Commission . According to the gambling regulator, the settlement is in relation to identified social responsibility and anti-money laundering deficiencies following an investigation into QuinnBet’s due diligence compliance. QuinnBet – which is 17th and 70th in Ireland and the UK respectively in terms of online traffic, according to Blask – has confirmed to SBC Media that the Commission’s compliance assessment took place in March 2025, when the deficiencies were flagged. Brenda Quinn , Chief Executive Officer of QuinnBet, added: “We took action to address the matters identified, strengthening our policies, procedures and controls and making significant investment in our people and technology. These improvements were subsequently reviewed by the Commission, and the issues identified were resolved to its satisfaction. “We have agreed a regulatory settlement with the Commission and consider the matter fully resolved. We remain committed to protecting our customers, maintaining robust compliance standards and continuing to strengthen our systems and controls”. The Commission’s newly-released report categorises the breaches into two categories – social responsibility and anti-money laundering failures.",
+        "dateline": "2026-08-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gibraltar-based operator QuinnBet , which counts the UK and Ireland as core markets, has agreed to a £609,104 settlement with the UK Gambling Commission ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to the gambling regulator, the settlement is in relation to identified social responsibility and anti-money laundering deficiencies following an investigation into QuinnBet’s due diligence compliance."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK regulator “expects operators to learn” from QuinnBet enforcement",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31063861",
+    "slug": "uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026",
+    "title": "UK regulator “expects operators to learn” from QuinnBet enforcement",
+    "publishedAt": "2026-08-20T09:01:43Z",
+    "modifiedAt": "2026-08-20T09:01:43Z",
+    "dateline": "2026-08-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/08/20/quinnbet-uk-enforcement/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/note.jpg?v=3",
+    "excerpt": "Gibraltar-based operator QuinnBet, which counts the UK and Ireland as core markets, has agreed to a £609,104 settlement with the UK Gambling Commission. According to the gambling regulator, the settlement is in relation to identified social responsibility and ",
+    "lede": "Gibraltar-based operator QuinnBet , which counts the UK and Ireland as core markets, has agreed to a £609,104 settlement with the UK Gambling Commission .",
+    "body": [
+      "Gibraltar-based operator QuinnBet , which counts the UK and Ireland as core markets, has agreed to a £609,104 settlement with the UK Gambling Commission .",
+      "According to the gambling regulator, the settlement is in relation to identified social responsibility and anti-money laundering deficiencies following an investigation into QuinnBet’s due diligence compliance.",
+      "QuinnBet – which is 17th and 70th in Ireland and the UK respectively in terms of online traffic, according to Blask – has confirmed to SBC Media that the Commission’s compliance assessment took place in March 2025, when the deficiencies were flagged.",
+      "Brenda Quinn , Chief Executive Officer of QuinnBet, added: “We took action to address the matters identified, strengthening our policies, procedures and controls and making significant investment in our people and technology. These improvements were subsequently reviewed by the Commission, and the issues identified were resolved to its satisfaction.",
+      "“We have agreed a regulatory settlement with the Commission and consider the matter fully resolved. We remain committed to protecting our customers, maintaining robust compliance standards and continuing to strengthen our systems and controls”.",
+      "The Commission’s newly-released report categorises the breaches into two categories – social responsibility and anti-money laundering failures."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstgaming-earns-four-eige-awards-shortlists-for-igaming-innovation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstgaming-earns-four-eige-awards-shortlists-for-igaming-innovation-2026/data.json",
+  "title": "DSTGAMING earns four EIGE Awards shortlists for igaming innovation — CryptoCasinoMedia",
+  "description": "DSTGAMING’s nomination highlights the growing industry impact of its integrated technology and leadership solutions.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/dstgaming-European-iGaming-Excellence-Awards.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstgaming-earns-four-eige-awards-shortlists-for-igaming-innovation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTGAMING earns four EIGE Awards shortlists for igaming innovation",
+        "description": "DSTGAMING’s nomination highlights the growing industry impact of its integrated technology and leadership solutions.",
+        "datePublished": "2026-10-26T14:09:01Z",
+        "dateModified": "2026-10-26T14:09:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstgaming-earns-four-eige-awards-shortlists-for-igaming-innovation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/dstgaming-European-iGaming-Excellence-Awards.jpg?v=3",
+          "caption": "DSTGAMING earns four EIGE Awards shortlists for igaming innovation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "DSTGAMING’s nomination highlights the growing industry impact of its integrated technology and leadership solutions. Press release.- DSTGAMING has been shortlisted in four categories at the European iGaming Excellence (EIGE) Awards , with nominations for Innovator of the Year , iGaming Leader of the Year , Innovation in iGaming Technology , and Best iGaming Product . The four shortlistings recognise different areas of the company’s work across igaming technology, product development, and industry leadership. The nominations span both strategic and technical aspects of the business. While Innovator of the Year and iGaming Leader of the Year recognise contributions to the wider industry, Innovation in iGaming Technology and Best iGaming Product focus attention on the technology and solutions supporting online gaming operations. DSTGAMING operates as a B2B igaming platform provider, delivering technology solutions for businesses looking to establish or expand their online gaming operations. Its portfolio includes white-label and turnkey casino solutions, game aggregation, casino payment solutions, and crypto casino technology. These services bring together essential components of online casino operations within an integrated technology environment. The company’s platform connects operators with more than 100 game providers and a catalogue of over 10,000 games. Additional capabilities include back-office tools, bonus system functionality, fast API integration, SEO-friendly web design, and technical support. By bringing multiple operational components together, DSTGAMING aims to simplify the technology requirements operators face when launching and managing their businesses. Payment infrastructure is another important part of the company’s offering. DSTGAMING works with more than 30 payment partners and supports over 100 payment methods, including selected cryptocurrency options. This range gives operators access to different payment capabilities as they assess the needs of their target markets and business models.",
+        "dateline": "2026-10-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DSTGAMING’s nomination highlights the growing industry impact of its integrated technology and leadership solutions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DSTGAMING has been shortlisted in four categories at the European iGaming Excellence (EIGE) Awards , with nominations for Innovator of the Year , iGaming Leader of the Year , Innovation in iGaming Technology , and Best iGaming Product . The four shortlistings recognise different areas of the company’s work across igaming technology, product development, and industry leadership."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTGAMING earns four EIGE Awards shortlists for igaming innovation",
+            "item": "https://cryptocasinomedia.com/press-releases/dstgaming-earns-four-eige-awards-shortlists-for-igaming-innovation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92764800",
+    "slug": "dstgaming-earns-four-eige-awards-shortlists-for-igaming-innovation-2026",
+    "title": "DSTGAMING earns four EIGE Awards shortlists for igaming innovation",
+    "publishedAt": "2026-10-26T14:09:01Z",
+    "modifiedAt": "2026-10-26T14:09:01Z",
+    "dateline": "2026-10-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstgaming-earns-four-eige-awards-shortlists-for-igaming-innovation",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/dstgaming-European-iGaming-Excellence-Awards.jpg?v=3",
+    "excerpt": "DSTGAMING’s nomination highlights the growing industry impact of its integrated technology and leadership solutions.",
+    "lede": "DSTGAMING’s nomination highlights the growing industry impact of its integrated technology and leadership solutions.",
+    "body": [
+      "DSTGAMING’s nomination highlights the growing industry impact of its integrated technology and leadership solutions.",
+      "Press release.- DSTGAMING has been shortlisted in four categories at the European iGaming Excellence (EIGE) Awards , with nominations for Innovator of the Year , iGaming Leader of the Year , Innovation in iGaming Technology , and Best iGaming Product . The four shortlistings recognise different areas of the company’s work across igaming technology, product development, and industry leadership.",
+      "The nominations span both strategic and technical aspects of the business. While Innovator of the Year and iGaming Leader of the Year recognise contributions to the wider industry, Innovation in iGaming Technology and Best iGaming Product focus attention on the technology and solutions supporting online gaming operations.",
+      "DSTGAMING operates as a B2B igaming platform provider, delivering technology solutions for businesses looking to establish or expand their online gaming operations. Its portfolio includes white-label and turnkey casino solutions, game aggregation, casino payment solutions, and crypto casino technology. These services bring together essential components of online casino operations within an integrated technology environment.",
+      "The company’s platform connects operators with more than 100 game providers and a catalogue of over 10,000 games. Additional capabilities include back-office tools, bonus system functionality, fast API integration, SEO-friendly web design, and technical support. By bringing multiple operational components together, DSTGAMING aims to simplify the technology requirements operators face when launching and managing their businesses.",
+      "Payment infrastructure is another important part of the company’s offering. DSTGAMING works with more than 30 payment partners and supports over 100 payment methods, including selected cryptocurrency options. This range gives operators access to different payment capabilities as they assess the needs of their target markets and business models."
+    ]
+  }
+}

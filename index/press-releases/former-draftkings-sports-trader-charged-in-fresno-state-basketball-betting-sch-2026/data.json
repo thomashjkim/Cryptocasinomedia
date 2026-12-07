@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/former-draftkings-sports-trader-charged-in-fresno-state-basketball-betting-sch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-draftkings-sports-trader-charged-in-fresno-state-basketball-betting-sch-2026/data.json",
+  "title": "Former DraftKings Sports Trader Charged in Fresno State Basketball Betting Scheme — CryptoCasinoMedia",
+  "description": "The charges follow a Nevada investigation into suspicious player prop bets involving Fresno State players that previously resulted in lifetime NCAA bans for two former players. A former DraftKings sports trader is facing felony charges in Nevada for allegedly ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/fresno-state-basketball-betting-investigation-college-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/former-draftkings-sports-trader-charged-in-fresno-state-basketball-betting-sch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Former DraftKings Sports Trader Charged in Fresno State Basketball Betting Scheme",
+        "description": "The charges follow a Nevada investigation into suspicious player prop bets involving Fresno State players that previously resulted in lifetime NCAA bans for two former players. A former DraftKings sports trader is facing felony charges in Nevada for allegedly ",
+        "datePublished": "2026-07-07T11:25:46Z",
+        "dateModified": "2026-07-07T11:25:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/former-draftkings-sports-trader-charged-in-fresno-state-basketball-betting-sch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/fresno-state-basketball-betting-investigation-college-.jpg?v=3",
+          "caption": "Former DraftKings Sports Trader Charged in Fresno State Basketball Betting Scheme",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The charges follow a Nevada investigation into suspicious player prop bets involving Fresno State players that previously resulted in lifetime NCAA bans for two former players. A former DraftKings sports trader is facing felony charges in Nevada for allegedly participating in a betting scheme involving a former Fresno State basketball player who prosecutors say intentionally underperformed in a 2025 game to profit. According to investigative records obtained by ESPN , former DraftKings Sportsbook employee Samuel Silverman was arrested in Las Vegas on May 5. Authorities charged him with the commission of a fraudulent act in a gaming establishment and conspiracy to cheat at a gambling game, both Class C felonies under Nevada law. “We will present a vigorous defense of Mr. Silverman in a court of law based on evidence and facts — not in the court of public opinion, polluted by bias, speculation, and rumor,” his attorney, Michael D. Pariente, said The charges stem from a Nevada Gaming Control Board (NGCB) investigation into suspicious betting activity linked to Fresno State’s basketball team. According to ESPN’s review of investigative records, authorities allege that Silverman participated in a conspiracy with former Fresno State player Mykell Robinson, Robinson’s former teammate Steven Vasquez, and former DraftKings sports trader Matthew Martin.",
+        "dateline": "2026-07-07 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The charges follow a Nevada investigation into suspicious player prop bets involving Fresno State players that previously resulted in lifetime NCAA bans for two former players."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A former DraftKings sports trader is facing felony charges in Nevada for allegedly participating in a betting scheme involving a former Fresno State basketball player who prosecutors say intentionally underperformed in a 2025 game to profit."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Former DraftKings Sports Trader Charged in Fresno State Basketball Betting Scheme",
+            "item": "https://cryptocasinomedia.com/press-releases/former-draftkings-sports-trader-charged-in-fresno-state-basketball-betting-sch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78902105",
+    "slug": "former-draftkings-sports-trader-charged-in-fresno-state-basketball-betting-sch-2026",
+    "title": "Former DraftKings Sports Trader Charged in Fresno State Basketball Betting Scheme",
+    "publishedAt": "2026-07-07T11:25:46Z",
+    "modifiedAt": "2026-07-07T11:25:46Z",
+    "dateline": "2026-07-07 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/171815/former-draftkings-trader-charged-fresno-state-betting-scheme",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/fresno-state-basketball-betting-investigation-college-.jpg?v=3",
+    "excerpt": "The charges follow a Nevada investigation into suspicious player prop bets involving Fresno State players that previously resulted in lifetime NCAA bans for two former players. A former DraftKings sports trader is facing felony charges in Nevada for allegedly ",
+    "lede": "The charges follow a Nevada investigation into suspicious player prop bets involving Fresno State players that previously resulted in lifetime NCAA bans for two former players.",
+    "body": [
+      "The charges follow a Nevada investigation into suspicious player prop bets involving Fresno State players that previously resulted in lifetime NCAA bans for two former players.",
+      "A former DraftKings sports trader is facing felony charges in Nevada for allegedly participating in a betting scheme involving a former Fresno State basketball player who prosecutors say intentionally underperformed in a 2025 game to profit.",
+      "According to investigative records obtained by ESPN , former DraftKings Sportsbook employee Samuel Silverman was arrested in Las Vegas on May 5. Authorities charged him with the commission of a fraudulent act in a gaming establishment and conspiracy to cheat at a gambling game, both Class C felonies under Nevada law.",
+      "“We will present a vigorous defense of Mr. Silverman in a court of law based on evidence and facts — not in the court of public opinion, polluted by bias, speculation, and rumor,” his attorney, Michael D. Pariente, said",
+      "The charges stem from a Nevada Gaming Control Board (NGCB) investigation into suspicious betting activity linked to Fresno State’s basketball team.",
+      "According to ESPN’s review of investigative records, authorities allege that Silverman participated in a conspiracy with former Fresno State player Mykell Robinson, Robinson’s former teammate Steven Vasquez, and former DraftKings sports trader Matthew Martin."
+    ]
+  }
+}

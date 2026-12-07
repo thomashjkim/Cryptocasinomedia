@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tetherbet-shuts-down-and-redirects-to-philippines-gambling-platform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tetherbet-shuts-down-and-redirects-to-philippines-gambling-platform-2026/data.json",
+  "title": "Tether.bet shuts down and redirects to Philippines gambling platform — CryptoCasinoMedia",
+  "description": "High stakes gambling site Tether.bet has closed down amid scrutiny around its use by George Cottrell, a prominent supporter of outspoken UK politician Nigel Farage. However, there is no evidence to suggest that Cottrell – or his support for the Reform UK party",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Sorry-Were-Closed-Down-sign-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tetherbet-shuts-down-and-redirects-to-philippines-gambling-platform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tether.bet shuts down and redirects to Philippines gambling platform",
+        "description": "High stakes gambling site Tether.bet has closed down amid scrutiny around its use by George Cottrell, a prominent supporter of outspoken UK politician Nigel Farage. However, there is no evidence to suggest that Cottrell – or his support for the Reform UK party",
+        "datePublished": "2026-08-17T11:45:00Z",
+        "dateModified": "2026-08-17T11:45:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tetherbet-shuts-down-and-redirects-to-philippines-gambling-platform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Sorry-Were-Closed-Down-sign-.jpg?v=3",
+          "caption": "Tether.bet shuts down and redirects to Philippines gambling platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "High stakes gambling site Tether.bet has closed down amid scrutiny around its use by George Cottrell , a prominent supporter of outspoken UK politician Nigel Farage . However, there is no evidence to suggest that Cottrell – or his support for the Reform UK party leader and newly re-elected MP for Clacton Farage – and the closure of Tether.bet are linked. Visitors to the Montenegro-based company’s website are now greeted by a closure notice rather than the betting markets and different casino games one would be used to when visiting a typical online gambling platform. “This website and domain have been permanently closed and are no longer in operation,” the company’s statement reads. “The closure of this website is final, and no further services or activities will be conducted through this domain.” The statement adds that the Tether.bet brand “is no longer operating”. Customers who retain a balance with the company have been told to get in touch via a support email. However, they have also been directed to a completely different brand.",
+        "dateline": "2026-08-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Tether",
+            "sameAs": "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "High stakes gambling site Tether.bet has closed down amid scrutiny around its use by George Cottrell , a prominent supporter of outspoken UK politician Nigel Farage ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "However, there is no evidence to suggest that Cottrell – or his support for the Reform UK party leader and newly re-elected MP for Clacton Farage – and the closure of Tether.bet are linked."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tether.bet shuts down and redirects to Philippines gambling platform",
+            "item": "https://cryptocasinomedia.com/press-releases/tetherbet-shuts-down-and-redirects-to-philippines-gambling-platform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55822574",
+    "slug": "tetherbet-shuts-down-and-redirects-to-philippines-gambling-platform-2026",
+    "title": "Tether.bet shuts down and redirects to Philippines gambling platform",
+    "publishedAt": "2026-08-17T11:45:00Z",
+    "modifiedAt": "2026-08-17T11:45:00Z",
+    "dateline": "2026-08-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/17/tether-bet-shuts-down/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Sorry-Were-Closed-Down-sign-.jpg?v=3",
+    "excerpt": "High stakes gambling site Tether.bet has closed down amid scrutiny around its use by George Cottrell, a prominent supporter of outspoken UK politician Nigel Farage. However, there is no evidence to suggest that Cottrell – or his support for the Reform UK party",
+    "lede": "High stakes gambling site Tether.bet has closed down amid scrutiny around its use by George Cottrell , a prominent supporter of outspoken UK politician Nigel Farage .",
+    "body": [
+      "High stakes gambling site Tether.bet has closed down amid scrutiny around its use by George Cottrell , a prominent supporter of outspoken UK politician Nigel Farage .",
+      "However, there is no evidence to suggest that Cottrell – or his support for the Reform UK party leader and newly re-elected MP for Clacton Farage – and the closure of Tether.bet are linked.",
+      "Visitors to the Montenegro-based company’s website are now greeted by a closure notice rather than the betting markets and different casino games one would be used to when visiting a typical online gambling platform.",
+      "“This website and domain have been permanently closed and are no longer in operation,” the company’s statement reads. “The closure of this website is final, and no further services or activities will be conducted through this domain.”",
+      "The statement adds that the Tether.bet brand “is no longer operating”.",
+      "Customers who retain a balance with the company have been told to get in touch via a support email. However, they have also been directed to a completely different brand."
+    ]
+  }
+}

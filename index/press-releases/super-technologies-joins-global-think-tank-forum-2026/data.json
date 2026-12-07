@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/super-technologies-joins-global-think-tank-forum-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-technologies-joins-global-think-tank-forum-2026/data.json",
+  "title": "Super Technologies joins global think tank forum — CryptoCasinoMedia",
+  "description": "Super Technologies has been welcomed as a strategic partner to international non-profit organisation the Atlantic Council. By joining the organisation, Super Technologies has a founding partners of the AC’s Power of Sports Center, bringing global sports leader",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2212948463.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/super-technologies-joins-global-think-tank-forum-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Super Technologies joins global think tank forum",
+        "description": "Super Technologies has been welcomed as a strategic partner to international non-profit organisation the Atlantic Council. By joining the organisation, Super Technologies has a founding partners of the AC’s Power of Sports Center, bringing global sports leader",
+        "datePublished": "2026-09-23T16:00:00Z",
+        "dateModified": "2026-09-23T16:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/super-technologies-joins-global-think-tank-forum-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2212948463.jpg?v=3",
+          "caption": "Super Technologies joins global think tank forum",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Super Technologies has been welcomed as a strategic partner to international non-profit organisation the Atlantic Council. By joining the organisation, Super Technologies has a founding partners of the AC’s Power of Sports Center , bringing global sports leadership together to improve the sporting opportunities and development for all communities. Sacha Dragic , Founder and Chief Executive Officer of Super Technologies, said: “Sport is one of the few truly universal languages in the world. Our partnership with the Atlantic Council gives Super the opportunity to contribute to a broader international conversation about how sport can support dialogue, cooperation and development. “As a founding partner of the Power of Sports Center, we aim to bring our experience across sport, technology, investment and international markets to initiatives that can create meaningful and lasting impact. We are proud to join the Atlantic Council’s global community and to contribute to a platform that recognizes the strategic role sport can play in bringing people, institutions and countries closer together.” The partnership comes at a time of rapid expansion for Blackstone-backed Super, which continues to make significant investments in sports across Central and Eastern Europe, as well as Latin America. Super went on to complete a refinancing agreement worth a total of €1.3bn in 2025, backed by Blackstone and BlackRock -owned HPS Investment Partners .",
+        "dateline": "2026-09-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Super Technologies has been welcomed as a strategic partner to international non-profit organisation the Atlantic Council."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By joining the organisation, Super Technologies has a founding partners of the AC’s Power of Sports Center , bringing global sports leadership together to improve the sporting opportunities and development for all communities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Super Technologies joins global think tank forum",
+            "item": "https://cryptocasinomedia.com/press-releases/super-technologies-joins-global-think-tank-forum-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4817203",
+    "slug": "super-technologies-joins-global-think-tank-forum-2026",
+    "title": "Super Technologies joins global think tank forum",
+    "publishedAt": "2026-09-23T16:00:00Z",
+    "modifiedAt": "2026-09-23T16:00:00Z",
+    "dateline": "2026-09-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/09/23/super-technologies-global/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2024/04/shutterstock_2212948463.jpg?v=3",
+    "excerpt": "Super Technologies has been welcomed as a strategic partner to international non-profit organisation the Atlantic Council. By joining the organisation, Super Technologies has a founding partners of the AC’s Power of Sports Center, bringing global sports leader",
+    "lede": "Super Technologies has been welcomed as a strategic partner to international non-profit organisation the Atlantic Council.",
+    "body": [
+      "Super Technologies has been welcomed as a strategic partner to international non-profit organisation the Atlantic Council.",
+      "By joining the organisation, Super Technologies has a founding partners of the AC’s Power of Sports Center , bringing global sports leadership together to improve the sporting opportunities and development for all communities.",
+      "Sacha Dragic , Founder and Chief Executive Officer of Super Technologies, said: “Sport is one of the few truly universal languages in the world. Our partnership with the Atlantic Council gives Super the opportunity to contribute to a broader international conversation about how sport can support dialogue, cooperation and development.",
+      "“As a founding partner of the Power of Sports Center, we aim to bring our experience across sport, technology, investment and international markets to initiatives that can create meaningful and lasting impact. We are proud to join the Atlantic Council’s global community and to contribute to a platform that recognizes the strategic role sport can play in bringing people, institutions and countries closer together.”",
+      "The partnership comes at a time of rapid expansion for Blackstone-backed Super, which continues to make significant investments in sports across Central and Eastern Europe, as well as Latin America.",
+      "Super went on to complete a refinancing agreement worth a total of €1.3bn in 2025, backed by Blackstone and BlackRock -owned HPS Investment Partners ."
+    ]
+  }
+}

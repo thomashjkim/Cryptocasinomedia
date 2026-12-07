@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cga-issues-curaao-crypto-gambling-regulations-with-mid-2027-deadline-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cga-issues-curaao-crypto-gambling-regulations-with-mid-2027-deadline-2026/data.json",
+  "title": "CGA issues Curaçao crypto gambling regulations with mid-2027 deadline — CryptoCasinoMedia",
+  "description": "The regulator is giving licensed operators until mid-2027 to get their house in order on crypto compliance.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/curacao-river.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cga-issues-curaao-crypto-gambling-regulations-with-mid-2027-deadline-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CGA issues Curaçao crypto gambling regulations with mid-2027 deadline",
+        "description": "The regulator is giving licensed operators until mid-2027 to get their house in order on crypto compliance.",
+        "datePublished": "2026-06-24T11:56:05Z",
+        "dateModified": "2026-06-24T11:56:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cga-issues-curaao-crypto-gambling-regulations-with-mid-2027-deadline-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/curacao-river.jpg?v=3",
+          "caption": "CGA issues Curaçao crypto gambling regulations with mid-2027 deadline",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Curaçao Gaming Authority (CGA) has issued a detailed crypto policy guideline tailored for holders of its business-to-consumer (B2C) online gambling licences, setting out new requirements across the entire cryptocurrency lifecycle. With a phased implementation period stretching to mid-2027, the rules could fundamentally reshape the ways licensed operators handle crypto deposits, wagering, withdrawals and treasury management. CGA marketing and PR advisor Aideen Shortt publicly shared the guidelines on LinkedIn . Effective June 2026, the guidelines apply to all group entities involved in crypto transactions, aligning virtual asset management with global AML/CFT frameworks. Key requirements for iGaming operators include: The CGA mandates immediate prohibition of sanctioned wallets, mixers and operators acting as exchanges. Licensees must then adhere to the following timeline: While the CGA mandates a phased approach, it retains the authority to demand accelerated compliance should significant risks materialise.",
+        "dateline": "2026-06-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Curaçao Gaming Authority (CGA) has issued a detailed crypto policy guideline tailored for holders of its business-to-consumer (B2C) online gambling licences, setting out new requirements across the entire cryptocurrency lifecycle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With a phased implementation period stretching to mid-2027, the rules could fundamentally reshape the ways licensed operators handle crypto deposits, wagering, withdrawals and treasury management. CGA marketing and PR advisor Aideen Shortt publicly shared the guidelines on LinkedIn ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CGA issues Curaçao crypto gambling regulations with mid-2027 deadline",
+            "item": "https://cryptocasinomedia.com/press-releases/cga-issues-curaao-crypto-gambling-regulations-with-mid-2027-deadline-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16718110",
+    "slug": "cga-issues-curaao-crypto-gambling-regulations-with-mid-2027-deadline-2026",
+    "title": "CGA issues Curaçao crypto gambling regulations with mid-2027 deadline",
+    "publishedAt": "2026-06-24T11:56:05Z",
+    "modifiedAt": "2026-06-24T11:56:05Z",
+    "dateline": "2026-06-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/cga-curacao-crypto-gambling-regulations-mid-2027-deadline/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/curacao-river.jpg?v=3",
+    "excerpt": "The regulator is giving licensed operators until mid-2027 to get their house in order on crypto compliance.",
+    "lede": "The Curaçao Gaming Authority (CGA) has issued a detailed crypto policy guideline tailored for holders of its business-to-consumer (B2C) online gambling licences, setting out new requirements across the entire cryptocurrency lifecycle.",
+    "body": [
+      "The Curaçao Gaming Authority (CGA) has issued a detailed crypto policy guideline tailored for holders of its business-to-consumer (B2C) online gambling licences, setting out new requirements across the entire cryptocurrency lifecycle.",
+      "With a phased implementation period stretching to mid-2027, the rules could fundamentally reshape the ways licensed operators handle crypto deposits, wagering, withdrawals and treasury management. CGA marketing and PR advisor Aideen Shortt publicly shared the guidelines on LinkedIn .",
+      "Effective June 2026, the guidelines apply to all group entities involved in crypto transactions, aligning virtual asset management with global AML/CFT frameworks.",
+      "Key requirements for iGaming operators include:",
+      "The CGA mandates immediate prohibition of sanctioned wallets, mixers and operators acting as exchanges. Licensees must then adhere to the following timeline:",
+      "While the CGA mandates a phased approach, it retains the authority to demand accelerated compliance should significant risks materialise."
+    ]
+  }
+}

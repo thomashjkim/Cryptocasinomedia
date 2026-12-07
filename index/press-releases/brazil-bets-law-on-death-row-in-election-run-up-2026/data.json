@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-bets-law-on-death-row-in-election-run-up-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-bets-law-on-death-row-in-election-run-up-2026/data.json",
+  "title": "Brazil Bets Law on death row in Election run-up — CryptoCasinoMedia",
+  "description": "São Paulo Governor Tarcísio de Freitas calls on Brazil’s conservative blocs to support the prohibition of gambling as horse trading continues in an election year, reports Leonardo Biazzi, Editor of SBC Noticias Brazil. Brazilian political rhetoric against the ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Prison-e1787131487740.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-bets-law-on-death-row-in-election-run-up-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil Bets Law on death row in Election run-up",
+        "description": "São Paulo Governor Tarcísio de Freitas calls on Brazil’s conservative blocs to support the prohibition of gambling as horse trading continues in an election year, reports Leonardo Biazzi, Editor of SBC Noticias Brazil. Brazilian political rhetoric against the ",
+        "datePublished": "2026-08-19T08:00:00Z",
+        "dateModified": "2026-08-19T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-bets-law-on-death-row-in-election-run-up-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Prison-e1787131487740.jpg?v=3",
+          "caption": "Brazil Bets Law on death row in Election run-up",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "São Paulo Governor Tarcísio de Freitas calls on Brazil’s conservative blocs to support the prohibition of gambling as horse trading continues in an election year, reports Leonardo Biazzi, Editor of SBC Noticias Brazil. Brazilian political rhetoric against the Bets Law continues to sour, increasingly pointing towards the most extreme conclusion for the framework that has governed online gambling since 2025 … that of full-repeal or full prohibition. Tarcísio de Freitas , the Republicanos Governor of São Paulo seeking re-election as leader of Brazil’s richest state, is the latest pallbearer of the Bets Law . This week, SP governor dispensed with any niceties simply stating that “betting itself has to disappear”. “It’s simple, either Brazil ends the bets, or the bets end Brazil,” de Freitas declared at a healthcare debate organised by SindHosp on 17 August. De Freitas compared gambling with Brazil’s “battle against smoking, warning that addiction could prove an even greater challenge.” His rhetoric is striking; yet his evidence appears to be fantasy. Governor De Freitas claimed that “between 20% and 25% of Brazilians’ income is committed to gambling”, a statement that is not backed by any current sources. In his speech, he accused Bets licensees of raking in billions from the Brazilian public, unaware of the current loss-making status of market incumbents and making no distinction on deposits, turnover or actual losses – a common trait in current debate of online gambling in Brazil’s political blocs.",
+        "dateline": "2026-08-19 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "São Paulo Governor Tarcísio de Freitas calls on Brazil’s conservative blocs to support the prohibition of gambling as horse trading continues in an election year, reports Leonardo Biazzi, Editor of SBC Noticias Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazilian political rhetoric against the Bets Law continues to sour, increasingly pointing towards the most extreme conclusion for the framework that has governed online gambling since 2025 … that of full-repeal or full prohibition."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil Bets Law on death row in Election run-up",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-bets-law-on-death-row-in-election-run-up-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83094262",
+    "slug": "brazil-bets-law-on-death-row-in-election-run-up-2026",
+    "title": "Brazil Bets Law on death row in Election run-up",
+    "publishedAt": "2026-08-19T08:00:00Z",
+    "modifiedAt": "2026-08-19T08:00:00Z",
+    "dateline": "2026-08-19 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/08/19/bets-law-ban-sao-paulo/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Prison-e1787131487740.jpg?v=3",
+    "excerpt": "São Paulo Governor Tarcísio de Freitas calls on Brazil’s conservative blocs to support the prohibition of gambling as horse trading continues in an election year, reports Leonardo Biazzi, Editor of SBC Noticias Brazil. Brazilian political rhetoric against the ",
+    "lede": "São Paulo Governor Tarcísio de Freitas calls on Brazil’s conservative blocs to support the prohibition of gambling as horse trading continues in an election year, reports Leonardo Biazzi, Editor of SBC Noticias Brazil.",
+    "body": [
+      "São Paulo Governor Tarcísio de Freitas calls on Brazil’s conservative blocs to support the prohibition of gambling as horse trading continues in an election year, reports Leonardo Biazzi, Editor of SBC Noticias Brazil.",
+      "Brazilian political rhetoric against the Bets Law continues to sour, increasingly pointing towards the most extreme conclusion for the framework that has governed online gambling since 2025 … that of full-repeal or full prohibition.",
+      "Tarcísio de Freitas , the Republicanos Governor of São Paulo seeking re-election as leader of Brazil’s richest state, is the latest pallbearer of the Bets Law . This week, SP governor dispensed with any niceties simply stating that “betting itself has to disappear”.",
+      "“It’s simple, either Brazil ends the bets, or the bets end Brazil,” de Freitas declared at a healthcare debate organised by SindHosp on 17 August. De Freitas compared gambling with Brazil’s “battle against smoking, warning that addiction could prove an even greater challenge.”",
+      "His rhetoric is striking; yet his evidence appears to be fantasy. Governor De Freitas claimed that “between 20% and 25% of Brazilians’ income is committed to gambling”, a statement that is not backed by any current sources.",
+      "In his speech, he accused Bets licensees of raking in billions from the Brazilian public, unaware of the current loss-making status of market incumbents and making no distinction on deposits, turnover or actual losses – a common trait in current debate of online gambling in Brazil’s political blocs."
+    ]
+  }
+}

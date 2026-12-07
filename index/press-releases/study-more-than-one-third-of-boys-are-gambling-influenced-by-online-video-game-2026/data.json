@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/study-more-than-one-third-of-boys-are-gambling-influenced-by-online-video-game-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/study-more-than-one-third-of-boys-are-gambling-influenced-by-online-video-game-2026/data.json",
+  "title": "Study: More Than One-Third of Boys are Gambling, Influenced by Online Video Games — CryptoCasinoMedia",
+  "description": "Video games with gambling-like features, more so than sports, are a prime factor in young boys’ propensity to bet. A study by Common Sense Media suggests the high rate of teen gambling is spurred by the integration of gambling-style mechanics into popular vide",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/teens-video-games-1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/study-more-than-one-third-of-boys-are-gambling-influenced-by-online-video-game-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Study: More Than One-Third of Boys are Gambling, Influenced by Online Video Games",
+        "description": "Video games with gambling-like features, more so than sports, are a prime factor in young boys’ propensity to bet. A study by Common Sense Media suggests the high rate of teen gambling is spurred by the integration of gambling-style mechanics into popular vide",
+        "datePublished": "2026-02-02T19:36:26Z",
+        "dateModified": "2026-02-02T19:36:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/study-more-than-one-third-of-boys-are-gambling-influenced-by-online-video-game-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/teens-video-games-1200.jpg?v=3",
+          "caption": "Study: More Than One-Third of Boys are Gambling, Influenced by Online Video Games",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Video games with gambling-like features, more so than sports, are a prime factor in young boys’ propensity to bet. A study by Common Sense Media suggests the high rate of teen gambling is spurred by the integration of gambling-style mechanics into popular video games , and less by traditional online gambling platforms like sportsbooks and online casinos. The study, which surveyed over 1,000 boys aged 11-17, found that 36% of these young males reported gambling in the past year. The rate rises with age, with 32% of 11-year-olds reporting gambling compared with 51% of 16-year-olds. “Boys are gambling from a very early age,” said Common Sense Media Founder and CEO James P. Steyer in a statement included with the study release. “Through the games they play, the social media platforms they use every day, and their friends, gambling has become a fact of many boys’ day-to-day lives — and often in ways parents may not recognize.” Gaming stands out as the primary category. Among boys who gambled in the past year, 64% participate in online gaming-related gambling, defined in the study as “activities that occur within video game environments or involve game-related items and currency.” Sports betting, which garners more attention, represents a much smaller percentage of activity . Only about one in eight say they have engaged in sports-related gambling, such as filling out March Madness pools, playing in fantasy leagues, and wagering on sports.",
+        "dateline": "2026-02-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Video games with gambling-like features, more so than sports, are a prime factor in young boys’ propensity to bet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A study by Common Sense Media suggests the high rate of teen gambling is spurred by the integration of gambling-style mechanics into popular video games , and less by traditional online gambling platforms like sportsbooks and online casinos."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Study: More Than One-Third of Boys are Gambling, Influenced by Online Video Games",
+            "item": "https://cryptocasinomedia.com/press-releases/study-more-than-one-third-of-boys-are-gambling-influenced-by-online-video-game-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-5421551",
+    "slug": "study-more-than-one-third-of-boys-are-gambling-influenced-by-online-video-game-2026",
+    "title": "Study: More Than One-Third of Boys are Gambling, Influenced by Online Video Games",
+    "publishedAt": "2026-02-02T19:36:26Z",
+    "modifiedAt": "2026-02-02T19:36:26Z",
+    "dateline": "2026-02-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/108370/study-more-than-one-third-of-boys-are-gambling-influenced-by-online-video-games",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/teens-video-games-1200.jpg?v=3",
+    "excerpt": "Video games with gambling-like features, more so than sports, are a prime factor in young boys’ propensity to bet. A study by Common Sense Media suggests the high rate of teen gambling is spurred by the integration of gambling-style mechanics into popular vide",
+    "lede": "Video games with gambling-like features, more so than sports, are a prime factor in young boys’ propensity to bet.",
+    "body": [
+      "Video games with gambling-like features, more so than sports, are a prime factor in young boys’ propensity to bet.",
+      "A study by Common Sense Media suggests the high rate of teen gambling is spurred by the integration of gambling-style mechanics into popular video games , and less by traditional online gambling platforms like sportsbooks and online casinos.",
+      "The study, which surveyed over 1,000 boys aged 11-17, found that 36% of these young males reported gambling in the past year. The rate rises with age, with 32% of 11-year-olds reporting gambling compared with 51% of 16-year-olds.",
+      "“Boys are gambling from a very early age,” said Common Sense Media Founder and CEO James P. Steyer in a statement included with the study release. “Through the games they play, the social media platforms they use every day, and their friends, gambling has become a fact of many boys’ day-to-day lives — and often in ways parents may not recognize.”",
+      "Gaming stands out as the primary category. Among boys who gambled in the past year, 64% participate in online gaming-related gambling, defined in the study as “activities that occur within video game environments or involve game-related items and currency.”",
+      "Sports betting, which garners more attention, represents a much smaller percentage of activity . Only about one in eight say they have engaged in sports-related gambling, such as filling out March Madness pools, playing in fantasy leagues, and wagering on sports."
+    ]
+  }
+}

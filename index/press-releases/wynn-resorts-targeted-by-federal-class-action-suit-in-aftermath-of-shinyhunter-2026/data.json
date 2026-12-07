@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wynn-resorts-targeted-by-federal-class-action-suit-in-aftermath-of-shinyhunter-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wynn-resorts-targeted-by-federal-class-action-suit-in-aftermath-of-shinyhunter-2026/data.json",
+  "title": "Wynn Resorts Targeted by Federal Class-Action Suit in Aftermath of ShinyHunters’ Data Breach — CryptoCasinoMedia",
+  "description": "Wynn did not do enough to protect customers from cyber-criminals, a lawsuit filed in Nevada claims. Prominent US casino operator Wynn Resorts Limited is facing a federal class-action lawsuit after the hacking group ShinyHunters claimed to have executed a massi",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/wynn-resorts-las-vegas-against-blue-green-background.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wynn-resorts-targeted-by-federal-class-action-suit-in-aftermath-of-shinyhunter-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wynn Resorts Targeted by Federal Class-Action Suit in Aftermath of ShinyHunters’ Data Breach",
+        "description": "Wynn did not do enough to protect customers from cyber-criminals, a lawsuit filed in Nevada claims. Prominent US casino operator Wynn Resorts Limited is facing a federal class-action lawsuit after the hacking group ShinyHunters claimed to have executed a massi",
+        "datePublished": "2026-02-23T22:18:23Z",
+        "dateModified": "2026-02-23T22:18:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wynn-resorts-targeted-by-federal-class-action-suit-in-aftermath-of-shinyhunter-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/wynn-resorts-las-vegas-against-blue-green-background.jpg?v=3",
+          "caption": "Wynn Resorts Targeted by Federal Class-Action Suit in Aftermath of ShinyHunters’ Data Breach",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Wynn did not do enough to protect customers from cyber-criminals, a lawsuit filed in Nevada claims. Prominent US casino operator Wynn Resorts Limited is facing a federal class-action lawsuit after the hacking group ShinyHunters claimed to have executed a massive 2025 data breach. According to the lawsuit filed against Wynn on Feb. 21 in the US District Court for Nevada, plaintiff Richard Reed alleges that Wynn Resorts ’ improper handling of customers’ sensitive personal information led to the September breach. The litigation follows a ShinyHunters blog post published on Feb. 20 that announced the theft of over 800,000 Wynn customer records. The stolen data is said to include social security numbers and other personal details, putting those exposed at a higher risk of identity theft for years to come. As reported by The Register , the hacker group gave Wynn a Feb. 23 deadline to reach out, or it would leak the data. If its threat goes unanswered, ShinyHunters also promised to send “several annoying (digital) problems” Wynn’s way. To date, cybersecurity researchers have connected ShinyHunters to a string of recent high-profile online leaks and data breaches.",
+        "dateline": "2026-02-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wynn did not do enough to protect customers from cyber-criminals, a lawsuit filed in Nevada claims."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prominent US casino operator Wynn Resorts Limited is facing a federal class-action lawsuit after the hacking group ShinyHunters claimed to have executed a massive 2025 data breach."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wynn Resorts Targeted by Federal Class-Action Suit in Aftermath of ShinyHunters’ Data Breach",
+            "item": "https://cryptocasinomedia.com/press-releases/wynn-resorts-targeted-by-federal-class-action-suit-in-aftermath-of-shinyhunter-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65126921",
+    "slug": "wynn-resorts-targeted-by-federal-class-action-suit-in-aftermath-of-shinyhunter-2026",
+    "title": "Wynn Resorts Targeted by Federal Class-Action Suit in Aftermath of ShinyHunters’ Data Breach",
+    "publishedAt": "2026-02-23T22:18:23Z",
+    "modifiedAt": "2026-02-23T22:18:23Z",
+    "dateline": "2026-02-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/113910/wynn-class-action-lawsuit-shiny-hunters-data-breach",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/wynn-resorts-las-vegas-against-blue-green-background.jpg?v=3",
+    "excerpt": "Wynn did not do enough to protect customers from cyber-criminals, a lawsuit filed in Nevada claims. Prominent US casino operator Wynn Resorts Limited is facing a federal class-action lawsuit after the hacking group ShinyHunters claimed to have executed a massi",
+    "lede": "Wynn did not do enough to protect customers from cyber-criminals, a lawsuit filed in Nevada claims.",
+    "body": [
+      "Wynn did not do enough to protect customers from cyber-criminals, a lawsuit filed in Nevada claims.",
+      "Prominent US casino operator Wynn Resorts Limited is facing a federal class-action lawsuit after the hacking group ShinyHunters claimed to have executed a massive 2025 data breach.",
+      "According to the lawsuit filed against Wynn on Feb. 21 in the US District Court for Nevada, plaintiff Richard Reed alleges that Wynn Resorts ’ improper handling of customers’ sensitive personal information led to the September breach.",
+      "The litigation follows a ShinyHunters blog post published on Feb. 20 that announced the theft of over 800,000 Wynn customer records. The stolen data is said to include social security numbers and other personal details, putting those exposed at a higher risk of identity theft for years to come.",
+      "As reported by The Register , the hacker group gave Wynn a Feb. 23 deadline to reach out, or it would leak the data. If its threat goes unanswered, ShinyHunters also promised to send “several annoying (digital) problems” Wynn’s way.",
+      "To date, cybersecurity researchers have connected ShinyHunters to a string of recent high-profile online leaks and data breaches."
+    ]
+  }
+}

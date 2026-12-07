@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/veikkaus-fate-debated-with-potential-valuation-of-45-billion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/veikkaus-fate-debated-with-potential-valuation-of-45-billion-2026/data.json",
+  "title": "Veikkaus fate debated with potential valuation of €4.5 billion — CryptoCasinoMedia",
+  "description": "Multple private firms have expressed interest in acquiring parts of the Veikkaus business in Finland, Jari Vähänen told Yle last week.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/04/veikkaus-sign-with-snow-alamy-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/veikkaus-fate-debated-with-potential-valuation-of-45-billion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Veikkaus fate debated with potential valuation of €4.5 billion",
+        "description": "Multple private firms have expressed interest in acquiring parts of the Veikkaus business in Finland, Jari Vähänen told Yle last week.",
+        "datePublished": "2026-05-29T11:04:54Z",
+        "dateModified": "2026-05-29T11:04:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/veikkaus-fate-debated-with-potential-valuation-of-45-billion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/04/veikkaus-sign-with-snow-alamy-scaled.jpg?v=3",
+          "caption": "Veikkaus fate debated with potential valuation of €4.5 billion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Finnish state-owned company could be valued in the billions following the transition to a licensed market regime on 1 July 2027. It has sparked renewed debate over the potential partial or full sale of Veikkaus. Veikkaus, which has for decades channelled profits into public coffers, will lose its exclusive rights to online casino games and sports betting under the new licensing system. This has prompted political parties and industry observers to reconsider its future ownership and role. The company has split into two businesses to prepare for the upcoming liberalisation, with the seperately operated online business actively restructing to ensure it can compete against other private operators that will flood the licensed market. A recent survey by the Finnish national broadcaster broadcaster Yle , highlighted a fragmented political outlook regarding the sale of Veikkaus, as opposition parties such as the Social Democratic Party (SDP) and the Centre Party expressed interest in selling Veikkaus. SDP Party Secretary Mikkel Näkkäläjärvi remarked that “the state has in this situation no particular strategic interest in owning a gaming company”, emphasising that any sale decision would largely depend on whether the proceeds could be better used for economic or public benefit. Similarly, Mika Lintilä of the Centre Party suggested that Veikkaus was “no longer a strategic company for the state in the same way as before”.",
+        "dateline": "2026-05-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Finnish state-owned company could be valued in the billions following the transition to a licensed market regime on 1 July 2027. It has sparked renewed debate over the potential partial or full sale of Veikkaus."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Veikkaus, which has for decades channelled profits into public coffers, will lose its exclusive rights to online casino games and sports betting under the new licensing system. This has prompted political parties and industry observers to reconsider its future ownership and role."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Veikkaus fate debated with potential valuation of €4.5 billion",
+            "item": "https://cryptocasinomedia.com/press-releases/veikkaus-fate-debated-with-potential-valuation-of-45-billion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24795728",
+    "slug": "veikkaus-fate-debated-with-potential-valuation-of-45-billion-2026",
+    "title": "Veikkaus fate debated with potential valuation of €4.5 billion",
+    "publishedAt": "2026-05-29T11:04:54Z",
+    "modifiedAt": "2026-05-29T11:04:54Z",
+    "dateline": "2026-05-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/veikkaus-could-worth-4-5-billion-says-consultant-operators-fate-debated/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/04/veikkaus-sign-with-snow-alamy-scaled.jpg?v=3",
+    "excerpt": "Multple private firms have expressed interest in acquiring parts of the Veikkaus business in Finland, Jari Vähänen told Yle last week.",
+    "lede": "The Finnish state-owned company could be valued in the billions following the transition to a licensed market regime on 1 July 2027. It has sparked renewed debate over the potential partial or full sale of Veikkaus.",
+    "body": [
+      "The Finnish state-owned company could be valued in the billions following the transition to a licensed market regime on 1 July 2027. It has sparked renewed debate over the potential partial or full sale of Veikkaus.",
+      "Veikkaus, which has for decades channelled profits into public coffers, will lose its exclusive rights to online casino games and sports betting under the new licensing system. This has prompted political parties and industry observers to reconsider its future ownership and role.",
+      "The company has split into two businesses to prepare for the upcoming liberalisation, with the seperately operated online business actively restructing to ensure it can compete against other private operators that will flood the licensed market.",
+      "A recent survey by the Finnish national broadcaster broadcaster Yle , highlighted a fragmented political outlook regarding the sale of Veikkaus, as opposition parties such as the Social Democratic Party (SDP) and the Centre Party expressed interest in selling Veikkaus.",
+      "SDP Party Secretary Mikkel Näkkäläjärvi remarked that “the state has in this situation no particular strategic interest in owning a gaming company”, emphasising that any sale decision would largely depend on whether the proceeds could be better used for economic or public benefit.",
+      "Similarly, Mika Lintilä of the Centre Party suggested that Veikkaus was “no longer a strategic company for the state in the same way as before”."
+    ]
+  }
+}

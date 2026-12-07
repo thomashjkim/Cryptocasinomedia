@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-faces-scrutiny-over-ai-driven-promotional-targeting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-faces-scrutiny-over-ai-driven-promotional-targeting-2026/data.json",
+  "title": "DraftKings faces scrutiny over AI-driven promotional targeting — CryptoCasinoMedia",
+  "description": "A New York Times investigation says DraftKings developed a machine learning model to estimate which customers were most likely to continue gambling and lose money.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/992ec040-41b0-4b6e-a793-78278b64ecb6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-faces-scrutiny-over-ai-driven-promotional-targeting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings faces scrutiny over AI-driven promotional targeting",
+        "description": "A New York Times investigation says DraftKings developed a machine learning model to estimate which customers were most likely to continue gambling and lose money.",
+        "datePublished": "2026-09-22T22:30:29Z",
+        "dateModified": "2026-09-22T22:30:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-faces-scrutiny-over-ai-driven-promotional-targeting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/992ec040-41b0-4b6e-a793-78278b64ecb6.jpg?v=3",
+          "caption": "DraftKings faces scrutiny over AI-driven promotional targeting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A New York Times investigation says DraftKings developed a machine learning model to estimate which customers were most likely to continue gambling and lose money. U.S.- DraftKings is facing controversy in the US after reports allege that it developed a machine learning system to identify customers who were more likely to generate more gambling losses after receiving promotional offers. According to an investigation by The New York Times , the model was developed from customer betting data in 2023 and reportedly assessed factors including betting frequency, account balance and historical losses. The New York Times said customers were assigned scores estimating how much additional money they could generate through promotions. Jayden Butts, a former DraftKings data analyst who worked on testing the model, reportedly said the company wanted to direct free bets and bonuses towards customers expected to gamble and lose more. The investigation was based on interviews with more than 40 former DraftKings employees , as well as internal documents, Slack messages and betting data from tests involving customers. The company has rejected that characterisation, saying its promotions are “directed towards customers who demonstrate sustained, engaged use of our platform, not toward customers based on their losses.” The company’s Chief Responsible Gaming Officer, Lori Kalani , said DraftKings also considered technology to identify customers at risk of developing gambling problems, but abandoned those projects because it determined there was insufficient evidence that it was effective. DraftKings has acknowledged using AI to personalise promotional spending and said data analytics increased margins on promotion-driven sports wagers by 13 per cent last year.",
+        "dateline": "2026-09-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A New York Times investigation says DraftKings developed a machine learning model to estimate which customers were most likely to continue gambling and lose money."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- DraftKings is facing controversy in the US after reports allege that it developed a machine learning system to identify customers who were more likely to generate more gambling losses after receiving promotional offers. According to an investigation by The New York Times , the model was developed from customer betting data in 2023 and reportedly assessed factors including betting frequency, account balance and historical losses."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings faces scrutiny over AI-driven promotional targeting",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-faces-scrutiny-over-ai-driven-promotional-targeting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80767679",
+    "slug": "draftkings-faces-scrutiny-over-ai-driven-promotional-targeting-2026",
+    "title": "DraftKings faces scrutiny over AI-driven promotional targeting",
+    "publishedAt": "2026-09-22T22:30:29Z",
+    "modifiedAt": "2026-09-22T22:30:29Z",
+    "dateline": "2026-09-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/draftkings-faces-scrutiny-over-ai-driven-promotional-targeting",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/992ec040-41b0-4b6e-a793-78278b64ecb6.jpg?v=3",
+    "excerpt": "A New York Times investigation says DraftKings developed a machine learning model to estimate which customers were most likely to continue gambling and lose money.",
+    "lede": "A New York Times investigation says DraftKings developed a machine learning model to estimate which customers were most likely to continue gambling and lose money.",
+    "body": [
+      "A New York Times investigation says DraftKings developed a machine learning model to estimate which customers were most likely to continue gambling and lose money.",
+      "U.S.- DraftKings is facing controversy in the US after reports allege that it developed a machine learning system to identify customers who were more likely to generate more gambling losses after receiving promotional offers. According to an investigation by The New York Times , the model was developed from customer betting data in 2023 and reportedly assessed factors including betting frequency, account balance and historical losses.",
+      "The New York Times said customers were assigned scores estimating how much additional money they could generate through promotions. Jayden Butts, a former DraftKings data analyst who worked on testing the model, reportedly said the company wanted to direct free bets and bonuses towards customers expected to gamble and lose more.",
+      "The investigation was based on interviews with more than 40 former DraftKings employees , as well as internal documents, Slack messages and betting data from tests involving customers. The company has rejected that characterisation, saying its promotions are “directed towards customers who demonstrate sustained, engaged use of our platform, not toward customers based on their losses.”",
+      "The company’s Chief Responsible Gaming Officer, Lori Kalani , said DraftKings also considered technology to identify customers at risk of developing gambling problems, but abandoned those projects because it determined there was insufficient evidence that it was effective.",
+      "DraftKings has acknowledged using AI to personalise promotional spending and said data analytics increased margins on promotion-driven sports wagers by 13 per cent last year."
+    ]
+  }
+}

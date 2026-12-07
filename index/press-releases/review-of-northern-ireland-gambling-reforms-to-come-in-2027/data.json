@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/review-of-northern-ireland-gambling-reforms-to-come-in-2027/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/review-of-northern-ireland-gambling-reforms-to-come-in-2027/data.json",
+  "title": "Review of Northern Ireland gambling reforms to come in 2027 — CryptoCasinoMedia",
+  "description": "A review will analyse the effectiveness of Northern Ireland’s Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 but further reforms are likely to be some way off.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/5f4d682a-172b-4837-b7e0-02dcb4a4f48e.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/review-of-northern-ireland-gambling-reforms-to-come-in-2027/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Review of Northern Ireland gambling reforms to come in 2027",
+        "description": "A review will analyse the effectiveness of Northern Ireland’s Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 but further reforms are likely to be some way off.",
+        "datePublished": "2026-10-07T21:29:59Z",
+        "dateModified": "2026-10-07T21:29:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/review-of-northern-ireland-gambling-reforms-to-come-in-2027/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/5f4d682a-172b-4837-b7e0-02dcb4a4f48e.jpg?v=3",
+          "caption": "Review of Northern Ireland gambling reforms to come in 2027",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A review will analyse the effectiveness of Northern Ireland’s Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 but further reforms are likely to be some way off. UK.- Communities Minister Gordon Lyons has said that a full review of Northern Ireland’s 2022 gambling reforms will be published next year. Answering a question in the Northern Ireland Assembly from Sinn Féin MLA Phillip McGuigan, the minister said the review will examine the effectiveness of the Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 with the aim of producing a detailed, evidence-led assessment that can help shape future policymaking. Lyons said he could not commit to additional reforms during the current mandate, pointing to the complexity of gambling regulation and the pace of change across the industry. He is to remain in office until May 2027. “It will be for a future Minister to determine the details of the gambling legislation that should be taken forward in the next mandate,” Lyons said. “I have, however, instructed my officials to continue to scope and gather evidence on the statutory protections that are already in place. “That will help identify deficiencies that may need to be addressed through a future reform Bill, while ensuring that existing protections are maximised in the interim. “It is very much a health issue as well. I commit to working with the Health Minister to ensure that we can do what needs to be done to tackle it, because it has a huge impact on people’s lives; on the education of our young people; and, certainly, on the physical and mental health of our population.”",
+        "dateline": "2026-10-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A review will analyse the effectiveness of Northern Ireland’s Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 but further reforms are likely to be some way off."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Communities Minister Gordon Lyons has said that a full review of Northern Ireland’s 2022 gambling reforms will be published next year. Answering a question in the Northern Ireland Assembly from Sinn Féin MLA Phillip McGuigan, the minister said the review will examine the effectiveness of the Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 with the aim of producing a detailed, evidence-led assessment that can help shape future policymaking."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Review of Northern Ireland gambling reforms to come in 2027",
+            "item": "https://cryptocasinomedia.com/press-releases/review-of-northern-ireland-gambling-reforms-to-come-in-2027/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22629114",
+    "slug": "review-of-northern-ireland-gambling-reforms-to-come-in-2027",
+    "title": "Review of Northern Ireland gambling reforms to come in 2027",
+    "publishedAt": "2026-10-07T21:29:59Z",
+    "modifiedAt": "2026-10-07T21:29:59Z",
+    "dateline": "2026-10-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/review-of-northern-ireland-gambling-reforms-to-come-in-2027",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/5f4d682a-172b-4837-b7e0-02dcb4a4f48e.jpg?v=3",
+    "excerpt": "A review will analyse the effectiveness of Northern Ireland’s Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 but further reforms are likely to be some way off.",
+    "lede": "A review will analyse the effectiveness of Northern Ireland’s Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 but further reforms are likely to be some way off.",
+    "body": [
+      "A review will analyse the effectiveness of Northern Ireland’s Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 but further reforms are likely to be some way off.",
+      "UK.- Communities Minister Gordon Lyons has said that a full review of Northern Ireland’s 2022 gambling reforms will be published next year. Answering a question in the Northern Ireland Assembly from Sinn Féin MLA Phillip McGuigan, the minister said the review will examine the effectiveness of the Betting, Gaming, Lotteries and Amusements (Amendment) Act 2022 with the aim of producing a detailed, evidence-led assessment that can help shape future policymaking.",
+      "Lyons said he could not commit to additional reforms during the current mandate, pointing to the complexity of gambling regulation and the pace of change across the industry. He is to remain in office until May 2027.",
+      "“It will be for a future Minister to determine the details of the gambling legislation that should be taken forward in the next mandate,” Lyons said. “I have, however, instructed my officials to continue to scope and gather evidence on the statutory protections that are already in place.",
+      "“That will help identify deficiencies that may need to be addressed through a future reform Bill, while ensuring that existing protections are maximised in the interim.",
+      "“It is very much a health issue as well. I commit to working with the Health Minister to ensure that we can do what needs to be done to tackle it, because it has a huge impact on people’s lives; on the education of our young people; and, certainly, on the physical and mental health of our population.”"
+    ]
+  }
+}

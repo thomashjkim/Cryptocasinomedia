@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/data.json",
+  "title": "EGT officially opens its new office in Rome — CryptoCasinoMedia",
+  "description": "The Italy office also has an area for EGT Digital’s online solutions, and the company says its VLT games run on more than 1,000 machines.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/Italy_Office_Opening_Focus_Gaming_News_1200x800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EGT officially opens its new office in Rome",
+        "description": "The Italy office also has an area for EGT Digital’s online solutions, and the company says its VLT games run on more than 1,000 machines.",
+        "datePublished": "2026-11-11T10:57:31Z",
+        "dateModified": "2026-11-11T10:57:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/Italy_Office_Opening_Focus_Gaming_News_1200x800.jpg?v=3",
+          "caption": "EGT officially opens its new office in Rome",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The Italy office also has an area for EGT Digital’s online solutions, and the company says its VLT games run on more than 1,000 machines. EGT has officially opened a new office in Rome, with a showroom for its slot cabinets and an area dedicated to EGT Digital’s online gaming solutions. The opening event on November 3 brought together operators, business partners and industry professionals. Director of EGT Italy Fabio Massimo Molinari described it as a sign of the company’s long-term commitment to the Italian market, where he said its VLT games run on more than 1,000 machines. Press release.- EGT officially opened its new office in Rome with a special event on November 3 , bringing together representatives of prominent operators, business partners, and industry professionals. Located on Via Salaria, one of Rome’s historic consular roads, the new office features a showroom displaying EGT’s latest slot cabinets , as well as a dedicated area presenting EGT Digital’s online gaming solutions . Guests had the opportunity to explore the products and connect with industry peers in a relaxed atmosphere. The highlight of the evening was the official ribbon-cutting, followed by a brief speech from Fabio Massimo Molinari, Director of EGT Italy . He said: “I would like to thank all of you who are here with us tonight to celebrate this milestone for the local team of EGT. Italy has always been one of the most demanding and innovative gaming markets in the world, and one of the first to be regulated. For us, it is an environment that encourages us to learn, evolve, and demonstrate our capabilities. Opening our office in Rome is a clear statement of EGT’s long-term commitment to the Italian gaming sector . Our company already maintains a significant presence in the VLT segment, where our games run on more than 1,000 machines across approximately 500 venues throughout nearly every Italian region, with titles like Shining Crown and Burning Hot being widely recognised by domestic players. EGT is also a preferred supplier of casino equipment, with products installed in some of the country’s premium gaming halls. In the igaming sector, EGT Digital’s content continues to gain momentum and is currently available on numerous leading online casino websites. The company’s igaming platform is also expected to go live soon, enabling operators to offer players an enhanced gaming experience. I believe that these strong market positions, combined with our proven omnichannel approach and our team of ambitious and dedicated professionals, will be the key to growing alongside our partners in the country.”",
+        "dateline": "2026-11-11 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Italy office also has an area for EGT Digital’s online solutions, and the company says its VLT games run on more than 1,000 machines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EGT has officially opened a new office in Rome, with a showroom for its slot cabinets and an area dedicated to EGT Digital’s online gaming solutions. The opening event on November 3 brought together operators, business partners and industry professionals. Director of EGT Italy Fabio Massimo Molinari described it as a sign of the company’s long-term commitment to the Italian market, where he said its VLT games run on more than 1,000 machines."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EGT officially opens its new office in Rome",
+            "item": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65531364",
+    "slug": "egt-officially-opens-its-new-office-in-rome-2026",
+    "title": "EGT officially opens its new office in Rome",
+    "publishedAt": "2026-11-11T10:57:31Z",
+    "modifiedAt": "2026-11-11T10:57:31Z",
+    "dateline": "2026-11-11 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/egt-opens-rome-office-italy",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/Italy_Office_Opening_Focus_Gaming_News_1200x800.jpg?v=3",
+    "excerpt": "The Italy office also has an area for EGT Digital’s online solutions, and the company says its VLT games run on more than 1,000 machines.",
+    "lede": "The Italy office also has an area for EGT Digital’s online solutions, and the company says its VLT games run on more than 1,000 machines.",
+    "body": [
+      "The Italy office also has an area for EGT Digital’s online solutions, and the company says its VLT games run on more than 1,000 machines.",
+      "EGT has officially opened a new office in Rome, with a showroom for its slot cabinets and an area dedicated to EGT Digital’s online gaming solutions. The opening event on November 3 brought together operators, business partners and industry professionals. Director of EGT Italy Fabio Massimo Molinari described it as a sign of the company’s long-term commitment to the Italian market, where he said its VLT games run on more than 1,000 machines.",
+      "Press release.- EGT officially opened its new office in Rome with a special event on November 3 , bringing together representatives of prominent operators, business partners, and industry professionals.",
+      "Located on Via Salaria, one of Rome’s historic consular roads, the new office features a showroom displaying EGT’s latest slot cabinets , as well as a dedicated area presenting EGT Digital’s online gaming solutions . Guests had the opportunity to explore the products and connect with industry peers in a relaxed atmosphere.",
+      "The highlight of the evening was the official ribbon-cutting, followed by a brief speech from Fabio Massimo Molinari, Director of EGT Italy . He said: “I would like to thank all of you who are here with us tonight to celebrate this milestone for the local team of EGT. Italy has always been one of the most demanding and innovative gaming markets in the world, and one of the first to be regulated. For us, it is an environment that encourages us to learn, evolve, and demonstrate our capabilities. Opening our office in Rome is a clear statement of EGT’s long-term commitment to the Italian gaming sector . Our company already maintains a significant presence in the VLT segment, where our games run on more than 1,000 machines across approximately 500 venues throughout nearly every Italian region, with titles like Shining Crown and Burning Hot being widely recognised by domestic players. EGT is also a preferred supplier of casino equipment, with products installed in some of the country’s premium gaming halls.",
+      "In the igaming sector, EGT Digital’s content continues to gain momentum and is currently available on numerous leading online casino websites. The company’s igaming platform is also expected to go live soon, enabling operators to offer players an enhanced gaming experience. I believe that these strong market positions, combined with our proven omnichannel approach and our team of ambitious and dedicated professionals, will be the key to growing alongside our partners in the country.”"
+    ]
+  }
+}

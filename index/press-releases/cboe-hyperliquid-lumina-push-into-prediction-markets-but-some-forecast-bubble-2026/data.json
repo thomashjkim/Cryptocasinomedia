@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cboe-hyperliquid-lumina-push-into-prediction-markets-but-some-forecast-bubble-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cboe-hyperliquid-lumina-push-into-prediction-markets-but-some-forecast-bubble-2026/data.json",
+  "title": "Cboe, Hyperliquid, Lumina Push Into Prediction Markets, But Some Forecast Bubble Will Burst — CryptoCasinoMedia",
+  "description": "Another day, another wave of news around companies forging their own paths into prediction markets. Optimism around the future of PMs, though, is matched with a healthy dose of pessimism. The prediction markets land grab marches on, with new reports of multipl",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/bubble_unsplash_braedon_mcleod_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cboe-hyperliquid-lumina-push-into-prediction-markets-but-some-forecast-bubble-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cboe, Hyperliquid, Lumina Push Into Prediction Markets, But Some Forecast Bubble Will Burst",
+        "description": "Another day, another wave of news around companies forging their own paths into prediction markets. Optimism around the future of PMs, though, is matched with a healthy dose of pessimism. The prediction markets land grab marches on, with new reports of multipl",
+        "datePublished": "2026-02-03T18:44:07Z",
+        "dateModified": "2026-02-03T18:44:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cboe-hyperliquid-lumina-push-into-prediction-markets-but-some-forecast-bubble-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/bubble_unsplash_braedon_mcleod_1200.jpg?v=3",
+          "caption": "Cboe, Hyperliquid, Lumina Push Into Prediction Markets, But Some Forecast Bubble Will Burst",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Another day, another wave of news around companies forging their own paths into prediction markets. Optimism around the future of PMs, though, is matched with a healthy dose of pessimism. The prediction markets land grab marches on, with new reports of multiple companies making moves into the space. The massive investment in the rising asset class, though, begs the question: Will the bubble burst? This week’s news has derivatives exchange Cboe exploring a relaunch of “yes/no” contracts; decentralized crypto exchange Hyperliquid announcing it will support “outcome trading”; and prediction markets startup Lumina Markets on the recruiting trail in preparation for launch. Cboe is in early talks with brokerages about offering “all-or-nothing” options contracts that, like prediction markets, settle at either 0 or 100. While the Wall Street Journal writes the move would put Cboe in direct competition with the likes of Kalshi and Polymarket, the company has no plans to get into sports. Instead, it will stay in its lane of financial markets. This won’t be Cboe’s first go-round with such contracts. In 2008, the company launched binary call options tied to the S&P 500. That was before prediction markets exploded in popularity, and the offering fell flat.",
+        "dateline": "2026-02-03 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Another day, another wave of news around companies forging their own paths into prediction markets. Optimism around the future of PMs, though, is matched with a healthy dose of pessimism."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The prediction markets land grab marches on, with new reports of multiple companies making moves into the space. The massive investment in the rising asset class, though, begs the question: Will the bubble burst?"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cboe, Hyperliquid, Lumina Push Into Prediction Markets, But Some Forecast Bubble Will Burst",
+            "item": "https://cryptocasinomedia.com/press-releases/cboe-hyperliquid-lumina-push-into-prediction-markets-but-some-forecast-bubble-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3472405",
+    "slug": "cboe-hyperliquid-lumina-push-into-prediction-markets-but-some-forecast-bubble-2026",
+    "title": "Cboe, Hyperliquid, Lumina Push Into Prediction Markets, But Some Forecast Bubble Will Burst",
+    "publishedAt": "2026-02-03T18:44:07Z",
+    "modifiedAt": "2026-02-03T18:44:07Z",
+    "dateline": "2026-02-03 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/108699/cboe-hyperliquid-lumina-prediction-markets-some-forecast-bubble-will-burst",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/bubble_unsplash_braedon_mcleod_1200.jpg?v=3",
+    "excerpt": "Another day, another wave of news around companies forging their own paths into prediction markets. Optimism around the future of PMs, though, is matched with a healthy dose of pessimism. The prediction markets land grab marches on, with new reports of multipl",
+    "lede": "Another day, another wave of news around companies forging their own paths into prediction markets. Optimism around the future of PMs, though, is matched with a healthy dose of pessimism.",
+    "body": [
+      "Another day, another wave of news around companies forging their own paths into prediction markets. Optimism around the future of PMs, though, is matched with a healthy dose of pessimism.",
+      "The prediction markets land grab marches on, with new reports of multiple companies making moves into the space. The massive investment in the rising asset class, though, begs the question: Will the bubble burst?",
+      "This week’s news has derivatives exchange Cboe exploring a relaunch of “yes/no” contracts; decentralized crypto exchange Hyperliquid announcing it will support “outcome trading”; and prediction markets startup Lumina Markets on the recruiting trail in preparation for launch.",
+      "Cboe is in early talks with brokerages about offering “all-or-nothing” options contracts that, like prediction markets, settle at either 0 or 100.",
+      "While the Wall Street Journal writes the move would put Cboe in direct competition with the likes of Kalshi and Polymarket, the company has no plans to get into sports. Instead, it will stay in its lane of financial markets.",
+      "This won’t be Cboe’s first go-round with such contracts. In 2008, the company launched binary call options tied to the S&P 500. That was before prediction markets exploded in popularity, and the offering fell flat."
+    ]
+  }
+}

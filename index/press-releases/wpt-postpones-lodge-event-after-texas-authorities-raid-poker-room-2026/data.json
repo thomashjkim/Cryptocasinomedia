@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wpt-postpones-lodge-event-after-texas-authorities-raid-poker-room-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wpt-postpones-lodge-event-after-texas-authorities-raid-poker-room-2026/data.json",
+  "title": "WPT Postpones Lodge Event After Texas Authorities Raid Poker Room — CryptoCasinoMedia",
+  "description": "The World Poker Tour has postponed an event at The Lodge Card Club after a police raid at the Texas poker room, with authorities yet to explain the reason for the enforcement action. The World Poker Tour has postponed a scheduled event at The Lodge Card Club i",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/poker-chips-cards-texas-poker-117314.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wpt-postpones-lodge-event-after-texas-authorities-raid-poker-room-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "WPT Postpones Lodge Event After Texas Authorities Raid Poker Room",
+        "description": "The World Poker Tour has postponed an event at The Lodge Card Club after a police raid at the Texas poker room, with authorities yet to explain the reason for the enforcement action. The World Poker Tour has postponed a scheduled event at The Lodge Card Club i",
+        "datePublished": "2026-03-12T12:48:14Z",
+        "dateModified": "2026-03-12T12:48:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wpt-postpones-lodge-event-after-texas-authorities-raid-poker-room-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/poker-chips-cards-texas-poker-117314.jpg?v=3",
+          "caption": "WPT Postpones Lodge Event After Texas Authorities Raid Poker Room",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The World Poker Tour has postponed an event at The Lodge Card Club after a police raid at the Texas poker room, with authorities yet to explain the reason for the enforcement action. The World Poker Tour has postponed a scheduled event at The Lodge Card Club in Texas after state authorities raided the venue earlier this week. The WPT Wildcard: Wacky Weekend of Poker, scheduled for March 13–15 at the Round Rock poker room near Austin, was postponed following the enforcement action. Earlier this week, officials from the Texas Alcoholic Beverage Commission (TABC) and state police raided The Lodge Card Club, one of the largest poker rooms in Texas. Poker professionals Doug Polk, Andrew Neeme, and Brad Owen co-own the club. The three players are among the most recognizable figures in modern poker streaming and YouTube. Reports indicate the raid occurred roughly 16 hours after the conclusion of the Lodge Championship Series main event, which had just wrapped at the venue. Players present during the enforcement action were reportedly instructed to leave the premises and take their chips with them, with the understanding that they could cash them out once the club reopened. Users on Reddit have speculated on the reasons for the raid. Some pointed to possible issues related to the venue’s liquor license or age restrictions, while others suggested the investigation may involve matters beyond alcohol regulation. Authorities have not publicly explained the reason for the raid.",
+        "dateline": "2026-03-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The World Poker Tour has postponed an event at The Lodge Card Club after a police raid at the Texas poker room, with authorities yet to explain the reason for the enforcement action."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The World Poker Tour has postponed a scheduled event at The Lodge Card Club in Texas after state authorities raided the venue earlier this week. The WPT Wildcard: Wacky Weekend of Poker, scheduled for March 13–15 at the Round Rock poker room near Austin, was postponed following the enforcement action."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "WPT Postpones Lodge Event After Texas Authorities Raid Poker Room",
+            "item": "https://cryptocasinomedia.com/press-releases/wpt-postpones-lodge-event-after-texas-authorities-raid-poker-room-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60356904",
+    "slug": "wpt-postpones-lodge-event-after-texas-authorities-raid-poker-room-2026",
+    "title": "WPT Postpones Lodge Event After Texas Authorities Raid Poker Room",
+    "publishedAt": "2026-03-12T12:48:14Z",
+    "modifiedAt": "2026-03-12T12:48:14Z",
+    "dateline": "2026-03-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/117311/wpt-postpones-lodge-event-texas-raid",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/poker-chips-cards-texas-poker-117314.jpg?v=3",
+    "excerpt": "The World Poker Tour has postponed an event at The Lodge Card Club after a police raid at the Texas poker room, with authorities yet to explain the reason for the enforcement action. The World Poker Tour has postponed a scheduled event at The Lodge Card Club i",
+    "lede": "The World Poker Tour has postponed an event at The Lodge Card Club after a police raid at the Texas poker room, with authorities yet to explain the reason for the enforcement action.",
+    "body": [
+      "The World Poker Tour has postponed an event at The Lodge Card Club after a police raid at the Texas poker room, with authorities yet to explain the reason for the enforcement action.",
+      "The World Poker Tour has postponed a scheduled event at The Lodge Card Club in Texas after state authorities raided the venue earlier this week. The WPT Wildcard: Wacky Weekend of Poker, scheduled for March 13–15 at the Round Rock poker room near Austin, was postponed following the enforcement action.",
+      "Earlier this week, officials from the Texas Alcoholic Beverage Commission (TABC) and state police raided The Lodge Card Club, one of the largest poker rooms in Texas. Poker professionals Doug Polk, Andrew Neeme, and Brad Owen co-own the club. The three players are among the most recognizable figures in modern poker streaming and YouTube.",
+      "Reports indicate the raid occurred roughly 16 hours after the conclusion of the Lodge Championship Series main event, which had just wrapped at the venue.",
+      "Players present during the enforcement action were reportedly instructed to leave the premises and take their chips with them, with the understanding that they could cash them out once the club reopened.",
+      "Users on Reddit have speculated on the reasons for the raid. Some pointed to possible issues related to the venue’s liquor license or age restrictions, while others suggested the investigation may involve matters beyond alcohol regulation. Authorities have not publicly explained the reason for the raid."
+    ]
+  }
+}

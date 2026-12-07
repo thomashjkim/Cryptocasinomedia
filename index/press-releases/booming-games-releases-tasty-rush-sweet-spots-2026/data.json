@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/data.json",
+  "title": "Booming Games releases Tasty Rush Sweet Spots — CryptoCasinoMedia",
+  "description": "Booming Games has launched Tasty Rush Sweet Spots, a 7×7 grid slot featuring cluster pays and a maximum win potential of 5,000x.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Booming-Games-Tasty-Rush-Sweet-Spots.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Booming Games releases Tasty Rush Sweet Spots",
+        "description": "Booming Games has launched Tasty Rush Sweet Spots, a 7×7 grid slot featuring cluster pays and a maximum win potential of 5,000x.",
+        "datePublished": "2026-09-17T10:40:35Z",
+        "dateModified": "2026-09-17T10:40:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Booming-Games-Tasty-Rush-Sweet-Spots.jpg?v=3",
+          "caption": "Booming Games releases Tasty Rush Sweet Spots",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Booming Games has launched Tasty Rush Sweet Spots, a 7×7 grid slot featuring cluster pays and a maximum win potential of 5,000x. Press release.- Booming Games has today (September 17) launched Tasty Rush Sweet Spots , the latest addition to its popular series of Tasty games. It boasts a 7×7 grid with cluster pays and a maximum win potential of 5,000x. On the cascading reels, wins are achieved by getting five or more symbols in a cluster. These symbols are then removed, replaced by Sweet Spots, while a win multiplier is added every time another winning symbol lands in the same spin. Starting at x2, each win doubles the multiplier up to a maximum of x128. In the base game, Scatter symbols are collected into the Sweet Boost pot, with three or more triggering free spins. During free spins, Sweet Spot multipliers remain active throughout the bonus to build bigger multipliers. At any time, players can purchase the Bonus, which is guaranteed to trigger the Bonus feature. free spins can also be bought for 100x the bet amount. The Boost+ feature can also be activated during the base game, increasing both the bet amount by +25 per cent and the chance of triggering the Bonus feature. Craig Asling , director of Games at Booming Games , said: “Tasty Rush Sweet Spots provides the perfect adventure for any player seeking high-stakes, cascading wins. Sweet Spots and multipliers provide an exciting experience for players, and we’re confident this latest addition to our collection will build on the success of our previous Tasty games.”",
+        "dateline": "2026-09-17 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Booming Games has launched Tasty Rush Sweet Spots, a 7×7 grid slot featuring cluster pays and a maximum win potential of 5,000x."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Booming Games has today (September 17) launched Tasty Rush Sweet Spots , the latest addition to its popular series of Tasty games. It boasts a 7×7 grid with cluster pays and a maximum win potential of 5,000x."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Booming Games releases Tasty Rush Sweet Spots",
+            "item": "https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55784918",
+    "slug": "booming-games-releases-tasty-rush-sweet-spots-2026",
+    "title": "Booming Games releases Tasty Rush Sweet Spots",
+    "publishedAt": "2026-09-17T10:40:35Z",
+    "modifiedAt": "2026-09-17T10:40:35Z",
+    "dateline": "2026-09-17 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/booming-games-releases-tasty-rush-sweet-spots",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Booming-Games-Tasty-Rush-Sweet-Spots.jpg?v=3",
+    "excerpt": "Booming Games has launched Tasty Rush Sweet Spots, a 7×7 grid slot featuring cluster pays and a maximum win potential of 5,000x.",
+    "lede": "Booming Games has launched Tasty Rush Sweet Spots, a 7×7 grid slot featuring cluster pays and a maximum win potential of 5,000x.",
+    "body": [
+      "Booming Games has launched Tasty Rush Sweet Spots, a 7×7 grid slot featuring cluster pays and a maximum win potential of 5,000x.",
+      "Press release.- Booming Games has today (September 17) launched Tasty Rush Sweet Spots , the latest addition to its popular series of Tasty games. It boasts a 7×7 grid with cluster pays and a maximum win potential of 5,000x.",
+      "On the cascading reels, wins are achieved by getting five or more symbols in a cluster. These symbols are then removed, replaced by Sweet Spots, while a win multiplier is added every time another winning symbol lands in the same spin. Starting at x2, each win doubles the multiplier up to a maximum of x128.",
+      "In the base game, Scatter symbols are collected into the Sweet Boost pot, with three or more triggering free spins. During free spins, Sweet Spot multipliers remain active throughout the bonus to build bigger multipliers.",
+      "At any time, players can purchase the Bonus, which is guaranteed to trigger the Bonus feature. free spins can also be bought for 100x the bet amount. The Boost+ feature can also be activated during the base game, increasing both the bet amount by +25 per cent and the chance of triggering the Bonus feature.",
+      "Craig Asling , director of Games at Booming Games , said: “Tasty Rush Sweet Spots provides the perfect adventure for any player seeking high-stakes, cascading wins. Sweet Spots and multipliers provide an exciting experience for players, and we’re confident this latest addition to our collection will build on the success of our previous Tasty games.”"
+    ]
+  }
+}

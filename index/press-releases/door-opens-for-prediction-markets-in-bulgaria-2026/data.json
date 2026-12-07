@@ -1,0 +1,175 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/door-opens-for-prediction-markets-in-bulgaria-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/door-opens-for-prediction-markets-in-bulgaria-2026/data.json",
+  "title": "Door opens for prediction markets in Bulgaria — CryptoCasinoMedia",
+  "description": "Prediction markets look set to rival traditional betting in Bulgaria, with the first deal to launch such an offer locally now officially a fact. Local online operator inbet has entered into an agreement with Predikto, a B2B predictions infrastructure supplier,",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/01/open-door-digital.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/door-opens-for-prediction-markets-in-bulgaria-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Door opens for prediction markets in Bulgaria",
+        "description": "Prediction markets look set to rival traditional betting in Bulgaria, with the first deal to launch such an offer locally now officially a fact. Local online operator inbet has entered into an agreement with Predikto, a B2B predictions infrastructure supplier,",
+        "datePublished": "2026-08-17T09:15:00Z",
+        "dateModified": "2026-08-17T09:15:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/door-opens-for-prediction-markets-in-bulgaria-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/01/open-door-digital.jpg?v=3",
+          "caption": "Door opens for prediction markets in Bulgaria",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Prediction markets look set to rival traditional betting in Bulgaria, with the first deal to launch such an offer locally now officially a fact. Local online operator inbet has entered into an agreement with Predikto , a B2B predictions infrastructure supplier, to leverage its tech stack and power its own proprietary platform that allows for betting on random events. The integration will bring customers in Bulgaria new real-time betting opportunities, powered by dynamic and event-driven mechanics, with Predikto providing inbet with the underlying technology, pricing and risk-management capabilities needed to deliver real-time data feeds and event-based betting products at scale. The offer will operate within the scope of inbet’s active online licence under Bulgaria’s gambling framework. While the exact nature of the events on offer is still unclear, SBC News understands that this will be the first instance of a predictions-like platform being launched on Bulgarian soil by an operator regulated by the local authority. Overall, inbet’s delivery of such a product proves that there is a licensing route for anyone looking to launch a Polymarket -style platform in the Eastern European country, which so far has remained relatively untapped in terms of similar offers. Bulgaria’s Gambling Act already includes an existing statutory category that lists “games with betting on random events and betting related to knowledge of facts” as a licensable online offer – with this now happening in practice through inbet and Predikto. However, applicants still need to be mainly licensed as a gambling operator that happens to offer event contracts rather than going for a specific prediction markets licence, as a separate route does not currently exist. The reception to predictions has been a little more frosty in Europe than in the US – though it’s not been all fun and games in the latter either as various state regulators are involved in litigation with Kalshi , Polymarket, or both. Many European countries have restricted access unless predictions platforms gain regulatory approval – which generally requires them to gain the same license as traditional gambling companies. Gibraltar is the only territory in Europe that offers a standalone prediction markets regulatory framework, launched earlier this year . ADI Predictstreet – official predictions partner of the FIFA World Cup – is the only platform currently licensed under the new provisions, while WagerWire has been approved in principle but is yet to be fully licensed by Gibraltar authorities.",
+        "dateline": "2026-08-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets look set to rival traditional betting in Bulgaria, with the first deal to launch such an offer locally now officially a fact. Local online operator inbet has entered into an agreement with Predikto , a B2B predictions infrastructure supplier, to leverage its tech stack and power its own proprietary platform that allows for betting on random events. The integration will bring customers in Bulgaria new real-time betting opportunities, powered by dynamic and event-driven mechanics, with Predikto providing inbet with the underlying technology, pricing and risk-management capabilities needed to deliver real-time data feeds and event-based betting products at scale. The offer will operate within the scope of inbet’s active online licence under Bulgaria’s gambling framework. While the exact nature of the events on offer is still unclear, SBC News understands that this will be the first instance of a predictions-like platform being launched on Bulgarian soil by an operator regulated by the local authority. Overall, inbet’s delivery of such a product proves that there is a licensing route for anyone looking to launch a Polymarket -style platform in the Eastern European country, which so far has remained relatively untapped in terms of similar offers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bulgaria’s Gambling Act already includes an existing statutory category that lists “games with betting on random events and betting related to knowledge of facts” as a licensable online offer – with this now happening in practice through inbet and Predikto. However, applicants still need to be mainly licensed as a gambling operator that happens to offer event contracts rather than going for a specific prediction markets licence, as a separate route does not currently exist."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Door opens for prediction markets in Bulgaria",
+            "item": "https://cryptocasinomedia.com/press-releases/door-opens-for-prediction-markets-in-bulgaria-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49349216",
+    "slug": "door-opens-for-prediction-markets-in-bulgaria-2026",
+    "title": "Door opens for prediction markets in Bulgaria",
+    "publishedAt": "2026-08-17T09:15:00Z",
+    "modifiedAt": "2026-08-17T09:15:00Z",
+    "dateline": "2026-08-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/17/bulgaria-prediction-markets/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/01/open-door-digital.jpg?v=3",
+    "excerpt": "Prediction markets look set to rival traditional betting in Bulgaria, with the first deal to launch such an offer locally now officially a fact. Local online operator inbet has entered into an agreement with Predikto, a B2B predictions infrastructure supplier,",
+    "lede": "Prediction markets look set to rival traditional betting in Bulgaria, with the first deal to launch such an offer locally now officially a fact. Local online operator inbet has entered into an agreement with Predikto , a B2B predictions infrastructure supplier, to leverage its tech stack and power its own proprietary platform that allows for betting on random events. The integration will bring customers in Bulgaria new real-time betting opportunities, powered by dynamic and event-driven mechanics, with Predikto providing inbet with the underlying technology, pricing and risk-management capabilities needed to deliver real-time data feeds and event-based betting products at scale. The offer will operate within the scope of inbet’s active online licence under Bulgaria’s gambling framework. While the exact nature of the events on offer is still unclear, SBC News understands that this will be the first instance of a predictions-like platform being launched on Bulgarian soil by an operator regulated by the local authority. Overall, inbet’s delivery of such a product proves that there is a licensing route for anyone looking to launch a Polymarket -style platform in the Eastern European country, which so far has remained relatively untapped in terms of similar offers.",
+    "body": [
+      "Prediction markets look set to rival traditional betting in Bulgaria, with the first deal to launch such an offer locally now officially a fact. Local online operator inbet has entered into an agreement with Predikto , a B2B predictions infrastructure supplier, to leverage its tech stack and power its own proprietary platform that allows for betting on random events. The integration will bring customers in Bulgaria new real-time betting opportunities, powered by dynamic and event-driven mechanics, with Predikto providing inbet with the underlying technology, pricing and risk-management capabilities needed to deliver real-time data feeds and event-based betting products at scale. The offer will operate within the scope of inbet’s active online licence under Bulgaria’s gambling framework. While the exact nature of the events on offer is still unclear, SBC News understands that this will be the first instance of a predictions-like platform being launched on Bulgarian soil by an operator regulated by the local authority. Overall, inbet’s delivery of such a product proves that there is a licensing route for anyone looking to launch a Polymarket -style platform in the Eastern European country, which so far has remained relatively untapped in terms of similar offers.",
+      "Bulgaria’s Gambling Act already includes an existing statutory category that lists “games with betting on random events and betting related to knowledge of facts” as a licensable online offer – with this now happening in practice through inbet and Predikto. However, applicants still need to be mainly licensed as a gambling operator that happens to offer event contracts rather than going for a specific prediction markets licence, as a separate route does not currently exist.",
+      "The reception to predictions has been a little more frosty in Europe than in the US – though it’s not been all fun and games in the latter either as various state regulators are involved in litigation with Kalshi , Polymarket, or both. Many European countries have restricted access unless predictions platforms gain regulatory approval – which generally requires them to gain the same license as traditional gambling companies. Gibraltar is the only territory in Europe that offers a standalone prediction markets regulatory framework, launched earlier this year . ADI Predictstreet – official predictions partner of the FIFA World Cup – is the only platform currently licensed under the new provisions, while WagerWire has been approved in principle but is yet to be fully licensed by Gibraltar authorities."
+    ]
+  }
+}

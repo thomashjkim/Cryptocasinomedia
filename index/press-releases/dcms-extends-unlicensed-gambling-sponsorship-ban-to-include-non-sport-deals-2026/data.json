@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dcms-extends-unlicensed-gambling-sponsorship-ban-to-include-non-sport-deals-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dcms-extends-unlicensed-gambling-sponsorship-ban-to-include-non-sport-deals-2026/data.json",
+  "title": "DCMS extends unlicensed gambling sponsorship ban to include non-sport deals — CryptoCasinoMedia",
+  "description": "White-label agreements appear to be safe from the ban, however, as a second consultation gets under way.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/sporlab-mtw7quh8na0-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dcms-extends-unlicensed-gambling-sponsorship-ban-to-include-non-sport-deals-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DCMS extends unlicensed gambling sponsorship ban to include non-sport deals",
+        "description": "White-label agreements appear to be safe from the ban, however, as a second consultation gets under way.",
+        "datePublished": "2026-07-16T10:53:58Z",
+        "dateModified": "2026-07-16T10:53:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dcms-extends-unlicensed-gambling-sponsorship-ban-to-include-non-sport-deals-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/sporlab-mtw7quh8na0-unsplash-scaled.jpg?v=3",
+          "caption": "DCMS extends unlicensed gambling sponsorship ban to include non-sport deals",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The UK government is seeking to ban sponsorship and advertising by unlicensed gambling operators in the UK, which would extend to including non-sport deals. In a Wednesday announcement the Department for Culture, Media and Sport (DCMS) confirmed a second consultation was in motion, following an initial review in February . But in its latest update the department said it would seek to enforce a ban by August 2027. The consultation outlined plans to use secondary legislation under the Gambling Act 2005 to criminalise the promotion of unlicensed gambling operators in Great Britain. This would affect any clubs, leagues, events, venues, or other parties involved in displaying such advertising or sponsorship. Notably, it looks like white-label partnerships will come out unscathed, as was suggested by legal experts earlier in the year. One lawyer told iGB in March that “the white label model isn’t affected by that because you have got someone who is legitimately taking money from British consumers in a compliant way”. The consultation sought input from a range of stakeholders, including those from within the professional sports world and the gambling industry.",
+        "dateline": "2026-07-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK government is seeking to ban sponsorship and advertising by unlicensed gambling operators in the UK, which would extend to including non-sport deals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a Wednesday announcement the Department for Culture, Media and Sport (DCMS) confirmed a second consultation was in motion, following an initial review in February . But in its latest update the department said it would seek to enforce a ban by August 2027."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DCMS extends unlicensed gambling sponsorship ban to include non-sport deals",
+            "item": "https://cryptocasinomedia.com/press-releases/dcms-extends-unlicensed-gambling-sponsorship-ban-to-include-non-sport-deals-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79998900",
+    "slug": "dcms-extends-unlicensed-gambling-sponsorship-ban-to-include-non-sport-deals-2026",
+    "title": "DCMS extends unlicensed gambling sponsorship ban to include non-sport deals",
+    "publishedAt": "2026-07-16T10:53:58Z",
+    "modifiedAt": "2026-07-16T10:53:58Z",
+    "dateline": "2026-07-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/dcms-ban-unlicensed-gambling-sponsorship-white-label-services-not-affected/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/sporlab-mtw7quh8na0-unsplash-scaled.jpg?v=3",
+    "excerpt": "White-label agreements appear to be safe from the ban, however, as a second consultation gets under way.",
+    "lede": "The UK government is seeking to ban sponsorship and advertising by unlicensed gambling operators in the UK, which would extend to including non-sport deals.",
+    "body": [
+      "The UK government is seeking to ban sponsorship and advertising by unlicensed gambling operators in the UK, which would extend to including non-sport deals.",
+      "In a Wednesday announcement the Department for Culture, Media and Sport (DCMS) confirmed a second consultation was in motion, following an initial review in February . But in its latest update the department said it would seek to enforce a ban by August 2027.",
+      "The consultation outlined plans to use secondary legislation under the Gambling Act 2005 to criminalise the promotion of unlicensed gambling operators in Great Britain. This would affect any clubs, leagues, events, venues, or other parties involved in displaying such advertising or sponsorship.",
+      "Notably, it looks like white-label partnerships will come out unscathed, as was suggested by legal experts earlier in the year.",
+      "One lawyer told iGB in March that “the white label model isn’t affected by that because you have got someone who is legitimately taking money from British consumers in a compliant way”.",
+      "The consultation sought input from a range of stakeholders, including those from within the professional sports world and the gambling industry."
+    ]
+  }
+}

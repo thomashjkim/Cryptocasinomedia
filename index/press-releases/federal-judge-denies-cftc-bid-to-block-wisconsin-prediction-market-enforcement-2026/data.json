@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/data.json",
+  "title": "Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement — CryptoCasinoMedia",
+  "description": "The court ruled that sports-event contracts are unlikely to constitute swaps and rejected CFTC’s federal preemption arguments. A federal judge in Wisconsin has denied the Commodity Futures Trading Commission’s (CFTC) request to block the state from enforcing i",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/federal-court-gavel-legal-ruling-prediction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement",
+        "description": "The court ruled that sports-event contracts are unlikely to constitute swaps and rejected CFTC’s federal preemption arguments. A federal judge in Wisconsin has denied the Commodity Futures Trading Commission’s (CFTC) request to block the state from enforcing i",
+        "datePublished": "2026-07-30T09:15:48Z",
+        "dateModified": "2026-07-30T09:15:48Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/federal-court-gavel-legal-ruling-prediction-.jpg?v=3",
+          "caption": "Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The court ruled that sports-event contracts are unlikely to constitute swaps and rejected CFTC’s federal preemption arguments. A federal judge in Wisconsin has denied the Commodity Futures Trading Commission’s (CFTC) request to block the state from enforcing its gambling laws against prediction market operators. The court rejected the regulator’s argument that federal commodities law preempts state gambling enforcement. In a July 28 decision, U.S. District Judge William Griesbach denied the CFTC’s motion for a preliminary injunction . The court found that the agency failed to demonstrate it was likely to succeed on the merits of its arguments. The ruling allows Wisconsin to continue pursuing enforcement actions against operators, including Kalshi, Coinbase, Robinhood, Polymarket and Crypto.com, while the federal litigation proceeds. The CFTC argued that sports-event contracts are “swaps” regulated exclusively under the Commodity Exchange Act (CEA). Thus, the agency argues the CEA preempts Wisconsin’s gambling laws. Judge Griesbach concluded the agency was unlikely to prevail on either point. He questioned whether the contracts qualify as swaps under the CEA and found that the CFTC’s interpretation stretched the statute beyond Congress’s intent.",
+        "dateline": "2026-07-30 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The court ruled that sports-event contracts are unlikely to constitute swaps and rejected CFTC’s federal preemption arguments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A federal judge in Wisconsin has denied the Commodity Futures Trading Commission’s (CFTC) request to block the state from enforcing its gambling laws against prediction market operators. The court rejected the regulator’s argument that federal commodities law preempts state gambling enforcement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement",
+            "item": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70757261",
+    "slug": "federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026",
+    "title": "Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement",
+    "publishedAt": "2026-07-30T09:15:48Z",
+    "modifiedAt": "2026-07-30T09:15:48Z",
+    "dateline": "2026-07-30 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/179752/cftc-setback-wisconsin-prediction-market-case",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/federal-court-gavel-legal-ruling-prediction-.jpg?v=3",
+    "excerpt": "The court ruled that sports-event contracts are unlikely to constitute swaps and rejected CFTC’s federal preemption arguments. A federal judge in Wisconsin has denied the Commodity Futures Trading Commission’s (CFTC) request to block the state from enforcing i",
+    "lede": "The court ruled that sports-event contracts are unlikely to constitute swaps and rejected CFTC’s federal preemption arguments.",
+    "body": [
+      "The court ruled that sports-event contracts are unlikely to constitute swaps and rejected CFTC’s federal preemption arguments.",
+      "A federal judge in Wisconsin has denied the Commodity Futures Trading Commission’s (CFTC) request to block the state from enforcing its gambling laws against prediction market operators. The court rejected the regulator’s argument that federal commodities law preempts state gambling enforcement.",
+      "In a July 28 decision, U.S. District Judge William Griesbach denied the CFTC’s motion for a preliminary injunction . The court found that the agency failed to demonstrate it was likely to succeed on the merits of its arguments.",
+      "The ruling allows Wisconsin to continue pursuing enforcement actions against operators, including Kalshi, Coinbase, Robinhood, Polymarket and Crypto.com, while the federal litigation proceeds.",
+      "The CFTC argued that sports-event contracts are “swaps” regulated exclusively under the Commodity Exchange Act (CEA). Thus, the agency argues the CEA preempts Wisconsin’s gambling laws.",
+      "Judge Griesbach concluded the agency was unlikely to prevail on either point. He questioned whether the contracts qualify as swaps under the CEA and found that the CFTC’s interpretation stretched the statute beyond Congress’s intent."
+    ]
+  }
+}

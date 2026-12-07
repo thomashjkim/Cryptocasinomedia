@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-lawmakers-demand-mlb-betting-changes-after-bryce-harper-fanduel-video-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-lawmakers-demand-mlb-betting-changes-after-bryce-harper-fanduel-video-2026/data.json",
+  "title": "US Lawmakers Demand MLB Betting Changes After Bryce Harper FanDuel Video — CryptoCasinoMedia",
+  "description": "Three legislators want a ban on personalized marketing to VIP customers. Three members of Congress are pressing MLB and the baseball players’ union to tighten sportsbook promotion policies following the controversy surrounding a personalized Bryce Harper video",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/mlb-baseball-stadium-betting-policy-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-lawmakers-demand-mlb-betting-changes-after-bryce-harper-fanduel-video-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US Lawmakers Demand MLB Betting Changes After Bryce Harper FanDuel Video",
+        "description": "Three legislators want a ban on personalized marketing to VIP customers. Three members of Congress are pressing MLB and the baseball players’ union to tighten sportsbook promotion policies following the controversy surrounding a personalized Bryce Harper video",
+        "datePublished": "2026-08-11T13:29:53Z",
+        "dateModified": "2026-08-11T13:29:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-lawmakers-demand-mlb-betting-changes-after-bryce-harper-fanduel-video-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/mlb-baseball-stadium-betting-policy-.jpg?v=3",
+          "caption": "US Lawmakers Demand MLB Betting Changes After Bryce Harper FanDuel Video",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Three legislators want a ban on personalized marketing to VIP customers. Three members of Congress are pressing MLB and the baseball players’ union to tighten sportsbook promotion policies following the controversy surrounding a personalized Bryce Harper video sent to a FanDuel VIP customer with a gambling addiction. Sen. Richard Blumenthal (D-CT) and Reps. Paul Tonko (D-NY) and Valerie Foushee (D-NY) sent a letter on Aug. 10 to MLB Commissioner Rob Manfred and MLB Players Association (MLBPA) Interim Executive Director Bruce Meyer , calling for an end to policies they say enabled the promotion. “We write to demand an end to the MLB and MLBPA policies that enabled this type of predatory promotion,” the lawmakers wrote. The letter requests that MLB and the MLBPA answer these five questions by Aug. 24: The letter comes after a 2024 video featuring Harper surfaced in the media last month. FanDuel sent a VIP customer named Terry Thompson , who, according to the letter, had lost more than $1.5 million on the platform, a personalized video in which Harper thanked him for his support.",
+        "dateline": "2026-08-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "FanDuel",
+            "sameAs": "https://www.fanduel.com/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three legislators want a ban on personalized marketing to VIP customers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three members of Congress are pressing MLB and the baseball players’ union to tighten sportsbook promotion policies following the controversy surrounding a personalized Bryce Harper video sent to a FanDuel VIP customer with a gambling addiction."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US Lawmakers Demand MLB Betting Changes After Bryce Harper FanDuel Video",
+            "item": "https://cryptocasinomedia.com/press-releases/us-lawmakers-demand-mlb-betting-changes-after-bryce-harper-fanduel-video-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40423697",
+    "slug": "us-lawmakers-demand-mlb-betting-changes-after-bryce-harper-fanduel-video-2026",
+    "title": "US Lawmakers Demand MLB Betting Changes After Bryce Harper FanDuel Video",
+    "publishedAt": "2026-08-11T13:29:53Z",
+    "modifiedAt": "2026-08-11T13:29:53Z",
+    "dateline": "2026-08-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/185488/lawmakers-letter-mlb-betting-changes-bryce-harper",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/mlb-baseball-stadium-betting-policy-.jpg?v=3",
+    "excerpt": "Three legislators want a ban on personalized marketing to VIP customers. Three members of Congress are pressing MLB and the baseball players’ union to tighten sportsbook promotion policies following the controversy surrounding a personalized Bryce Harper video",
+    "lede": "Three legislators want a ban on personalized marketing to VIP customers.",
+    "body": [
+      "Three legislators want a ban on personalized marketing to VIP customers.",
+      "Three members of Congress are pressing MLB and the baseball players’ union to tighten sportsbook promotion policies following the controversy surrounding a personalized Bryce Harper video sent to a FanDuel VIP customer with a gambling addiction.",
+      "Sen. Richard Blumenthal (D-CT) and Reps. Paul Tonko (D-NY) and Valerie Foushee (D-NY) sent a letter on Aug. 10 to MLB Commissioner Rob Manfred and MLB Players Association (MLBPA) Interim Executive Director Bruce Meyer , calling for an end to policies they say enabled the promotion.",
+      "“We write to demand an end to the MLB and MLBPA policies that enabled this type of predatory promotion,” the lawmakers wrote.",
+      "The letter requests that MLB and the MLBPA answer these five questions by Aug. 24:",
+      "The letter comes after a 2024 video featuring Harper surfaced in the media last month. FanDuel sent a VIP customer named Terry Thompson , who, according to the letter, had lost more than $1.5 million on the platform, a personalized video in which Harper thanked him for his support."
+    ]
+  }
+}

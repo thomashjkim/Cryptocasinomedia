@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-big-week-for-localised-gambling-partnerships-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-big-week-for-localised-gambling-partnerships-2026/data.json",
+  "title": "Sponsor Spotlight: Big week for localised gambling partnerships — CryptoCasinoMedia",
+  "description": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some huge deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight takes a look at a week congested ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Various-sports.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-big-week-for-localised-gambling-partnerships-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sponsor Spotlight: Big week for localised gambling partnerships",
+        "description": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some huge deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight takes a look at a week congested ",
+        "datePublished": "2026-09-04T14:44:37Z",
+        "dateModified": "2026-09-04T14:44:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-big-week-for-localised-gambling-partnerships-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Various-sports.jpg?v=3",
+          "caption": "Sponsor Spotlight: Big week for localised gambling partnerships",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some huge deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight takes a look at a week congested with carefully targeted partnerships that aim to push local fan engagement to the next level. Welsh online bookmaker DragonBet has announced a new partnership with Cardiff Rugby , one of the four professional Welsh rugby union teams. The club is a household name in global rugby union, having been founded all the way back in 1876. In fact, 2026 marks a massive milestone for the club as it enters the field celebrating its 150th season. With DragonBet basing its corporate identity on Welsh national pride, it is only fitting that the operator teams up with Cardiff Rugby to celebrate this historic achievement. The DragoBet logo will adore the collar of Cardiff Rugby’s throughout the 2026/27 season. Football in the UK continues to pique the interest of gambling firms, now even more so in the lower leagues given that the Premier League ’s voluntary ban on front-of-shirt gambling sponsors is in motion.",
+        "dateline": "2026-09-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some huge deals, which will be seen by millions of sports fans around the world."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This edition of Sponsor Spotlight takes a look at a week congested with carefully targeted partnerships that aim to push local fan engagement to the next level."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sponsor Spotlight: Big week for localised gambling partnerships",
+            "item": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-big-week-for-localised-gambling-partnerships-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64782394",
+    "slug": "sponsor-spotlight-big-week-for-localised-gambling-partnerships-2026",
+    "title": "Sponsor Spotlight: Big week for localised gambling partnerships",
+    "publishedAt": "2026-09-04T14:44:37Z",
+    "modifiedAt": "2026-09-04T14:44:37Z",
+    "dateline": "2026-09-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/04/sponsor-spotlight-sbc-3/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Various-sports.jpg?v=3",
+    "excerpt": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some huge deals, which will be seen by millions of sports fans around the world. This edition of Sponsor Spotlight takes a look at a week congested ",
+    "lede": "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some huge deals, which will be seen by millions of sports fans around the world.",
+    "body": [
+      "Sports sponsorships in the global betting and gaming industry never sleep. This week alone has already produced some huge deals, which will be seen by millions of sports fans around the world.",
+      "This edition of Sponsor Spotlight takes a look at a week congested with carefully targeted partnerships that aim to push local fan engagement to the next level.",
+      "Welsh online bookmaker DragonBet has announced a new partnership with Cardiff Rugby , one of the four professional Welsh rugby union teams. The club is a household name in global rugby union, having been founded all the way back in 1876.",
+      "In fact, 2026 marks a massive milestone for the club as it enters the field celebrating its 150th season. With DragonBet basing its corporate identity on Welsh national pride, it is only fitting that the operator teams up with Cardiff Rugby to celebrate this historic achievement.",
+      "The DragoBet logo will adore the collar of Cardiff Rugby’s throughout the 2026/27 season.",
+      "Football in the UK continues to pique the interest of gambling firms, now even more so in the lower leagues given that the Premier League ’s voluntary ban on front-of-shirt gambling sponsors is in motion."
+    ]
+  }
+}

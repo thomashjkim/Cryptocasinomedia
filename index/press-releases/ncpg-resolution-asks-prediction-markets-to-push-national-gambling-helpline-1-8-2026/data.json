@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ncpg-resolution-asks-prediction-markets-to-push-national-gambling-helpline-1-8-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ncpg-resolution-asks-prediction-markets-to-push-national-gambling-helpline-1-8-2026/data.json",
+  "title": "NCPG Resolution Asks Prediction Markets to Push National Gambling Helpline, 1-800-MY-RESET — CryptoCasinoMedia",
+  "description": "Maintaining its neutrality on legal gambling, the NCPG says prediction markets bear the same level of responsibility as regulated sports betting companies. A resolution issued by the National Council on Problem Gambling’s (NCPG) Board of Directors is asking US",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/nordwood-themes-q8U1YgBaRQk-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ncpg-resolution-asks-prediction-markets-to-push-national-gambling-helpline-1-8-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NCPG Resolution Asks Prediction Markets to Push National Gambling Helpline, 1-800-MY-RESET",
+        "description": "Maintaining its neutrality on legal gambling, the NCPG says prediction markets bear the same level of responsibility as regulated sports betting companies. A resolution issued by the National Council on Problem Gambling’s (NCPG) Board of Directors is asking US",
+        "datePublished": "2026-02-17T12:53:17Z",
+        "dateModified": "2026-02-17T12:53:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ncpg-resolution-asks-prediction-markets-to-push-national-gambling-helpline-1-8-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/nordwood-themes-q8U1YgBaRQk-unsplash-scaled.jpg?v=3",
+          "caption": "NCPG Resolution Asks Prediction Markets to Push National Gambling Helpline, 1-800-MY-RESET",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Maintaining its neutrality on legal gambling, the NCPG says prediction markets bear the same level of responsibility as regulated sports betting companies. A resolution issued by the National Council on Problem Gambling’s (NCPG) Board of Directors is asking US-facing prediction markets to promote 1-800-MY-RESET, the National Problem Gambling Helpline. The resolution, dated Feb. 9 , notes the similarities between event contracts and sports betting and argues they pose the same consumer risks. Given that likeness, the Board urges “all Prediction Market Operators serving U.S. consumers” to add “clear, prominent, and ongoing promotion” of the helpline to marketing materials and on-platform experiences “comparable to practices in regulated mobile sports betting.” In an email, an NCPG spokesperson told Gambling Insider the council has “a responsibility to promote measures that can help reduce the risk of harm. Prediction markets have expanded rapidly, particularly in sports-related offerings, and without responsible gambling safeguards. Our research indicates that prediction markets carry substantially similar levels of risk as traditional betting platforms. There are 20 million Americans who report experiencing at least one indicator of problematic gambling behavior many times in the past year, and we will continue working to provide education and awareness to help prevent that number from going up. We are calling on prediction market operators to promote access to help through 1-800-MY-RESET as a critical baseline responsibility.”",
+        "dateline": "2026-02-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Maintaining its neutrality on legal gambling, the NCPG says prediction markets bear the same level of responsibility as regulated sports betting companies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A resolution issued by the National Council on Problem Gambling’s (NCPG) Board of Directors is asking US-facing prediction markets to promote 1-800-MY-RESET, the National Problem Gambling Helpline."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NCPG Resolution Asks Prediction Markets to Push National Gambling Helpline, 1-800-MY-RESET",
+            "item": "https://cryptocasinomedia.com/press-releases/ncpg-resolution-asks-prediction-markets-to-push-national-gambling-helpline-1-8-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45037012",
+    "slug": "ncpg-resolution-asks-prediction-markets-to-push-national-gambling-helpline-1-8-2026",
+    "title": "NCPG Resolution Asks Prediction Markets to Push National Gambling Helpline, 1-800-MY-RESET",
+    "publishedAt": "2026-02-17T12:53:17Z",
+    "modifiedAt": "2026-02-17T12:53:17Z",
+    "dateline": "2026-02-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/112125/ncpg-resolution-asks-prediction-markets-to-push-national-gambling-helpline-1-800-my-reset",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/nordwood-themes-q8U1YgBaRQk-unsplash-scaled.jpg?v=3",
+    "excerpt": "Maintaining its neutrality on legal gambling, the NCPG says prediction markets bear the same level of responsibility as regulated sports betting companies. A resolution issued by the National Council on Problem Gambling’s (NCPG) Board of Directors is asking US",
+    "lede": "Maintaining its neutrality on legal gambling, the NCPG says prediction markets bear the same level of responsibility as regulated sports betting companies.",
+    "body": [
+      "Maintaining its neutrality on legal gambling, the NCPG says prediction markets bear the same level of responsibility as regulated sports betting companies.",
+      "A resolution issued by the National Council on Problem Gambling’s (NCPG) Board of Directors is asking US-facing prediction markets to promote 1-800-MY-RESET, the National Problem Gambling Helpline.",
+      "The resolution, dated Feb. 9 , notes the similarities between event contracts and sports betting and argues they pose the same consumer risks. Given that likeness, the Board urges “all Prediction Market Operators serving U.S. consumers” to add “clear, prominent, and ongoing promotion” of the helpline to marketing materials and on-platform experiences “comparable to practices in regulated mobile sports betting.”",
+      "In an email, an NCPG spokesperson told Gambling Insider the council has “a responsibility to promote measures that can help reduce the risk of harm.",
+      "Prediction markets have expanded rapidly, particularly in sports-related offerings, and without responsible gambling safeguards. Our research indicates that prediction markets carry substantially similar levels of risk as traditional betting platforms. There are 20 million Americans who report experiencing at least one indicator of problematic gambling behavior many times in the past year, and we will continue working to provide education and awareness to help prevent that number from going up.",
+      "We are calling on prediction market operators to promote access to help through 1-800-MY-RESET as a critical baseline responsibility.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/axom-gaming-and-888africa-capitalising-on-africas-greatest-opportunities-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/axom-gaming-and-888africa-capitalising-on-africas-greatest-opportunities-2026/data.json",
+  "title": "Axom Gaming and 888AFRICA: capitalising on Africa’s greatest opportunities — CryptoCasinoMedia",
+  "description": "We often hear of ‘the next big thing’ within iGaming. This often delivers a scramble for prime geographical position as numerous entities race for frontline positioning. In recent times, Africa has found itself at the centre of such a race. Axom Gaming is main",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Axom-Gaming-888AFRICA-Africa.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/axom-gaming-and-888africa-capitalising-on-africas-greatest-opportunities-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Axom Gaming and 888AFRICA: capitalising on Africa’s greatest opportunities",
+        "description": "We often hear of ‘the next big thing’ within iGaming. This often delivers a scramble for prime geographical position as numerous entities race for frontline positioning. In recent times, Africa has found itself at the centre of such a race. Axom Gaming is main",
+        "datePublished": "2026-09-14T09:00:00Z",
+        "dateModified": "2026-09-14T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/axom-gaming-and-888africa-capitalising-on-africas-greatest-opportunities-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Axom-Gaming-888AFRICA-Africa.jpg?v=3",
+          "caption": "Axom Gaming and 888AFRICA: capitalising on Africa’s greatest opportunities",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "We often hear of ‘the next big thing’ within iGaming. This often delivers a scramble for prime geographical position as numerous entities race for frontline positioning. In recent times, Africa has found itself at the centre of such a race. Axom Gaming is maintaining its quest for growth across the continent courtesy of what was billed as a ‘major partnership agreement’ with multi-market operator 888AFRICA , which has also found itself at the centre of acquisitive interest from GiG. In the following roundtable, Axom Gaming CRM consultant, Ali Craxton , and 888AFRICA Head of CRM, Kat Tarasenkova , discuss the reasonings behind the alliance, the performance witnessed thus far, how the unity will allow each party to achieve its ambitions across the region and much more. Ali Craxton : It really started from a good fit between what 888Africa was trying to achieve and where we knew we could add value. We already had direct experience in a number of the African markets that 888Africa is operating in and looking to grow across, as well as experience with some of the game types that are particularly important in those markets, including crash games such as Aviator. That meant we understood both the opportunity and some of the nuances of player behaviour in those markets from the outset. One of the most important things for us was not to turn up and simply throw AI at the problem. We spent a lot of time understanding 888Africa’s business, their customers, the existing CRM setup and where they felt the biggest opportunities were. There were some really in-depth discussions around different customer types, player behaviour and the strategy they wanted to pursue. From there, the partnership became very practical. We aligned clearly on the strategy, particularly around maximising net lifetime revenue, made the integration as easy as possible and got to market quickly. That meant 888Africa could start seeing evidence of the value before making a much bigger long-term commitment.",
+        "dateline": "2026-09-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We often hear of ‘the next big thing’ within iGaming. This often delivers a scramble for prime geographical position as numerous entities race for frontline positioning. In recent times, Africa has found itself at the centre of such a race."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Axom Gaming is maintaining its quest for growth across the continent courtesy of what was billed as a ‘major partnership agreement’ with multi-market operator 888AFRICA , which has also found itself at the centre of acquisitive interest from GiG."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Axom Gaming and 888AFRICA: capitalising on Africa’s greatest opportunities",
+            "item": "https://cryptocasinomedia.com/press-releases/axom-gaming-and-888africa-capitalising-on-africas-greatest-opportunities-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56289707",
+    "slug": "axom-gaming-and-888africa-capitalising-on-africas-greatest-opportunities-2026",
+    "title": "Axom Gaming and 888AFRICA: capitalising on Africa’s greatest opportunities",
+    "publishedAt": "2026-09-14T09:00:00Z",
+    "modifiedAt": "2026-09-14T09:00:00Z",
+    "dateline": "2026-09-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/09/14/axom-gaming-888africa/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Axom-Gaming-888AFRICA-Africa.jpg?v=3",
+    "excerpt": "We often hear of ‘the next big thing’ within iGaming. This often delivers a scramble for prime geographical position as numerous entities race for frontline positioning. In recent times, Africa has found itself at the centre of such a race. Axom Gaming is main",
+    "lede": "We often hear of ‘the next big thing’ within iGaming. This often delivers a scramble for prime geographical position as numerous entities race for frontline positioning. In recent times, Africa has found itself at the centre of such a race.",
+    "body": [
+      "We often hear of ‘the next big thing’ within iGaming. This often delivers a scramble for prime geographical position as numerous entities race for frontline positioning. In recent times, Africa has found itself at the centre of such a race.",
+      "Axom Gaming is maintaining its quest for growth across the continent courtesy of what was billed as a ‘major partnership agreement’ with multi-market operator 888AFRICA , which has also found itself at the centre of acquisitive interest from GiG.",
+      "In the following roundtable, Axom Gaming CRM consultant, Ali Craxton , and 888AFRICA Head of CRM, Kat Tarasenkova , discuss the reasonings behind the alliance, the performance witnessed thus far, how the unity will allow each party to achieve its ambitions across the region and much more.",
+      "Ali Craxton : It really started from a good fit between what 888Africa was trying to achieve and where we knew we could add value. We already had direct experience in a number of the African markets that 888Africa is operating in and looking to grow across, as well as experience with some of the game types that are particularly important in those markets, including crash games such as Aviator.",
+      "That meant we understood both the opportunity and some of the nuances of player behaviour in those markets from the outset. One of the most important things for us was not to turn up and simply throw AI at the problem. We spent a lot of time understanding 888Africa’s business, their customers, the existing CRM setup and where they felt the biggest opportunities were.",
+      "There were some really in-depth discussions around different customer types, player behaviour and the strategy they wanted to pursue. From there, the partnership became very practical. We aligned clearly on the strategy, particularly around maximising net lifetime revenue, made the integration as easy as possible and got to market quickly. That meant 888Africa could start seeing evidence of the value before making a much bigger long-term commitment."
+    ]
+  }
+}

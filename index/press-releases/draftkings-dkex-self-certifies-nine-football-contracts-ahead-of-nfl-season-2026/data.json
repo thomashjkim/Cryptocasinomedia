@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-dkex-self-certifies-nine-football-contracts-ahead-of-nfl-season-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-dkex-self-certifies-nine-football-contracts-ahead-of-nfl-season-2026/data.json",
+  "title": "DraftKings’ DKeX Self-Certifies Nine Football Contracts Ahead of NFL Season — CryptoCasinoMedia",
+  "description": "The filings, which cover spreads, totals, player props and other football markets, come days after the exchange self-certified its own combo products. DraftKings is preparing for football season with a major expansion of its prediction market offerings, as its",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/draftkings-nfl-football-prediction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-dkex-self-certifies-nine-football-contracts-ahead-of-nfl-season-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings’ DKeX Self-Certifies Nine Football Contracts Ahead of NFL Season",
+        "description": "The filings, which cover spreads, totals, player props and other football markets, come days after the exchange self-certified its own combo products. DraftKings is preparing for football season with a major expansion of its prediction market offerings, as its",
+        "datePublished": "2026-08-11T16:45:20Z",
+        "dateModified": "2026-08-11T16:45:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-dkex-self-certifies-nine-football-contracts-ahead-of-nfl-season-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/draftkings-nfl-football-prediction-.jpg?v=3",
+          "caption": "DraftKings’ DKeX Self-Certifies Nine Football Contracts Ahead of NFL Season",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The filings, which cover spreads, totals, player props and other football markets, come days after the exchange self-certified its own combo products. DraftKings is preparing for football season with a major expansion of its prediction market offerings, as its in-house Railbird Exchange has self-certified nine categories of football event contracts days after filing its COMBOS product. Railbird Exchange, which operates as DKeX , submitted the product certifications to the Commodity Futures Trading Commission (CFTC) on Aug. 10. The filings cover markets resembling much of a mobile sportsbook’s football offerings. Those include game winners, spreads, totals, player and team statistics, game-level statistics, in-game achievements, player-versus-player performance, season awards and outright outcomes. The contracts are set to become certified Aug. 12 and can be listed for trading thereafter. On the company’s Q2 earnings call last week, CEO Jason Robins said DraftKings expects its prediction market business to accelerate significantly during football season . He anticipates the NFL season bringing “millions and millions of customers” to the exchange, making this year’s season “by far our biggest.” DraftKings’ prediction market business has grown rapidly, with annualized volume increasing from $2.3 billion in April to $11 billion in July. Robins said more than 600,000 customers have used the product this year and that adoption has “far surpassed our expectations.”",
+        "dateline": "2026-08-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The filings, which cover spreads, totals, player props and other football markets, come days after the exchange self-certified its own combo products."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings is preparing for football season with a major expansion of its prediction market offerings, as its in-house Railbird Exchange has self-certified nine categories of football event contracts days after filing its COMBOS product."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings’ DKeX Self-Certifies Nine Football Contracts Ahead of NFL Season",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-dkex-self-certifies-nine-football-contracts-ahead-of-nfl-season-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31190784",
+    "slug": "draftkings-dkex-self-certifies-nine-football-contracts-ahead-of-nfl-season-2026",
+    "title": "DraftKings’ DKeX Self-Certifies Nine Football Contracts Ahead of NFL Season",
+    "publishedAt": "2026-08-11T16:45:20Z",
+    "modifiedAt": "2026-08-11T16:45:20Z",
+    "dateline": "2026-08-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/185525/draftkings-dkex-football-contracts-nfl-season",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/draftkings-nfl-football-prediction-.jpg?v=3",
+    "excerpt": "The filings, which cover spreads, totals, player props and other football markets, come days after the exchange self-certified its own combo products. DraftKings is preparing for football season with a major expansion of its prediction market offerings, as its",
+    "lede": "The filings, which cover spreads, totals, player props and other football markets, come days after the exchange self-certified its own combo products.",
+    "body": [
+      "The filings, which cover spreads, totals, player props and other football markets, come days after the exchange self-certified its own combo products.",
+      "DraftKings is preparing for football season with a major expansion of its prediction market offerings, as its in-house Railbird Exchange has self-certified nine categories of football event contracts days after filing its COMBOS product.",
+      "Railbird Exchange, which operates as DKeX , submitted the product certifications to the Commodity Futures Trading Commission (CFTC) on Aug. 10.",
+      "The filings cover markets resembling much of a mobile sportsbook’s football offerings. Those include game winners, spreads, totals, player and team statistics, game-level statistics, in-game achievements, player-versus-player performance, season awards and outright outcomes. The contracts are set to become certified Aug. 12 and can be listed for trading thereafter.",
+      "On the company’s Q2 earnings call last week, CEO Jason Robins said DraftKings expects its prediction market business to accelerate significantly during football season . He anticipates the NFL season bringing “millions and millions of customers” to the exchange, making this year’s season “by far our biggest.”",
+      "DraftKings’ prediction market business has grown rapidly, with annualized volume increasing from $2.3 billion in April to $11 billion in July. Robins said more than 600,000 customers have used the product this year and that adoption has “far surpassed our expectations.”"
+    ]
+  }
+}

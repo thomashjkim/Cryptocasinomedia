@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-courts-split-new-york-sues-kalshi-ig-buys-un-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-courts-split-new-york-sues-kalshi-ig-buys-un-2026/data.json",
+  "title": "Prediction Markets Weekly Roundup: Courts Split, New York Sues Kalshi, IG Buys Underdog — CryptoCasinoMedia",
+  "description": "Conflicting court rulings and a major acquisition underscored both the legal uncertainty and commercial momentum surrounding prediction markets. Prediction markets saw another eventful week as courts issued conflicting rulings on federal preemption, New York l",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/prediction-markets-court-battles-underdog-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-courts-split-new-york-sues-kalshi-ig-buys-un-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction Markets Weekly Roundup: Courts Split, New York Sues Kalshi, IG Buys Underdog",
+        "description": "Conflicting court rulings and a major acquisition underscored both the legal uncertainty and commercial momentum surrounding prediction markets. Prediction markets saw another eventful week as courts issued conflicting rulings on federal preemption, New York l",
+        "datePublished": "2026-07-31T15:08:27Z",
+        "dateModified": "2026-07-31T15:08:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-courts-split-new-york-sues-kalshi-ig-buys-un-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/prediction-markets-court-battles-underdog-.jpg?v=3",
+          "caption": "Prediction Markets Weekly Roundup: Courts Split, New York Sues Kalshi, IG Buys Underdog",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Conflicting court rulings and a major acquisition underscored both the legal uncertainty and commercial momentum surrounding prediction markets. Prediction markets saw another eventful week as courts issued conflicting rulings on federal preemption, New York launched a lawsuit against Kalshi, and IG Group agreed to acquire Underdog. Additionally, Robinhood and Coinbase reported continued growth in prediction markets, while the Commodity Futures Trading Commission (CFTC) closed the public comment period on its proposed event contract rule. The CFTC recorded both a major courtroom victory and a significant defeat. In Minnesota , U.S. District Judge Katherine Menendez granted the CFTC’s request for a preliminary injunction. The order prevents the state from enforcing its prediction market ban, which is set to take effect on Aug. 1. The court concluded that some event contracts likely qualify as “swaps” under the Commodity Exchange Act (CEA) and therefore fall within the CFTC’s “exclusive jurisdiction.” Just one day later, however, U.S. District Judge William Griesbach denied the CFTC’s request for similar relief in Wisconsin . The court questioned whether sports-event contracts qualify as swaps under federal law and rejected the regulator’s argument that the CEA likely preempts Wisconsin’s gambling laws.",
+        "dateline": "2026-07-31 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Conflicting court rulings and a major acquisition underscored both the legal uncertainty and commercial momentum surrounding prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets saw another eventful week as courts issued conflicting rulings on federal preemption, New York launched a lawsuit against Kalshi, and IG Group agreed to acquire Underdog. Additionally, Robinhood and Coinbase reported continued growth in prediction markets, while the Commodity Futures Trading Commission (CFTC) closed the public comment period on its proposed event contract rule."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction Markets Weekly Roundup: Courts Split, New York Sues Kalshi, IG Buys Underdog",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-courts-split-new-york-sues-kalshi-ig-buys-un-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74983961",
+    "slug": "prediction-markets-weekly-roundup-courts-split-new-york-sues-kalshi-ig-buys-un-2026",
+    "title": "Prediction Markets Weekly Roundup: Courts Split, New York Sues Kalshi, IG Buys Underdog",
+    "publishedAt": "2026-07-31T15:08:27Z",
+    "modifiedAt": "2026-07-31T15:08:27Z",
+    "dateline": "2026-07-31 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/180188/prediction-markets-weekly-roundup-lawsuits-underdog-earnings",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/prediction-markets-court-battles-underdog-.jpg?v=3",
+    "excerpt": "Conflicting court rulings and a major acquisition underscored both the legal uncertainty and commercial momentum surrounding prediction markets. Prediction markets saw another eventful week as courts issued conflicting rulings on federal preemption, New York l",
+    "lede": "Conflicting court rulings and a major acquisition underscored both the legal uncertainty and commercial momentum surrounding prediction markets.",
+    "body": [
+      "Conflicting court rulings and a major acquisition underscored both the legal uncertainty and commercial momentum surrounding prediction markets.",
+      "Prediction markets saw another eventful week as courts issued conflicting rulings on federal preemption, New York launched a lawsuit against Kalshi, and IG Group agreed to acquire Underdog. Additionally, Robinhood and Coinbase reported continued growth in prediction markets, while the Commodity Futures Trading Commission (CFTC) closed the public comment period on its proposed event contract rule.",
+      "The CFTC recorded both a major courtroom victory and a significant defeat.",
+      "In Minnesota , U.S. District Judge Katherine Menendez granted the CFTC’s request for a preliminary injunction. The order prevents the state from enforcing its prediction market ban, which is set to take effect on Aug. 1.",
+      "The court concluded that some event contracts likely qualify as “swaps” under the Commodity Exchange Act (CEA) and therefore fall within the CFTC’s “exclusive jurisdiction.”",
+      "Just one day later, however, U.S. District Judge William Griesbach denied the CFTC’s request for similar relief in Wisconsin . The court questioned whether sports-event contracts qualify as swaps under federal law and rejected the regulator’s argument that the CEA likely preempts Wisconsin’s gambling laws."
+    ]
+  }
+}

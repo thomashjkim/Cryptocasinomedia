@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/resolution-revolution-why-customer-service-must-move-beyond-containment-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/resolution-revolution-why-customer-service-must-move-beyond-containment-2026/data.json",
+  "title": "Resolution revolution: Why customer service must move beyond containment — CryptoCasinoMedia",
+  "description": "Too much customer-service automation is measured by whether an enquiry reaches a human rather than whether the customer’s problem is actually solved. Raphie founders Justin Heath and Alex Jones explain why genuine resolution – backed by specialist knowledge, o",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/blog-and-social.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/resolution-revolution-why-customer-service-must-move-beyond-containment-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Resolution revolution: Why customer service must move beyond containment",
+        "description": "Too much customer-service automation is measured by whether an enquiry reaches a human rather than whether the customer’s problem is actually solved. Raphie founders Justin Heath and Alex Jones explain why genuine resolution – backed by specialist knowledge, o",
+        "datePublished": "2026-09-25T11:22:29Z",
+        "dateModified": "2026-09-25T11:22:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/resolution-revolution-why-customer-service-must-move-beyond-containment-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/blog-and-social.png?v=3",
+          "caption": "Resolution revolution: Why customer service must move beyond containment",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The AI revolution should be ushering in a golden age for customer service. Instead of worrying about spending hours on hold when they need assistance, customers should now approach their service providers with confidence that an AI agent will be available around the clock, respond instantly and have all the information needed to resolve their enquiry. Too often, however, the reality falls short of that promise. To that customer requiring help, automation can appear designed to contain enquiries and keep them away from human agents rather than deliver genuine resolution. Yet should that disgruntled customer abandon their quest and just put up with their problem after yet again being coldly redirected to an overlong FAQs section, this unsatisfactory encounter may still be recorded as a success by the operator. That risks repeat contacts, customer churn and, in gambling, missed signs of financial distress or responsible gambling concerns, creating potential player protection and regulatory risks. New Jersey-headquartered Raphie has made true resolution and “accountable automation” central to its iGaming-specialist AI platform since it was founded as Conduet in 2019. The platform’s expertise is built on more than one million real industry interactions, enabling the technology to use industry knowledge and account context to establish what has happened and what action is required. “A big premise on which we have built Raphie is to completely avoid that situation where it feels as though you are talking to a robot that does not know what you are asking,” says co-founder and chief executive Justin Heath. The success of Raphie’s resolution-led approach is clear, with one US sportsbook client recording customer satisfaction scores above 90% among players being helped by its fully automated service. Results of that kind, together with Raphie’s industry expertise and the opportunity to help operators reduce costs without compromising service quality, now underpin an ambitious move into European markets.",
+        "dateline": "2026-09-25 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The AI revolution should be ushering in a golden age for customer service. Instead of worrying about spending hours on hold when they need assistance, customers should now approach their service providers with confidence that an AI agent will be available around the clock, respond instantly and have all the information needed to resolve their enquiry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To that customer requiring help, automation can appear designed to contain enquiries and keep them away from human agents rather than deliver genuine resolution. Yet should that disgruntled customer abandon their quest and just put up with their problem after yet again being coldly redirected to an overlong FAQs section, this unsatisfactory encounter may still be recorded as a success by the operator. That risks repeat contacts, customer churn and, in gambling, missed signs of financial distress or responsible gambling concerns, creating potential player protection and regulatory risks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Resolution revolution: Why customer service must move beyond containment",
+            "item": "https://cryptocasinomedia.com/press-releases/resolution-revolution-why-customer-service-must-move-beyond-containment-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57498877",
+    "slug": "resolution-revolution-why-customer-service-must-move-beyond-containment-2026",
+    "title": "Resolution revolution: Why customer service must move beyond containment",
+    "publishedAt": "2026-09-25T11:22:29Z",
+    "modifiedAt": "2026-09-25T11:22:29Z",
+    "dateline": "2026-09-25 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/tech-innovation/artificial-intelligence/raphie-ai-igaming-customer-service-resolution/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/blog-and-social.png?v=3",
+    "excerpt": "Too much customer-service automation is measured by whether an enquiry reaches a human rather than whether the customer’s problem is actually solved. Raphie founders Justin Heath and Alex Jones explain why genuine resolution – backed by specialist knowledge, o",
+    "lede": "The AI revolution should be ushering in a golden age for customer service. Instead of worrying about spending hours on hold when they need assistance, customers should now approach their service providers with confidence that an AI agent will be available around the clock, respond instantly and have all the information needed to resolve their enquiry.",
+    "body": [
+      "The AI revolution should be ushering in a golden age for customer service. Instead of worrying about spending hours on hold when they need assistance, customers should now approach their service providers with confidence that an AI agent will be available around the clock, respond instantly and have all the information needed to resolve their enquiry.",
+      "Too often, however, the reality falls short of that promise.",
+      "To that customer requiring help, automation can appear designed to contain enquiries and keep them away from human agents rather than deliver genuine resolution. Yet should that disgruntled customer abandon their quest and just put up with their problem after yet again being coldly redirected to an overlong FAQs section, this unsatisfactory encounter may still be recorded as a success by the operator. That risks repeat contacts, customer churn and, in gambling, missed signs of financial distress or responsible gambling concerns, creating potential player protection and regulatory risks.",
+      "New Jersey-headquartered Raphie has made true resolution and “accountable automation” central to its iGaming-specialist AI platform since it was founded as Conduet in 2019. The platform’s expertise is built on more than one million real industry interactions, enabling the technology to use industry knowledge and account context to establish what has happened and what action is required.",
+      "“A big premise on which we have built Raphie is to completely avoid that situation where it feels as though you are talking to a robot that does not know what you are asking,” says co-founder and chief executive Justin Heath.",
+      "The success of Raphie’s resolution-led approach is clear, with one US sportsbook client recording customer satisfaction scores above 90% among players being helped by its fully automated service. Results of that kind, together with Raphie’s industry expertise and the opportunity to help operators reduce costs without compromising service quality, now underpin an ambitious move into European markets."
+    ]
+  }
+}

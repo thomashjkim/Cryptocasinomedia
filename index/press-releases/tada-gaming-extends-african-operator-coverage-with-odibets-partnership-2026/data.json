@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-african-operator-coverage-with-odibets-partnership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-african-operator-coverage-with-odibets-partnership-2026/data.json",
+  "title": "TaDa Gaming extends African operator coverage with OdiBets partnership — CryptoCasinoMedia",
+  "description": "The partnership brings TaDa Gaming’s localised casino content to the Kenya-facing operator’s player base.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/TaDa-Gaming-Extends-African-Operator-Coverage-with-OdiBets-Partnership.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-african-operator-coverage-with-odibets-partnership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TaDa Gaming extends African operator coverage with OdiBets partnership",
+        "description": "The partnership brings TaDa Gaming’s localised casino content to the Kenya-facing operator’s player base.",
+        "datePublished": "2026-11-09T09:49:18Z",
+        "dateModified": "2026-11-09T09:49:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-african-operator-coverage-with-odibets-partnership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/TaDa-Gaming-Extends-African-Operator-Coverage-with-OdiBets-Partnership.jpg?v=3",
+          "caption": "TaDa Gaming extends African operator coverage with OdiBets partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The partnership brings TaDa Gaming’s localised casino content to the Kenya-facing operator’s player base. Press release.- TaDa Gaming has grown its distribution across African igaming markets through a new strategic partnership with Kenya-based powerhouse OdiBets . With the partnership now live, OdiBets players can access a selection of TaDa Gaming’s popular titles, including Fortune Gems 500, Fortune Garuda 500, Hit the Cash™ release Fortune Coins 2, Gold Mine Express and Jackpot Joker Fever. The line-up brings together proven player favourites and the distinctive game mechanics that are building TaDa Gaming’s reputation across Africa for immersive gaming and have led to its success in winning the SiGMA Africa Slot Newcomer of the Year award. TaDa Gaming ’s multi-market licencing and evolving glocalisation strategy enable it to deliver its tailored gaming content to OdiBets’ players, with each release expertly localised to suit the preferences, behaviours and regulatory requirements of individual jurisdictions. OdiBets was founded in 2017 with a focus on delivering accessible technology and responsible gaming. The Kenya-facing operator has established a leading presence in the competitive gaming market, giving its customers easy access to local and international sporting events through its app, mobile and online platforms.",
+        "dateline": "2026-11-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The partnership brings TaDa Gaming’s localised casino content to the Kenya-facing operator’s player base."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- TaDa Gaming has grown its distribution across African igaming markets through a new strategic partnership with Kenya-based powerhouse OdiBets ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TaDa Gaming extends African operator coverage with OdiBets partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/tada-gaming-extends-african-operator-coverage-with-odibets-partnership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59327115",
+    "slug": "tada-gaming-extends-african-operator-coverage-with-odibets-partnership-2026",
+    "title": "TaDa Gaming extends African operator coverage with OdiBets partnership",
+    "publishedAt": "2026-11-09T09:49:18Z",
+    "modifiedAt": "2026-11-09T09:49:18Z",
+    "dateline": "2026-11-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/tada-gaming-odibets-kenya-partnership",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/TaDa-Gaming-Extends-African-Operator-Coverage-with-OdiBets-Partnership.jpg?v=3",
+    "excerpt": "The partnership brings TaDa Gaming’s localised casino content to the Kenya-facing operator’s player base.",
+    "lede": "The partnership brings TaDa Gaming’s localised casino content to the Kenya-facing operator’s player base.",
+    "body": [
+      "The partnership brings TaDa Gaming’s localised casino content to the Kenya-facing operator’s player base.",
+      "Press release.- TaDa Gaming has grown its distribution across African igaming markets through a new strategic partnership with Kenya-based powerhouse OdiBets .",
+      "With the partnership now live, OdiBets players can access a selection of TaDa Gaming’s popular titles, including Fortune Gems 500, Fortune Garuda 500, Hit the Cash™ release Fortune Coins 2, Gold Mine Express and Jackpot Joker Fever.",
+      "The line-up brings together proven player favourites and the distinctive game mechanics that are building TaDa Gaming’s reputation across Africa for immersive gaming and have led to its success in winning the SiGMA Africa Slot Newcomer of the Year award.",
+      "TaDa Gaming ’s multi-market licencing and evolving glocalisation strategy enable it to deliver its tailored gaming content to OdiBets’ players, with each release expertly localised to suit the preferences, behaviours and regulatory requirements of individual jurisdictions.",
+      "OdiBets was founded in 2017 with a focus on delivering accessible technology and responsible gaming. The Kenya-facing operator has established a leading presence in the competitive gaming market, giving its customers easy access to local and international sporting events through its app, mobile and online platforms."
+    ]
+  }
+}

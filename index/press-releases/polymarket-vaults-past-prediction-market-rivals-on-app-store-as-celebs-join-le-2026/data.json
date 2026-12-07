@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-vaults-past-prediction-market-rivals-on-app-store-as-celebs-join-le-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-vaults-past-prediction-market-rivals-on-app-store-as-celebs-join-le-2026/data.json",
+  "title": "Polymarket vaults past prediction market rivals on App Store as celebs join Lebron in star-studded ad — CryptoCasinoMedia",
+  "description": "James’ move from DraftKings to Polymarket has resulted in a spike of app downloads, but has also drawn backlash from some RG advocates.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/dewek-jetahhhh-lebron-eli.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-vaults-past-prediction-market-rivals-on-app-store-as-celebs-join-le-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket vaults past prediction market rivals on App Store as celebs join Lebron in star-studded ad",
+        "description": "James’ move from DraftKings to Polymarket has resulted in a spike of app downloads, but has also drawn backlash from some RG advocates.",
+        "datePublished": "2026-09-10T00:02:53Z",
+        "dateModified": "2026-09-10T00:02:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-vaults-past-prediction-market-rivals-on-app-store-as-celebs-join-le-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/dewek-jetahhhh-lebron-eli.png?v=3",
+          "caption": "Polymarket vaults past prediction market rivals on App Store as celebs join Lebron in star-studded ad",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "As a lifelong football enthusiast, it comes as little surprise that Lebron James’ transformative move to Polymarket on Labor Day Weekend served as a harbinger for an even broader announcement by the upstart predictions market operator. Last Saturday, on the same day that Ohio State University made its season debut in college football, James teased a new commercial relationship with Polymarket. James, an ardent Buckeyes’ supporter, posted a brief video on social media platform X, where he announced his partnership with the controversial platform. While college football fans watched Ohio State thrash Miami (Ohio) 56-3, industry stakeholders wondered aloud which athletes would join “King James”. After all, James indicated in the post that more details would be forthcoming. By Tuesday, the stakeholders received their answer when Polymarket aired a splashy ad that received more than 15.5 million views on James’ X page. Following an extended three-day holiday for Labor Day Weekend, Polymarket went live with a colourful 90-second spot directed by award-winning filmmaker Peter Berg, the director of the acclaimed television series Friday Night Lights. The spot, which featured the likes of Eli Manning, Derek Jeter, Richard Sherman, John Leguizamo and Spike Lee, among other celebrities, coincided with the launch of Squads, a new social experience within the US Polymarket app. According to a Polymarket news release, the new initiative will give users a dedicated place to talk markets, share their picks and trade together directly on Polymarket. “People are constantly debating what’s going to happen next with their friends and sharing predictions in group chats,” said Travis VanderZanden, who serves as chief growth officer at Polymarket. “With Squads, we’re bringing the conversation and trading together so friends can follow the events they care about and make their predictions in one place.”",
+        "dateline": "2026-09-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As a lifelong football enthusiast, it comes as little surprise that Lebron James’ transformative move to Polymarket on Labor Day Weekend served as a harbinger for an even broader announcement by the upstart predictions market operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last Saturday, on the same day that Ohio State University made its season debut in college football, James teased a new commercial relationship with Polymarket. James, an ardent Buckeyes’ supporter, posted a brief video on social media platform X, where he announced his partnership with the controversial platform. While college football fans watched Ohio State thrash Miami (Ohio) 56-3, industry stakeholders wondered aloud which athletes would join “King James”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket vaults past prediction market rivals on App Store as celebs join Lebron in star-studded ad",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-vaults-past-prediction-market-rivals-on-app-store-as-celebs-join-le-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94884866",
+    "slug": "polymarket-vaults-past-prediction-market-rivals-on-app-store-as-celebs-join-le-2026",
+    "title": "Polymarket vaults past prediction market rivals on App Store as celebs join Lebron in star-studded ad",
+    "publishedAt": "2026-09-10T00:02:53Z",
+    "modifiedAt": "2026-09-10T00:02:53Z",
+    "dateline": "2026-09-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/polymarket-vaults-past-rivals-on-app-store-nfl-opener/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/dewek-jetahhhh-lebron-eli.png?v=3",
+    "excerpt": "James’ move from DraftKings to Polymarket has resulted in a spike of app downloads, but has also drawn backlash from some RG advocates.",
+    "lede": "As a lifelong football enthusiast, it comes as little surprise that Lebron James’ transformative move to Polymarket on Labor Day Weekend served as a harbinger for an even broader announcement by the upstart predictions market operator.",
+    "body": [
+      "As a lifelong football enthusiast, it comes as little surprise that Lebron James’ transformative move to Polymarket on Labor Day Weekend served as a harbinger for an even broader announcement by the upstart predictions market operator.",
+      "Last Saturday, on the same day that Ohio State University made its season debut in college football, James teased a new commercial relationship with Polymarket. James, an ardent Buckeyes’ supporter, posted a brief video on social media platform X, where he announced his partnership with the controversial platform. While college football fans watched Ohio State thrash Miami (Ohio) 56-3, industry stakeholders wondered aloud which athletes would join “King James”.",
+      "After all, James indicated in the post that more details would be forthcoming. By Tuesday, the stakeholders received their answer when Polymarket aired a splashy ad that received more than 15.5 million views on James’ X page.",
+      "Following an extended three-day holiday for Labor Day Weekend, Polymarket went live with a colourful 90-second spot directed by award-winning filmmaker Peter Berg, the director of the acclaimed television series Friday Night Lights. The spot, which featured the likes of Eli Manning, Derek Jeter, Richard Sherman, John Leguizamo and Spike Lee, among other celebrities, coincided with the launch of Squads, a new social experience within the US Polymarket app.",
+      "According to a Polymarket news release, the new initiative will give users a dedicated place to talk markets, share their picks and trade together directly on Polymarket.",
+      "“People are constantly debating what’s going to happen next with their friends and sharing predictions in group chats,” said Travis VanderZanden, who serves as chief growth officer at Polymarket. “With Squads, we’re bringing the conversation and trading together so friends can follow the events they care about and make their predictions in one place.”"
+    ]
+  }
+}

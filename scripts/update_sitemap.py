@@ -249,6 +249,45 @@ with open(json_sitemap_path, "w", encoding="utf-8") as f:
     f.write("\n".join(json_xml_lines))
 print(f"SUCCESS: sitemaps/json-feeds.xml successfully updated with {len(json_urls)} machine-readable per-page JSON URLs!")
 
+# 3c. Generate Split 500-URL Archive Sitemaps (sitemap-archive-1.xml .. sitemap-archive-N.xml)
+import glob as _glob
+import json as _json
+archive_all = []
+seen_arch_slugs = {a.get("slug") for a in published_sorted if a.get("slug")}
+for arch_file in sorted(_glob.glob(os.path.join(PROJECT_ROOT, "data", "articles_archive_*.json"))):
+    try:
+        with open(arch_file, "r", encoding="utf-8") as af:
+            for item in _json.load(af):
+                s = item.get("slug")
+                if s and s not in seen_arch_slugs:
+                    seen_arch_slugs.add(s)
+                    archive_all.append(item)
+    except Exception as e:
+        print(f"Warning reading {arch_file}: {e}")
+
+archive_all.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
+archive_sitemap_defs = []
+chunk_size = 500
+for idx in range(0, len(archive_all), chunk_size):
+    part_num = (idx // chunk_size) + 1
+    chunk = archive_all[idx:idx + chunk_size]
+    part_filename = f"sitemap-archive-{part_num}.xml"
+    part_path = os.path.join(PROJECT_ROOT, "index", part_filename)
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+    ]
+    for item in chunk:
+        slug = item["slug"]
+        dt = (item.get("publishedAt") or latest_date).split("T")[0]
+        lines.append(f'  <url><loc>https://cryptocasinomedia.com/press-releases/{slug}/</loc><lastmod>{dt}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>')
+    lines.append('</urlset>\n')
+    with open(part_path, "w", encoding="utf-8") as pf:
+        pf.write("\n".join(lines))
+    archive_sitemap_defs.append((f"https://cryptocasinomedia.com/{part_filename}", part_path))
+if archive_sitemap_defs:
+    print(f"SUCCESS: Generated {len(archive_sitemap_defs)} split archive sitemaps covering {len(archive_all)} historical wire releases (500 URLs/file)!")
+
 # 4. Generate root sitemap index (sitemap.xml) with clean, high-priority child sitemaps
 child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/static.xml", static_sitemap_path),
@@ -259,7 +298,7 @@ child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/topics.xml", os.path.join(PROJECT_ROOT, "index/sitemaps/topics.xml")),
     ("https://cryptocasinomedia.com/local-sitemap.xml", os.path.join(PROJECT_ROOT, "index/local-sitemap.xml")),
     ("https://cryptocasinomedia.com/sitemaps/json-feeds.xml", json_sitemap_path),
-]
+] + archive_sitemap_defs
 
 # Only include news sitemap in index when there are active news articles published within 48h
 if recent_articles:

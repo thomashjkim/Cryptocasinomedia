@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/olg-adds-ic360-tools-to-flag-prohibited-bettors-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/olg-adds-ic360-tools-to-flag-prohibited-bettors-2026/data.json",
+  "title": "OLG adds IC360 tools to flag prohibited bettors — CryptoCasinoMedia",
+  "description": "IC360 says OLG is the first government agency in Ontario to adopt Bad Actor, its tool against threats and harassment targeting athletes.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/6d77256e-bab8-430a-984e-09e98e9d78fc.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/olg-adds-ic360-tools-to-flag-prohibited-bettors-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "OLG adds IC360 tools to flag prohibited bettors",
+        "description": "IC360 says OLG is the first government agency in Ontario to adopt Bad Actor, its tool against threats and harassment targeting athletes.",
+        "datePublished": "2026-10-29T17:01:20Z",
+        "dateModified": "2026-10-29T17:01:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/olg-adds-ic360-tools-to-flag-prohibited-bettors-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/6d77256e-bab8-430a-984e-09e98e9d78fc.jpg?v=3",
+          "caption": "OLG adds IC360 tools to flag prohibited bettors",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "IC360 says OLG is the first government agency in Ontario to adopt Bad Actor, its tool against threats and harassment targeting athletes. Canada.- The Ontario Lottery and Gaming Corporation (OLG) has added Integrity Compliance 360 (IC360) integrity monitoring and prohibited-bettor detection tools to its PROLINE platform. The agreement covers OLG’s online and retail sportsbook operations, which use Kambi’s omnichannel technology. IC360’s ProhiBet and Bad Actor solutions will apply specifically to digital sports betting. The partnership combines three services: an integrity monitoring dashboard that brings together global odds, anonymised betting activity and official data feeds, ProhiBet , which helps prevent athletes, coaches, officials and league staff from placing prohibited wagers and Bad Actor , a technology developed with Signify to address threats, fraud and harassment targeting sports participants. The OLG said the tools will strengthen its ability to identify and report suspicious betting patterns, enforce wagering restrictions and help sports organisations identify people who must be barred from betting on certain sports or markets. “Maintaining the integrity of our PROLINE gaming platform is always paramount,” said OLG Senior Director of Digital Sports Product and iSports Product Greg Sindall . “IC360’s robust monitoring and alert systems provide real-time feedback to ensure that our business and our players are protected. Additionally, ProhiBet flags prohibited players, preventing them from wagering on our events.” In April, the OLG added a measure that requires online players under the age of 25 to set deposit limits after research showed younger adults were potentially more vulnerable to gambling-related harm than other age groups. Players will be able to set a daily, weekly or monthly limit.",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "IC360 says OLG is the first government agency in Ontario to adopt Bad Actor, its tool against threats and harassment targeting athletes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- The Ontario Lottery and Gaming Corporation (OLG) has added Integrity Compliance 360 (IC360) integrity monitoring and prohibited-bettor detection tools to its PROLINE platform. The agreement covers OLG’s online and retail sportsbook operations, which use Kambi’s omnichannel technology. IC360’s ProhiBet and Bad Actor solutions will apply specifically to digital sports betting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "OLG adds IC360 tools to flag prohibited bettors",
+            "item": "https://cryptocasinomedia.com/press-releases/olg-adds-ic360-tools-to-flag-prohibited-bettors-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39806337",
+    "slug": "olg-adds-ic360-tools-to-flag-prohibited-bettors-2026",
+    "title": "OLG adds IC360 tools to flag prohibited bettors",
+    "publishedAt": "2026-10-29T17:01:20Z",
+    "modifiedAt": "2026-10-29T17:01:20Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/olg-ic360-proline-integrity-partnership",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/6d77256e-bab8-430a-984e-09e98e9d78fc.jpg?v=3",
+    "excerpt": "IC360 says OLG is the first government agency in Ontario to adopt Bad Actor, its tool against threats and harassment targeting athletes.",
+    "lede": "IC360 says OLG is the first government agency in Ontario to adopt Bad Actor, its tool against threats and harassment targeting athletes.",
+    "body": [
+      "IC360 says OLG is the first government agency in Ontario to adopt Bad Actor, its tool against threats and harassment targeting athletes.",
+      "Canada.- The Ontario Lottery and Gaming Corporation (OLG) has added Integrity Compliance 360 (IC360) integrity monitoring and prohibited-bettor detection tools to its PROLINE platform. The agreement covers OLG’s online and retail sportsbook operations, which use Kambi’s omnichannel technology. IC360’s ProhiBet and Bad Actor solutions will apply specifically to digital sports betting.",
+      "The partnership combines three services: an integrity monitoring dashboard that brings together global odds, anonymised betting activity and official data feeds, ProhiBet , which helps prevent athletes, coaches, officials and league staff from placing prohibited wagers and Bad Actor , a technology developed with Signify to address threats, fraud and harassment targeting sports participants.",
+      "The OLG said the tools will strengthen its ability to identify and report suspicious betting patterns, enforce wagering restrictions and help sports organisations identify people who must be barred from betting on certain sports or markets.",
+      "“Maintaining the integrity of our PROLINE gaming platform is always paramount,” said OLG Senior Director of Digital Sports Product and iSports Product Greg Sindall . “IC360’s robust monitoring and alert systems provide real-time feedback to ensure that our business and our players are protected. Additionally, ProhiBet flags prohibited players, preventing them from wagering on our events.”",
+      "In April, the OLG added a measure that requires online players under the age of 25 to set deposit limits after research showed younger adults were potentially more vulnerable to gambling-related harm than other age groups. Players will be able to set a daily, weekly or monthly limit."
+    ]
+  }
+}

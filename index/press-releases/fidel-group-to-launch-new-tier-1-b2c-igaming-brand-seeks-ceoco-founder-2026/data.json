@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fidel-group-to-launch-new-tier-1-b2c-igaming-brand-seeks-ceoco-founder-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidel-group-to-launch-new-tier-1-b2c-igaming-brand-seeks-ceoco-founder-2026/data.json",
+  "title": "Fidel Group to launch new Tier-1 B2C iGaming brand, seeks CEO/Co-Founder — CryptoCasinoMedia",
+  "description": "Fidel Group is preparing to launch a new B2C igaming brand targeting Tier-1 markets, expanding a portfolio that already includes more than 30 projects across Tier 1–3 countries.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/6ef64115-45cf-4d2a-8447-8f18b6ae0b9f.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fidel-group-to-launch-new-tier-1-b2c-igaming-brand-seeks-ceoco-founder-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fidel Group to launch new Tier-1 B2C iGaming brand, seeks CEO/Co-Founder",
+        "description": "Fidel Group is preparing to launch a new B2C igaming brand targeting Tier-1 markets, expanding a portfolio that already includes more than 30 projects across Tier 1–3 countries.",
+        "datePublished": "2026-09-16T16:44:49Z",
+        "dateModified": "2026-09-16T16:44:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fidel-group-to-launch-new-tier-1-b2c-igaming-brand-seeks-ceoco-founder-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/6ef64115-45cf-4d2a-8447-8f18b6ae0b9f.jpg?v=3",
+          "caption": "Fidel Group to launch new Tier-1 B2C iGaming brand, seeks CEO/Co-Founder",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Fidel Group is preparing to launch a new B2C igaming brand targeting Tier-1 markets, expanding a portfolio that already includes more than 30 projects across Tier 1–3 countries. The group, which employs more than 1,500 professionals, has opened the search for a CEO/Co-Founder to lead the new venture. The appointment comes with full P&L ownership and a founder-level mandate, giving the incoming executive significant control over how the business is launched and scaled. The CEO/Co-Founder will define the product vision and go-to-market strategy, establish the operational roadmap and assemble the executive team. The role involves much more than day-to-day management. The successful candidate will have the freedom to choose scaling strategies, platforms and licences, while developing relationships with regional partners, payment providers and other key stakeholders. The remit will also cover budgeting, unit economics and sustainable revenue growth, as well as the development of scalable B2C operations. The CEO will be responsible for setting performance targets across the organisation and using data to assess results and adjust strategy as the business grows. “We are not looking for someone to step into a ready-made operation and simply manage it. We want a leader who is ready to make the key calls and take ownership of the result. We provide the resources and support, the CEO gets the freedom to decide how to build and scale the business,” a Fidel Group representative said.",
+        "dateline": "2026-09-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fidel Group is preparing to launch a new B2C igaming brand targeting Tier-1 markets, expanding a portfolio that already includes more than 30 projects across Tier 1–3 countries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The group, which employs more than 1,500 professionals, has opened the search for a CEO/Co-Founder to lead the new venture. The appointment comes with full P&L ownership and a founder-level mandate, giving the incoming executive significant control over how the business is launched and scaled."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fidel Group to launch new Tier-1 B2C iGaming brand, seeks CEO/Co-Founder",
+            "item": "https://cryptocasinomedia.com/press-releases/fidel-group-to-launch-new-tier-1-b2c-igaming-brand-seeks-ceoco-founder-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96821911",
+    "slug": "fidel-group-to-launch-new-tier-1-b2c-igaming-brand-seeks-ceoco-founder-2026",
+    "title": "Fidel Group to launch new Tier-1 B2C iGaming brand, seeks CEO/Co-Founder",
+    "publishedAt": "2026-09-16T16:44:49Z",
+    "modifiedAt": "2026-09-16T16:44:49Z",
+    "dateline": "2026-09-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/fidel-group-to-launch-new-tier-1-b2c-igaming-brand-seeks-ceo-co-founder",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/6ef64115-45cf-4d2a-8447-8f18b6ae0b9f.jpg?v=3",
+    "excerpt": "Fidel Group is preparing to launch a new B2C igaming brand targeting Tier-1 markets, expanding a portfolio that already includes more than 30 projects across Tier 1–3 countries.",
+    "lede": "Fidel Group is preparing to launch a new B2C igaming brand targeting Tier-1 markets, expanding a portfolio that already includes more than 30 projects across Tier 1–3 countries.",
+    "body": [
+      "Fidel Group is preparing to launch a new B2C igaming brand targeting Tier-1 markets, expanding a portfolio that already includes more than 30 projects across Tier 1–3 countries.",
+      "The group, which employs more than 1,500 professionals, has opened the search for a CEO/Co-Founder to lead the new venture. The appointment comes with full P&L ownership and a founder-level mandate, giving the incoming executive significant control over how the business is launched and scaled.",
+      "The CEO/Co-Founder will define the product vision and go-to-market strategy, establish the operational roadmap and assemble the executive team.",
+      "The role involves much more than day-to-day management. The successful candidate will have the freedom to choose scaling strategies, platforms and licences, while developing relationships with regional partners, payment providers and other key stakeholders.",
+      "The remit will also cover budgeting, unit economics and sustainable revenue growth, as well as the development of scalable B2C operations. The CEO will be responsible for setting performance targets across the organisation and using data to assess results and adjust strategy as the business grows.",
+      "“We are not looking for someone to step into a ready-made operation and simply manage it. We want a leader who is ready to make the key calls and take ownership of the result. We provide the resources and support, the CEO gets the freedom to decide how to build and scale the business,” a Fidel Group representative said."
+    ]
+  }
+}

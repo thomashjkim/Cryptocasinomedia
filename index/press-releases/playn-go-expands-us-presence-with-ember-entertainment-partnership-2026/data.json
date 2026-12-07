@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playn-go-expands-us-presence-with-ember-entertainment-partnership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playn-go-expands-us-presence-with-ember-entertainment-partnership-2026/data.json",
+  "title": "Play’n GO expands US presence with Ember Entertainment partnership — CryptoCasinoMedia",
+  "description": "The Swedish gaming giant’s portfolio of games goes live with the newly rebranded Ember Casino in West Virginia, with further states to follow.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Playn-GO-Ember-Casino.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playn-go-expands-us-presence-with-ember-entertainment-partnership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Play’n GO expands US presence with Ember Entertainment partnership",
+        "description": "The Swedish gaming giant’s portfolio of games goes live with the newly rebranded Ember Casino in West Virginia, with further states to follow.",
+        "datePublished": "2026-09-10T11:06:41Z",
+        "dateModified": "2026-09-10T11:06:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playn-go-expands-us-presence-with-ember-entertainment-partnership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Playn-GO-Ember-Casino.jpg?v=3",
+          "caption": "Play’n GO expands US presence with Ember Entertainment partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Swedish gaming giant’s portfolio of games goes live with the newly rebranded Ember Casino in West Virginia, with further states to follow. Press release.- Play’n GO has today (September 10) announced a new US operator partnership with Ember Entertainment , the newly rebranded gaming division of Delaware North, marking a significant step in its long-term North American growth strategy. The partnership sees Play’n GO’s portfolio launch first on Ember Casino in West Virginia, with additional launches planned across Pennsylvania and New Jersey in the coming months. The collaboration reflects a shared commitment to delivering high-quality, regulated online casino entertainment while building the foundations for a broader partnership that may extend into retail channels in the future. Players in West Virginia will now have access to a selection of Play’n GO’s most popular titles through Ember Casino, with additional content to follow as the rollout continues across multiple jurisdictions. The agreement marks another milestone in Play’n GO’s continued expansion in the United States, as the company builds strong, long-term partnerships with operators that share its strategic vision for regulated market growth and sustainable player engagement.",
+        "dateline": "2026-09-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Swedish gaming giant’s portfolio of games goes live with the newly rebranded Ember Casino in West Virginia, with further states to follow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Play’n GO has today (September 10) announced a new US operator partnership with Ember Entertainment , the newly rebranded gaming division of Delaware North, marking a significant step in its long-term North American growth strategy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Play’n GO expands US presence with Ember Entertainment partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/playn-go-expands-us-presence-with-ember-entertainment-partnership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36201138",
+    "slug": "playn-go-expands-us-presence-with-ember-entertainment-partnership-2026",
+    "title": "Play’n GO expands US presence with Ember Entertainment partnership",
+    "publishedAt": "2026-09-10T11:06:41Z",
+    "modifiedAt": "2026-09-10T11:06:41Z",
+    "dateline": "2026-09-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/playn-go-expands-u-s-presence-with-ember-entertainment-partnership",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Playn-GO-Ember-Casino.jpg?v=3",
+    "excerpt": "The Swedish gaming giant’s portfolio of games goes live with the newly rebranded Ember Casino in West Virginia, with further states to follow.",
+    "lede": "The Swedish gaming giant’s portfolio of games goes live with the newly rebranded Ember Casino in West Virginia, with further states to follow.",
+    "body": [
+      "The Swedish gaming giant’s portfolio of games goes live with the newly rebranded Ember Casino in West Virginia, with further states to follow.",
+      "Press release.- Play’n GO has today (September 10) announced a new US operator partnership with Ember Entertainment , the newly rebranded gaming division of Delaware North, marking a significant step in its long-term North American growth strategy.",
+      "The partnership sees Play’n GO’s portfolio launch first on Ember Casino in West Virginia, with additional launches planned across Pennsylvania and New Jersey in the coming months.",
+      "The collaboration reflects a shared commitment to delivering high-quality, regulated online casino entertainment while building the foundations for a broader partnership that may extend into retail channels in the future.",
+      "Players in West Virginia will now have access to a selection of Play’n GO’s most popular titles through Ember Casino, with additional content to follow as the rollout continues across multiple jurisdictions.",
+      "The agreement marks another milestone in Play’n GO’s continued expansion in the United States, as the company builds strong, long-term partnerships with operators that share its strategic vision for regulated market growth and sustainable player engagement."
+    ]
+  }
+}

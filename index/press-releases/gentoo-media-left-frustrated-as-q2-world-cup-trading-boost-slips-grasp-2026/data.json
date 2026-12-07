@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/data.json",
+  "title": "Gentoo Media left frustrated as Q2 World Cup trading boost slips grasp — CryptoCasinoMedia",
+  "description": "A difficult year continues for Gentoo Media as an uplift in player activity during the World Cup failed to translate into meaningful revenue growth for the media group. Group revenue declined 9% year-over-year during Q2 to €22.9m (£19.6m) from €25m the year pr",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/a-gentoo-penguin-1-e1787744846109.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gentoo Media left frustrated as Q2 World Cup trading boost slips grasp",
+        "description": "A difficult year continues for Gentoo Media as an uplift in player activity during the World Cup failed to translate into meaningful revenue growth for the media group. Group revenue declined 9% year-over-year during Q2 to €22.9m (£19.6m) from €25m the year pr",
+        "datePublished": "2026-08-26T11:49:39Z",
+        "dateModified": "2026-08-26T11:49:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/a-gentoo-penguin-1-e1787744846109.jpg?v=3",
+          "caption": "Gentoo Media left frustrated as Q2 World Cup trading boost slips grasp",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "A difficult year continues for Gentoo Media as an uplift in player activity during the World Cup failed to translate into meaningful revenue growth for the media group. Group revenue declined 9% year-over-year during Q2 to €22.9m (£19.6m) from €25m the year prior, following a 5% YoY decline during the first quarter . This was despite an increase in player intake and player activity during the quarter. Player intake hit 101,900 first-time deposits, with the total value of these deposits exceeding €200m for the third consecutive quarter. Gentoo’s statement noted disappointment, stating that the World Cup “did not generate the anticipated revenue uplift” and that the increase in player activity “did not translate into a corresponding revenue uplift in Q2”. The decline in revenue was attributed to the ongoing simplification of Gentoo’s portfolio, a process initiated in 2025. The firm has been undergoing a structural review and reorganisation for over a year, a response to headwinds encountered in 2025. The group retains five digital media assets – AskGamblers , time2play , casinotops online , WSN and Casinomeister – alongside the Sitebee B2B brand management platform, and a marketing services division.",
+        "dateline": "2026-08-26 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A difficult year continues for Gentoo Media as an uplift in player activity during the World Cup failed to translate into meaningful revenue growth for the media group."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group revenue declined 9% year-over-year during Q2 to €22.9m (£19.6m) from €25m the year prior, following a 5% YoY decline during the first quarter ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gentoo Media left frustrated as Q2 World Cup trading boost slips grasp",
+            "item": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6405839",
+    "slug": "gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026",
+    "title": "Gentoo Media left frustrated as Q2 World Cup trading boost slips grasp",
+    "publishedAt": "2026-08-26T11:49:39Z",
+    "modifiedAt": "2026-08-26T11:49:39Z",
+    "dateline": "2026-08-26 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/08/26/gentoo-media-world-cup-q2/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/a-gentoo-penguin-1-e1787744846109.jpg?v=3",
+    "excerpt": "A difficult year continues for Gentoo Media as an uplift in player activity during the World Cup failed to translate into meaningful revenue growth for the media group. Group revenue declined 9% year-over-year during Q2 to €22.9m (£19.6m) from €25m the year pr",
+    "lede": "A difficult year continues for Gentoo Media as an uplift in player activity during the World Cup failed to translate into meaningful revenue growth for the media group.",
+    "body": [
+      "A difficult year continues for Gentoo Media as an uplift in player activity during the World Cup failed to translate into meaningful revenue growth for the media group.",
+      "Group revenue declined 9% year-over-year during Q2 to €22.9m (£19.6m) from €25m the year prior, following a 5% YoY decline during the first quarter .",
+      "This was despite an increase in player intake and player activity during the quarter. Player intake hit 101,900 first-time deposits, with the total value of these deposits exceeding €200m for the third consecutive quarter.",
+      "Gentoo’s statement noted disappointment, stating that the World Cup “did not generate the anticipated revenue uplift” and that the increase in player activity “did not translate into a corresponding revenue uplift in Q2”.",
+      "The decline in revenue was attributed to the ongoing simplification of Gentoo’s portfolio, a process initiated in 2025. The firm has been undergoing a structural review and reorganisation for over a year, a response to headwinds encountered in 2025.",
+      "The group retains five digital media assets – AskGamblers , time2play , casinotops online , WSN and Casinomeister – alongside the Sitebee B2B brand management platform, and a marketing services division."
+    ]
+  }
+}

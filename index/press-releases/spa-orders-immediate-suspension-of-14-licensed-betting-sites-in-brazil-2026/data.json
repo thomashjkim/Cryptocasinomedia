@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spa-orders-immediate-suspension-of-14-licensed-betting-sites-in-brazil-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spa-orders-immediate-suspension-of-14-licensed-betting-sites-in-brazil-2026/data.json",
+  "title": "SPA orders immediate suspension of 14 licensed betting sites in Brazil — CryptoCasinoMedia",
+  "description": "The Secretariat of Prizes and Betting imposed the actions due to failures in the oversight system within Sigap and in the implementation of control measures over responsible gaming mechanisms.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/04/rio-de-janeiro-gf7f431461_1920-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spa-orders-immediate-suspension-of-14-licensed-betting-sites-in-brazil-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SPA orders immediate suspension of 14 licensed betting sites in Brazil",
+        "description": "The Secretariat of Prizes and Betting imposed the actions due to failures in the oversight system within Sigap and in the implementation of control measures over responsible gaming mechanisms.",
+        "datePublished": "2026-08-18T09:10:54Z",
+        "dateModified": "2026-08-18T09:10:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spa-orders-immediate-suspension-of-14-licensed-betting-sites-in-brazil-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/04/rio-de-janeiro-gf7f431461_1920-scaled.jpg?v=3",
+          "caption": "SPA orders immediate suspension of 14 licensed betting sites in Brazil",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Friday, the Secretariat of Prizes and Bets (SPA) adopted seven precautionary measures against operators and ordered the immediate suspension of 14 licensed betting sites . The actions were applied following administrative sanctioning processes, which were initiated in August 2025. Precautionary measures are essential tools for the SPA in carrying out its supervisory and sanctioning functions. They allow the interests of society to be safeguarded and can be applied when there are requirements of plausibility and danger of delay. They are provided for in articles 44 to 46 of Law 14.790/2023 and in articles 31 to 33 of SPA/MF Ordinance No. 1233/2024 . The available precautionary measures include temporary deactivation of equipment and systems, as well as the collection of issued tickets. Of the seven precautionary measures, five related to failures in sending information to the betting management system (Sigap). Through Sigap, the SPA monitors betting volumes, gross gaming revenue and compliance with rules set by regulations in real time.",
+        "dateline": "2026-08-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Friday, the Secretariat of Prizes and Bets (SPA) adopted seven precautionary measures against operators and ordered the immediate suspension of 14 licensed betting sites ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The actions were applied following administrative sanctioning processes, which were initiated in August 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SPA orders immediate suspension of 14 licensed betting sites in Brazil",
+            "item": "https://cryptocasinomedia.com/press-releases/spa-orders-immediate-suspension-of-14-licensed-betting-sites-in-brazil-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-75505080",
+    "slug": "spa-orders-immediate-suspension-of-14-licensed-betting-sites-in-brazil-2026",
+    "title": "SPA orders immediate suspension of 14 licensed betting sites in Brazil",
+    "publishedAt": "2026-08-18T09:10:54Z",
+    "modifiedAt": "2026-08-18T09:10:54Z",
+    "dateline": "2026-08-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/spa-orders-immediate-suspension-14-licensed-betting-sites-brazil/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/04/rio-de-janeiro-gf7f431461_1920-scaled.jpg?v=3",
+    "excerpt": "The Secretariat of Prizes and Betting imposed the actions due to failures in the oversight system within Sigap and in the implementation of control measures over responsible gaming mechanisms.",
+    "lede": "On Friday, the Secretariat of Prizes and Bets (SPA) adopted seven precautionary measures against operators and ordered the immediate suspension of 14 licensed betting sites .",
+    "body": [
+      "On Friday, the Secretariat of Prizes and Bets (SPA) adopted seven precautionary measures against operators and ordered the immediate suspension of 14 licensed betting sites .",
+      "The actions were applied following administrative sanctioning processes, which were initiated in August 2025.",
+      "Precautionary measures are essential tools for the SPA in carrying out its supervisory and sanctioning functions.",
+      "They allow the interests of society to be safeguarded and can be applied when there are requirements of plausibility and danger of delay. They are provided for in articles 44 to 46 of Law 14.790/2023 and in articles 31 to 33 of SPA/MF Ordinance No. 1233/2024 .",
+      "The available precautionary measures include temporary deactivation of equipment and systems, as well as the collection of issued tickets.",
+      "Of the seven precautionary measures, five related to failures in sending information to the betting management system (Sigap). Through Sigap, the SPA monitors betting volumes, gross gaming revenue and compliance with rules set by regulations in real time."
+    ]
+  }
+}

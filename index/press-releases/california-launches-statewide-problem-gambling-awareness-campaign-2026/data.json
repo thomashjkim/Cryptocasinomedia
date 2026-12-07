@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/california-launches-statewide-problem-gambling-awareness-campaign-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/california-launches-statewide-problem-gambling-awareness-campaign-2026/data.json",
+  "title": "California launches statewide problem gambling awareness campaign — CryptoCasinoMedia",
+  "description": "The initiative uses research-based messaging across multiple media channels and languages.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2022/10/california.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/california-launches-statewide-problem-gambling-awareness-campaign-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "California launches statewide problem gambling awareness campaign",
+        "description": "The initiative uses research-based messaging across multiple media channels and languages.",
+        "datePublished": "2026-09-23T12:25:45Z",
+        "dateModified": "2026-09-23T12:25:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/california-launches-statewide-problem-gambling-awareness-campaign-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2022/10/california.jpg?v=3",
+          "caption": "California launches statewide problem gambling awareness campaign",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The initiative uses research-based messaging across multiple media channels and languages. U.S.- California has launched “The Odds Don’t Have to Stay Against You,” a public awareness campaign aimed at helping people identify problem gambling and access confidential, free support. The California Department of Public Health (CDPH) launched the initiative on September 17th, with the campaign scheduled to run through July 2029. The campaign focuses on early recognition of risky gambling behaviour and provides information about available treatment services. “Our goal is to empower people to reach out early, get connected to free help, and move towards healing and stability,” said Dr. Erica Pan , CDPH Director and State Public Health Officer. According to the California Health Interview Survey, one in four California adults reported gambling during the previous year. Nearly 500,000 adults reported symptoms associated with problem gambling, including an inability to control gambling, financial difficulties, relationship problems and mental health issues. Adults who reported gambling were also more likely to report behaviours associated with increased health risks, including cigarette or e-cigarette use, binge drinking and the use of substances such as non-prescription drugs, methamphetamine or heroin. CDPH said the campaign was developed following literature reviews, interviews with stakeholders and experts, an assessment of previous campaigns, a statewide survey of nearly 1,400 people and nine focus groups involving more than 50 participants. The research included people experiencing gambling problems, those considered at risk and affected family members and friends from different California communities.",
+        "dateline": "2026-09-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The initiative uses research-based messaging across multiple media channels and languages."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- California has launched “The Odds Don’t Have to Stay Against You,” a public awareness campaign aimed at helping people identify problem gambling and access confidential, free support. The California Department of Public Health (CDPH) launched the initiative on September 17th, with the campaign scheduled to run through July 2029."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "California launches statewide problem gambling awareness campaign",
+            "item": "https://cryptocasinomedia.com/press-releases/california-launches-statewide-problem-gambling-awareness-campaign-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4090904",
+    "slug": "california-launches-statewide-problem-gambling-awareness-campaign-2026",
+    "title": "California launches statewide problem gambling awareness campaign",
+    "publishedAt": "2026-09-23T12:25:45Z",
+    "modifiedAt": "2026-09-23T12:25:45Z",
+    "dateline": "2026-09-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/california-launches-statewide-problem-gambling-awareness-campaign",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2022/10/california.jpg?v=3",
+    "excerpt": "The initiative uses research-based messaging across multiple media channels and languages.",
+    "lede": "The initiative uses research-based messaging across multiple media channels and languages.",
+    "body": [
+      "The initiative uses research-based messaging across multiple media channels and languages.",
+      "U.S.- California has launched “The Odds Don’t Have to Stay Against You,” a public awareness campaign aimed at helping people identify problem gambling and access confidential, free support. The California Department of Public Health (CDPH) launched the initiative on September 17th, with the campaign scheduled to run through July 2029.",
+      "The campaign focuses on early recognition of risky gambling behaviour and provides information about available treatment services. “Our goal is to empower people to reach out early, get connected to free help, and move towards healing and stability,” said Dr. Erica Pan , CDPH Director and State Public Health Officer.",
+      "According to the California Health Interview Survey, one in four California adults reported gambling during the previous year. Nearly 500,000 adults reported symptoms associated with problem gambling, including an inability to control gambling, financial difficulties, relationship problems and mental health issues.",
+      "Adults who reported gambling were also more likely to report behaviours associated with increased health risks, including cigarette or e-cigarette use, binge drinking and the use of substances such as non-prescription drugs, methamphetamine or heroin.",
+      "CDPH said the campaign was developed following literature reviews, interviews with stakeholders and experts, an assessment of previous campaigns, a statewide survey of nearly 1,400 people and nine focus groups involving more than 50 participants. The research included people experiencing gambling problems, those considered at risk and affected family members and friends from different California communities."
+    ]
+  }
+}

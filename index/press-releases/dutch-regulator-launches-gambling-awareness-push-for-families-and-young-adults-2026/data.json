@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dutch-regulator-launches-gambling-awareness-push-for-families-and-young-adults-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-regulator-launches-gambling-awareness-push-for-families-and-young-adults-2026/data.json",
+  "title": "Dutch regulator launches gambling awareness push for families and young adults — CryptoCasinoMedia",
+  "description": "The twin campaigns aim to encourage earlier conversations about gambling and greater use of self-exclusion tools.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/05a86309-f189-478d-8001-58bb6000d865.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dutch-regulator-launches-gambling-awareness-push-for-families-and-young-adults-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dutch regulator launches gambling awareness push for families and young adults",
+        "description": "The twin campaigns aim to encourage earlier conversations about gambling and greater use of self-exclusion tools.",
+        "datePublished": "2026-11-03T13:57:43Z",
+        "dateModified": "2026-11-03T13:57:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dutch-regulator-launches-gambling-awareness-push-for-families-and-young-adults-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/05a86309-f189-478d-8001-58bb6000d865.jpg?v=3",
+          "caption": "Dutch regulator launches gambling awareness push for families and young adults",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The twin campaigns aim to encourage earlier conversations about gambling and greater use of self-exclusion tools. The Dutch gambling regulator, Kansspelautoriteit (KSA), will launch two new public awareness campaigns in early November designed to promote open conversations about gambling and increase awareness of self-exclusion support. One initiative targets parents and young people, while the other focuses on helping those experiencing gambling-related difficulties take the first step towards seeking support through Gambling Stop. The Netherlands.- The Dutch gambling regulator, Kansspelautoriteit (KSA), is to launch two new public awareness campaigns in early November aimed at encouraging more open discussions about gambling and gambling-related harm, while also increasing awareness of the country’s Gambling Stop programme. One initiative, OpenOverGokken , is designed to encourage parents to speak with their children about gambling before problems emerge. The second campaign, Gambling Stop , focuses on helping young adults experiencing gambling-related difficulties take the first step towards self-exclusion. Both campaigns centre on the message that seeking help or starting a conversation about gambling need not be difficult. The first campaign targets parents of teenagers and young adults aged between 16 and 25 , reflecting concerns that young people increasingly encounter gambling-related content through social media, online videos, advertising and gaming environments. The KSA said many parents may be unaware of how frequently their children are exposed to gambling-related messages or may feel uncertain about how to begin conversations on the subject. Young people feature prominently in the campaign, in which they share their experiences of discussing issues such as sex and personal safety with their parents while asking why gambling is less frequently addressed. Through the message, “Talk to your child about gambling in time too”, the campaign encourages families to raise the topic even when there are no immediate signs of concern.",
+        "dateline": "2026-11-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The twin campaigns aim to encourage earlier conversations about gambling and greater use of self-exclusion tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Dutch gambling regulator, Kansspelautoriteit (KSA), will launch two new public awareness campaigns in early November designed to promote open conversations about gambling and increase awareness of self-exclusion support. One initiative targets parents and young people, while the other focuses on helping those experiencing gambling-related difficulties take the first step towards seeking support through Gambling Stop."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dutch regulator launches gambling awareness push for families and young adults",
+            "item": "https://cryptocasinomedia.com/press-releases/dutch-regulator-launches-gambling-awareness-push-for-families-and-young-adults-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48957430",
+    "slug": "dutch-regulator-launches-gambling-awareness-push-for-families-and-young-adults-2026",
+    "title": "Dutch regulator launches gambling awareness push for families and young adults",
+    "publishedAt": "2026-11-03T13:57:43Z",
+    "modifiedAt": "2026-11-03T13:57:43Z",
+    "dateline": "2026-11-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ksa-gambling-awareness-campaigns",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/05a86309-f189-478d-8001-58bb6000d865.jpg?v=3",
+    "excerpt": "The twin campaigns aim to encourage earlier conversations about gambling and greater use of self-exclusion tools.",
+    "lede": "The twin campaigns aim to encourage earlier conversations about gambling and greater use of self-exclusion tools.",
+    "body": [
+      "The twin campaigns aim to encourage earlier conversations about gambling and greater use of self-exclusion tools.",
+      "The Dutch gambling regulator, Kansspelautoriteit (KSA), will launch two new public awareness campaigns in early November designed to promote open conversations about gambling and increase awareness of self-exclusion support. One initiative targets parents and young people, while the other focuses on helping those experiencing gambling-related difficulties take the first step towards seeking support through Gambling Stop.",
+      "The Netherlands.- The Dutch gambling regulator, Kansspelautoriteit (KSA), is to launch two new public awareness campaigns in early November aimed at encouraging more open discussions about gambling and gambling-related harm, while also increasing awareness of the country’s Gambling Stop programme.",
+      "One initiative, OpenOverGokken , is designed to encourage parents to speak with their children about gambling before problems emerge. The second campaign, Gambling Stop , focuses on helping young adults experiencing gambling-related difficulties take the first step towards self-exclusion. Both campaigns centre on the message that seeking help or starting a conversation about gambling need not be difficult.",
+      "The first campaign targets parents of teenagers and young adults aged between 16 and 25 , reflecting concerns that young people increasingly encounter gambling-related content through social media, online videos, advertising and gaming environments. The KSA said many parents may be unaware of how frequently their children are exposed to gambling-related messages or may feel uncertain about how to begin conversations on the subject.",
+      "Young people feature prominently in the campaign, in which they share their experiences of discussing issues such as sex and personal safety with their parents while asking why gambling is less frequently addressed. Through the message, “Talk to your child about gambling in time too”, the campaign encourages families to raise the topic even when there are no immediate signs of concern."
+    ]
+  }
+}

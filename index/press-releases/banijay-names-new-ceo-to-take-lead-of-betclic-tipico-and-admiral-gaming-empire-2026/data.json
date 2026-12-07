@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/data.json",
+  "title": "Banijay names new CEO to take lead of Betclic, Tipico and Admiral gaming empire — CryptoCasinoMedia",
+  "description": "Antoine Jouteau will become the next Chief Executive Officer of French gambling firm Banijay Gaming, owner and operator of Betclic and Tipico. The appointment comes amid a huge expansion of Banijay Gaming’s international presence after the acquisition of Germa",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Betclic.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Banijay names new CEO to take lead of Betclic, Tipico and Admiral gaming empire",
+        "description": "Antoine Jouteau will become the next Chief Executive Officer of French gambling firm Banijay Gaming, owner and operator of Betclic and Tipico. The appointment comes amid a huge expansion of Banijay Gaming’s international presence after the acquisition of Germa",
+        "datePublished": "2026-07-29T09:45:35Z",
+        "dateModified": "2026-07-29T09:45:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Betclic.jpg?v=3",
+          "caption": "Banijay names new CEO to take lead of Betclic, Tipico and Admiral gaming empire",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Antoine Jouteau will become the next Chief Executive Officer of French gambling firm Banijay Gaming , owner and operator of Betclic and Tipico . The appointment comes amid a huge expansion of Banijay Gaming’s international presence after the acquisition of German market leader Tipico was completed earlier this year . In its home nation of France, Betclic remains a formidable player in the online betting space while Banijay has also secured a stronger foothold in the bricks-and-mortar casino market via the planned takeover of JOA . Jouteau will commence CEO duties from 1 September 2026. Nicolas Béraud , founder of Betclic Group and CEO of the betting brand from 2016-2025, will remain Chairman of the Banijay Gaming board, with Joachim Baca continuing as VIce-Chairman. The leadership change was revealed shortly after Banijay Group , the Amsterdam-listed company behind Banijay Gaming, revealed its financial performance for the first six months of the year . The group declared sports betting and gaming revenue growth of 10.5% to €1.2bn for the entirety of H1 2026 (€1bn). As the merger between Betclic and Tipico was completed in April, this revenue comes from both before and after the merger.",
+        "dateline": "2026-07-29 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Antoine Jouteau will become the next Chief Executive Officer of French gambling firm Banijay Gaming , owner and operator of Betclic and Tipico ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The appointment comes amid a huge expansion of Banijay Gaming’s international presence after the acquisition of German market leader Tipico was completed earlier this year ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Banijay names new CEO to take lead of Betclic, Tipico and Admiral gaming empire",
+            "item": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26938409",
+    "slug": "banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026",
+    "title": "Banijay names new CEO to take lead of Betclic, Tipico and Admiral gaming empire",
+    "publishedAt": "2026-07-29T09:45:35Z",
+    "modifiedAt": "2026-07-29T09:45:35Z",
+    "dateline": "2026-07-29 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/29/banijay-betclic-tipico/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Betclic.jpg?v=3",
+    "excerpt": "Antoine Jouteau will become the next Chief Executive Officer of French gambling firm Banijay Gaming, owner and operator of Betclic and Tipico. The appointment comes amid a huge expansion of Banijay Gaming’s international presence after the acquisition of Germa",
+    "lede": "Antoine Jouteau will become the next Chief Executive Officer of French gambling firm Banijay Gaming , owner and operator of Betclic and Tipico .",
+    "body": [
+      "Antoine Jouteau will become the next Chief Executive Officer of French gambling firm Banijay Gaming , owner and operator of Betclic and Tipico .",
+      "The appointment comes amid a huge expansion of Banijay Gaming’s international presence after the acquisition of German market leader Tipico was completed earlier this year .",
+      "In its home nation of France, Betclic remains a formidable player in the online betting space while Banijay has also secured a stronger foothold in the bricks-and-mortar casino market via the planned takeover of JOA .",
+      "Jouteau will commence CEO duties from 1 September 2026. Nicolas Béraud , founder of Betclic Group and CEO of the betting brand from 2016-2025, will remain Chairman of the Banijay Gaming board, with Joachim Baca continuing as VIce-Chairman.",
+      "The leadership change was revealed shortly after Banijay Group , the Amsterdam-listed company behind Banijay Gaming, revealed its financial performance for the first six months of the year .",
+      "The group declared sports betting and gaming revenue growth of 10.5% to €1.2bn for the entirety of H1 2026 (€1bn). As the merger between Betclic and Tipico was completed in April, this revenue comes from both before and after the merger."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-operators-can-leverage-agentic-ai-in-sports-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-operators-can-leverage-agentic-ai-in-sports-betting-2026/data.json",
+  "title": "How operators can leverage agentic AI in sports betting — CryptoCasinoMedia",
+  "description": "Waterhouse VC sees huge opportunity in consumers learning from professional punters and streamlining their processes through the use of AI agents. It reignites the build-versus-buy technology debate.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/fd-ai-agent.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-operators-can-leverage-agentic-ai-in-sports-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How operators can leverage agentic AI in sports betting",
+        "description": "Waterhouse VC sees huge opportunity in consumers learning from professional punters and streamlining their processes through the use of AI agents. It reignites the build-versus-buy technology debate.",
+        "datePublished": "2026-09-24T11:15:20Z",
+        "dateModified": "2026-09-24T11:15:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-operators-can-leverage-agentic-ai-in-sports-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/fd-ai-agent.png?v=3",
+          "caption": "How operators can leverage agentic AI in sports betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In June 1914, Lawrence Sperry flew over the Seine near Paris with both hands raised while his mechanic climbed onto the wing. A gyroscopic stabiliser kept the aircraft level. Sperry was demonstrating one of the first autopilots. More than a century later, autopilot handles much of a commercial flight, but few passengers would board without a pilot. The crew sets the flight path, monitors the systems and takes over when needed. Betting is heading towards its own version. A sports bettor could give an AI agent a budget and instructions to follow a cricket model, back an NFL tipster’s selections and monitor golfers throughout a tournament. The software could research selections and, where the platform permits, place bets within agreed limits, leaving the customer to get on with their day. We expect this convenience to draw more customers into wagering and make specialist tools and betting expertise more useful and accessible to a wider audience. Prediction markets such as Polymarket already support automated trading, offering an early home for these products. Sportsbooks will face pressure to offer similar convenience within their own platforms. Automated betting is well established. Professional racing syndicates use computer-assisted wagering, combining probability models with software that places bets into tote pools at scale. Betfair also supports automated betting through its Exchange API . AI agents could widen access to these capabilities. Customers who would never build a betting bot could describe a strategy in ordinary language and have software carry it out.",
+        "dateline": "2026-09-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In June 1914, Lawrence Sperry flew over the Seine near Paris with both hands raised while his mechanic climbed onto the wing. A gyroscopic stabiliser kept the aircraft level. Sperry was demonstrating one of the first autopilots."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "More than a century later, autopilot handles much of a commercial flight, but few passengers would board without a pilot. The crew sets the flight path, monitors the systems and takes over when needed."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How operators can leverage agentic AI in sports betting",
+            "item": "https://cryptocasinomedia.com/press-releases/how-operators-can-leverage-agentic-ai-in-sports-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39044580",
+    "slug": "how-operators-can-leverage-agentic-ai-in-sports-betting-2026",
+    "title": "How operators can leverage agentic AI in sports betting",
+    "publishedAt": "2026-09-24T11:15:20Z",
+    "modifiedAt": "2026-09-24T11:15:20Z",
+    "dateline": "2026-09-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/tech-innovation/artificial-intelligence/leveraging-ai-agent-opportunity-sports-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/fd-ai-agent.png?v=3",
+    "excerpt": "Waterhouse VC sees huge opportunity in consumers learning from professional punters and streamlining their processes through the use of AI agents. It reignites the build-versus-buy technology debate.",
+    "lede": "In June 1914, Lawrence Sperry flew over the Seine near Paris with both hands raised while his mechanic climbed onto the wing. A gyroscopic stabiliser kept the aircraft level. Sperry was demonstrating one of the first autopilots.",
+    "body": [
+      "In June 1914, Lawrence Sperry flew over the Seine near Paris with both hands raised while his mechanic climbed onto the wing. A gyroscopic stabiliser kept the aircraft level. Sperry was demonstrating one of the first autopilots.",
+      "More than a century later, autopilot handles much of a commercial flight, but few passengers would board without a pilot. The crew sets the flight path, monitors the systems and takes over when needed.",
+      "Betting is heading towards its own version. A sports bettor could give an AI agent a budget and instructions to follow a cricket model, back an NFL tipster’s selections and monitor golfers throughout a tournament. The software could research selections and, where the platform permits, place bets within agreed limits, leaving the customer to get on with their day.",
+      "We expect this convenience to draw more customers into wagering and make specialist tools and betting expertise more useful and accessible to a wider audience. Prediction markets such as Polymarket already support automated trading, offering an early home for these products. Sportsbooks will face pressure to offer similar convenience within their own platforms.",
+      "Automated betting is well established. Professional racing syndicates use computer-assisted wagering, combining probability models with software that places bets into tote pools at scale. Betfair also supports automated betting through its Exchange API .",
+      "AI agents could widen access to these capabilities. Customers who would never build a betting bot could describe a strategy in ordinary language and have software carry it out."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/court-rules-against-finlands-individual-slot-spin-tax-treatment-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/court-rules-against-finlands-individual-slot-spin-tax-treatment-2026/data.json",
+  "title": "Court rules against Finland’s individual slot spin tax treatment — CryptoCasinoMedia",
+  "description": "Finland’s Supreme Administrative Court has overturned the individual spin-by-spin tax for online slot games operated outside of the European Economic Area (EEA). The court voted 3-2 in favour of the Tax Administration changing its previous approach to individu",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/igaming.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/court-rules-against-finlands-individual-slot-spin-tax-treatment-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Court rules against Finland’s individual slot spin tax treatment",
+        "description": "Finland’s Supreme Administrative Court has overturned the individual spin-by-spin tax for online slot games operated outside of the European Economic Area (EEA). The court voted 3-2 in favour of the Tax Administration changing its previous approach to individu",
+        "datePublished": "2026-08-18T11:00:00Z",
+        "dateModified": "2026-08-18T11:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/court-rules-against-finlands-individual-slot-spin-tax-treatment-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/igaming.jpg?v=3",
+          "caption": "Court rules against Finland’s individual slot spin tax treatment",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Finland’s Supreme Administrative Court has overturned the individual spin-by-spin tax for online slot games operated outside of the European Economic Area (EEA). The court voted 3-2 in favour of the Tax Administration changing its previous approach to individual spins for online games that are based in jurisdictions like Curaçao, according to news outlet Taloustaito . Commenting on the court’s decision, Miika Härkönen , tax lawyer at the Finnish Taxpayers’ Association , said: “The most important thing about the ruling is that the Supreme Administrative Court did not accept the Tax Administration’s view that each game should be examined as a completely separate event.” Elsewhere, the court’s decision that game sessions should be treated separately for tax purposes was also welcomed by industry stakeholders on social media. Antti Koivula , Chief Compliance Officer at Hippos ATG and a prominent Nordics gambling law expert, called the previous Tax Administration approach “absurd”. He said: “In an unpublished ruling, Finland’s Supreme Administrative Court has partly reined in the Tax Administration’s absurd spin-by-spin approach to taxing online slot games operated outside the EEA.",
+        "dateline": "2026-08-18 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Finland’s Supreme Administrative Court has overturned the individual spin-by-spin tax for online slot games operated outside of the European Economic Area (EEA)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The court voted 3-2 in favour of the Tax Administration changing its previous approach to individual spins for online games that are based in jurisdictions like Curaçao, according to news outlet Taloustaito ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Court rules against Finland’s individual slot spin tax treatment",
+            "item": "https://cryptocasinomedia.com/press-releases/court-rules-against-finlands-individual-slot-spin-tax-treatment-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43581340",
+    "slug": "court-rules-against-finlands-individual-slot-spin-tax-treatment-2026",
+    "title": "Court rules against Finland’s individual slot spin tax treatment",
+    "publishedAt": "2026-08-18T11:00:00Z",
+    "modifiedAt": "2026-08-18T11:00:00Z",
+    "dateline": "2026-08-18 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/08/18/finland-slot-tax/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/igaming.jpg?v=3",
+    "excerpt": "Finland’s Supreme Administrative Court has overturned the individual spin-by-spin tax for online slot games operated outside of the European Economic Area (EEA). The court voted 3-2 in favour of the Tax Administration changing its previous approach to individu",
+    "lede": "Finland’s Supreme Administrative Court has overturned the individual spin-by-spin tax for online slot games operated outside of the European Economic Area (EEA).",
+    "body": [
+      "Finland’s Supreme Administrative Court has overturned the individual spin-by-spin tax for online slot games operated outside of the European Economic Area (EEA).",
+      "The court voted 3-2 in favour of the Tax Administration changing its previous approach to individual spins for online games that are based in jurisdictions like Curaçao, according to news outlet Taloustaito .",
+      "Commenting on the court’s decision, Miika Härkönen , tax lawyer at the Finnish Taxpayers’ Association , said: “The most important thing about the ruling is that the Supreme Administrative Court did not accept the Tax Administration’s view that each game should be examined as a completely separate event.”",
+      "Elsewhere, the court’s decision that game sessions should be treated separately for tax purposes was also welcomed by industry stakeholders on social media.",
+      "Antti Koivula , Chief Compliance Officer at Hippos ATG and a prominent Nordics gambling law expert, called the previous Tax Administration approach “absurd”.",
+      "He said: “In an unpublished ruling, Finland’s Supreme Administrative Court has partly reined in the Tax Administration’s absurd spin-by-spin approach to taxing online slot games operated outside the EEA."
+    ]
+  }
+}

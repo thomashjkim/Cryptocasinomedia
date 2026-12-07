@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/north-carolina-tax-bill-would-require-sportsbooks-to-report-bettors-with-2000-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/north-carolina-tax-bill-would-require-sportsbooks-to-report-bettors-with-2000-2026/data.json",
+  "title": "North Carolina Tax Bill Would Require Sportsbooks to Report Bettors With $2,000 in Winnings — CryptoCasinoMedia",
+  "description": "North Carolina lawmakers have passed a tax bill that would require sportsbooks to report bettors with more than $2,000 in annual winnings to the state. The measure has drawn criticism from players over the state’s gambling tax rules. The North Carolina General",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/north-carolina-state-capitol-sb595-sports-betting-tax-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/north-carolina-tax-bill-would-require-sportsbooks-to-report-bettors-with-2000-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "North Carolina Tax Bill Would Require Sportsbooks to Report Bettors With $2,000 in Winnings",
+        "description": "North Carolina lawmakers have passed a tax bill that would require sportsbooks to report bettors with more than $2,000 in annual winnings to the state. The measure has drawn criticism from players over the state’s gambling tax rules. The North Carolina General",
+        "datePublished": "2026-06-25T14:23:08Z",
+        "dateModified": "2026-06-25T14:23:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/north-carolina-tax-bill-would-require-sportsbooks-to-report-bettors-with-2000-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/north-carolina-state-capitol-sb595-sports-betting-tax-.jpg?v=3",
+          "caption": "North Carolina Tax Bill Would Require Sportsbooks to Report Bettors With $2,000 in Winnings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "North Carolina lawmakers have passed a tax bill that would require sportsbooks to report bettors with more than $2,000 in annual winnings to the state . The measure has drawn criticism from players over the state’s gambling tax rules. The North Carolina General Assembly has passed a wide-ranging tax bill that would affect sports bettors, tech entrepreneurs, timber farmers, and ordinary property owners. One provision has drawn a loud reaction as it proposes that sportsbooks provide the Department of Revenue with information on registered players who received at least $2,000 in winnings during the prior calendar year. The reporting requirement applies to registered players who received at least $2,000 in winnings during the prior calendar year. Lawmakers say it will bring North Carolina into compliance with federal reporting requirements. Under the proposal, the Department of Revenue could request a qualifying bettor’s name, tax identification number, address, wagers placed, wager outcomes, winnings, and other information deemed necessary to determine compliance with state tax law. The proposal immediately drew criticism from bettors because of how North Carolina already taxes gambling income. Current North Carolina law does not allow bettors to deduct losses against winnings on their state return. That means a recreational gambler who wins $2,000 and loses $2,000 over the course of a year can still owe state income tax on the full gross amount.",
+        "dateline": "2026-06-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "North Carolina lawmakers have passed a tax bill that would require sportsbooks to report bettors with more than $2,000 in annual winnings to the state . The measure has drawn criticism from players over the state’s gambling tax rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The North Carolina General Assembly has passed a wide-ranging tax bill that would affect sports bettors, tech entrepreneurs, timber farmers, and ordinary property owners. One provision has drawn a loud reaction as it proposes that sportsbooks provide the Department of Revenue with information on registered players who received at least $2,000 in winnings during the prior calendar year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "North Carolina Tax Bill Would Require Sportsbooks to Report Bettors With $2,000 in Winnings",
+            "item": "https://cryptocasinomedia.com/press-releases/north-carolina-tax-bill-would-require-sportsbooks-to-report-bettors-with-2000-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-39128135",
+    "slug": "north-carolina-tax-bill-would-require-sportsbooks-to-report-bettors-with-2000-2026",
+    "title": "North Carolina Tax Bill Would Require Sportsbooks to Report Bettors With $2,000 in Winnings",
+    "publishedAt": "2026-06-25T14:23:08Z",
+    "modifiedAt": "2026-06-25T14:23:08Z",
+    "dateline": "2026-06-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/168545/north-carolina-tax-bill-sportsbook-reporting-2000-winnings",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/north-carolina-state-capitol-sb595-sports-betting-tax-.jpg?v=3",
+    "excerpt": "North Carolina lawmakers have passed a tax bill that would require sportsbooks to report bettors with more than $2,000 in annual winnings to the state. The measure has drawn criticism from players over the state’s gambling tax rules. The North Carolina General",
+    "lede": "North Carolina lawmakers have passed a tax bill that would require sportsbooks to report bettors with more than $2,000 in annual winnings to the state . The measure has drawn criticism from players over the state’s gambling tax rules.",
+    "body": [
+      "North Carolina lawmakers have passed a tax bill that would require sportsbooks to report bettors with more than $2,000 in annual winnings to the state . The measure has drawn criticism from players over the state’s gambling tax rules.",
+      "The North Carolina General Assembly has passed a wide-ranging tax bill that would affect sports bettors, tech entrepreneurs, timber farmers, and ordinary property owners. One provision has drawn a loud reaction as it proposes that sportsbooks provide the Department of Revenue with information on registered players who received at least $2,000 in winnings during the prior calendar year.",
+      "The reporting requirement applies to registered players who received at least $2,000 in winnings during the prior calendar year. Lawmakers say it will bring North Carolina into compliance with federal reporting requirements.",
+      "Under the proposal, the Department of Revenue could request a qualifying bettor’s name, tax identification number, address, wagers placed, wager outcomes, winnings, and other information deemed necessary to determine compliance with state tax law.",
+      "The proposal immediately drew criticism from bettors because of how North Carolina already taxes gambling income.",
+      "Current North Carolina law does not allow bettors to deduct losses against winnings on their state return. That means a recreational gambler who wins $2,000 and loses $2,000 over the course of a year can still owe state income tax on the full gross amount."
+    ]
+  }
+}

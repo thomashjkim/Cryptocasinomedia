@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-restrict-ireland-as-grai-threatens-court-orders-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-restrict-ireland-as-grai-threatens-court-orders-2026/data.json",
+  "title": "Polymarket and Kalshi Restrict Ireland as GRAI Threatens Court Orders — CryptoCasinoMedia",
+  "description": "Ireland’s gambling regulator says prediction markets must block local users or risk High Court enforcement, as Polymarket and Kalshi add the country to their restricted jurisdictions. The Gambling Regulatory Authority of Ireland (GRAI) has confirmed to Gamblin",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/ireland-flag-grai-prediction-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-restrict-ireland-as-grai-threatens-court-orders-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket and Kalshi Restrict Ireland as GRAI Threatens Court Orders",
+        "description": "Ireland’s gambling regulator says prediction markets must block local users or risk High Court enforcement, as Polymarket and Kalshi add the country to their restricted jurisdictions. The Gambling Regulatory Authority of Ireland (GRAI) has confirmed to Gamblin",
+        "datePublished": "2026-07-21T14:31:18Z",
+        "dateModified": "2026-07-21T14:31:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-restrict-ireland-as-grai-threatens-court-orders-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/ireland-flag-grai-prediction-.jpg?v=3",
+          "caption": "Polymarket and Kalshi Restrict Ireland as GRAI Threatens Court Orders",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Ireland’s gambling regulator says prediction markets must block local users or risk High Court enforcement, as Polymarket and Kalshi add the country to their restricted jurisdictions. The Gambling Regulatory Authority of Ireland (GRAI) has confirmed to Gambling Insider that it warned major prediction market platforms operating without a license that they must restrict access for Irish users or face enforcement, including High Court blocking orders. As of July 21, both Polymarket and Kalshi restricted access to users in Ireland. Polymarket updated its Geographic Restrictions list that day, while Kalshi already listed Ireland as a restricted jurisdiction in its Member Agreement. The Irish action follows France and Czechia, both of which last week ordered internet service providers to block access to Polymarket. Meanwhile, in Canada, Polymarket quietly withdrew from several additional provinces . Taken together, these actions illustrate a broader international trend. Regulators increasingly are treating prediction markets as unlicensed gambling operators rather than financial trading platforms. In a statement via email to Gambling Insider , the GRAI set out its position in unambiguous terms.",
+        "dateline": "2026-07-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ireland’s gambling regulator says prediction markets must block local users or risk High Court enforcement, as Polymarket and Kalshi add the country to their restricted jurisdictions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Regulatory Authority of Ireland (GRAI) has confirmed to Gambling Insider that it warned major prediction market platforms operating without a license that they must restrict access for Irish users or face enforcement, including High Court blocking orders."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket and Kalshi Restrict Ireland as GRAI Threatens Court Orders",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-restrict-ireland-as-grai-threatens-court-orders-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40610319",
+    "slug": "polymarket-and-kalshi-restrict-ireland-as-grai-threatens-court-orders-2026",
+    "title": "Polymarket and Kalshi Restrict Ireland as GRAI Threatens Court Orders",
+    "publishedAt": "2026-07-21T14:31:18Z",
+    "modifiedAt": "2026-07-21T14:31:18Z",
+    "dateline": "2026-07-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/176465/polymarket-kalshi-restrict-ireland-grai-high-court",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/ireland-flag-grai-prediction-.jpg?v=3",
+    "excerpt": "Ireland’s gambling regulator says prediction markets must block local users or risk High Court enforcement, as Polymarket and Kalshi add the country to their restricted jurisdictions. The Gambling Regulatory Authority of Ireland (GRAI) has confirmed to Gamblin",
+    "lede": "Ireland’s gambling regulator says prediction markets must block local users or risk High Court enforcement, as Polymarket and Kalshi add the country to their restricted jurisdictions.",
+    "body": [
+      "Ireland’s gambling regulator says prediction markets must block local users or risk High Court enforcement, as Polymarket and Kalshi add the country to their restricted jurisdictions.",
+      "The Gambling Regulatory Authority of Ireland (GRAI) has confirmed to Gambling Insider that it warned major prediction market platforms operating without a license that they must restrict access for Irish users or face enforcement, including High Court blocking orders.",
+      "As of July 21, both Polymarket and Kalshi restricted access to users in Ireland. Polymarket updated its Geographic Restrictions list that day, while Kalshi already listed Ireland as a restricted jurisdiction in its Member Agreement.",
+      "The Irish action follows France and Czechia, both of which last week ordered internet service providers to block access to Polymarket. Meanwhile, in Canada, Polymarket quietly withdrew from several additional provinces .",
+      "Taken together, these actions illustrate a broader international trend. Regulators increasingly are treating prediction markets as unlicensed gambling operators rather than financial trading platforms.",
+      "In a statement via email to Gambling Insider , the GRAI set out its position in unambiguous terms."
+    ]
+  }
+}

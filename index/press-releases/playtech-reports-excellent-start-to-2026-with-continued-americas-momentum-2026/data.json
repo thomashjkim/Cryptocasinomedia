@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/playtech-reports-excellent-start-to-2026-with-continued-americas-momentum-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-reports-excellent-start-to-2026-with-continued-americas-momentum-2026/data.json",
+  "title": "Playtech reports ‘excellent start’ to 2026, with continued Americas momentum — CryptoCasinoMedia",
+  "description": "Accelerating US business and continued Caliplay growth in Mexico helped Playtech outperform expectations during the opening months of 2026.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/03/Playtech_1-e1619082435920.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/playtech-reports-excellent-start-to-2026-with-continued-americas-momentum-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Playtech reports ‘excellent start’ to 2026, with continued Americas momentum",
+        "description": "Accelerating US business and continued Caliplay growth in Mexico helped Playtech outperform expectations during the opening months of 2026.",
+        "datePublished": "2026-05-20T10:25:15Z",
+        "dateModified": "2026-05-20T10:25:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/playtech-reports-excellent-start-to-2026-with-continued-americas-momentum-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/03/Playtech_1-e1619082435920.jpg?v=3",
+          "caption": "Playtech reports ‘excellent start’ to 2026, with continued Americas momentum",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "On Wednesday, Playtech CEO Mor Weizer described the company’s start to 2026 as “excellent”, with the business benefitting from a better-than-expected performance in the Americas. The update was made in a post-AGM trading update , covering Playtech’s performance in the first four months of 2026. As seen in Playtech’s FY25 trading update and full-year results , the company said it continues to outperform expectations across the Americas region, driven by continued strength in the US and Mexico. Playtech also said “certain European markets” had powered the company’s strong start to the year, as well as a “solid performance” across its live casino segment. Weizer voiced his belief that Playtech was well-placed to maintain its momentum. “Despite the ongoing sector headwinds, the combination of Playtech’s strong expansion in regulated markets, diversified footprint, highly scalable technology and deep partner relationships, leaves the group well positioned to capture the significant market opportunity ahead,” he said in the update. Playtech signed a new deal with Mexico-facing partner Caliente in September 2024 regarding the companies’ Caliplay joint venture, this has been a core area of growth for the supplier over the course of the last year.",
+        "dateline": "2026-05-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Wednesday, Playtech CEO Mor Weizer described the company’s start to 2026 as “excellent”, with the business benefitting from a better-than-expected performance in the Americas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The update was made in a post-AGM trading update , covering Playtech’s performance in the first four months of 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Playtech reports ‘excellent start’ to 2026, with continued Americas momentum",
+            "item": "https://cryptocasinomedia.com/press-releases/playtech-reports-excellent-start-to-2026-with-continued-americas-momentum-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71823022",
+    "slug": "playtech-reports-excellent-start-to-2026-with-continued-americas-momentum-2026",
+    "title": "Playtech reports ‘excellent start’ to 2026, with continued Americas momentum",
+    "publishedAt": "2026-05-20T10:25:15Z",
+    "modifiedAt": "2026-05-20T10:25:15Z",
+    "dateline": "2026-05-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/playtech-excellent-start-2026-continued-americas-momentum/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/03/Playtech_1-e1619082435920.jpg?v=3",
+    "excerpt": "Accelerating US business and continued Caliplay growth in Mexico helped Playtech outperform expectations during the opening months of 2026.",
+    "lede": "On Wednesday, Playtech CEO Mor Weizer described the company’s start to 2026 as “excellent”, with the business benefitting from a better-than-expected performance in the Americas.",
+    "body": [
+      "On Wednesday, Playtech CEO Mor Weizer described the company’s start to 2026 as “excellent”, with the business benefitting from a better-than-expected performance in the Americas.",
+      "The update was made in a post-AGM trading update , covering Playtech’s performance in the first four months of 2026.",
+      "As seen in Playtech’s FY25 trading update and full-year results , the company said it continues to outperform expectations across the Americas region, driven by continued strength in the US and Mexico.",
+      "Playtech also said “certain European markets” had powered the company’s strong start to the year, as well as a “solid performance” across its live casino segment.",
+      "Weizer voiced his belief that Playtech was well-placed to maintain its momentum. “Despite the ongoing sector headwinds, the combination of Playtech’s strong expansion in regulated markets, diversified footprint, highly scalable technology and deep partner relationships, leaves the group well positioned to capture the significant market opportunity ahead,” he said in the update.",
+      "Playtech signed a new deal with Mexico-facing partner Caliente in September 2024 regarding the companies’ Caliplay joint venture, this has been a core area of growth for the supplier over the course of the last year."
+    ]
+  }
+}

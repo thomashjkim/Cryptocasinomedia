@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/stockmans-casino-completes-renovation-at-fallon-property-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/stockmans-casino-completes-renovation-at-fallon-property-2026/data.json",
+  "title": "Stockman’s Casino completes renovation at Fallon property — CryptoCasinoMedia",
+  "description": "The Nevada casino has expanded its slot offering and introduced a Boomer’s Sportsbook wagering kiosk.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/b20a8431-ad79-4f5a-9c8c-6bdf11f44d92.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/stockmans-casino-completes-renovation-at-fallon-property-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Stockman’s Casino completes renovation at Fallon property",
+        "description": "The Nevada casino has expanded its slot offering and introduced a Boomer’s Sportsbook wagering kiosk.",
+        "datePublished": "2026-09-24T12:28:26Z",
+        "dateModified": "2026-09-24T12:28:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/stockmans-casino-completes-renovation-at-fallon-property-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/b20a8431-ad79-4f5a-9c8c-6bdf11f44d92.jpg?v=3",
+          "caption": "Stockman’s Casino completes renovation at Fallon property",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Nevada casino has expanded its slot offering and introduced a Boomer’s Sportsbook wagering kiosk. U.S.- After a year of work, Stockman’s Casino concluded a major upgrade at its Fallon , Nevada property, on September 18. The renovation covered the casino’s 8,600-square-foot gaming floor as well as its kitchen, café and back-of-house operations. The gaming area now houses 235 slot machines , up from 189. More than half of the machines were replaced, while the casino retained its four table games and added new carpeting and an upgraded HVAC system. The kitchen was replaced and the café rebuilt in what General Manager Lou Capone described as “a more classic style.” Boomer’s Sportsbook , the Nevada-focused operator, installed a wagering kiosk at Stockman’s about five months ago. Customers must verify their identity in person at the casino before using the Boomer’s app to place bets statewide. William Hill previously operated the sportsbook at the property. “We’re excited to have inherited a great team and a building with great bones, but it was a bit tired,” Capone told the Nevada Appeal. “So we reinvested in it to bring it back to close to where (Jim) Peters had it when he sold it many years ago.” Stockman’s first opened in Fallon in 1955, serving the local agricultural community and cattle ranchers. The current building was constructed in 1969 by Ken and Glenda Bendickson and Herb Peters, who later became the property’s sole owner. Peters retired in 1989 and transferred the casino to his son Jim and daughter-in-law Kathryn. The Peters family continued to operate Stockman’s until Full House Resorts acquired the property in January 2007. Clarity Game Nevada LLC , led by David Ross and Michael Gaughan III, acquired the real estate for $9.2m in September 2024 and took over casino operations on April 1, 2025.",
+        "dateline": "2026-09-24 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Nevada casino has expanded its slot offering and introduced a Boomer’s Sportsbook wagering kiosk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- After a year of work, Stockman’s Casino concluded a major upgrade at its Fallon , Nevada property, on September 18. The renovation covered the casino’s 8,600-square-foot gaming floor as well as its kitchen, café and back-of-house operations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Stockman’s Casino completes renovation at Fallon property",
+            "item": "https://cryptocasinomedia.com/press-releases/stockmans-casino-completes-renovation-at-fallon-property-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35502615",
+    "slug": "stockmans-casino-completes-renovation-at-fallon-property-2026",
+    "title": "Stockman’s Casino completes renovation at Fallon property",
+    "publishedAt": "2026-09-24T12:28:26Z",
+    "modifiedAt": "2026-09-24T12:28:26Z",
+    "dateline": "2026-09-24 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/stockmans-casino-completes-renovation-at-fallon-property",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/b20a8431-ad79-4f5a-9c8c-6bdf11f44d92.jpg?v=3",
+    "excerpt": "The Nevada casino has expanded its slot offering and introduced a Boomer’s Sportsbook wagering kiosk.",
+    "lede": "The Nevada casino has expanded its slot offering and introduced a Boomer’s Sportsbook wagering kiosk.",
+    "body": [
+      "The Nevada casino has expanded its slot offering and introduced a Boomer’s Sportsbook wagering kiosk.",
+      "U.S.- After a year of work, Stockman’s Casino concluded a major upgrade at its Fallon , Nevada property, on September 18. The renovation covered the casino’s 8,600-square-foot gaming floor as well as its kitchen, café and back-of-house operations.",
+      "The gaming area now houses 235 slot machines , up from 189. More than half of the machines were replaced, while the casino retained its four table games and added new carpeting and an upgraded HVAC system. The kitchen was replaced and the café rebuilt in what General Manager Lou Capone described as “a more classic style.”",
+      "Boomer’s Sportsbook , the Nevada-focused operator, installed a wagering kiosk at Stockman’s about five months ago. Customers must verify their identity in person at the casino before using the Boomer’s app to place bets statewide. William Hill previously operated the sportsbook at the property.",
+      "“We’re excited to have inherited a great team and a building with great bones, but it was a bit tired,” Capone told the Nevada Appeal. “So we reinvested in it to bring it back to close to where (Jim) Peters had it when he sold it many years ago.”",
+      "Stockman’s first opened in Fallon in 1955, serving the local agricultural community and cattle ranchers. The current building was constructed in 1969 by Ken and Glenda Bendickson and Herb Peters, who later became the property’s sole owner. Peters retired in 1989 and transferred the casino to his son Jim and daughter-in-law Kathryn. The Peters family continued to operate Stockman’s until Full House Resorts acquired the property in January 2007. Clarity Game Nevada LLC , led by David Ross and Michael Gaughan III, acquired the real estate for $9.2m in September 2024 and took over casino operations on April 1, 2025."
+    ]
+  }
+}

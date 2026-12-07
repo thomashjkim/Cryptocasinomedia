@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/italy-budget-higher-slot-tax-double-stakes-and-concessions-to-2029/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-budget-higher-slot-tax-double-stakes-and-concessions-to-2029/data.json",
+  "title": "Italy budget: Higher slot tax, double stakes and concessions to 2029 — CryptoCasinoMedia",
+  "description": "The budget bill sent to parliament raises Italy’s slot and VLT levy, doubles slot stakes and prizes and extends land-based concessions to 2029. It is expected to raise about €952m in 2027, according to the bill’s technical estimates.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/italy-parliament-image.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/italy-budget-higher-slot-tax-double-stakes-and-concessions-to-2029/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Italy budget: Higher slot tax, double stakes and concessions to 2029",
+        "description": "The budget bill sent to parliament raises Italy’s slot and VLT levy, doubles slot stakes and prizes and extends land-based concessions to 2029. It is expected to raise about €952m in 2027, according to the bill’s technical estimates.",
+        "datePublished": "2026-11-02T15:14:03Z",
+        "dateModified": "2026-11-02T15:14:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/italy-budget-higher-slot-tax-double-stakes-and-concessions-to-2029/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/italy-parliament-image.jpg?v=3",
+          "caption": "Italy budget: Higher slot tax, double stakes and concessions to 2029",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Italy’s 2027 budget bill will raise the levy on gaming machines, double maximum stakes on slots and extend land-based gambling concessions to the end of 2029, according to the certified text now heading to parliament. Under the bill, the PREU machine levy on slots (AWP) rises from 24% to 25% from 1 January 2027, and on video lottery terminals (VLT) from 8.6% to 9.6%. Slots paying out at least 70% in prizes would pay a reduced 20% rate. At the same time, the maximum stake per slot game doubles from €1 to €2 and the maximum prize from €100 to €200. Betting, slot, VLT and bingo concessions, due to expire on 31 December 2026, are extended to the end of 2029 . Betting shops will pay €14,250 a year per right where gambling is the main business, and €8,550 where it is secondary. Slot and VLT network concessionaires will pay €150 per slot permit and €7,500 per VLT right for the full extension period. Bingo halls face monthly fees of between €6,500 and €14,500, linked to each hall’s card sales. The Gratta e Vinci scratchcard concession is extended to 2029 for €188 million, and Lotto and SuperEnalotto gain an extra weekly draw. The bill also creates a licensing regime for esports and LAN gaming halls offering skill games without cash prizes. Halls will need ADM authorisation, with fees of €200 per device, €1,000 per hall and €10,000 per online platform. Betting of any kind is banned in these venues. It also includes a settlement scheme for long-running disputes over a 2015 levy on slot machines.",
+        "dateline": "2026-11-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Italy’s 2027 budget bill will raise the levy on gaming machines, double maximum stakes on slots and extend land-based gambling concessions to the end of 2029, according to the certified text now heading to parliament."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the bill, the PREU machine levy on slots (AWP) rises from 24% to 25% from 1 January 2027, and on video lottery terminals (VLT) from 8.6% to 9.6%. Slots paying out at least 70% in prizes would pay a reduced 20% rate. At the same time, the maximum stake per slot game doubles from €1 to €2 and the maximum prize from €100 to €200."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Italy budget: Higher slot tax, double stakes and concessions to 2029",
+            "item": "https://cryptocasinomedia.com/press-releases/italy-budget-higher-slot-tax-double-stakes-and-concessions-to-2029/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43073563",
+    "slug": "italy-budget-higher-slot-tax-double-stakes-and-concessions-to-2029",
+    "title": "Italy budget: Higher slot tax, double stakes and concessions to 2029",
+    "publishedAt": "2026-11-02T15:14:03Z",
+    "modifiedAt": "2026-11-02T15:14:03Z",
+    "dateline": "2026-11-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/italy-budget-higher-slot-tax-double-stakes-and-concessions-to-2029/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/italy-parliament-image.jpg?v=3",
+    "excerpt": "The budget bill sent to parliament raises Italy’s slot and VLT levy, doubles slot stakes and prizes and extends land-based concessions to 2029. It is expected to raise about €952m in 2027, according to the bill’s technical estimates.",
+    "lede": "Italy’s 2027 budget bill will raise the levy on gaming machines, double maximum stakes on slots and extend land-based gambling concessions to the end of 2029, according to the certified text now heading to parliament.",
+    "body": [
+      "Italy’s 2027 budget bill will raise the levy on gaming machines, double maximum stakes on slots and extend land-based gambling concessions to the end of 2029, according to the certified text now heading to parliament.",
+      "Under the bill, the PREU machine levy on slots (AWP) rises from 24% to 25% from 1 January 2027, and on video lottery terminals (VLT) from 8.6% to 9.6%. Slots paying out at least 70% in prizes would pay a reduced 20% rate. At the same time, the maximum stake per slot game doubles from €1 to €2 and the maximum prize from €100 to €200.",
+      "Betting, slot, VLT and bingo concessions, due to expire on 31 December 2026, are extended to the end of 2029 .",
+      "Betting shops will pay €14,250 a year per right where gambling is the main business, and €8,550 where it is secondary. Slot and VLT network concessionaires will pay €150 per slot permit and €7,500 per VLT right for the full extension period. Bingo halls face monthly fees of between €6,500 and €14,500, linked to each hall’s card sales.",
+      "The Gratta e Vinci scratchcard concession is extended to 2029 for €188 million, and Lotto and SuperEnalotto gain an extra weekly draw.",
+      "The bill also creates a licensing regime for esports and LAN gaming halls offering skill games without cash prizes. Halls will need ADM authorisation, with fees of €200 per device, €1,000 per hall and €10,000 per online platform. Betting of any kind is banned in these venues. It also includes a settlement scheme for long-running disputes over a 2015 levy on slot machines."
+    ]
+  }
+}

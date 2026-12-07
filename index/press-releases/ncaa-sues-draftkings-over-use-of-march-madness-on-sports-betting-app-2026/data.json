@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ncaa-sues-draftkings-over-use-of-march-madness-on-sports-betting-app-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ncaa-sues-draftkings-over-use-of-march-madness-on-sports-betting-app-2026/data.json",
+  "title": "NCAA Sues DraftKings Over Use of March Madness on Sports Betting App — CryptoCasinoMedia",
+  "description": "College athletics governing body wants a restraining order in place before Sweet 16 next week, seeks triple damages (UPDATE 3/21 11:50 am ET) – This article has been updated to include DraftKings’ statement. As the NCAA Men’s Basketball Tournament entered its ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/NCAA_Tourney_pic.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ncaa-sues-draftkings-over-use-of-march-madness-on-sports-betting-app-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NCAA Sues DraftKings Over Use of March Madness on Sports Betting App",
+        "description": "College athletics governing body wants a restraining order in place before Sweet 16 next week, seeks triple damages (UPDATE 3/21 11:50 am ET) – This article has been updated to include DraftKings’ statement. As the NCAA Men’s Basketball Tournament entered its ",
+        "datePublished": "2026-03-21T02:53:35Z",
+        "dateModified": "2026-03-21T02:53:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ncaa-sues-draftkings-over-use-of-march-madness-on-sports-betting-app-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/NCAA_Tourney_pic.jpg?v=3",
+          "caption": "NCAA Sues DraftKings Over Use of March Madness on Sports Betting App",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "College athletics governing body wants a restraining order in place before Sweet 16 next week, seeks triple damages (UPDATE 3/21 11:50 am ET) – This article has been updated to include DraftKings’ statement. As the NCAA Men’s Basketball Tournament entered its second day, the governing body overseeing college athletics filed a lawsuit in federal court on Friday against DraftKings, claiming the Boston-based company used March Madness and other registered NCAA trademarks without permission on its sports betting app. In the 37-page complaint submitted to the U.S. District Court for the Southern District of Indiana in Indianapolis, the NCAA, which is based in the Indiana state capital, said DraftKings removed only some references when initially asked. Every day that DraftKings is permitted to continue its unlawful use of the NCAA Basketball Marks and confusingly similar variations on its gambling platform undermines the NCAA’s longstanding anti‑gambling stances, erodes public trust, and inflicts continuing and irreparable harm on the NCAA’s reputation and the goodwill symbolized by its famous marks,” the filing states. The NCAA seeks a temporary restraining order against DraftKings that would take effect before the start of the Sweet 16, the regional semifinals. The men’s Sweet 16 starts next Thursday, while the women’s games start the following day.",
+        "dateline": "2026-03-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "College athletics governing body wants a restraining order in place before Sweet 16 next week, seeks triple damages"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "(UPDATE 3/21 11:50 am ET) – This article has been updated to include DraftKings’ statement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NCAA Sues DraftKings Over Use of March Madness on Sports Betting App",
+            "item": "https://cryptocasinomedia.com/press-releases/ncaa-sues-draftkings-over-use-of-march-madness-on-sports-betting-app-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60691974",
+    "slug": "ncaa-sues-draftkings-over-use-of-march-madness-on-sports-betting-app-2026",
+    "title": "NCAA Sues DraftKings Over Use of March Madness on Sports Betting App",
+    "publishedAt": "2026-03-21T02:53:35Z",
+    "modifiedAt": "2026-03-21T02:53:35Z",
+    "dateline": "2026-03-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/118570/ncaa-takes-draftkings-to-federal-court-over-use-of-march-madness-on-sports-betting-app",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/NCAA_Tourney_pic.jpg?v=3",
+    "excerpt": "College athletics governing body wants a restraining order in place before Sweet 16 next week, seeks triple damages (UPDATE 3/21 11:50 am ET) – This article has been updated to include DraftKings’ statement. As the NCAA Men’s Basketball Tournament entered its ",
+    "lede": "College athletics governing body wants a restraining order in place before Sweet 16 next week, seeks triple damages",
+    "body": [
+      "College athletics governing body wants a restraining order in place before Sweet 16 next week, seeks triple damages",
+      "(UPDATE 3/21 11:50 am ET) – This article has been updated to include DraftKings’ statement.",
+      "As the NCAA Men’s Basketball Tournament entered its second day, the governing body overseeing college athletics filed a lawsuit in federal court on Friday against DraftKings, claiming the Boston-based company used March Madness and other registered NCAA trademarks without permission on its sports betting app.",
+      "In the 37-page complaint submitted to the U.S. District Court for the Southern District of Indiana in Indianapolis, the NCAA, which is based in the Indiana state capital, said DraftKings removed only some references when initially asked.",
+      "Every day that DraftKings is permitted to continue its unlawful use of the NCAA Basketball Marks and confusingly similar variations on its gambling platform undermines the NCAA’s longstanding anti‑gambling stances, erodes public trust, and inflicts continuing and irreparable harm on the NCAA’s reputation and the goodwill symbolized by its famous marks,” the filing states.",
+      "The NCAA seeks a temporary restraining order against DraftKings that would take effect before the start of the Sweet 16, the regional semifinals. The men’s Sweet 16 starts next Thursday, while the women’s games start the following day."
+    ]
+  }
+}

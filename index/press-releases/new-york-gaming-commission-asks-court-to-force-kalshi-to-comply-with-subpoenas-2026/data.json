@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/data.json",
+  "title": "New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas — CryptoCasinoMedia",
+  "description": "The New York State Gaming Commission has asked a Manhattan court to force Kalshi to hand over records on its sports-event contracts, its users under 21 and its advertising, as the regulator weighs civil penalties against the prediction market operator. New Yor",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/ny-county-courthouse-kalshi-subpoenas.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas",
+        "description": "The New York State Gaming Commission has asked a Manhattan court to force Kalshi to hand over records on its sports-event contracts, its users under 21 and its advertising, as the regulator weighs civil penalties against the prediction market operator. New Yor",
+        "datePublished": "2026-10-25T16:05:35Z",
+        "dateModified": "2026-10-25T16:05:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/ny-county-courthouse-kalshi-subpoenas.jpg?v=3",
+          "caption": "New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The New York State Gaming Commission has asked a Manhattan court to force Kalshi to hand over records on its sports-event contracts, its users under 21 and its advertising, as the regulator weighs civil penalties against the prediction market operator. New York’s gaming regulator has opened a new front in its long-running dispute with Kalshi, asking a state court to compel the prediction market operator to comply with investigative subpoenas it says have gone largely unanswered since the summer. Kalshi Inc. and KalshiEX LLC are named as respondents in the verified petition, which the Commission lodged with the New York State Supreme Court in Manhattan. The Commission is represented by the office of Attorney General Letitia James. The court’s electronic filing system logged the petition as received on October 22, 2026. The filing became public on October 23, when sports betting attorney Daniel Wallach shared pages from the petition on X. BREAKING: The NYS Gaming Commission has sued Kalshi in NY County Supreme Court to force compliance with subpoenas seeking records on its sports-event contracts, offerings to NY’ers under 21, ads describing its products as wagers or bets, and ownership and corporate structure. pic.twitter.com/17Iiy3b0aV The subpoenas at the center of the petition seek four broad categories of information. As described in the pages Wallach posted, the Commission wants records on Kalshi’s sports-event contracts, on products offered to New Yorkers under the age of 21, on advertising that describes Kalshi’s products as wagers or bets, and on the company’s ownership and corporate structure.",
+        "dateline": "2026-10-25 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The New York State Gaming Commission has asked a Manhattan court to force Kalshi to hand over records on its sports-event contracts, its users under 21 and its advertising, as the regulator weighs civil penalties against the prediction market operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New York’s gaming regulator has opened a new front in its long-running dispute with Kalshi, asking a state court to compel the prediction market operator to comply with investigative subpoenas it says have gone largely unanswered since the summer."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas",
+            "item": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52951045",
+    "slug": "new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026",
+    "title": "New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas",
+    "publishedAt": "2026-10-25T16:05:35Z",
+    "modifiedAt": "2026-10-25T16:05:35Z",
+    "dateline": "2026-10-25 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197514/new-york-gaming-commission-kalshi-subpoenas-court",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/ny-county-courthouse-kalshi-subpoenas.jpg?v=3",
+    "excerpt": "The New York State Gaming Commission has asked a Manhattan court to force Kalshi to hand over records on its sports-event contracts, its users under 21 and its advertising, as the regulator weighs civil penalties against the prediction market operator. New Yor",
+    "lede": "The New York State Gaming Commission has asked a Manhattan court to force Kalshi to hand over records on its sports-event contracts, its users under 21 and its advertising, as the regulator weighs civil penalties against the prediction market operator.",
+    "body": [
+      "The New York State Gaming Commission has asked a Manhattan court to force Kalshi to hand over records on its sports-event contracts, its users under 21 and its advertising, as the regulator weighs civil penalties against the prediction market operator.",
+      "New York’s gaming regulator has opened a new front in its long-running dispute with Kalshi, asking a state court to compel the prediction market operator to comply with investigative subpoenas it says have gone largely unanswered since the summer.",
+      "Kalshi Inc. and KalshiEX LLC are named as respondents in the verified petition, which the Commission lodged with the New York State Supreme Court in Manhattan. The Commission is represented by the office of Attorney General Letitia James. The court’s electronic filing system logged the petition as received on October 22, 2026.",
+      "The filing became public on October 23, when sports betting attorney Daniel Wallach shared pages from the petition on X.",
+      "BREAKING: The NYS Gaming Commission has sued Kalshi in NY County Supreme Court to force compliance with subpoenas seeking records on its sports-event contracts, offerings to NY’ers under 21, ads describing its products as wagers or bets, and ownership and corporate structure. pic.twitter.com/17Iiy3b0aV",
+      "The subpoenas at the center of the petition seek four broad categories of information. As described in the pages Wallach posted, the Commission wants records on Kalshi’s sports-event contracts, on products offered to New Yorkers under the age of 21, on advertising that describes Kalshi’s products as wagers or bets, and on the company’s ownership and corporate structure."
+    ]
+  }
+}

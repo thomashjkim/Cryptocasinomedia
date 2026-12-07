@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-soldier-seeks-dismissal-of-cftc-polymarket-case-says-maduro-contracts-were-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-soldier-seeks-dismissal-of-cftc-polymarket-case-says-maduro-contracts-were-2026/data.json",
+  "title": "US Soldier Seeks Dismissal of CFTC Polymarket Case, Says Maduro Contracts Were Not ‘Swaps’ — CryptoCasinoMedia",
+  "description": "The defense argues the Maduro-related prediction market contracts were not swaps under the Commodity Exchange Act and says the CFTC exceeded its authority in bringing the case. The U.S. Army Special Forces soldier accused of using confidential information to p",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/defendant-nameplate-courtroom-polymarket-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-soldier-seeks-dismissal-of-cftc-polymarket-case-says-maduro-contracts-were-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US Soldier Seeks Dismissal of CFTC Polymarket Case, Says Maduro Contracts Were Not ‘Swaps’",
+        "description": "The defense argues the Maduro-related prediction market contracts were not swaps under the Commodity Exchange Act and says the CFTC exceeded its authority in bringing the case. The U.S. Army Special Forces soldier accused of using confidential information to p",
+        "datePublished": "2026-07-07T14:01:20Z",
+        "dateModified": "2026-07-07T14:01:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-soldier-seeks-dismissal-of-cftc-polymarket-case-says-maduro-contracts-were-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/defendant-nameplate-courtroom-polymarket-.jpg?v=3",
+          "caption": "US Soldier Seeks Dismissal of CFTC Polymarket Case, Says Maduro Contracts Were Not ‘Swaps’",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The defense argues the Maduro-related prediction market contracts were not swaps under the Commodity Exchange Act and says the CFTC exceeded its authority in bringing the case. The U.S. Army Special Forces soldier accused of using confidential information to profit on Polymarket is arguing the CFTC’s civil enforcement case against him should be dismissed because event contracts do not qualify as “swaps” under the Commodities Exchange Act (CEA) and the agency exceeded its authority in bringing the case. The CFTC sued Gannon Ken Van Dyke in April , alleging he used confidential military information tied to the capture of Venezuelan President Nicolás Maduro and used it to purchase Polymarket event contracts tied to whether Maduro would leave office. Prosecutors allege that Van Dyke profited more than $400,000 from roughly $33,000 in wagers. The civil case parallels a criminal prosecution. In a pre-motion conference letter , Gannon Ken Van Dyke’s defense called the CFTC’s case “unprecedented” and raised “multiple issues of first impression.” Van Dyke’s principal argument is that the CFTC cannot pursue its claims because the Polymarket contracts do not meet the statutory definition of swaps.",
+        "dateline": "2026-07-07 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The defense argues the Maduro-related prediction market contracts were not swaps under the Commodity Exchange Act and says the CFTC exceeded its authority in bringing the case."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The U.S. Army Special Forces soldier accused of using confidential information to profit on Polymarket is arguing the CFTC’s civil enforcement case against him should be dismissed because event contracts do not qualify as “swaps” under the Commodities Exchange Act (CEA) and the agency exceeded its authority in bringing the case."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US Soldier Seeks Dismissal of CFTC Polymarket Case, Says Maduro Contracts Were Not ‘Swaps’",
+            "item": "https://cryptocasinomedia.com/press-releases/us-soldier-seeks-dismissal-of-cftc-polymarket-case-says-maduro-contracts-were-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34958150",
+    "slug": "us-soldier-seeks-dismissal-of-cftc-polymarket-case-says-maduro-contracts-were-2026",
+    "title": "US Soldier Seeks Dismissal of CFTC Polymarket Case, Says Maduro Contracts Were Not ‘Swaps’",
+    "publishedAt": "2026-07-07T14:01:20Z",
+    "modifiedAt": "2026-07-07T14:01:20Z",
+    "dateline": "2026-07-07 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/172237/us-soldier-seeks-dismissal-cftc-polymarket-insider-trading-case",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/defendant-nameplate-courtroom-polymarket-.jpg?v=3",
+    "excerpt": "The defense argues the Maduro-related prediction market contracts were not swaps under the Commodity Exchange Act and says the CFTC exceeded its authority in bringing the case. The U.S. Army Special Forces soldier accused of using confidential information to p",
+    "lede": "The defense argues the Maduro-related prediction market contracts were not swaps under the Commodity Exchange Act and says the CFTC exceeded its authority in bringing the case.",
+    "body": [
+      "The defense argues the Maduro-related prediction market contracts were not swaps under the Commodity Exchange Act and says the CFTC exceeded its authority in bringing the case.",
+      "The U.S. Army Special Forces soldier accused of using confidential information to profit on Polymarket is arguing the CFTC’s civil enforcement case against him should be dismissed because event contracts do not qualify as “swaps” under the Commodities Exchange Act (CEA) and the agency exceeded its authority in bringing the case.",
+      "The CFTC sued Gannon Ken Van Dyke in April , alleging he used confidential military information tied to the capture of Venezuelan President Nicolás Maduro and used it to purchase Polymarket event contracts tied to whether Maduro would leave office.",
+      "Prosecutors allege that Van Dyke profited more than $400,000 from roughly $33,000 in wagers. The civil case parallels a criminal prosecution.",
+      "In a pre-motion conference letter , Gannon Ken Van Dyke’s defense called the CFTC’s case “unprecedented” and raised “multiple issues of first impression.”",
+      "Van Dyke’s principal argument is that the CFTC cannot pursue its claims because the Polymarket contracts do not meet the statutory definition of swaps."
+    ]
+  }
+}

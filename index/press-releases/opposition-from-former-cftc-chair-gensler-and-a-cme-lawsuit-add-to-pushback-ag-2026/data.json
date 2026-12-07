@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/opposition-from-former-cftc-chair-gensler-and-a-cme-lawsuit-add-to-pushback-ag-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/opposition-from-former-cftc-chair-gensler-and-a-cme-lawsuit-add-to-pushback-ag-2026/data.json",
+  "title": "Opposition from former CFTC chair Gensler and a CME lawsuit add to pushback against prediction markets — CryptoCasinoMedia",
+  "description": "The list of CFTC opponents is growing, and former chair Gary Gensler and the Chicago Mercantile Exchange are the latest to challenge the growth of prediction markets.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/opposition-from-former-cftc-chair-gensler-and-a-cme-lawsuit-add-to-pushback-ag-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Opposition from former CFTC chair Gensler and a CME lawsuit add to pushback against prediction markets",
+        "description": "The list of CFTC opponents is growing, and former chair Gary Gensler and the Chicago Mercantile Exchange are the latest to challenge the growth of prediction markets.",
+        "datePublished": "2026-06-24T22:33:52Z",
+        "dateModified": "2026-06-24T22:33:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/opposition-from-former-cftc-chair-gensler-and-a-cme-lawsuit-add-to-pushback-ag-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+          "caption": "Opposition from former CFTC chair Gensler and a CME lawsuit add to pushback against prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "As the fight between prediction markets and the gaming industry evolves, the list of detractors for both the exchanges and their regulator, the Commodity Futures Trading Commission, has grown to include some very notable parties, such as a former CFTC chairman as well the biggest derivatives marketplace in the US. On Wednesday, the Indian Gaming Association’s New Normal webinar featured Gary Gensler, a longtime financial regulator who served as chair of the Securities and Exchange Commission from 2021 to 2025 and chair of the CFTC from 2009 to 2014. With regard to the latter, Gensler helmed the commission during the height of the Great Recession and its subsequent fallout, including the passage of the Dodd-Frank Act in 2010. Gensler has become a vocal critic of both the proliferation of prediction markets and the CFTC’s role in encouraging their growth. He has voiced this disagreement both in the media and in court, having filed an amicus brief in favour of Ohio in that state’s lawsuit with Kalshi on 11 June. His biggest contention, as he reiterated this week, is that Congress never intended for the CFTC to become the nation’s de facto betting regulator by allowing trading on sports event contracts. “I chose to speak up … as a friend of the court to say, ‘What were we all doing [at the CFTC] back then, and what were we not doing back then?’ And by the way, unambiguously, we were not trying to have a federal regulator regulate sports betting,” Gensler told hosts Victor Rocha and Jason Giles. As a former leader of the CFTC who was at the agency when many of the rules now being contested were implemented, Gensler is among the most notable prediction market opponents to date. In his Ohio brief and in his appearance on Wednesday, the former CFTC and SEC chief sided with the gaming industry on two points: sports event contracts are not financial swaps and the CFTC does not have the resources to oversee nationwide betting. If sports event contracts are in fact swaps, Gensler told Rocha and Giles, then every state-level and tribal sports bet placed in the last decade is technically illegal, which would be a highly unlikely Congressional intention.",
+        "dateline": "2026-06-24 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As the fight between prediction markets and the gaming industry evolves, the list of detractors for both the exchanges and their regulator, the Commodity Futures Trading Commission, has grown to include some very notable parties, such as a former CFTC chairman as well the biggest derivatives marketplace in the US."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Wednesday, the Indian Gaming Association’s New Normal webinar featured Gary Gensler, a longtime financial regulator who served as chair of the Securities and Exchange Commission from 2021 to 2025 and chair of the CFTC from 2009 to 2014. With regard to the latter, Gensler helmed the commission during the height of the Great Recession and its subsequent fallout, including the passage of the Dodd-Frank Act in 2010."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Opposition from former CFTC chair Gensler and a CME lawsuit add to pushback against prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/opposition-from-former-cftc-chair-gensler-and-a-cme-lawsuit-add-to-pushback-ag-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80134527",
+    "slug": "opposition-from-former-cftc-chair-gensler-and-a-cme-lawsuit-add-to-pushback-ag-2026",
+    "title": "Opposition from former CFTC chair Gensler and a CME lawsuit add to pushback against prediction markets",
+    "publishedAt": "2026-06-24T22:33:52Z",
+    "modifiedAt": "2026-06-24T22:33:52Z",
+    "dateline": "2026-06-24 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/opponents-prediction-markets-cftc/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/09/logo-cftc.jpg?v=3",
+    "excerpt": "The list of CFTC opponents is growing, and former chair Gary Gensler and the Chicago Mercantile Exchange are the latest to challenge the growth of prediction markets.",
+    "lede": "As the fight between prediction markets and the gaming industry evolves, the list of detractors for both the exchanges and their regulator, the Commodity Futures Trading Commission, has grown to include some very notable parties, such as a former CFTC chairman as well the biggest derivatives marketplace in the US.",
+    "body": [
+      "As the fight between prediction markets and the gaming industry evolves, the list of detractors for both the exchanges and their regulator, the Commodity Futures Trading Commission, has grown to include some very notable parties, such as a former CFTC chairman as well the biggest derivatives marketplace in the US.",
+      "On Wednesday, the Indian Gaming Association’s New Normal webinar featured Gary Gensler, a longtime financial regulator who served as chair of the Securities and Exchange Commission from 2021 to 2025 and chair of the CFTC from 2009 to 2014. With regard to the latter, Gensler helmed the commission during the height of the Great Recession and its subsequent fallout, including the passage of the Dodd-Frank Act in 2010.",
+      "Gensler has become a vocal critic of both the proliferation of prediction markets and the CFTC’s role in encouraging their growth. He has voiced this disagreement both in the media and in court, having filed an amicus brief in favour of Ohio in that state’s lawsuit with Kalshi on 11 June. His biggest contention, as he reiterated this week, is that Congress never intended for the CFTC to become the nation’s de facto betting regulator by allowing trading on sports event contracts.",
+      "“I chose to speak up … as a friend of the court to say, ‘What were we all doing [at the CFTC] back then, and what were we not doing back then?’ And by the way, unambiguously, we were not trying to have a federal regulator regulate sports betting,” Gensler told hosts Victor Rocha and Jason Giles.",
+      "As a former leader of the CFTC who was at the agency when many of the rules now being contested were implemented, Gensler is among the most notable prediction market opponents to date. In his Ohio brief and in his appearance on Wednesday, the former CFTC and SEC chief sided with the gaming industry on two points: sports event contracts are not financial swaps and the CFTC does not have the resources to oversee nationwide betting.",
+      "If sports event contracts are in fact swaps, Gensler told Rocha and Giles, then every state-level and tribal sports bet placed in the last decade is technically illegal, which would be a highly unlikely Congressional intention."
+    ]
+  }
+}

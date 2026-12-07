@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sports-betting-operator-suspended-and-fined-for-breaches-of-anti-money-launder-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sports-betting-operator-suspended-and-fined-for-breaches-of-anti-money-launder-2026/data.json",
+  "title": "Sports betting operator suspended and fined for breaches of anti-money laundering rules in France — CryptoCasinoMedia",
+  "description": "The CNS also fined two senior executives at the French sports betting operator.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/89a9d46f-e5a4-4ff5-a887-ed458d58ee89.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sports-betting-operator-suspended-and-fined-for-breaches-of-anti-money-launder-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sports betting operator suspended and fined for breaches of anti-money laundering rules in France",
+        "description": "The CNS also fined two senior executives at the French sports betting operator.",
+        "datePublished": "2026-09-23T18:15:27Z",
+        "dateModified": "2026-09-23T18:15:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sports-betting-operator-suspended-and-fined-for-breaches-of-anti-money-launder-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/89a9d46f-e5a4-4ff5-a887-ed458d58ee89.jpg?v=3",
+          "caption": "Sports betting operator suspended and fined for breaches of anti-money laundering rules in France",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The CNS also fined two senior executives at the French sports betting operator. France.- The National Sanctions Committee (CNS) has handed down financial penalties and temporary industry bans to a licensed online sports betting operator and two senior executives. The watchdog cited breaches of French and European asset-freezing regulations designed to combat money laundering and terrorist financing. The sanctions stem from a case referred to the CNS by the French gambling regulator, the ANJ , last year. The committee upheld the action in July, but the ANJ only published the ruling this week. Under the decision, the operator, identified only as “GU”, was fined €20,000 and ordered to suspend online betting activities for two months. The former chief executive and head of the parent company that supplied staff to the business, identified as Monsieur AB, received a two-month prohibition from managing activities within the online betting sector alongside a €20,000 fine. Compliance officer Madame BG was also barred from management activities in the sector for two months and fined €5,000. The CNS chose not to disclose the identities of the individuals involved, citing procedural rules aimed at avoiding disproportionate harm. No penalties were imposed on the company’s legal officer or its owner and principal shareholder. The case centred on a customer account opened on December 3 2023 by an individual whose name appeared on France’s register of persons subject to an asset-freezing order . According to the ruling, the operator’s systems generated alerts on the same day, but the account was nevertheless validated 11 days later, on December 14.",
+        "dateline": "2026-09-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CNS also fined two senior executives at the French sports betting operator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "France.- The National Sanctions Committee (CNS) has handed down financial penalties and temporary industry bans to a licensed online sports betting operator and two senior executives. The watchdog cited breaches of French and European asset-freezing regulations designed to combat money laundering and terrorist financing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sports betting operator suspended and fined for breaches of anti-money laundering rules in France",
+            "item": "https://cryptocasinomedia.com/press-releases/sports-betting-operator-suspended-and-fined-for-breaches-of-anti-money-launder-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8031684",
+    "slug": "sports-betting-operator-suspended-and-fined-for-breaches-of-anti-money-launder-2026",
+    "title": "Sports betting operator suspended and fined for breaches of anti-money laundering rules in France",
+    "publishedAt": "2026-09-23T18:15:27Z",
+    "modifiedAt": "2026-09-23T18:15:27Z",
+    "dateline": "2026-09-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/sports-betting-operator-suspended-and-fined-for-breaches-of-anti-money-laundering-rules-in-france",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/89a9d46f-e5a4-4ff5-a887-ed458d58ee89.jpg?v=3",
+    "excerpt": "The CNS also fined two senior executives at the French sports betting operator.",
+    "lede": "The CNS also fined two senior executives at the French sports betting operator.",
+    "body": [
+      "The CNS also fined two senior executives at the French sports betting operator.",
+      "France.- The National Sanctions Committee (CNS) has handed down financial penalties and temporary industry bans to a licensed online sports betting operator and two senior executives. The watchdog cited breaches of French and European asset-freezing regulations designed to combat money laundering and terrorist financing.",
+      "The sanctions stem from a case referred to the CNS by the French gambling regulator, the ANJ , last year. The committee upheld the action in July, but the ANJ only published the ruling this week.",
+      "Under the decision, the operator, identified only as “GU”, was fined €20,000 and ordered to suspend online betting activities for two months. The former chief executive and head of the parent company that supplied staff to the business, identified as Monsieur AB, received a two-month prohibition from managing activities within the online betting sector alongside a €20,000 fine. Compliance officer Madame BG was also barred from management activities in the sector for two months and fined €5,000.",
+      "The CNS chose not to disclose the identities of the individuals involved, citing procedural rules aimed at avoiding disproportionate harm. No penalties were imposed on the company’s legal officer or its owner and principal shareholder.",
+      "The case centred on a customer account opened on December 3 2023 by an individual whose name appeared on France’s register of persons subject to an asset-freezing order . According to the ruling, the operator’s systems generated alerts on the same day, but the account was nevertheless validated 11 days later, on December 14."
+    ]
+  }
+}

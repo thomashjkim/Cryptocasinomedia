@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-takes-ohio-to-court-cftc-opens-the-floor-and-kals-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-takes-ohio-to-court-cftc-opens-the-floor-and-kals-2026/data.json",
+  "title": "The Gambling Wire: Polymarket Takes Ohio to Court, CFTC Opens the Floor and Kalshi Hits Snooze on SCOTUS — CryptoCasinoMedia",
+  "description": "Polymarket takes its fight with Ohio to constitutional grounds, the CFTC weighs the future of event contracts and Kalshi buys more time in its Supreme Court battle, while regulators on both sides of the border hold their ground. Polymarket has a new constituti",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/The-Gambling-Wire-Polymarket-Takes-Ohio-to-Court-CFTC-Opens-the-Floor-and-Kalshi-Hits-Snooze-on-SCOTUS.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-takes-ohio-to-court-cftc-opens-the-floor-and-kals-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Polymarket Takes Ohio to Court, CFTC Opens the Floor and Kalshi Hits Snooze on SCOTUS",
+        "description": "Polymarket takes its fight with Ohio to constitutional grounds, the CFTC weighs the future of event contracts and Kalshi buys more time in its Supreme Court battle, while regulators on both sides of the border hold their ground. Polymarket has a new constituti",
+        "datePublished": "2026-10-20T09:13:12Z",
+        "dateModified": "2026-10-20T09:13:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-takes-ohio-to-court-cftc-opens-the-floor-and-kals-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/The-Gambling-Wire-Polymarket-Takes-Ohio-to-Court-CFTC-Opens-the-Floor-and-Kalshi-Hits-Snooze-on-SCOTUS.png?v=3",
+          "caption": "The Gambling Wire: Polymarket Takes Ohio to Court, CFTC Opens the Floor and Kalshi Hits Snooze on SCOTUS",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Polymarket takes its fight with Ohio to constitutional grounds, the CFTC weighs the future of event contracts and Kalshi buys more time in its Supreme Court battle, while regulators on both sides of the border hold their ground. Polymarket has a new constitutional argument, the CFTC wants everyone’s opinion and Kalshi is in no hurry to reach the Supreme Court. Meanwhile, Washington is pushing back against Novig and Canada is making its position on sports event contracts abundantly clear. The legal battles surrounding prediction markets show little sign of slowing down. Polymarket is taking aim at Ohio’s sports betting laws, the CFTC is inviting public comment on the future of event contracts and state regulators are continuing to defend their turf. Elsewhere, Kalshi wants more time in its Supreme Court proceedings, the Lumbee Tribe has taken a major step toward gaming and Fanatics is promising customers they won’t have to pay extra for fairness. Polymarket has found another way to challenge state gambling regulation, this time by reaching for the US Constitution. In a new complaint filed against Ohio regulators , the prediction market operator argues that the state’s online sports betting framework violates the Commerce Clause by requiring licensees to maintain an in-state physical presence and servers. BREAKING: Polymarket challenges constitutionality of Ohio’s online sports betting regime under the Commerce Clause, claims it discriminates against interstate commerce by requiring an in-state physical presence and in-state servers for licensing—calls it “unlawful protectionism.” pic.twitter.com/a5ElkCA2vb",
+        "dateline": "2026-10-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Polymarket takes its fight with Ohio to constitutional grounds, the CFTC weighs the future of event contracts and Kalshi buys more time in its Supreme Court battle, while regulators on both sides of the border hold their ground."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Polymarket has a new constitutional argument, the CFTC wants everyone’s opinion and Kalshi is in no hurry to reach the Supreme Court. Meanwhile, Washington is pushing back against Novig and Canada is making its position on sports event contracts abundantly clear."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Polymarket Takes Ohio to Court, CFTC Opens the Floor and Kalshi Hits Snooze on SCOTUS",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-takes-ohio-to-court-cftc-opens-the-floor-and-kals-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35302847",
+    "slug": "the-gambling-wire-polymarket-takes-ohio-to-court-cftc-opens-the-floor-and-kals-2026",
+    "title": "The Gambling Wire: Polymarket Takes Ohio to Court, CFTC Opens the Floor and Kalshi Hits Snooze on SCOTUS",
+    "publishedAt": "2026-10-20T09:13:12Z",
+    "modifiedAt": "2026-10-20T09:13:12Z",
+    "dateline": "2026-10-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197267/polymarket-ohio-court-cftc-kalshi-scotus",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/The-Gambling-Wire-Polymarket-Takes-Ohio-to-Court-CFTC-Opens-the-Floor-and-Kalshi-Hits-Snooze-on-SCOTUS.png?v=3",
+    "excerpt": "Polymarket takes its fight with Ohio to constitutional grounds, the CFTC weighs the future of event contracts and Kalshi buys more time in its Supreme Court battle, while regulators on both sides of the border hold their ground. Polymarket has a new constituti",
+    "lede": "Polymarket takes its fight with Ohio to constitutional grounds, the CFTC weighs the future of event contracts and Kalshi buys more time in its Supreme Court battle, while regulators on both sides of the border hold their ground.",
+    "body": [
+      "Polymarket takes its fight with Ohio to constitutional grounds, the CFTC weighs the future of event contracts and Kalshi buys more time in its Supreme Court battle, while regulators on both sides of the border hold their ground.",
+      "Polymarket has a new constitutional argument, the CFTC wants everyone’s opinion and Kalshi is in no hurry to reach the Supreme Court. Meanwhile, Washington is pushing back against Novig and Canada is making its position on sports event contracts abundantly clear.",
+      "The legal battles surrounding prediction markets show little sign of slowing down. Polymarket is taking aim at Ohio’s sports betting laws, the CFTC is inviting public comment on the future of event contracts and state regulators are continuing to defend their turf.",
+      "Elsewhere, Kalshi wants more time in its Supreme Court proceedings, the Lumbee Tribe has taken a major step toward gaming and Fanatics is promising customers they won’t have to pay extra for fairness.",
+      "Polymarket has found another way to challenge state gambling regulation, this time by reaching for the US Constitution. In a new complaint filed against Ohio regulators , the prediction market operator argues that the state’s online sports betting framework violates the Commerce Clause by requiring licensees to maintain an in-state physical presence and servers.",
+      "BREAKING: Polymarket challenges constitutionality of Ohio’s online sports betting regime under the Commerce Clause, claims it discriminates against interstate commerce by requiring an in-state physical presence and in-state servers for licensing—calls it “unlawful protectionism.” pic.twitter.com/a5ElkCA2vb"
+    ]
+  }
+}

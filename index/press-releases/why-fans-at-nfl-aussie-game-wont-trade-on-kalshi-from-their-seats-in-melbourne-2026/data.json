@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/why-fans-at-nfl-aussie-game-wont-trade-on-kalshi-from-their-seats-in-melbourne-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-fans-at-nfl-aussie-game-wont-trade-on-kalshi-from-their-seats-in-melbourne-2026/data.json",
+  "title": "Why fans at NFL Aussie game won’t trade on Kalshi from their seats in Melbourne — CryptoCasinoMedia",
+  "description": "Top prediction markets are banned in Australia, prohibiting fans from trading on event contracts for the historic game.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/melbourne-game-screenshot.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/why-fans-at-nfl-aussie-game-wont-trade-on-kalshi-from-their-seats-in-melbourne-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Why fans at NFL Aussie game won’t trade on Kalshi from their seats in Melbourne",
+        "description": "Top prediction markets are banned in Australia, prohibiting fans from trading on event contracts for the historic game.",
+        "datePublished": "2026-09-10T21:41:45Z",
+        "dateModified": "2026-09-10T21:41:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/why-fans-at-nfl-aussie-game-wont-trade-on-kalshi-from-their-seats-in-melbourne-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/melbourne-game-screenshot.jpg?v=3",
+          "caption": "Why fans at NFL Aussie game won’t trade on Kalshi from their seats in Melbourne",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "When Australia hosts its first-ever regular season NFL game, an estimated 10,000 US fans are expected to attend the matchup at the Melbourne Cricket Ground following an exhausting trip that features one of the world’s longest flight paths. The historic showdown between the Los Angeles Rams and the San Francisco 49ers will take place at a venue located 7,971 miles from Levi’s Stadium, home of the last meeting between the NFC West rivals. Both teams are based in California, a fertile ground for prediction markets given a sports betting ban in a state with more than 39 million residents. But the Americans in attendance for Thursday night’s matchup (Friday in Melbourne) will not be able to live-trade from their seats. That is because trading on prediction markets is illegal down under, according to the Australian Securities and Investment Commission, the nation’s regulator on financial services. Last month, in perhaps the ASIC’s strongest warnings yet against the asset class, the commission reiterated that prediction markets are not licensed as financial markets to operate in Australia. Through the guidance, the regulator urged consumers to exercise caution before partaking in certain investments on offshore platforms which have not obtained licensing nationwide. The advisory could be music to the ears of NFL Commissioner Roger Goodell, whose league has pushed a federal derivatives regulator in the US to enact more rigorous standards to help protect the integrity of professional sports. Ahead of the matchup, Goodell spoke with CNBC from Melbourne. “We think there needs to be stronger regulations into the predictive markets,” he said. “We want to see that to protect the integrity of our game – we want to make sure we are protecting the consumers that are on those platforms.” Despite a rapid ascension throughout the US, Kalshi has been relatively mum on potential international expansion down the road. There is some sentiment that Kalshi will wait to build abroad until after the completion of an initial public offering. At present, Kalshi has sought a valuation of around $44 billion.",
+        "dateline": "2026-09-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When Australia hosts its first-ever regular season NFL game, an estimated 10,000 US fans are expected to attend the matchup at the Melbourne Cricket Ground following an exhausting trip that features one of the world’s longest flight paths."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The historic showdown between the Los Angeles Rams and the San Francisco 49ers will take place at a venue located 7,971 miles from Levi’s Stadium, home of the last meeting between the NFC West rivals. Both teams are based in California, a fertile ground for prediction markets given a sports betting ban in a state with more than 39 million residents. But the Americans in attendance for Thursday night’s matchup (Friday in Melbourne) will not be able to live-trade from their seats."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Why fans at NFL Aussie game won’t trade on Kalshi from their seats in Melbourne",
+            "item": "https://cryptocasinomedia.com/press-releases/why-fans-at-nfl-aussie-game-wont-trade-on-kalshi-from-their-seats-in-melbourne-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49643259",
+    "slug": "why-fans-at-nfl-aussie-game-wont-trade-on-kalshi-from-their-seats-in-melbourne-2026",
+    "title": "Why fans at NFL Aussie game won’t trade on Kalshi from their seats in Melbourne",
+    "publishedAt": "2026-09-10T21:41:45Z",
+    "modifiedAt": "2026-09-10T21:41:45Z",
+    "dateline": "2026-09-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/nfl-aussie-game-kalshi-2026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/melbourne-game-screenshot.jpg?v=3",
+    "excerpt": "Top prediction markets are banned in Australia, prohibiting fans from trading on event contracts for the historic game.",
+    "lede": "When Australia hosts its first-ever regular season NFL game, an estimated 10,000 US fans are expected to attend the matchup at the Melbourne Cricket Ground following an exhausting trip that features one of the world’s longest flight paths.",
+    "body": [
+      "When Australia hosts its first-ever regular season NFL game, an estimated 10,000 US fans are expected to attend the matchup at the Melbourne Cricket Ground following an exhausting trip that features one of the world’s longest flight paths.",
+      "The historic showdown between the Los Angeles Rams and the San Francisco 49ers will take place at a venue located 7,971 miles from Levi’s Stadium, home of the last meeting between the NFC West rivals. Both teams are based in California, a fertile ground for prediction markets given a sports betting ban in a state with more than 39 million residents. But the Americans in attendance for Thursday night’s matchup (Friday in Melbourne) will not be able to live-trade from their seats.",
+      "That is because trading on prediction markets is illegal down under, according to the Australian Securities and Investment Commission, the nation’s regulator on financial services. Last month, in perhaps the ASIC’s strongest warnings yet against the asset class, the commission reiterated that prediction markets are not licensed as financial markets to operate in Australia. Through the guidance, the regulator urged consumers to exercise caution before partaking in certain investments on offshore platforms which have not obtained licensing nationwide.",
+      "The advisory could be music to the ears of NFL Commissioner Roger Goodell, whose league has pushed a federal derivatives regulator in the US to enact more rigorous standards to help protect the integrity of professional sports. Ahead of the matchup, Goodell spoke with CNBC from Melbourne.",
+      "“We think there needs to be stronger regulations into the predictive markets,” he said. “We want to see that to protect the integrity of our game – we want to make sure we are protecting the consumers that are on those platforms.”",
+      "Despite a rapid ascension throughout the US, Kalshi has been relatively mum on potential international expansion down the road. There is some sentiment that Kalshi will wait to build abroad until after the completion of an initial public offering. At present, Kalshi has sought a valuation of around $44 billion."
+    ]
+  }
+}

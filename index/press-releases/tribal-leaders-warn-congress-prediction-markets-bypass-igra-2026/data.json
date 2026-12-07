@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tribal-leaders-warn-congress-prediction-markets-bypass-igra-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tribal-leaders-warn-congress-prediction-markets-bypass-igra-2026/data.json",
+  "title": "Tribal Leaders Warn Congress Prediction Markets Bypass IGRA — CryptoCasinoMedia",
+  "description": "Tribal representatives urged Congress to protect state and tribal gaming authority. They argued that sports-event contracts operate like bets without equivalent regulatory safeguards. Tribal gaming leaders urged Congress to rein in sports prediction markets, a",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/senate-indian-affairs-prediction-markets-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tribal-leaders-warn-congress-prediction-markets-bypass-igra-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tribal Leaders Warn Congress Prediction Markets Bypass IGRA",
+        "description": "Tribal representatives urged Congress to protect state and tribal gaming authority. They argued that sports-event contracts operate like bets without equivalent regulatory safeguards. Tribal gaming leaders urged Congress to rein in sports prediction markets, a",
+        "datePublished": "2026-08-06T12:29:16Z",
+        "dateModified": "2026-08-06T12:29:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tribal-leaders-warn-congress-prediction-markets-bypass-igra-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/senate-indian-affairs-prediction-markets-.jpg?v=3",
+          "caption": "Tribal Leaders Warn Congress Prediction Markets Bypass IGRA",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Tribal representatives urged Congress to protect state and tribal gaming authority. They argued that sports-event contracts operate like bets without equivalent regulatory safeguards. Tribal gaming leaders urged Congress to rein in sports prediction markets, arguing that platforms are using federal commodities law to offer products that function like nationwide sports betting while bypassing the Indian Gaming Regulatory Act (IGRA) and tribal-state compacts. During an Aug. 4 Senate Indian Affairs Committee roundtable , tribal representatives said sports contracts compete directly with regulated gaming without being subject to the same licensing, responsible-gaming, and revenue-sharing requirements. Prediction market operators argue that their products, including sports event contracts, are financial derivatives regulated under the Commodity Exchange Act (CEA). Therefore, they argue, the Commodity Futures Trading Commission (CFTC) has exclusive jurisdiction over their operations. Tribes and a growing number of states, however, argue that sports event contracts constitute illegal sports wagers, regardless of the terminology used. Senate Indian Affairs Committee Vice Chairman Brian Schatz echoed that argument, noting that consumers can wager on the Philadelphia 76ers winning the NBA championship through either a sportsbook or a prediction-market app.",
+        "dateline": "2026-08-06 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tribal representatives urged Congress to protect state and tribal gaming authority. They argued that sports-event contracts operate like bets without equivalent regulatory safeguards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tribal gaming leaders urged Congress to rein in sports prediction markets, arguing that platforms are using federal commodities law to offer products that function like nationwide sports betting while bypassing the Indian Gaming Regulatory Act (IGRA) and tribal-state compacts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tribal Leaders Warn Congress Prediction Markets Bypass IGRA",
+            "item": "https://cryptocasinomedia.com/press-releases/tribal-leaders-warn-congress-prediction-markets-bypass-igra-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47600060",
+    "slug": "tribal-leaders-warn-congress-prediction-markets-bypass-igra-2026",
+    "title": "Tribal Leaders Warn Congress Prediction Markets Bypass IGRA",
+    "publishedAt": "2026-08-06T12:29:16Z",
+    "modifiedAt": "2026-08-06T12:29:16Z",
+    "dateline": "2026-08-06 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/182059/tribal-leaders-congress-prediction-markets-igra",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/senate-indian-affairs-prediction-markets-.jpg?v=3",
+    "excerpt": "Tribal representatives urged Congress to protect state and tribal gaming authority. They argued that sports-event contracts operate like bets without equivalent regulatory safeguards. Tribal gaming leaders urged Congress to rein in sports prediction markets, a",
+    "lede": "Tribal representatives urged Congress to protect state and tribal gaming authority. They argued that sports-event contracts operate like bets without equivalent regulatory safeguards.",
+    "body": [
+      "Tribal representatives urged Congress to protect state and tribal gaming authority. They argued that sports-event contracts operate like bets without equivalent regulatory safeguards.",
+      "Tribal gaming leaders urged Congress to rein in sports prediction markets, arguing that platforms are using federal commodities law to offer products that function like nationwide sports betting while bypassing the Indian Gaming Regulatory Act (IGRA) and tribal-state compacts.",
+      "During an Aug. 4 Senate Indian Affairs Committee roundtable , tribal representatives said sports contracts compete directly with regulated gaming without being subject to the same licensing, responsible-gaming, and revenue-sharing requirements.",
+      "Prediction market operators argue that their products, including sports event contracts, are financial derivatives regulated under the Commodity Exchange Act (CEA). Therefore, they argue, the Commodity Futures Trading Commission (CFTC) has exclusive jurisdiction over their operations.",
+      "Tribes and a growing number of states, however, argue that sports event contracts constitute illegal sports wagers, regardless of the terminology used.",
+      "Senate Indian Affairs Committee Vice Chairman Brian Schatz echoed that argument, noting that consumers can wager on the Philadelphia 76ers winning the NBA championship through either a sportsbook or a prediction-market app."
+    ]
+  }
+}

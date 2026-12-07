@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/burnham-keeps-dcms-stable-as-nandy-keeps-brief-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/burnham-keeps-dcms-stable-as-nandy-keeps-brief-2026/data.json",
+  "title": "Burnham keeps DCMS stable as Nandy keeps brief — CryptoCasinoMedia",
+  "description": "Lisa Nandy will retain the position of Secretary of State for Digital, Culture, Media and Sport under the new leadership of UK Prime Minister, Andy Burnham. After taking office at No. 10 Downing Street yesterday, Burnham announced the first appointments to his",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/ShutterStock_Lisa_Nandy_DCMS.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/burnham-keeps-dcms-stable-as-nandy-keeps-brief-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Burnham keeps DCMS stable as Nandy keeps brief",
+        "description": "Lisa Nandy will retain the position of Secretary of State for Digital, Culture, Media and Sport under the new leadership of UK Prime Minister, Andy Burnham. After taking office at No. 10 Downing Street yesterday, Burnham announced the first appointments to his",
+        "datePublished": "2026-07-21T09:30:24Z",
+        "dateModified": "2026-07-21T09:30:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/burnham-keeps-dcms-stable-as-nandy-keeps-brief-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/ShutterStock_Lisa_Nandy_DCMS.jpg?v=3",
+          "caption": "Burnham keeps DCMS stable as Nandy keeps brief",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Lisa Nandy will retain the position of Secretary of State for Digital, Culture, Media and Sport under the new leadership of UK Prime Minister, Andy Burnham. After taking office at No. 10 Downing Street yesterday, Burnham announced the first appointments to his senior Cabinet, assigning ministers to lead key government departments. Reshuffling Labour’s front bench, Burnham promoted John Healey from Defence Secretary to Chancellor of the Exchequer, replacing Rachel Reeves, who remains without a Cabinet post. Other high-profile appointments saw former party leader Ed Miliband transferred to the Foreign Office as Foreign Secretary. Meanwhile, leadership rival Wes Streeting was appointed Defence Secretary, and Angela Rayner returned to her former role as Secretary of State for Housing. Alongside Home Secretary Shabana Mahmood, Lisa Nandy was the only Cabinet minister to be re-appointed to the same Secretary of State role, where she will continue to lead the Department of Culture, Media and Sport (DCMS). Her reappointment surprised political observers, as Burnham had been expected to assign Nandy a ‘special role’ to oversee his key agenda of local devolution and greater council autonomy, according to reports in The Daily Telegraph in the build up to Burnham becoming PM.",
+        "dateline": "2026-07-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lisa Nandy will retain the position of Secretary of State for Digital, Culture, Media and Sport under the new leadership of UK Prime Minister, Andy Burnham."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After taking office at No. 10 Downing Street yesterday, Burnham announced the first appointments to his senior Cabinet, assigning ministers to lead key government departments."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Burnham keeps DCMS stable as Nandy keeps brief",
+            "item": "https://cryptocasinomedia.com/press-releases/burnham-keeps-dcms-stable-as-nandy-keeps-brief-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7671",
+    "slug": "burnham-keeps-dcms-stable-as-nandy-keeps-brief-2026",
+    "title": "Burnham keeps DCMS stable as Nandy keeps brief",
+    "publishedAt": "2026-07-21T09:30:24Z",
+    "modifiedAt": "2026-07-21T09:30:24Z",
+    "dateline": "2026-07-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/07/21/burnham-dcms-nandy-brief/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/ShutterStock_Lisa_Nandy_DCMS.jpg?v=3",
+    "excerpt": "Lisa Nandy will retain the position of Secretary of State for Digital, Culture, Media and Sport under the new leadership of UK Prime Minister, Andy Burnham. After taking office at No. 10 Downing Street yesterday, Burnham announced the first appointments to his",
+    "lede": "Lisa Nandy will retain the position of Secretary of State for Digital, Culture, Media and Sport under the new leadership of UK Prime Minister, Andy Burnham.",
+    "body": [
+      "Lisa Nandy will retain the position of Secretary of State for Digital, Culture, Media and Sport under the new leadership of UK Prime Minister, Andy Burnham.",
+      "After taking office at No. 10 Downing Street yesterday, Burnham announced the first appointments to his senior Cabinet, assigning ministers to lead key government departments.",
+      "Reshuffling Labour’s front bench, Burnham promoted John Healey from Defence Secretary to Chancellor of the Exchequer, replacing Rachel Reeves, who remains without a Cabinet post.",
+      "Other high-profile appointments saw former party leader Ed Miliband transferred to the Foreign Office as Foreign Secretary. Meanwhile, leadership rival Wes Streeting was appointed Defence Secretary, and Angela Rayner returned to her former role as Secretary of State for Housing.",
+      "Alongside Home Secretary Shabana Mahmood, Lisa Nandy was the only Cabinet minister to be re-appointed to the same Secretary of State role, where she will continue to lead the Department of Culture, Media and Sport (DCMS).",
+      "Her reappointment surprised political observers, as Burnham had been expected to assign Nandy a ‘special role’ to oversee his key agenda of local devolution and greater council autonomy, according to reports in The Daily Telegraph in the build up to Burnham becoming PM."
+    ]
+  }
+}

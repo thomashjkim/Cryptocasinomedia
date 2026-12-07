@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/data.json",
+  "title": "DGOJ presents full roadmap on Spain’s gambling deposit limits system — CryptoCasinoMedia",
+  "description": "DGOJ, the Directorate General of Gambling in Spain, has confirmed the launch of two core projects to overhaul the compliance and player protections of online gambling licences. This morning, the regulator announced its joint deposit limits system and new Playe",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/10/Spain-government.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DGOJ presents full roadmap on Spain’s gambling deposit limits system",
+        "description": "DGOJ, the Directorate General of Gambling in Spain, has confirmed the launch of two core projects to overhaul the compliance and player protections of online gambling licences. This morning, the regulator announced its joint deposit limits system and new Playe",
+        "datePublished": "2026-10-21T09:20:28Z",
+        "dateModified": "2026-10-21T09:20:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/10/Spain-government.jpg?v=3",
+          "caption": "DGOJ presents full roadmap on Spain’s gambling deposit limits system",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "DGOJ , the Directorate General of Gambling in Spain, has confirmed the launch of two core projects to overhaul the compliance and player protections of online gambling licences. This morning, the regulator announced its joint deposit limits system and new Player Portal, designed to give consumers greater control and transparency of their wagering activity across licensed operators. The announcement follows advance notification of the upcoming launches to licensees. Both projects support the safer gambling framework overseen by the Ministry of Consumer Affairs, including the Royal Decree on Safer Gambling Environments, authorised in 2023. The joint limits system will aggregate deposits made by an individual across all licensed operators. Once an applicable threshold is reached, further deposits will be blocked across their accounts. Default limits have been set at €700 per day, €1,750 per week and €3,300 over four weeks , operating alongside existing deposit controls at individual operators. Players can modify or remove their combined limits through a dedicated procedure incorporating enhanced information on gambling risks. Increases or removals will take three working days to become effective, while limits can only be increased once every three months.",
+        "dateline": "2026-10-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DGOJ , the Directorate General of Gambling in Spain, has confirmed the launch of two core projects to overhaul the compliance and player protections of online gambling licences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This morning, the regulator announced its joint deposit limits system and new Player Portal, designed to give consumers greater control and transparency of their wagering activity across licensed operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DGOJ presents full roadmap on Spain’s gambling deposit limits system",
+            "item": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-22269661",
+    "slug": "dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026",
+    "title": "DGOJ presents full roadmap on Spain’s gambling deposit limits system",
+    "publishedAt": "2026-10-21T09:20:28Z",
+    "modifiedAt": "2026-10-21T09:20:28Z",
+    "dateline": "2026-10-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/10/21/spain-gambling-deposits-dgoj/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/10/Spain-government.jpg?v=3",
+    "excerpt": "DGOJ, the Directorate General of Gambling in Spain, has confirmed the launch of two core projects to overhaul the compliance and player protections of online gambling licences. This morning, the regulator announced its joint deposit limits system and new Playe",
+    "lede": "DGOJ , the Directorate General of Gambling in Spain, has confirmed the launch of two core projects to overhaul the compliance and player protections of online gambling licences.",
+    "body": [
+      "DGOJ , the Directorate General of Gambling in Spain, has confirmed the launch of two core projects to overhaul the compliance and player protections of online gambling licences.",
+      "This morning, the regulator announced its joint deposit limits system and new Player Portal, designed to give consumers greater control and transparency of their wagering activity across licensed operators.",
+      "The announcement follows advance notification of the upcoming launches to licensees. Both projects support the safer gambling framework overseen by the Ministry of Consumer Affairs, including the Royal Decree on Safer Gambling Environments, authorised in 2023.",
+      "The joint limits system will aggregate deposits made by an individual across all licensed operators. Once an applicable threshold is reached, further deposits will be blocked across their accounts.",
+      "Default limits have been set at €700 per day, €1,750 per week and €3,300 over four weeks , operating alongside existing deposit controls at individual operators.",
+      "Players can modify or remove their combined limits through a dedicated procedure incorporating enhanced information on gambling risks. Increases or removals will take three working days to become effective, while limits can only be increased once every three months."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/south-korean-casinos-urge-government-to-scrap-five-year-permit-plan-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-korean-casinos-urge-government-to-scrap-five-year-permit-plan-2026/data.json",
+  "title": "South Korean Casinos Urge Government to Scrap Five-Year Permit Plan — CryptoCasinoMedia",
+  "description": "South Korean casinos want the government to abandon plans to introduce a five-year renewable permit system and hike their contributions to a central tourism fund. Since the Ministry of Culture, Sports, and Tourism unveiled its plans last month, casino operator",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/South-Korean-Casinos-Urge-Government-to-Scrap-Five-Year-Permit-Plan.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/south-korean-casinos-urge-government-to-scrap-five-year-permit-plan-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "South Korean Casinos Urge Government to Scrap Five-Year Permit Plan",
+        "description": "South Korean casinos want the government to abandon plans to introduce a five-year renewable permit system and hike their contributions to a central tourism fund. Since the Ministry of Culture, Sports, and Tourism unveiled its plans last month, casino operator",
+        "datePublished": "2026-08-10T13:31:51Z",
+        "dateModified": "2026-08-10T13:31:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/south-korean-casinos-urge-government-to-scrap-five-year-permit-plan-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/South-Korean-Casinos-Urge-Government-to-Scrap-Five-Year-Permit-Plan.jpg?v=3",
+          "caption": "South Korean Casinos Urge Government to Scrap Five-Year Permit Plan",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "South Korean casinos want the government to abandon plans to introduce a five-year renewable permit system and hike their contributions to a central tourism fund. Since the Ministry of Culture, Sports, and Tourism unveiled its plans last month, casino operators’ share prices have taken a tumble , and financial analysts have adjusted their earnings forecasts downward. The ministry says it may push to raise the percentage of revenues that operators must pay into the Tourism Promotion and Development Fund to 15%. Casino operators currently pay 10%. The same ministry also wants to eliminate the existing permanent concessions program in favor of a five-year licensing system. The new system would involve numerous new compliance checks and application protocols. Some casino-related groups say that if operators end up paying higher bills, jobs may be at risk, the South Korean media outlet Dailian reported . “If fund contributions increase, companies will have no choice but to cut costs,” said Hwang Joo-ho , Secretary General of Paradise City’s Labor Union. “That is highly likely to lead to reduced labor costs, fewer new hires, and cuts in both wages and benefits.”",
+        "dateline": "2026-08-10 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "South Korean casinos want the government to abandon plans to introduce a five-year renewable permit system and hike their contributions to a central tourism fund."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since the Ministry of Culture, Sports, and Tourism unveiled its plans last month, casino operators’ share prices have taken a tumble , and financial analysts have adjusted their earnings forecasts downward."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "South Korean Casinos Urge Government to Scrap Five-Year Permit Plan",
+            "item": "https://cryptocasinomedia.com/press-releases/south-korean-casinos-urge-government-to-scrap-five-year-permit-plan-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6429265",
+    "slug": "south-korean-casinos-urge-government-to-scrap-five-year-permit-plan-2026",
+    "title": "South Korean Casinos Urge Government to Scrap Five-Year Permit Plan",
+    "publishedAt": "2026-08-10T13:31:51Z",
+    "modifiedAt": "2026-08-10T13:31:51Z",
+    "dateline": "2026-08-10 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/10/south-korean-casinos-urge-government-to-scrap-five-year-permit-plan/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/South-Korean-Casinos-Urge-Government-to-Scrap-Five-Year-Permit-Plan.jpg?v=3",
+    "excerpt": "South Korean casinos want the government to abandon plans to introduce a five-year renewable permit system and hike their contributions to a central tourism fund. Since the Ministry of Culture, Sports, and Tourism unveiled its plans last month, casino operator",
+    "lede": "South Korean casinos want the government to abandon plans to introduce a five-year renewable permit system and hike their contributions to a central tourism fund.",
+    "body": [
+      "South Korean casinos want the government to abandon plans to introduce a five-year renewable permit system and hike their contributions to a central tourism fund.",
+      "Since the Ministry of Culture, Sports, and Tourism unveiled its plans last month, casino operators’ share prices have taken a tumble , and financial analysts have adjusted their earnings forecasts downward.",
+      "The ministry says it may push to raise the percentage of revenues that operators must pay into the Tourism Promotion and Development Fund to 15%. Casino operators currently pay 10%.",
+      "The same ministry also wants to eliminate the existing permanent concessions program in favor of a five-year licensing system. The new system would involve numerous new compliance checks and application protocols.",
+      "Some casino-related groups say that if operators end up paying higher bills, jobs may be at risk, the South Korean media outlet Dailian reported .",
+      "“If fund contributions increase, companies will have no choice but to cut costs,” said Hwang Joo-ho , Secretary General of Paradise City’s Labor Union. “That is highly likely to lead to reduced labor costs, fewer new hires, and cuts in both wages and benefits.”"
+    ]
+  }
+}

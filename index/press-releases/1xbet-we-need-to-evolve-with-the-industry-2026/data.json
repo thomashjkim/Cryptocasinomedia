@@ -1,0 +1,168 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/1xbet-we-need-to-evolve-with-the-industry-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/1xbet-we-need-to-evolve-with-the-industry-2026/data.json",
+  "title": "1xBet: ‘We need to evolve with the industry’ — CryptoCasinoMedia",
+  "description": "The iGB team interviewed 1xBet at iGB L!VE 2026 to ask why it is repositioning – or in its own words, evolving – its brand to focus on sustainable regulated market revenue. We ask what 1xBet is doing to improve long-term relationships with players, what 1xBet’",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/1xbet-grapihc.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/1xbet-we-need-to-evolve-with-the-industry-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "1xBet: ‘We need to evolve with the industry’",
+        "description": "The iGB team interviewed 1xBet at iGB L!VE 2026 to ask why it is repositioning – or in its own words, evolving – its brand to focus on sustainable regulated market revenue. We ask what 1xBet is doing to improve long-term relationships with players, what 1xBet’",
+        "datePublished": "2026-07-09T13:32:15Z",
+        "dateModified": "2026-07-09T13:32:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/1xbet-we-need-to-evolve-with-the-industry-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/1xbet-grapihc.png?v=3",
+          "caption": "1xBet: ‘We need to evolve with the industry’",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The iGB team interviewed 1xBet at iGB L!VE 2026 to ask why it is repositioning – or in its own words, evolving – its brand to focus on sustainable regulated market revenue. We ask what 1xBet is doing to improve long-term relationships with players, what 1xBet’s player protection reports and new ‘1xCare’ initiative are about, and how B2C brands can build trust in iGaming. Click the video above to watch the full interview.",
+        "dateline": "2026-07-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The iGB team interviewed 1xBet at iGB L!VE 2026 to ask why it is repositioning – or in its own words, evolving – its brand to focus on sustainable regulated market revenue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We ask what 1xBet is doing to improve long-term relationships with players, what 1xBet’s player protection reports and new ‘1xCare’ initiative are about, and how B2C brands can build trust in iGaming."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "1xBet: ‘We need to evolve with the industry’",
+            "item": "https://cryptocasinomedia.com/press-releases/1xbet-we-need-to-evolve-with-the-industry-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26238416",
+    "slug": "1xbet-we-need-to-evolve-with-the-industry-2026",
+    "title": "1xBet: ‘We need to evolve with the industry’",
+    "publishedAt": "2026-07-09T13:32:15Z",
+    "modifiedAt": "2026-07-09T13:32:15Z",
+    "dateline": "2026-07-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/gaming-regulation/1xbet-regulation-long-term-revenue/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/1xbet-grapihc.png?v=3",
+    "excerpt": "The iGB team interviewed 1xBet at iGB L!VE 2026 to ask why it is repositioning – or in its own words, evolving – its brand to focus on sustainable regulated market revenue. We ask what 1xBet is doing to improve long-term relationships with players, what 1xBet’",
+    "lede": "The iGB team interviewed 1xBet at iGB L!VE 2026 to ask why it is repositioning – or in its own words, evolving – its brand to focus on sustainable regulated market revenue.",
+    "body": [
+      "The iGB team interviewed 1xBet at iGB L!VE 2026 to ask why it is repositioning – or in its own words, evolving – its brand to focus on sustainable regulated market revenue.",
+      "We ask what 1xBet is doing to improve long-term relationships with players, what 1xBet’s player protection reports and new ‘1xCare’ initiative are about, and how B2C brands can build trust in iGaming.",
+      "Click the video above to watch the full interview."
+    ]
+  }
+}

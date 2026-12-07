@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ct-interactive-expands-european-footprint-in-key-month-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-interactive-expands-european-footprint-in-key-month-2026/data.json",
+  "title": "CT Interactive expands European footprint in key month — CryptoCasinoMedia",
+  "description": "New operator launches, game certifications, and product releases highlight CT Interactive’s momentum.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-September.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ct-interactive-expands-european-footprint-in-key-month-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CT Interactive expands European footprint in key month",
+        "description": "New operator launches, game certifications, and product releases highlight CT Interactive’s momentum.",
+        "datePublished": "2026-09-30T12:00:03Z",
+        "dateModified": "2026-09-30T12:00:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ct-interactive-expands-european-footprint-in-key-month-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-September.jpg?v=3",
+          "caption": "CT Interactive expands European footprint in key month",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "New operator launches, game certifications, and product releases highlight CT Interactive’s momentum. Press release.- CT Interactive looks back on a month marked by two new game releases, a new operator launch in Bulgaria, further certifications in Spain , industry recognition, and a special occasion for the company. CT Interactive added two new titles to its portfolio during the month. Carrotina Mega was launched, followed by the release of Crown and Orb, bringing two new additions to the company’s game offering. CT Interactive went live on MagicBet in Bulgaria, further extending the availability of its content in the market. In Spain, 10 new games were certified, adding to the company’s range of certified titles. Rossi McKee was nominated for the Women in Business Awards in the “Most Influential Woman in iGaming” category. CT Interactive celebrated the 20th anniversary of its office building, bringing the team together to mark the occasion.",
+        "dateline": "2026-09-30 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New operator launches, game certifications, and product releases highlight CT Interactive’s momentum."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- CT Interactive looks back on a month marked by two new game releases, a new operator launch in Bulgaria, further certifications in Spain , industry recognition, and a special occasion for the company."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CT Interactive expands European footprint in key month",
+            "item": "https://cryptocasinomedia.com/press-releases/ct-interactive-expands-european-footprint-in-key-month-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15139255",
+    "slug": "ct-interactive-expands-european-footprint-in-key-month-2026",
+    "title": "CT Interactive expands European footprint in key month",
+    "publishedAt": "2026-09-30T12:00:03Z",
+    "modifiedAt": "2026-09-30T12:00:03Z",
+    "dateline": "2026-09-30 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ct-interactive-europe-expansion-games",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/CT-Interactive-September.jpg?v=3",
+    "excerpt": "New operator launches, game certifications, and product releases highlight CT Interactive’s momentum.",
+    "lede": "New operator launches, game certifications, and product releases highlight CT Interactive’s momentum.",
+    "body": [
+      "New operator launches, game certifications, and product releases highlight CT Interactive’s momentum.",
+      "Press release.- CT Interactive looks back on a month marked by two new game releases, a new operator launch in Bulgaria, further certifications in Spain , industry recognition, and a special occasion for the company.",
+      "CT Interactive added two new titles to its portfolio during the month. Carrotina Mega was launched, followed by the release of Crown and Orb, bringing two new additions to the company’s game offering.",
+      "CT Interactive went live on MagicBet in Bulgaria, further extending the availability of its content in the market. In Spain, 10 new games were certified, adding to the company’s range of certified titles.",
+      "Rossi McKee was nominated for the Women in Business Awards in the “Most Influential Woman in iGaming” category.",
+      "CT Interactive celebrated the 20th anniversary of its office building, bringing the team together to mark the occasion."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gamcare-banks-16m-buffer-to-protect-frontline-services-under-levy-transition-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamcare-banks-16m-buffer-to-protect-frontline-services-under-levy-transition-2026/data.json",
+  "title": "GamCare banks £16m buffer to protect frontline services under levy transition — CryptoCasinoMedia",
+  "description": "GamCare has vowed to continue to support the wider gambling harm treatment sector’s ongoing transition under the statutory levy on gambling harms. The UK’s biggest frontline charity and provider of treatment, support and intervention services of gambling harms",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/R6MC7475-1-e1787831094951.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gamcare-banks-16m-buffer-to-protect-frontline-services-under-levy-transition-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GamCare banks £16m buffer to protect frontline services under levy transition",
+        "description": "GamCare has vowed to continue to support the wider gambling harm treatment sector’s ongoing transition under the statutory levy on gambling harms. The UK’s biggest frontline charity and provider of treatment, support and intervention services of gambling harms",
+        "datePublished": "2026-08-27T12:00:00Z",
+        "dateModified": "2026-08-27T12:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gamcare-banks-16m-buffer-to-protect-frontline-services-under-levy-transition-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/R6MC7475-1-e1787831094951.jpg?v=3",
+          "caption": "GamCare banks £16m buffer to protect frontline services under levy transition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "GamCare has vowed to continue to support the wider gambling harm treatment sector’s ongoing transition under the statutory levy on gambling harms. The UK’s biggest frontline charity and provider of treatment, support and intervention services of gambling harms/addiction has published its Trustee Report 2025/2026. The report covers GamCare activities during the “the last financial year of the voluntary levy system, ahead of new statutory levy commissioning from April 2026 by NHS England”. NHS England is one of the three stewards of gambling harm funding under the levy system, the others being the Office of Health Improvement and Disparities ( OHID ) and UK Research and Innovation ( UKRI ). Reflecting on a period of encompassing a system transition for gambling-harm organisations, Chair Margot Daly said GamCare’s priority had been “to keep the quality of services at the centre of every decision”. “After nearly three decades in this sector, we know that periods of change are when quality and continuity matter most, and as we continue delivering in England and Scotland under the new arrangements, that is where our focus will stay.”",
+        "dateline": "2026-08-27 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GamCare has vowed to continue to support the wider gambling harm treatment sector’s ongoing transition under the statutory levy on gambling harms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK’s biggest frontline charity and provider of treatment, support and intervention services of gambling harms/addiction has published its Trustee Report 2025/2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GamCare banks £16m buffer to protect frontline services under levy transition",
+            "item": "https://cryptocasinomedia.com/press-releases/gamcare-banks-16m-buffer-to-protect-frontline-services-under-levy-transition-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20113906",
+    "slug": "gamcare-banks-16m-buffer-to-protect-frontline-services-under-levy-transition-2026",
+    "title": "GamCare banks £16m buffer to protect frontline services under levy transition",
+    "publishedAt": "2026-08-27T12:00:00Z",
+    "modifiedAt": "2026-08-27T12:00:00Z",
+    "dateline": "2026-08-27 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/08/27/gamcare-banks-16m-buffer-to-protect-frontline-services-under-levy-transition/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/R6MC7475-1-e1787831094951.jpg?v=3",
+    "excerpt": "GamCare has vowed to continue to support the wider gambling harm treatment sector’s ongoing transition under the statutory levy on gambling harms. The UK’s biggest frontline charity and provider of treatment, support and intervention services of gambling harms",
+    "lede": "GamCare has vowed to continue to support the wider gambling harm treatment sector’s ongoing transition under the statutory levy on gambling harms.",
+    "body": [
+      "GamCare has vowed to continue to support the wider gambling harm treatment sector’s ongoing transition under the statutory levy on gambling harms.",
+      "The UK’s biggest frontline charity and provider of treatment, support and intervention services of gambling harms/addiction has published its Trustee Report 2025/2026.",
+      "The report covers GamCare activities during the “the last financial year of the voluntary levy system, ahead of new statutory levy commissioning from April 2026 by NHS England”.",
+      "NHS England is one of the three stewards of gambling harm funding under the levy system, the others being the Office of Health Improvement and Disparities ( OHID ) and UK Research and Innovation ( UKRI ).",
+      "Reflecting on a period of encompassing a system transition for gambling-harm organisations, Chair Margot Daly said GamCare’s priority had been “to keep the quality of services at the centre of every decision”.",
+      "“After nearly three decades in this sector, we know that periods of change are when quality and continuity matter most, and as we continue delivering in England and Scotland under the new arrangements, that is where our focus will stay.”"
+    ]
+  }
+}

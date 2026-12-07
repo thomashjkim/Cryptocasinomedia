@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/boyle-sports-signs-david-ginola-for-latest-marketing-push-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/boyle-sports-signs-david-ginola-for-latest-marketing-push-2026/data.json",
+  "title": "BOYLE Sports signs David Ginola for latest marketing push — CryptoCasinoMedia",
+  "description": "BOYLE Sports has recruited French footballing legend David Ginola for its latest marketing campaign as it looks to spread awareness of its new Squad Builder product. Ginola, who had spells at clubs including Paris Saint-Germain, Newcastle and Tottenham Hotspur",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/David-Ginola.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/boyle-sports-signs-david-ginola-for-latest-marketing-push-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BOYLE Sports signs David Ginola for latest marketing push",
+        "description": "BOYLE Sports has recruited French footballing legend David Ginola for its latest marketing campaign as it looks to spread awareness of its new Squad Builder product. Ginola, who had spells at clubs including Paris Saint-Germain, Newcastle and Tottenham Hotspur",
+        "datePublished": "2026-09-23T14:59:34Z",
+        "dateModified": "2026-09-23T14:59:34Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/boyle-sports-signs-david-ginola-for-latest-marketing-push-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/David-Ginola.jpg?v=3",
+          "caption": "BOYLE Sports signs David Ginola for latest marketing push",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "BOYLE Sports has recruited French footballing legend David Ginola for its latest marketing campaign as it looks to spread awareness of its new Squad Builder product. Ginola, who had spells at clubs including Paris Saint-Germain, Newcastle and Tottenham Hotspur , speaks directly to the camera to explain the product, with the campaign said to have used inspiration from Oscar -winning film The Big Short . The Ireland-headquartered bookmaker launched Squad Builder ahead of the 2026/27 football season. It allows customers to select between two and five players across major leagues. Punters then choose from seven statistical targets, with their selected players’ performance combining towards an overall squad total. The appearance of Ginola in a BOYLE Sports ad follows a pre-season push by the operator. It opened its 400th shop at Galway Racecourse earlier this summer, shortly before announcing an extension to its front-of-shirt sponsorship of now-EFL Championship club West Ham United . These preceded the bookmaker’s headline sponsorship of August’s friendly between Manchester United and Leeds United at Croke Park , with the match being renamed the BOYLE Sports Cup 2026 . BOYLE Sports is also Leeds’ official betting partner in the UK and Ireland .",
+        "dateline": "2026-09-23 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BOYLE Sports has recruited French footballing legend David Ginola for its latest marketing campaign as it looks to spread awareness of its new Squad Builder product."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ginola, who had spells at clubs including Paris Saint-Germain, Newcastle and Tottenham Hotspur , speaks directly to the camera to explain the product, with the campaign said to have used inspiration from Oscar -winning film The Big Short ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BOYLE Sports signs David Ginola for latest marketing push",
+            "item": "https://cryptocasinomedia.com/press-releases/boyle-sports-signs-david-ginola-for-latest-marketing-push-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31220934",
+    "slug": "boyle-sports-signs-david-ginola-for-latest-marketing-push-2026",
+    "title": "BOYLE Sports signs David Ginola for latest marketing push",
+    "publishedAt": "2026-09-23T14:59:34Z",
+    "modifiedAt": "2026-09-23T14:59:34Z",
+    "dateline": "2026-09-23 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/09/23/ginola-boyle-sports-advert/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/David-Ginola.jpg?v=3",
+    "excerpt": "BOYLE Sports has recruited French footballing legend David Ginola for its latest marketing campaign as it looks to spread awareness of its new Squad Builder product. Ginola, who had spells at clubs including Paris Saint-Germain, Newcastle and Tottenham Hotspur",
+    "lede": "BOYLE Sports has recruited French footballing legend David Ginola for its latest marketing campaign as it looks to spread awareness of its new Squad Builder product.",
+    "body": [
+      "BOYLE Sports has recruited French footballing legend David Ginola for its latest marketing campaign as it looks to spread awareness of its new Squad Builder product.",
+      "Ginola, who had spells at clubs including Paris Saint-Germain, Newcastle and Tottenham Hotspur , speaks directly to the camera to explain the product, with the campaign said to have used inspiration from Oscar -winning film The Big Short .",
+      "The Ireland-headquartered bookmaker launched Squad Builder ahead of the 2026/27 football season. It allows customers to select between two and five players across major leagues.",
+      "Punters then choose from seven statistical targets, with their selected players’ performance combining towards an overall squad total.",
+      "The appearance of Ginola in a BOYLE Sports ad follows a pre-season push by the operator. It opened its 400th shop at Galway Racecourse earlier this summer, shortly before announcing an extension to its front-of-shirt sponsorship of now-EFL Championship club West Ham United .",
+      "These preceded the bookmaker’s headline sponsorship of August’s friendly between Manchester United and Leeds United at Croke Park , with the match being renamed the BOYLE Sports Cup 2026 . BOYLE Sports is also Leeds’ official betting partner in the UK and Ireland ."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/data.json",
+  "title": "Betfred reported to be ending Super League sponsorship deal after nine years — CryptoCasinoMedia",
+  "description": "Betfred is set to cut ties with rugby league’s Super League in a move that would put to an end a partnership which has lasted nearly 10 years. One of the sport’s leading publications, Love Rugby League, reported earlier today that the partnership looks unlikel",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/fred-betfred-super-league-grand-final-trophy.jpeg-e1785850290893.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betfred reported to be ending Super League sponsorship deal after nine years",
+        "description": "Betfred is set to cut ties with rugby league’s Super League in a move that would put to an end a partnership which has lasted nearly 10 years. One of the sport’s leading publications, Love Rugby League, reported earlier today that the partnership looks unlikel",
+        "datePublished": "2026-08-04T13:33:36Z",
+        "dateModified": "2026-08-04T13:33:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/fred-betfred-super-league-grand-final-trophy.jpeg-e1785850290893.webp?v=3",
+          "caption": "Betfred reported to be ending Super League sponsorship deal after nine years",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Betfred is set to cut ties with rugby league’s Super League in a move that would put to an end a partnership which has lasted nearly 10 years. One of the sport’s leading publications, Love Rugby League , reported earlier today that the partnership looks unlikely to be extended beyond the 2026 season. The partnership is one of the longest running commercial deals in UK sports, and has been expanded in recent years to cover the Challenge Cup, Wheelchair Rugby League, World Club Challenge and the Women’s Super League . It follows the news that the UK gambling giant is set to close 132 stores as it feels the strain of tax increases in its home country. Founder Fred Done apologised profusely as around 600 jobs are set to be lost and said the decision felt “like killing your own babies”. This is the first development post- Autumn Budget that we have seen from Betfred in regards to potentially cutting its marketing budget, though.",
+        "dateline": "2026-08-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betfred is set to cut ties with rugby league’s Super League in a move that would put to an end a partnership which has lasted nearly 10 years."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One of the sport’s leading publications, Love Rugby League , reported earlier today that the partnership looks unlikely to be extended beyond the 2026 season."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betfred reported to be ending Super League sponsorship deal after nine years",
+            "item": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94790094",
+    "slug": "betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026",
+    "title": "Betfred reported to be ending Super League sponsorship deal after nine years",
+    "publishedAt": "2026-08-04T13:33:36Z",
+    "modifiedAt": "2026-08-04T13:33:36Z",
+    "dateline": "2026-08-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/04/betfred-super-league-deal/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/fred-betfred-super-league-grand-final-trophy.jpeg-e1785850290893.webp?v=3",
+    "excerpt": "Betfred is set to cut ties with rugby league’s Super League in a move that would put to an end a partnership which has lasted nearly 10 years. One of the sport’s leading publications, Love Rugby League, reported earlier today that the partnership looks unlikel",
+    "lede": "Betfred is set to cut ties with rugby league’s Super League in a move that would put to an end a partnership which has lasted nearly 10 years.",
+    "body": [
+      "Betfred is set to cut ties with rugby league’s Super League in a move that would put to an end a partnership which has lasted nearly 10 years.",
+      "One of the sport’s leading publications, Love Rugby League , reported earlier today that the partnership looks unlikely to be extended beyond the 2026 season.",
+      "The partnership is one of the longest running commercial deals in UK sports, and has been expanded in recent years to cover the Challenge Cup, Wheelchair Rugby League, World Club Challenge and the Women’s Super League .",
+      "It follows the news that the UK gambling giant is set to close 132 stores as it feels the strain of tax increases in its home country.",
+      "Founder Fred Done apologised profusely as around 600 jobs are set to be lost and said the decision felt “like killing your own babies”.",
+      "This is the first development post- Autumn Budget that we have seen from Betfred in regards to potentially cutting its marketing budget, though."
+    ]
+  }
+}

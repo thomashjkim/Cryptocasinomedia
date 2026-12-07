@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-us-sues-ohio-over-a-cease-and-desist-order-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-us-sues-ohio-over-a-cease-and-desist-order-2026/data.json",
+  "title": "Polymarket US sues Ohio over a cease-and-desist order — CryptoCasinoMedia",
+  "description": "The complaint argues that federal commodities law overrides state gambling rules.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/942f4fc5-6f61-4946-b416-73979185e022.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-us-sues-ohio-over-a-cease-and-desist-order-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket US sues Ohio over a cease-and-desist order",
+        "description": "The complaint argues that federal commodities law overrides state gambling rules.",
+        "datePublished": "2026-10-22T10:46:50Z",
+        "dateModified": "2026-10-22T10:46:50Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-us-sues-ohio-over-a-cease-and-desist-order-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/942f4fc5-6f61-4946-b416-73979185e022.jpg?v=3",
+          "caption": "Polymarket US sues Ohio over a cease-and-desist order",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The complaint argues that federal commodities law overrides state gambling rules. US.- Polymarket US has sued Ohio’s attorney general and casino regulators in federal court, arguing that the state’s sports gaming licensing requirements unlawfully restrict its business . QCX LLC, which operates as Polymarket US, filed the complaint on October 16 in the US District Court for the Southern District of Ohio, the same day the Ohio Casino Control Commission had set as the deadline for the company to confirm it had stopped offering sports event contracts in the state. The case, No. 2:26-cv-01502, names Attorney General Andy Wilson , interim executive director Andromeda Morrison and the commission’s seven members in their official capacities. It has been assigned to Judge Douglas R. Cole , while Squire Patton Boggs and Gibson, Dunn & Crutcher represent Polymarket US. The complaint follows cease-and-desist letters sent by the commission on October 2 to Polymarket and nine other prediction market platforms and brokers . The regulator ordered the company to “immediately cease and desist from offering sports event contracts to Ohio residents without a licence issued by the Commission” and to confirm compliance within 14 days. Polymarket argues that complying with the order would force it to block Ohio users and close their open positions, while continuing to operate would expose it to legal action. The company says either option would cause harm that could not be fully remedied through financial compensation. The lawsuit challenges Ohio’s licensing requirements, which the company says favour businesses with a local presence . Under state law, online sports betting licences are generally limited to applicants that have an operating business or a sports gaming facility in Ohio. Polymarket says major brands such as FanDuel, DraftKings, BetMGM, Caesars, bet365, Fanatics and ESPN Bet can operate in Ohio through agreements with locally licensed businesses.",
+        "dateline": "2026-10-22 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The complaint argues that federal commodities law overrides state gambling rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Polymarket US has sued Ohio’s attorney general and casino regulators in federal court, arguing that the state’s sports gaming licensing requirements unlawfully restrict its business . QCX LLC, which operates as Polymarket US, filed the complaint on October 16 in the US District Court for the Southern District of Ohio, the same day the Ohio Casino Control Commission had set as the deadline for the company to confirm it had stopped offering sports event contracts in the state."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket US sues Ohio over a cease-and-desist order",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-us-sues-ohio-over-a-cease-and-desist-order-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45479984",
+    "slug": "polymarket-us-sues-ohio-over-a-cease-and-desist-order-2026",
+    "title": "Polymarket US sues Ohio over a cease-and-desist order",
+    "publishedAt": "2026-10-22T10:46:50Z",
+    "modifiedAt": "2026-10-22T10:46:50Z",
+    "dateline": "2026-10-22 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/polymarket-us-ohio-lawsuit-sports-contracts",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/942f4fc5-6f61-4946-b416-73979185e022.jpg?v=3",
+    "excerpt": "The complaint argues that federal commodities law overrides state gambling rules.",
+    "lede": "The complaint argues that federal commodities law overrides state gambling rules.",
+    "body": [
+      "The complaint argues that federal commodities law overrides state gambling rules.",
+      "US.- Polymarket US has sued Ohio’s attorney general and casino regulators in federal court, arguing that the state’s sports gaming licensing requirements unlawfully restrict its business . QCX LLC, which operates as Polymarket US, filed the complaint on October 16 in the US District Court for the Southern District of Ohio, the same day the Ohio Casino Control Commission had set as the deadline for the company to confirm it had stopped offering sports event contracts in the state.",
+      "The case, No. 2:26-cv-01502, names Attorney General Andy Wilson , interim executive director Andromeda Morrison and the commission’s seven members in their official capacities. It has been assigned to Judge Douglas R. Cole , while Squire Patton Boggs and Gibson, Dunn & Crutcher represent Polymarket US.",
+      "The complaint follows cease-and-desist letters sent by the commission on October 2 to Polymarket and nine other prediction market platforms and brokers . The regulator ordered the company to “immediately cease and desist from offering sports event contracts to Ohio residents without a licence issued by the Commission” and to confirm compliance within 14 days.",
+      "Polymarket argues that complying with the order would force it to block Ohio users and close their open positions, while continuing to operate would expose it to legal action. The company says either option would cause harm that could not be fully remedied through financial compensation.",
+      "The lawsuit challenges Ohio’s licensing requirements, which the company says favour businesses with a local presence . Under state law, online sports betting licences are generally limited to applicants that have an operating business or a sports gaming facility in Ohio. Polymarket says major brands such as FanDuel, DraftKings, BetMGM, Caesars, bet365, Fanatics and ESPN Bet can operate in Ohio through agreements with locally licensed businesses."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazils-central-bank-begins-to-crack-down-on-illegal-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazils-central-bank-begins-to-crack-down-on-illegal-betting-2026/data.json",
+  "title": "Brazil’s Central Bank begins to crack down on illegal betting — CryptoCasinoMedia",
+  "description": "After the Brazil Federal Court of Accounts (TCU) warned of shortcomings in monitoring and combatting the illegal sports betting and online gaming market, the Central Bank (BACEN) will begin tracking financial transactions to identify unlicensed platforms.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/bacen.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazils-central-bank-begins-to-crack-down-on-illegal-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil’s Central Bank begins to crack down on illegal betting",
+        "description": "After the Brazil Federal Court of Accounts (TCU) warned of shortcomings in monitoring and combatting the illegal sports betting and online gaming market, the Central Bank (BACEN) will begin tracking financial transactions to identify unlicensed platforms.",
+        "datePublished": "2026-05-22T08:42:44Z",
+        "dateModified": "2026-05-22T08:42:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazils-central-bank-begins-to-crack-down-on-illegal-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/bacen.jpg?v=3",
+          "caption": "Brazil’s Central Bank begins to crack down on illegal betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Central Bank will begin monitoring individuals and companies involved in illegal gambling in Brazil. BACEN has published Central Bank Resolution No 569 , amending a previous resolution. The goal is to expand fraud risk analysis and identify financial transactions involving online gambling by unlicensed companies. The measure was taken on the same day that the TCU highlighted the need for greater oversight of illegal betting. In its audit report, the TCU noted that black market betting now accounts for between 41% and 51% of the entire sector. This represents illegal financial transactions totalling between BRL26 billion ($5 billion) and BRL40 billion per year. This update to the previous resolution aims to broaden the scope of BACEN’s oversight. An article addressing betting has been incorporated into the document: Art. 1A – The data to be shared and information regarding evidence of fraud include evidence of individuals or legal entities acting as unauthorised betting operators, as referred to in the heading of Art. 24-A, item I, of Statute No. 14,790, of 29 December 2023. Financial institutions must implement monitoring and data-sharing measures by 30 November 2026. From 1 December, they must report transactions involving accounts that are suspected of being linked to illegal betting.",
+        "dateline": "2026-05-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Central Bank will begin monitoring individuals and companies involved in illegal gambling in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BACEN has published Central Bank Resolution No 569 , amending a previous resolution. The goal is to expand fraud risk analysis and identify financial transactions involving online gambling by unlicensed companies."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil’s Central Bank begins to crack down on illegal betting",
+            "item": "https://cryptocasinomedia.com/press-releases/brazils-central-bank-begins-to-crack-down-on-illegal-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-49793993",
+    "slug": "brazils-central-bank-begins-to-crack-down-on-illegal-betting-2026",
+    "title": "Brazil’s Central Bank begins to crack down on illegal betting",
+    "publishedAt": "2026-05-22T08:42:44Z",
+    "modifiedAt": "2026-05-22T08:42:44Z",
+    "dateline": "2026-05-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/brazil-central-bank-crack-down-illegal-betting/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/bacen.jpg?v=3",
+    "excerpt": "After the Brazil Federal Court of Accounts (TCU) warned of shortcomings in monitoring and combatting the illegal sports betting and online gaming market, the Central Bank (BACEN) will begin tracking financial transactions to identify unlicensed platforms.",
+    "lede": "The Central Bank will begin monitoring individuals and companies involved in illegal gambling in Brazil.",
+    "body": [
+      "The Central Bank will begin monitoring individuals and companies involved in illegal gambling in Brazil.",
+      "BACEN has published Central Bank Resolution No 569 , amending a previous resolution. The goal is to expand fraud risk analysis and identify financial transactions involving online gambling by unlicensed companies.",
+      "The measure was taken on the same day that the TCU highlighted the need for greater oversight of illegal betting. In its audit report, the TCU noted that black market betting now accounts for between 41% and 51% of the entire sector. This represents illegal financial transactions totalling between BRL26 billion ($5 billion) and BRL40 billion per year.",
+      "This update to the previous resolution aims to broaden the scope of BACEN’s oversight. An article addressing betting has been incorporated into the document:",
+      "Art. 1A – The data to be shared and information regarding evidence of fraud include evidence of individuals or legal entities acting as unauthorised betting operators, as referred to in the heading of Art. 24-A, item I, of Statute No. 14,790, of 29 December 2023.",
+      "Financial institutions must implement monitoring and data-sharing measures by 30 November 2026. From 1 December, they must report transactions involving accounts that are suspected of being linked to illegal betting."
+    ]
+  }
+}

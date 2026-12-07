@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-rule-sets-path-toward-fairer-play-for-sharp-bettors-safer-play-f-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-rule-sets-path-toward-fairer-play-for-sharp-bettors-safer-play-f-2026/data.json",
+  "title": "Massachusetts Rule Sets Path Toward Fairer Play for Sharp Bettors, Safer Play for Losers — CryptoCasinoMedia",
+  "description": "American Bettors’ Voice is in talks with other states about passing similar rules regarding how certain bettors are treated by sportsbooks. It won’t stop sportsbooks from limiting winning customers, but a rule passed last week by the Massachusetts Gaming Commi",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Play_Fair_Chalkboard_Shutterstock_1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-rule-sets-path-toward-fairer-play-for-sharp-bettors-safer-play-f-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts Rule Sets Path Toward Fairer Play for Sharp Bettors, Safer Play for Losers",
+        "description": "American Bettors’ Voice is in talks with other states about passing similar rules regarding how certain bettors are treated by sportsbooks. It won’t stop sportsbooks from limiting winning customers, but a rule passed last week by the Massachusetts Gaming Commi",
+        "datePublished": "2026-03-05T13:29:06Z",
+        "dateModified": "2026-03-05T13:29:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-rule-sets-path-toward-fairer-play-for-sharp-bettors-safer-play-f-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Play_Fair_Chalkboard_Shutterstock_1200.jpg?v=3",
+          "caption": "Massachusetts Rule Sets Path Toward Fairer Play for Sharp Bettors, Safer Play for Losers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "American Bettors’ Voice is in talks with other states about passing similar rules regarding how certain bettors are treated by sportsbooks . It won’t stop sportsbooks from limiting winning customers, but a rule passed last week by the Massachusetts Gaming Commission is the first of what player advocates hope are several steps toward regulating limiting. The rule, passed by a unanimous 5-0 vote, requires operators to inform bettors they’re being limited within 48 hours, explain the reason for the decision, and list the affected markets. While Massachusetts is the first state to impose such a regulation, American Bettors’ Voice , which consulted with the MGC about the new rule, has the ear of other regulators. “We are engaged in conversations with other states,” the ABV board member known as Sigma Squirrel on Twitter, told Gambling Insider. “I can’t tell you what other states, but I can tell you that American Bettors’ Voice is assisting other states with similar processes.” The move addresses the maligned practice of sportsbooks effectively kicking out sharp bettors. Sharps will still be kicked out; they’ll just be told they’re being kicked out, rather than seeing their bets for anything more than pennies rejected.",
+        "dateline": "2026-03-05 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "American Bettors’ Voice is in talks with other states about passing similar rules regarding how certain bettors are treated by sportsbooks ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It won’t stop sportsbooks from limiting winning customers, but a rule passed last week by the Massachusetts Gaming Commission is the first of what player advocates hope are several steps toward regulating limiting."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts Rule Sets Path Toward Fairer Play for Sharp Bettors, Safer Play for Losers",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-rule-sets-path-toward-fairer-play-for-sharp-bettors-safer-play-f-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1289579",
+    "slug": "massachusetts-rule-sets-path-toward-fairer-play-for-sharp-bettors-safer-play-f-2026",
+    "title": "Massachusetts Rule Sets Path Toward Fairer Play for Sharp Bettors, Safer Play for Losers",
+    "publishedAt": "2026-03-05T13:29:06Z",
+    "modifiedAt": "2026-03-05T13:29:06Z",
+    "dateline": "2026-03-05 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/116076/massachusetts-rule-sets-path-toward-fairer-play-for-sharp-bettors-safer-play-for-losers",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/Play_Fair_Chalkboard_Shutterstock_1200.jpg?v=3",
+    "excerpt": "American Bettors’ Voice is in talks with other states about passing similar rules regarding how certain bettors are treated by sportsbooks. It won’t stop sportsbooks from limiting winning customers, but a rule passed last week by the Massachusetts Gaming Commi",
+    "lede": "American Bettors’ Voice is in talks with other states about passing similar rules regarding how certain bettors are treated by sportsbooks .",
+    "body": [
+      "American Bettors’ Voice is in talks with other states about passing similar rules regarding how certain bettors are treated by sportsbooks .",
+      "It won’t stop sportsbooks from limiting winning customers, but a rule passed last week by the Massachusetts Gaming Commission is the first of what player advocates hope are several steps toward regulating limiting.",
+      "The rule, passed by a unanimous 5-0 vote, requires operators to inform bettors they’re being limited within 48 hours, explain the reason for the decision, and list the affected markets.",
+      "While Massachusetts is the first state to impose such a regulation, American Bettors’ Voice , which consulted with the MGC about the new rule, has the ear of other regulators.",
+      "“We are engaged in conversations with other states,” the ABV board member known as Sigma Squirrel on Twitter, told Gambling Insider. “I can’t tell you what other states, but I can tell you that American Bettors’ Voice is assisting other states with similar processes.”",
+      "The move addresses the maligned practice of sportsbooks effectively kicking out sharp bettors. Sharps will still be kicked out; they’ll just be told they’re being kicked out, rather than seeing their bets for anything more than pennies rejected."
+    ]
+  }
+}

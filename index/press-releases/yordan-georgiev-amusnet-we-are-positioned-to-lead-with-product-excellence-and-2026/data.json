@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/data.json",
+  "title": "Yordan Georgiev, Amusnet: “We are positioned to lead with product excellence and shape where gaming goes next” — CryptoCasinoMedia",
+  "description": "The company’s CPO outlines how Amusnet is combining new Live Casino capabilities with gamification and regional content strategies.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Yordan-Georgiev-Amusnet.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Yordan Georgiev, Amusnet: “We are positioned to lead with product excellence and shape where gaming goes next”",
+        "description": "The company’s CPO outlines how Amusnet is combining new Live Casino capabilities with gamification and regional content strategies.",
+        "datePublished": "2026-10-06T15:35:47Z",
+        "dateModified": "2026-10-06T15:35:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Yordan-Georgiev-Amusnet.jpg?v=3",
+          "caption": "Yordan Georgiev, Amusnet: “We are positioned to lead with product excellence and shape where gaming goes next”",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The company’s CPO outlines how Amusnet is combining new Live Casino capabilities with gamification and regional content strategies. Exclusive interview.- Following G2E 2026 , Amusnet continues to accelerate its global momentum across both established and emerging gaming markets. As the company celebrates a decade of industry-defining growth, CPO Yordan Georgiev gave Focus Gaming News an exclusive interview to discuss key portfolio enhancements and how Amusnet is redefining classic Live Casino mechanics for modern player expectations. Amusnet has been expanding its Online Casino product portfolio steadily. What were the most significant product developments you brought to G2E this year, and what were the driving priorities? Our focus this year has been on pushing creative boundaries to deliver games that directly align with evolving player preferences. At G2E, we highlighted strong developments across our portfolio, including the dynamic Triple Boost mechanics in Golden Coins Link and the expansion of our Crazy Red series with Crazy Red 1000 and Crazy Red Nest Quest. Looking ahead to the end of the year, we have two more titles launching with distinct gameplay features. Our strategy isn’t just about scaling volume; it’s about continually elevating our offer by building on proven hits while introducing fresh, high-performing mechanics. G2E brought together a very specific profile of operators, predominantly North American and increasingly LatAm-focused. How were you positioning Amusnet’s product suite for those markets specifically? We view North America and Latin America as highly dynamic markets with distinct player demand. Over the past few years, we’ve purposefully expanded our portfolio with game types and mechanics tailored to those regional preferences, and our market expansion strategy has positioned the region as a high-priority one. For operators, our positioning is about offering a versatile mix of trusted, high-performing titles alongside modern concepts that engage different player demographics. Deep local market insight combined with scalable, adaptable content is key to driving our international growth.",
+        "dateline": "2026-10-06 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company’s CPO outlines how Amusnet is combining new Live Casino capabilities with gamification and regional content strategies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Exclusive interview.- Following G2E 2026 , Amusnet continues to accelerate its global momentum across both established and emerging gaming markets. As the company celebrates a decade of industry-defining growth, CPO Yordan Georgiev gave Focus Gaming News an exclusive interview to discuss key portfolio enhancements and how Amusnet is redefining classic Live Casino mechanics for modern player expectations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yordan Georgiev, Amusnet: “We are positioned to lead with product excellence and shape where gaming goes next”",
+            "item": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64532534",
+    "slug": "yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026",
+    "title": "Yordan Georgiev, Amusnet: “We are positioned to lead with product excellence and shape where gaming goes next”",
+    "publishedAt": "2026-10-06T15:35:47Z",
+    "modifiedAt": "2026-10-06T15:35:47Z",
+    "dateline": "2026-10-06 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/amusnet-live-casino-triplex-studio",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Yordan-Georgiev-Amusnet.jpg?v=3",
+    "excerpt": "The company’s CPO outlines how Amusnet is combining new Live Casino capabilities with gamification and regional content strategies.",
+    "lede": "The company’s CPO outlines how Amusnet is combining new Live Casino capabilities with gamification and regional content strategies.",
+    "body": [
+      "The company’s CPO outlines how Amusnet is combining new Live Casino capabilities with gamification and regional content strategies.",
+      "Exclusive interview.- Following G2E 2026 , Amusnet continues to accelerate its global momentum across both established and emerging gaming markets. As the company celebrates a decade of industry-defining growth, CPO Yordan Georgiev gave Focus Gaming News an exclusive interview to discuss key portfolio enhancements and how Amusnet is redefining classic Live Casino mechanics for modern player expectations.",
+      "Amusnet has been expanding its Online Casino product portfolio steadily. What were the most significant product developments you brought to G2E this year, and what were the driving priorities?",
+      "Our focus this year has been on pushing creative boundaries to deliver games that directly align with evolving player preferences. At G2E, we highlighted strong developments across our portfolio, including the dynamic Triple Boost mechanics in Golden Coins Link and the expansion of our Crazy Red series with Crazy Red 1000 and Crazy Red Nest Quest. Looking ahead to the end of the year, we have two more titles launching with distinct gameplay features. Our strategy isn’t just about scaling volume; it’s about continually elevating our offer by building on proven hits while introducing fresh, high-performing mechanics.",
+      "G2E brought together a very specific profile of operators, predominantly North American and increasingly LatAm-focused. How were you positioning Amusnet’s product suite for those markets specifically?",
+      "We view North America and Latin America as highly dynamic markets with distinct player demand. Over the past few years, we’ve purposefully expanded our portfolio with game types and mechanics tailored to those regional preferences, and our market expansion strategy has positioned the region as a high-priority one. For operators, our positioning is about offering a versatile mix of trusted, high-performing titles alongside modern concepts that engage different player demographics. Deep local market insight combined with scalable, adaptable content is key to driving our international growth."
+    ]
+  }
+}

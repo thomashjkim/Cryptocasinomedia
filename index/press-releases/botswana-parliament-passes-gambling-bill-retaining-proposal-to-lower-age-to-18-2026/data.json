@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/botswana-parliament-passes-gambling-bill-retaining-proposal-to-lower-age-to-18-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/botswana-parliament-passes-gambling-bill-retaining-proposal-to-lower-age-to-18-2026/data.json",
+  "title": "Botswana parliament passes gambling bill retaining proposal to lower age to 18 — CryptoCasinoMedia",
+  "description": "Botswana’s parliament has backed sweeping gambling reforms, including a controversial proposal to lower the legal gambling age to 18.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-ed-peeters-photography-4556928-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/botswana-parliament-passes-gambling-bill-retaining-proposal-to-lower-age-to-18-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Botswana parliament passes gambling bill retaining proposal to lower age to 18",
+        "description": "Botswana’s parliament has backed sweeping gambling reforms, including a controversial proposal to lower the legal gambling age to 18.",
+        "datePublished": "2026-09-03T08:50:36Z",
+        "dateModified": "2026-09-03T08:50:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/botswana-parliament-passes-gambling-bill-retaining-proposal-to-lower-age-to-18-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-ed-peeters-photography-4556928-scaled.jpg?v=3",
+          "caption": "Botswana parliament passes gambling bill retaining proposal to lower age to 18",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Botswana’s National Assembly has passed the Gambling (Amendment) Bill, 2026, retaining a proposal to lower the country’s legal gambling age from 21 to 18 and update the regulatory framework for the expanding sector. The bill passed at third reading on 13 August after second reading debate and clause-by-clause consideration during the committee stage. The measure has not yet been confirmed as having received presidential assent or entered into force. If enacted, the bill would amend the Gambling Authority Act (Cap. 19:03). Its provisions would take effect on a date appointed by the responsible minister through an order published in the Government Gazette. The age proposal was the bill’s most contentious provision. Opposition MPs argued during the committee stage that Botswana should retain the existing minimum age of 21, but the bill passed with Clause 2 intact. The clause would replace references in the Act to “the age of 21” with “the age of 18”. Botswana’s parliament published the measure as the Gambling (Amendment) Bill, 2026, Bill No. 15 of 2026 . Botswana’s existing gambling framework sets the legal gambling age at 21. The amendment bill would align that threshold with the country’s general age of majority, which is 18.",
+        "dateline": "2026-09-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Botswana’s National Assembly has passed the Gambling (Amendment) Bill, 2026, retaining a proposal to lower the country’s legal gambling age from 21 to 18 and update the regulatory framework for the expanding sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The bill passed at third reading on 13 August after second reading debate and clause-by-clause consideration during the committee stage. The measure has not yet been confirmed as having received presidential assent or entered into force."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Botswana parliament passes gambling bill retaining proposal to lower age to 18",
+            "item": "https://cryptocasinomedia.com/press-releases/botswana-parliament-passes-gambling-bill-retaining-proposal-to-lower-age-to-18-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24374791",
+    "slug": "botswana-parliament-passes-gambling-bill-retaining-proposal-to-lower-age-to-18-2026",
+    "title": "Botswana parliament passes gambling bill retaining proposal to lower age to 18",
+    "publishedAt": "2026-09-03T08:50:36Z",
+    "modifiedAt": "2026-09-03T08:50:36Z",
+    "dateline": "2026-09-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/botswana-gambling-bill-age-18/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/pexels-ed-peeters-photography-4556928-scaled.jpg?v=3",
+    "excerpt": "Botswana’s parliament has backed sweeping gambling reforms, including a controversial proposal to lower the legal gambling age to 18.",
+    "lede": "Botswana’s National Assembly has passed the Gambling (Amendment) Bill, 2026, retaining a proposal to lower the country’s legal gambling age from 21 to 18 and update the regulatory framework for the expanding sector.",
+    "body": [
+      "Botswana’s National Assembly has passed the Gambling (Amendment) Bill, 2026, retaining a proposal to lower the country’s legal gambling age from 21 to 18 and update the regulatory framework for the expanding sector.",
+      "The bill passed at third reading on 13 August after second reading debate and clause-by-clause consideration during the committee stage. The measure has not yet been confirmed as having received presidential assent or entered into force.",
+      "If enacted, the bill would amend the Gambling Authority Act (Cap. 19:03). Its provisions would take effect on a date appointed by the responsible minister through an order published in the Government Gazette.",
+      "The age proposal was the bill’s most contentious provision. Opposition MPs argued during the committee stage that Botswana should retain the existing minimum age of 21, but the bill passed with Clause 2 intact. The clause would replace references in the Act to “the age of 21” with “the age of 18”.",
+      "Botswana’s parliament published the measure as the Gambling (Amendment) Bill, 2026, Bill No. 15 of 2026 .",
+      "Botswana’s existing gambling framework sets the legal gambling age at 21. The amendment bill would align that threshold with the country’s general age of majority, which is 18."
+    ]
+  }
+}

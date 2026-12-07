@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/banijay-gaming-enters-french-land-based-sector-with-joa-acquisition-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijay-gaming-enters-french-land-based-sector-with-joa-acquisition-2026/data.json",
+  "title": "Banijay Gaming enters French land-based sector with JOA acquisition — CryptoCasinoMedia",
+  "description": "Banijay’s acquisition of JOA will further cement its position in France as it eyes omnichannel opportunities in the market.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/casino-joa-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/banijay-gaming-enters-french-land-based-sector-with-joa-acquisition-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Banijay Gaming enters French land-based sector with JOA acquisition",
+        "description": "Banijay’s acquisition of JOA will further cement its position in France as it eyes omnichannel opportunities in the market.",
+        "datePublished": "2026-07-06T14:08:27Z",
+        "dateModified": "2026-07-06T14:08:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/banijay-gaming-enters-french-land-based-sector-with-joa-acquisition-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/casino-joa-2.jpg?v=3",
+          "caption": "Banijay Gaming enters French land-based sector with JOA acquisition",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Tipico and Betclic-owner Banijay Entertainment’s gaming arm has acquired JOA’s network of 33 regional casinos across France, in a deal it said would bolster its omnichannel capabilities. The deal is expected to complete in the second half of this year, subject to JOA’s employee representatives’ consultation and customary regulatory approvals, including merger control and casino gaming regulatory approvals. Banijay did not disclose any financial details, except that the acquisition would be supported by funds managed by Blackstone and Kings Park Capital. François Riahi, CEO of Banijay Group referenced the group’s Tipico acquisition, which Riahi said had “transformed” the business into “a diversified omnichannel European leader in gaming”. “The acquisition of JOA is fully relevant with this evolution. As in Germany and Austria, we will become a leader in land-based gaming in another of our core countries: France,” he said. “We welcome happily the JOA teams in Banijay Group, where they will find a positive entrepreneurial environment to continue their growth and create value. Very happy also to enlarge our set up in France, with assets and people all over the country.”",
+        "dateline": "2026-07-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tipico and Betclic-owner Banijay Entertainment’s gaming arm has acquired JOA’s network of 33 regional casinos across France, in a deal it said would bolster its omnichannel capabilities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal is expected to complete in the second half of this year, subject to JOA’s employee representatives’ consultation and customary regulatory approvals, including merger control and casino gaming regulatory approvals."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Banijay Gaming enters French land-based sector with JOA acquisition",
+            "item": "https://cryptocasinomedia.com/press-releases/banijay-gaming-enters-french-land-based-sector-with-joa-acquisition-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28978561",
+    "slug": "banijay-gaming-enters-french-land-based-sector-with-joa-acquisition-2026",
+    "title": "Banijay Gaming enters French land-based sector with JOA acquisition",
+    "publishedAt": "2026-07-06T14:08:27Z",
+    "modifiedAt": "2026-07-06T14:08:27Z",
+    "dateline": "2026-07-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/banijay-joa-acqquisition-france-land-based-sector/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/casino-joa-2.jpg?v=3",
+    "excerpt": "Banijay’s acquisition of JOA will further cement its position in France as it eyes omnichannel opportunities in the market.",
+    "lede": "Tipico and Betclic-owner Banijay Entertainment’s gaming arm has acquired JOA’s network of 33 regional casinos across France, in a deal it said would bolster its omnichannel capabilities.",
+    "body": [
+      "Tipico and Betclic-owner Banijay Entertainment’s gaming arm has acquired JOA’s network of 33 regional casinos across France, in a deal it said would bolster its omnichannel capabilities.",
+      "The deal is expected to complete in the second half of this year, subject to JOA’s employee representatives’ consultation and customary regulatory approvals, including merger control and casino gaming regulatory approvals.",
+      "Banijay did not disclose any financial details, except that the acquisition would be supported by funds managed by Blackstone and Kings Park Capital.",
+      "François Riahi, CEO of Banijay Group referenced the group’s Tipico acquisition, which Riahi said had “transformed” the business into “a diversified omnichannel European leader in gaming”.",
+      "“The acquisition of JOA is fully relevant with this evolution. As in Germany and Austria, we will become a leader in land-based gaming in another of our core countries: France,” he said.",
+      "“We welcome happily the JOA teams in Banijay Group, where they will find a positive entrepreneurial environment to continue their growth and create value. Very happy also to enlarge our set up in France, with assets and people all over the country.”"
+    ]
+  }
+}

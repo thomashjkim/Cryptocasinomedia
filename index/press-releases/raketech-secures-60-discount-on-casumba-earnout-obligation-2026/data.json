@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/data.json",
+  "title": "Raketech secures 60% discount on Casumba earnout obligation — CryptoCasinoMedia",
+  "description": "Raketech and the former owners of Casumba Media have agreed to settle the remaining earnout obligation in full for €8.2m (£6.88m)- a sizable reduction from the €20.3m existing liability. It sees the Malta-based iGaming affiliate secure a 60% reduction on the e",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Raketech.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Raketech secures 60% discount on Casumba earnout obligation",
+        "description": "Raketech and the former owners of Casumba Media have agreed to settle the remaining earnout obligation in full for €8.2m (£6.88m)- a sizable reduction from the €20.3m existing liability. It sees the Malta-based iGaming affiliate secure a 60% reduction on the e",
+        "datePublished": "2026-10-20T16:09:58Z",
+        "dateModified": "2026-10-20T16:09:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Raketech.jpg?v=3",
+          "caption": "Raketech secures 60% discount on Casumba earnout obligation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Raketech and the former owners of Casumba Media have agreed to settle the remaining earnout obligation in full for €8.2m (£6.88m)- a sizable reduction from the €20.3m existing liability. It sees the Malta-based iGaming affiliate secure a 60% reduction on the existing liability. The company said it has signed a sanction letter with Bank of Valletta for financing of €5.5m. It will use this alongside €2.7m of existing cash to pay the settlement. This concludes a saga which first began back in 2019, when Raketech acquired Casumba for a €2m fee , with the possibility of additional earnout payments based on certain performance measures. Part of the earnout was uncapped based on future performance up until 31 July 2024. Raketech then sold the asset for €12m in September 2025 – just months after the company agreed with the original sellers to extend the remaining earnout payment period from September 2026 to March 2028, subject to interest charges and with all payments to be made in cash.",
+        "dateline": "2026-10-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Raketech and the former owners of Casumba Media have agreed to settle the remaining earnout obligation in full for €8.2m (£6.88m)- a sizable reduction from the €20.3m existing liability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It sees the Malta-based iGaming affiliate secure a 60% reduction on the existing liability."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Raketech secures 60% discount on Casumba earnout obligation",
+            "item": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71671888",
+    "slug": "raketech-secures-60-discount-on-casumba-earnout-obligation-2026",
+    "title": "Raketech secures 60% discount on Casumba earnout obligation",
+    "publishedAt": "2026-10-20T16:09:58Z",
+    "modifiedAt": "2026-10-20T16:09:58Z",
+    "dateline": "2026-10-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/10/20/raketech-casumba-settlement/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Raketech.jpg?v=3",
+    "excerpt": "Raketech and the former owners of Casumba Media have agreed to settle the remaining earnout obligation in full for €8.2m (£6.88m)- a sizable reduction from the €20.3m existing liability. It sees the Malta-based iGaming affiliate secure a 60% reduction on the e",
+    "lede": "Raketech and the former owners of Casumba Media have agreed to settle the remaining earnout obligation in full for €8.2m (£6.88m)- a sizable reduction from the €20.3m existing liability.",
+    "body": [
+      "Raketech and the former owners of Casumba Media have agreed to settle the remaining earnout obligation in full for €8.2m (£6.88m)- a sizable reduction from the €20.3m existing liability.",
+      "It sees the Malta-based iGaming affiliate secure a 60% reduction on the existing liability.",
+      "The company said it has signed a sanction letter with Bank of Valletta for financing of €5.5m. It will use this alongside €2.7m of existing cash to pay the settlement.",
+      "This concludes a saga which first began back in 2019, when Raketech acquired Casumba for a €2m fee , with the possibility of additional earnout payments based on certain performance measures.",
+      "Part of the earnout was uncapped based on future performance up until 31 July 2024.",
+      "Raketech then sold the asset for €12m in September 2025 – just months after the company agreed with the original sellers to extend the remaining earnout payment period from September 2026 to March 2028, subject to interest charges and with all payments to be made in cash."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dutch-gambling-channelisation-rises-but-youth-gambling-concerns-persist-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-gambling-channelisation-rises-but-youth-gambling-concerns-persist-2026/data.json",
+  "title": "Dutch gambling channelisation rises, but youth gambling concerns persist — CryptoCasinoMedia",
+  "description": "New KSA data points to stronger migration into the regulated market alongside growing indicators of gambling-related risk.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/dc957a93-c7b8-435f-bdb7-8dad1bf2ffd5.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dutch-gambling-channelisation-rises-but-youth-gambling-concerns-persist-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dutch gambling channelisation rises, but youth gambling concerns persist",
+        "description": "New KSA data points to stronger migration into the regulated market alongside growing indicators of gambling-related risk.",
+        "datePublished": "2026-10-31T02:44:18Z",
+        "dateModified": "2026-10-31T02:44:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dutch-gambling-channelisation-rises-but-youth-gambling-concerns-persist-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/dc957a93-c7b8-435f-bdb7-8dad1bf2ffd5.jpg?v=3",
+          "caption": "Dutch gambling channelisation rises, but youth gambling concerns persist",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "New KSA data points to stronger migration into the regulated market alongside growing indicators of gambling-related risk. The Netherlands.- The Dutch regulated online gambling market increased its share of total gambling revenue in 2025, but the country’s regulator Kansspelautoriteit (KSA) has warned that player losses, youth participation, and gambling-related harm indicators remain areas of concern. The regulator’s annual report and monitoring data for the first half of 2026 show that licensed operators captured around 59 per cent of estimated total gross gaming yield in the Netherlands in 2025, up from 54 per cent in 2024. The improvement suggests a greater proportion of gambling activity is taking place within the regulated market. The regulator also reported continued growth in the number of active gambling accounts during the first half of 2026. At one point, the number of active accounts exceeded 500,000 , while the monthly average stood at roughly 490,000. However, the KSA noted that growth in account numbers was not matched by a comparable increase in the number of individual players . According to the regulator, this suggests consumers are increasingly using multiple gambling accounts, a trend that may be linked to regulatory measures such as the net deposit limits introduced in October 2024. Average losses per active account remained relatively stable. Licensed operators reported average monthly losses of €75 per account during the first six months of 2026. Among players aged 18 to 23, the average fell to €34 per account. When adjusting for consumers who use multiple accounts and gamble intermittently, however, the KSA estimated that average monthly losses per person reached €137, up from €121 during the second half of 2025. Young adults continued to represent a disproportionately large segment of the regulated market. Players aged 18 to 23 accounted for approximately 22 per cent of all legal gambling accounts despite making up only around 9.2 per cent of the adult population.",
+        "dateline": "2026-10-31 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New KSA data points to stronger migration into the regulated market alongside growing indicators of gambling-related risk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Netherlands.- The Dutch regulated online gambling market increased its share of total gambling revenue in 2025, but the country’s regulator Kansspelautoriteit (KSA) has warned that player losses, youth participation, and gambling-related harm indicators remain areas of concern. The regulator’s annual report and monitoring data for the first half of 2026 show that licensed operators captured around 59 per cent of estimated total gross gaming yield in the Netherlands in 2025, up from 54 per cent in 2024."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dutch gambling channelisation rises, but youth gambling concerns persist",
+            "item": "https://cryptocasinomedia.com/press-releases/dutch-gambling-channelisation-rises-but-youth-gambling-concerns-persist-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12251917",
+    "slug": "dutch-gambling-channelisation-rises-but-youth-gambling-concerns-persist-2026",
+    "title": "Dutch gambling channelisation rises, but youth gambling concerns persist",
+    "publishedAt": "2026-10-31T02:44:18Z",
+    "modifiedAt": "2026-10-31T02:44:18Z",
+    "dateline": "2026-10-31 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/netherlands-gambling-channelisation-youth-play",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/dc957a93-c7b8-435f-bdb7-8dad1bf2ffd5.jpg?v=3",
+    "excerpt": "New KSA data points to stronger migration into the regulated market alongside growing indicators of gambling-related risk.",
+    "lede": "New KSA data points to stronger migration into the regulated market alongside growing indicators of gambling-related risk.",
+    "body": [
+      "New KSA data points to stronger migration into the regulated market alongside growing indicators of gambling-related risk.",
+      "The Netherlands.- The Dutch regulated online gambling market increased its share of total gambling revenue in 2025, but the country’s regulator Kansspelautoriteit (KSA) has warned that player losses, youth participation, and gambling-related harm indicators remain areas of concern. The regulator’s annual report and monitoring data for the first half of 2026 show that licensed operators captured around 59 per cent of estimated total gross gaming yield in the Netherlands in 2025, up from 54 per cent in 2024.",
+      "The improvement suggests a greater proportion of gambling activity is taking place within the regulated market. The regulator also reported continued growth in the number of active gambling accounts during the first half of 2026. At one point, the number of active accounts exceeded 500,000 , while the monthly average stood at roughly 490,000.",
+      "However, the KSA noted that growth in account numbers was not matched by a comparable increase in the number of individual players . According to the regulator, this suggests consumers are increasingly using multiple gambling accounts, a trend that may be linked to regulatory measures such as the net deposit limits introduced in October 2024.",
+      "Average losses per active account remained relatively stable. Licensed operators reported average monthly losses of €75 per account during the first six months of 2026. Among players aged 18 to 23, the average fell to €34 per account. When adjusting for consumers who use multiple accounts and gamble intermittently, however, the KSA estimated that average monthly losses per person reached €137, up from €121 during the second half of 2025.",
+      "Young adults continued to represent a disproportionately large segment of the regulated market. Players aged 18 to 23 accounted for approximately 22 per cent of all legal gambling accounts despite making up only around 9.2 per cent of the adult population."
+    ]
+  }
+}

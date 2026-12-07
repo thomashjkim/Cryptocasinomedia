@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-self-exclusion-signups-continue-to-rise-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-self-exclusion-signups-continue-to-rise-2026/data.json",
+  "title": "Pennsylvania self-exclusion signups continue to rise — CryptoCasinoMedia",
+  "description": "The growth rate continues to accelerate.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/2a27de81-84c8-48e4-8e5d-bffa5f96ac1f.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pennsylvania-self-exclusion-signups-continue-to-rise-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pennsylvania self-exclusion signups continue to rise",
+        "description": "The growth rate continues to accelerate.",
+        "datePublished": "2026-10-02T12:32:41Z",
+        "dateModified": "2026-10-02T12:32:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pennsylvania-self-exclusion-signups-continue-to-rise-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/2a27de81-84c8-48e4-8e5d-bffa5f96ac1f.jpg?v=3",
+          "caption": "Pennsylvania self-exclusion signups continue to rise",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "U.S.- The Pennsylvania Gaming Control Board (PGCB) has revealed another increase in the growth rate of registrations for the state’s voluntary self-exclusion programme. Some 10,384 people joining the list in the 2025-26 fiscal year, an 18 per cent increase from the previous year. The figure continues the upward trend seen since Pennsylvania launched online gambling in 2019. Pennsylvania recorded 8,867 new exclusions in 2024/25 , compared with 7,487 in 2023/24 . More than 30,000 people have now registered for self-exclusion in Pennsylvania, preventing themselves from accessing regulated gambling services covered by the programme. The continued growth may partly reflect greater awareness of the self-exclusion option as regulated online gambling has expanded. The rise in self-exclusion registrations comes as Pennsylvania lawmakers consider House Bill 2631 . Introduced by Rep. Jason Ortitay, the bill would require licensed online gaming and sports betting operators to use geospatial technology to create digital boundaries around schools, preventing their platforms from functioning within those areas. The bill was developed in coordination with the PGCB and is before the House Gaming Oversight Committee. Another proposal, House Bill 2711 , would establish a state framework for prediction markets and allow sports event contracts. The bipartisan bill would prohibit anyone under 21 from opening an account or taking positions and require providers to maintain exclusion policies covering self-excluded users. It would prohibit markets involving minors or high school sports, health status and death, with civil penalties of up to US$ 10,000 per violation and US$ 50,000 for persistent breaches. See also: Pennsylvania lawmakers propose new framework for skill games",
+        "dateline": "2026-10-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Pennsylvania Gaming Control Board (PGCB) has revealed another increase in the growth rate of registrations for the state’s voluntary self-exclusion programme. Some 10,384 people joining the list in the 2025-26 fiscal year, an 18 per cent increase from the previous year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The figure continues the upward trend seen since Pennsylvania launched online gambling in 2019. Pennsylvania recorded 8,867 new exclusions in 2024/25 , compared with 7,487 in 2023/24 . More than 30,000 people have now registered for self-exclusion in Pennsylvania, preventing themselves from accessing regulated gambling services covered by the programme. The continued growth may partly reflect greater awareness of the self-exclusion option as regulated online gambling has expanded."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pennsylvania self-exclusion signups continue to rise",
+            "item": "https://cryptocasinomedia.com/press-releases/pennsylvania-self-exclusion-signups-continue-to-rise-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-65854783",
+    "slug": "pennsylvania-self-exclusion-signups-continue-to-rise-2026",
+    "title": "Pennsylvania self-exclusion signups continue to rise",
+    "publishedAt": "2026-10-02T12:32:41Z",
+    "modifiedAt": "2026-10-02T12:32:41Z",
+    "dateline": "2026-10-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/pennsylvania-self-exclusion-registrations-2026",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/2a27de81-84c8-48e4-8e5d-bffa5f96ac1f.jpg?v=3",
+    "excerpt": "The growth rate continues to accelerate.",
+    "lede": "U.S.- The Pennsylvania Gaming Control Board (PGCB) has revealed another increase in the growth rate of registrations for the state’s voluntary self-exclusion programme. Some 10,384 people joining the list in the 2025-26 fiscal year, an 18 per cent increase from the previous year.",
+    "body": [
+      "U.S.- The Pennsylvania Gaming Control Board (PGCB) has revealed another increase in the growth rate of registrations for the state’s voluntary self-exclusion programme. Some 10,384 people joining the list in the 2025-26 fiscal year, an 18 per cent increase from the previous year.",
+      "The figure continues the upward trend seen since Pennsylvania launched online gambling in 2019. Pennsylvania recorded 8,867 new exclusions in 2024/25 , compared with 7,487 in 2023/24 . More than 30,000 people have now registered for self-exclusion in Pennsylvania, preventing themselves from accessing regulated gambling services covered by the programme. The continued growth may partly reflect greater awareness of the self-exclusion option as regulated online gambling has expanded.",
+      "The rise in self-exclusion registrations comes as Pennsylvania lawmakers consider House Bill 2631 . Introduced by Rep. Jason Ortitay, the bill would require licensed online gaming and sports betting operators to use geospatial technology to create digital boundaries around schools, preventing their platforms from functioning within those areas. The bill was developed in coordination with the PGCB and is before the House Gaming Oversight Committee.",
+      "Another proposal, House Bill 2711 , would establish a state framework for prediction markets and allow sports event contracts. The bipartisan bill would prohibit anyone under 21 from opening an account or taking positions and require providers to maintain exclusion policies covering self-excluded users. It would prohibit markets involving minors or high school sports, health status and death, with civil penalties of up to US$ 10,000 per violation and US$ 50,000 for persistent breaches.",
+      "See also: Pennsylvania lawmakers propose new framework for skill games"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-two-spice-awards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-two-spice-awards-2026/data.json",
+  "title": "DSTGAMING shortlisted for two SPiCE awards — CryptoCasinoMedia",
+  "description": "The platform provider is up for Innovation of the Year and Best Platform Provider at the SPiCE International Eventus Awards 2026 in Cebu.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200-x-800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-two-spice-awards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTGAMING shortlisted for two SPiCE awards",
+        "description": "The platform provider is up for Innovation of the Year and Best Platform Provider at the SPiCE International Eventus Awards 2026 in Cebu.",
+        "datePublished": "2026-11-11T10:48:33Z",
+        "dateModified": "2026-11-11T10:48:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-two-spice-awards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200-x-800.jpg?v=3",
+          "caption": "DSTGAMING shortlisted for two SPiCE awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The platform provider is up for Innovation of the Year and Best Platform Provider at the SPiCE International Eventus Awards 2026 in Cebu. Press release.- DSTGAMING has been shortlisted in two categories at the SPiCE International Eventus Awards 2026: the SPiCE International Innovation of the Year Award 2026 and the SPiCE International Best Platform Provider Award 2026 . The nominations recognise the company’s work in igaming technology and its role in providing platform solutions for casino operators. The Innovation of the Year category celebrates products, services, and initiatives that introduce meaningful innovation to the gaming sector. Meanwhile, the Best Platform Provider category recognises platform solutions built around scalability, reliability, and seamless player journeys. DSTGAMING’s inclusion in both shortlists places its technology and platform capabilities in focus at this year’s awards. As a B2B igaming platform provider, DSTGAMING offers white-label and turnkey casino solutions designed to help operators establish and manage their online casino businesses. Its services bring together platform infrastructure, game aggregation, casino payment solutions, and technical support, giving operators access to essential components through an integrated solution. The company’s game aggregation service provides access to thousands of titles from multiple game providers through a single integration. Its payment solution also supports a range of payment methods, including traditional and cryptocurrency options, helping operators address different market requirements. Technology development remains an important part of DSTGAMING’s approach to platform delivery. From API integration and back-office management to platform updates and operational support, its solutions are designed to address the practical requirements involved in running an online casino business .",
+        "dateline": "2026-11-11 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The platform provider is up for Innovation of the Year and Best Platform Provider at the SPiCE International Eventus Awards 2026 in Cebu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DSTGAMING has been shortlisted in two categories at the SPiCE International Eventus Awards 2026: the SPiCE International Innovation of the Year Award 2026 and the SPiCE International Best Platform Provider Award 2026 . The nominations recognise the company’s work in igaming technology and its role in providing platform solutions for casino operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTGAMING shortlisted for two SPiCE awards",
+            "item": "https://cryptocasinomedia.com/press-releases/dstgaming-shortlisted-for-two-spice-awards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99639210",
+    "slug": "dstgaming-shortlisted-for-two-spice-awards-2026",
+    "title": "DSTGAMING shortlisted for two SPiCE awards",
+    "publishedAt": "2026-11-11T10:48:33Z",
+    "modifiedAt": "2026-11-11T10:48:33Z",
+    "dateline": "2026-11-11 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstgaming-shortlisted-spice-international-awards-2026",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200-x-800.jpg?v=3",
+    "excerpt": "The platform provider is up for Innovation of the Year and Best Platform Provider at the SPiCE International Eventus Awards 2026 in Cebu.",
+    "lede": "The platform provider is up for Innovation of the Year and Best Platform Provider at the SPiCE International Eventus Awards 2026 in Cebu.",
+    "body": [
+      "The platform provider is up for Innovation of the Year and Best Platform Provider at the SPiCE International Eventus Awards 2026 in Cebu.",
+      "Press release.- DSTGAMING has been shortlisted in two categories at the SPiCE International Eventus Awards 2026: the SPiCE International Innovation of the Year Award 2026 and the SPiCE International Best Platform Provider Award 2026 . The nominations recognise the company’s work in igaming technology and its role in providing platform solutions for casino operators.",
+      "The Innovation of the Year category celebrates products, services, and initiatives that introduce meaningful innovation to the gaming sector. Meanwhile, the Best Platform Provider category recognises platform solutions built around scalability, reliability, and seamless player journeys. DSTGAMING’s inclusion in both shortlists places its technology and platform capabilities in focus at this year’s awards.",
+      "As a B2B igaming platform provider, DSTGAMING offers white-label and turnkey casino solutions designed to help operators establish and manage their online casino businesses. Its services bring together platform infrastructure, game aggregation, casino payment solutions, and technical support, giving operators access to essential components through an integrated solution.",
+      "The company’s game aggregation service provides access to thousands of titles from multiple game providers through a single integration. Its payment solution also supports a range of payment methods, including traditional and cryptocurrency options, helping operators address different market requirements.",
+      "Technology development remains an important part of DSTGAMING’s approach to platform delivery. From API integration and back-office management to platform updates and operational support, its solutions are designed to address the practical requirements involved in running an online casino business ."
+    ]
+  }
+}

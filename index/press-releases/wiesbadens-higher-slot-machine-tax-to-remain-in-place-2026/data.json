@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wiesbadens-higher-slot-machine-tax-to-remain-in-place-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wiesbadens-higher-slot-machine-tax-to-remain-in-place-2026/data.json",
+  "title": "Wiesbaden’s higher slot machine tax to remain in place — CryptoCasinoMedia",
+  "description": "A court has upheld the spa city’s hike in gaming machine tax.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/a08fc74a-ef6f-4d58-8ce4-2554ea1a66f1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wiesbadens-higher-slot-machine-tax-to-remain-in-place-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wiesbaden’s higher slot machine tax to remain in place",
+        "description": "A court has upheld the spa city’s hike in gaming machine tax.",
+        "datePublished": "2026-09-21T18:03:49Z",
+        "dateModified": "2026-09-21T18:03:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wiesbadens-higher-slot-machine-tax-to-remain-in-place-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/a08fc74a-ef6f-4d58-8ce4-2554ea1a66f1.jpg?v=3",
+          "caption": "Wiesbaden’s higher slot machine tax to remain in place",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A court has upheld the spa city’s hike in gaming machine tax. Germany.- The higher slot machine tax in Wiesbaden will remain in place following a court decision. The Hessian Higher Administrative Court in Kassel has upheld the spa city’s decision to raise the levy from 5 per cent to 7.5 per cent from January 2024. Arcade owner Andreas Braun, who operates four venues in Wiesbaden, had filed an objection and constitutional complaint last April, arguing that the tax rise had a “suffocating” effect in business and was eroding operator profits. He cited a previous high court ruling which stated that taxation could not reach a level that “consumes livelihoods”. Braun also claimed the public had been unjustifiably excluded from a preparatory finance committee meeting. However, judges dismissed the challenge, ruling that the measure was legally sound and designed to strengthen municipal finances. The court noted that the increase was expected to generate up to €1m in revenue . It concluded that there was no evidence the tax would choke businesses, pointing to the stability in the number of gaming halls in the city since the increase two years ago. The court also dismissed claims of unequal treatment , noting that municipalities tax gaming machines while casino taxation falls under the remit of Hesse. The ruling is not yet legally binding, and applicants may seek review from the Federal Administrative Court in Leipzig. Braun had referenced a study suggesting that nearly half of respondents were considering illegal gambling services due to restrictions. His concerns appear to have been underscored by recent enforcement action against an alleged illegal online gambling operation in Germany, which is suspected of facilitating wagers totalling €5.86bn over 30 months.",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A court has upheld the spa city’s hike in gaming machine tax."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Germany.- The higher slot machine tax in Wiesbaden will remain in place following a court decision. The Hessian Higher Administrative Court in Kassel has upheld the spa city’s decision to raise the levy from 5 per cent to 7.5 per cent from January 2024."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wiesbaden’s higher slot machine tax to remain in place",
+            "item": "https://cryptocasinomedia.com/press-releases/wiesbadens-higher-slot-machine-tax-to-remain-in-place-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-21519666",
+    "slug": "wiesbadens-higher-slot-machine-tax-to-remain-in-place-2026",
+    "title": "Wiesbaden’s higher slot machine tax to remain in place",
+    "publishedAt": "2026-09-21T18:03:49Z",
+    "modifiedAt": "2026-09-21T18:03:49Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/wiesbadens-higher-slot-machine-tax-to-remain-in-place",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/a08fc74a-ef6f-4d58-8ce4-2554ea1a66f1.jpg?v=3",
+    "excerpt": "A court has upheld the spa city’s hike in gaming machine tax.",
+    "lede": "A court has upheld the spa city’s hike in gaming machine tax.",
+    "body": [
+      "A court has upheld the spa city’s hike in gaming machine tax.",
+      "Germany.- The higher slot machine tax in Wiesbaden will remain in place following a court decision. The Hessian Higher Administrative Court in Kassel has upheld the spa city’s decision to raise the levy from 5 per cent to 7.5 per cent from January 2024.",
+      "Arcade owner Andreas Braun, who operates four venues in Wiesbaden, had filed an objection and constitutional complaint last April, arguing that the tax rise had a “suffocating” effect in business and was eroding operator profits. He cited a previous high court ruling which stated that taxation could not reach a level that “consumes livelihoods”. Braun also claimed the public had been unjustifiably excluded from a preparatory finance committee meeting.",
+      "However, judges dismissed the challenge, ruling that the measure was legally sound and designed to strengthen municipal finances. The court noted that the increase was expected to generate up to €1m in revenue . It concluded that there was no evidence the tax would choke businesses, pointing to the stability in the number of gaming halls in the city since the increase two years ago.",
+      "The court also dismissed claims of unequal treatment , noting that municipalities tax gaming machines while casino taxation falls under the remit of Hesse. The ruling is not yet legally binding, and applicants may seek review from the Federal Administrative Court in Leipzig.",
+      "Braun had referenced a study suggesting that nearly half of respondents were considering illegal gambling services due to restrictions. His concerns appear to have been underscored by recent enforcement action against an alleged illegal online gambling operation in Germany, which is suspected of facilitating wagers totalling €5.86bn over 30 months."
+    ]
+  }
+}

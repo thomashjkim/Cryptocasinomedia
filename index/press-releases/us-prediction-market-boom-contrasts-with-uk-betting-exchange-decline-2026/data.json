@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/us-prediction-market-boom-contrasts-with-uk-betting-exchange-decline-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-prediction-market-boom-contrasts-with-uk-betting-exchange-decline-2026/data.json",
+  "title": "US prediction market boom contrasts with UK betting exchange decline — CryptoCasinoMedia",
+  "description": "The Gambling Commission’s 2025/26 Annual Report highlighted a sharp decline in British betting exchange activity. Betting exchanges now make up just 3.79% of Gross Gambling Yield (GGY) in the UK, with the figure sitting at £92.66m for April 2025-March 2026. GG",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/apples-and-oranges.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/us-prediction-market-boom-contrasts-with-uk-betting-exchange-decline-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "US prediction market boom contrasts with UK betting exchange decline",
+        "description": "The Gambling Commission’s 2025/26 Annual Report highlighted a sharp decline in British betting exchange activity. Betting exchanges now make up just 3.79% of Gross Gambling Yield (GGY) in the UK, with the figure sitting at £92.66m for April 2025-March 2026. GG",
+        "datePublished": "2026-09-18T13:00:00Z",
+        "dateModified": "2026-09-18T13:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/us-prediction-market-boom-contrasts-with-uk-betting-exchange-decline-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/apples-and-oranges.jpg?v=3",
+          "caption": "US prediction market boom contrasts with UK betting exchange decline",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Gambling Commission ’s 2025/26 Annual Report highlighted a sharp decline in British betting exchange activity. Betting exchanges now make up just 3.79% of Gross Gambling Yield (GGY) in the UK, with the figure sitting at £92.66m for April 2025-March 2026. GGY on betting exchanges has almost halved since 2026/17 (GGY: £171.53m) despite the continued presence of the Betfair Exchange and Spreadex , and recent revamps at operators such as Matchbook and Smarkets . Data shows that exchange GGY has contracted faster than high street land-based betting shop revenue in that time, dropping by 46% compared to 26.8%, despite maybe not getting as much media attention that the drop in retail betting has. During the same period, general remote sportsbook GGY rose from £1.75bn to around £2.5bn. While the decline in retail may not come as a surprise to regular observers of the Commission’s Annual Report, it might shock a few given the similarities one could see with prediction markets, which have experienced an exponential rise in popularity in the US.",
+        "dateline": "2026-09-18 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission ’s 2025/26 Annual Report highlighted a sharp decline in British betting exchange activity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betting exchanges now make up just 3.79% of Gross Gambling Yield (GGY) in the UK, with the figure sitting at £92.66m for April 2025-March 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "US prediction market boom contrasts with UK betting exchange decline",
+            "item": "https://cryptocasinomedia.com/press-releases/us-prediction-market-boom-contrasts-with-uk-betting-exchange-decline-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16364732",
+    "slug": "us-prediction-market-boom-contrasts-with-uk-betting-exchange-decline-2026",
+    "title": "US prediction market boom contrasts with UK betting exchange decline",
+    "publishedAt": "2026-09-18T13:00:00Z",
+    "modifiedAt": "2026-09-18T13:00:00Z",
+    "dateline": "2026-09-18 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/18/exchanges-decline-predictions-rise/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/apples-and-oranges.jpg?v=3",
+    "excerpt": "The Gambling Commission’s 2025/26 Annual Report highlighted a sharp decline in British betting exchange activity. Betting exchanges now make up just 3.79% of Gross Gambling Yield (GGY) in the UK, with the figure sitting at £92.66m for April 2025-March 2026. GG",
+    "lede": "The Gambling Commission ’s 2025/26 Annual Report highlighted a sharp decline in British betting exchange activity.",
+    "body": [
+      "The Gambling Commission ’s 2025/26 Annual Report highlighted a sharp decline in British betting exchange activity.",
+      "Betting exchanges now make up just 3.79% of Gross Gambling Yield (GGY) in the UK, with the figure sitting at £92.66m for April 2025-March 2026.",
+      "GGY on betting exchanges has almost halved since 2026/17 (GGY: £171.53m) despite the continued presence of the Betfair Exchange and Spreadex , and recent revamps at operators such as Matchbook and Smarkets .",
+      "Data shows that exchange GGY has contracted faster than high street land-based betting shop revenue in that time, dropping by 46% compared to 26.8%, despite maybe not getting as much media attention that the drop in retail betting has.",
+      "During the same period, general remote sportsbook GGY rose from £1.75bn to around £2.5bn.",
+      "While the decline in retail may not come as a surprise to regular observers of the Commission’s Annual Report, it might shock a few given the similarities one could see with prediction markets, which have experienced an exponential rise in popularity in the US."
+    ]
+  }
+}

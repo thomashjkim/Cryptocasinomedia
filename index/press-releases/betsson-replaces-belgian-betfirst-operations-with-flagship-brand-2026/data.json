@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betsson-replaces-belgian-betfirst-operations-with-flagship-brand-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betsson-replaces-belgian-betfirst-operations-with-flagship-brand-2026/data.json",
+  "title": "Betsson replaces Belgian betFIRST operations with flagship brand — CryptoCasinoMedia",
+  "description": "Betsson Group has launched its flagship Betsson brand in Belgium, absorbing its existing betFIRST operation in the European country. It comes three years on from the group’s initial acquisition of betFIRST, with the Stockholm-listed operator now looking to fur",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/06/Shutterstock_2351758421.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betsson-replaces-belgian-betfirst-operations-with-flagship-brand-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betsson replaces Belgian betFIRST operations with flagship brand",
+        "description": "Betsson Group has launched its flagship Betsson brand in Belgium, absorbing its existing betFIRST operation in the European country. It comes three years on from the group’s initial acquisition of betFIRST, with the Stockholm-listed operator now looking to fur",
+        "datePublished": "2026-10-05T11:20:17Z",
+        "dateModified": "2026-10-05T11:20:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betsson-replaces-belgian-betfirst-operations-with-flagship-brand-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/06/Shutterstock_2351758421.jpg?v=3",
+          "caption": "Betsson replaces Belgian betFIRST operations with flagship brand",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Betsson Group has launched its flagship Betsson brand in Belgium, absorbing its existing betFIRST operation in the European country. It comes three years on from the group’s initial acquisition of betFIRST , with the Stockholm-listed operator now looking to further grow global recognition of its main brand. As part of the rebrand, customers are set to receive platform upgrades, refreshed mobile apps, Betsson-branded live casino content and exclusive games, as well as access to international partnerships and fan engagement opportunities. The firm’s Belgian betting operations will run alongside its infotainment brand, Betsson.sport . This brand, which provides content, news, scores, and fan engagement, has been the main sponsor of Belgian football giant Club Brugge since the 2025/26 season – an ability it maintains as an infotainment brand as opposed to a gambling operator, with front-of-shirt gambling sponsorships in Belgian sport banned. On the rebrand, Jesper Svensson , Chief Executive Officer of Betsson Operations , commented: “This rebrand is a natural next step in our journey.",
+        "dateline": "2026-10-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betsson Group has launched its flagship Betsson brand in Belgium, absorbing its existing betFIRST operation in the European country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It comes three years on from the group’s initial acquisition of betFIRST , with the Stockholm-listed operator now looking to further grow global recognition of its main brand."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betsson replaces Belgian betFIRST operations with flagship brand",
+            "item": "https://cryptocasinomedia.com/press-releases/betsson-replaces-belgian-betfirst-operations-with-flagship-brand-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20912285",
+    "slug": "betsson-replaces-belgian-betfirst-operations-with-flagship-brand-2026",
+    "title": "Betsson replaces Belgian betFIRST operations with flagship brand",
+    "publishedAt": "2026-10-05T11:20:17Z",
+    "modifiedAt": "2026-10-05T11:20:17Z",
+    "dateline": "2026-10-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/05/betsson-belgium-launch/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/06/Shutterstock_2351758421.jpg?v=3",
+    "excerpt": "Betsson Group has launched its flagship Betsson brand in Belgium, absorbing its existing betFIRST operation in the European country. It comes three years on from the group’s initial acquisition of betFIRST, with the Stockholm-listed operator now looking to fur",
+    "lede": "Betsson Group has launched its flagship Betsson brand in Belgium, absorbing its existing betFIRST operation in the European country.",
+    "body": [
+      "Betsson Group has launched its flagship Betsson brand in Belgium, absorbing its existing betFIRST operation in the European country.",
+      "It comes three years on from the group’s initial acquisition of betFIRST , with the Stockholm-listed operator now looking to further grow global recognition of its main brand.",
+      "As part of the rebrand, customers are set to receive platform upgrades, refreshed mobile apps, Betsson-branded live casino content and exclusive games, as well as access to international partnerships and fan engagement opportunities.",
+      "The firm’s Belgian betting operations will run alongside its infotainment brand, Betsson.sport .",
+      "This brand, which provides content, news, scores, and fan engagement, has been the main sponsor of Belgian football giant Club Brugge since the 2025/26 season – an ability it maintains as an infotainment brand as opposed to a gambling operator, with front-of-shirt gambling sponsorships in Belgian sport banned.",
+      "On the rebrand, Jesper Svensson , Chief Executive Officer of Betsson Operations , commented: “This rebrand is a natural next step in our journey."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-issues-september-2026-gaming-revenue-827m-in-casinos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-issues-september-2026-gaming-revenue-827m-in-casinos-2026/data.json",
+  "title": "Massachusetts issues September 2026 gaming revenue: $82.7M in casinos — CryptoCasinoMedia",
+  "description": "The state has collected US$514.58m in sports betting taxes since 2023 and about $2.55 billion from casinos since they opened.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/05/05a3e83f-3543-4c63-b085-5d48730c206d.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-issues-september-2026-gaming-revenue-827m-in-casinos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts issues September 2026 gaming revenue: $82.7M in casinos",
+        "description": "The state has collected US$514.58m in sports betting taxes since 2023 and about $2.55 billion from casinos since they opened.",
+        "datePublished": "2026-10-23T13:20:10Z",
+        "dateModified": "2026-10-23T13:20:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-issues-september-2026-gaming-revenue-827m-in-casinos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/05/05a3e83f-3543-4c63-b085-5d48730c206d.jpg?v=3",
+          "caption": "Massachusetts issues September 2026 gaming revenue: $82.7M in casinos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The state has collected US$514.58m in sports betting taxes since 2023 and about $2.55 billion from casinos since they opened. U.S.- Massachusetts’ three casinos generated US$82.69m in gross gaming revenue in September 2026, while licensed sports betting operators reported US$71.19m in taxable revenue. That’s according to figures released by the Massachusetts Gaming Commission on October 20. Plainridge Park Casino, MGM Springfield and Encore Boston Harbor have generated US$2.55bn in taxes and assessments since their respective openings. Meanwhile, the state has collected US$514.58m in taxes and assessments from sports betting since the market launched in 2023. Massachusetts applies different tax rates to casino operators depending on their licence category. Plainridge Park Casino , which operates as a slots-only facility, pays 49 per cent of its gross gaming revenue (GGR) in taxes. Of that amount, 82 per cent goes to Local Aid and the remaining 18 per cent to the Race Horse Development Fund . MGM Springfield and Encore Boston Harbor , which hold licences for resort-casinos, pay a 25 per cent tax on GGR. The state allocates these tax revenues among designated public funds under its gaming legislation. Sports betting operators are subject to separate tax rates. Retail sportsbooks pay 15 per cent of taxable sports wagering revenue, while online operators pay 20 per cent . The online licensees are Bally Bet, BetMGM, Caesars Sportsbook, DraftKings, Fanatics Betting & Gaming, FanDuel and theScore Bet.",
+        "dateline": "2026-10-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The state has collected US$514.58m in sports betting taxes since 2023 and about $2.55 billion from casinos since they opened."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- Massachusetts’ three casinos generated US$82.69m in gross gaming revenue in September 2026, while licensed sports betting operators reported US$71.19m in taxable revenue. That’s according to figures released by the Massachusetts Gaming Commission on October 20."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts issues September 2026 gaming revenue: $82.7M in casinos",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-issues-september-2026-gaming-revenue-827m-in-casinos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-99658433",
+    "slug": "massachusetts-issues-september-2026-gaming-revenue-827m-in-casinos-2026",
+    "title": "Massachusetts issues September 2026 gaming revenue: $82.7M in casinos",
+    "publishedAt": "2026-10-23T13:20:10Z",
+    "modifiedAt": "2026-10-23T13:20:10Z",
+    "dateline": "2026-10-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/massachusetts-casino-sports-betting-revenue",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/05/05a3e83f-3543-4c63-b085-5d48730c206d.jpg?v=3",
+    "excerpt": "The state has collected US$514.58m in sports betting taxes since 2023 and about $2.55 billion from casinos since they opened.",
+    "lede": "The state has collected US$514.58m in sports betting taxes since 2023 and about $2.55 billion from casinos since they opened.",
+    "body": [
+      "The state has collected US$514.58m in sports betting taxes since 2023 and about $2.55 billion from casinos since they opened.",
+      "U.S.- Massachusetts’ three casinos generated US$82.69m in gross gaming revenue in September 2026, while licensed sports betting operators reported US$71.19m in taxable revenue. That’s according to figures released by the Massachusetts Gaming Commission on October 20.",
+      "Plainridge Park Casino, MGM Springfield and Encore Boston Harbor have generated US$2.55bn in taxes and assessments since their respective openings. Meanwhile, the state has collected US$514.58m in taxes and assessments from sports betting since the market launched in 2023.",
+      "Massachusetts applies different tax rates to casino operators depending on their licence category. Plainridge Park Casino , which operates as a slots-only facility, pays 49 per cent of its gross gaming revenue (GGR) in taxes. Of that amount, 82 per cent goes to Local Aid and the remaining 18 per cent to the Race Horse Development Fund .",
+      "MGM Springfield and Encore Boston Harbor , which hold licences for resort-casinos, pay a 25 per cent tax on GGR. The state allocates these tax revenues among designated public funds under its gaming legislation.",
+      "Sports betting operators are subject to separate tax rates. Retail sportsbooks pay 15 per cent of taxable sports wagering revenue, while online operators pay 20 per cent . The online licensees are Bally Bet, BetMGM, Caesars Sportsbook, DraftKings, Fanatics Betting & Gaming, FanDuel and theScore Bet."
+    ]
+  }
+}

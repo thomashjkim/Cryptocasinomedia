@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/data.json",
+  "title": "Francis Lui leads Galaxy, Macau into parallel universe — CryptoCasinoMedia",
+  "description": "Exclusive interview with Galaxy Entertainment chairman highlights ‘parallel strategy’ promoting high end gaming, mass market tourism",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/francis-lui-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Francis Lui leads Galaxy, Macau into parallel universe",
+        "description": "Exclusive interview with Galaxy Entertainment chairman highlights ‘parallel strategy’ promoting high end gaming, mass market tourism",
+        "datePublished": "2026-07-30T12:53:18Z",
+        "dateModified": "2026-07-30T12:53:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/francis-lui-scaled.jpg?v=3",
+          "caption": "Francis Lui leads Galaxy, Macau into parallel universe",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Since the end of Covid restrictions and collapse of the pre-pandemic junket system, a paradox has emerged in Macau tourism. Macau authorities want to create a global destination less dependent on gaming. Macau’s six gaming concessionaires largely driving tourism express commitment to that goal yet continue to focus on high end gaming , frequently at the expense of accommodating other visitors. Galaxy Entertainment Group chairman Francis Lui suggests satisfying both goals through “parallel strategy,” developing premium gaming and non-gaming amenities concurrently along separate tracks. Not just talking the talk, Lui leads Galaxy’s parallel walk, as always, closely in step with Macau’s governing authorities. “The vision in Macau is that it has to be sustainable, and you don’t want to bet on just pure gaming,” Lui says in an exclusive interview with iGaming Business. Lui acknowledges Macau’s extraordinary privilege as China’s only place for legal casinos, noting that Macau’s mainland market “under-penetration is humongous.” In return for the gaming privilege, “We try to understand and try to support what the government wants us to do.” Widely seen as the leading voice in Macau’s casino industry, Lui reads messages from the authorities as, “Look, guys, you can continue to evolve and earn your money, but at the same time, there’s some social responsibility, economic values that you have to create.” Lui believes Galaxy Macau Phase 3 “represents the government vision as to what they want Macau to be. We sort of sensed it a few years back, and then we decided that Phase 3 is going to match that vision. “So we decided to build the MICE and arena, and the key is that we do want to do it top notch. Because at the time, we’re also thinking about regional competition, that we have to do something special, where we would be able to compete with regional cities like Hong Kong, Singapore. So this is why we didn’t spare any dime at all in making sure that our MICE facility is state of the art.",
+        "dateline": "2026-07-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since the end of Covid restrictions and collapse of the pre-pandemic junket system, a paradox has emerged in Macau tourism. Macau authorities want to create a global destination less dependent on gaming. Macau’s six gaming concessionaires largely driving tourism express commitment to that goal yet continue to focus on high end gaming , frequently at the expense of accommodating other visitors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Galaxy Entertainment Group chairman Francis Lui suggests satisfying both goals through “parallel strategy,” developing premium gaming and non-gaming amenities concurrently along separate tracks. Not just talking the talk, Lui leads Galaxy’s parallel walk, as always, closely in step with Macau’s governing authorities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Francis Lui leads Galaxy, Macau into parallel universe",
+            "item": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-7915997",
+    "slug": "francis-lui-leads-galaxy-macau-into-parallel-universe-2026",
+    "title": "Francis Lui leads Galaxy, Macau into parallel universe",
+    "publishedAt": "2026-07-30T12:53:18Z",
+    "modifiedAt": "2026-07-30T12:53:18Z",
+    "dateline": "2026-07-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/francis-lui-leads-galaxy-macau-into-parallel-universe/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/francis-lui-scaled.jpg?v=3",
+    "excerpt": "Exclusive interview with Galaxy Entertainment chairman highlights ‘parallel strategy’ promoting high end gaming, mass market tourism",
+    "lede": "Since the end of Covid restrictions and collapse of the pre-pandemic junket system, a paradox has emerged in Macau tourism. Macau authorities want to create a global destination less dependent on gaming. Macau’s six gaming concessionaires largely driving tourism express commitment to that goal yet continue to focus on high end gaming , frequently at the expense of accommodating other visitors.",
+    "body": [
+      "Since the end of Covid restrictions and collapse of the pre-pandemic junket system, a paradox has emerged in Macau tourism. Macau authorities want to create a global destination less dependent on gaming. Macau’s six gaming concessionaires largely driving tourism express commitment to that goal yet continue to focus on high end gaming , frequently at the expense of accommodating other visitors.",
+      "Galaxy Entertainment Group chairman Francis Lui suggests satisfying both goals through “parallel strategy,” developing premium gaming and non-gaming amenities concurrently along separate tracks. Not just talking the talk, Lui leads Galaxy’s parallel walk, as always, closely in step with Macau’s governing authorities.",
+      "“The vision in Macau is that it has to be sustainable, and you don’t want to bet on just pure gaming,” Lui says in an exclusive interview with iGaming Business. Lui acknowledges Macau’s extraordinary privilege as China’s only place for legal casinos, noting that Macau’s mainland market “under-penetration is humongous.” In return for the gaming privilege, “We try to understand and try to support what the government wants us to do.”",
+      "Widely seen as the leading voice in Macau’s casino industry, Lui reads messages from the authorities as, “Look, guys, you can continue to evolve and earn your money, but at the same time, there’s some social responsibility, economic values that you have to create.”",
+      "Lui believes Galaxy Macau Phase 3 “represents the government vision as to what they want Macau to be. We sort of sensed it a few years back, and then we decided that Phase 3 is going to match that vision.",
+      "“So we decided to build the MICE and arena, and the key is that we do want to do it top notch. Because at the time, we’re also thinking about regional competition, that we have to do something special, where we would be able to compete with regional cities like Hong Kong, Singapore. So this is why we didn’t spare any dime at all in making sure that our MICE facility is state of the art."
+    ]
+  }
+}

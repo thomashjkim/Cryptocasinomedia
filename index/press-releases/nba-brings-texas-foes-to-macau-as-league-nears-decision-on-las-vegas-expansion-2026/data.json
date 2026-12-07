@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nba-brings-texas-foes-to-macau-as-league-nears-decision-on-las-vegas-expansion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nba-brings-texas-foes-to-macau-as-league-nears-decision-on-las-vegas-expansion-2026/data.json",
+  "title": "NBA brings Texas foes to Macau as league nears decision on Las Vegas expansion — CryptoCasinoMedia",
+  "description": "The two biggest gambling destinations in the world are growing their basketball footprints.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2022/09/street-g5ec604da3_1920-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nba-brings-texas-foes-to-macau-as-league-nears-decision-on-las-vegas-expansion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NBA brings Texas foes to Macau as league nears decision on Las Vegas expansion",
+        "description": "The two biggest gambling destinations in the world are growing their basketball footprints.",
+        "datePublished": "2026-10-08T23:58:30Z",
+        "dateModified": "2026-10-08T23:58:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nba-brings-texas-foes-to-macau-as-league-nears-decision-on-las-vegas-expansion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2022/09/street-g5ec604da3_1920-scaled.jpg?v=3",
+          "caption": "NBA brings Texas foes to Macau as league nears decision on Las Vegas expansion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On 20 October 2007, Lebron James and the Cleveland Cavaliers duked it out with Dwight Howard and the Orlando Magic at a preseason game in Macau, the NBA’s first-ever contest in the global gaming enclave. This weekend, two gambling heavyweights will bring their teams across the world for a series of exhibitions and league events. Macau basketball fans will see two Texas rivals square off for games on Friday and Sunday, the Dallas Mavericks and the Houston Rockets. The Mavericks are owned by Las Vegas Sands’ controlling shareholder Miriam Adelson and the Rockets are owned by gambling and entertainment mogul Tilman Fertitta, who acquired Caesars Entertainment in a deal valued at $17.6 billion earlier this year. There have been 26 NBA China games since 2004 but only three have been held in Macau. After the Cavaliers-Magic game, it took 18 years until the NBA returned to the market, when the Phoenix Suns and Brooklyn Nets played two games there last preseason. Most of the other NBA China games have been held in Beijing, Shanghai or Shenzhen. This year’s event packs plenty of star power. Headliners include two-time Finals MVP Kevin Durant of the Rockets and phenom Cooper Flagg, who was drafted No. 1 overall by the Mavericks in 2025 before being named the league’s Rookie of the Year this past season. Nine-time All-Star Kyrie Irving, who has a signature shoe and apparel line with Chinese outfitter ANTA, will also make his NBA return about 19 months after tearing his ACL in March 2025. NBA expansion to Las Vegas is expected to be finalised by the end of the year. When the Mavericks’ front office drew the ire of fans by unexpectedly trading All-NBA guard Luka Doncic in February 2025, there were rumours that the Adelsons could try to relocate the team to Las Vegas. Sands is headquartered there but no longer operates any casinos in the region. Those rumours were quickly dispelled by the team, which now looks to be leveraging its other gambling connections. This week’s festivities are being hosted primarily by Patrick Dumont, who serves as Sands CEO and governor of the Mavericks, at the company’s Venetian Macau property.",
+        "dateline": "2026-10-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On 20 October 2007, Lebron James and the Cleveland Cavaliers duked it out with Dwight Howard and the Orlando Magic at a preseason game in Macau, the NBA’s first-ever contest in the global gaming enclave. This weekend, two gambling heavyweights will bring their teams across the world for a series of exhibitions and league events."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Macau basketball fans will see two Texas rivals square off for games on Friday and Sunday, the Dallas Mavericks and the Houston Rockets. The Mavericks are owned by Las Vegas Sands’ controlling shareholder Miriam Adelson and the Rockets are owned by gambling and entertainment mogul Tilman Fertitta, who acquired Caesars Entertainment in a deal valued at $17.6 billion earlier this year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NBA brings Texas foes to Macau as league nears decision on Las Vegas expansion",
+            "item": "https://cryptocasinomedia.com/press-releases/nba-brings-texas-foes-to-macau-as-league-nears-decision-on-las-vegas-expansion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-31043254",
+    "slug": "nba-brings-texas-foes-to-macau-as-league-nears-decision-on-las-vegas-expansion-2026",
+    "title": "NBA brings Texas foes to Macau as league nears decision on Las Vegas expansion",
+    "publishedAt": "2026-10-08T23:58:30Z",
+    "modifiedAt": "2026-10-08T23:58:30Z",
+    "dateline": "2026-10-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/tourism/nba-macau-las-vegas-growth/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2022/09/street-g5ec604da3_1920-scaled.jpg?v=3",
+    "excerpt": "The two biggest gambling destinations in the world are growing their basketball footprints.",
+    "lede": "On 20 October 2007, Lebron James and the Cleveland Cavaliers duked it out with Dwight Howard and the Orlando Magic at a preseason game in Macau, the NBA’s first-ever contest in the global gaming enclave. This weekend, two gambling heavyweights will bring their teams across the world for a series of exhibitions and league events.",
+    "body": [
+      "On 20 October 2007, Lebron James and the Cleveland Cavaliers duked it out with Dwight Howard and the Orlando Magic at a preseason game in Macau, the NBA’s first-ever contest in the global gaming enclave. This weekend, two gambling heavyweights will bring their teams across the world for a series of exhibitions and league events.",
+      "Macau basketball fans will see two Texas rivals square off for games on Friday and Sunday, the Dallas Mavericks and the Houston Rockets. The Mavericks are owned by Las Vegas Sands’ controlling shareholder Miriam Adelson and the Rockets are owned by gambling and entertainment mogul Tilman Fertitta, who acquired Caesars Entertainment in a deal valued at $17.6 billion earlier this year.",
+      "There have been 26 NBA China games since 2004 but only three have been held in Macau. After the Cavaliers-Magic game, it took 18 years until the NBA returned to the market, when the Phoenix Suns and Brooklyn Nets played two games there last preseason. Most of the other NBA China games have been held in Beijing, Shanghai or Shenzhen.",
+      "This year’s event packs plenty of star power. Headliners include two-time Finals MVP Kevin Durant of the Rockets and phenom Cooper Flagg, who was drafted No. 1 overall by the Mavericks in 2025 before being named the league’s Rookie of the Year this past season. Nine-time All-Star Kyrie Irving, who has a signature shoe and apparel line with Chinese outfitter ANTA, will also make his NBA return about 19 months after tearing his ACL in March 2025.",
+      "NBA expansion to Las Vegas is expected to be finalised by the end of the year. When the Mavericks’ front office drew the ire of fans by unexpectedly trading All-NBA guard Luka Doncic in February 2025, there were rumours that the Adelsons could try to relocate the team to Las Vegas. Sands is headquartered there but no longer operates any casinos in the region.",
+      "Those rumours were quickly dispelled by the team, which now looks to be leveraging its other gambling connections. This week’s festivities are being hosted primarily by Patrick Dumont, who serves as Sands CEO and governor of the Mavericks, at the company’s Venetian Macau property."
+    ]
+  }
+}

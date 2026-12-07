@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tara-alvarez-garcia-tys-coaching-being-brave-enough-to-suck-at-something-new-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tara-alvarez-garcia-tys-coaching-being-brave-enough-to-suck-at-something-new-2026/data.json",
+  "title": "Tara Alvarez Garcia, TYS Coaching: Being brave enough to suck at something new — CryptoCasinoMedia",
+  "description": "In this month’s Female Founders’ column, Tara speaks candidly on the struggles of jumping into a new business and career and why there is huge value in “sucking at something new”.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/founders-column-alvarez-garcia-1200x627-1-scaled.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tara-alvarez-garcia-tys-coaching-being-brave-enough-to-suck-at-something-new-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tara Alvarez Garcia, TYS Coaching: Being brave enough to suck at something new",
+        "description": "In this month’s Female Founders’ column, Tara speaks candidly on the struggles of jumping into a new business and career and why there is huge value in “sucking at something new”.",
+        "datePublished": "2026-10-14T09:02:09Z",
+        "dateModified": "2026-10-14T09:02:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tara-alvarez-garcia-tys-coaching-being-brave-enough-to-suck-at-something-new-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/founders-column-alvarez-garcia-1200x627-1-scaled.png?v=3",
+          "caption": "Tara Alvarez Garcia, TYS Coaching: Being brave enough to suck at something new",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "This was precisely the question my sister asked me when I told her I was quitting a very comfortable role at Play’n GO to start my own coaching company, TYS Coaching. It was an interesting question, and one I’d never considered. She meant it as a morale-booster, something to remind me of how far I’d come. However, what it actually did was make me realise that I had never failed, and not because of some innate desire to succeed, but rather because I’d never taken a major risk. I am, by my own admission, a stereotypical “type A” personality. I’m someone who packs her bag days before a trip. My car is immaculate. I have systems for my systems. So the decision to leave everything behind and launch TYS Coaching wasn’t just a career change; it was a direct confrontation with my own personality. I never set out to become a coach. Like the best things usually do, it found me exactly when I wasn’t expecting it. At the time, I was working in marketing for Play’n GO. We had a generous training budget for the year, and I was recommended coaching. At first, I thought they were talking about CrossFit or something fitness-related. I’d never encountered business coaching and I didn’t see its immediate appeal. That soon changed. I remember sitting in my first coaching session with my coach Kelly McSherry and having one of those moments of immediate clarity. I looked at him and thought: I want your job.",
+        "dateline": "2026-10-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This was precisely the question my sister asked me when I told her I was quitting a very comfortable role at Play’n GO to start my own coaching company, TYS Coaching."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It was an interesting question, and one I’d never considered. She meant it as a morale-booster, something to remind me of how far I’d come. However, what it actually did was make me realise that I had never failed, and not because of some innate desire to succeed, but rather because I’d never taken a major risk."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tara Alvarez Garcia, TYS Coaching: Being brave enough to suck at something new",
+            "item": "https://cryptocasinomedia.com/press-releases/tara-alvarez-garcia-tys-coaching-being-brave-enough-to-suck-at-something-new-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97354738",
+    "slug": "tara-alvarez-garcia-tys-coaching-being-brave-enough-to-suck-at-something-new-2026",
+    "title": "Tara Alvarez Garcia, TYS Coaching: Being brave enough to suck at something new",
+    "publishedAt": "2026-10-14T09:02:09Z",
+    "modifiedAt": "2026-10-14T09:02:09Z",
+    "dateline": "2026-10-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/female-founders-being-brave-enough-to-suck-at-something/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/founders-column-alvarez-garcia-1200x627-1-scaled.png?v=3",
+    "excerpt": "In this month’s Female Founders’ column, Tara speaks candidly on the struggles of jumping into a new business and career and why there is huge value in “sucking at something new”.",
+    "lede": "This was precisely the question my sister asked me when I told her I was quitting a very comfortable role at Play’n GO to start my own coaching company, TYS Coaching.",
+    "body": [
+      "This was precisely the question my sister asked me when I told her I was quitting a very comfortable role at Play’n GO to start my own coaching company, TYS Coaching.",
+      "It was an interesting question, and one I’d never considered. She meant it as a morale-booster, something to remind me of how far I’d come. However, what it actually did was make me realise that I had never failed, and not because of some innate desire to succeed, but rather because I’d never taken a major risk.",
+      "I am, by my own admission, a stereotypical “type A” personality. I’m someone who packs her bag days before a trip. My car is immaculate. I have systems for my systems. So the decision to leave everything behind and launch TYS Coaching wasn’t just a career change; it was a direct confrontation with my own personality.",
+      "I never set out to become a coach. Like the best things usually do, it found me exactly when I wasn’t expecting it.",
+      "At the time, I was working in marketing for Play’n GO. We had a generous training budget for the year, and I was recommended coaching. At first, I thought they were talking about CrossFit or something fitness-related. I’d never encountered business coaching and I didn’t see its immediate appeal. That soon changed.",
+      "I remember sitting in my first coaching session with my coach Kelly McSherry and having one of those moments of immediate clarity. I looked at him and thought: I want your job."
+    ]
+  }
+}

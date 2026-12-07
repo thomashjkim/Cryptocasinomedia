@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/h2-report-finds-offshore-online-market-growth-linked-to-tax-hike-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/h2-report-finds-offshore-online-market-growth-linked-to-tax-hike-2026/data.json",
+  "title": "H2 report finds offshore online market growth linked to tax hike — CryptoCasinoMedia",
+  "description": "H2 Gambling Capital found that onshore operators’ market share fell an estimated 5% between 2019 and 2025.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/www.maxpixel.net-Uk-Union-English-Flag-England-Britain-British-2166839.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/h2-report-finds-offshore-online-market-growth-linked-to-tax-hike-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "H2 report finds offshore online market growth linked to tax hike",
+        "description": "H2 Gambling Capital found that onshore operators’ market share fell an estimated 5% between 2019 and 2025.",
+        "datePublished": "2026-07-20T11:03:15Z",
+        "dateModified": "2026-07-20T11:03:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/h2-report-finds-offshore-online-market-growth-linked-to-tax-hike-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/www.maxpixel.net-Uk-Union-English-Flag-England-Britain-British-2166839.jpg?v=3",
+          "caption": "H2 report finds offshore online market growth linked to tax hike",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The UK’s offshore online gambling sector is projected to expand following the increase in the government’s Remote Gaming Duty (RGD), according to an analysis from H2 Gambling Capital . H2 Gambling Capital’s latest modelling highlighted a significant rise in offshore gambling activity. Offshore gross gaming yield (GGY), a key measure of operator revenue after player winnings, is estimated to have climbed from approximately £200 million in 2019 to £685 million in 2025. Over the same period, offshore turnover is forecast to increase from around £5 billion to £16.6 billion. Between 2023 and 2025, these figures roughly double. H2 Gambling Capital’s offshore sizing is based on bottom-up web traffic analysis, adjusting for bounce rates, time spent on sites and a “spend coefficient” reflecting higher-value customers who are attracted to offshore brands. For the UK market, H2 uses a 2.0x spend multiple for offshore visitors relative to onshore visitors, which helps explain why licensed sites capture about 96% of web visits but only about 92% of spend.",
+        "dateline": "2026-07-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK’s offshore online gambling sector is projected to expand following the increase in the government’s Remote Gaming Duty (RGD), according to an analysis from H2 Gambling Capital ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "H2 Gambling Capital’s latest modelling highlighted a significant rise in offshore gambling activity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "H2 report finds offshore online market growth linked to tax hike",
+            "item": "https://cryptocasinomedia.com/press-releases/h2-report-finds-offshore-online-market-growth-linked-to-tax-hike-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-43741181",
+    "slug": "h2-report-finds-offshore-online-market-growth-linked-to-tax-hike-2026",
+    "title": "H2 report finds offshore online market growth linked to tax hike",
+    "publishedAt": "2026-07-20T11:03:15Z",
+    "modifiedAt": "2026-07-20T11:03:15Z",
+    "dateline": "2026-07-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/growth-uk-offshore-online-market-linked-tax-hike-report-finds/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/www.maxpixel.net-Uk-Union-English-Flag-England-Britain-British-2166839.jpg?v=3",
+    "excerpt": "H2 Gambling Capital found that onshore operators’ market share fell an estimated 5% between 2019 and 2025.",
+    "lede": "The UK’s offshore online gambling sector is projected to expand following the increase in the government’s Remote Gaming Duty (RGD), according to an analysis from H2 Gambling Capital .",
+    "body": [
+      "The UK’s offshore online gambling sector is projected to expand following the increase in the government’s Remote Gaming Duty (RGD), according to an analysis from H2 Gambling Capital .",
+      "H2 Gambling Capital’s latest modelling highlighted a significant rise in offshore gambling activity.",
+      "Offshore gross gaming yield (GGY), a key measure of operator revenue after player winnings, is estimated to have climbed from approximately £200 million in 2019 to £685 million in 2025.",
+      "Over the same period, offshore turnover is forecast to increase from around £5 billion to £16.6 billion. Between 2023 and 2025, these figures roughly double.",
+      "H2 Gambling Capital’s offshore sizing is based on bottom-up web traffic analysis, adjusting for bounce rates, time spent on sites and a “spend coefficient” reflecting higher-value customers who are attracted to offshore brands.",
+      "For the UK market, H2 uses a 2.0x spend multiple for offshore visitors relative to onshore visitors, which helps explain why licensed sites capture about 96% of web visits but only about 92% of spend."
+    ]
+  }
+}

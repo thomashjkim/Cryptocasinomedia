@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/craig-williams-and-amy-hind-plead-guilty-to-cheating-in-election-betting-scand-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/craig-williams-and-amy-hind-plead-guilty-to-cheating-in-election-betting-scand-2026/data.json",
+  "title": "Craig Williams and Amy Hind plead guilty to cheating in election betting scandal — CryptoCasinoMedia",
+  "description": "The remaining 12 defendants named in the Gambling Commission’s investigation will be tried in September 2027 and January 2028.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-axp-photography-500641970-18729241-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/craig-williams-and-amy-hind-plead-guilty-to-cheating-in-election-betting-scand-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Craig Williams and Amy Hind plead guilty to cheating in election betting scandal",
+        "description": "The remaining 12 defendants named in the Gambling Commission’s investigation will be tried in September 2027 and January 2028.",
+        "datePublished": "2026-06-29T15:55:45Z",
+        "dateModified": "2026-06-29T15:55:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/craig-williams-and-amy-hind-plead-guilty-to-cheating-in-election-betting-scand-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-axp-photography-500641970-18729241-scaled.jpg?v=3",
+          "caption": "Craig Williams and Amy Hind plead guilty to cheating in election betting scandal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Two defendants of the ongoing election betting scandal pleaded guilty to offences of cheating on Monday, the Gambling Commission has reported . The investigation, which charged 15 people for using insider information to bet on the date of the general election in May 2024, was initiated by the Gambling Commission. Craig Williams, former parliamentary private secretary to the prime minister, Rishi Sunak, has pleaded guilty alongside Amy Hind, the wife of the Conservative deputy digital director Anthony Hind. Williams, who was also the MP for Montgomeryshire between December 2019 and May 2024, and Hind pleaded guilty to the offences of cheating, contrary to section 42(1)(a) of the Gambling Act 2005. The two placed bets on the date of the 2024 General Election in May 2024, right before the then-prime minister, Sunak, announced a July date. Williams reportedly placed a £100 ($128) bet on a July election date via the Ladbrokes betting app . This was flagged by the operator, as Williams was recorded as a politically exposed person (PEP). Operators are required to carry out enhanced due diligence on any PEP before they allow them to gamble. This may then result in placing certain limits on their accounts.",
+        "dateline": "2026-06-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two defendants of the ongoing election betting scandal pleaded guilty to offences of cheating on Monday, the Gambling Commission has reported ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The investigation, which charged 15 people for using insider information to bet on the date of the general election in May 2024, was initiated by the Gambling Commission."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Craig Williams and Amy Hind plead guilty to cheating in election betting scandal",
+            "item": "https://cryptocasinomedia.com/press-releases/craig-williams-and-amy-hind-plead-guilty-to-cheating-in-election-betting-scand-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-72297069",
+    "slug": "craig-williams-and-amy-hind-plead-guilty-to-cheating-in-election-betting-scand-2026",
+    "title": "Craig Williams and Amy Hind plead guilty to cheating in election betting scandal",
+    "publishedAt": "2026-06-29T15:55:45Z",
+    "modifiedAt": "2026-06-29T15:55:45Z",
+    "dateline": "2026-06-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/craig-willians-amy-hind-cheating-guilty-election-betting-scandal/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-axp-photography-500641970-18729241-scaled.jpg?v=3",
+    "excerpt": "The remaining 12 defendants named in the Gambling Commission’s investigation will be tried in September 2027 and January 2028.",
+    "lede": "Two defendants of the ongoing election betting scandal pleaded guilty to offences of cheating on Monday, the Gambling Commission has reported .",
+    "body": [
+      "Two defendants of the ongoing election betting scandal pleaded guilty to offences of cheating on Monday, the Gambling Commission has reported .",
+      "The investigation, which charged 15 people for using insider information to bet on the date of the general election in May 2024, was initiated by the Gambling Commission.",
+      "Craig Williams, former parliamentary private secretary to the prime minister, Rishi Sunak, has pleaded guilty alongside Amy Hind, the wife of the Conservative deputy digital director Anthony Hind.",
+      "Williams, who was also the MP for Montgomeryshire between December 2019 and May 2024, and Hind pleaded guilty to the offences of cheating, contrary to section 42(1)(a) of the Gambling Act 2005.",
+      "The two placed bets on the date of the 2024 General Election in May 2024, right before the then-prime minister, Sunak, announced a July date. Williams reportedly placed a £100 ($128) bet on a July election date via the Ladbrokes betting app .",
+      "This was flagged by the operator, as Williams was recorded as a politically exposed person (PEP). Operators are required to carry out enhanced due diligence on any PEP before they allow them to gamble. This may then result in placing certain limits on their accounts."
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-and-polymarket-announce-new-measures-to-curb-insider-trading-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-and-polymarket-announce-new-measures-to-curb-insider-trading-2026/data.json",
+  "title": "Kalshi and Polymarket Announce New Measures To Curb Insider Trading — CryptoCasinoMedia",
+  "description": "Kalshi and Polymarket have introduced new safeguards against insider trading amid growing regulatory pressure on prediction markets. Kalshi and Polymarket announced new measures on the same day to curb insider trading and market manipulation amid growing press",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/prediction-markets-trading-screens-data-150282.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-and-polymarket-announce-new-measures-to-curb-insider-trading-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi and Polymarket Announce New Measures To Curb Insider Trading",
+        "description": "Kalshi and Polymarket have introduced new safeguards against insider trading amid growing regulatory pressure on prediction markets. Kalshi and Polymarket announced new measures on the same day to curb insider trading and market manipulation amid growing press",
+        "datePublished": "2026-03-24T10:04:03Z",
+        "dateModified": "2026-03-24T10:04:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-and-polymarket-announce-new-measures-to-curb-insider-trading-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/prediction-markets-trading-screens-data-150282.jpg?v=3",
+          "caption": "Kalshi and Polymarket Announce New Measures To Curb Insider Trading",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kalshi and Polymarket have introduced new safeguards against insider trading amid growing regulatory pressure on prediction markets. Kalshi and Polymarket announced new measures on the same day to curb insider trading and market manipulation amid growing pressure from U.S. lawmakers. The updates include stricter trading restrictions, new enforcement mechanisms, and enhanced surveillance. Kalshi is launching new “technological guardrails that preemptively block politicians, athletes, and other relevant people from trading in certain politics and sports markets.” The company said it already prohibits such activity under its rules, but enforcement previously relied on post-trade investigations. Kalshi added that it had been developing these efforts for months . It says it looks forward to engaging with regulators and stakeholders to make these new measures an industry standard. According to Kalshi, the measures proactively address CFTC’s guidance and various Congressional bills targeting insider trading . Kalshi is also adding a whistleblower tool that allows users to flag suspicious trades directly on the market pages.",
+        "dateline": "2026-03-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi and Polymarket have introduced new safeguards against insider trading amid growing regulatory pressure on prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi and Polymarket announced new measures on the same day to curb insider trading and market manipulation amid growing pressure from U.S. lawmakers. The updates include stricter trading restrictions, new enforcement mechanisms, and enhanced surveillance."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi and Polymarket Announce New Measures To Curb Insider Trading",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-and-polymarket-announce-new-measures-to-curb-insider-trading-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88342453",
+    "slug": "kalshi-and-polymarket-announce-new-measures-to-curb-insider-trading-2026",
+    "title": "Kalshi and Polymarket Announce New Measures To Curb Insider Trading",
+    "publishedAt": "2026-03-24T10:04:03Z",
+    "modifiedAt": "2026-03-24T10:04:03Z",
+    "dateline": "2026-03-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/150275/kalshi-polymarket-insider-trading-rules-us-regulation",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/prediction-markets-trading-screens-data-150282.jpg?v=3",
+    "excerpt": "Kalshi and Polymarket have introduced new safeguards against insider trading amid growing regulatory pressure on prediction markets. Kalshi and Polymarket announced new measures on the same day to curb insider trading and market manipulation amid growing press",
+    "lede": "Kalshi and Polymarket have introduced new safeguards against insider trading amid growing regulatory pressure on prediction markets.",
+    "body": [
+      "Kalshi and Polymarket have introduced new safeguards against insider trading amid growing regulatory pressure on prediction markets.",
+      "Kalshi and Polymarket announced new measures on the same day to curb insider trading and market manipulation amid growing pressure from U.S. lawmakers. The updates include stricter trading restrictions, new enforcement mechanisms, and enhanced surveillance.",
+      "Kalshi is launching new “technological guardrails that preemptively block politicians, athletes, and other relevant people from trading in certain politics and sports markets.” The company said it already prohibits such activity under its rules, but enforcement previously relied on post-trade investigations.",
+      "Kalshi added that it had been developing these efforts for months . It says it looks forward to engaging with regulators and stakeholders to make these new measures an industry standard.",
+      "According to Kalshi, the measures proactively address CFTC’s guidance and various Congressional bills targeting insider trading .",
+      "Kalshi is also adding a whistleblower tool that allows users to flag suspicious trades directly on the market pages."
+    ]
+  }
+}

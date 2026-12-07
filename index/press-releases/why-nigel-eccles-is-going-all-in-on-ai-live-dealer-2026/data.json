@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/why-nigel-eccles-is-going-all-in-on-ai-live-dealer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-nigel-eccles-is-going-all-in-on-ai-live-dealer-2026/data.json",
+  "title": "Why Nigel Eccles is going all in on AI live dealer — CryptoCasinoMedia",
+  "description": "FanDuel’s co-founder believes live casino incumbents will lag behind on innovation. Eccles says BetHog’s closure had nothing to do with regulatory strain on crypto casinos in the US.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/02/Nigel-Eccles-scaled-e1739180021541.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/why-nigel-eccles-is-going-all-in-on-ai-live-dealer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Why Nigel Eccles is going all in on AI live dealer",
+        "description": "FanDuel’s co-founder believes live casino incumbents will lag behind on innovation. Eccles says BetHog’s closure had nothing to do with regulatory strain on crypto casinos in the US.",
+        "datePublished": "2026-08-03T10:24:06Z",
+        "dateModified": "2026-08-03T10:24:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/why-nigel-eccles-is-going-all-in-on-ai-live-dealer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/02/Nigel-Eccles-scaled-e1739180021541.jpg?v=3",
+          "caption": "Why Nigel Eccles is going all in on AI live dealer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Businesses in the gambling industry tend to die due to over-regulation, litigation or exhaustion – almost never by choice. Yet on 31 July Nigel Eccles, the co-founder of FanDuel, will voluntarily shut BetHog, the crypto casino he launched with several FanDuel alumni , while it is still functioning, still growing and still, by his own account, a very good product. The reason is not failure but refocus. Everything BetHog built – its engineers, its technology, its lessons – is being folded into Sentient Studios, a spin-off whose sole product is a photorealistic AI dealer: a conversational avatar that deals blackjack in real time, with no studio, no shift patterns and no human behind the cards. Eccles believes it is the biggest opportunity of a 25-year career in gambling products. “We ran the risk that if we didn’t put 100% behind it, we’d fail at AI live dealer – the one thing we were really excited about,” Eccles tells iGB. The story of how he and his company arrived at that conclusion says a good deal about where online casino is heading. Let’s start with the disappointment that made the decision easier. BetHog’s founding thesis, hatched with Eccles’ long-time collaborator Rob Jones, was that a superior product would win in crypto gambling. It did not. “I think we built a really great product,” Eccles says. “What we found was that crypto casino doesn’t really compete on product as much as marketing.” In a market ruled by streamer deals and bonuses, craftsmanship counted for little. And even victory would have been small. “We can definitely carve a niche in crypto casino, but crypto casino is probably less than 10% of online casino. And we have a product here that is really unique,” he notes.",
+        "dateline": "2026-08-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Businesses in the gambling industry tend to die due to over-regulation, litigation or exhaustion – almost never by choice. Yet on 31 July Nigel Eccles, the co-founder of FanDuel, will voluntarily shut BetHog, the crypto casino he launched with several FanDuel alumni , while it is still functioning, still growing and still, by his own account, a very good product."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The reason is not failure but refocus. Everything BetHog built – its engineers, its technology, its lessons – is being folded into Sentient Studios, a spin-off whose sole product is a photorealistic AI dealer: a conversational avatar that deals blackjack in real time, with no studio, no shift patterns and no human behind the cards. Eccles believes it is the biggest opportunity of a 25-year career in gambling products."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Why Nigel Eccles is going all in on AI live dealer",
+            "item": "https://cryptocasinomedia.com/press-releases/why-nigel-eccles-is-going-all-in-on-ai-live-dealer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76848256",
+    "slug": "why-nigel-eccles-is-going-all-in-on-ai-live-dealer-2026",
+    "title": "Why Nigel Eccles is going all in on AI live dealer",
+    "publishedAt": "2026-08-03T10:24:06Z",
+    "modifiedAt": "2026-08-03T10:24:06Z",
+    "dateline": "2026-08-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/tech-innovation/artificial-intelligence/nigel-eccles-all-in-ai-live-dealer-bethog/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/02/Nigel-Eccles-scaled-e1739180021541.jpg?v=3",
+    "excerpt": "FanDuel’s co-founder believes live casino incumbents will lag behind on innovation. Eccles says BetHog’s closure had nothing to do with regulatory strain on crypto casinos in the US.",
+    "lede": "Businesses in the gambling industry tend to die due to over-regulation, litigation or exhaustion – almost never by choice. Yet on 31 July Nigel Eccles, the co-founder of FanDuel, will voluntarily shut BetHog, the crypto casino he launched with several FanDuel alumni , while it is still functioning, still growing and still, by his own account, a very good product.",
+    "body": [
+      "Businesses in the gambling industry tend to die due to over-regulation, litigation or exhaustion – almost never by choice. Yet on 31 July Nigel Eccles, the co-founder of FanDuel, will voluntarily shut BetHog, the crypto casino he launched with several FanDuel alumni , while it is still functioning, still growing and still, by his own account, a very good product.",
+      "The reason is not failure but refocus. Everything BetHog built – its engineers, its technology, its lessons – is being folded into Sentient Studios, a spin-off whose sole product is a photorealistic AI dealer: a conversational avatar that deals blackjack in real time, with no studio, no shift patterns and no human behind the cards. Eccles believes it is the biggest opportunity of a 25-year career in gambling products.",
+      "“We ran the risk that if we didn’t put 100% behind it, we’d fail at AI live dealer – the one thing we were really excited about,” Eccles tells iGB.",
+      "The story of how he and his company arrived at that conclusion says a good deal about where online casino is heading.",
+      "Let’s start with the disappointment that made the decision easier. BetHog’s founding thesis, hatched with Eccles’ long-time collaborator Rob Jones, was that a superior product would win in crypto gambling. It did not.",
+      "“I think we built a really great product,” Eccles says. “What we found was that crypto casino doesn’t really compete on product as much as marketing.” In a market ruled by streamer deals and bonuses, craftsmanship counted for little. And even victory would have been small. “We can definitely carve a niche in crypto casino, but crypto casino is probably less than 10% of online casino. And we have a product here that is really unique,” he notes."
+    ]
+  }
+}

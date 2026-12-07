@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/data.json",
+  "title": "Altenar appoints Steven Craven as Chief Financial Officer — CryptoCasinoMedia",
+  "description": "The former PokerStars/Flutter and Strix executive joins to align financial strategy with international growth objectives.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/Altenar-Steven-Craven-CFO.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Altenar appoints Steven Craven as Chief Financial Officer",
+        "description": "The former PokerStars/Flutter and Strix executive joins to align financial strategy with international growth objectives.",
+        "datePublished": "2026-10-29T13:06:31Z",
+        "dateModified": "2026-10-29T13:06:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/Altenar-Steven-Craven-CFO.jpg?v=3",
+          "caption": "Altenar appoints Steven Craven as Chief Financial Officer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The former PokerStars/Flutter and Strix executive joins to align financial strategy with international growth objectives. Press release.- Altenar has appointed Steven Craven as chief financial officer , strengthening its leadership team as the sportsbook technology provider continues to develop its international operations across regulated markets. Bringing experience from his background with PwC, Strix Plc, and PokerStars/Flutter, Craven will oversee financial operations and strategy to align with the company’s long-term business objectives. Steven brings extensive experience in financial management, corporate reporting and business leadership, with a career spanning professional services, public companies, igaming and technology. He began his career at PwC, where he spent a decade gaining experience in accounting and financial management across various industries and international markets. He then joined Strix Plc, where he supported its AIM IPO and helped develop its financial reporting, investor relations and corporate governance functions. Steven later moved into igaming with PokerStars/Flutter, working primarily on the FTSE merger, before joining a technology start-up with projects spanning software development, web domains and other emerging concepts. In his new role, Steven will oversee Altenar’s financial operations and strategy, supporting the company’s development across international markets and helping align its financial planning with its long-term business objectives .",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The former PokerStars/Flutter and Strix executive joins to align financial strategy with international growth objectives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Altenar has appointed Steven Craven as chief financial officer , strengthening its leadership team as the sportsbook technology provider continues to develop its international operations across regulated markets. Bringing experience from his background with PwC, Strix Plc, and PokerStars/Flutter, Craven will oversee financial operations and strategy to align with the company’s long-term business objectives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Altenar appoints Steven Craven as Chief Financial Officer",
+            "item": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46190919",
+    "slug": "altenar-appoints-steven-craven-as-chief-financial-officer-2026",
+    "title": "Altenar appoints Steven Craven as Chief Financial Officer",
+    "publishedAt": "2026-10-29T13:06:31Z",
+    "modifiedAt": "2026-10-29T13:06:31Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/altenar-appoints-steven-craven-cfo",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/Altenar-Steven-Craven-CFO.jpg?v=3",
+    "excerpt": "The former PokerStars/Flutter and Strix executive joins to align financial strategy with international growth objectives.",
+    "lede": "The former PokerStars/Flutter and Strix executive joins to align financial strategy with international growth objectives.",
+    "body": [
+      "The former PokerStars/Flutter and Strix executive joins to align financial strategy with international growth objectives.",
+      "Press release.- Altenar has appointed Steven Craven as chief financial officer , strengthening its leadership team as the sportsbook technology provider continues to develop its international operations across regulated markets. Bringing experience from his background with PwC, Strix Plc, and PokerStars/Flutter, Craven will oversee financial operations and strategy to align with the company’s long-term business objectives.",
+      "Steven brings extensive experience in financial management, corporate reporting and business leadership, with a career spanning professional services, public companies, igaming and technology.",
+      "He began his career at PwC, where he spent a decade gaining experience in accounting and financial management across various industries and international markets. He then joined Strix Plc, where he supported its AIM IPO and helped develop its financial reporting, investor relations and corporate governance functions.",
+      "Steven later moved into igaming with PokerStars/Flutter, working primarily on the FTSE merger, before joining a technology start-up with projects spanning software development, web domains and other emerging concepts.",
+      "In his new role, Steven will oversee Altenar’s financial operations and strategy, supporting the company’s development across international markets and helping align its financial planning with its long-term business objectives ."
+    ]
+  }
+}

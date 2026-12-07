@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flvio-bolsonaro-reportedly-flees-brazil-amid-betting-investigations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flvio-bolsonaro-reportedly-flees-brazil-amid-betting-investigations-2026/data.json",
+  "title": "Flávio Bolsonaro reportedly flees Brazil amid betting investigations — CryptoCasinoMedia",
+  "description": "Flávio Bolsonaro is under investigation over alleged links to betting companies, with reports suggesting he has fled Brazil following electoral defeat.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/3fa2kcn-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flvio-bolsonaro-reportedly-flees-brazil-amid-betting-investigations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flávio Bolsonaro reportedly flees Brazil amid betting investigations",
+        "description": "Flávio Bolsonaro is under investigation over alleged links to betting companies, with reports suggesting he has fled Brazil following electoral defeat.",
+        "datePublished": "2026-10-28T10:08:20Z",
+        "dateModified": "2026-10-28T10:08:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flvio-bolsonaro-reportedly-flees-brazil-amid-betting-investigations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/3fa2kcn-scaled.jpg?v=3",
+          "caption": "Flávio Bolsonaro reportedly flees Brazil amid betting investigations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Flávio Bolsonaro reportedly fled to the US, with Brazilian authorities investigating alleged financial crimes linked to betting companies. Supreme Federal Court (STF) Justice Alexandre de Moraes ordered Bolsonaro, who suffered defeat in the presidential election last weekend, to hand over his passports (both civilian and diplomatic). Furthermore, he prohibited the senator from leaving the country. The measures were taken at the request of the Federal Police as part of investigations into crimes such as money laundering and tax evasion. Allegedly, Bolsonaro had a hidden partnership in betting houses used for financial crimes with lawyer Willer Tomaz, who is also under investigation. This Tuesday (27), Bolsonaro’s allies were informed that the candidate fled and is on his way to the US. According to the investigations, both Bolsonaro and Willer were master users of an account at Santander Bank. They both denied this information, but the Federal Police identified a message from the lawyer asking the bank to remove Bolsonaro from the master user credentials.",
+        "dateline": "2026-10-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flávio Bolsonaro reportedly fled to the US, with Brazilian authorities investigating alleged financial crimes linked to betting companies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Supreme Federal Court (STF) Justice Alexandre de Moraes ordered Bolsonaro, who suffered defeat in the presidential election last weekend, to hand over his passports (both civilian and diplomatic)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flávio Bolsonaro reportedly flees Brazil amid betting investigations",
+            "item": "https://cryptocasinomedia.com/press-releases/flvio-bolsonaro-reportedly-flees-brazil-amid-betting-investigations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-41472891",
+    "slug": "flvio-bolsonaro-reportedly-flees-brazil-amid-betting-investigations-2026",
+    "title": "Flávio Bolsonaro reportedly flees Brazil amid betting investigations",
+    "publishedAt": "2026-10-28T10:08:20Z",
+    "modifiedAt": "2026-10-28T10:08:20Z",
+    "dateline": "2026-10-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/flavio-bolsonaro-reportedly-flees-brazil-betting-investigations/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/3fa2kcn-scaled.jpg?v=3",
+    "excerpt": "Flávio Bolsonaro is under investigation over alleged links to betting companies, with reports suggesting he has fled Brazil following electoral defeat.",
+    "lede": "Flávio Bolsonaro reportedly fled to the US, with Brazilian authorities investigating alleged financial crimes linked to betting companies.",
+    "body": [
+      "Flávio Bolsonaro reportedly fled to the US, with Brazilian authorities investigating alleged financial crimes linked to betting companies.",
+      "Supreme Federal Court (STF) Justice Alexandre de Moraes ordered Bolsonaro, who suffered defeat in the presidential election last weekend, to hand over his passports (both civilian and diplomatic).",
+      "Furthermore, he prohibited the senator from leaving the country. The measures were taken at the request of the Federal Police as part of investigations into crimes such as money laundering and tax evasion.",
+      "Allegedly, Bolsonaro had a hidden partnership in betting houses used for financial crimes with lawyer Willer Tomaz, who is also under investigation.",
+      "This Tuesday (27), Bolsonaro’s allies were informed that the candidate fled and is on his way to the US.",
+      "According to the investigations, both Bolsonaro and Willer were master users of an account at Santander Bank. They both denied this information, but the Federal Police identified a message from the lawyer asking the bank to remove Bolsonaro from the master user credentials."
+    ]
+  }
+}

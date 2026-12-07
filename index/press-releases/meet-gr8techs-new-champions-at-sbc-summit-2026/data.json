@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/meet-gr8techs-new-champions-at-sbc-summit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/meet-gr8techs-new-champions-at-sbc-summit-2026/data.json",
+  "title": "Meet GR8_TECH’s new champions at SBC Summit 2026 — CryptoCasinoMedia",
+  "description": "GR8_TECH has strengthened its leadership bench ahead of SBC Summit 2026 in Lisbon, introducing five new executives across product, casino, commercial, account management and managed services.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Meet-GR8_TECHs-New-Champions-at-SBC-Summit-2026-3х2-new.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/meet-gr8techs-new-champions-at-sbc-summit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Meet GR8_TECH’s new champions at SBC Summit 2026",
+        "description": "GR8_TECH has strengthened its leadership bench ahead of SBC Summit 2026 in Lisbon, introducing five new executives across product, casino, commercial, account management and managed services.",
+        "datePublished": "2026-09-16T10:43:10Z",
+        "dateModified": "2026-09-16T10:43:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/meet-gr8techs-new-champions-at-sbc-summit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Meet-GR8_TECHs-New-Champions-at-SBC-Summit-2026-3х2-new.jpg?v=3",
+          "caption": "Meet GR8_TECH’s new champions at SBC Summit 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "GR8_TECH has strengthened its leadership bench ahead of SBC Summit 2026 in Lisbon, introducing five new executives across product, casino, commercial, account management and managed services. Press release.- GR8_TECH is bringing a strengthened leadership bench to Lisbon this year, introducing five new faces to the team ahead of SBC Summit 2026 —spanning product, casino, commercial, account management, and managed services. All five will be on the floor at the Champions Arena , booth C416, from September 29 to October 1, and each of them owns a specific part of how GR8_TECH works with operators. So instead of introducing them by CV, here’s what to book them for. Rethinking what your platform should be doing for you? That’s Vitalii Bohachuk, chief product officer. He owns the platform as a product, enabling faster go-lives, a back office that works as one system, and a roadmap built around removing friction from an operator’s day. Bring him the thing that slows you down. Casino questions—product, growth, or both? Sit down with Robert Lončar, head of casino product. He’s worked the product, business, and marketing sides of casino, so he’s fluent in the gap between what looks good on a roadmap and what actually moves player engagement. Entering a new market or negotiating your next deal? That’s a conversation for Gevorg Ghazaryan, senior commercial manager , in whose lane are market expansion and high-value commercial terms. He’ll talk specifics, not brochures.",
+        "dateline": "2026-09-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GR8_TECH has strengthened its leadership bench ahead of SBC Summit 2026 in Lisbon, introducing five new executives across product, casino, commercial, account management and managed services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- GR8_TECH is bringing a strengthened leadership bench to Lisbon this year, introducing five new faces to the team ahead of SBC Summit 2026 —spanning product, casino, commercial, account management, and managed services."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Meet GR8_TECH’s new champions at SBC Summit 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/meet-gr8techs-new-champions-at-sbc-summit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-33124415",
+    "slug": "meet-gr8techs-new-champions-at-sbc-summit-2026",
+    "title": "Meet GR8_TECH’s new champions at SBC Summit 2026",
+    "publishedAt": "2026-09-16T10:43:10Z",
+    "modifiedAt": "2026-09-16T10:43:10Z",
+    "dateline": "2026-09-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/meet-gr8_techs-new-champions-at-sbc-summit-2026",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Meet-GR8_TECHs-New-Champions-at-SBC-Summit-2026-3х2-new.jpg?v=3",
+    "excerpt": "GR8_TECH has strengthened its leadership bench ahead of SBC Summit 2026 in Lisbon, introducing five new executives across product, casino, commercial, account management and managed services.",
+    "lede": "GR8_TECH has strengthened its leadership bench ahead of SBC Summit 2026 in Lisbon, introducing five new executives across product, casino, commercial, account management and managed services.",
+    "body": [
+      "GR8_TECH has strengthened its leadership bench ahead of SBC Summit 2026 in Lisbon, introducing five new executives across product, casino, commercial, account management and managed services.",
+      "Press release.- GR8_TECH is bringing a strengthened leadership bench to Lisbon this year, introducing five new faces to the team ahead of SBC Summit 2026 —spanning product, casino, commercial, account management, and managed services.",
+      "All five will be on the floor at the Champions Arena , booth C416, from September 29 to October 1, and each of them owns a specific part of how GR8_TECH works with operators. So instead of introducing them by CV, here’s what to book them for.",
+      "Rethinking what your platform should be doing for you? That’s Vitalii Bohachuk, chief product officer. He owns the platform as a product, enabling faster go-lives, a back office that works as one system, and a roadmap built around removing friction from an operator’s day. Bring him the thing that slows you down.",
+      "Casino questions—product, growth, or both? Sit down with Robert Lončar, head of casino product. He’s worked the product, business, and marketing sides of casino, so he’s fluent in the gap between what looks good on a roadmap and what actually moves player engagement.",
+      "Entering a new market or negotiating your next deal? That’s a conversation for Gevorg Ghazaryan, senior commercial manager , in whose lane are market expansion and high-value commercial terms. He’ll talk specifics, not brochures."
+    ]
+  }
+}

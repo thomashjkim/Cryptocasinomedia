@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026/data.json",
+  "title": "The Gambling Wire: Utah Charges Kalshi Founders as Rutgers Flags Teen Gambling Risks — CryptoCasinoMedia",
+  "description": "Utah takes its fight against Kalshi into criminal court, while new Rutgers research raises concerns about gambling participation and problem gambling risks among teenagers. Utah’s battle with prediction markets has further escalated with the state filing crimi",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/utah-kalshi-criminal-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Utah Charges Kalshi Founders as Rutgers Flags Teen Gambling Risks",
+        "description": "Utah takes its fight against Kalshi into criminal court, while new Rutgers research raises concerns about gambling participation and problem gambling risks among teenagers. Utah’s battle with prediction markets has further escalated with the state filing crimi",
+        "datePublished": "2026-10-29T09:30:41Z",
+        "dateModified": "2026-10-29T09:30:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/utah-kalshi-criminal-.jpg?v=3",
+          "caption": "The Gambling Wire: Utah Charges Kalshi Founders as Rutgers Flags Teen Gambling Risks",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Utah takes its fight against Kalshi into criminal court, while new Rutgers research raises concerns about gambling participation and problem gambling risks among teenagers. Utah’s battle with prediction markets has further escalated with the state filing criminal charges against Kalshi and its two founders, Tarek Mansour and Luana Lopes Lara. The move comes just days after the state filed a civil lawsuit against Kalshi and federal regulators intervened. Elsewhere, a new Rutgers study has revealed concerning gambling trends among teenagers, the U.K. has announced another gambling tax increase, the earnings season for gambling companies is in full swing, and Ontario is preparing to open its Niagara casino market to new operators. Utah has filed 14 criminal counts against Kalshi and named its co-founders, CEO Tarek Mansour and COO Luana Lopes Lara , as co-defendants in a case alleging illegal gambling operations. The charges include one second-degree felony count of pattern of unlawful activity, 12 third-degree felony counts of online gambling promotion and one class A misdemeanor count of general gambling promotion. According to the criminal complaint, an undercover investigator with the Utah Attorney General’s Office created a Kalshi account using a local address, phone number and debit card. Between September 13 and 26, he placed 12 sports wagers totaling approximately $115, including on NFL games, college football, MLB, MLS and NHL.",
+        "dateline": "2026-10-29 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Utah takes its fight against Kalshi into criminal court, while new Rutgers research raises concerns about gambling participation and problem gambling risks among teenagers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Utah’s battle with prediction markets has further escalated with the state filing criminal charges against Kalshi and its two founders, Tarek Mansour and Luana Lopes Lara. The move comes just days after the state filed a civil lawsuit against Kalshi and federal regulators intervened."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Utah Charges Kalshi Founders as Rutgers Flags Teen Gambling Risks",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68785001",
+    "slug": "the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026",
+    "title": "The Gambling Wire: Utah Charges Kalshi Founders as Rutgers Flags Teen Gambling Risks",
+    "publishedAt": "2026-10-29T09:30:41Z",
+    "modifiedAt": "2026-10-29T09:30:41Z",
+    "dateline": "2026-10-29 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197663/utah-kalshi-criminal-charges-rutgers-teen-gambling-uk-tax",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/utah-kalshi-criminal-.jpg?v=3",
+    "excerpt": "Utah takes its fight against Kalshi into criminal court, while new Rutgers research raises concerns about gambling participation and problem gambling risks among teenagers. Utah’s battle with prediction markets has further escalated with the state filing crimi",
+    "lede": "Utah takes its fight against Kalshi into criminal court, while new Rutgers research raises concerns about gambling participation and problem gambling risks among teenagers.",
+    "body": [
+      "Utah takes its fight against Kalshi into criminal court, while new Rutgers research raises concerns about gambling participation and problem gambling risks among teenagers.",
+      "Utah’s battle with prediction markets has further escalated with the state filing criminal charges against Kalshi and its two founders, Tarek Mansour and Luana Lopes Lara. The move comes just days after the state filed a civil lawsuit against Kalshi and federal regulators intervened.",
+      "Elsewhere, a new Rutgers study has revealed concerning gambling trends among teenagers, the U.K. has announced another gambling tax increase, the earnings season for gambling companies is in full swing, and Ontario is preparing to open its Niagara casino market to new operators.",
+      "Utah has filed 14 criminal counts against Kalshi and named its co-founders, CEO Tarek Mansour and COO Luana Lopes Lara , as co-defendants in a case alleging illegal gambling operations.",
+      "The charges include one second-degree felony count of pattern of unlawful activity, 12 third-degree felony counts of online gambling promotion and one class A misdemeanor count of general gambling promotion.",
+      "According to the criminal complaint, an undercover investigator with the Utah Attorney General’s Office created a Kalshi account using a local address, phone number and debit card. Between September 13 and 26, he placed 12 sports wagers totaling approximately $115, including on NFL games, college football, MLB, MLS and NHL."
+    ]
+  }
+}

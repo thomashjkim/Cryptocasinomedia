@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/federal-judge-upholds-coquille-tribes-medford-casino-approval-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-judge-upholds-coquille-tribes-medford-casino-approval-2026/data.json",
+  "title": "Federal judge upholds Coquille Tribe’s Medford casino approval — CryptoCasinoMedia",
+  "description": "A court has ruled that the intended land counts as restored land according to federal gaming laws.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2020/07/wynn-sexual-harassment-case-dismissed.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/federal-judge-upholds-coquille-tribes-medford-casino-approval-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Federal judge upholds Coquille Tribe’s Medford casino approval",
+        "description": "A court has ruled that the intended land counts as restored land according to federal gaming laws.",
+        "datePublished": "2026-09-07T14:06:51Z",
+        "dateModified": "2026-09-07T14:06:51Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/federal-judge-upholds-coquille-tribes-medford-casino-approval-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2020/07/wynn-sexual-harassment-case-dismissed.jpg?v=3",
+          "caption": "Federal judge upholds Coquille Tribe’s Medford casino approval",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A court has ruled that the intended land counts as restored land according to federal gaming laws. US.- A US district judge in Washington, DC has agreed with the US Department of the Interior’s decision to allow the Coquille Indian Tribe to build a casino in Medford, Oregon. Three other tribes had asked the judge to cancel the approval, but Amit P. Mehta denied summary judgement to the Cow Creek Band of Umpqua Tribe of Indians, the Karuk Tribe and the Tolowa Dee-ni’ Nation and granted the cross-motions filed by Interior and the Coquille Tribe. The venue now trades as Ko-Kwel Casino Resort. It opened with about 30 Class II machines and has stayed open since. Plans entail a 16,000-square-foot gaming floor with 650 machines and no table games. The site is about 170 miles from Coquille’s main reservation in Coos Bay, where the tribe already runs a Ko-Kwel Casino Resort, formerly The Mill Casino. Cow Creek, Karuk and Tolowa Dee-ni’ operate casinos within 150 miles of Medford and said the new hall would poach players and hit funding for tribal services. The legal fight turned on the restored-lands exception in the Indian Gaming Regulatory Act. IGRA generally blocks gaming on land taken into trust after 17 October 1988, unless an exception applies. Congress restored Coquille’s federal recognition in the Coquille Restoration Act of 1989 and authorised the interior secretary to take land into trust inside a five-county service area: Coos, Curry, Douglas, Jackson and Lane. Medford sits in Jackson County. The Coquille Tribe’s 2012 request to the Department of the Interior was initially denied in 2020, with the department citing the land’s geographical separation from the reservation and concerns raised by local and state governments. Nevertheless, following a subsequent review, the parcel was treated as restored land.",
+        "dateline": "2026-09-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A court has ruled that the intended land counts as restored land according to federal gaming laws."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- A US district judge in Washington, DC has agreed with the US Department of the Interior’s decision to allow the Coquille Indian Tribe to build a casino in Medford, Oregon. Three other tribes had asked the judge to cancel the approval, but Amit P. Mehta denied summary judgement to the Cow Creek Band of Umpqua Tribe of Indians, the Karuk Tribe and the Tolowa Dee-ni’ Nation and granted the cross-motions filed by Interior and the Coquille Tribe."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Federal judge upholds Coquille Tribe’s Medford casino approval",
+            "item": "https://cryptocasinomedia.com/press-releases/federal-judge-upholds-coquille-tribes-medford-casino-approval-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-25000068",
+    "slug": "federal-judge-upholds-coquille-tribes-medford-casino-approval-2026",
+    "title": "Federal judge upholds Coquille Tribe’s Medford casino approval",
+    "publishedAt": "2026-09-07T14:06:51Z",
+    "modifiedAt": "2026-09-07T14:06:51Z",
+    "dateline": "2026-09-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/federal-judge-upholds-coquille-tribes-medford-casino-approval",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2020/07/wynn-sexual-harassment-case-dismissed.jpg?v=3",
+    "excerpt": "A court has ruled that the intended land counts as restored land according to federal gaming laws.",
+    "lede": "A court has ruled that the intended land counts as restored land according to federal gaming laws.",
+    "body": [
+      "A court has ruled that the intended land counts as restored land according to federal gaming laws.",
+      "US.- A US district judge in Washington, DC has agreed with the US Department of the Interior’s decision to allow the Coquille Indian Tribe to build a casino in Medford, Oregon. Three other tribes had asked the judge to cancel the approval, but Amit P. Mehta denied summary judgement to the Cow Creek Band of Umpqua Tribe of Indians, the Karuk Tribe and the Tolowa Dee-ni’ Nation and granted the cross-motions filed by Interior and the Coquille Tribe.",
+      "The venue now trades as Ko-Kwel Casino Resort. It opened with about 30 Class II machines and has stayed open since. Plans entail a 16,000-square-foot gaming floor with 650 machines and no table games.",
+      "The site is about 170 miles from Coquille’s main reservation in Coos Bay, where the tribe already runs a Ko-Kwel Casino Resort, formerly The Mill Casino. Cow Creek, Karuk and Tolowa Dee-ni’ operate casinos within 150 miles of Medford and said the new hall would poach players and hit funding for tribal services.",
+      "The legal fight turned on the restored-lands exception in the Indian Gaming Regulatory Act. IGRA generally blocks gaming on land taken into trust after 17 October 1988, unless an exception applies. Congress restored Coquille’s federal recognition in the Coquille Restoration Act of 1989 and authorised the interior secretary to take land into trust inside a five-county service area: Coos, Curry, Douglas, Jackson and Lane. Medford sits in Jackson County.",
+      "The Coquille Tribe’s 2012 request to the Department of the Interior was initially denied in 2020, with the department citing the land’s geographical separation from the reservation and concerns raised by local and state governments. Nevertheless, following a subsequent review, the parcel was treated as restored land."
+    ]
+  }
+}

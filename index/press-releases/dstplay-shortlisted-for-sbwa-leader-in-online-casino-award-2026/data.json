@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstplay-shortlisted-for-sbwa-leader-in-online-casino-award-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstplay-shortlisted-for-sbwa-leader-in-online-casino-award-2026/data.json",
+  "title": "DSTPLAY shortlisted for SBWA+ Leader in Online Casino Award 2026 — CryptoCasinoMedia",
+  "description": "DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards, recognising its work in casino game development.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/dstplay-1200-x-800.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstplay-shortlisted-for-sbwa-leader-in-online-casino-award-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTPLAY shortlisted for SBWA+ Leader in Online Casino Award 2026",
+        "description": "DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards, recognising its work in casino game development.",
+        "datePublished": "2026-10-09T12:22:03Z",
+        "dateModified": "2026-10-09T12:22:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstplay-shortlisted-for-sbwa-leader-in-online-casino-award-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/dstplay-1200-x-800.jpg?v=3",
+          "caption": "DSTPLAY shortlisted for SBWA+ Leader in Online Casino Award 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards, recognising its work in casino game development. Press release.- DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards , adding another industry recognition to the company’s ongoing development within the casino gaming sector. The shortlist comes ahead of the Sports Betting West Africa+ Summit, scheduled for October 14–16, 2026, at KING FAHD PALACE HÔTEL in Dakar, Senegal. The event will bring together professionals from across the regional gaming ecosystem, providing a platform for industry discussions, networking, and business development. DSTPLAY specialises in casino game development, producing content across several established gaming categories, including Slots, Baccarat, Poker, Blackjack, and Multiplayer Fishing Games. Its portfolio combines game concepts with technical development and creative production, supported by in-house capabilities in graphics, animation, and sound. The company’s development infrastructure includes an RNG engine and back-office technology to support its gaming products. By bringing technical and creative capabilities together, DSTPLAY works to develop casino content that meets the varied requirements of online gaming businesses and their target markets. The online casino sector continues to evolve as operators seek differentiated content to complement their existing game libraries. Game variety, visual presentation, technical performance, and the ability to serve different audiences all contribute to how operators assess gaming products and build their portfolios.",
+        "dateline": "2026-10-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards, recognising its work in casino game development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards , adding another industry recognition to the company’s ongoing development within the casino gaming sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTPLAY shortlisted for SBWA+ Leader in Online Casino Award 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/dstplay-shortlisted-for-sbwa-leader-in-online-casino-award-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38667242",
+    "slug": "dstplay-shortlisted-for-sbwa-leader-in-online-casino-award-2026",
+    "title": "DSTPLAY shortlisted for SBWA+ Leader in Online Casino Award 2026",
+    "publishedAt": "2026-10-09T12:22:03Z",
+    "modifiedAt": "2026-10-09T12:22:03Z",
+    "dateline": "2026-10-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstplay-sbwa-leader-in-online-casino-award-2026",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/dstplay-1200-x-800.jpg?v=3",
+    "excerpt": "DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards, recognising its work in casino game development.",
+    "lede": "DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards, recognising its work in casino game development.",
+    "body": [
+      "DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards, recognising its work in casino game development.",
+      "Press release.- DSTPLAY has been shortlisted for the Leader in Online Casino Award 2026 at the SBWA+ Eventus Awards , adding another industry recognition to the company’s ongoing development within the casino gaming sector.",
+      "The shortlist comes ahead of the Sports Betting West Africa+ Summit, scheduled for October 14–16, 2026, at KING FAHD PALACE HÔTEL in Dakar, Senegal. The event will bring together professionals from across the regional gaming ecosystem, providing a platform for industry discussions, networking, and business development.",
+      "DSTPLAY specialises in casino game development, producing content across several established gaming categories, including Slots, Baccarat, Poker, Blackjack, and Multiplayer Fishing Games. Its portfolio combines game concepts with technical development and creative production, supported by in-house capabilities in graphics, animation, and sound.",
+      "The company’s development infrastructure includes an RNG engine and back-office technology to support its gaming products. By bringing technical and creative capabilities together, DSTPLAY works to develop casino content that meets the varied requirements of online gaming businesses and their target markets.",
+      "The online casino sector continues to evolve as operators seek differentiated content to complement their existing game libraries. Game variety, visual presentation, technical performance, and the ability to serve different audiences all contribute to how operators assess gaming products and build their portfolios."
+    ]
+  }
+}

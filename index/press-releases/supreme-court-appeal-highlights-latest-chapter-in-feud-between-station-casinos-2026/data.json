@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/data.json",
+  "title": "Supreme Court appeal highlights latest chapter in feud between Station Casinos, Culinary Union — CryptoCasinoMedia",
+  "description": "The highest court in the US has denied an emergency stay request from Station Casinos in its fight with the Culinary Union over unionisation of its Red Rock Casino property.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/09/us-supreme-court-building-2225765_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Supreme Court appeal highlights latest chapter in feud between Station Casinos, Culinary Union",
+        "description": "The highest court in the US has denied an emergency stay request from Station Casinos in its fight with the Culinary Union over unionisation of its Red Rock Casino property.",
+        "datePublished": "2026-09-09T23:08:08Z",
+        "dateModified": "2026-09-09T23:08:08Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/09/us-supreme-court-building-2225765_1280.jpg?v=3",
+          "caption": "Supreme Court appeal highlights latest chapter in feud between Station Casinos, Culinary Union",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The bitter, longstanding feud between Station Casinos and the Culinary Union in Las Vegas took another turn this month, this time to Washington, DC and the US Supreme Court. On 4 September, Chief Justice John Roberts denied Station’s emergency request for a stay of a federal appeals court decision that ordered the company’s Red Rock Casino Resort Spa in Summerlin to comply with a National Labor Relations Board mandate and bargain in good faith with the union following a failed labour vote in late 2019. Roberts gave no explanation for the denial. The NLRB ruled after the election that Red Rock took steps to prevent a fair union vote, and Red Rock sued in response, although the ruling was upheld by the US Court of Appeals for the District of Columbia last month. After the court denied a rehearing request on 6 August, it also subsequently denied Station’s request for a stay pending SCOTUS relief on 24 August. Red Rock may still petition SCOTUS to hear the case, and the court could still choose to do so, but in the meantime the casino must comply with the NLRB ruling. The ruling requires the casino to recognise and bargain with the union upon request, post employee rights notices and other measures. “The NLRB decision overturned the clear vote of Red Rock team members rejecting the Culinary Union,” Station said in a statement. “The decision prevents any company from granting benefits to its employees if it is aware of union interest in unionising the company’s employees and nullifies the Red Rock team members’ vote to be union-free, all because Station Casinos treated its team members too well.” The culinary union declined to comment to iGB on Wednesday.",
+        "dateline": "2026-09-09 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The bitter, longstanding feud between Station Casinos and the Culinary Union in Las Vegas took another turn this month, this time to Washington, DC and the US Supreme Court."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On 4 September, Chief Justice John Roberts denied Station’s emergency request for a stay of a federal appeals court decision that ordered the company’s Red Rock Casino Resort Spa in Summerlin to comply with a National Labor Relations Board mandate and bargain in good faith with the union following a failed labour vote in late 2019. Roberts gave no explanation for the denial."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Supreme Court appeal highlights latest chapter in feud between Station Casinos, Culinary Union",
+            "item": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57625501",
+    "slug": "supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026",
+    "title": "Supreme Court appeal highlights latest chapter in feud between Station Casinos, Culinary Union",
+    "publishedAt": "2026-09-09T23:08:08Z",
+    "modifiedAt": "2026-09-09T23:08:08Z",
+    "dateline": "2026-09-09 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/legal/station-culinary-scotus/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/09/us-supreme-court-building-2225765_1280.jpg?v=3",
+    "excerpt": "The highest court in the US has denied an emergency stay request from Station Casinos in its fight with the Culinary Union over unionisation of its Red Rock Casino property.",
+    "lede": "The bitter, longstanding feud between Station Casinos and the Culinary Union in Las Vegas took another turn this month, this time to Washington, DC and the US Supreme Court.",
+    "body": [
+      "The bitter, longstanding feud between Station Casinos and the Culinary Union in Las Vegas took another turn this month, this time to Washington, DC and the US Supreme Court.",
+      "On 4 September, Chief Justice John Roberts denied Station’s emergency request for a stay of a federal appeals court decision that ordered the company’s Red Rock Casino Resort Spa in Summerlin to comply with a National Labor Relations Board mandate and bargain in good faith with the union following a failed labour vote in late 2019. Roberts gave no explanation for the denial.",
+      "The NLRB ruled after the election that Red Rock took steps to prevent a fair union vote, and Red Rock sued in response, although the ruling was upheld by the US Court of Appeals for the District of Columbia last month. After the court denied a rehearing request on 6 August, it also subsequently denied Station’s request for a stay pending SCOTUS relief on 24 August.",
+      "Red Rock may still petition SCOTUS to hear the case, and the court could still choose to do so, but in the meantime the casino must comply with the NLRB ruling. The ruling requires the casino to recognise and bargain with the union upon request, post employee rights notices and other measures.",
+      "“The NLRB decision overturned the clear vote of Red Rock team members rejecting the Culinary Union,” Station said in a statement. “The decision prevents any company from granting benefits to its employees if it is aware of union interest in unionising the company’s employees and nullifies the Red Rock team members’ vote to be union-free, all because Station Casinos treated its team members too well.”",
+      "The culinary union declined to comment to iGB on Wednesday."
+    ]
+  }
+}

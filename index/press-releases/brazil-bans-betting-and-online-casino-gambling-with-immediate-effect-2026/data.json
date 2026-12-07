@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-and-online-casino-gambling-with-immediate-effect-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-and-online-casino-gambling-with-immediate-effect-2026/data.json",
+  "title": "Brazil bans betting and online casino gambling with immediate effect — CryptoCasinoMedia",
+  "description": "The immediate suspension of online gaming and betting in Brazil comes less than two years after the sector was regulated.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Lula-Da-Silva.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-and-online-casino-gambling-with-immediate-effect-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil bans betting and online casino gambling with immediate effect",
+        "description": "The immediate suspension of online gaming and betting in Brazil comes less than two years after the sector was regulated.",
+        "datePublished": "2026-09-26T02:15:06Z",
+        "dateModified": "2026-09-26T02:15:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-and-online-casino-gambling-with-immediate-effect-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Lula-Da-Silva.jpg?v=3",
+          "caption": "Brazil bans betting and online casino gambling with immediate effect",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The immediate suspension of online gaming and betting in Brazil comes less than two years after the sector was regulated. Brazil.- President Luiz Inacio Lula da Silva has announced an immediate suspension of online gambling in Brazil less than two years after the regulated market was launched in January 2025. The announcement comes ahead of presidential elections on October 4 . Under a provisional measure signed on Friday, online betting operators are no longer permitted to accept customer deposits with immediate effect. Customers have until October 5 to withdraw any remaining balances. Licensed betting websites and apps will be blocked from October 6, while operators must reconcile customer balances between October 7 and October 8 and return funds between October 9 and 14. Should customers fail to request withdrawals before the deadline, operators will still be required to refund the money through their banking partners. From October 14, state-owned lender Caixa Econômica Federal will assist in processing repayments if operators or financial institutions encounter difficulties. Finance Minister Dario Durigan , who announced the decision on the government’s behalf, said authorities had previously attempted to regulate the sector through measures introduced by the Secretariat of Prizes and Bets (SPA) and initiatives designed to protect households from excessive debt. However, he said these efforts had failed to achieve their intended goals. “We are facing a public health issue,” he said during the announcement. Durigan said the government would take action against websites offering betting services and encouraged members of the public to submit reports through the government’s complaints platform.",
+        "dateline": "2026-09-26 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The immediate suspension of online gaming and betting in Brazil comes less than two years after the sector was regulated."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil.- President Luiz Inacio Lula da Silva has announced an immediate suspension of online gambling in Brazil less than two years after the regulated market was launched in January 2025. The announcement comes ahead of presidential elections on October 4 ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil bans betting and online casino gambling with immediate effect",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-and-online-casino-gambling-with-immediate-effect-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50014550",
+    "slug": "brazil-bans-betting-and-online-casino-gambling-with-immediate-effect-2026",
+    "title": "Brazil bans betting and online casino gambling with immediate effect",
+    "publishedAt": "2026-09-26T02:15:06Z",
+    "modifiedAt": "2026-09-26T02:15:06Z",
+    "dateline": "2026-09-26 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/brazil-bans-betting-and-online-casino-gambling-with-immediate-effect",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Lula-Da-Silva.jpg?v=3",
+    "excerpt": "The immediate suspension of online gaming and betting in Brazil comes less than two years after the sector was regulated.",
+    "lede": "The immediate suspension of online gaming and betting in Brazil comes less than two years after the sector was regulated.",
+    "body": [
+      "The immediate suspension of online gaming and betting in Brazil comes less than two years after the sector was regulated.",
+      "Brazil.- President Luiz Inacio Lula da Silva has announced an immediate suspension of online gambling in Brazil less than two years after the regulated market was launched in January 2025. The announcement comes ahead of presidential elections on October 4 .",
+      "Under a provisional measure signed on Friday, online betting operators are no longer permitted to accept customer deposits with immediate effect. Customers have until October 5 to withdraw any remaining balances. Licensed betting websites and apps will be blocked from October 6, while operators must reconcile customer balances between October 7 and October 8 and return funds between October 9 and 14.",
+      "Should customers fail to request withdrawals before the deadline, operators will still be required to refund the money through their banking partners. From October 14, state-owned lender Caixa Econômica Federal will assist in processing repayments if operators or financial institutions encounter difficulties.",
+      "Finance Minister Dario Durigan , who announced the decision on the government’s behalf, said authorities had previously attempted to regulate the sector through measures introduced by the Secretariat of Prizes and Bets (SPA) and initiatives designed to protect households from excessive debt. However, he said these efforts had failed to achieve their intended goals. “We are facing a public health issue,” he said during the announcement.",
+      "Durigan said the government would take action against websites offering betting services and encouraged members of the public to submit reports through the government’s complaints platform."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/data.json",
+  "title": "Betano renews long-standing UEFA deal to cover 2028 Euros — CryptoCasinoMedia",
+  "description": "Betano owner Kaizen Gaming has renewed the sponsorship deal between its international sportsbook brand and UEFA, setting the stage for the next European Championship. The deal, penned well in advance of the tournament, makes Betano an official sponsor of UEFA ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Kaizen-Gaming-x-UEFA_Trophy-Stand-1-e1791389645187.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Betano renews long-standing UEFA deal to cover 2028 Euros",
+        "description": "Betano owner Kaizen Gaming has renewed the sponsorship deal between its international sportsbook brand and UEFA, setting the stage for the next European Championship. The deal, penned well in advance of the tournament, makes Betano an official sponsor of UEFA ",
+        "datePublished": "2026-10-07T16:05:45Z",
+        "dateModified": "2026-10-07T16:05:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Kaizen-Gaming-x-UEFA_Trophy-Stand-1-e1791389645187.jpg?v=3",
+          "caption": "Betano renews long-standing UEFA deal to cover 2028 Euros",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Betano owner Kaizen Gaming has renewed the sponsorship deal between its international sportsbook brand and UEFA , setting the stage for the next European Championship . The deal, penned well in advance of the tournament, makes Betano an official sponsor of UEFA Euro 2028 , which will be taking place in England, Scotland, Wales and Ireland from 9 June-9 July 2028. Betano is now a long-time partner of UEFA, and top-level football more generally. The company partnered with the European football governing body for the 2024 edition of the Euros back in 2024, becoming the first online betting brand to ever partner with the men’s national team tournament. Since then, it has become a partner of the two elite international club-level tournaments as an ‘official global sponsor’ of both the Champions League and the Europa League. “UEFA Euro 2024 marked the beginning of an important partnership for Kaizen Gaming and Betano,” said George Daskalakis , Co-Founder and Chief Executive Officer of Kaizen Gaming.",
+        "dateline": "2026-10-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Betano owner Kaizen Gaming has renewed the sponsorship deal between its international sportsbook brand and UEFA , setting the stage for the next European Championship ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal, penned well in advance of the tournament, makes Betano an official sponsor of UEFA Euro 2028 , which will be taking place in England, Scotland, Wales and Ireland from 9 June-9 July 2028."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Betano renews long-standing UEFA deal to cover 2028 Euros",
+            "item": "https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69261174",
+    "slug": "betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026",
+    "title": "Betano renews long-standing UEFA deal to cover 2028 Euros",
+    "publishedAt": "2026-10-07T16:05:45Z",
+    "modifiedAt": "2026-10-07T16:05:45Z",
+    "dateline": "2026-10-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/10/07/betano-uefa-euros-2028-deal/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Kaizen-Gaming-x-UEFA_Trophy-Stand-1-e1791389645187.jpg?v=3",
+    "excerpt": "Betano owner Kaizen Gaming has renewed the sponsorship deal between its international sportsbook brand and UEFA, setting the stage for the next European Championship. The deal, penned well in advance of the tournament, makes Betano an official sponsor of UEFA ",
+    "lede": "Betano owner Kaizen Gaming has renewed the sponsorship deal between its international sportsbook brand and UEFA , setting the stage for the next European Championship .",
+    "body": [
+      "Betano owner Kaizen Gaming has renewed the sponsorship deal between its international sportsbook brand and UEFA , setting the stage for the next European Championship .",
+      "The deal, penned well in advance of the tournament, makes Betano an official sponsor of UEFA Euro 2028 , which will be taking place in England, Scotland, Wales and Ireland from 9 June-9 July 2028.",
+      "Betano is now a long-time partner of UEFA, and top-level football more generally.",
+      "The company partnered with the European football governing body for the 2024 edition of the Euros back in 2024, becoming the first online betting brand to ever partner with the men’s national team tournament.",
+      "Since then, it has become a partner of the two elite international club-level tournaments as an ‘official global sponsor’ of both the Champions League and the Europa League.",
+      "“UEFA Euro 2024 marked the beginning of an important partnership for Kaizen Gaming and Betano,” said George Daskalakis , Co-Founder and Chief Executive Officer of Kaizen Gaming."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betmgm-stock-surges-on-strong-q4-report-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmgm-stock-surges-on-strong-q4-report-2026/data.json",
+  "title": "BetMGM Stock Surges on Strong Q4 Report — CryptoCasinoMedia",
+  "description": "Boosted by impressive revenue growth in sports betting revenue, BetMGM charted a solid fourth quarter. BetMGM rode excellent growth in iGaming and sports betting in Q4 to close the fiscal year on a high note. The company reported $2.8 billion in net revenue, a",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/betmgm-sportsbook-app.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betmgm-stock-surges-on-strong-q4-report-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetMGM Stock Surges on Strong Q4 Report",
+        "description": "Boosted by impressive revenue growth in sports betting revenue, BetMGM charted a solid fourth quarter. BetMGM rode excellent growth in iGaming and sports betting in Q4 to close the fiscal year on a high note. The company reported $2.8 billion in net revenue, a",
+        "datePublished": "2026-02-04T21:54:36Z",
+        "dateModified": "2026-02-04T21:54:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betmgm-stock-surges-on-strong-q4-report-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/betmgm-sportsbook-app.jpg?v=3",
+          "caption": "BetMGM Stock Surges on Strong Q4 Report",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Boosted by impressive revenue growth in sports betting revenue, BetMGM charted a solid fourth quarter. BetMGM rode excellent growth in iGaming and sports betting in Q4 to close the fiscal year on a high note. The company reported $2.8 billion in net revenue, an increase of 33% year-over-year (YoY), and adjusted EBITDA of $220 million. Q4 included record performance of $780 million in net revenue, up 39% over Q4 in 2024. BetMGM also surpassed its quarterly targeted return to its parent companies, MGM Resorts and Entain, with $270 million in cash. Based on the positive report, BetMGM stocks rose to a high of $39.25 from a closing of $34.17 within a few hours after the BetMGM business call. “We entered 2025 planning for it to be a transformative year for BetMGM, and the success and financial impact of that transformation continued to meaningfully exceed our expectations as we progressed through 2025,” said Adam Greenblatt, CEO of BetMGM. “… Not only did Q4 achieve a record, December was our best month ever, and the last week of the year was also our best week ever.”",
+        "dateline": "2026-02-04 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BetMGM",
+            "sameAs": "https://en.wikipedia.org/wiki/BetMGM"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Boosted by impressive revenue growth in sports betting revenue, BetMGM charted a solid fourth quarter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetMGM rode excellent growth in iGaming and sports betting in Q4 to close the fiscal year on a high note."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetMGM Stock Surges on Strong Q4 Report",
+            "item": "https://cryptocasinomedia.com/press-releases/betmgm-stock-surges-on-strong-q4-report-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84389443",
+    "slug": "betmgm-stock-surges-on-strong-q4-report-2026",
+    "title": "BetMGM Stock Surges on Strong Q4 Report",
+    "publishedAt": "2026-02-04T21:54:36Z",
+    "modifiedAt": "2026-02-04T21:54:36Z",
+    "dateline": "2026-02-04 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/109036/betmgm-stock-surges-on-strong-q4-report",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/betmgm-sportsbook-app.jpg?v=3",
+    "excerpt": "Boosted by impressive revenue growth in sports betting revenue, BetMGM charted a solid fourth quarter. BetMGM rode excellent growth in iGaming and sports betting in Q4 to close the fiscal year on a high note. The company reported $2.8 billion in net revenue, a",
+    "lede": "Boosted by impressive revenue growth in sports betting revenue, BetMGM charted a solid fourth quarter.",
+    "body": [
+      "Boosted by impressive revenue growth in sports betting revenue, BetMGM charted a solid fourth quarter.",
+      "BetMGM rode excellent growth in iGaming and sports betting in Q4 to close the fiscal year on a high note.",
+      "The company reported $2.8 billion in net revenue, an increase of 33% year-over-year (YoY), and adjusted EBITDA of $220 million. Q4 included record performance of $780 million in net revenue, up 39% over Q4 in 2024.",
+      "BetMGM also surpassed its quarterly targeted return to its parent companies, MGM Resorts and Entain, with $270 million in cash.",
+      "Based on the positive report, BetMGM stocks rose to a high of $39.25 from a closing of $34.17 within a few hours after the BetMGM business call.",
+      "“We entered 2025 planning for it to be a transformative year for BetMGM, and the success and financial impact of that transformation continued to meaningfully exceed our expectations as we progressed through 2025,” said Adam Greenblatt, CEO of BetMGM. “… Not only did Q4 achieve a record, December was our best month ever, and the last week of the year was also our best week ever.”"
+    ]
+  }
+}

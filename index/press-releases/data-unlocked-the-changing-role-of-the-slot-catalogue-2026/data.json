@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/data-unlocked-the-changing-role-of-the-slot-catalogue-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/data-unlocked-the-changing-role-of-the-slot-catalogue-2026/data.json",
+  "title": "Data unlocked: The changing role of the slot catalogue — CryptoCasinoMedia",
+  "description": "As the online slots market becomes increasingly crowded, operators and suppliers need a clearer picture of player demand, game visibility and the value of affiliate placements. Mickey Winitsky, managing partner at SlotCatalog, explains how better information a",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/slotcatalog-ecosystem-brand-colors.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/data-unlocked-the-changing-role-of-the-slot-catalogue-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Data unlocked: The changing role of the slot catalogue",
+        "description": "As the online slots market becomes increasingly crowded, operators and suppliers need a clearer picture of player demand, game visibility and the value of affiliate placements. Mickey Winitsky, managing partner at SlotCatalog, explains how better information a",
+        "datePublished": "2026-11-06T14:21:45Z",
+        "dateModified": "2026-11-06T14:21:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/data-unlocked-the-changing-role-of-the-slot-catalogue-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/slotcatalog-ecosystem-brand-colors.jpg?v=3",
+          "caption": "Data unlocked: The changing role of the slot catalogue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "With thousands of games competing for players’ attention and new titles arriving all the time , the online slots market has no shortage of content. The challenge for operators and suppliers is understanding which games will resonate, where they should appear and how best to promote them. Yet the information available to make those decisions is often incomplete. An operator can see how a game performs in its own casino, while a supplier can assess the results reported by its partners. Neither view necessarily reveals whether a title’s success reflects player demand, prominent lobby placement or a strong position in a particular market. A similar challenge exists in affiliate marketing, where privately negotiated deals and differing approaches to reporting can make placements difficult to compare. For operators investing in traffic, knowing what they are buying and whether it delivers is as important as securing a prominent position. It is a challenge Mickey Winitsky has encountered from several perspectives. Before becoming managing partner at SlotCatalog , he worked across the industry in roles including head of acquisition at Caesars Interactive Entertainment, chief operating officer at Pariplay and marketing director at NeoGames, where his responsibilities included affiliate marketing. That experience has given him an understanding of the pressures facing operators, suppliers and affiliates. In the games market, he sees an increasing emphasis on speed to market, with advances in technology making it possible to produce new titles more quickly but also adding to the volume of content competing for attention.",
+        "dateline": "2026-11-06 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With thousands of games competing for players’ attention and new titles arriving all the time , the online slots market has no shortage of content. The challenge for operators and suppliers is understanding which games will resonate, where they should appear and how best to promote them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yet the information available to make those decisions is often incomplete. An operator can see how a game performs in its own casino, while a supplier can assess the results reported by its partners. Neither view necessarily reveals whether a title’s success reflects player demand, prominent lobby placement or a strong position in a particular market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Data unlocked: The changing role of the slot catalogue",
+            "item": "https://cryptocasinomedia.com/press-releases/data-unlocked-the-changing-role-of-the-slot-catalogue-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-15762666",
+    "slug": "data-unlocked-the-changing-role-of-the-slot-catalogue-2026",
+    "title": "Data unlocked: The changing role of the slot catalogue",
+    "publishedAt": "2026-11-06T14:21:45Z",
+    "modifiedAt": "2026-11-06T14:21:45Z",
+    "dateline": "2026-11-06 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/slotcatalog-data-unlocked-changing-role-slot-catalogue/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/slotcatalog-ecosystem-brand-colors.jpg?v=3",
+    "excerpt": "As the online slots market becomes increasingly crowded, operators and suppliers need a clearer picture of player demand, game visibility and the value of affiliate placements. Mickey Winitsky, managing partner at SlotCatalog, explains how better information a",
+    "lede": "With thousands of games competing for players’ attention and new titles arriving all the time , the online slots market has no shortage of content. The challenge for operators and suppliers is understanding which games will resonate, where they should appear and how best to promote them.",
+    "body": [
+      "With thousands of games competing for players’ attention and new titles arriving all the time , the online slots market has no shortage of content. The challenge for operators and suppliers is understanding which games will resonate, where they should appear and how best to promote them.",
+      "Yet the information available to make those decisions is often incomplete. An operator can see how a game performs in its own casino, while a supplier can assess the results reported by its partners. Neither view necessarily reveals whether a title’s success reflects player demand, prominent lobby placement or a strong position in a particular market.",
+      "A similar challenge exists in affiliate marketing, where privately negotiated deals and differing approaches to reporting can make placements difficult to compare. For operators investing in traffic, knowing what they are buying and whether it delivers is as important as securing a prominent position.",
+      "It is a challenge Mickey Winitsky has encountered from several perspectives. Before becoming managing partner at SlotCatalog , he worked across the industry in roles including head of acquisition at Caesars Interactive Entertainment, chief operating officer at Pariplay and marketing director at NeoGames, where his responsibilities included affiliate marketing.",
+      "That experience has given him an understanding of the pressures facing operators, suppliers and affiliates.",
+      "In the games market, he sees an increasing emphasis on speed to market, with advances in technology making it possible to produce new titles more quickly but also adding to the volume of content competing for attention."
+    ]
+  }
+}

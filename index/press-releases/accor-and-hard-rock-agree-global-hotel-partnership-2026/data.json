@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/accor-and-hard-rock-agree-global-hotel-partnership-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/accor-and-hard-rock-agree-global-hotel-partnership-2026/data.json",
+  "title": "Accor and Hard Rock agree global hotel partnership — CryptoCasinoMedia",
+  "description": "Properties would gain access to Accor’s global sales and distribution network.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/11/assets-ms2030175-000001-hard-rock-x-accor-2026-aj074-jim-and-sebastian-e2-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/accor-and-hard-rock-agree-global-hotel-partnership-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Accor and Hard Rock agree global hotel partnership",
+        "description": "Properties would gain access to Accor’s global sales and distribution network.",
+        "datePublished": "2026-11-11T12:30:00Z",
+        "dateModified": "2026-11-11T12:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/accor-and-hard-rock-agree-global-hotel-partnership-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/11/assets-ms2030175-000001-hard-rock-x-accor-2026-aj074-jim-and-sebastian-e2-scaled.jpg?v=3",
+          "caption": "Accor and Hard Rock agree global hotel partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Accor and Hard Rock International have agreed a global strategic partnership spanning hotel distribution, loyalty programmes and international development. The deal, announced on Monday , could give Hard Rock properties access to Accor’s ALL Accor platform, which the hotel group says connects more than 125 million members across 110 countries. The agreement is subject to the successful closing of the transaction. Under its terms, hotels across Hard Rock’s portfolio, including Hard Rock Hotels, Reverb by Hard Rock, Hard Rock Hotels & Casinos, and Hard Rock Hotel & Residences, will have the option to join ALL Accor’s distribution and loyalty platform. Properties that participate would gain access to Accor’s global sales and distribution network, while Hard Rock would retain its own marketing and booking channels. The companies also plan reciprocal benefits for ALL Accor and Unity by Hard Rock members, including points conversion and status matching. Ennismore, Accor’s lifestyle-hospitality group, is expected to play a central role in developing Hard Rock hotels internationally. Ennismore and Accor’s wider development team plan to target Europe, the Middle East, Asia and the Pacific, including markets where Hard Rock has not previously operated. Ennismore is expected to provide development and operational support.",
+        "dateline": "2026-11-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Accor and Hard Rock International have agreed a global strategic partnership spanning hotel distribution, loyalty programmes and international development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deal, announced on Monday , could give Hard Rock properties access to Accor’s ALL Accor platform, which the hotel group says connects more than 125 million members across 110 countries."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Accor and Hard Rock agree global hotel partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/accor-and-hard-rock-agree-global-hotel-partnership-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73356580",
+    "slug": "accor-and-hard-rock-agree-global-hotel-partnership-2026",
+    "title": "Accor and Hard Rock agree global hotel partnership",
+    "publishedAt": "2026-11-11T12:30:00Z",
+    "modifiedAt": "2026-11-11T12:30:00Z",
+    "dateline": "2026-11-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/nongaming-amenities/accor-and-hard-rock-agree-global-hotel-partnership/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/11/assets-ms2030175-000001-hard-rock-x-accor-2026-aj074-jim-and-sebastian-e2-scaled.jpg?v=3",
+    "excerpt": "Properties would gain access to Accor’s global sales and distribution network.",
+    "lede": "Accor and Hard Rock International have agreed a global strategic partnership spanning hotel distribution, loyalty programmes and international development.",
+    "body": [
+      "Accor and Hard Rock International have agreed a global strategic partnership spanning hotel distribution, loyalty programmes and international development.",
+      "The deal, announced on Monday , could give Hard Rock properties access to Accor’s ALL Accor platform, which the hotel group says connects more than 125 million members across 110 countries.",
+      "The agreement is subject to the successful closing of the transaction.",
+      "Under its terms, hotels across Hard Rock’s portfolio, including Hard Rock Hotels, Reverb by Hard Rock, Hard Rock Hotels & Casinos, and Hard Rock Hotel & Residences, will have the option to join ALL Accor’s distribution and loyalty platform.",
+      "Properties that participate would gain access to Accor’s global sales and distribution network, while Hard Rock would retain its own marketing and booking channels. The companies also plan reciprocal benefits for ALL Accor and Unity by Hard Rock members, including points conversion and status matching.",
+      "Ennismore, Accor’s lifestyle-hospitality group, is expected to play a central role in developing Hard Rock hotels internationally. Ennismore and Accor’s wider development team plan to target Europe, the Middle East, Asia and the Pacific, including markets where Hard Rock has not previously operated. Ennismore is expected to provide development and operational support."
+    ]
+  }
+}

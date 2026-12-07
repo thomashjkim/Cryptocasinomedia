@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/world-cup-final-lionel-messi-backed-by-82-of-betano-users-to-lift-consecutive-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-final-lionel-messi-backed-by-82-of-betano-users-to-lift-consecutive-2026/data.json",
+  "title": "World Cup final: Lionel Messi backed by 82% of Betano users to lift consecutive World Cups — CryptoCasinoMedia",
+  "description": "They think it’s all over… it is now. Well, kind of. England’s devastating semi final defeat to a Lionel Messi-inspired Argentina means the 2026 World Cup final on Sunday will be contested between Argentina and Spain. And despite being the underdogs, it’s the S",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Untitled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/world-cup-final-lionel-messi-backed-by-82-of-betano-users-to-lift-consecutive-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "World Cup final: Lionel Messi backed by 82% of Betano users to lift consecutive World Cups",
+        "description": "They think it’s all over… it is now. Well, kind of. England’s devastating semi final defeat to a Lionel Messi-inspired Argentina means the 2026 World Cup final on Sunday will be contested between Argentina and Spain. And despite being the underdogs, it’s the S",
+        "datePublished": "2026-07-17T15:06:22Z",
+        "dateModified": "2026-07-17T15:06:22Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/world-cup-final-lionel-messi-backed-by-82-of-betano-users-to-lift-consecutive-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Untitled.jpg?v=3",
+          "caption": "World Cup final: Lionel Messi backed by 82% of Betano users to lift consecutive World Cups",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "They think it’s all over… it is now. Well, kind of. England’s devastating semi final defeat to a Lionel Messi -inspired Argentina means the 2026 World Cup final on Sunday will be contested between Argentina and Spain. And despite being the underdogs, it’s the South Americans who are clearly the punters’ favourites according to data from Kaizen Gaming -owned operator Betano . The draw is the most popular pick, but 82% of Betano users expect Messi to lift the trophy in successive World Cups, which will surely cement himself as the world’s greatest-ever footballer. A whopping 42% of players expect the reigning world champions to retain their title after 120 minutes, with a further 19% backing Spain to lift international football’s biggest prize in extra time. It was much more comfortable for Spain in the semis . They dispatched of the tournament’s then-favourites in France 2-0, with goals either side of half time from Mikel Oyarzabal and Tottenham Hotspur full back Pedro Porro .",
+        "dateline": "2026-07-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They think it’s all over… it is now. Well, kind of."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "England’s devastating semi final defeat to a Lionel Messi -inspired Argentina means the 2026 World Cup final on Sunday will be contested between Argentina and Spain."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "World Cup final: Lionel Messi backed by 82% of Betano users to lift consecutive World Cups",
+            "item": "https://cryptocasinomedia.com/press-releases/world-cup-final-lionel-messi-backed-by-82-of-betano-users-to-lift-consecutive-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-25595601",
+    "slug": "world-cup-final-lionel-messi-backed-by-82-of-betano-users-to-lift-consecutive-2026",
+    "title": "World Cup final: Lionel Messi backed by 82% of Betano users to lift consecutive World Cups",
+    "publishedAt": "2026-07-17T15:06:22Z",
+    "modifiedAt": "2026-07-17T15:06:22Z",
+    "dateline": "2026-07-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/17/messi-backed-to-win-world-cup/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Untitled.jpg?v=3",
+    "excerpt": "They think it’s all over… it is now. Well, kind of. England’s devastating semi final defeat to a Lionel Messi-inspired Argentina means the 2026 World Cup final on Sunday will be contested between Argentina and Spain. And despite being the underdogs, it’s the S",
+    "lede": "They think it’s all over… it is now. Well, kind of.",
+    "body": [
+      "They think it’s all over… it is now. Well, kind of.",
+      "England’s devastating semi final defeat to a Lionel Messi -inspired Argentina means the 2026 World Cup final on Sunday will be contested between Argentina and Spain.",
+      "And despite being the underdogs, it’s the South Americans who are clearly the punters’ favourites according to data from Kaizen Gaming -owned operator Betano .",
+      "The draw is the most popular pick, but 82% of Betano users expect Messi to lift the trophy in successive World Cups, which will surely cement himself as the world’s greatest-ever footballer.",
+      "A whopping 42% of players expect the reigning world champions to retain their title after 120 minutes, with a further 19% backing Spain to lift international football’s biggest prize in extra time.",
+      "It was much more comfortable for Spain in the semis . They dispatched of the tournament’s then-favourites in France 2-0, with goals either side of half time from Mikel Oyarzabal and Tottenham Hotspur full back Pedro Porro ."
+    ]
+  }
+}

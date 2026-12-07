@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/delulu-gaming-announces-exclusive-lisbon-c-level-dinner-for-igaming-leaders-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/delulu-gaming-announces-exclusive-lisbon-c-level-dinner-for-igaming-leaders-2026/data.json",
+  "title": "DELULU Gaming announces exclusive Lisbon C-level dinner for igaming leaders — CryptoCasinoMedia",
+  "description": "DELULU Gaming has announced it will host an exclusive dinner for around 300 C-level executives in Lisbon on September 30 during the SBC summit.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Delulu-Side-Event-1200_800-EN.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/delulu-gaming-announces-exclusive-lisbon-c-level-dinner-for-igaming-leaders-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DELULU Gaming announces exclusive Lisbon C-level dinner for igaming leaders",
+        "description": "DELULU Gaming has announced it will host an exclusive dinner for around 300 C-level executives in Lisbon on September 30 during the SBC summit.",
+        "datePublished": "2026-09-09T10:03:44Z",
+        "dateModified": "2026-09-09T10:03:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/delulu-gaming-announces-exclusive-lisbon-c-level-dinner-for-igaming-leaders-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Delulu-Side-Event-1200_800-EN.jpg?v=3",
+          "caption": "DELULU Gaming announces exclusive Lisbon C-level dinner for igaming leaders",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "DELULU Gaming has announced it will host an exclusive dinner for around 300 C-level executives in Lisbon on September 30 during the SBC summit. Press release.- Fresh on the igaming scene and already standing apart with a product that plays by its own rules, DELULU Gaming is planning something special at a time when half the igaming world seems to be in Lisbon. On September 30 at Bonança restaurant , DELULU will bring together around 300 C-level executives and industry heads for a private dinner on Lisbon’s waterfront. For one night, Bonança will become DELULU’s own little corner of Portugal. The restaurant is steeped in Lisbon’s maritime style – the waterfront setting, maritime history, warm wood, Portuguese tiles, and old sailing-club character. DELULU will take all of that and bend it into its own universe. Fishing nets will hang overhead, ropes, anchors, and nautical curiosities will fill the rooms, flashes of signature DELULU pink will appear among traditional azulejo patterns, while familiar DELULU faces reappear as sailors, captains, and unlikely heroes of old Lisbon. The exclusive evening has a business side to it, too. Since entering the market, DELULU has been actively growing its partner network, and SBC will bring many of those people together in Lisbon. The C-level dinner is a chance to take them beyond calls, emails, and quick conference meetings into a much more relaxed setting. The event is invite-only, and guests can join by registering . The evening itself will keep things simple: Portuguese delicacies, drinks, and live music, giving everyone enough time to talk, enjoy the atmosphere, and simply have a great evening together. Danielle Calafato , CCO at DELULU Gaming, commented: “We’ve had a very busy first few months, and we’ve built a lot of new relationships in that time. Now we want to get to know our partners better, spend proper time together, and meet more of the people we hope to build something great with in the future. So we decided to make the most of having so many of us in one place and bring everyone together for a DELULU exclusive C-level dinner during SBC in a city as beautiful as Lisbon. We want it to be one of those evenings people leave with a few new contacts, a few new ideas, and perhaps the beginning of something much bigger.”",
+        "dateline": "2026-09-09 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DELULU Gaming has announced it will host an exclusive dinner for around 300 C-level executives in Lisbon on September 30 during the SBC summit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Fresh on the igaming scene and already standing apart with a product that plays by its own rules, DELULU Gaming is planning something special at a time when half the igaming world seems to be in Lisbon. On September 30 at Bonança restaurant , DELULU will bring together around 300 C-level executives and industry heads for a private dinner on Lisbon’s waterfront."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DELULU Gaming announces exclusive Lisbon C-level dinner for igaming leaders",
+            "item": "https://cryptocasinomedia.com/press-releases/delulu-gaming-announces-exclusive-lisbon-c-level-dinner-for-igaming-leaders-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69892853",
+    "slug": "delulu-gaming-announces-exclusive-lisbon-c-level-dinner-for-igaming-leaders-2026",
+    "title": "DELULU Gaming announces exclusive Lisbon C-level dinner for igaming leaders",
+    "publishedAt": "2026-09-09T10:03:44Z",
+    "modifiedAt": "2026-09-09T10:03:44Z",
+    "dateline": "2026-09-09 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/delulu-gaming-announces-exclusive-lisbon-c-level-dinner-for-igaming-leaders",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Delulu-Side-Event-1200_800-EN.jpg?v=3",
+    "excerpt": "DELULU Gaming has announced it will host an exclusive dinner for around 300 C-level executives in Lisbon on September 30 during the SBC summit.",
+    "lede": "DELULU Gaming has announced it will host an exclusive dinner for around 300 C-level executives in Lisbon on September 30 during the SBC summit.",
+    "body": [
+      "DELULU Gaming has announced it will host an exclusive dinner for around 300 C-level executives in Lisbon on September 30 during the SBC summit.",
+      "Press release.- Fresh on the igaming scene and already standing apart with a product that plays by its own rules, DELULU Gaming is planning something special at a time when half the igaming world seems to be in Lisbon. On September 30 at Bonança restaurant , DELULU will bring together around 300 C-level executives and industry heads for a private dinner on Lisbon’s waterfront.",
+      "For one night, Bonança will become DELULU’s own little corner of Portugal. The restaurant is steeped in Lisbon’s maritime style – the waterfront setting, maritime history, warm wood, Portuguese tiles, and old sailing-club character. DELULU will take all of that and bend it into its own universe. Fishing nets will hang overhead, ropes, anchors, and nautical curiosities will fill the rooms, flashes of signature DELULU pink will appear among traditional azulejo patterns, while familiar DELULU faces reappear as sailors, captains, and unlikely heroes of old Lisbon.",
+      "The exclusive evening has a business side to it, too. Since entering the market, DELULU has been actively growing its partner network, and SBC will bring many of those people together in Lisbon. The C-level dinner is a chance to take them beyond calls, emails, and quick conference meetings into a much more relaxed setting.",
+      "The event is invite-only, and guests can join by registering . The evening itself will keep things simple: Portuguese delicacies, drinks, and live music, giving everyone enough time to talk, enjoy the atmosphere, and simply have a great evening together.",
+      "Danielle Calafato , CCO at DELULU Gaming, commented: “We’ve had a very busy first few months, and we’ve built a lot of new relationships in that time. Now we want to get to know our partners better, spend proper time together, and meet more of the people we hope to build something great with in the future. So we decided to make the most of having so many of us in one place and bring everyone together for a DELULU exclusive C-level dinner during SBC in a city as beautiful as Lisbon. We want it to be one of those evenings people leave with a few new contacts, a few new ideas, and perhaps the beginning of something much bigger.”"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ukgc-announce-tougher-measures-on-gaming-machines-and-illegal-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ukgc-announce-tougher-measures-on-gaming-machines-and-illegal-gambling-2026/data.json",
+  "title": "UKGC announce tougher measures on gaming machines and illegal gambling — CryptoCasinoMedia",
+  "description": "This comes as the Bingo Association released figures showing that 3.3% of adults in Great Britain played bingo in 2024, with 1.2% playing in traditional bingo clubs.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/erik-mclean-nihprkpc2qk-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ukgc-announce-tougher-measures-on-gaming-machines-and-illegal-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UKGC announce tougher measures on gaming machines and illegal gambling",
+        "description": "This comes as the Bingo Association released figures showing that 3.3% of adults in Great Britain played bingo in 2024, with 1.2% playing in traditional bingo clubs.",
+        "datePublished": "2026-05-11T10:10:30Z",
+        "dateModified": "2026-05-11T10:10:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ukgc-announce-tougher-measures-on-gaming-machines-and-illegal-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/erik-mclean-nihprkpc2qk-unsplash-scaled.jpg?v=3",
+          "caption": "UKGC announce tougher measures on gaming machines and illegal gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Gambling Commission has announced plans for stricter regulation of non-compliant gaming machines and intends to intensify enforcement against illegal land-based gambling activities. Speaking at the Bingo Association’s annual general meeting on 7 May , acting chief executive Sarah Gardner outlined the regulator’s approach, which balances partnership with operators alongside a firm stance on compliance and enforcement. Gardner emphasised that working cooperatively with the bingo sector has already yielded tangible benefits. This included resolving discrepancies in national gambling statistics. “We know what we can achieve through our powers, but we know that we can achieve a whole lot more for our objectives by working with those in industry who are willing to work with us,” Gardner told attendees. She praised the outgoing Bingo Association chief executive, Miles Baron, for his decade of engagement and welcomed his replacement, Nicole Garrett, who committed to “continue to build that collaborative relationship”. A prime example of this collaboration has been the improvement of data accuracy around bingo participation rates. Some operators previously questioned the Gambling Survey for Great Britain’s (GSGB) estimates on player numbers.",
+        "dateline": "2026-05-11 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission has announced plans for stricter regulation of non-compliant gaming machines and intends to intensify enforcement against illegal land-based gambling activities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Speaking at the Bingo Association’s annual general meeting on 7 May , acting chief executive Sarah Gardner outlined the regulator’s approach, which balances partnership with operators alongside a firm stance on compliance and enforcement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UKGC announce tougher measures on gaming machines and illegal gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/ukgc-announce-tougher-measures-on-gaming-machines-and-illegal-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82695667",
+    "slug": "ukgc-announce-tougher-measures-on-gaming-machines-and-illegal-gambling-2026",
+    "title": "UKGC announce tougher measures on gaming machines and illegal gambling",
+    "publishedAt": "2026-05-11T10:10:30Z",
+    "modifiedAt": "2026-05-11T10:10:30Z",
+    "dateline": "2026-05-11 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/ukgc-tougher-measures-on-gaming-machines-illegal-gambling/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/erik-mclean-nihprkpc2qk-unsplash-scaled.jpg?v=3",
+    "excerpt": "This comes as the Bingo Association released figures showing that 3.3% of adults in Great Britain played bingo in 2024, with 1.2% playing in traditional bingo clubs.",
+    "lede": "The Gambling Commission has announced plans for stricter regulation of non-compliant gaming machines and intends to intensify enforcement against illegal land-based gambling activities.",
+    "body": [
+      "The Gambling Commission has announced plans for stricter regulation of non-compliant gaming machines and intends to intensify enforcement against illegal land-based gambling activities.",
+      "Speaking at the Bingo Association’s annual general meeting on 7 May , acting chief executive Sarah Gardner outlined the regulator’s approach, which balances partnership with operators alongside a firm stance on compliance and enforcement.",
+      "Gardner emphasised that working cooperatively with the bingo sector has already yielded tangible benefits. This included resolving discrepancies in national gambling statistics.",
+      "“We know what we can achieve through our powers, but we know that we can achieve a whole lot more for our objectives by working with those in industry who are willing to work with us,” Gardner told attendees.",
+      "She praised the outgoing Bingo Association chief executive, Miles Baron, for his decade of engagement and welcomed his replacement, Nicole Garrett, who committed to “continue to build that collaborative relationship”.",
+      "A prime example of this collaboration has been the improvement of data accuracy around bingo participation rates. Some operators previously questioned the Gambling Survey for Great Britain’s (GSGB) estimates on player numbers."
+    ]
+  }
+}

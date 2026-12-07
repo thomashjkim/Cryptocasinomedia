@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/genting-uk-closes-coventry-casino-citing-rising-costs-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/genting-uk-closes-coventry-casino-citing-rising-costs-2026/data.json",
+  "title": "Genting UK closes Coventry casino citing rising costs — CryptoCasinoMedia",
+  "description": "The casino operator said the land-based casino in Coventry was no longer sustainable.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/f2bfafc2-2a05-47fc-8b34-c8d933a9e828.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/genting-uk-closes-coventry-casino-citing-rising-costs-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Genting UK closes Coventry casino citing rising costs",
+        "description": "The casino operator said the land-based casino in Coventry was no longer sustainable.",
+        "datePublished": "2026-10-02T20:07:02Z",
+        "dateModified": "2026-10-02T20:07:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/genting-uk-closes-coventry-casino-citing-rising-costs-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/f2bfafc2-2a05-47fc-8b34-c8d933a9e828.jpg?v=3",
+          "caption": "Genting UK closes Coventry casino citing rising costs",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The casino operator said the land-based casino in Coventry was no longer sustainable. UK.- Genting Casinos has closed its land-based casino in Coventry , citing mounting commercial challenges facing the UK’s casino industry. The company said that it was “ no longer commercially viable to sustain trading”. Genting’s Coventry casino at the Skydome in Croft Road opened in 2012 and employed 51 staff. Genting attributed the decision to a combination of rising costs that have placed increasing pressure on land-based gambling operators. According to the operator, casinos have faced sharp increases in employment expenses, business rates, energy bills and regulatory compliance costs in recent years, alongside higher gambling taxes. The announcement comes amid growing industry concern over reports that the UK Government could raise Machine Gaming Duty (MGD) in Chancellor John Healey’s first Budget on October 28. Proposals under discussion would see the lower MGD rate rise from 5 per cent to 10 per cent, the standard rate increase from 20 to 40 per cent and the higher rate move from 25 to 50 per cent. The debate has been fuelled in part by calls from the Social Market Foundation, while former Prime Minister Gordon Brown has also backed higher MGD rates as a way of boosting public finances. The industry is already grappling with significant tax increases. In last year’s Autumn Budget, the then chancellor Rachel Reeves increased Remote Gaming Duty from 21 to 40 per cent from April 2026 and announced that General Betting Duty will rise from 15 to 25 per cent from April 2027. Industry executives have warned that additional tax burdens could trigger widespread job losses and venue closures across the gambling sector. Several operators are already reviewing their retail footprints or considering reductions to their estate.",
+        "dateline": "2026-10-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The casino operator said the land-based casino in Coventry was no longer sustainable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- Genting Casinos has closed its land-based casino in Coventry , citing mounting commercial challenges facing the UK’s casino industry. The company said that it was “ no longer commercially viable to sustain trading”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Genting UK closes Coventry casino citing rising costs",
+            "item": "https://cryptocasinomedia.com/press-releases/genting-uk-closes-coventry-casino-citing-rising-costs-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16668123",
+    "slug": "genting-uk-closes-coventry-casino-citing-rising-costs-2026",
+    "title": "Genting UK closes Coventry casino citing rising costs",
+    "publishedAt": "2026-10-02T20:07:02Z",
+    "modifiedAt": "2026-10-02T20:07:02Z",
+    "dateline": "2026-10-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/genting-uk-closes-coventry-casino-citing-rising-costs",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/f2bfafc2-2a05-47fc-8b34-c8d933a9e828.jpg?v=3",
+    "excerpt": "The casino operator said the land-based casino in Coventry was no longer sustainable.",
+    "lede": "The casino operator said the land-based casino in Coventry was no longer sustainable.",
+    "body": [
+      "The casino operator said the land-based casino in Coventry was no longer sustainable.",
+      "UK.- Genting Casinos has closed its land-based casino in Coventry , citing mounting commercial challenges facing the UK’s casino industry. The company said that it was “ no longer commercially viable to sustain trading”.",
+      "Genting’s Coventry casino at the Skydome in Croft Road opened in 2012 and employed 51 staff. Genting attributed the decision to a combination of rising costs that have placed increasing pressure on land-based gambling operators. According to the operator, casinos have faced sharp increases in employment expenses, business rates, energy bills and regulatory compliance costs in recent years, alongside higher gambling taxes.",
+      "The announcement comes amid growing industry concern over reports that the UK Government could raise Machine Gaming Duty (MGD) in Chancellor John Healey’s first Budget on October 28. Proposals under discussion would see the lower MGD rate rise from 5 per cent to 10 per cent, the standard rate increase from 20 to 40 per cent and the higher rate move from 25 to 50 per cent. The debate has been fuelled in part by calls from the Social Market Foundation, while former Prime Minister Gordon Brown has also backed higher MGD rates as a way of boosting public finances.",
+      "The industry is already grappling with significant tax increases. In last year’s Autumn Budget, the then chancellor Rachel Reeves increased Remote Gaming Duty from 21 to 40 per cent from April 2026 and announced that General Betting Duty will rise from 15 to 25 per cent from April 2027.",
+      "Industry executives have warned that additional tax burdens could trigger widespread job losses and venue closures across the gambling sector. Several operators are already reviewing their retail footprints or considering reductions to their estate."
+    ]
+  }
+}

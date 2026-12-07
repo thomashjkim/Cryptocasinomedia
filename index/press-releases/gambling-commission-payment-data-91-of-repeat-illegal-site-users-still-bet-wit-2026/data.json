@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gambling-commission-payment-data-91-of-repeat-illegal-site-users-still-bet-wit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-commission-payment-data-91-of-repeat-illegal-site-users-still-bet-wit-2026/data.json",
+  "title": "Gambling Commission payment data: 91% of repeat illegal-site users still bet with licensed sites — CryptoCasinoMedia",
+  "description": "The Gambling Commission’s first open banking study of the black market links unlicensed sites to a heavy concentration of gambling harm. Most repeat users keep betting with licensed operators, which complicates the industry’s case that tax rises simply push pl",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/11/victoria-square-house.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gambling-commission-payment-data-91-of-repeat-illegal-site-users-still-bet-wit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling Commission payment data: 91% of repeat illegal-site users still bet with licensed sites",
+        "description": "The Gambling Commission’s first open banking study of the black market links unlicensed sites to a heavy concentration of gambling harm. Most repeat users keep betting with licensed operators, which complicates the industry’s case that tax rises simply push pl",
+        "datePublished": "2026-11-01T07:23:29Z",
+        "dateModified": "2026-11-01T07:23:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gambling-commission-payment-data-91-of-repeat-illegal-site-users-still-bet-wit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/11/victoria-square-house.jpg?v=3",
+          "caption": "Gambling Commission payment data: 91% of repeat illegal-site users still bet with licensed sites",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Gambling Commission's first open banking study of the black market links unlicensed sites to a heavy concentration of gambling harm. Most repeat users keep betting with licensed operators, which complicates the industry's case that tax rises simply push players offshore. The UK Gambling Commission has put payment data behind the debate on the black market. Its report, published on 28 October, tracks spending through open banking rather than surveys alone. The headline finding concerns harm. Among people paying unlicensed operators, problem gambling scores are far higher than among customers of licensed sites. The study rests on a narrow base. A payment firm’s categoriser sorted the transactions, and any payment with a gambling probability above 50% counted as gambling. Only accounts that support open banking are included, so cryptocurrency payments are left out. The method also detects payments to only some illegal operators. The more striking result concerns behaviour. Among people with repeated detected payments to illegal operators, 91% also gambled with licensed operators. Their licensed transactions did not fall substantially after their first illegal payment. That pattern is consistent with illegal gambling being added to licensed play rather than replacing it. It does not fit neatly with a picture of customers abandoning the regulated market wholesale. The regulator suggests the same reading. The route in matters too. The Commission’s Phase 3 Consumer Voice research, released on 20 October 2026, named searches for sites ‘not on GamStop’ as a main path to the illegal market. The phrase has become shorthand for fewer checks, faster withdrawals and other payment options. That survey covered 4,007 people who had gambled online in the previous four weeks, with fieldwork between 1 and 15 May 2026.",
+        "dateline": "2026-11-01 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission's first open banking study of the black market links unlicensed sites to a heavy concentration of gambling harm. Most repeat users keep betting with licensed operators, which complicates the industry's case that tax rises simply push players offshore."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Gambling Commission has put payment data behind the debate on the black market. Its report, published on 28 October, tracks spending through open banking rather than surveys alone. The headline finding concerns harm. Among people paying unlicensed operators, problem gambling scores are far higher than among customers of licensed sites."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling Commission payment data: 91% of repeat illegal-site users still bet with licensed sites",
+            "item": "https://cryptocasinomedia.com/press-releases/gambling-commission-payment-data-91-of-repeat-illegal-site-users-still-bet-wit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-78427502",
+    "slug": "gambling-commission-payment-data-91-of-repeat-illegal-site-users-still-bet-wit-2026",
+    "title": "Gambling Commission payment data: 91% of repeat illegal-site users still bet with licensed sites",
+    "publishedAt": "2026-11-01T07:23:29Z",
+    "modifiedAt": "2026-11-01T07:23:29Z",
+    "dateline": "2026-11-01 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/11/01/gambling-commission-payment-data-91-of-repeat-illegal-site-users-still-bet-with-licensed-sites/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/11/victoria-square-house.jpg?v=3",
+    "excerpt": "The Gambling Commission’s first open banking study of the black market links unlicensed sites to a heavy concentration of gambling harm. Most repeat users keep betting with licensed operators, which complicates the industry’s case that tax rises simply push pl",
+    "lede": "The Gambling Commission's first open banking study of the black market links unlicensed sites to a heavy concentration of gambling harm. Most repeat users keep betting with licensed operators, which complicates the industry's case that tax rises simply push players offshore.",
+    "body": [
+      "The Gambling Commission's first open banking study of the black market links unlicensed sites to a heavy concentration of gambling harm. Most repeat users keep betting with licensed operators, which complicates the industry's case that tax rises simply push players offshore.",
+      "The UK Gambling Commission has put payment data behind the debate on the black market. Its report, published on 28 October, tracks spending through open banking rather than surveys alone. The headline finding concerns harm. Among people paying unlicensed operators, problem gambling scores are far higher than among customers of licensed sites.",
+      "The study rests on a narrow base. A payment firm’s categoriser sorted the transactions, and any payment with a gambling probability above 50% counted as gambling. Only accounts that support open banking are included, so cryptocurrency payments are left out. The method also detects payments to only some illegal operators.",
+      "The more striking result concerns behaviour. Among people with repeated detected payments to illegal operators, 91% also gambled with licensed operators. Their licensed transactions did not fall substantially after their first illegal payment.",
+      "That pattern is consistent with illegal gambling being added to licensed play rather than replacing it. It does not fit neatly with a picture of customers abandoning the regulated market wholesale. The regulator suggests the same reading.",
+      "The route in matters too. The Commission’s Phase 3 Consumer Voice research, released on 20 October 2026, named searches for sites ‘not on GamStop’ as a main path to the illegal market. The phrase has become shorthand for fewer checks, faster withdrawals and other payment options. That survey covered 4,007 people who had gambled online in the previous four weeks, with fieldwork between 1 and 15 May 2026."
+    ]
+  }
+}

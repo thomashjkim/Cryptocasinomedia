@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/study-finds-us-veterans-have-higher-problem-gambling-rates-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/study-finds-us-veterans-have-higher-problem-gambling-rates-2026/data.json",
+  "title": "Study finds US veterans have higher problem gambling rates — CryptoCasinoMedia",
+  "description": "Veterans made up 20.6 per cent of problem gamblers in a Massachusetts study despite being just 3.7 per cent of the state’s population.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/1c7f9f3f-195c-4e40-a6f3-786e611a7ca6.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/study-finds-us-veterans-have-higher-problem-gambling-rates-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Study finds US veterans have higher problem gambling rates",
+        "description": "Veterans made up 20.6 per cent of problem gamblers in a Massachusetts study despite being just 3.7 per cent of the state’s population.",
+        "datePublished": "2026-10-07T13:11:13Z",
+        "dateModified": "2026-10-07T13:11:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/study-finds-us-veterans-have-higher-problem-gambling-rates-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/1c7f9f3f-195c-4e40-a6f3-786e611a7ca6.jpg?v=3",
+          "caption": "Study finds US veterans have higher problem gambling rates",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Veterans made up 20.6 per cent of problem gamblers in a Massachusetts study despite being just 3.7 per cent of the state’s population. U.S.- A new Massachusetts report has examined how gambling affects veterans and the barriers that can prevent them from seeking help. The study, conducted by Technical Assent with the William Joiner Institute for the Study of War and Social Consequences at UMass Boston and funded by the Massachusetts Gaming Commission, draws on 43 interviews with veterans across 25 Massachusetts cities and towns, as well as two stakeholder focus groups. The research found that veterans face higher levels of problem gambling than the general population, while gambling-related issues are not consistently identified within services that support them. The report also examined the financial, social and emotional effects of gambling and the role of military identity, relationships and trust in determining whether veterans seek assistance. According to the report, veterans gamble for many of the same reasons as other people, but their experiences can be shaped by military culture and the transition out of service. Participants described an environment in which gambling can be normalised , while military norms around self-reliance and not showing vulnerability can make it harder to disclose problems. The study also identified specific periods that can increase gambling risk, including deployment, the transition to civilian life and recurring VA compensation payments. For some veterans, gambling was described as a way of coping with emotional distress , mental health conditions, substance use or financial difficulties. Existing research cited in the report found that veterans represented 20.6 per cent of respondents classified as problem gamblers in a Massachusetts population study, despite accounting for approximately 3.7 per cent of the Commonwealth’s population . National estimates cited by the researchers indicate that around 8 per cent of veterans and military populations experience problem gambling, compared with 1.4 per cent among adults overall.",
+        "dateline": "2026-10-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Veterans made up 20.6 per cent of problem gamblers in a Massachusetts study despite being just 3.7 per cent of the state’s population."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- A new Massachusetts report has examined how gambling affects veterans and the barriers that can prevent them from seeking help. The study, conducted by Technical Assent with the William Joiner Institute for the Study of War and Social Consequences at UMass Boston and funded by the Massachusetts Gaming Commission, draws on 43 interviews with veterans across 25 Massachusetts cities and towns, as well as two stakeholder focus groups."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Study finds US veterans have higher problem gambling rates",
+            "item": "https://cryptocasinomedia.com/press-releases/study-finds-us-veterans-have-higher-problem-gambling-rates-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20109820",
+    "slug": "study-finds-us-veterans-have-higher-problem-gambling-rates-2026",
+    "title": "Study finds US veterans have higher problem gambling rates",
+    "publishedAt": "2026-10-07T13:11:13Z",
+    "modifiedAt": "2026-10-07T13:11:13Z",
+    "dateline": "2026-10-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/massachusetts-veterans-gambling-study",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/1c7f9f3f-195c-4e40-a6f3-786e611a7ca6.jpg?v=3",
+    "excerpt": "Veterans made up 20.6 per cent of problem gamblers in a Massachusetts study despite being just 3.7 per cent of the state’s population.",
+    "lede": "Veterans made up 20.6 per cent of problem gamblers in a Massachusetts study despite being just 3.7 per cent of the state’s population.",
+    "body": [
+      "Veterans made up 20.6 per cent of problem gamblers in a Massachusetts study despite being just 3.7 per cent of the state’s population.",
+      "U.S.- A new Massachusetts report has examined how gambling affects veterans and the barriers that can prevent them from seeking help. The study, conducted by Technical Assent with the William Joiner Institute for the Study of War and Social Consequences at UMass Boston and funded by the Massachusetts Gaming Commission, draws on 43 interviews with veterans across 25 Massachusetts cities and towns, as well as two stakeholder focus groups.",
+      "The research found that veterans face higher levels of problem gambling than the general population, while gambling-related issues are not consistently identified within services that support them. The report also examined the financial, social and emotional effects of gambling and the role of military identity, relationships and trust in determining whether veterans seek assistance.",
+      "According to the report, veterans gamble for many of the same reasons as other people, but their experiences can be shaped by military culture and the transition out of service. Participants described an environment in which gambling can be normalised , while military norms around self-reliance and not showing vulnerability can make it harder to disclose problems.",
+      "The study also identified specific periods that can increase gambling risk, including deployment, the transition to civilian life and recurring VA compensation payments. For some veterans, gambling was described as a way of coping with emotional distress , mental health conditions, substance use or financial difficulties.",
+      "Existing research cited in the report found that veterans represented 20.6 per cent of respondents classified as problem gamblers in a Massachusetts population study, despite accounting for approximately 3.7 per cent of the Commonwealth’s population . National estimates cited by the researchers indicate that around 8 per cent of veterans and military populations experience problem gambling, compared with 1.4 per cent among adults overall."
+    ]
+  }
+}

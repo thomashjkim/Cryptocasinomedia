@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/key-uk-gambling-figure-lisa-nandy-removes-herself-and-dcms-team-from-x-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/key-uk-gambling-figure-lisa-nandy-removes-herself-and-dcms-team-from-x-2026/data.json",
+  "title": "Key UK gambling figure Lisa Nandy removes herself and DCMS team from X — CryptoCasinoMedia",
+  "description": "Culture Secretary Lisa Nandy has quit social media platform X, citing an influx of “abuse and misinformation” which is plaguing the site. Nandy, who heads up the Department for Culture, Media and Sport (DCMS), confirmed that the rest of her department will als",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Lisa-Nandy.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/key-uk-gambling-figure-lisa-nandy-removes-herself-and-dcms-team-from-x-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Key UK gambling figure Lisa Nandy removes herself and DCMS team from X",
+        "description": "Culture Secretary Lisa Nandy has quit social media platform X, citing an influx of “abuse and misinformation” which is plaguing the site. Nandy, who heads up the Department for Culture, Media and Sport (DCMS), confirmed that the rest of her department will als",
+        "datePublished": "2026-07-03T10:09:16Z",
+        "dateModified": "2026-07-03T10:09:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/key-uk-gambling-figure-lisa-nandy-removes-herself-and-dcms-team-from-x-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Lisa-Nandy.jpg?v=3",
+          "caption": "Key UK gambling figure Lisa Nandy removes herself and DCMS team from X",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Culture Secretary Lisa Nandy has quit social media platform X , citing an influx of “abuse and misinformation” which is plaguing the site. Nandy, who heads up the Department for Culture, Media and Sport (DCMS), confirmed that the rest of her department will also leave X. DCMS is the primary political authority for UK betting and gambling, overseeing key regulatory decisions and government processes affecting the industry. “I’ve decided to leave this platform and my Department will too,” she wrote. “A platform originally designed for free speech and expression now favours abuse and misinformation over meaningful debate. “It isn’t healthy for our democracy or our communities and I don’t want to support it.”",
+        "dateline": "2026-07-03 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Culture Secretary Lisa Nandy has quit social media platform X , citing an influx of “abuse and misinformation” which is plaguing the site."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nandy, who heads up the Department for Culture, Media and Sport (DCMS), confirmed that the rest of her department will also leave X."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Key UK gambling figure Lisa Nandy removes herself and DCMS team from X",
+            "item": "https://cryptocasinomedia.com/press-releases/key-uk-gambling-figure-lisa-nandy-removes-herself-and-dcms-team-from-x-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-6673008",
+    "slug": "key-uk-gambling-figure-lisa-nandy-removes-herself-and-dcms-team-from-x-2026",
+    "title": "Key UK gambling figure Lisa Nandy removes herself and DCMS team from X",
+    "publishedAt": "2026-07-03T10:09:16Z",
+    "modifiedAt": "2026-07-03T10:09:16Z",
+    "dateline": "2026-07-03 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/07/03/dcms-lisa-nandy-quits-x/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Lisa-Nandy.jpg?v=3",
+    "excerpt": "Culture Secretary Lisa Nandy has quit social media platform X, citing an influx of “abuse and misinformation” which is plaguing the site. Nandy, who heads up the Department for Culture, Media and Sport (DCMS), confirmed that the rest of her department will als",
+    "lede": "Culture Secretary Lisa Nandy has quit social media platform X , citing an influx of “abuse and misinformation” which is plaguing the site.",
+    "body": [
+      "Culture Secretary Lisa Nandy has quit social media platform X , citing an influx of “abuse and misinformation” which is plaguing the site.",
+      "Nandy, who heads up the Department for Culture, Media and Sport (DCMS), confirmed that the rest of her department will also leave X.",
+      "DCMS is the primary political authority for UK betting and gambling, overseeing key regulatory decisions and government processes affecting the industry.",
+      "“I’ve decided to leave this platform and my Department will too,” she wrote.",
+      "“A platform originally designed for free speech and expression now favours abuse and misinformation over meaningful debate.",
+      "“It isn’t healthy for our democracy or our communities and I don’t want to support it.”"
+    ]
+  }
+}

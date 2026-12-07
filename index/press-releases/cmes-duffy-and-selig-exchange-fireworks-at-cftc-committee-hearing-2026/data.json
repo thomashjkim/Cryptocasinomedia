@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cmes-duffy-and-selig-exchange-fireworks-at-cftc-committee-hearing-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cmes-duffy-and-selig-exchange-fireworks-at-cftc-committee-hearing-2026/data.json",
+  "title": "CME’s Duffy and Selig exchange fireworks at CFTC committee hearing — CryptoCasinoMedia",
+  "description": "A hearing meant to assist the CFTC in formulating a prediction market roadmap was marred by several tense encounters.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/iac-cftc-selig-screenshot.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cmes-duffy-and-selig-exchange-fireworks-at-cftc-committee-hearing-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CME’s Duffy and Selig exchange fireworks at CFTC committee hearing",
+        "description": "A hearing meant to assist the CFTC in formulating a prediction market roadmap was marred by several tense encounters.",
+        "datePublished": "2026-08-21T19:34:49Z",
+        "dateModified": "2026-08-21T19:34:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cmes-duffy-and-selig-exchange-fireworks-at-cftc-committee-hearing-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/iac-cftc-selig-screenshot.jpg?v=3",
+          "caption": "CME’s Duffy and Selig exchange fireworks at CFTC committee hearing",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Some of the nation’s most acclaimed executives in the derivatives market waited hours at a prominent conference on Thursday to see fireworks exchanged between clashing factions. As the US Commodity Futures Trading Commission continues the laborious process of crafting regulations on sports event contracts, the agency hosted an advisory committee’s inaugural conference on Thursday afternoon. A massive roundtable inside the CFTC’s Washington, DC headquarters featured the likes of Robinhood CEO Vlad Tenev and Gemini co-founder Tyler Winklevoss, as well as sports betting executives Jason Robins, Matt King and Christian Genetski. For several hours, the CFTC’s Innovation Advisory Committee trudged through some fairly dry topics on crypto asset management and agentic finance. But shortly after a panel on prediction markets began, it took mere minutes for tempers to flare. A preamble from CME Group CEO Terrence Duffy on various forms of market manipulation triggered a contentious exchange with CFTC Chairman Michael Selig. Incensed by a bevy of objectionable contracts that Duffy believes are “susceptible to manipulation”, the veteran executive expressed frustration that the derivatives could tarnish the integrity of the markets. Duffy cited three in particular that he believes are in violation of CFTC Core Principle 3: a contract on the ouster of Venezuela President Nicolas Maduro, a derivative traded by a former teleprompter operator for US President Donald Trump and several sports-related contracts. The principle mandates that Designated Contract Markets (DCMs) only list contracts that are not vulnerable to trading manipulation. Selig, who was sworn in as the 16th CFTC chairman last December, interjected that the products were “not listed” in the US, but instead offshore. The tense interaction highlighted the final panel of the meeting. Without a subsequent meeting scheduled, critical questions remain on if the meeting will lead to meaningful results in the rulemaking process. The aforementioned teleprompter incident received a close dissection on social media, where industry executives were quick to point out that the trade was placed on Kalshi. Gabriel Perez, the longtime teleprompter operator for Trump, is reportedly under investigation for “mention” trades on the president’s remarks. Perez, who allegedly generated more than $100,000 on the contracts, is being probed for trading on insider information regarding Trump’s prepared remarks.",
+        "dateline": "2026-08-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some of the nation’s most acclaimed executives in the derivatives market waited hours at a prominent conference on Thursday to see fireworks exchanged between clashing factions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As the US Commodity Futures Trading Commission continues the laborious process of crafting regulations on sports event contracts, the agency hosted an advisory committee’s inaugural conference on Thursday afternoon. A massive roundtable inside the CFTC’s Washington, DC headquarters featured the likes of Robinhood CEO Vlad Tenev and Gemini co-founder Tyler Winklevoss, as well as sports betting executives Jason Robins, Matt King and Christian Genetski."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CME’s Duffy and Selig exchange fireworks at CFTC committee hearing",
+            "item": "https://cryptocasinomedia.com/press-releases/cmes-duffy-and-selig-exchange-fireworks-at-cftc-committee-hearing-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-79065179",
+    "slug": "cmes-duffy-and-selig-exchange-fireworks-at-cftc-committee-hearing-2026",
+    "title": "CME’s Duffy and Selig exchange fireworks at CFTC committee hearing",
+    "publishedAt": "2026-08-21T19:34:49Z",
+    "modifiedAt": "2026-08-21T19:34:49Z",
+    "dateline": "2026-08-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-82126/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/iac-cftc-selig-screenshot.jpg?v=3",
+    "excerpt": "A hearing meant to assist the CFTC in formulating a prediction market roadmap was marred by several tense encounters.",
+    "lede": "Some of the nation’s most acclaimed executives in the derivatives market waited hours at a prominent conference on Thursday to see fireworks exchanged between clashing factions.",
+    "body": [
+      "Some of the nation’s most acclaimed executives in the derivatives market waited hours at a prominent conference on Thursday to see fireworks exchanged between clashing factions.",
+      "As the US Commodity Futures Trading Commission continues the laborious process of crafting regulations on sports event contracts, the agency hosted an advisory committee’s inaugural conference on Thursday afternoon. A massive roundtable inside the CFTC’s Washington, DC headquarters featured the likes of Robinhood CEO Vlad Tenev and Gemini co-founder Tyler Winklevoss, as well as sports betting executives Jason Robins, Matt King and Christian Genetski.",
+      "For several hours, the CFTC’s Innovation Advisory Committee trudged through some fairly dry topics on crypto asset management and agentic finance. But shortly after a panel on prediction markets began, it took mere minutes for tempers to flare. A preamble from CME Group CEO Terrence Duffy on various forms of market manipulation triggered a contentious exchange with CFTC Chairman Michael Selig.",
+      "Incensed by a bevy of objectionable contracts that Duffy believes are “susceptible to manipulation”, the veteran executive expressed frustration that the derivatives could tarnish the integrity of the markets. Duffy cited three in particular that he believes are in violation of CFTC Core Principle 3: a contract on the ouster of Venezuela President Nicolas Maduro, a derivative traded by a former teleprompter operator for US President Donald Trump and several sports-related contracts. The principle mandates that Designated Contract Markets (DCMs) only list contracts that are not vulnerable to trading manipulation.",
+      "Selig, who was sworn in as the 16th CFTC chairman last December, interjected that the products were “not listed” in the US, but instead offshore. The tense interaction highlighted the final panel of the meeting. Without a subsequent meeting scheduled, critical questions remain on if the meeting will lead to meaningful results in the rulemaking process.",
+      "The aforementioned teleprompter incident received a close dissection on social media, where industry executives were quick to point out that the trade was placed on Kalshi. Gabriel Perez, the longtime teleprompter operator for Trump, is reportedly under investigation for “mention” trades on the president’s remarks. Perez, who allegedly generated more than $100,000 on the contracts, is being probed for trading on insider information regarding Trump’s prepared remarks."
+    ]
+  }
+}

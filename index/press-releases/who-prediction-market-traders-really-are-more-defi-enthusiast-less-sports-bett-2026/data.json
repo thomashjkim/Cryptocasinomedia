@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/who-prediction-market-traders-really-are-more-defi-enthusiast-less-sports-bett-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/who-prediction-market-traders-really-are-more-defi-enthusiast-less-sports-bett-2026/data.json",
+  "title": "Who Prediction Market Traders Really Are: More DeFi Enthusiast, Less Sports Bettor — CryptoCasinoMedia",
+  "description": "Data contradicts the notion that prediction market traders are just sports gamblers by another name. Ian Baer devised the ELI Report to replace hunches with data-backed conclusions. Sort of like prediction market traders hovering over a new contract. That said",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/kalshi-app-shadowy-player-davide-bonaldo-1200.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/who-prediction-market-traders-really-are-more-defi-enthusiast-less-sports-bett-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Who Prediction Market Traders Really Are: More DeFi Enthusiast, Less Sports Bettor",
+        "description": "Data contradicts the notion that prediction market traders are just sports gamblers by another name. Ian Baer devised the ELI Report to replace hunches with data-backed conclusions. Sort of like prediction market traders hovering over a new contract. That said",
+        "datePublished": "2026-05-15T14:15:53Z",
+        "dateModified": "2026-05-15T14:15:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/who-prediction-market-traders-really-are-more-defi-enthusiast-less-sports-bett-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/kalshi-app-shadowy-player-davide-bonaldo-1200.jpg?v=3",
+          "caption": "Who Prediction Market Traders Really Are: More DeFi Enthusiast, Less Sports Bettor",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Data contradicts the notion that prediction market traders are just sports gamblers by another name . Ian Baer devised the ELI Report to replace hunches with data-backed conclusions. Sort of like prediction market traders hovering over a new contract. That said, Baer still brought some assumptions to a recent attempt to better quantify the ever-expanding customer base of prediction markets in the United States. The data backed up some and tore down others, particularly who these traders actually are. “I sort of envisioned them as a combination of crypto bros and sports gamblers,” Baer told Gambling Insider. “And they’re not quite that. In fact, there’s probably a 40-50% overlap between the sports gambling universe and the prediction market universe. There is a tight alliance between the prediction markets and people who are cryptocurrency enthusiasts. But the big surprise to me was what a separate profession, for lack of a better term, playing and winning in the prediction markets is. It’s very different from gambling.” According to the ELI Report behavioral analysis, 17 million are expected to patronize prediction markets this year, and a large portion of them don’t consider it gambling , despite the reality that the large majority of users lose money on the exchanges. Forty-three percent is less likely than the average American to identify as a gambler. They’re also unlikely to participate in traditional forms of gambling because they dislike the chance element.",
+        "dateline": "2026-05-15 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Data contradicts the notion that prediction market traders are just sports gamblers by another name ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ian Baer devised the ELI Report to replace hunches with data-backed conclusions. Sort of like prediction market traders hovering over a new contract."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Who Prediction Market Traders Really Are: More DeFi Enthusiast, Less Sports Bettor",
+            "item": "https://cryptocasinomedia.com/press-releases/who-prediction-market-traders-really-are-more-defi-enthusiast-less-sports-bett-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-60721301",
+    "slug": "who-prediction-market-traders-really-are-more-defi-enthusiast-less-sports-bett-2026",
+    "title": "Who Prediction Market Traders Really Are: More DeFi Enthusiast, Less Sports Bettor",
+    "publishedAt": "2026-05-15T14:15:53Z",
+    "modifiedAt": "2026-05-15T14:15:53Z",
+    "dateline": "2026-05-15 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/160380/eli-report-prediction-market-traders-defi-enthusiasts-sports-bettors",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/kalshi-app-shadowy-player-davide-bonaldo-1200.jpg?v=3",
+    "excerpt": "Data contradicts the notion that prediction market traders are just sports gamblers by another name. Ian Baer devised the ELI Report to replace hunches with data-backed conclusions. Sort of like prediction market traders hovering over a new contract. That said",
+    "lede": "Data contradicts the notion that prediction market traders are just sports gamblers by another name .",
+    "body": [
+      "Data contradicts the notion that prediction market traders are just sports gamblers by another name .",
+      "Ian Baer devised the ELI Report to replace hunches with data-backed conclusions. Sort of like prediction market traders hovering over a new contract.",
+      "That said, Baer still brought some assumptions to a recent attempt to better quantify the ever-expanding customer base of prediction markets in the United States. The data backed up some and tore down others, particularly who these traders actually are.",
+      "“I sort of envisioned them as a combination of crypto bros and sports gamblers,” Baer told Gambling Insider. “And they’re not quite that. In fact, there’s probably a 40-50% overlap between the sports gambling universe and the prediction market universe.",
+      "There is a tight alliance between the prediction markets and people who are cryptocurrency enthusiasts. But the big surprise to me was what a separate profession, for lack of a better term, playing and winning in the prediction markets is. It’s very different from gambling.”",
+      "According to the ELI Report behavioral analysis, 17 million are expected to patronize prediction markets this year, and a large portion of them don’t consider it gambling , despite the reality that the large majority of users lose money on the exchanges. Forty-three percent is less likely than the average American to identify as a gambler. They’re also unlikely to participate in traditional forms of gambling because they dislike the chance element."
+    ]
+  }
+}

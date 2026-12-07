@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gaming-operators-dodge-feared-40-tax-shock-as-mgd-rises-to-25-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gaming-operators-dodge-feared-40-tax-shock-as-mgd-rises-to-25-2026/data.json",
+  "title": "UK gaming operators dodge feared 40% tax shock as MGD rises to 25% — CryptoCasinoMedia",
+  "description": "The industry has held its breath until now, with original rumours suggesting Healey would raise the MGD by 20%.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/john-healey-chancellor-of-the-exchequer.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gaming-operators-dodge-feared-40-tax-shock-as-mgd-rises-to-25-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK gaming operators dodge feared 40% tax shock as MGD rises to 25%",
+        "description": "The industry has held its breath until now, with original rumours suggesting Healey would raise the MGD by 20%.",
+        "datePublished": "2026-10-28T13:06:23Z",
+        "dateModified": "2026-10-28T13:06:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gaming-operators-dodge-feared-40-tax-shock-as-mgd-rises-to-25-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/john-healey-chancellor-of-the-exchequer.jpg?v=3",
+          "caption": "UK gaming operators dodge feared 40% tax shock as MGD rises to 25%",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "UK Chancellor of the Exchequer John Healey has announced a 5% increase in Machine Games Duty on higher-stakes machines in a move that will likely lead to a cautious sigh of relief within the UK’s gaming sector. The decision offers a welcome reprieve to an industry that had braced for a more aggressive hike, with prior speculation suggesting a staggering 20 percentage point jump to 40%. Speaking at Wednesday’s budget, Healey said that he would be “raising machine games duty from 20% to 25% for higher-stakes machines, while protecting pubs and seaside arcades”. The chancellor claimed that this rise in duty would pay for greater support for high streets, including business rate relief for high street businesses. However, Healey also noted he would “carve out Adult Gaming Centres and vape shops from business rates relief.” A rise of 5% should, therefore, put the industry at ease. But senior leaders are less sure. In a recent trading update, Rank CEO Richard Harris emphasised that “any increase to machine games duty will increase costs, reduce venue viability, lead to venue closures and job losses, reduce tax receipts and halt investment”.",
+        "dateline": "2026-10-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK Chancellor of the Exchequer John Healey has announced a 5% increase in Machine Games Duty on higher-stakes machines in a move that will likely lead to a cautious sigh of relief within the UK’s gaming sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The decision offers a welcome reprieve to an industry that had braced for a more aggressive hike, with prior speculation suggesting a staggering 20 percentage point jump to 40%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK gaming operators dodge feared 40% tax shock as MGD rises to 25%",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gaming-operators-dodge-feared-40-tax-shock-as-mgd-rises-to-25-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-69215923",
+    "slug": "uk-gaming-operators-dodge-feared-40-tax-shock-as-mgd-rises-to-25-2026",
+    "title": "UK gaming operators dodge feared 40% tax shock as MGD rises to 25%",
+    "publishedAt": "2026-10-28T13:06:23Z",
+    "modifiedAt": "2026-10-28T13:06:23Z",
+    "dateline": "2026-10-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/uk-gaming-operators-dodge-feared-40-tax-shock-as-mgd-rises-to-25/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/john-healey-chancellor-of-the-exchequer.jpg?v=3",
+    "excerpt": "The industry has held its breath until now, with original rumours suggesting Healey would raise the MGD by 20%.",
+    "lede": "UK Chancellor of the Exchequer John Healey has announced a 5% increase in Machine Games Duty on higher-stakes machines in a move that will likely lead to a cautious sigh of relief within the UK’s gaming sector.",
+    "body": [
+      "UK Chancellor of the Exchequer John Healey has announced a 5% increase in Machine Games Duty on higher-stakes machines in a move that will likely lead to a cautious sigh of relief within the UK’s gaming sector.",
+      "The decision offers a welcome reprieve to an industry that had braced for a more aggressive hike, with prior speculation suggesting a staggering 20 percentage point jump to 40%.",
+      "Speaking at Wednesday’s budget, Healey said that he would be “raising machine games duty from 20% to 25% for higher-stakes machines, while protecting pubs and seaside arcades”.",
+      "The chancellor claimed that this rise in duty would pay for greater support for high streets, including business rate relief for high street businesses.",
+      "However, Healey also noted he would “carve out Adult Gaming Centres and vape shops from business rates relief.”",
+      "A rise of 5% should, therefore, put the industry at ease. But senior leaders are less sure. In a recent trading update, Rank CEO Richard Harris emphasised that “any increase to machine games duty will increase costs, reduce venue viability, lead to venue closures and job losses, reduce tax receipts and halt investment”."
+    ]
+  }
+}

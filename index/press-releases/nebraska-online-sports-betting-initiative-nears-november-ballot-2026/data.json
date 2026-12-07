@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nebraska-online-sports-betting-initiative-nears-november-ballot-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nebraska-online-sports-betting-initiative-nears-november-ballot-2026/data.json",
+  "title": "Nebraska Online Sports Betting Initiative Nears November Ballot — CryptoCasinoMedia",
+  "description": "Two petitions await verification before Nebraska voters can decide whether to legalize online sports betting this November. Efforts in Nebraska to legalize online sports betting moved a step closer to the November ballot after supporters submitted approximatel",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/nebraska-state-capitol-online-sports-betting-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nebraska-online-sports-betting-initiative-nears-november-ballot-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nebraska Online Sports Betting Initiative Nears November Ballot",
+        "description": "Two petitions await verification before Nebraska voters can decide whether to legalize online sports betting this November. Efforts in Nebraska to legalize online sports betting moved a step closer to the November ballot after supporters submitted approximatel",
+        "datePublished": "2026-07-01T13:45:54Z",
+        "dateModified": "2026-07-01T13:45:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nebraska-online-sports-betting-initiative-nears-november-ballot-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/nebraska-state-capitol-online-sports-betting-.jpg?v=3",
+          "caption": "Nebraska Online Sports Betting Initiative Nears November Ballot",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Two petitions await verification before Nebraska voters can decide whether to legalize online sports betting this November. Efforts in Nebraska to legalize online sports betting moved a step closer to the November ballot after supporters submitted approximately 350,000 signatures across two initiative petitions, comfortably exceeding the thresholds required for certification. According to figures provided by the Nebraska Secretary of State’s Office and reported by Nebraska Public Media , a group called Tax Relief Nebraska submitted more than 201,000 signatures for a proposed constitutional amendment authorizing online sports betting and another 146,000 signatures for companion legislation establishing the regulatory framework. The signature totals are well above the required thresholds. The group needed approximately 126,000 valid signatures for the constitutional amendment and about 88,000 for the statutory initiative. County election officials will now verify the signatures. Then, Secretary of State Robert Evnen will determine whether the measures qualify for the November ballot. The constitutional amendment would legalize online sports betting. Meanwhile, the companion legislation would establish the regulatory framework governing online sports betting in the state. Nebraska currently allows sports betting only in person at its licensed racetrack casinos. Under the proposal, each authorized gaming operator could partner with up to two online sportsbook platforms, with all mobile bets processed through servers located in Nebraska. There are five licensed retail sportsbook operators currently in Nebraska, meaning the proposal would allow up to 10 online sports betting platforms.",
+        "dateline": "2026-07-01 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two petitions await verification before Nebraska voters can decide whether to legalize online sports betting this November."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Efforts in Nebraska to legalize online sports betting moved a step closer to the November ballot after supporters submitted approximately 350,000 signatures across two initiative petitions, comfortably exceeding the thresholds required for certification."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nebraska Online Sports Betting Initiative Nears November Ballot",
+            "item": "https://cryptocasinomedia.com/press-releases/nebraska-online-sports-betting-initiative-nears-november-ballot-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59242998",
+    "slug": "nebraska-online-sports-betting-initiative-nears-november-ballot-2026",
+    "title": "Nebraska Online Sports Betting Initiative Nears November Ballot",
+    "publishedAt": "2026-07-01T13:45:54Z",
+    "modifiedAt": "2026-07-01T13:45:54Z",
+    "dateline": "2026-07-01 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/169445/nebraska-online-sports-betting-ballot-initiative-signatures",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/nebraska-state-capitol-online-sports-betting-.jpg?v=3",
+    "excerpt": "Two petitions await verification before Nebraska voters can decide whether to legalize online sports betting this November. Efforts in Nebraska to legalize online sports betting moved a step closer to the November ballot after supporters submitted approximatel",
+    "lede": "Two petitions await verification before Nebraska voters can decide whether to legalize online sports betting this November.",
+    "body": [
+      "Two petitions await verification before Nebraska voters can decide whether to legalize online sports betting this November.",
+      "Efforts in Nebraska to legalize online sports betting moved a step closer to the November ballot after supporters submitted approximately 350,000 signatures across two initiative petitions, comfortably exceeding the thresholds required for certification.",
+      "According to figures provided by the Nebraska Secretary of State’s Office and reported by Nebraska Public Media , a group called Tax Relief Nebraska submitted more than 201,000 signatures for a proposed constitutional amendment authorizing online sports betting and another 146,000 signatures for companion legislation establishing the regulatory framework.",
+      "The signature totals are well above the required thresholds. The group needed approximately 126,000 valid signatures for the constitutional amendment and about 88,000 for the statutory initiative. County election officials will now verify the signatures. Then, Secretary of State Robert Evnen will determine whether the measures qualify for the November ballot.",
+      "The constitutional amendment would legalize online sports betting. Meanwhile, the companion legislation would establish the regulatory framework governing online sports betting in the state. Nebraska currently allows sports betting only in person at its licensed racetrack casinos.",
+      "Under the proposal, each authorized gaming operator could partner with up to two online sportsbook platforms, with all mobile bets processed through servers located in Nebraska. There are five licensed retail sportsbook operators currently in Nebraska, meaning the proposal would allow up to 10 online sports betting platforms."
+    ]
+  }
+}

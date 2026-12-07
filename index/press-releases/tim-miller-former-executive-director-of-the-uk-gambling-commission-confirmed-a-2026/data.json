@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tim-miller-former-executive-director-of-the-uk-gambling-commission-confirmed-a-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tim-miller-former-executive-director-of-the-uk-gambling-commission-confirmed-a-2026/data.json",
+  "title": "Tim Miller, former executive director of the UK Gambling Commission, confirmed as keynote speaker for Regulating the Game 2027 — CryptoCasinoMedia",
+  "description": "Singapore’s Gambling Regulatory Authority, New Zealand’s Department of Internal Affairs, AUSTRAC and ACMA also confirmed for the 2027 speaker programme.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Regulating-the-Game-Tim-Miller.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tim-miller-former-executive-director-of-the-uk-gambling-commission-confirmed-a-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tim Miller, former executive director of the UK Gambling Commission, confirmed as keynote speaker for Regulating the Game 2027",
+        "description": "Singapore’s Gambling Regulatory Authority, New Zealand’s Department of Internal Affairs, AUSTRAC and ACMA also confirmed for the 2027 speaker programme.",
+        "datePublished": "2026-09-23T11:36:43Z",
+        "dateModified": "2026-09-23T11:36:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tim-miller-former-executive-director-of-the-uk-gambling-commission-confirmed-a-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Regulating-the-Game-Tim-Miller.jpg?v=3",
+          "caption": "Tim Miller, former executive director of the UK Gambling Commission, confirmed as keynote speaker for Regulating the Game 2027",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Singapore’s Gambling Regulatory Authority, New Zealand’s Department of Internal Affairs, AUSTRAC and ACMA also confirmed for the 2027 speaker programme. Press release.- Regulating the Game has confirmed Tim Miller as a keynote speaker for the seventh edition of the conference, to be held from Monday 8 to Wednesday, March 10, 2027, at the Sofitel Sydney Wentworth. Mr Miller will also serve as a Conference Chair, stewarding one day of the three-day programme, and joins the independent judging panel for the 2027 RTG Global Awards . He is joined on the 2027 speaker programme by Daniel Tan , chief executive of Singapore’s Gambling Regulatory Authority; Paul James , secretary for internal affairs and chief executive of the Department of Internal Affairs Te Tari Taiwhenua; Brendan Thomas , chief executive officer of AUSTRAC; and Carolyn Lidgerwood , authority member of the Australian Communications and Media Authority. Tim Miller spent a decade in senior leadership at the UK Gambling Commission, serving as executive director with oversight of one of the world’s largest and most complex regulated gambling markets. He played a central role in delivering the most significant reform of the United Kingdom’s gambling regulatory framework in a generation, following the government’s review of the Gambling Act. It is a body of work few practitioners can match, undertaken under sustained public, parliamentary and media scrutiny, and it is the experience he brings to Sydney. During his tenure he led the creation of the Gambling Survey for Great Britain, now one of the largest and most comprehensive gambling participation and prevalence studies of its kind globally, and spearheaded development of the first National Strategy to Reduce Gambling Harms, establishing a coordinated, cross-sector framework for harm prevention and reduction. Internationally, he has advised governments and regulators across multiple jurisdictions on regulatory policy, market design and reform, served on the board of the Gambling Regulators European Forum, contributed to model internet gaming legislation with the US National Council of Legislators from Gaming States, and was a member of the UK government’s Illegal Gambling Task Force. He is now Founder and Managing Director of GamReg Consulting, an independent advisory firm that draws on deep regulatory expertise to support the development of trusted, effective and well regulated gambling markets worldwide. Mr Miller’s keynote, Turning tension to trust: reimagining the regulator/operator relationship , will examine the working relationship between regulators and licensees and make the case for putting it on a different footing. Drawing on his time as a regulator, he will identify where the tension between the two comes from and why it damages the interests of both. He will then turn to the illegal market as a shared adversary that brings an alignment of interests and opens the way to a different relationship, before setting out the blueprint for a New Collaboration Model and a call to action.",
+        "dateline": "2026-09-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Singapore’s Gambling Regulatory Authority, New Zealand’s Department of Internal Affairs, AUSTRAC and ACMA also confirmed for the 2027 speaker programme."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Regulating the Game has confirmed Tim Miller as a keynote speaker for the seventh edition of the conference, to be held from Monday 8 to Wednesday, March 10, 2027, at the Sofitel Sydney Wentworth. Mr Miller will also serve as a Conference Chair, stewarding one day of the three-day programme, and joins the independent judging panel for the 2027 RTG Global Awards . He is joined on the 2027 speaker programme by Daniel Tan , chief executive of Singapore’s Gambling Regulatory Authority; Paul James , secretary for internal affairs and chief executive of the Department of Internal Affairs Te Tari Taiwhenua; Brendan Thomas , chief executive officer of AUSTRAC; and Carolyn Lidgerwood , authority member of the Australian Communications and Media Authority."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tim Miller, former executive director of the UK Gambling Commission, confirmed as keynote speaker for Regulating the Game 2027",
+            "item": "https://cryptocasinomedia.com/press-releases/tim-miller-former-executive-director-of-the-uk-gambling-commission-confirmed-a-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3630334",
+    "slug": "tim-miller-former-executive-director-of-the-uk-gambling-commission-confirmed-a-2026",
+    "title": "Tim Miller, former executive director of the UK Gambling Commission, confirmed as keynote speaker for Regulating the Game 2027",
+    "publishedAt": "2026-09-23T11:36:43Z",
+    "modifiedAt": "2026-09-23T11:36:43Z",
+    "dateline": "2026-09-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/tim-miller-former-executive-director-of-the-uk-gambling-commission-confirmed-as-keynote-speaker-for-regulating-the-game-2027",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Regulating-the-Game-Tim-Miller.jpg?v=3",
+    "excerpt": "Singapore’s Gambling Regulatory Authority, New Zealand’s Department of Internal Affairs, AUSTRAC and ACMA also confirmed for the 2027 speaker programme.",
+    "lede": "Singapore’s Gambling Regulatory Authority, New Zealand’s Department of Internal Affairs, AUSTRAC and ACMA also confirmed for the 2027 speaker programme.",
+    "body": [
+      "Singapore’s Gambling Regulatory Authority, New Zealand’s Department of Internal Affairs, AUSTRAC and ACMA also confirmed for the 2027 speaker programme.",
+      "Press release.- Regulating the Game has confirmed Tim Miller as a keynote speaker for the seventh edition of the conference, to be held from Monday 8 to Wednesday, March 10, 2027, at the Sofitel Sydney Wentworth. Mr Miller will also serve as a Conference Chair, stewarding one day of the three-day programme, and joins the independent judging panel for the 2027 RTG Global Awards . He is joined on the 2027 speaker programme by Daniel Tan , chief executive of Singapore’s Gambling Regulatory Authority; Paul James , secretary for internal affairs and chief executive of the Department of Internal Affairs Te Tari Taiwhenua; Brendan Thomas , chief executive officer of AUSTRAC; and Carolyn Lidgerwood , authority member of the Australian Communications and Media Authority.",
+      "Tim Miller spent a decade in senior leadership at the UK Gambling Commission, serving as executive director with oversight of one of the world’s largest and most complex regulated gambling markets. He played a central role in delivering the most significant reform of the United Kingdom’s gambling regulatory framework in a generation, following the government’s review of the Gambling Act. It is a body of work few practitioners can match, undertaken under sustained public, parliamentary and media scrutiny, and it is the experience he brings to Sydney.",
+      "During his tenure he led the creation of the Gambling Survey for Great Britain, now one of the largest and most comprehensive gambling participation and prevalence studies of its kind globally, and spearheaded development of the first National Strategy to Reduce Gambling Harms, establishing a coordinated, cross-sector framework for harm prevention and reduction. Internationally, he has advised governments and regulators across multiple jurisdictions on regulatory policy, market design and reform, served on the board of the Gambling Regulators European Forum, contributed to model internet gaming legislation with the US National Council of Legislators from Gaming States, and was a member of the UK government’s Illegal Gambling Task Force. He is now Founder and Managing Director of GamReg Consulting, an independent advisory firm that draws on deep regulatory expertise to support the development of trusted, effective and well regulated gambling markets worldwide.",
+      "Mr Miller’s keynote, Turning tension to trust: reimagining the regulator/operator relationship , will examine the working relationship between regulators and licensees and make the case for putting it on a different footing.",
+      "Drawing on his time as a regulator, he will identify where the tension between the two comes from and why it damages the interests of both. He will then turn to the illegal market as a shared adversary that brings an alignment of interests and opens the way to a different relationship, before setting out the blueprint for a New Collaboration Model and a call to action."
+    ]
+  }
+}

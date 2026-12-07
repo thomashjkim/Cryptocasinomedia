@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/data.json",
+  "title": "Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations — CryptoCasinoMedia",
+  "description": "Penn Entertainment’s new Illinois casino, Hollywood, made $17.4 million in revenue in its first month of operation. The casino in Aurora is built on a 77,000-square-meter plot in the north of the city near Interstate 88. It features over 50 live table games. U",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/Illinois-Hollywood-Casino-Aurora-Rakes-in-Over-17M-in-First-Month-of-Operations.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations",
+        "description": "Penn Entertainment’s new Illinois casino, Hollywood, made $17.4 million in revenue in its first month of operation. The casino in Aurora is built on a 77,000-square-meter plot in the north of the city near Interstate 88. It features over 50 live table games. U",
+        "datePublished": "2026-08-10T14:39:26Z",
+        "dateModified": "2026-08-10T14:39:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/Illinois-Hollywood-Casino-Aurora-Rakes-in-Over-17M-in-First-Month-of-Operations.jpg?v=3",
+          "caption": "Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Penn Entertainment’s new Illinois casino, Hollywood, made $17.4 million in revenue in its first month of operation. The casino in Aurora is built on a 77,000-square-meter plot in the north of the city near Interstate 88. It features over 50 live table games. Unlike its floating riverboat predecessor, the Hollywood has a hotel. And this, says Penn, is helping drive up spending among wealthy patrons. “We are seeing really strong demand from VIP segment customers,” said the Penn CEO and President Jay Snowden during a quarterly earnings call . “We’re seeing much higher play when they visit us now because they’re staying in the hotel. We’re seeing an uplift of over 20% when they stay in the hotel from what their worth was previously at the old facility.” Since opening at the end of June, the casino has already welcomed 156,000 visitors, per the Illinois Gaming Board , as reported by the Chicago Tribune . Snowden added that business at Hollywood has “almost essentially doubled in the first full month.”",
+        "dateline": "2026-08-10 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Penn Entertainment’s new Illinois casino, Hollywood, made $17.4 million in revenue in its first month of operation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The casino in Aurora is built on a 77,000-square-meter plot in the north of the city near Interstate 88. It features over 50 live table games."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations",
+            "item": "https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97991359",
+    "slug": "illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026",
+    "title": "Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations",
+    "publishedAt": "2026-08-10T14:39:26Z",
+    "modifiedAt": "2026-08-10T14:39:26Z",
+    "dateline": "2026-08-10 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/10/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operations/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/Illinois-Hollywood-Casino-Aurora-Rakes-in-Over-17M-in-First-Month-of-Operations.jpg?v=3",
+    "excerpt": "Penn Entertainment’s new Illinois casino, Hollywood, made $17.4 million in revenue in its first month of operation. The casino in Aurora is built on a 77,000-square-meter plot in the north of the city near Interstate 88. It features over 50 live table games. U",
+    "lede": "Penn Entertainment’s new Illinois casino, Hollywood, made $17.4 million in revenue in its first month of operation.",
+    "body": [
+      "Penn Entertainment’s new Illinois casino, Hollywood, made $17.4 million in revenue in its first month of operation.",
+      "The casino in Aurora is built on a 77,000-square-meter plot in the north of the city near Interstate 88. It features over 50 live table games.",
+      "Unlike its floating riverboat predecessor, the Hollywood has a hotel. And this, says Penn, is helping drive up spending among wealthy patrons.",
+      "“We are seeing really strong demand from VIP segment customers,” said the Penn CEO and President Jay Snowden during a quarterly earnings call . “We’re seeing much higher play when they visit us now because they’re staying in the hotel. We’re seeing an uplift of over 20% when they stay in the hotel from what their worth was previously at the old facility.”",
+      "Since opening at the end of June, the casino has already welcomed 156,000 visitors, per the Illinois Gaming Board , as reported by the Chicago Tribune .",
+      "Snowden added that business at Hollywood has “almost essentially doubled in the first full month.”"
+    ]
+  }
+}

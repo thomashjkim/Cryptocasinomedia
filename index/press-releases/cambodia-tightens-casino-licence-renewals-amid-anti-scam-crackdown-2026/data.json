@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cambodia-tightens-casino-licence-renewals-amid-anti-scam-crackdown-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cambodia-tightens-casino-licence-renewals-amid-anti-scam-crackdown-2026/data.json",
+  "title": "Cambodia tightens casino licence renewals amid anti-scam crackdown — CryptoCasinoMedia",
+  "description": "Cambodia moves to formalise casino licence renewal standards as its anti-scam crackdown shows no signs of slowing.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/cambodia-pnom-penh-blue-sky.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cambodia-tightens-casino-licence-renewals-amid-anti-scam-crackdown-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cambodia tightens casino licence renewals amid anti-scam crackdown",
+        "description": "Cambodia moves to formalise casino licence renewal standards as its anti-scam crackdown shows no signs of slowing.",
+        "datePublished": "2026-09-07T10:48:03Z",
+        "dateModified": "2026-09-07T10:48:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cambodia-tightens-casino-licence-renewals-amid-anti-scam-crackdown-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/cambodia-pnom-penh-blue-sky.jpg?v=3",
+          "caption": "Cambodia tightens casino licence renewals amid anti-scam crackdown",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Cambodia’s gambling regulatory authority, the Commercial Gambling Management Commission of Cambodia (CGMC), is advancing plans to introduce a formal suitability screening process for casino licence renewals. The CGMC reviewed a draft of the new evaluation framework during a meeting chaired by Secretary General Yeth Vinel on 4 September. The proposed “integrity and quality” framework aims to establish minimum conditions that operators must meet to maintain or obtain a licence, signalling a strengthening of oversight in the sector. The details of the scoring criteria and an official implementation date remain unpublished. The timing of regulatory tightening coincides with a vigorous government campaign against scams and illicit financial activities linked to casinos. According to Khmer Times , the Cambodian government has announced a landmark decision to suspend all online gambling activities at its casinos starting October 2026. The move aims to clean up the gaming sector by cutting ties between casinos, cyber-fraud operations and untraceable money flows. Deputy Prime Minister and Minister of Interior Sar Sokha warned that any casino found breaching the suspension after it takes effect risks licence revocation and further legal consequences.",
+        "dateline": "2026-09-07 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cambodia’s gambling regulatory authority, the Commercial Gambling Management Commission of Cambodia (CGMC), is advancing plans to introduce a formal suitability screening process for casino licence renewals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CGMC reviewed a draft of the new evaluation framework during a meeting chaired by Secretary General Yeth Vinel on 4 September."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cambodia tightens casino licence renewals amid anti-scam crackdown",
+            "item": "https://cryptocasinomedia.com/press-releases/cambodia-tightens-casino-licence-renewals-amid-anti-scam-crackdown-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-32697530",
+    "slug": "cambodia-tightens-casino-licence-renewals-amid-anti-scam-crackdown-2026",
+    "title": "Cambodia tightens casino licence renewals amid anti-scam crackdown",
+    "publishedAt": "2026-09-07T10:48:03Z",
+    "modifiedAt": "2026-09-07T10:48:03Z",
+    "dateline": "2026-09-07 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/cambodia-tightens-casino-licence-renewals-anti-scam-crackdown/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/cambodia-pnom-penh-blue-sky.jpg?v=3",
+    "excerpt": "Cambodia moves to formalise casino licence renewal standards as its anti-scam crackdown shows no signs of slowing.",
+    "lede": "Cambodia’s gambling regulatory authority, the Commercial Gambling Management Commission of Cambodia (CGMC), is advancing plans to introduce a formal suitability screening process for casino licence renewals.",
+    "body": [
+      "Cambodia’s gambling regulatory authority, the Commercial Gambling Management Commission of Cambodia (CGMC), is advancing plans to introduce a formal suitability screening process for casino licence renewals.",
+      "The CGMC reviewed a draft of the new evaluation framework during a meeting chaired by Secretary General Yeth Vinel on 4 September.",
+      "The proposed “integrity and quality” framework aims to establish minimum conditions that operators must meet to maintain or obtain a licence, signalling a strengthening of oversight in the sector. The details of the scoring criteria and an official implementation date remain unpublished.",
+      "The timing of regulatory tightening coincides with a vigorous government campaign against scams and illicit financial activities linked to casinos.",
+      "According to Khmer Times , the Cambodian government has announced a landmark decision to suspend all online gambling activities at its casinos starting October 2026.",
+      "The move aims to clean up the gaming sector by cutting ties between casinos, cyber-fraud operations and untraceable money flows. Deputy Prime Minister and Minister of Interior Sar Sokha warned that any casino found breaching the suspension after it takes effect risks licence revocation and further legal consequences."
+    ]
+  }
+}

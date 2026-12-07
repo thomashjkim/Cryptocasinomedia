@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/data.json",
+  "title": "Palms Merkur Casino named Official Badge Sponsor for BEGE Expo 2026 — CryptoCasinoMedia",
+  "description": "The event will be held on November 25–26 at the Inter Expo Centre in Sofia.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/BEGEPalms-Merkur-Casino.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Palms Merkur Casino named Official Badge Sponsor for BEGE Expo 2026",
+        "description": "The event will be held on November 25–26 at the Inter Expo Centre in Sofia.",
+        "datePublished": "2026-09-02T11:49:03Z",
+        "dateModified": "2026-09-02T11:49:03Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/BEGEPalms-Merkur-Casino.jpg?v=3",
+          "caption": "Palms Merkur Casino named Official Badge Sponsor for BEGE Expo 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The event will be held on November 25–26 at the Inter Expo Centre in Sofia. Press release.- BEGE Expo , a Balkans’ leading trade exhibition for the gaming and entertainment industry, has officially announced Palms Merkur Casino as the Official Badge Sponsor for its upcoming 2026 edition. The strategic partnership unites two premier industry forces, further strengthening BEGE Expo’s role as the central hub for gaming professionals, decision-makers, and innovators across the region. Scheduled for November 25–26 at the Inter Expo Centre in Sofia , BEGE Expo 2026 will bring together commercial operators, technology providers, and market leaders to foster commercial partnerships, explore emerging technologies, and drive industry growth. As Official Badge Sponsor, Palms Merkur Casino will maintain high-visibility branding throughout the two-day event, welcoming international delegates, exhibitors, and industry stakeholders.",
+        "dateline": "2026-09-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The event will be held on November 25–26 at the Inter Expo Centre in Sofia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BEGE Expo , a Balkans’ leading trade exhibition for the gaming and entertainment industry, has officially announced Palms Merkur Casino as the Official Badge Sponsor for its upcoming 2026 edition."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Palms Merkur Casino named Official Badge Sponsor for BEGE Expo 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96378804",
+    "slug": "palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026",
+    "title": "Palms Merkur Casino named Official Badge Sponsor for BEGE Expo 2026",
+    "publishedAt": "2026-09-02T11:49:03Z",
+    "modifiedAt": "2026-09-02T11:49:03Z",
+    "dateline": "2026-09-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/BEGEPalms-Merkur-Casino.jpg?v=3",
+    "excerpt": "The event will be held on November 25–26 at the Inter Expo Centre in Sofia.",
+    "lede": "The event will be held on November 25–26 at the Inter Expo Centre in Sofia.",
+    "body": [
+      "The event will be held on November 25–26 at the Inter Expo Centre in Sofia.",
+      "Press release.- BEGE Expo , a Balkans’ leading trade exhibition for the gaming and entertainment industry, has officially announced Palms Merkur Casino as the Official Badge Sponsor for its upcoming 2026 edition.",
+      "The strategic partnership unites two premier industry forces, further strengthening BEGE Expo’s role as the central hub for gaming professionals, decision-makers, and innovators across the region.",
+      "Scheduled for November 25–26 at the Inter Expo Centre in Sofia , BEGE Expo 2026 will bring together commercial operators, technology providers, and market leaders to foster commercial partnerships, explore emerging technologies, and drive industry growth.",
+      "As Official Badge Sponsor, Palms Merkur Casino will maintain high-visibility branding throughout the two-day event, welcoming international delegates, exhibitors, and industry stakeholders."
+    ]
+  }
+}

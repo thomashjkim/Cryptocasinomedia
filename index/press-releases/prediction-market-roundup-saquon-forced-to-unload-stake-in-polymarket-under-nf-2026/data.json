@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-saquon-forced-to-unload-stake-in-polymarket-under-nf-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-saquon-forced-to-unload-stake-in-polymarket-under-nf-2026/data.json",
+  "title": "Prediction market roundup: Saquon forced to unload stake in Polymarket under NFL rules — CryptoCasinoMedia",
+  "description": "The week includes a decision by the Philadelphia Eagles’ running back to divest his stake in Polymarket, as well as criminal charges filed by Utah against Kalshi CEO Mansour.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/jags-saquon-hurdle.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-saquon-forced-to-unload-stake-in-polymarket-under-nf-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: Saquon forced to unload stake in Polymarket under NFL rules",
+        "description": "The week includes a decision by the Philadelphia Eagles’ running back to divest his stake in Polymarket, as well as criminal charges filed by Utah against Kalshi CEO Mansour.",
+        "datePublished": "2026-10-30T20:12:19Z",
+        "dateModified": "2026-10-30T20:12:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-saquon-forced-to-unload-stake-in-polymarket-under-nf-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/jags-saquon-hurdle.jpg?v=3",
+          "caption": "Prediction market roundup: Saquon forced to unload stake in Polymarket under NFL rules",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Last month, LeBron James inked a landmark deal with Polymarket, jumping to the prediction market operator after the expiration of his multi-year contract with DraftKings. James, the NBA’s all-time leading scorer, signed with Polymarket weeks before appearing in his first regular-season game with the Philadelphia 76ers. With the signing, James joined Eli Manning, Derek Jeter and Spike Lee among a contingent of celebrities who have endorsed Polymarket. But unlike James, another major athlete in the City of Brotherly Love has cut ties with the company. Earlier this week, Philadelphia Eagles running back Saquon Barkley told Front Office Sports that he has divested his investment with Polymarket. Barkley, a three-time Pro Bowler, explained in an interview that he received guidance from the NFL to unload the undisclosed investment. As the NFL continues to oppose proposed rules from the US Commodity Futures Trading Commission on sports event contracts, Barkley indicated that the new guidelines came from the league ahead of the regular season. “I was in it before, but no bueno,” Barkley told Front Office Sports. While the NFL does not appear close to reaching a partnership with a prediction market, the NBA signed a comprehensive Memorandum of Understanding with the CFTC this week. In establishing a framework for event contracts on the NBA, the league designated Kalshi and Polymarket as preferred prediction market partners. The NBA also gained veto power to prohibit certain contracts the league deems objectionable. Over the last year, Kalshi has faced litigation from more than a dozen states as federal circuit courts remain split on whether sports event contracts qualify as swaps.",
+        "dateline": "2026-10-30 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          },
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last month, LeBron James inked a landmark deal with Polymarket, jumping to the prediction market operator after the expiration of his multi-year contract with DraftKings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "James, the NBA’s all-time leading scorer, signed with Polymarket weeks before appearing in his first regular-season game with the Philadelphia 76ers. With the signing, James joined Eli Manning, Derek Jeter and Spike Lee among a contingent of celebrities who have endorsed Polymarket. But unlike James, another major athlete in the City of Brotherly Love has cut ties with the company."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: Saquon forced to unload stake in Polymarket under NFL rules",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-saquon-forced-to-unload-stake-in-polymarket-under-nf-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50844842",
+    "slug": "prediction-market-roundup-saquon-forced-to-unload-stake-in-polymarket-under-nf-2026",
+    "title": "Prediction market roundup: Saquon forced to unload stake in Polymarket under NFL rules",
+    "publishedAt": "2026-10-30T20:12:19Z",
+    "modifiedAt": "2026-10-30T20:12:19Z",
+    "dateline": "2026-10-30 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-103026/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/jags-saquon-hurdle.jpg?v=3",
+    "excerpt": "The week includes a decision by the Philadelphia Eagles’ running back to divest his stake in Polymarket, as well as criminal charges filed by Utah against Kalshi CEO Mansour.",
+    "lede": "Last month, LeBron James inked a landmark deal with Polymarket, jumping to the prediction market operator after the expiration of his multi-year contract with DraftKings.",
+    "body": [
+      "Last month, LeBron James inked a landmark deal with Polymarket, jumping to the prediction market operator after the expiration of his multi-year contract with DraftKings.",
+      "James, the NBA’s all-time leading scorer, signed with Polymarket weeks before appearing in his first regular-season game with the Philadelphia 76ers. With the signing, James joined Eli Manning, Derek Jeter and Spike Lee among a contingent of celebrities who have endorsed Polymarket. But unlike James, another major athlete in the City of Brotherly Love has cut ties with the company.",
+      "Earlier this week, Philadelphia Eagles running back Saquon Barkley told Front Office Sports that he has divested his investment with Polymarket. Barkley, a three-time Pro Bowler, explained in an interview that he received guidance from the NFL to unload the undisclosed investment. As the NFL continues to oppose proposed rules from the US Commodity Futures Trading Commission on sports event contracts, Barkley indicated that the new guidelines came from the league ahead of the regular season.",
+      "“I was in it before, but no bueno,” Barkley told Front Office Sports.",
+      "While the NFL does not appear close to reaching a partnership with a prediction market, the NBA signed a comprehensive Memorandum of Understanding with the CFTC this week. In establishing a framework for event contracts on the NBA, the league designated Kalshi and Polymarket as preferred prediction market partners. The NBA also gained veto power to prohibit certain contracts the league deems objectionable.",
+      "Over the last year, Kalshi has faced litigation from more than a dozen states as federal circuit courts remain split on whether sports event contracts qualify as swaps."
+    ]
+  }
+}

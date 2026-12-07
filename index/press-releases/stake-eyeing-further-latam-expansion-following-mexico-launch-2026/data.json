@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/stake-eyeing-further-latam-expansion-following-mexico-launch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/stake-eyeing-further-latam-expansion-following-mexico-launch-2026/data.json",
+  "title": "Stake eyeing further LatAm expansion following Mexico launch — CryptoCasinoMedia",
+  "description": "LatAm general manager Diana Otalora says Mexico’s sports culture and digital growth made it an obvious expansion target for Stake.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/diana-otalora-image.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/stake-eyeing-further-latam-expansion-following-mexico-launch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Stake eyeing further LatAm expansion following Mexico launch",
+        "description": "LatAm general manager Diana Otalora says Mexico’s sports culture and digital growth made it an obvious expansion target for Stake.",
+        "datePublished": "2026-05-14T10:35:41Z",
+        "dateModified": "2026-05-14T10:35:41Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/stake-eyeing-further-latam-expansion-following-mexico-launch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/diana-otalora-image.png?v=3",
+          "caption": "Stake eyeing further LatAm expansion following Mexico launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Stake’s LatAm General Manager Diana Otalora says the company’s launch in Mexico ahead of the World Cup fits into the company’s long-term vision in the region, with further expansion opportunities being monitored. Stake launched in Mexico earlier this month, operating as an agent under the intermediary Uno Capali’s licence agreement with the nation’s gambling regulator SEGOB. The operator already holds licences in three other LatAm markets, having launched in both Colombia , Peru and Brazil since 2023. With its Mexico operations now up and running, Otalora hints at further expansion as regulation evolves across LatAm, in an interview with iGB. “LatAm is a strategic priority for us and there are other markets we’re actively monitoring,” Otalora tells iGB. “Stake is committed to redefining entertainment at scale – and that means bringing our product to more players.” Stake is adopting a localised approach in each of its four regulated markets in LatAm, a necessary strategy given the cultural diversity across the continent.",
+        "dateline": "2026-05-14 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stake’s LatAm General Manager Diana Otalora says the company’s launch in Mexico ahead of the World Cup fits into the company’s long-term vision in the region, with further expansion opportunities being monitored."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stake launched in Mexico earlier this month, operating as an agent under the intermediary Uno Capali’s licence agreement with the nation’s gambling regulator SEGOB."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Stake eyeing further LatAm expansion following Mexico launch",
+            "item": "https://cryptocasinomedia.com/press-releases/stake-eyeing-further-latam-expansion-following-mexico-launch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82391449",
+    "slug": "stake-eyeing-further-latam-expansion-following-mexico-launch-2026",
+    "title": "Stake eyeing further LatAm expansion following Mexico launch",
+    "publishedAt": "2026-05-14T10:35:41Z",
+    "modifiedAt": "2026-05-14T10:35:41Z",
+    "dateline": "2026-05-14 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/stake-eyeing-latam-expansion-mexico-launch/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/diana-otalora-image.png?v=3",
+    "excerpt": "LatAm general manager Diana Otalora says Mexico’s sports culture and digital growth made it an obvious expansion target for Stake.",
+    "lede": "Stake’s LatAm General Manager Diana Otalora says the company’s launch in Mexico ahead of the World Cup fits into the company’s long-term vision in the region, with further expansion opportunities being monitored.",
+    "body": [
+      "Stake’s LatAm General Manager Diana Otalora says the company’s launch in Mexico ahead of the World Cup fits into the company’s long-term vision in the region, with further expansion opportunities being monitored.",
+      "Stake launched in Mexico earlier this month, operating as an agent under the intermediary Uno Capali’s licence agreement with the nation’s gambling regulator SEGOB.",
+      "The operator already holds licences in three other LatAm markets, having launched in both Colombia , Peru and Brazil since 2023.",
+      "With its Mexico operations now up and running, Otalora hints at further expansion as regulation evolves across LatAm, in an interview with iGB.",
+      "“LatAm is a strategic priority for us and there are other markets we’re actively monitoring,” Otalora tells iGB. “Stake is committed to redefining entertainment at scale – and that means bringing our product to more players.”",
+      "Stake is adopting a localised approach in each of its four regulated markets in LatAm, a necessary strategy given the cultural diversity across the continent."
+    ]
+  }
+}

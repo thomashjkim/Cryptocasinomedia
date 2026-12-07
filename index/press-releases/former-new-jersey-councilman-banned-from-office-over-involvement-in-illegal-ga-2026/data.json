@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/former-new-jersey-councilman-banned-from-office-over-involvement-in-illegal-ga-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-new-jersey-councilman-banned-from-office-over-involvement-in-illegal-ga-2026/data.json",
+  "title": "Former New Jersey councilman banned from office over involvement in illegal gambling — CryptoCasinoMedia",
+  "description": "Anand Shah could face up to 10 years in prison.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/08/7ab9d3aa-a708-4c1f-a41a-d1107fa6dcc9.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/former-new-jersey-councilman-banned-from-office-over-involvement-in-illegal-ga-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Former New Jersey councilman banned from office over involvement in illegal gambling",
+        "description": "Anand Shah could face up to 10 years in prison.",
+        "datePublished": "2026-08-31T14:36:56Z",
+        "dateModified": "2026-08-31T14:36:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/former-new-jersey-councilman-banned-from-office-over-involvement-in-illegal-ga-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/08/7ab9d3aa-a708-4c1f-a41a-d1107fa6dcc9.jpg?v=3",
+          "caption": "Former New Jersey councilman banned from office over involvement in illegal gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Anand Shah could face up to 10 years in prison. US.- Former New Jersey Prospect Park councilman Anand Shah been banned from holding public office after pleading guilty to racketeering, money laundering and official misconduct. The charges relate to his role in an illegal gambling ring operating across Morris, Passaic and Bergen counties. According to New Jersey Attorney General Jennifer Davenport , Shah acted as a sportsbook agent and poker manager for the operation, which used restaurants as fronts. The scheme operated for nearly six years, between January 2017 and August 2023. Shah is said to have generated nearly $1m through the operation, including $900,084 from hosting illegal poker games and collecting a share of the proceeds. Prosecutors said he also offered to waive poker debts if people contributed to his political campaign . Shah, 44, resigned from his position last Friday. Prosecutors have recommended the maximum sentence of 10 years in prison . Davenport said public officials had a responsibility to uphold the law and accused Shah of using illegal proceeds to support his political career. New Jersey Division of Criminal Justice Director Theresa L. Hilton said: “Even with a variety of legal gambling options, illegal gambling rings run by organised crime continue to operate in backrooms and online. Law enforcement will continue to dismantle these criminal enterprises no matter where they operate.”",
+        "dateline": "2026-08-31 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anand Shah could face up to 10 years in prison."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Former New Jersey Prospect Park councilman Anand Shah been banned from holding public office after pleading guilty to racketeering, money laundering and official misconduct. The charges relate to his role in an illegal gambling ring operating across Morris, Passaic and Bergen counties."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Former New Jersey councilman banned from office over involvement in illegal gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/former-new-jersey-councilman-banned-from-office-over-involvement-in-illegal-ga-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-45579694",
+    "slug": "former-new-jersey-councilman-banned-from-office-over-involvement-in-illegal-ga-2026",
+    "title": "Former New Jersey councilman banned from office over involvement in illegal gambling",
+    "publishedAt": "2026-08-31T14:36:56Z",
+    "modifiedAt": "2026-08-31T14:36:56Z",
+    "dateline": "2026-08-31 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/new-jersey-councilman-banned-from-office-over-illegal-gambling-ring",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/08/7ab9d3aa-a708-4c1f-a41a-d1107fa6dcc9.jpg?v=3",
+    "excerpt": "Anand Shah could face up to 10 years in prison.",
+    "lede": "Anand Shah could face up to 10 years in prison.",
+    "body": [
+      "Anand Shah could face up to 10 years in prison.",
+      "US.- Former New Jersey Prospect Park councilman Anand Shah been banned from holding public office after pleading guilty to racketeering, money laundering and official misconduct. The charges relate to his role in an illegal gambling ring operating across Morris, Passaic and Bergen counties.",
+      "According to New Jersey Attorney General Jennifer Davenport , Shah acted as a sportsbook agent and poker manager for the operation, which used restaurants as fronts. The scheme operated for nearly six years, between January 2017 and August 2023.",
+      "Shah is said to have generated nearly $1m through the operation, including $900,084 from hosting illegal poker games and collecting a share of the proceeds. Prosecutors said he also offered to waive poker debts if people contributed to his political campaign .",
+      "Shah, 44, resigned from his position last Friday. Prosecutors have recommended the maximum sentence of 10 years in prison . Davenport said public officials had a responsibility to uphold the law and accused Shah of using illegal proceeds to support his political career.",
+      "New Jersey Division of Criminal Justice Director Theresa L. Hilton said: “Even with a variety of legal gambling options, illegal gambling rings run by organised crime continue to operate in backrooms and online. Law enforcement will continue to dismantle these criminal enterprises no matter where they operate.”"
+    ]
+  }
+}

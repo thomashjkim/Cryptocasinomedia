@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/how-to-shape-the-future-of-player-education-and-safer-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-to-shape-the-future-of-player-education-and-safer-gambling-2026/data.json",
+  "title": "How to shape the future of player education and safer gambling — CryptoCasinoMedia",
+  "description": "Safer gambling policies have traditionally focused around limiting players. Imposing deposit limits, loss limits and time limits as the most popular player protection mechanisms reflects, even if subconsciously, that the problem is on the player rather than th",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Classroom-education.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/how-to-shape-the-future-of-player-education-and-safer-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "How to shape the future of player education and safer gambling",
+        "description": "Safer gambling policies have traditionally focused around limiting players. Imposing deposit limits, loss limits and time limits as the most popular player protection mechanisms reflects, even if subconsciously, that the problem is on the player rather than th",
+        "datePublished": "2026-08-07T09:30:00Z",
+        "dateModified": "2026-08-07T09:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/how-to-shape-the-future-of-player-education-and-safer-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Classroom-education.jpg?v=3",
+          "caption": "How to shape the future of player education and safer gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Safer gambling policies have traditionally focused around limiting players. Imposing deposit limits, loss limits and time limits as the most popular player protection mechanisms reflects, even if subconsciously, that the problem is on the player rather than the operator or the wider ecosystem. But the reality is that if players are not fully aware of the risks of gambling, nor how the industry and its products actually work, they are simply unable to make informed decisions about their gambling habits. Therefore, education plays a vital role in ensuring that players can enjoy gambling as a leisurely entertainment activity in a healthy environment. SBC Insights has put education under the spotlight in a new industry snapshot report titled ‘ Shaping the Future of Player Education ’. Commissioned by 1xCare , the report takes a global snapshot of what education measures the industry currently has in place and asks what is next to keep players informed about their gambling activity. Simon Westbury , Chair of 1xCare, told SBC News : “Outcomes outweigh process. The true measure of successful player protection regulation should be whether harm decreases, not how many compliance steps it introduces.” “If all stakeholders can better share information between each other, it might just make gambling a much safer environment.”",
+        "dateline": "2026-08-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Safer gambling policies have traditionally focused around limiting players. Imposing deposit limits, loss limits and time limits as the most popular player protection mechanisms reflects, even if subconsciously, that the problem is on the player rather than the operator or the wider ecosystem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "But the reality is that if players are not fully aware of the risks of gambling, nor how the industry and its products actually work, they are simply unable to make informed decisions about their gambling habits."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "How to shape the future of player education and safer gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/how-to-shape-the-future-of-player-education-and-safer-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40440866",
+    "slug": "how-to-shape-the-future-of-player-education-and-safer-gambling-2026",
+    "title": "How to shape the future of player education and safer gambling",
+    "publishedAt": "2026-08-07T09:30:00Z",
+    "modifiedAt": "2026-08-07T09:30:00Z",
+    "dateline": "2026-08-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/08/07/shape-future-player-education-safer-gambling/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Classroom-education.jpg?v=3",
+    "excerpt": "Safer gambling policies have traditionally focused around limiting players. Imposing deposit limits, loss limits and time limits as the most popular player protection mechanisms reflects, even if subconsciously, that the problem is on the player rather than th",
+    "lede": "Safer gambling policies have traditionally focused around limiting players. Imposing deposit limits, loss limits and time limits as the most popular player protection mechanisms reflects, even if subconsciously, that the problem is on the player rather than the operator or the wider ecosystem.",
+    "body": [
+      "Safer gambling policies have traditionally focused around limiting players. Imposing deposit limits, loss limits and time limits as the most popular player protection mechanisms reflects, even if subconsciously, that the problem is on the player rather than the operator or the wider ecosystem.",
+      "But the reality is that if players are not fully aware of the risks of gambling, nor how the industry and its products actually work, they are simply unable to make informed decisions about their gambling habits.",
+      "Therefore, education plays a vital role in ensuring that players can enjoy gambling as a leisurely entertainment activity in a healthy environment.",
+      "SBC Insights has put education under the spotlight in a new industry snapshot report titled ‘ Shaping the Future of Player Education ’. Commissioned by 1xCare , the report takes a global snapshot of what education measures the industry currently has in place and asks what is next to keep players informed about their gambling activity.",
+      "Simon Westbury , Chair of 1xCare, told SBC News : “Outcomes outweigh process. The true measure of successful player protection regulation should be whether harm decreases, not how many compliance steps it introduces.”",
+      "“If all stakeholders can better share information between each other, it might just make gambling a much safer environment.”"
+    ]
+  }
+}

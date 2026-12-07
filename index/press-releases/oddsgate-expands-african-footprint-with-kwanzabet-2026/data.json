@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oddsgate-expands-african-footprint-with-kwanzabet-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddsgate-expands-african-footprint-with-kwanzabet-2026/data.json",
+  "title": "Oddsgate expands African footprint with KwanzaBet — CryptoCasinoMedia",
+  "description": "A move that deepens Oddsgate’s roots in one of the continent’s fastest-maturing regulatory environments.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/PR-Africa-1.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oddsgate-expands-african-footprint-with-kwanzabet-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Oddsgate expands African footprint with KwanzaBet",
+        "description": "A move that deepens Oddsgate’s roots in one of the continent’s fastest-maturing regulatory environments.",
+        "datePublished": "2026-09-03T17:47:24Z",
+        "dateModified": "2026-09-03T17:47:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oddsgate-expands-african-footprint-with-kwanzabet-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/PR-Africa-1.png?v=3",
+          "caption": "Oddsgate expands African footprint with KwanzaBet",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A move that deepens Oddsgate’s roots in one of the continent’s fastest-maturing regulatory environments. Press release.- Oddsgate , B2B iGaming platform provider, announces KwanzaBet as its newest client in Angola. The partnership expands the company’s presence across the African continent and reinforces Oddsgate’s commitment to supporting operators in regulated and emerging markets Africa has become one of the most closely watched regions in global igaming, driven by a young population, high mobile penetration, and regulatory frameworks that are steadily maturing. Angola is following a similar trajectory. The country’s new gaming law, Lei nº 17/24 , modernised the regulatory framework under the supervision of the ISJ, extending licensing to online gaming and multi-channel betting while introducing minimum capital requirements and anti-money laundering standards aligned with international norms. This current phase is also comparable to Brazil’s own transition between 2023 and 2025, when a fragmented market moved towards a regime that formally recognised digital and multi-channel operations. KwanzaBet represents exactly the kind of operator Oddsgate looks to support: locally rooted, regulation-conscious, and built for the realities of their own markets rather than adapted from a foreign template. Rather than positioning itself as a betting website alone, the brand has built a community centred on football, sport, and gaming culture, with roughly a year of market presence and a strong emphasis on local identity, accessibility, responsibility, and energy.",
+        "dateline": "2026-09-03 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A move that deepens Oddsgate’s roots in one of the continent’s fastest-maturing regulatory environments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- Oddsgate , B2B iGaming platform provider, announces KwanzaBet as its newest client in Angola. The partnership expands the company’s presence across the African continent and reinforces Oddsgate’s commitment to supporting operators in regulated and emerging markets"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Oddsgate expands African footprint with KwanzaBet",
+            "item": "https://cryptocasinomedia.com/press-releases/oddsgate-expands-african-footprint-with-kwanzabet-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47168447",
+    "slug": "oddsgate-expands-african-footprint-with-kwanzabet-2026",
+    "title": "Oddsgate expands African footprint with KwanzaBet",
+    "publishedAt": "2026-09-03T17:47:24Z",
+    "modifiedAt": "2026-09-03T17:47:24Z",
+    "dateline": "2026-09-03 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/oddsgate-expands-african-footprint-with-kwanzabet",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/PR-Africa-1.png?v=3",
+    "excerpt": "A move that deepens Oddsgate’s roots in one of the continent’s fastest-maturing regulatory environments.",
+    "lede": "A move that deepens Oddsgate’s roots in one of the continent’s fastest-maturing regulatory environments.",
+    "body": [
+      "A move that deepens Oddsgate’s roots in one of the continent’s fastest-maturing regulatory environments.",
+      "Press release.- Oddsgate , B2B iGaming platform provider, announces KwanzaBet as its newest client in Angola. The partnership expands the company’s presence across the African continent and reinforces Oddsgate’s commitment to supporting operators in regulated and emerging markets",
+      "Africa has become one of the most closely watched regions in global igaming, driven by a young population, high mobile penetration, and regulatory frameworks that are steadily maturing.",
+      "Angola is following a similar trajectory. The country’s new gaming law, Lei nº 17/24 , modernised the regulatory framework under the supervision of the ISJ, extending licensing to online gaming and multi-channel betting while introducing minimum capital requirements and anti-money laundering standards aligned with international norms. This current phase is also comparable to Brazil’s own transition between 2023 and 2025, when a fragmented market moved towards a regime that formally recognised digital and multi-channel operations.",
+      "KwanzaBet represents exactly the kind of operator Oddsgate looks to support: locally rooted, regulation-conscious, and built for the realities of their own markets rather than adapted from a foreign template.",
+      "Rather than positioning itself as a betting website alone, the brand has built a community centred on football, sport, and gaming culture, with roughly a year of market presence and a strong emphasis on local identity, accessibility, responsibility, and energy."
+    ]
+  }
+}

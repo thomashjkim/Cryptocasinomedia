@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/data.json",
+  "title": "BC.GAME welcomes back Colby Covington as new global brand ambassador — CryptoCasinoMedia",
+  "description": "Former interim UFC champion will represent the international gaming platform once again as BC.GAME’s CEO Ako highlights dedication, work ethic, and viral combat sports momentum.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/BC.GAME-Colby-Covington.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BC.GAME welcomes back Colby Covington as new global brand ambassador",
+        "description": "Former interim UFC champion will represent the international gaming platform once again as BC.GAME’s CEO Ako highlights dedication, work ethic, and viral combat sports momentum.",
+        "datePublished": "2026-10-29T14:08:29Z",
+        "dateModified": "2026-10-29T14:08:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/BC.GAME-Colby-Covington.jpg?v=3",
+          "caption": "BC.GAME welcomes back Colby Covington as new global brand ambassador",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Former interim UFC champion will represent the international gaming platform once again as BC.GAME’s CEO Ako highlights dedication, work ethic, and viral combat sports momentum. BC.GAME has renewed its partnership with Colby “Chaos” Covington, appointing the mixed martial arts fighter as a global brand ambassador as he expands his involvement in grappling competition and digital sports entertainment. The agreement builds on their initial collaboration in 2024 and will see Covington participate in promotional campaigns and fan engagement initiatives targeting international gaming and sports audiences. Press release.- BC.GAME today announced mixed martial arts superstar Colby “Chaos” Covington as an official global brand ambassador. This renewed partnership reunites the high-profile fighter with the gaming brand as Covington expands his presence across high-level grappling competition and continues to generate major moments across sports and digital media. Known for his world-class wrestling background, relentless pace inside the cage, and magnetic persona outside it, Covington brings an established international audience and unmatched combat sports pedigree to BC.GAME. The renewed collaboration reflects the platform’s focus on teaming up with elite competitors who demonstrate tireless preparation and a proven ability to engage fans worldwide. The announcement marks a meaningful point in time for BC.GAME leadership, with Ali “Ako” Muhanned announcing his first ambassador as Chief Executive Officer: “I am happy to bring Colby back into the BC.GAME family, especially with his new grappling and viral moments in Real American Freestyle. “He is a hard-working person, and that is important to me at BC.GAME. Famous, but most importantly, hard-working people that are easy to work with.”",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BC.GAME",
+            "sameAs": "https://bc.game/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Former interim UFC champion will represent the international gaming platform once again as BC.GAME’s CEO Ako highlights dedication, work ethic, and viral combat sports momentum."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BC.GAME has renewed its partnership with Colby “Chaos” Covington, appointing the mixed martial arts fighter as a global brand ambassador as he expands his involvement in grappling competition and digital sports entertainment. The agreement builds on their initial collaboration in 2024 and will see Covington participate in promotional campaigns and fan engagement initiatives targeting international gaming and sports audiences."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BC.GAME welcomes back Colby Covington as new global brand ambassador",
+            "item": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57563118",
+    "slug": "bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026",
+    "title": "BC.GAME welcomes back Colby Covington as new global brand ambassador",
+    "publishedAt": "2026-10-29T14:08:29Z",
+    "modifiedAt": "2026-10-29T14:08:29Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bc-game-colby-covington-ambassador",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/BC.GAME-Colby-Covington.jpg?v=3",
+    "excerpt": "Former interim UFC champion will represent the international gaming platform once again as BC.GAME’s CEO Ako highlights dedication, work ethic, and viral combat sports momentum.",
+    "lede": "Former interim UFC champion will represent the international gaming platform once again as BC.GAME’s CEO Ako highlights dedication, work ethic, and viral combat sports momentum.",
+    "body": [
+      "Former interim UFC champion will represent the international gaming platform once again as BC.GAME’s CEO Ako highlights dedication, work ethic, and viral combat sports momentum.",
+      "BC.GAME has renewed its partnership with Colby “Chaos” Covington, appointing the mixed martial arts fighter as a global brand ambassador as he expands his involvement in grappling competition and digital sports entertainment. The agreement builds on their initial collaboration in 2024 and will see Covington participate in promotional campaigns and fan engagement initiatives targeting international gaming and sports audiences.",
+      "Press release.- BC.GAME today announced mixed martial arts superstar Colby “Chaos” Covington as an official global brand ambassador. This renewed partnership reunites the high-profile fighter with the gaming brand as Covington expands his presence across high-level grappling competition and continues to generate major moments across sports and digital media.",
+      "Known for his world-class wrestling background, relentless pace inside the cage, and magnetic persona outside it, Covington brings an established international audience and unmatched combat sports pedigree to BC.GAME. The renewed collaboration reflects the platform’s focus on teaming up with elite competitors who demonstrate tireless preparation and a proven ability to engage fans worldwide.",
+      "The announcement marks a meaningful point in time for BC.GAME leadership, with Ali “Ako” Muhanned announcing his first ambassador as Chief Executive Officer: “I am happy to bring Colby back into the BC.GAME family, especially with his new grappling and viral moments in Real American Freestyle.",
+      "“He is a hard-working person, and that is important to me at BC.GAME. Famous, but most importantly, hard-working people that are easy to work with.”"
+    ]
+  }
+}

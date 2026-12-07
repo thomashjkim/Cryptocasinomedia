@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/data.json",
+  "title": "Gibraltar makes history with exclusive predictions market regulatory regime — CryptoCasinoMedia",
+  "description": "Gibraltar will become first jurisdiction in the world to launch a regulatory regime solely covering the prediction markets sector. The British Overseas Territory has already licensed two prediction platforms, ADI Predictstreet and Wire Markets, the former unde",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Rock-of-Gibraltar.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gibraltar makes history with exclusive predictions market regulatory regime",
+        "description": "Gibraltar will become first jurisdiction in the world to launch a regulatory regime solely covering the prediction markets sector. The British Overseas Territory has already licensed two prediction platforms, ADI Predictstreet and Wire Markets, the former unde",
+        "datePublished": "2026-07-13T09:30:58Z",
+        "dateModified": "2026-07-13T09:30:58Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Rock-of-Gibraltar.jpg?v=3",
+          "caption": "Gibraltar makes history with exclusive predictions market regulatory regime",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Gibraltar will become first jurisdiction in the world to launch a regulatory regime solely covering the prediction markets sector. The British Overseas Territory has already licensed two prediction platforms, ADI Predictstreet and Wire Markets , the former under a betting intermediary licence while the latter has been ‘approved in principle’ . These two companies will now be regulated under Gibraltar’s new predictions regime and the licence this includes, once the government gets the standalone framework in place. The framework will be overseen by a dedicated supervisory authority, similar to the role of the Gambling Commissioner overseeing Gibraltar’s regulated gambling market. Nigel Feetham KC MP , Gibraltar’s Minister for Justice, Trade and Industry, said: “Gibraltar’s approach is to regulate innovation responsibly by providing a clear regulatory framework for operators that wish to conduct prediction market activities under this regime, where it is the appropriate regulatory framework for their business. “The focus is not on labels, but on ensuring that the chosen framework is capable of effective supervision and robust standards of market integrity, transparency, participant protection and financial crime prevention.”",
+        "dateline": "2026-07-13 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gibraltar will become first jurisdiction in the world to launch a regulatory regime solely covering the prediction markets sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The British Overseas Territory has already licensed two prediction platforms, ADI Predictstreet and Wire Markets , the former under a betting intermediary licence while the latter has been ‘approved in principle’ ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gibraltar makes history with exclusive predictions market regulatory regime",
+            "item": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57020897",
+    "slug": "gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026",
+    "title": "Gibraltar makes history with exclusive predictions market regulatory regime",
+    "publishedAt": "2026-07-13T09:30:58Z",
+    "modifiedAt": "2026-07-13T09:30:58Z",
+    "dateline": "2026-07-13 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/07/13/gibraltar-predictions-markets-regulations/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Rock-of-Gibraltar.jpg?v=3",
+    "excerpt": "Gibraltar will become first jurisdiction in the world to launch a regulatory regime solely covering the prediction markets sector. The British Overseas Territory has already licensed two prediction platforms, ADI Predictstreet and Wire Markets, the former unde",
+    "lede": "Gibraltar will become first jurisdiction in the world to launch a regulatory regime solely covering the prediction markets sector.",
+    "body": [
+      "Gibraltar will become first jurisdiction in the world to launch a regulatory regime solely covering the prediction markets sector.",
+      "The British Overseas Territory has already licensed two prediction platforms, ADI Predictstreet and Wire Markets , the former under a betting intermediary licence while the latter has been ‘approved in principle’ .",
+      "These two companies will now be regulated under Gibraltar’s new predictions regime and the licence this includes, once the government gets the standalone framework in place.",
+      "The framework will be overseen by a dedicated supervisory authority, similar to the role of the Gambling Commissioner overseeing Gibraltar’s regulated gambling market.",
+      "Nigel Feetham KC MP , Gibraltar’s Minister for Justice, Trade and Industry, said: “Gibraltar’s approach is to regulate innovation responsibly by providing a clear regulatory framework for operators that wish to conduct prediction market activities under this regime, where it is the appropriate regulatory framework for their business.",
+      "“The focus is not on labels, but on ensuring that the chosen framework is capable of effective supervision and robust standards of market integrity, transparency, participant protection and financial crime prevention.”"
+    ]
+  }
+}

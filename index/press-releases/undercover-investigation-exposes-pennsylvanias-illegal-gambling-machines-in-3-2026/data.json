@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/undercover-investigation-exposes-pennsylvanias-illegal-gambling-machines-in-3-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/undercover-investigation-exposes-pennsylvanias-illegal-gambling-machines-in-3-2026/data.json",
+  "title": "Undercover Investigation Exposes Pennsylvania’s Illegal Gambling Machines in $3 Million Forfeiture — CryptoCasinoMedia",
+  "description": "A years-long undercover probe has ended with a $3 million forfeiture after authorities uncovered hundreds of illegal gambling machines operating across Pennsylvania. Pennsylvania Attorney General Dave Sunday announced that a company supplying hundreds of video",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/pennsylvania-state-capitol-harrisburg-gambling-regulation-110504.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/undercover-investigation-exposes-pennsylvanias-illegal-gambling-machines-in-3-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Undercover Investigation Exposes Pennsylvania’s Illegal Gambling Machines in $3 Million Forfeiture",
+        "description": "A years-long undercover probe has ended with a $3 million forfeiture after authorities uncovered hundreds of illegal gambling machines operating across Pennsylvania. Pennsylvania Attorney General Dave Sunday announced that a company supplying hundreds of video",
+        "datePublished": "2026-02-10T13:33:02Z",
+        "dateModified": "2026-02-10T13:33:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/undercover-investigation-exposes-pennsylvanias-illegal-gambling-machines-in-3-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/pennsylvania-state-capitol-harrisburg-gambling-regulation-110504.jpg?v=3",
+          "caption": "Undercover Investigation Exposes Pennsylvania’s Illegal Gambling Machines in $3 Million Forfeiture",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A years-long undercover probe has ended with a $3 million forfeiture after authorities uncovered hundreds of illegal gambling machines operating across Pennsylvania. Pennsylvania Attorney General Dave Sunday announced that a company supplying hundreds of video gambling machines across the state has pleaded guilty. In a Feb. 9 statement, Sunday said that a Schuylkill County Common Pleas judge sentenced Deibler Brothers Novelty Company to probation and ordered the forfeiture of $3 million in cash and assets. The Pennsylvania-based firm pleaded guilty on Jan. 6 to a felony charge of corrupt organizations after installing and operating hundreds of illegal video gambling machines across 15 counties. They were found in convenience stores, bars, and similar locations. The company reportedly mixed in skill game machines to make the operations appear legal. Many of the devices carried deceptive signage claiming they were legal. The company’s website lists legitimate products, including jukeboxes, ATMs, pool tables, electronic dart boards, and various arcade machines. Attorney General Sunday said the company ignored repeated warnings . Despite those notices, it “continued to snub its nose at state regulations by flooding Pennsylvania counties with illegal gambling machines.” Sunday said that the Deibler Brothers’ conviction marked the second major case in just a few days. Ricky Goodling pleaded guilty to money laundering after allegedly taking more than $150,000 in bribes from Deibler Brothers Novelty owners through a shell company while serving as Pace-O-Matic’s director of national compliance.",
+        "dateline": "2026-02-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A years-long undercover probe has ended with a $3 million forfeiture after authorities uncovered hundreds of illegal gambling machines operating across Pennsylvania."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pennsylvania Attorney General Dave Sunday announced that a company supplying hundreds of video gambling machines across the state has pleaded guilty. In a Feb. 9 statement, Sunday said that a Schuylkill County Common Pleas judge sentenced Deibler Brothers Novelty Company to probation and ordered the forfeiture of $3 million in cash and assets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Undercover Investigation Exposes Pennsylvania’s Illegal Gambling Machines in $3 Million Forfeiture",
+            "item": "https://cryptocasinomedia.com/press-releases/undercover-investigation-exposes-pennsylvanias-illegal-gambling-machines-in-3-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18718508",
+    "slug": "undercover-investigation-exposes-pennsylvanias-illegal-gambling-machines-in-3-2026",
+    "title": "Undercover Investigation Exposes Pennsylvania’s Illegal Gambling Machines in $3 Million Forfeiture",
+    "publishedAt": "2026-02-10T13:33:02Z",
+    "modifiedAt": "2026-02-10T13:33:02Z",
+    "dateline": "2026-02-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110502/pennsylvania-illegal-gambling-machines-3m-forfeiture-skill-games",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/pennsylvania-state-capitol-harrisburg-gambling-regulation-110504.jpg?v=3",
+    "excerpt": "A years-long undercover probe has ended with a $3 million forfeiture after authorities uncovered hundreds of illegal gambling machines operating across Pennsylvania. Pennsylvania Attorney General Dave Sunday announced that a company supplying hundreds of video",
+    "lede": "A years-long undercover probe has ended with a $3 million forfeiture after authorities uncovered hundreds of illegal gambling machines operating across Pennsylvania.",
+    "body": [
+      "A years-long undercover probe has ended with a $3 million forfeiture after authorities uncovered hundreds of illegal gambling machines operating across Pennsylvania.",
+      "Pennsylvania Attorney General Dave Sunday announced that a company supplying hundreds of video gambling machines across the state has pleaded guilty. In a Feb. 9 statement, Sunday said that a Schuylkill County Common Pleas judge sentenced Deibler Brothers Novelty Company to probation and ordered the forfeiture of $3 million in cash and assets.",
+      "The Pennsylvania-based firm pleaded guilty on Jan. 6 to a felony charge of corrupt organizations after installing and operating hundreds of illegal video gambling machines across 15 counties. They were found in convenience stores, bars, and similar locations. The company reportedly mixed in skill game machines to make the operations appear legal.",
+      "Many of the devices carried deceptive signage claiming they were legal. The company’s website lists legitimate products, including jukeboxes, ATMs, pool tables, electronic dart boards, and various arcade machines.",
+      "Attorney General Sunday said the company ignored repeated warnings . Despite those notices, it “continued to snub its nose at state regulations by flooding Pennsylvania counties with illegal gambling machines.”",
+      "Sunday said that the Deibler Brothers’ conviction marked the second major case in just a few days. Ricky Goodling pleaded guilty to money laundering after allegedly taking more than $150,000 in bribes from Deibler Brothers Novelty owners through a shell company while serving as Pace-O-Matic’s director of national compliance."
+    ]
+  }
+}

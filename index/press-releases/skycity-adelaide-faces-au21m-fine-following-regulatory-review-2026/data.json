@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/skycity-adelaide-faces-au21m-fine-following-regulatory-review-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/skycity-adelaide-faces-au21m-fine-following-regulatory-review-2026/data.json",
+  "title": "SkyCity Adelaide faces AU$21m fine following regulatory review — CryptoCasinoMedia",
+  "description": "The enforcement comes a year after Supreme Court judge Brian Martin AO KC published a 500-page report on SkyCity’s non-compliance.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/03/skycity-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/skycity-adelaide-faces-au21m-fine-following-regulatory-review-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SkyCity Adelaide faces AU$21m fine following regulatory review",
+        "description": "The enforcement comes a year after Supreme Court judge Brian Martin AO KC published a 500-page report on SkyCity’s non-compliance.",
+        "datePublished": "2026-06-19T11:39:57Z",
+        "dateModified": "2026-06-19T11:39:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/skycity-adelaide-faces-au21m-fine-following-regulatory-review-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/03/skycity-scaled.jpg?v=3",
+          "caption": "SkyCity Adelaide faces AU$21m fine following regulatory review",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "South Australia’s gambling regulator has reached an in-principle settlement agreement with SkyCity Adelaide, imposing a fine of AU$21 million (US$14.8 million) along with a package of oversight and compliance measures. This settlement, published on Friday , followed the release of a detailed report in August 2025 by retired Supreme Court judge Brian Martin AO KC, that uncovered systemic failings in the casino operator’s management and regulatory compliance. Austrac, the Australian Transaction Reports and Analysis Centre, said at the start of the proceedings that the land-based casino operator had demonstrated a pattern of “serious and systemic non-compliance” with the country’s anti-money laundering (AML) and counter terrorist financing (CTF) laws. Judge Martin’s report identified numerous failures by SkyCity Adelaide’s former management concerning anti-money laundering (AML) and counter-terrorism financing obligations, as well as gambling harm minimisation and overall corporate culture. Judge Martin concluded that while SkyCity Adelaide was unsuitable to hold a casino licence in October 2021, improvements implemented by April 2024 had rendered it fit to retain the licence. Following the report, SkyCity was cleared to retain its land-based licence . Liquor and Gambling Commissioner Brett Humphrey announced at the time that he was “considering Mr Martin’s findings as well as ongoing work by Consumer and Business Services to determine what enforcement action I may take in light of these breaches.”",
+        "dateline": "2026-06-19 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "South Australia’s gambling regulator has reached an in-principle settlement agreement with SkyCity Adelaide, imposing a fine of AU$21 million (US$14.8 million) along with a package of oversight and compliance measures."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This settlement, published on Friday , followed the release of a detailed report in August 2025 by retired Supreme Court judge Brian Martin AO KC, that uncovered systemic failings in the casino operator’s management and regulatory compliance."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SkyCity Adelaide faces AU$21m fine following regulatory review",
+            "item": "https://cryptocasinomedia.com/press-releases/skycity-adelaide-faces-au21m-fine-following-regulatory-review-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-63825820",
+    "slug": "skycity-adelaide-faces-au21m-fine-following-regulatory-review-2026",
+    "title": "SkyCity Adelaide faces AU$21m fine following regulatory review",
+    "publishedAt": "2026-06-19T11:39:57Z",
+    "modifiedAt": "2026-06-19T11:39:57Z",
+    "dateline": "2026-06-19 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/skycity-adelaide-face-a21m-fine-oversight-following-regulatory-review/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/03/skycity-scaled.jpg?v=3",
+    "excerpt": "The enforcement comes a year after Supreme Court judge Brian Martin AO KC published a 500-page report on SkyCity’s non-compliance.",
+    "lede": "South Australia’s gambling regulator has reached an in-principle settlement agreement with SkyCity Adelaide, imposing a fine of AU$21 million (US$14.8 million) along with a package of oversight and compliance measures.",
+    "body": [
+      "South Australia’s gambling regulator has reached an in-principle settlement agreement with SkyCity Adelaide, imposing a fine of AU$21 million (US$14.8 million) along with a package of oversight and compliance measures.",
+      "This settlement, published on Friday , followed the release of a detailed report in August 2025 by retired Supreme Court judge Brian Martin AO KC, that uncovered systemic failings in the casino operator’s management and regulatory compliance.",
+      "Austrac, the Australian Transaction Reports and Analysis Centre, said at the start of the proceedings that the land-based casino operator had demonstrated a pattern of “serious and systemic non-compliance” with the country’s anti-money laundering (AML) and counter terrorist financing (CTF) laws.",
+      "Judge Martin’s report identified numerous failures by SkyCity Adelaide’s former management concerning anti-money laundering (AML) and counter-terrorism financing obligations, as well as gambling harm minimisation and overall corporate culture.",
+      "Judge Martin concluded that while SkyCity Adelaide was unsuitable to hold a casino licence in October 2021, improvements implemented by April 2024 had rendered it fit to retain the licence.",
+      "Following the report, SkyCity was cleared to retain its land-based licence . Liquor and Gambling Commissioner Brett Humphrey announced at the time that he was “considering Mr Martin’s findings as well as ongoing work by Consumer and Business Services to determine what enforcement action I may take in light of these breaches.”"
+    ]
+  }
+}

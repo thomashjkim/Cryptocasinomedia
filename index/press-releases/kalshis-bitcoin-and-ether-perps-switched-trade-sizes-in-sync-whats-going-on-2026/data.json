@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshis-bitcoin-and-ether-perps-switched-trade-sizes-in-sync-whats-going-on-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshis-bitcoin-and-ether-perps-switched-trade-sizes-in-sync-whats-going-on-2026/data.json",
+  "title": "Kalshi’s Bitcoin and Ether Perps Switched Trade Sizes in Sync. What’s Going On? — CryptoCasinoMedia",
+  "description": "Fixed-size trades made up around half of Kalshi’s bitcoin perp volume, and three times they changed size within minutes of the ether market. Kalshi says it knows who is behind these trades but will not reveal their names. Gambling Insider investigates. After T",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-perps.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshis-bitcoin-and-ether-perps-switched-trade-sizes-in-sync-whats-going-on-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi’s Bitcoin and Ether Perps Switched Trade Sizes in Sync. What’s Going On?",
+        "description": "Fixed-size trades made up around half of Kalshi’s bitcoin perp volume, and three times they changed size within minutes of the ether market. Kalshi says it knows who is behind these trades but will not reveal their names. Gambling Insider investigates. After T",
+        "datePublished": "2026-10-26T12:27:47Z",
+        "dateModified": "2026-10-26T12:27:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshis-bitcoin-and-ether-perps-switched-trade-sizes-in-sync-whats-going-on-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-perps.jpg?v=3",
+          "caption": "Kalshi’s Bitcoin and Ether Perps Switched Trade Sizes in Sync. What’s Going On?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Fixed-size trades made up around half of Kalshi’s bitcoin perp volume, and three times they changed size within minutes of the ether market. Kalshi says it knows who is behind these trades but will not reveal their names. Gambling Insider investigates . After The Wall Street Journal reported on a $5 billion flurry of nearly identical trades in Kalshi’s ether perpetual futures, or perps, in September, Kalshi said in a blog post defending its perps volume that fast traders were picking off a market maker’s stale quotes. But an analysis of Kalshi’s public trading record by Gambling Insider found that the traders taking those trades did no better than chance. Gambling Insider can now reveal that Kalshi’s bitcoin perp shows the same pattern, and that its fixed trade sizes changed alongside ether’s. At 11:07 p.m. ET on Aug. 23, the trade size that dominated Kalshi’s ether perp changed. In the same minute, the trade sizes dominating its bitcoin perp also changed. Gambling Insider’s analysis of Kalshi’s public trade data shows that three times in August and September, the fixed trade sizes in the two contracts changed within 10 minutes of each other.",
+        "dateline": "2026-10-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "Bitcoin",
+            "sameAs": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fixed-size trades made up around half of Kalshi’s bitcoin perp volume, and three times they changed size within minutes of the ether market. Kalshi says it knows who is behind these trades but will not reveal their names. Gambling Insider investigates ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After The Wall Street Journal reported on a $5 billion flurry of nearly identical trades in Kalshi’s ether perpetual futures, or perps, in September, Kalshi said in a blog post defending its perps volume that fast traders were picking off a market maker’s stale quotes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi’s Bitcoin and Ether Perps Switched Trade Sizes in Sync. What’s Going On?",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshis-bitcoin-and-ether-perps-switched-trade-sizes-in-sync-whats-going-on-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68582099",
+    "slug": "kalshis-bitcoin-and-ether-perps-switched-trade-sizes-in-sync-whats-going-on-2026",
+    "title": "Kalshi’s Bitcoin and Ether Perps Switched Trade Sizes in Sync. What’s Going On?",
+    "publishedAt": "2026-10-26T12:27:47Z",
+    "modifiedAt": "2026-10-26T12:27:47Z",
+    "dateline": "2026-10-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197547/kalshi-perps-bitcoin-ether-fixed-size-trades-incentive-programs",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-perps.jpg?v=3",
+    "excerpt": "Fixed-size trades made up around half of Kalshi’s bitcoin perp volume, and three times they changed size within minutes of the ether market. Kalshi says it knows who is behind these trades but will not reveal their names. Gambling Insider investigates. After T",
+    "lede": "Fixed-size trades made up around half of Kalshi’s bitcoin perp volume, and three times they changed size within minutes of the ether market. Kalshi says it knows who is behind these trades but will not reveal their names. Gambling Insider investigates .",
+    "body": [
+      "Fixed-size trades made up around half of Kalshi’s bitcoin perp volume, and three times they changed size within minutes of the ether market. Kalshi says it knows who is behind these trades but will not reveal their names. Gambling Insider investigates .",
+      "After The Wall Street Journal reported on a $5 billion flurry of nearly identical trades in Kalshi’s ether perpetual futures, or perps, in September, Kalshi said in a blog post defending its perps volume that fast traders were picking off a market maker’s stale quotes.",
+      "But an analysis of Kalshi’s public trading record by Gambling Insider found that the traders taking those trades did no better than chance.",
+      "Gambling Insider can now reveal that Kalshi’s bitcoin perp shows the same pattern, and that its fixed trade sizes changed alongside ether’s.",
+      "At 11:07 p.m. ET on Aug. 23, the trade size that dominated Kalshi’s ether perp changed. In the same minute, the trade sizes dominating its bitcoin perp also changed.",
+      "Gambling Insider’s analysis of Kalshi’s public trade data shows that three times in August and September, the fixed trade sizes in the two contracts changed within 10 minutes of each other."
+    ]
+  }
+}

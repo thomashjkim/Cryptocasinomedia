@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/australian-government-pushes-last-minute-opt-out-gambling-ad-register-despite-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/australian-government-pushes-last-minute-opt-out-gambling-ad-register-despite-2026/data.json",
+  "title": "Australian government pushes last-minute opt-out gambling ad register despite inquiry warnings — CryptoCasinoMedia",
+  "description": "The register forms part of a wider reform to the Interactive Gaming Bill that has been debated back and forth after MP Peta Murphy put forward an amendment in 2023.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/gerda-4dhrzmdu-5i-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/australian-government-pushes-last-minute-opt-out-gambling-ad-register-despite-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Australian government pushes last-minute opt-out gambling ad register despite inquiry warnings",
+        "description": "The register forms part of a wider reform to the Interactive Gaming Bill that has been debated back and forth after MP Peta Murphy put forward an amendment in 2023.",
+        "datePublished": "2026-08-18T10:56:42Z",
+        "dateModified": "2026-08-18T10:56:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/australian-government-pushes-last-minute-opt-out-gambling-ad-register-despite-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/gerda-4dhrzmdu-5i-unsplash-scaled.jpg?v=3",
+          "caption": "Australian government pushes last-minute opt-out gambling ad register despite inquiry warnings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Australian government has introduced last-minute amendments to its gambling reform bill, as a Senate inquiry delivered a critical report on the legislation on Monday night. In Parliament on Monday, Communications Minister Anika Wells unveiled legislation aimed at establishing a national register that would allow individuals to opt out of receiving gambling promotions. The Interactive Gambling Bill amendments, proposed a mechanism enabling Australians to register their preference to avoid exposure to gambling advertising across multiple platforms. This initiative is part of an agreement with the opposition Coalition and aims to reduce the reach of gambling marketing, especially among children and young people. The reforms extend to digital gambling platforms, where a “triple lock” system would be mandated before displaying promotions. This includes requiring users to have a logged-in profile, undergo age verification, and have access to an opt-out option for gambling advertising. Streaming services such as 9Now and 7plus will be regulated under the same advertising restrictions that apply to free-to-air television.",
+        "dateline": "2026-08-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Australian government has introduced last-minute amendments to its gambling reform bill, as a Senate inquiry delivered a critical report on the legislation on Monday night."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Parliament on Monday, Communications Minister Anika Wells unveiled legislation aimed at establishing a national register that would allow individuals to opt out of receiving gambling promotions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Australian government pushes last-minute opt-out gambling ad register despite inquiry warnings",
+            "item": "https://cryptocasinomedia.com/press-releases/australian-government-pushes-last-minute-opt-out-gambling-ad-register-despite-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-59905391",
+    "slug": "australian-government-pushes-last-minute-opt-out-gambling-ad-register-despite-2026",
+    "title": "Australian government pushes last-minute opt-out gambling ad register despite inquiry warnings",
+    "publishedAt": "2026-08-18T10:56:42Z",
+    "modifiedAt": "2026-08-18T10:56:42Z",
+    "dateline": "2026-08-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/australian-senate-committee-online-gambling-reform-package-legislation-agreed-coalition/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/gerda-4dhrzmdu-5i-unsplash-scaled.jpg?v=3",
+    "excerpt": "The register forms part of a wider reform to the Interactive Gaming Bill that has been debated back and forth after MP Peta Murphy put forward an amendment in 2023.",
+    "lede": "The Australian government has introduced last-minute amendments to its gambling reform bill, as a Senate inquiry delivered a critical report on the legislation on Monday night.",
+    "body": [
+      "The Australian government has introduced last-minute amendments to its gambling reform bill, as a Senate inquiry delivered a critical report on the legislation on Monday night.",
+      "In Parliament on Monday, Communications Minister Anika Wells unveiled legislation aimed at establishing a national register that would allow individuals to opt out of receiving gambling promotions.",
+      "The Interactive Gambling Bill amendments, proposed a mechanism enabling Australians to register their preference to avoid exposure to gambling advertising across multiple platforms.",
+      "This initiative is part of an agreement with the opposition Coalition and aims to reduce the reach of gambling marketing, especially among children and young people.",
+      "The reforms extend to digital gambling platforms, where a “triple lock” system would be mandated before displaying promotions. This includes requiring users to have a logged-in profile, undergo age verification, and have access to an opt-out option for gambling advertising.",
+      "Streaming services such as 9Now and 7plus will be regulated under the same advertising restrictions that apply to free-to-air television."
+    ]
+  }
+}

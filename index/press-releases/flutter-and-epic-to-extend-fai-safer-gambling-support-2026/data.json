@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-and-epic-to-extend-fai-safer-gambling-support-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-and-epic-to-extend-fai-safer-gambling-support-2026/data.json",
+  "title": "Flutter and EPIC to extend FAI safer gambling support — CryptoCasinoMedia",
+  "description": "Flutter Entertainment and EPIC Global Solutions have committed to the promotion of gambling awareness in Ireland by extending a programme with the FAI National League. The programme will incorporate the 15 founding National League clubs by the end of 2026 afte",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/FAI-National-League.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-and-epic-to-extend-fai-safer-gambling-support-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter and EPIC to extend FAI safer gambling support",
+        "description": "Flutter Entertainment and EPIC Global Solutions have committed to the promotion of gambling awareness in Ireland by extending a programme with the FAI National League. The programme will incorporate the 15 founding National League clubs by the end of 2026 afte",
+        "datePublished": "2026-09-01T15:06:44Z",
+        "dateModified": "2026-09-01T15:06:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-and-epic-to-extend-fai-safer-gambling-support-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/FAI-National-League.jpg?v=3",
+          "caption": "Flutter and EPIC to extend FAI safer gambling support",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Flutter Entertainment and EPIC Global Solutions have committed to the promotion of gambling awareness in Ireland by extending a programme with the FAI National League . The programme will incorporate the 15 founding National League clubs by the end of 2026 after reaching over 2,000 League of Ireland players and FAI staff since January. Ireland’s National League is the third tier in the football pyramid and commenced for the first time last month. Over 70 EPIC-led workshops have been delivered in what the FAI has described as a “huge success story”. League of Ireland officials are confident in the programme, claiming it is a useful way to help provide clear insights which will inform targeted support messaging and harm prevention strategies. “The impact of this programme across the League of Ireland has been a huge success story,” said Interim FAI National Competitions Lead, Garret Higgins .",
+        "dateline": "2026-09-01 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter Entertainment and EPIC Global Solutions have committed to the promotion of gambling awareness in Ireland by extending a programme with the FAI National League ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The programme will incorporate the 15 founding National League clubs by the end of 2026 after reaching over 2,000 League of Ireland players and FAI staff since January."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter and EPIC to extend FAI safer gambling support",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-and-epic-to-extend-fai-safer-gambling-support-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-34937862",
+    "slug": "flutter-and-epic-to-extend-fai-safer-gambling-support-2026",
+    "title": "Flutter and EPIC to extend FAI safer gambling support",
+    "publishedAt": "2026-09-01T15:06:44Z",
+    "modifiedAt": "2026-09-01T15:06:44Z",
+    "dateline": "2026-09-01 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/09/01/flutter-epic-safer-gambling/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/FAI-National-League.jpg?v=3",
+    "excerpt": "Flutter Entertainment and EPIC Global Solutions have committed to the promotion of gambling awareness in Ireland by extending a programme with the FAI National League. The programme will incorporate the 15 founding National League clubs by the end of 2026 afte",
+    "lede": "Flutter Entertainment and EPIC Global Solutions have committed to the promotion of gambling awareness in Ireland by extending a programme with the FAI National League .",
+    "body": [
+      "Flutter Entertainment and EPIC Global Solutions have committed to the promotion of gambling awareness in Ireland by extending a programme with the FAI National League .",
+      "The programme will incorporate the 15 founding National League clubs by the end of 2026 after reaching over 2,000 League of Ireland players and FAI staff since January.",
+      "Ireland’s National League is the third tier in the football pyramid and commenced for the first time last month.",
+      "Over 70 EPIC-led workshops have been delivered in what the FAI has described as a “huge success story”.",
+      "League of Ireland officials are confident in the programme, claiming it is a useful way to help provide clear insights which will inform targeted support messaging and harm prevention strategies.",
+      "“The impact of this programme across the League of Ireland has been a huge success story,” said Interim FAI National Competitions Lead, Garret Higgins ."
+    ]
+  }
+}

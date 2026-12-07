@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/543m-in-bets-521k-in-taxes-missouris-promo-deductions-gut-first-month-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/543m-in-bets-521k-in-taxes-missouris-promo-deductions-gut-first-month-2026/data.json",
+  "title": "$543M in Bets, $521K in Taxes: Missouri’s Promo Deductions Gut First Month — CryptoCasinoMedia",
+  "description": "More than $500 million in bets flowed through Missouri’s new sportsbooks in December — yet the state collected just $521,000 in taxes. Missouri’s first month of legal sports betting generated $54 million in wagers, according to figures released January 30 by t",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/missouri-sports-betting-st-louis-busch-stadium-108035.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/543m-in-bets-521k-in-taxes-missouris-promo-deductions-gut-first-month-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "$543M in Bets, $521K in Taxes: Missouri’s Promo Deductions Gut First Month",
+        "description": "More than $500 million in bets flowed through Missouri’s new sportsbooks in December — yet the state collected just $521,000 in taxes. Missouri’s first month of legal sports betting generated $54 million in wagers, according to figures released January 30 by t",
+        "datePublished": "2026-02-02T10:56:20Z",
+        "dateModified": "2026-02-02T10:56:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/543m-in-bets-521k-in-taxes-missouris-promo-deductions-gut-first-month-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/missouri-sports-betting-st-louis-busch-stadium-108035.jpg?v=3",
+          "caption": "$543M in Bets, $521K in Taxes: Missouri’s Promo Deductions Gut First Month",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "More than $500 million in bets flowed through Missouri’s new sportsbooks in December — yet the state collected just $521,000 in taxes. Missouri’s first month of legal sports betting generated $54 million in wagers, according to figures released January 30 by the Missouri Gaming Commission, with online sportsbooks accounting for 99% of activity. FanDuel led the market with 39.5% of the total online handle , followed closely by DraftKings at 36%. Bet365 unexpectedly ranked third with $57.7 million in handle, giving it a 10.7% share of the online market, among eight live sportsbooks. BetMGM and Fanatics rounded out the top five. Circa Sports, which earned one of the two untethered licenses, handled just $1.4 million in bets. Among retail sportsbooks, the Fanatics Sportsbook at Ameristar posted the largest handle, taking in $827,146. The MGC broke the data down by sport for each sportsbook, an approach few other states use. Notably, 62% of FanDuel’s wagers were parlays. FanDuel posted a 36% hold on parlays, compared with 6.5% on standard football bets. The gap underscores how lucrative parlays are for operators.",
+        "dateline": "2026-02-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "More than $500 million in bets flowed through Missouri’s new sportsbooks in December — yet the state collected just $521,000 in taxes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Missouri’s first month of legal sports betting generated $54 million in wagers, according to figures released January 30 by the Missouri Gaming Commission, with online sportsbooks accounting for 99% of activity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "$543M in Bets, $521K in Taxes: Missouri’s Promo Deductions Gut First Month",
+            "item": "https://cryptocasinomedia.com/press-releases/543m-in-bets-521k-in-taxes-missouris-promo-deductions-gut-first-month-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38915815",
+    "slug": "543m-in-bets-521k-in-taxes-missouris-promo-deductions-gut-first-month-2026",
+    "title": "$543M in Bets, $521K in Taxes: Missouri’s Promo Deductions Gut First Month",
+    "publishedAt": "2026-02-02T10:56:20Z",
+    "modifiedAt": "2026-02-02T10:56:20Z",
+    "dateline": "2026-02-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/108030/missouri-sports-betting-handle-taxes-promo-deductions",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/missouri-sports-betting-st-louis-busch-stadium-108035.jpg?v=3",
+    "excerpt": "More than $500 million in bets flowed through Missouri’s new sportsbooks in December — yet the state collected just $521,000 in taxes. Missouri’s first month of legal sports betting generated $54 million in wagers, according to figures released January 30 by t",
+    "lede": "More than $500 million in bets flowed through Missouri’s new sportsbooks in December — yet the state collected just $521,000 in taxes.",
+    "body": [
+      "More than $500 million in bets flowed through Missouri’s new sportsbooks in December — yet the state collected just $521,000 in taxes.",
+      "Missouri’s first month of legal sports betting generated $54 million in wagers, according to figures released January 30 by the Missouri Gaming Commission, with online sportsbooks accounting for 99% of activity.",
+      "FanDuel led the market with 39.5% of the total online handle , followed closely by DraftKings at 36%. Bet365 unexpectedly ranked third with $57.7 million in handle, giving it a 10.7% share of the online market, among eight live sportsbooks.",
+      "BetMGM and Fanatics rounded out the top five. Circa Sports, which earned one of the two untethered licenses, handled just $1.4 million in bets.",
+      "Among retail sportsbooks, the Fanatics Sportsbook at Ameristar posted the largest handle, taking in $827,146.",
+      "The MGC broke the data down by sport for each sportsbook, an approach few other states use. Notably, 62% of FanDuel’s wagers were parlays. FanDuel posted a 36% hold on parlays, compared with 6.5% on standard football bets. The gap underscores how lucrative parlays are for operators."
+    ]
+  }
+}

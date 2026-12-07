@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/data.json",
+  "title": "Merkur to acquire controlling stake in Société Française de Casinos — CryptoCasinoMedia",
+  "description": "If successful, Merkur intends to compel minority shareholders to sell and subsequently delist DFC from Euronext Paris.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/09/Merkur-Slots-Frontage-adjusted_720_409_FIX-2.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Merkur to acquire controlling stake in Société Française de Casinos",
+        "description": "If successful, Merkur intends to compel minority shareholders to sell and subsequently delist DFC from Euronext Paris.",
+        "datePublished": "2026-09-03T08:13:33Z",
+        "dateModified": "2026-09-03T08:13:33Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/09/Merkur-Slots-Frontage-adjusted_720_409_FIX-2.jpg?v=3",
+          "caption": "Merkur to acquire controlling stake in Société Française de Casinos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Merkur Spielbanken Beteiligungs GmbH, a subsidiary of Merkur AG has reached an agreement to acquire a controlling interest in Société Française de Casinos (SFC). The development marks a significant move by Merkur to expand its footprint within the French regulated gambling market. On 27 August , Merkur signed a put option agreement with GPG Groupe Philippe Ginestet and DOFA, enabling the purchase of Casigrangi. Casigrangi is the parent company of the Le Stelsia casino group, which operates seven small to mid-sized casinos across France along with related hospitality, restaurant and entertainment businesses. Key casino locations include Megève, Granville and Mimizan. Additionally, Casigrangi controls SFC, which itself operates casinos in Châtel-Guyon, Collioure, Gruissan and Port-la-Nouvelle. Under the terms of the agreement, Merkur will acquire 95% of Casigrangi, while DOFA will retain a 5% interest, subject to reciprocal put and call options exercisable in the future.",
+        "dateline": "2026-09-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Merkur Spielbanken Beteiligungs GmbH, a subsidiary of Merkur AG has reached an agreement to acquire a controlling interest in Société Française de Casinos (SFC)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The development marks a significant move by Merkur to expand its footprint within the French regulated gambling market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Merkur to acquire controlling stake in Société Française de Casinos",
+            "item": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23929070",
+    "slug": "merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026",
+    "title": "Merkur to acquire controlling stake in Société Française de Casinos",
+    "publishedAt": "2026-09-03T08:13:33Z",
+    "modifiedAt": "2026-09-03T08:13:33Z",
+    "dateline": "2026-09-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/merkur-to-acquire-controlling-stake-in-societe-francaise-de-casinos/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/09/Merkur-Slots-Frontage-adjusted_720_409_FIX-2.jpg?v=3",
+    "excerpt": "If successful, Merkur intends to compel minority shareholders to sell and subsequently delist DFC from Euronext Paris.",
+    "lede": "Merkur Spielbanken Beteiligungs GmbH, a subsidiary of Merkur AG has reached an agreement to acquire a controlling interest in Société Française de Casinos (SFC).",
+    "body": [
+      "Merkur Spielbanken Beteiligungs GmbH, a subsidiary of Merkur AG has reached an agreement to acquire a controlling interest in Société Française de Casinos (SFC).",
+      "The development marks a significant move by Merkur to expand its footprint within the French regulated gambling market.",
+      "On 27 August , Merkur signed a put option agreement with GPG Groupe Philippe Ginestet and DOFA, enabling the purchase of Casigrangi.",
+      "Casigrangi is the parent company of the Le Stelsia casino group, which operates seven small to mid-sized casinos across France along with related hospitality, restaurant and entertainment businesses.",
+      "Key casino locations include Megève, Granville and Mimizan. Additionally, Casigrangi controls SFC, which itself operates casinos in Châtel-Guyon, Collioure, Gruissan and Port-la-Nouvelle.",
+      "Under the terms of the agreement, Merkur will acquire 95% of Casigrangi, while DOFA will retain a 5% interest, subject to reciprocal put and call options exercisable in the future."
+    ]
+  }
+}

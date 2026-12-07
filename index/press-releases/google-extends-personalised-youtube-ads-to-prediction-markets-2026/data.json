@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/google-extends-personalised-youtube-ads-to-prediction-markets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/google-extends-personalised-youtube-ads-to-prediction-markets-2026/data.json",
+  "title": "Google extends personalised YouTube ads to prediction markets — CryptoCasinoMedia",
+  "description": "Operators must still meet separate licensing and location requirements to advertise, and users under 18 remain ineligible for personalised ads.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/3ecfe291-582f-4988-aed4-a342a47bfca3.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/google-extends-personalised-youtube-ads-to-prediction-markets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Google extends personalised YouTube ads to prediction markets",
+        "description": "Operators must still meet separate licensing and location requirements to advertise, and users under 18 remain ineligible for personalised ads.",
+        "datePublished": "2026-11-04T12:39:28Z",
+        "dateModified": "2026-11-04T12:39:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/google-extends-personalised-youtube-ads-to-prediction-markets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/3ecfe291-582f-4988-aed4-a342a47bfca3.jpg?v=3",
+          "caption": "Google extends personalised YouTube ads to prediction markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Operators must still meet separate licensing and location requirements to advertise, and users under 18 remain ineligible for personalised ads. US.- Google has expanded the use of personalised gambling advertising on YouTube in the US, UK and Canada, bringing prediction markets within its sensitive-category targeting rules. The change took effect on October 30. Operators in the prediction market sector must still meet a separate set of requirements to advertise, including location-based restrictions. Personalised advertising allows businesses to reach groups based on characteristics or interests, but Google applies additional safeguards to sensitive categories such as gambling. Advertisers can use audiences predefined by Google, which the company says are configured to exclude sensitive user signals. Available categories include interests, demographics and location. However, advertisers cannot create their own customer groups for campaigns involving sensitive categories. To advertise prediction-market products, businesses must hold “all applicable local financial, commodity, and/or gaming licences”, according to Google’s policy. The approved locations currently include parts of the US, with Connecticut, Michigan, Nevada, New York and Ohio excluded. The UK and Canada are not included in the list. In the US, the requirements cover qualifying exchanges authorised by the Commodity Futures Trading Commission (CFTC) and brokerages authorised by the National Futures Association (NFA), provided they offer access to specified exchange-listed products. Google prohibits advertisements for binary options that offer a fixed payout or no payout depending on movements in a financial asset’s price. Google’s broader gambling advertising policy continues to require advertisers to obtain certification, comply with local licensing rules, provide responsible gambling information and must not target minors. An update to Google’s gambling advertising certification process on September 14 extended the “good policy health” checks that the company began applying in selected gambling markets in March 2026 to every category covered by the Gambling and Games Policy.",
+        "dateline": "2026-11-04 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operators must still meet separate licensing and location requirements to advertise, and users under 18 remain ineligible for personalised ads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Google has expanded the use of personalised gambling advertising on YouTube in the US, UK and Canada, bringing prediction markets within its sensitive-category targeting rules. The change took effect on October 30. Operators in the prediction market sector must still meet a separate set of requirements to advertise, including location-based restrictions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Google extends personalised YouTube ads to prediction markets",
+            "item": "https://cryptocasinomedia.com/press-releases/google-extends-personalised-youtube-ads-to-prediction-markets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-93415449",
+    "slug": "google-extends-personalised-youtube-ads-to-prediction-markets-2026",
+    "title": "Google extends personalised YouTube ads to prediction markets",
+    "publishedAt": "2026-11-04T12:39:28Z",
+    "modifiedAt": "2026-11-04T12:39:28Z",
+    "dateline": "2026-11-04 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/google-youtube-prediction-markets-personalised-ads",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/3ecfe291-582f-4988-aed4-a342a47bfca3.jpg?v=3",
+    "excerpt": "Operators must still meet separate licensing and location requirements to advertise, and users under 18 remain ineligible for personalised ads.",
+    "lede": "Operators must still meet separate licensing and location requirements to advertise, and users under 18 remain ineligible for personalised ads.",
+    "body": [
+      "Operators must still meet separate licensing and location requirements to advertise, and users under 18 remain ineligible for personalised ads.",
+      "US.- Google has expanded the use of personalised gambling advertising on YouTube in the US, UK and Canada, bringing prediction markets within its sensitive-category targeting rules. The change took effect on October 30. Operators in the prediction market sector must still meet a separate set of requirements to advertise, including location-based restrictions.",
+      "Personalised advertising allows businesses to reach groups based on characteristics or interests, but Google applies additional safeguards to sensitive categories such as gambling. Advertisers can use audiences predefined by Google, which the company says are configured to exclude sensitive user signals. Available categories include interests, demographics and location. However, advertisers cannot create their own customer groups for campaigns involving sensitive categories.",
+      "To advertise prediction-market products, businesses must hold “all applicable local financial, commodity, and/or gaming licences”, according to Google’s policy. The approved locations currently include parts of the US, with Connecticut, Michigan, Nevada, New York and Ohio excluded. The UK and Canada are not included in the list.",
+      "In the US, the requirements cover qualifying exchanges authorised by the Commodity Futures Trading Commission (CFTC) and brokerages authorised by the National Futures Association (NFA), provided they offer access to specified exchange-listed products. Google prohibits advertisements for binary options that offer a fixed payout or no payout depending on movements in a financial asset’s price.",
+      "Google’s broader gambling advertising policy continues to require advertisers to obtain certification, comply with local licensing rules, provide responsible gambling information and must not target minors. An update to Google’s gambling advertising certification process on September 14 extended the “good policy health” checks that the company began applying in selected gambling markets in March 2026 to every category covered by the Gambling and Games Policy."
+    ]
+  }
+}

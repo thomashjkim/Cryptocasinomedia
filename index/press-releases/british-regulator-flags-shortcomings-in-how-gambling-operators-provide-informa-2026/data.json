@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/british-regulator-flags-shortcomings-in-how-gambling-operators-provide-informa-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/british-regulator-flags-shortcomings-in-how-gambling-operators-provide-informa-2026/data.json",
+  "title": "British regulator flags shortcomings in how gambling operators provide information to consumers — CryptoCasinoMedia",
+  "description": "Consumers told the Gambling Commission that information is often unclear and difficult to find.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/b78579b5-89de-41ef-9445-e15b0205be0e.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/british-regulator-flags-shortcomings-in-how-gambling-operators-provide-informa-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "British regulator flags shortcomings in how gambling operators provide information to consumers",
+        "description": "Consumers told the Gambling Commission that information is often unclear and difficult to find.",
+        "datePublished": "2026-09-16T21:34:07Z",
+        "dateModified": "2026-09-16T21:34:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/british-regulator-flags-shortcomings-in-how-gambling-operators-provide-informa-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/b78579b5-89de-41ef-9445-e15b0205be0e.jpg?v=3",
+          "caption": "British regulator flags shortcomings in how gambling operators provide information to consumers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Consumers told the Gambling Commission that information is often unclear and difficult to find. UK.- The British Gambling Commission has published new research examining how gamblers define “informed choice” as the regulator puts more emphasis on consumer perspectives. The findings highlighted several shortcomings in how gambling information is delivered and found a recurring theme: consumers often distinguish between information being available and actually feeling informed. Conducted by the Behavioural Insights Team and introduced by Commission Strategy Manager Donna Bateman , the study drew on 53 evidence sources, three deliberative focus groups and four in-depth interviews with people considered at higher risk of gambling harm. Rather than assessing whether operators provide sufficient information under the existing regulatory standards, researchers explored how consumers interpret the concept of informed choice and whether the information available genuinely aids their decision-making. Participants reported that key information was frequently difficult to locate , presented in an unclear way or delivered at moments when it was of limited practical use. As a result, the study concluded that gambling operators merely making information available does not necessarily enable informed decision-making. The regulator noted that while participants said details about products and risks were generally available across licensed gambling services, this information can become obscured during fast-moving gambling sessions, be it online or at land-based venues. Respondents also suggested that operators often treat customers as a single group rather than recognising differences between new and experienced gamblers. Many participants argued that first-time users require different forms of guidance and support compared to those who are already familiar with gambling products.",
+        "dateline": "2026-09-16 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Consumers told the Gambling Commission that information is often unclear and difficult to find."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The British Gambling Commission has published new research examining how gamblers define “informed choice” as the regulator puts more emphasis on consumer perspectives. The findings highlighted several shortcomings in how gambling information is delivered and found a recurring theme: consumers often distinguish between information being available and actually feeling informed."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "British regulator flags shortcomings in how gambling operators provide information to consumers",
+            "item": "https://cryptocasinomedia.com/press-releases/british-regulator-flags-shortcomings-in-how-gambling-operators-provide-informa-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71786735",
+    "slug": "british-regulator-flags-shortcomings-in-how-gambling-operators-provide-informa-2026",
+    "title": "British regulator flags shortcomings in how gambling operators provide information to consumers",
+    "publishedAt": "2026-09-16T21:34:07Z",
+    "modifiedAt": "2026-09-16T21:34:07Z",
+    "dateline": "2026-09-16 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/british-regulator-flags-shortcomings-in-how-gambling-operators-provide-information-to-consumers",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/b78579b5-89de-41ef-9445-e15b0205be0e.jpg?v=3",
+    "excerpt": "Consumers told the Gambling Commission that information is often unclear and difficult to find.",
+    "lede": "Consumers told the Gambling Commission that information is often unclear and difficult to find.",
+    "body": [
+      "Consumers told the Gambling Commission that information is often unclear and difficult to find.",
+      "UK.- The British Gambling Commission has published new research examining how gamblers define “informed choice” as the regulator puts more emphasis on consumer perspectives. The findings highlighted several shortcomings in how gambling information is delivered and found a recurring theme: consumers often distinguish between information being available and actually feeling informed.",
+      "Conducted by the Behavioural Insights Team and introduced by Commission Strategy Manager Donna Bateman , the study drew on 53 evidence sources, three deliberative focus groups and four in-depth interviews with people considered at higher risk of gambling harm.",
+      "Rather than assessing whether operators provide sufficient information under the existing regulatory standards, researchers explored how consumers interpret the concept of informed choice and whether the information available genuinely aids their decision-making.",
+      "Participants reported that key information was frequently difficult to locate , presented in an unclear way or delivered at moments when it was of limited practical use. As a result, the study concluded that gambling operators merely making information available does not necessarily enable informed decision-making.",
+      "The regulator noted that while participants said details about products and risks were generally available across licensed gambling services, this information can become obscured during fast-moving gambling sessions, be it online or at land-based venues. Respondents also suggested that operators often treat customers as a single group rather than recognising differences between new and experienced gamblers. Many participants argued that first-time users require different forms of guidance and support compared to those who are already familiar with gambling products."
+    ]
+  }
+}

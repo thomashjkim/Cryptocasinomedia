@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cftc-filings-test-the-line-between-prediction-markets-and-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-filings-test-the-line-between-prediction-markets-and-gambling-2026/data.json",
+  "title": "CFTC filings test the line between prediction markets and gambling — CryptoCasinoMedia",
+  "description": "CFTC prediction market proposals face White House review as states challenge oversight of sports contracts and gambling products, raising the stakes.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/cftc-filings-prediction-markets-gambling.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cftc-filings-test-the-line-between-prediction-markets-and-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFTC filings test the line between prediction markets and gambling",
+        "description": "CFTC prediction market proposals face White House review as states challenge oversight of sports contracts and gambling products, raising the stakes.",
+        "datePublished": "2026-10-01T19:00:00Z",
+        "dateModified": "2026-10-01T19:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cftc-filings-test-the-line-between-prediction-markets-and-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/cftc-filings-prediction-markets-gambling.webp?v=3",
+          "caption": "CFTC filings test the line between prediction markets and gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The Commodity Futures Trading Commission (CFTC) has sent two prediction-market proposals to the White House for review, bringing a dispute over federal authority and state gambling laws closer to a formal regulatory test. The proposals address whether event contracts count as swaps and whether casino-style products should fall outside the agency’s jurisdiction. The filings were under review by the Office of Information and Regulatory Affairs (OIRA) , which examines federal rules before publication, according to Traders Union’s report published on Wednesday 30 October. Their progress comes as states and platforms contest whether sports-related contracts are federally regulated financial products or gambling subject to state law. One proposal would broaden the definition of a swap to include event contracts; the other would exclude casino-style gambling products from CFTC oversight. Together, they could help define which products the federal derivatives regulator can oversee, though the filings alone do not settle the wider dispute over sports contracts. The CFTC’s position is that most contracts on platforms such as Kalshi and Polymarket , including sports-related products, qualify as swaps and fall under federal oversight. Several states take the opposing view, arguing that some platforms are offering gambling products in violation of state laws. Their objections include concerns about age limits and tax obligations. The stakes extend beyond legal classification. Prediction-market platforms have grown into businesses valued in the tens of billions of dollars, with contracts spanning areas such as sport, entertainment and corporate events. A clearer federal framework could affect which products platforms can offer and how they must structure their operations; continued state enforcement could leave them facing different requirements across jurisdictions. The CFTC’s claim to broader oversight has already drawn opposition from state officials, including in the dispute over whether state regulation undermines a federal prediction-market framework .",
+        "dateline": "2026-10-01 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Commodity Futures Trading Commission (CFTC) has sent two prediction-market proposals to the White House for review, bringing a dispute over federal authority and state gambling laws closer to a formal regulatory test. The proposals address whether event contracts count as swaps and whether casino-style products should fall outside the agency’s jurisdiction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The filings were under review by the Office of Information and Regulatory Affairs (OIRA) , which examines federal rules before publication, according to Traders Union’s report published on Wednesday 30 October. Their progress comes as states and platforms contest whether sports-related contracts are federally regulated financial products or gambling subject to state law."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFTC filings test the line between prediction markets and gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/cftc-filings-test-the-line-between-prediction-markets-and-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18006454",
+    "slug": "cftc-filings-test-the-line-between-prediction-markets-and-gambling-2026",
+    "title": "CFTC filings test the line between prediction markets and gambling",
+    "publishedAt": "2026-10-01T19:00:00Z",
+    "modifiedAt": "2026-10-01T19:00:00Z",
+    "dateline": "2026-10-01 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/01/cftc-prediction-market-rules/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/cftc-filings-prediction-markets-gambling.webp?v=3",
+    "excerpt": "CFTC prediction market proposals face White House review as states challenge oversight of sports contracts and gambling products, raising the stakes.",
+    "lede": "The Commodity Futures Trading Commission (CFTC) has sent two prediction-market proposals to the White House for review, bringing a dispute over federal authority and state gambling laws closer to a formal regulatory test. The proposals address whether event contracts count as swaps and whether casino-style products should fall outside the agency’s jurisdiction.",
+    "body": [
+      "The Commodity Futures Trading Commission (CFTC) has sent two prediction-market proposals to the White House for review, bringing a dispute over federal authority and state gambling laws closer to a formal regulatory test. The proposals address whether event contracts count as swaps and whether casino-style products should fall outside the agency’s jurisdiction.",
+      "The filings were under review by the Office of Information and Regulatory Affairs (OIRA) , which examines federal rules before publication, according to Traders Union’s report published on Wednesday 30 October. Their progress comes as states and platforms contest whether sports-related contracts are federally regulated financial products or gambling subject to state law.",
+      "One proposal would broaden the definition of a swap to include event contracts; the other would exclude casino-style gambling products from CFTC oversight. Together, they could help define which products the federal derivatives regulator can oversee, though the filings alone do not settle the wider dispute over sports contracts.",
+      "The CFTC’s position is that most contracts on platforms such as Kalshi and Polymarket , including sports-related products, qualify as swaps and fall under federal oversight. Several states take the opposing view, arguing that some platforms are offering gambling products in violation of state laws. Their objections include concerns about age limits and tax obligations.",
+      "The stakes extend beyond legal classification. Prediction-market platforms have grown into businesses valued in the tens of billions of dollars, with contracts spanning areas such as sport, entertainment and corporate events. A clearer federal framework could affect which products platforms can offer and how they must structure their operations; continued state enforcement could leave them facing different requirements across jurisdictions.",
+      "The CFTC’s claim to broader oversight has already drawn opposition from state officials, including in the dispute over whether state regulation undermines a federal prediction-market framework ."
+    ]
+  }
+}

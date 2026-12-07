@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/light-wonder-brings-latest-game-innovations-to-portomaso-casino-launch-event-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-brings-latest-game-innovations-to-portomaso-casino-launch-event-2026/data.json",
+  "title": "Light & Wonder brings latest game innovations to Portomaso Casino launch event — CryptoCasinoMedia",
+  "description": "Light & Wonder hosted a launch event in collaboration with Tumas Group at Portomaso Casino, showcasing its engaging product portfolio.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/casinoportamosa2-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/light-wonder-brings-latest-game-innovations-to-portomaso-casino-launch-event-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Light & Wonder brings latest game innovations to Portomaso Casino launch event",
+        "description": "Light & Wonder hosted a launch event in collaboration with Tumas Group at Portomaso Casino, showcasing its engaging product portfolio.",
+        "datePublished": "2026-05-22T08:52:15Z",
+        "dateModified": "2026-05-22T08:52:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/light-wonder-brings-latest-game-innovations-to-portomaso-casino-launch-event-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/casinoportamosa2-scaled.jpg?v=3",
+          "caption": "Light & Wonder brings latest game innovations to Portomaso Casino launch event",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Light & Wonder took centre stage at Portomaso Casino in Malta, delivering a compelling showcase of its product portfolio while underlining its position as a trusted long-term partner of Tumas Group. The event, which took place in April, proved an ideal platform for the supplier to demonstrate the strength of its offering through a fully immersive casino floor experience. Light & Wonder delivered a full suite of themed items, promotional assets and on‑site activations to build excitement around games such as Huff N’ Even More Puff, Huff N’ Puff Money Mansion and Lion Link Fortune. Branded merchandise, scratch & win cards and Huff N’ Puff costumed characters were showcased, while an on-site photographer captured engaging moments. Light & Wonder’s presence at the event demonstrated the strength of its product portfolio and the value it delivers to its customers. The relationship with Tumas Group has grown significantly since its inception in 2010, spanning both land-based and online operations. Light & Wonder accounts for 50% of the streaming studio products used by Tumas Group’s B2B partner Religa, including all its table games. “We have had the pleasure of working with Light & Wonder as a supplier of slot machines for several years, and the partnership has consistently delivered strong results for our casino operations,” Tumas Gaming CEO Jesmond Galea said.",
+        "dateline": "2026-05-22 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Light & Wonder took centre stage at Portomaso Casino in Malta, delivering a compelling showcase of its product portfolio while underlining its position as a trusted long-term partner of Tumas Group."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The event, which took place in April, proved an ideal platform for the supplier to demonstrate the strength of its offering through a fully immersive casino floor experience."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Light & Wonder brings latest game innovations to Portomaso Casino launch event",
+            "item": "https://cryptocasinomedia.com/press-releases/light-wonder-brings-latest-game-innovations-to-portomaso-casino-launch-event-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1785261",
+    "slug": "light-wonder-brings-latest-game-innovations-to-portomaso-casino-launch-event-2026",
+    "title": "Light & Wonder brings latest game innovations to Portomaso Casino launch event",
+    "publishedAt": "2026-05-22T08:52:15Z",
+    "modifiedAt": "2026-05-22T08:52:15Z",
+    "dateline": "2026-05-22 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/light-wonder-game-innovations-portomaso-casino/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/casinoportamosa2-scaled.jpg?v=3",
+    "excerpt": "Light & Wonder hosted a launch event in collaboration with Tumas Group at Portomaso Casino, showcasing its engaging product portfolio.",
+    "lede": "Light & Wonder took centre stage at Portomaso Casino in Malta, delivering a compelling showcase of its product portfolio while underlining its position as a trusted long-term partner of Tumas Group.",
+    "body": [
+      "Light & Wonder took centre stage at Portomaso Casino in Malta, delivering a compelling showcase of its product portfolio while underlining its position as a trusted long-term partner of Tumas Group.",
+      "The event, which took place in April, proved an ideal platform for the supplier to demonstrate the strength of its offering through a fully immersive casino floor experience.",
+      "Light & Wonder delivered a full suite of themed items, promotional assets and on‑site activations to build excitement around games such as Huff N’ Even More Puff, Huff N’ Puff Money Mansion and Lion Link Fortune. Branded merchandise, scratch & win cards and Huff N’ Puff costumed characters were showcased, while an on-site photographer captured engaging moments.",
+      "Light & Wonder’s presence at the event demonstrated the strength of its product portfolio and the value it delivers to its customers.",
+      "The relationship with Tumas Group has grown significantly since its inception in 2010, spanning both land-based and online operations. Light & Wonder accounts for 50% of the streaming studio products used by Tumas Group’s B2B partner Religa, including all its table games.",
+      "“We have had the pleasure of working with Light & Wonder as a supplier of slot machines for several years, and the partnership has consistently delivered strong results for our casino operations,” Tumas Gaming CEO Jesmond Galea said."
+    ]
+  }
+}

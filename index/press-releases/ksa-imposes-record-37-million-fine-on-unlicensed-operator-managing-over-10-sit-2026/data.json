@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ksa-imposes-record-37-million-fine-on-unlicensed-operator-managing-over-10-sit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ksa-imposes-record-37-million-fine-on-unlicensed-operator-managing-over-10-sit-2026/data.json",
+  "title": "KSA imposes record €37 million fine on unlicensed operator managing over 10 sites — CryptoCasinoMedia",
+  "description": "The fine stems from inadequate age verification procedures as well as an acceptance of cryptocurrency as payment.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ksa-imposes-record-37-million-fine-on-unlicensed-operator-managing-over-10-sit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KSA imposes record €37 million fine on unlicensed operator managing over 10 sites",
+        "description": "The fine stems from inadequate age verification procedures as well as an acceptance of cryptocurrency as payment.",
+        "datePublished": "2026-10-23T09:29:16Z",
+        "dateModified": "2026-10-23T09:29:16Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ksa-imposes-record-37-million-fine-on-unlicensed-operator-managing-over-10-sit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+          "caption": "KSA imposes record €37 million fine on unlicensed operator managing over 10 sites",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The Netherlands Gambling Authority (KSA) has issued its largest-ever fine, amounting to €37 million, against EOD Code SRL for operating unlicensed online gambling services targeting players within the Netherlands. Thursday’s significant enforcement action follows an extensive investigation revealing the company’s unauthorised provision of gambling platforms accessible to Dutch users. The KSA inquiry found that EOD Code SRL managed a network of over a dozen gambling websites, including platforms such as Instantcasino, Skyhills, Slotmonster, Betiro, Betblast, Fastslots, Goldenpanda, Sambaslots, Winningz, Incognitocasino, Foxygold, and Luckypays. Crucially, these sites allowed Dutch residents to place bets despite the operator lacking a valid Dutch licence, thereby violating national gambling laws. KSA inspectors confirmed that bets could be successfully placed from within the Netherlands on several of these sites. This access directly contravenes regulations requiring licensed operators to block Dutch users from unlicensed gambling services. The authority raised concerns about numerous aggravating factors affecting these websites. Notably, many displayed inadequate or unclear age verification procedures, undermining efforts to prevent underage gambling.",
+        "dateline": "2026-10-23 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Netherlands Gambling Authority (KSA) has issued its largest-ever fine, amounting to €37 million, against EOD Code SRL for operating unlicensed online gambling services targeting players within the Netherlands."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Thursday’s significant enforcement action follows an extensive investigation revealing the company’s unauthorised provision of gambling platforms accessible to Dutch users."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KSA imposes record €37 million fine on unlicensed operator managing over 10 sites",
+            "item": "https://cryptocasinomedia.com/press-releases/ksa-imposes-record-37-million-fine-on-unlicensed-operator-managing-over-10-sit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-35994871",
+    "slug": "ksa-imposes-record-37-million-fine-on-unlicensed-operator-managing-over-10-sit-2026",
+    "title": "KSA imposes record €37 million fine on unlicensed operator managing over 10 sites",
+    "publishedAt": "2026-10-23T09:29:16Z",
+    "modifiedAt": "2026-10-23T09:29:16Z",
+    "dateline": "2026-10-23 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/ksa-imposed-record-37-million-fine-unlicensed-operator-10-sites/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/joao-guimaraes-8fantyh9jji-unsplash-scaled.jpg?v=3",
+    "excerpt": "The fine stems from inadequate age verification procedures as well as an acceptance of cryptocurrency as payment.",
+    "lede": "The Netherlands Gambling Authority (KSA) has issued its largest-ever fine, amounting to €37 million, against EOD Code SRL for operating unlicensed online gambling services targeting players within the Netherlands.",
+    "body": [
+      "The Netherlands Gambling Authority (KSA) has issued its largest-ever fine, amounting to €37 million, against EOD Code SRL for operating unlicensed online gambling services targeting players within the Netherlands.",
+      "Thursday’s significant enforcement action follows an extensive investigation revealing the company’s unauthorised provision of gambling platforms accessible to Dutch users.",
+      "The KSA inquiry found that EOD Code SRL managed a network of over a dozen gambling websites, including platforms such as Instantcasino, Skyhills, Slotmonster, Betiro, Betblast, Fastslots, Goldenpanda, Sambaslots, Winningz, Incognitocasino, Foxygold, and Luckypays.",
+      "Crucially, these sites allowed Dutch residents to place bets despite the operator lacking a valid Dutch licence, thereby violating national gambling laws.",
+      "KSA inspectors confirmed that bets could be successfully placed from within the Netherlands on several of these sites. This access directly contravenes regulations requiring licensed operators to block Dutch users from unlicensed gambling services.",
+      "The authority raised concerns about numerous aggravating factors affecting these websites. Notably, many displayed inadequate or unclear age verification procedures, undermining efforts to prevent underage gambling."
+    ]
+  }
+}

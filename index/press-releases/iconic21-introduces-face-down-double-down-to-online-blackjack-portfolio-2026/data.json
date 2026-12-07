@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iconic21-introduces-face-down-double-down-to-online-blackjack-portfolio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iconic21-introduces-face-down-double-down-to-online-blackjack-portfolio-2026/data.json",
+  "title": "ICONIC21 introduces Face Down Double Down to online Blackjack portfolio — CryptoCasinoMedia",
+  "description": "The feature doesn’t change Blackjack’s rules or maths, only when players see the extra card they drew on a double down.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/ICONIC21-Face-Down-Double-Down.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iconic21-introduces-face-down-double-down-to-online-blackjack-portfolio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ICONIC21 introduces Face Down Double Down to online Blackjack portfolio",
+        "description": "The feature doesn’t change Blackjack’s rules or maths, only when players see the extra card they drew on a double down.",
+        "datePublished": "2026-10-06T08:58:45Z",
+        "dateModified": "2026-10-06T08:58:45Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iconic21-introduces-face-down-double-down-to-online-blackjack-portfolio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/ICONIC21-Face-Down-Double-Down.jpg?v=3",
+          "caption": "ICONIC21 introduces Face Down Double Down to online Blackjack portfolio",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The feature doesn’t change Blackjack’s rules or maths, only when players see the extra card they drew on a double down. Press release.- ICONIC21 has launched Face Down Double Down , a new Blackjack feature designed to bring a familiar land-based casino experience to online tables while adding an extra layer of suspense for players. The feature is now available in selected ICONIC21 Blackjack titles, including 7-Seater Blackjack and Private Blackjack . Face Down Double Down expands one of Blackjack’s most recognisable decisions. Following the initial deal, players are presented with two doubling options: Double Face Up , which follows the standard Double action and reveals the additional card immediately, and Double Face Down , where the additional card remains hidden until the dealer completes their hand. In both cases, the player doubles their original wager and receives a single additional card. The difference lies in when that card is revealed. With the Face Down option, the card stays concealed until the end of the round, creating a delayed reveal that can significantly heighten anticipation. The mechanic is inspired by a land-based Blackjack practice in which a doubled card can be dealt face down, preserving uncertainty until the outcome is revealed.",
+        "dateline": "2026-10-06 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The feature doesn’t change Blackjack’s rules or maths, only when players see the extra card they drew on a double down."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- ICONIC21 has launched Face Down Double Down , a new Blackjack feature designed to bring a familiar land-based casino experience to online tables while adding an extra layer of suspense for players."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ICONIC21 introduces Face Down Double Down to online Blackjack portfolio",
+            "item": "https://cryptocasinomedia.com/press-releases/iconic21-introduces-face-down-double-down-to-online-blackjack-portfolio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82536983",
+    "slug": "iconic21-introduces-face-down-double-down-to-online-blackjack-portfolio-2026",
+    "title": "ICONIC21 introduces Face Down Double Down to online Blackjack portfolio",
+    "publishedAt": "2026-10-06T08:58:45Z",
+    "modifiedAt": "2026-10-06T08:58:45Z",
+    "dateline": "2026-10-06 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/iconic21-face-down-double-down",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/ICONIC21-Face-Down-Double-Down.jpg?v=3",
+    "excerpt": "The feature doesn’t change Blackjack’s rules or maths, only when players see the extra card they drew on a double down.",
+    "lede": "The feature doesn’t change Blackjack’s rules or maths, only when players see the extra card they drew on a double down.",
+    "body": [
+      "The feature doesn’t change Blackjack’s rules or maths, only when players see the extra card they drew on a double down.",
+      "Press release.- ICONIC21 has launched Face Down Double Down , a new Blackjack feature designed to bring a familiar land-based casino experience to online tables while adding an extra layer of suspense for players.",
+      "The feature is now available in selected ICONIC21 Blackjack titles, including 7-Seater Blackjack and Private Blackjack .",
+      "Face Down Double Down expands one of Blackjack’s most recognisable decisions. Following the initial deal, players are presented with two doubling options: Double Face Up , which follows the standard Double action and reveals the additional card immediately, and Double Face Down , where the additional card remains hidden until the dealer completes their hand.",
+      "In both cases, the player doubles their original wager and receives a single additional card. The difference lies in when that card is revealed. With the Face Down option, the card stays concealed until the end of the round, creating a delayed reveal that can significantly heighten anticipation.",
+      "The mechanic is inspired by a land-based Blackjack practice in which a doubled card can be dealt face down, preserving uncertainty until the outcome is revealed."
+    ]
+  }
+}

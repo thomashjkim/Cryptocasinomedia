@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kambi-world-cup-report-2026-bet-builder-doubles-to-35-of-tickets-as-player-pro-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-world-cup-report-2026-bet-builder-doubles-to-35-of-tickets-as-player-pro-2026/data.json",
+  "title": "Kambi World Cup Report 2026: Bet Builder doubles to 35% of tickets as player props take over the sportsbook — CryptoCasinoMedia",
+  "description": "Kambi’s World Cup Report 2026 shows Bet Builder doubled to 35% of all tickets on its network, live Bet Builder jumped from 3% to 22% of in-play bets, and 65% of builders now carry at least one player prop.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/Kambi-official-logo.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kambi-world-cup-report-2026-bet-builder-doubles-to-35-of-tickets-as-player-pro-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kambi World Cup Report 2026: Bet Builder doubles to 35% of tickets as player props take over the sportsbook",
+        "description": "Kambi’s World Cup Report 2026 shows Bet Builder doubled to 35% of all tickets on its network, live Bet Builder jumped from 3% to 22% of in-play bets, and 65% of builders now carry at least one player prop.",
+        "datePublished": "2026-09-02T07:53:15Z",
+        "dateModified": "2026-09-02T07:53:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kambi-world-cup-report-2026-bet-builder-doubles-to-35-of-tickets-as-player-pro-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/Kambi-official-logo.png?v=3",
+          "caption": "Kambi World Cup Report 2026: Bet Builder doubles to 35% of tickets as player props take over the sportsbook",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kambi’s World Cup Report 2026 shows Bet Builder doubled to 35% of all tickets on its network, live Bet Builder jumped from 3% to 22% of in-play bets, and 65% of builders now carry at least one player prop. Special report.- Bettors on Kambi’s global network placed more than 100 million wagers across the 104 matches of the 2026 FIFA World Cup, generating over €1 billion in Turnkey Sportsbook turnover as Spain beat defending champions Argentina 1-0 after extra time in the 19 July final at MetLife Stadium. Kambi’s World Cup Report 2026, compiled from more than 60 Turnkey partners, shows why the tournament mattered commercially: Bet Builder doubled its share of tickets to 35%, live Bet Builder rose from 3% to 22% of in-play bets, and 65% of Bet Builders now carry at least one player prop, up from 25% in 2022. Nearly one in four customers placed their first wager on the Kambi network during the competition, and those first-time tickets accounted for 13% of tournament turnover. The report is the supplier’s fullest public readout of how demand actually behaved once the expanded 48-team, 39-day tournament was over. It sits alongside Kambi’s Q2 results , which put operator trading margin for the full World Cup at 18%, average turnover per match about 20% higher than in 2022, and platform uptime at 100%. Partners’ GGR on the event was described on the earnings call as three times the 2022 level. This instalment of Focus Gaming News’ World Cup coverage uses that dataset to answer a narrower question than who lifted the trophy: what did customers actually bet, and which products turned a five-week spike into something operators can keep? More than 100 million bets flowed through Kambi’s Turnkey Sportsbook alone. That figure excludes the additional volume on Odds Feed+. The final itself produced more than one million unique combinations. Semi-finals had already cleared 700,000 unique combinations per match. Commercial context matters because the fixture list was longer, not just louder. FIFA staged 60% more matches than in 2022. Kambi still reported higher average turnover per match and a higher average stake. Americas partners generated 57% of global network turnover during the Q2 portion of the tournament, against 38% at the 2022 World Cup — a reminder that kick-off times that were awkward for Europe were a feature, not a bug, for a geographically spread book.",
+        "dateline": "2026-09-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kambi’s World Cup Report 2026 shows Bet Builder doubled to 35% of all tickets on its network, live Bet Builder jumped from 3% to 22% of in-play bets, and 65% of builders now carry at least one player prop."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Special report.- Bettors on Kambi’s global network placed more than 100 million wagers across the 104 matches of the 2026 FIFA World Cup, generating over €1 billion in Turnkey Sportsbook turnover as Spain beat defending champions Argentina 1-0 after extra time in the 19 July final at MetLife Stadium. Kambi’s World Cup Report 2026, compiled from more than 60 Turnkey partners, shows why the tournament mattered commercially: Bet Builder doubled its share of tickets to 35%, live Bet Builder rose from 3% to 22% of in-play bets, and 65% of Bet Builders now carry at least one player prop, up from 25% in 2022. Nearly one in four customers placed their first wager on the Kambi network during the competition, and those first-time tickets accounted for 13% of tournament turnover."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kambi World Cup Report 2026: Bet Builder doubles to 35% of tickets as player props take over the sportsbook",
+            "item": "https://cryptocasinomedia.com/press-releases/kambi-world-cup-report-2026-bet-builder-doubles-to-35-of-tickets-as-player-pro-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-93215929",
+    "slug": "kambi-world-cup-report-2026-bet-builder-doubles-to-35-of-tickets-as-player-pro-2026",
+    "title": "Kambi World Cup Report 2026: Bet Builder doubles to 35% of tickets as player props take over the sportsbook",
+    "publishedAt": "2026-09-02T07:53:15Z",
+    "modifiedAt": "2026-09-02T07:53:15Z",
+    "dateline": "2026-09-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/kambi-world-cup-2026-report-bet-builder-player-props",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/Kambi-official-logo.png?v=3",
+    "excerpt": "Kambi’s World Cup Report 2026 shows Bet Builder doubled to 35% of all tickets on its network, live Bet Builder jumped from 3% to 22% of in-play bets, and 65% of builders now carry at least one player prop.",
+    "lede": "Kambi’s World Cup Report 2026 shows Bet Builder doubled to 35% of all tickets on its network, live Bet Builder jumped from 3% to 22% of in-play bets, and 65% of builders now carry at least one player prop.",
+    "body": [
+      "Kambi’s World Cup Report 2026 shows Bet Builder doubled to 35% of all tickets on its network, live Bet Builder jumped from 3% to 22% of in-play bets, and 65% of builders now carry at least one player prop.",
+      "Special report.- Bettors on Kambi’s global network placed more than 100 million wagers across the 104 matches of the 2026 FIFA World Cup, generating over €1 billion in Turnkey Sportsbook turnover as Spain beat defending champions Argentina 1-0 after extra time in the 19 July final at MetLife Stadium. Kambi’s World Cup Report 2026, compiled from more than 60 Turnkey partners, shows why the tournament mattered commercially: Bet Builder doubled its share of tickets to 35%, live Bet Builder rose from 3% to 22% of in-play bets, and 65% of Bet Builders now carry at least one player prop, up from 25% in 2022. Nearly one in four customers placed their first wager on the Kambi network during the competition, and those first-time tickets accounted for 13% of tournament turnover.",
+      "The report is the supplier’s fullest public readout of how demand actually behaved once the expanded 48-team, 39-day tournament was over. It sits alongside Kambi’s Q2 results , which put operator trading margin for the full World Cup at 18%, average turnover per match about 20% higher than in 2022, and platform uptime at 100%. Partners’ GGR on the event was described on the earnings call as three times the 2022 level.",
+      "This instalment of Focus Gaming News’ World Cup coverage uses that dataset to answer a narrower question than who lifted the trophy: what did customers actually bet, and which products turned a five-week spike into something operators can keep?",
+      "More than 100 million bets flowed through Kambi’s Turnkey Sportsbook alone. That figure excludes the additional volume on Odds Feed+. The final itself produced more than one million unique combinations. Semi-finals had already cleared 700,000 unique combinations per match.",
+      "Commercial context matters because the fixture list was longer, not just louder. FIFA staged 60% more matches than in 2022. Kambi still reported higher average turnover per match and a higher average stake. Americas partners generated 57% of global network turnover during the Q2 portion of the tournament, against 38% at the 2022 World Cup — a reminder that kick-off times that were awkward for Europe were a feature, not a bug, for a geographically spread book."
+    ]
+  }
+}

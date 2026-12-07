@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/surprise-win-by-lula-in-brazil-not-indicative-of-larger-prediction-market-flaw-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/surprise-win-by-lula-in-brazil-not-indicative-of-larger-prediction-market-flaw-2026/data.json",
+  "title": "Surprise win by Lula in Brazil not indicative of larger prediction market flaws, experts say — CryptoCasinoMedia",
+  "description": "As the US midterms near, the Brazil results show that prediction market odds are fluid and susceptible to rapid fluctuations, according to election betting experts.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/lula-upset-victory-polymarket-chart.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/surprise-win-by-lula-in-brazil-not-indicative-of-larger-prediction-market-flaw-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Surprise win by Lula in Brazil not indicative of larger prediction market flaws, experts say",
+        "description": "As the US midterms near, the Brazil results show that prediction market odds are fluid and susceptible to rapid fluctuations, according to election betting experts.",
+        "datePublished": "2026-10-26T20:48:32Z",
+        "dateModified": "2026-10-26T20:48:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/surprise-win-by-lula-in-brazil-not-indicative-of-larger-prediction-market-flaw-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/lula-upset-victory-polymarket-chart.png?v=3",
+          "caption": "Surprise win by Lula in Brazil not indicative of larger prediction market flaws, experts say",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Over the weekend, Brazil incumbent President Luiz Inácio Lula da Silva rode a wave of support among working-class suburban voters to post a shocking victory over Flávio Bolsonaro in the country’s national presidential election. In defeating his right-wing opponent, Lula became the first candidate since 1989 to capture the election after finishing second in the opening round of balloting. The victory appeared remote after Bolsonaro prevailed with approximately 47% of the vote in the first round on 4 October. A win by Bolsonaro, the Liberal Party candidate, pushed Lula’s odds on Polymarket down to 13.5% in the immediate aftermath of the outcome. On the eve of the election, Lula rebounded somewhat, inching up a few points. Astute traders on Polymarket capitalised on the mispricing, with one earning a profit of $47,595 . Others who failed to predict the upset took a bath, with a trader named “timetowander” incurring a loss around $27,100. The stunning result may represent the most glaring example of odds mispricing on prediction markets ahead of a major global election. Nevertheless, it may be premature to draw a sweeping conclusion on any systemic flaws with prediction market forecasts from the Brazilian result. Lula’s victory comes less than two weeks before the US midterms, one Kalshi’s Tarek Mansour has described as “truly the first prediction market election”. One prominent researcher, David Lawant of Anchorage Digital, wrote on X that the public largely drew the wrong conclusion from how prediction markets handled the election in South America’s largest nation. “Despite dramatic late twists and turns, they repriced to the new reality before the expert consensus,” he wrote. “Prediction markets show you where consensus is, in real time. What to do with that data, to predict and price the future, is still your job.” While prediction markets on the outcome of an election have been around for decades, the phenomenon of trading heavily on a political race largely gained steam during the 2024 US presidential election. Weeks earlier, Kalshi won a key court decision on the legality of so-called Congressional Control contracts. The decision enabled prediction markets to offer a slew of contracts on the outcome of the election.",
+        "dateline": "2026-10-26 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Over the weekend, Brazil incumbent President Luiz Inácio Lula da Silva rode a wave of support among working-class suburban voters to post a shocking victory over Flávio Bolsonaro in the country’s national presidential election."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In defeating his right-wing opponent, Lula became the first candidate since 1989 to capture the election after finishing second in the opening round of balloting. The victory appeared remote after Bolsonaro prevailed with approximately 47% of the vote in the first round on 4 October. A win by Bolsonaro, the Liberal Party candidate, pushed Lula’s odds on Polymarket down to 13.5% in the immediate aftermath of the outcome."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Surprise win by Lula in Brazil not indicative of larger prediction market flaws, experts say",
+            "item": "https://cryptocasinomedia.com/press-releases/surprise-win-by-lula-in-brazil-not-indicative-of-larger-prediction-market-flaw-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-77290385",
+    "slug": "surprise-win-by-lula-in-brazil-not-indicative-of-larger-prediction-market-flaw-2026",
+    "title": "Surprise win by Lula in Brazil not indicative of larger prediction market flaws, experts say",
+    "publishedAt": "2026-10-26T20:48:32Z",
+    "modifiedAt": "2026-10-26T20:48:32Z",
+    "dateline": "2026-10-26 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-markets-miss-on-lula-brazil-win/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/lula-upset-victory-polymarket-chart.png?v=3",
+    "excerpt": "As the US midterms near, the Brazil results show that prediction market odds are fluid and susceptible to rapid fluctuations, according to election betting experts.",
+    "lede": "Over the weekend, Brazil incumbent President Luiz Inácio Lula da Silva rode a wave of support among working-class suburban voters to post a shocking victory over Flávio Bolsonaro in the country’s national presidential election.",
+    "body": [
+      "Over the weekend, Brazil incumbent President Luiz Inácio Lula da Silva rode a wave of support among working-class suburban voters to post a shocking victory over Flávio Bolsonaro in the country’s national presidential election.",
+      "In defeating his right-wing opponent, Lula became the first candidate since 1989 to capture the election after finishing second in the opening round of balloting. The victory appeared remote after Bolsonaro prevailed with approximately 47% of the vote in the first round on 4 October. A win by Bolsonaro, the Liberal Party candidate, pushed Lula’s odds on Polymarket down to 13.5% in the immediate aftermath of the outcome.",
+      "On the eve of the election, Lula rebounded somewhat, inching up a few points. Astute traders on Polymarket capitalised on the mispricing, with one earning a profit of $47,595 . Others who failed to predict the upset took a bath, with a trader named “timetowander” incurring a loss around $27,100. The stunning result may represent the most glaring example of odds mispricing on prediction markets ahead of a major global election.",
+      "Nevertheless, it may be premature to draw a sweeping conclusion on any systemic flaws with prediction market forecasts from the Brazilian result. Lula’s victory comes less than two weeks before the US midterms, one Kalshi’s Tarek Mansour has described as “truly the first prediction market election”. One prominent researcher, David Lawant of Anchorage Digital, wrote on X that the public largely drew the wrong conclusion from how prediction markets handled the election in South America’s largest nation.",
+      "“Despite dramatic late twists and turns, they repriced to the new reality before the expert consensus,” he wrote. “Prediction markets show you where consensus is, in real time. What to do with that data, to predict and price the future, is still your job.”",
+      "While prediction markets on the outcome of an election have been around for decades, the phenomenon of trading heavily on a political race largely gained steam during the 2024 US presidential election. Weeks earlier, Kalshi won a key court decision on the legality of so-called Congressional Control contracts. The decision enabled prediction markets to offer a slew of contracts on the outcome of the election."
+    ]
+  }
+}

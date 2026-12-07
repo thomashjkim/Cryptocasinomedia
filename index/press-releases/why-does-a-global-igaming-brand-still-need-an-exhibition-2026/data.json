@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/why-does-a-global-igaming-brand-still-need-an-exhibition-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-does-a-global-igaming-brand-still-need-an-exhibition-2026/data.json",
+  "title": "Why does a global igaming brand still need an exhibition? — CryptoCasinoMedia",
+  "description": "1xBet at SBC Summit: Why face-to-face still matters in a digital igaming world.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/1xBet-SBC-Summit-Lisbon-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/why-does-a-global-igaming-brand-still-need-an-exhibition-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Why does a global igaming brand still need an exhibition?",
+        "description": "1xBet at SBC Summit: Why face-to-face still matters in a digital igaming world.",
+        "datePublished": "2026-09-28T09:46:30Z",
+        "dateModified": "2026-09-28T09:46:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/why-does-a-global-igaming-brand-still-need-an-exhibition-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/1xBet-SBC-Summit-Lisbon-2026.jpg?v=3",
+          "caption": "Why does a global igaming brand still need an exhibition?",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "1xBet at SBC Summit: Why face-to-face still matters in a digital igaming world. Press release.- A global igaming operator can now run almost every core function online. Teams work across time zones, negotiations happen over video calls, new partners are sourced through digital channels, and market data updates in near real-time. That’s the reality for 1xBet, which operates across dozens of markets, engaging players and partners worldwide, with digital infrastructure running its day-to-day operations. So why does a digital-first brand still book a booth at a major industry exhibition? The answer is not nostalgia for old-school business travel. Some things — reading a market’s mood, building trust with a partner, spotting where a technology is actually heading — are still done better in person than on a screen. SBC Summit, running September 29 to October 1 in Lisbon, is a useful case study: this year’s edition brings together an expected 35,000 industry professionals and around 800 exhibitors across the Feira Internacional de Lisboa and MEO Arena. 1xBet will be present with two booths — C301 in the main exhibition area and B816 in the additional zone. The separate B816 zone will showcase the 1xBet and PSG collaboration not only through the brand but also through direct interaction with guests. The entire area will be decorated in the 1xBet | PSG style, where visitors can view co-branded merchandise and participate in football-themed activities. Hostesses will welcome guests, and winners will receive items from the co-branded collection.",
+        "dateline": "2026-09-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1xBet at SBC Summit: Why face-to-face still matters in a digital igaming world."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- A global igaming operator can now run almost every core function online. Teams work across time zones, negotiations happen over video calls, new partners are sourced through digital channels, and market data updates in near real-time. That’s the reality for 1xBet, which operates across dozens of markets, engaging players and partners worldwide, with digital infrastructure running its day-to-day operations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Why does a global igaming brand still need an exhibition?",
+            "item": "https://cryptocasinomedia.com/press-releases/why-does-a-global-igaming-brand-still-need-an-exhibition-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-95615106",
+    "slug": "why-does-a-global-igaming-brand-still-need-an-exhibition-2026",
+    "title": "Why does a global igaming brand still need an exhibition?",
+    "publishedAt": "2026-09-28T09:46:30Z",
+    "modifiedAt": "2026-09-28T09:46:30Z",
+    "dateline": "2026-09-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/why-does-a-global-igaming-brand-still-need-an-exhibition",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/1xBet-SBC-Summit-Lisbon-2026.jpg?v=3",
+    "excerpt": "1xBet at SBC Summit: Why face-to-face still matters in a digital igaming world.",
+    "lede": "1xBet at SBC Summit: Why face-to-face still matters in a digital igaming world.",
+    "body": [
+      "1xBet at SBC Summit: Why face-to-face still matters in a digital igaming world.",
+      "Press release.- A global igaming operator can now run almost every core function online. Teams work across time zones, negotiations happen over video calls, new partners are sourced through digital channels, and market data updates in near real-time. That’s the reality for 1xBet, which operates across dozens of markets, engaging players and partners worldwide, with digital infrastructure running its day-to-day operations.",
+      "So why does a digital-first brand still book a booth at a major industry exhibition?",
+      "The answer is not nostalgia for old-school business travel. Some things — reading a market’s mood, building trust with a partner, spotting where a technology is actually heading — are still done better in person than on a screen.",
+      "SBC Summit, running September 29 to October 1 in Lisbon, is a useful case study: this year’s edition brings together an expected 35,000 industry professionals and around 800 exhibitors across the Feira Internacional de Lisboa and MEO Arena.",
+      "1xBet will be present with two booths — C301 in the main exhibition area and B816 in the additional zone. The separate B816 zone will showcase the 1xBet and PSG collaboration not only through the brand but also through direct interaction with guests. The entire area will be decorated in the 1xBet | PSG style, where visitors can view co-branded merchandise and participate in football-themed activities. Hostesses will welcome guests, and winners will receive items from the co-branded collection."
+    ]
+  }
+}

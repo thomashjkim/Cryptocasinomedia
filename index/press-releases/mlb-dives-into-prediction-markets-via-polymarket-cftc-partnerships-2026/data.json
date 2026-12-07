@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mlb-dives-into-prediction-markets-via-polymarket-cftc-partnerships-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mlb-dives-into-prediction-markets-via-polymarket-cftc-partnerships-2026/data.json",
+  "title": "MLB Dives Into Prediction Markets Via Polymarket, CFTC Partnerships — CryptoCasinoMedia",
+  "description": "MLB becomes the latest — and biggest — US sports league to partner up with a prediction market. Major League Baseball has entered the realm of prediction markets, announcing deals simultaneously with Polymarket and the CFTC on Thursday. Polymarket has signed o",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/mlb-website-homepage-close-up.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mlb-dives-into-prediction-markets-via-polymarket-cftc-partnerships-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MLB Dives Into Prediction Markets Via Polymarket, CFTC Partnerships",
+        "description": "MLB becomes the latest — and biggest — US sports league to partner up with a prediction market. Major League Baseball has entered the realm of prediction markets, announcing deals simultaneously with Polymarket and the CFTC on Thursday. Polymarket has signed o",
+        "datePublished": "2026-03-19T16:25:59Z",
+        "dateModified": "2026-03-19T16:25:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mlb-dives-into-prediction-markets-via-polymarket-cftc-partnerships-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/mlb-website-homepage-close-up.jpg?v=3",
+          "caption": "MLB Dives Into Prediction Markets Via Polymarket, CFTC Partnerships",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "MLB becomes the latest — and biggest — US sports league to partner up with a prediction marke t. Major League Baseball has entered the realm of prediction markets , announcing deals simultaneously with Polymarket and the CFTC on Thursday. Polymarket has signed on as the league’s Official Prediction Market, while MLB Commissioner Rob Manfred and CFTC Chair Michael Selig have agreed to a memorandum of understanding with the ostensible interest of protecting the integrity of the sport of baseball. The Polymarket deal is valued in the range of $150-300 million over a potential three years, per sources cited by Front Office Sports . The arrangement has the hallmarks of a traditional league sponsorship: Polymarket and its brokers get exclusive access to MLB marks and logos, and the Polymarket brand will see placement on MLB’s digital assets and at league events. Polymarket also receives access to official league data from Sportradar. MLB also has official relationships with FanDuel , DraftKings and BetMGM .",
+        "dateline": "2026-03-19 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MLB becomes the latest — and biggest — US sports league to partner up with a prediction marke t."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Major League Baseball has entered the realm of prediction markets , announcing deals simultaneously with Polymarket and the CFTC on Thursday."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MLB Dives Into Prediction Markets Via Polymarket, CFTC Partnerships",
+            "item": "https://cryptocasinomedia.com/press-releases/mlb-dives-into-prediction-markets-via-polymarket-cftc-partnerships-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91582348",
+    "slug": "mlb-dives-into-prediction-markets-via-polymarket-cftc-partnerships-2026",
+    "title": "MLB Dives Into Prediction Markets Via Polymarket, CFTC Partnerships",
+    "publishedAt": "2026-03-19T16:25:59Z",
+    "modifiedAt": "2026-03-19T16:25:59Z",
+    "dateline": "2026-03-19 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/118349/mlb-prediction-markets-polymarket-cftc-partnerships",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/mlb-website-homepage-close-up.jpg?v=3",
+    "excerpt": "MLB becomes the latest — and biggest — US sports league to partner up with a prediction market. Major League Baseball has entered the realm of prediction markets, announcing deals simultaneously with Polymarket and the CFTC on Thursday. Polymarket has signed o",
+    "lede": "MLB becomes the latest — and biggest — US sports league to partner up with a prediction marke t.",
+    "body": [
+      "MLB becomes the latest — and biggest — US sports league to partner up with a prediction marke t.",
+      "Major League Baseball has entered the realm of prediction markets , announcing deals simultaneously with Polymarket and the CFTC on Thursday.",
+      "Polymarket has signed on as the league’s Official Prediction Market, while MLB Commissioner Rob Manfred and CFTC Chair Michael Selig have agreed to a memorandum of understanding with the ostensible interest of protecting the integrity of the sport of baseball.",
+      "The Polymarket deal is valued in the range of $150-300 million over a potential three years, per sources cited by Front Office Sports .",
+      "The arrangement has the hallmarks of a traditional league sponsorship: Polymarket and its brokers get exclusive access to MLB marks and logos, and the Polymarket brand will see placement on MLB’s digital assets and at league events. Polymarket also receives access to official league data from Sportradar.",
+      "MLB also has official relationships with FanDuel , DraftKings and BetMGM ."
+    ]
+  }
+}

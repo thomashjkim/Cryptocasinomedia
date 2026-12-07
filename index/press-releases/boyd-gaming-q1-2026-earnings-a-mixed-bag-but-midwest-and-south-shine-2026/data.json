@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/boyd-gaming-q1-2026-earnings-a-mixed-bag-but-midwest-and-south-shine-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/boyd-gaming-q1-2026-earnings-a-mixed-bag-but-midwest-and-south-shine-2026/data.json",
+  "title": "Boyd Gaming Q1 2026 Earnings a Mixed Bag, But Midwest and South Shine — CryptoCasinoMedia",
+  "description": "Although Boyd Gaming’s 2026 first-quarter earnings results were underwhelming, the Midwest and South point the way to future growth Boyd Gaming (BYD) reported a decidedly mixed bag in its Q1 2026 results. Net revenue of $997.4 million for the quarter, an incre",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/boyd-gaming-q1-2026-earnings.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/boyd-gaming-q1-2026-earnings-a-mixed-bag-but-midwest-and-south-shine-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Boyd Gaming Q1 2026 Earnings a Mixed Bag, But Midwest and South Shine",
+        "description": "Although Boyd Gaming’s 2026 first-quarter earnings results were underwhelming, the Midwest and South point the way to future growth Boyd Gaming (BYD) reported a decidedly mixed bag in its Q1 2026 results. Net revenue of $997.4 million for the quarter, an incre",
+        "datePublished": "2026-04-24T10:50:44Z",
+        "dateModified": "2026-04-24T10:50:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/boyd-gaming-q1-2026-earnings-a-mixed-bag-but-midwest-and-south-shine-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/boyd-gaming-q1-2026-earnings.jpg?v=3",
+          "caption": "Boyd Gaming Q1 2026 Earnings a Mixed Bag, But Midwest and South Shine",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Although Boyd Gaming’s 2026 first-quarter earnings results were underwhelming, the Midwest and South point the way to future growth Boyd Gaming (BYD) reported a decidedly mixed bag in its Q1 2026 results. Net revenue of $997.4 million for the quarter, an increase from the $991.6 million the previous year but fractionally behind the analyst consensus of $998.8 million. Adjusted EPS of $1.60 was a more substantial underachievement , falling short of the $1.71 analyst estimate. It was reported that quarterly net income had been impacted by higher corporate expenses and interest payments on development projects. Margin compression was evident in EBITDAR. Adjusted EBITDAR was $317.4 million, well below the $337.5 million achieved in Q1 2025. Property-level margins “normalized” to just above 39%, compared to the 40%-plus levels seen in early 2025. In the conference call after the bell on Thursday, CEO Keith Smith said he was encouraged by the player growth the company was seeing: We are encouraged that the customer trends from the first quarter have continued into April… Our property-level margins once again exceeded 39%, supported by continued growth in play from both core and retail customers.”",
+        "dateline": "2026-04-24 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Although Boyd Gaming’s 2026 first-quarter earnings results were underwhelming, the Midwest and South point the way to future growth"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Boyd Gaming (BYD) reported a decidedly mixed bag in its Q1 2026 results. Net revenue of $997.4 million for the quarter, an increase from the $991.6 million the previous year but fractionally behind the analyst consensus of $998.8 million."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Boyd Gaming Q1 2026 Earnings a Mixed Bag, But Midwest and South Shine",
+            "item": "https://cryptocasinomedia.com/press-releases/boyd-gaming-q1-2026-earnings-a-mixed-bag-but-midwest-and-south-shine-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-91047055",
+    "slug": "boyd-gaming-q1-2026-earnings-a-mixed-bag-but-midwest-and-south-shine-2026",
+    "title": "Boyd Gaming Q1 2026 Earnings a Mixed Bag, But Midwest and South Shine",
+    "publishedAt": "2026-04-24T10:50:44Z",
+    "modifiedAt": "2026-04-24T10:50:44Z",
+    "dateline": "2026-04-24 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/156149/boyd-gaming-q1-2026-earnings-a-mixed-bag-but-midwest-and-south-shine",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/boyd-gaming-q1-2026-earnings.jpg?v=3",
+    "excerpt": "Although Boyd Gaming’s 2026 first-quarter earnings results were underwhelming, the Midwest and South point the way to future growth Boyd Gaming (BYD) reported a decidedly mixed bag in its Q1 2026 results. Net revenue of $997.4 million for the quarter, an incre",
+    "lede": "Although Boyd Gaming’s 2026 first-quarter earnings results were underwhelming, the Midwest and South point the way to future growth",
+    "body": [
+      "Although Boyd Gaming’s 2026 first-quarter earnings results were underwhelming, the Midwest and South point the way to future growth",
+      "Boyd Gaming (BYD) reported a decidedly mixed bag in its Q1 2026 results. Net revenue of $997.4 million for the quarter, an increase from the $991.6 million the previous year but fractionally behind the analyst consensus of $998.8 million.",
+      "Adjusted EPS of $1.60 was a more substantial underachievement , falling short of the $1.71 analyst estimate. It was reported that quarterly net income had been impacted by higher corporate expenses and interest payments on development projects.",
+      "Margin compression was evident in EBITDAR. Adjusted EBITDAR was $317.4 million, well below the $337.5 million achieved in Q1 2025. Property-level margins “normalized” to just above 39%, compared to the 40%-plus levels seen in early 2025.",
+      "In the conference call after the bell on Thursday, CEO Keith Smith said he was encouraged by the player growth the company was seeing:",
+      "We are encouraged that the customer trends from the first quarter have continued into April… Our property-level margins once again exceeded 39%, supported by continued growth in play from both core and retail customers.”"
+    ]
+  }
+}

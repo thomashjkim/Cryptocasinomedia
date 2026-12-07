@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/data.json",
+  "title": "Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week — CryptoCasinoMedia",
+  "description": "Minnesota’s new prediction market ban immediately triggered a federal lawsuit, while governors in Louisiana and Iowa signed gambling-related bills, and Tennessee’s sweeps deadline arrived. Despite legislative sessions winding down across the country, several m",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/iowa-state-capitol-gambling-bills-162229.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week",
+        "description": "Minnesota’s new prediction market ban immediately triggered a federal lawsuit, while governors in Louisiana and Iowa signed gambling-related bills, and Tennessee’s sweeps deadline arrived. Despite legislative sessions winding down across the country, several m",
+        "datePublished": "2026-05-22T08:07:11Z",
+        "dateModified": "2026-05-22T08:07:11Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/iowa-state-capitol-gambling-bills-162229.jpg?v=3",
+          "caption": "Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Minnesota’s new prediction market ban immediately triggered a federal lawsuit, while governors in Louisiana and Iowa signed gambling-related bills, and Tennessee’s sweeps deadline arrived. Despite legislative sessions winding down across the country, several major gambling-related bills became law this week, including Minnesota’s first prediction market ban and sweeps-related measures signed into law in Louisiana and Iowa. Here are the gambling bills that mattered this week. Minnesota Gov. Tim Walz signed SF 4760 , an omnibus public safety bill that includes broad restrictions on prediction markets. The law makes it a felony to create, operate, or intentionally facilitate a prediction market “for consideration and as part of a business.” It prohibits bets on sports, elections, government action, weather, wars, assassinations, and popular culture. The Commodity Futures Trading Commission (CFTC) moved immediately and sued Minnesota . It argued the law interferes with the agency’s “exclusive jurisdiction” over federally regulated derivatives markets.",
+        "dateline": "2026-05-22 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Minnesota’s new prediction market ban immediately triggered a federal lawsuit, while governors in Louisiana and Iowa signed gambling-related bills, and Tennessee’s sweeps deadline arrived."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Despite legislative sessions winding down across the country, several major gambling-related bills became law this week, including Minnesota’s first prediction market ban and sweeps-related measures signed into law in Louisiana and Iowa."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week",
+            "item": "https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-36567998",
+    "slug": "minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026",
+    "title": "Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week",
+    "publishedAt": "2026-05-22T08:07:11Z",
+    "modifiedAt": "2026-05-22T08:07:11Z",
+    "dateline": "2026-05-22 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/162212/minnesota-lawsuit-louisiana-sweeps-bills-gambling-week",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/iowa-state-capitol-gambling-bills-162229.jpg?v=3",
+    "excerpt": "Minnesota’s new prediction market ban immediately triggered a federal lawsuit, while governors in Louisiana and Iowa signed gambling-related bills, and Tennessee’s sweeps deadline arrived. Despite legislative sessions winding down across the country, several m",
+    "lede": "Minnesota’s new prediction market ban immediately triggered a federal lawsuit, while governors in Louisiana and Iowa signed gambling-related bills, and Tennessee’s sweeps deadline arrived.",
+    "body": [
+      "Minnesota’s new prediction market ban immediately triggered a federal lawsuit, while governors in Louisiana and Iowa signed gambling-related bills, and Tennessee’s sweeps deadline arrived.",
+      "Despite legislative sessions winding down across the country, several major gambling-related bills became law this week, including Minnesota’s first prediction market ban and sweeps-related measures signed into law in Louisiana and Iowa.",
+      "Here are the gambling bills that mattered this week.",
+      "Minnesota Gov. Tim Walz signed SF 4760 , an omnibus public safety bill that includes broad restrictions on prediction markets.",
+      "The law makes it a felony to create, operate, or intentionally facilitate a prediction market “for consideration and as part of a business.” It prohibits bets on sports, elections, government action, weather, wars, assassinations, and popular culture.",
+      "The Commodity Futures Trading Commission (CFTC) moved immediately and sued Minnesota . It argued the law interferes with the agency’s “exclusive jurisdiction” over federally regulated derivatives markets."
+    ]
+  }
+}

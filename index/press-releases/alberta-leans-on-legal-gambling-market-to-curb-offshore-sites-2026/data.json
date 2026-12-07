@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alberta-leans-on-legal-gambling-market-to-curb-offshore-sites-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alberta-leans-on-legal-gambling-market-to-curb-offshore-sites-2026/data.json",
+  "title": "Alberta Leans on Legal Gambling Market to Curb Offshore Sites — CryptoCasinoMedia",
+  "description": "Alberta’s iGaming market aims to draw players from offshore gambling through choice, self-exclusion and treatment funding, but enforcement is untested.",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/10/alberta-legal-gambling-market-offshore-sites.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alberta-leans-on-legal-gambling-market-to-curb-offshore-sites-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alberta Leans on Legal Gambling Market to Curb Offshore Sites",
+        "description": "Alberta’s iGaming market aims to draw players from offshore gambling through choice, self-exclusion and treatment funding, but enforcement is untested.",
+        "datePublished": "2026-10-06T08:11:23Z",
+        "dateModified": "2026-10-06T08:11:23Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alberta-leans-on-legal-gambling-market-to-curb-offshore-sites-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/10/alberta-legal-gambling-market-offshore-sites.webp?v=3",
+          "caption": "Alberta Leans on Legal Gambling Market to Curb Offshore Sites",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Alberta is relying on a larger regulated online gambling market to draw activity away from illicit operators, with provincial minister Dale Nally saying the government intends to use available measures against unlicensed sites. The approach puts market access and player protection at the centre of the province’s enforcement strategy, CDC Gaming reported from Global Gaming Expo (G2E). Alberta launched regulated online sports betting and iGaming on July 13, 2026 , becoming the second Canadian province after Ontario to adopt a competitive, multi-operator commercial model. Before the launch, about 70% of Alberta’s iGaming activity took place on unregulated offshore sites; 22 operators entered on day one, including Play Alberta, and the count reached 31 within six weeks. That expansion is central to Nally’s case for channeling players into the legal market. The province’s regulated iGaming market offers licensed operators a route to compete, while requiring them to meet the province’s expectations for player safety and responsibility. Before the opening, Play Alberta was the province’s only regulated online option. Nally said Alberta had invited operators into the regulated framework, but their participation depended on embracing player safety and responsible gambling. The policy premise is that legal operators can capture more demand when consumers have a broad choice of regulated products. Nally argued that a strong legal market is the most effective way to push illicit operators out of the space. That position gives commercial competition a role in enforcement: a wider licensed offer is meant to make regulated play more attractive, even as authorities consider how to address offshore sites that remain accessible. Advertising is part of that debate. Nally said some provincial colleagues opposed gambling advertising, but his argument was that licensed operators need a way to reach customers while unlicensed companies continue to operate online and on social media. He said Alberta had discussed the issue with Google, Apple and social-media companies, although the panel account did not specify what action those platforms might take.",
+        "dateline": "2026-10-06 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta is relying on a larger regulated online gambling market to draw activity away from illicit operators, with provincial minister Dale Nally saying the government intends to use available measures against unlicensed sites. The approach puts market access and player protection at the centre of the province’s enforcement strategy, CDC Gaming reported from Global Gaming Expo (G2E)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta launched regulated online sports betting and iGaming on July 13, 2026 , becoming the second Canadian province after Ontario to adopt a competitive, multi-operator commercial model. Before the launch, about 70% of Alberta’s iGaming activity took place on unregulated offshore sites; 22 operators entered on day one, including Play Alberta, and the count reached 31 within six weeks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alberta Leans on Legal Gambling Market to Curb Offshore Sites",
+            "item": "https://cryptocasinomedia.com/press-releases/alberta-leans-on-legal-gambling-market-to-curb-offshore-sites-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84256729",
+    "slug": "alberta-leans-on-legal-gambling-market-to-curb-offshore-sites-2026",
+    "title": "Alberta Leans on Legal Gambling Market to Curb Offshore Sites",
+    "publishedAt": "2026-10-06T08:11:23Z",
+    "modifiedAt": "2026-10-06T08:11:23Z",
+    "dateline": "2026-10-06 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/10/06/alberta-igaming-market-offshore/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/alberta-legal-gambling-market-offshore-sites.webp?v=3",
+    "excerpt": "Alberta’s iGaming market aims to draw players from offshore gambling through choice, self-exclusion and treatment funding, but enforcement is untested.",
+    "lede": "Alberta is relying on a larger regulated online gambling market to draw activity away from illicit operators, with provincial minister Dale Nally saying the government intends to use available measures against unlicensed sites. The approach puts market access and player protection at the centre of the province’s enforcement strategy, CDC Gaming reported from Global Gaming Expo (G2E).",
+    "body": [
+      "Alberta is relying on a larger regulated online gambling market to draw activity away from illicit operators, with provincial minister Dale Nally saying the government intends to use available measures against unlicensed sites. The approach puts market access and player protection at the centre of the province’s enforcement strategy, CDC Gaming reported from Global Gaming Expo (G2E).",
+      "Alberta launched regulated online sports betting and iGaming on July 13, 2026 , becoming the second Canadian province after Ontario to adopt a competitive, multi-operator commercial model. Before the launch, about 70% of Alberta’s iGaming activity took place on unregulated offshore sites; 22 operators entered on day one, including Play Alberta, and the count reached 31 within six weeks.",
+      "That expansion is central to Nally’s case for channeling players into the legal market. The province’s regulated iGaming market offers licensed operators a route to compete, while requiring them to meet the province’s expectations for player safety and responsibility.",
+      "Before the opening, Play Alberta was the province’s only regulated online option. Nally said Alberta had invited operators into the regulated framework, but their participation depended on embracing player safety and responsible gambling. The policy premise is that legal operators can capture more demand when consumers have a broad choice of regulated products.",
+      "Nally argued that a strong legal market is the most effective way to push illicit operators out of the space. That position gives commercial competition a role in enforcement: a wider licensed offer is meant to make regulated play more attractive, even as authorities consider how to address offshore sites that remain accessible.",
+      "Advertising is part of that debate. Nally said some provincial colleagues opposed gambling advertising, but his argument was that licensed operators need a way to reach customers while unlicensed companies continue to operate online and on social media. He said Alberta had discussed the issue with Google, Apple and social-media companies, although the panel account did not specify what action those platforms might take."
+    ]
+  }
+}

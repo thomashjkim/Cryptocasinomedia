@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nigerias-states-race-to-reshape-gambling-regulation-but-questions-remain-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nigerias-states-race-to-reshape-gambling-regulation-but-questions-remain-2026/data.json",
+  "title": "Nigeria’s states race to reshape gambling regulation, but questions remain — CryptoCasinoMedia",
+  "description": "Following a landmark Supreme Court ruling in 2024, Nigeria’s gambling industry is being reshaped, but religious regions have caused grey areas for regulation.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-akoonie-29539887-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nigerias-states-race-to-reshape-gambling-regulation-but-questions-remain-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nigeria’s states race to reshape gambling regulation, but questions remain",
+        "description": "Following a landmark Supreme Court ruling in 2024, Nigeria’s gambling industry is being reshaped, but religious regions have caused grey areas for regulation.",
+        "datePublished": "2026-06-04T07:35:40Z",
+        "dateModified": "2026-06-04T07:35:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nigerias-states-race-to-reshape-gambling-regulation-but-questions-remain-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-akoonie-29539887-scaled.jpg?v=3",
+          "caption": "Nigeria’s states race to reshape gambling regulation, but questions remain",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Eighteen months after the Supreme Court in Nigeria ruled that the regulation of lotteries and games of chance falls under the authority of state governments rather than the federal government, states are continuing to move forward with efforts to establish legal frameworks governing the gambling industry within their respective jurisdictions. In November 2024, the court voided the National Lottery Act of Nigeria and decided that state legislative assemblies should regulate gambling activity in their respective areas. The ruling put to rest a case that had been brought to the courts by the Lagos state government 16 years earlier, which sought a determination on which level of government must oversee the gambling industry in the 36-state federal nation. At least 10 states, including Lagos, Delta and Imo, already had relevant laws before the 22 November 2024 court decision, thus they just moved on without the uncertainty of dual regulatory regimes. However, those that didn’t come up with laws immediately after the ruling are still in the process of doing so. “The Supreme Court’s decision was constitutionally seismic,” Adewumi Salami, the legal director at DLA Piper Africa, a law firm based in Nigeria’s commercial capital of Lagos, tells iGB. “In terms of state legislative response, the picture is uneven, but there is growing momentum. A number of states were already ahead of the curve, having maintained their own regulatory frameworks even before the ruling – notably, Lagos, Akwa Ibom, Anambra, Cross River, Delta, Imo, Ogun, Ondo, Oyo and Rivers states. These jurisdictions, particularly Lagos through the Lagos State Lotteries and Gaming Authority (LSLGA), were positioned to immediately exercise exclusive regulatory authority post-ruling,” Salami adds. Among those that reacted after the court ruling was Osun state, which passed the Lotteries and Gaming Bill into law in November 2024. This piece of legislation established the Osun State Lotteries and Gaming Board. The state of Anambra is among those that have similarly tabled Gaming Bills.",
+        "dateline": "2026-06-04 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eighteen months after the Supreme Court in Nigeria ruled that the regulation of lotteries and games of chance falls under the authority of state governments rather than the federal government, states are continuing to move forward with efforts to establish legal frameworks governing the gambling industry within their respective jurisdictions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In November 2024, the court voided the National Lottery Act of Nigeria and decided that state legislative assemblies should regulate gambling activity in their respective areas. The ruling put to rest a case that had been brought to the courts by the Lagos state government 16 years earlier, which sought a determination on which level of government must oversee the gambling industry in the 36-state federal nation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nigeria’s states race to reshape gambling regulation, but questions remain",
+            "item": "https://cryptocasinomedia.com/press-releases/nigerias-states-race-to-reshape-gambling-regulation-but-questions-remain-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-26818700",
+    "slug": "nigerias-states-race-to-reshape-gambling-regulation-but-questions-remain-2026",
+    "title": "Nigeria’s states race to reshape gambling regulation, but questions remain",
+    "publishedAt": "2026-06-04T07:35:40Z",
+    "modifiedAt": "2026-06-04T07:35:40Z",
+    "dateline": "2026-06-04 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/regulation/nigeria-states-race-to-reshape-gambling-regulation/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/pexels-akoonie-29539887-scaled.jpg?v=3",
+    "excerpt": "Following a landmark Supreme Court ruling in 2024, Nigeria’s gambling industry is being reshaped, but religious regions have caused grey areas for regulation.",
+    "lede": "Eighteen months after the Supreme Court in Nigeria ruled that the regulation of lotteries and games of chance falls under the authority of state governments rather than the federal government, states are continuing to move forward with efforts to establish legal frameworks governing the gambling industry within their respective jurisdictions.",
+    "body": [
+      "Eighteen months after the Supreme Court in Nigeria ruled that the regulation of lotteries and games of chance falls under the authority of state governments rather than the federal government, states are continuing to move forward with efforts to establish legal frameworks governing the gambling industry within their respective jurisdictions.",
+      "In November 2024, the court voided the National Lottery Act of Nigeria and decided that state legislative assemblies should regulate gambling activity in their respective areas. The ruling put to rest a case that had been brought to the courts by the Lagos state government 16 years earlier, which sought a determination on which level of government must oversee the gambling industry in the 36-state federal nation.",
+      "At least 10 states, including Lagos, Delta and Imo, already had relevant laws before the 22 November 2024 court decision, thus they just moved on without the uncertainty of dual regulatory regimes. However, those that didn’t come up with laws immediately after the ruling are still in the process of doing so.",
+      "“The Supreme Court’s decision was constitutionally seismic,” Adewumi Salami, the legal director at DLA Piper Africa, a law firm based in Nigeria’s commercial capital of Lagos, tells iGB.",
+      "“In terms of state legislative response, the picture is uneven, but there is growing momentum. A number of states were already ahead of the curve, having maintained their own regulatory frameworks even before the ruling – notably, Lagos, Akwa Ibom, Anambra, Cross River, Delta, Imo, Ogun, Ondo, Oyo and Rivers states. These jurisdictions, particularly Lagos through the Lagos State Lotteries and Gaming Authority (LSLGA), were positioned to immediately exercise exclusive regulatory authority post-ruling,” Salami adds.",
+      "Among those that reacted after the court ruling was Osun state, which passed the Lotteries and Gaming Bill into law in November 2024. This piece of legislation established the Osun State Lotteries and Gaming Board. The state of Anambra is among those that have similarly tabled Gaming Bills."
+    ]
+  }
+}

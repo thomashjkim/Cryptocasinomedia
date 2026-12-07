@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-regulator-deputy-secretary-appointed-to-iagr-board-of-trustees-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-regulator-deputy-secretary-appointed-to-iagr-board-of-trustees-2026/data.json",
+  "title": "Brazil regulator deputy secretary appointed to IAGR board of trustees — CryptoCasinoMedia",
+  "description": "Fabio Macorin has secured a new international role as gaming regulation faces increasingly global challenges.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/fabio-macorin-iagr.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-regulator-deputy-secretary-appointed-to-iagr-board-of-trustees-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil regulator deputy secretary appointed to IAGR board of trustees",
+        "description": "Fabio Macorin has secured a new international role as gaming regulation faces increasingly global challenges.",
+        "datePublished": "2026-09-21T06:59:31Z",
+        "dateModified": "2026-09-21T06:59:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-regulator-deputy-secretary-appointed-to-iagr-board-of-trustees-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/fabio-macorin-iagr.jpg?v=3",
+          "caption": "Brazil regulator deputy secretary appointed to IAGR board of trustees",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Fabio Macorin, deputy secretary of the Secretariat of Prizes and Betting (SPA), has been elected to the International Association of Gaming Regulators (IAGR) board of trustees. He brings extensive experience in law enforcement, the prevention of financial crimes, regulatory oversight and the development of Brazil’s newly regulated betting market. At the SPA, Macorin plays a leading role in the implementation, supervision and enforcement of Brazil’s regulatory framework for betting. Since joining the Ministry of Finance in 2024, he has been directly involved in implementing Brazil’s betting regulatory framework. His work has focused particularly on monitoring authorised operators, combatting the illegal market and strengthening controls to prevent money laundering and the financing of terrorism, as well as coordinating enforcement actions with other government agencies and private sector stakeholders. “Fabio’s appointment brings an important South American perspective to the IAGR board of trustees at a time when regulators worldwide are facing similar transnational challenges,” said IAGR President Ben Haden. “Brazil has undergone an ambitious regulatory transformation in an extraordinarily short period, and his experience at the heart of this process will provide valuable insights to the regulators within our global community.”",
+        "dateline": "2026-09-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fabio Macorin, deputy secretary of the Secretariat of Prizes and Betting (SPA), has been elected to the International Association of Gaming Regulators (IAGR) board of trustees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "He brings extensive experience in law enforcement, the prevention of financial crimes, regulatory oversight and the development of Brazil’s newly regulated betting market."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil regulator deputy secretary appointed to IAGR board of trustees",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-regulator-deputy-secretary-appointed-to-iagr-board-of-trustees-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80983927",
+    "slug": "brazil-regulator-deputy-secretary-appointed-to-iagr-board-of-trustees-2026",
+    "title": "Brazil regulator deputy secretary appointed to IAGR board of trustees",
+    "publishedAt": "2026-09-21T06:59:31Z",
+    "modifiedAt": "2026-09-21T06:59:31Z",
+    "dateline": "2026-09-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/people-moves/brazil-regulator-fabio-macorin-deputy-secretary-iagr-board-trustees/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/fabio-macorin-iagr.jpg?v=3",
+    "excerpt": "Fabio Macorin has secured a new international role as gaming regulation faces increasingly global challenges.",
+    "lede": "Fabio Macorin, deputy secretary of the Secretariat of Prizes and Betting (SPA), has been elected to the International Association of Gaming Regulators (IAGR) board of trustees.",
+    "body": [
+      "Fabio Macorin, deputy secretary of the Secretariat of Prizes and Betting (SPA), has been elected to the International Association of Gaming Regulators (IAGR) board of trustees.",
+      "He brings extensive experience in law enforcement, the prevention of financial crimes, regulatory oversight and the development of Brazil’s newly regulated betting market.",
+      "At the SPA, Macorin plays a leading role in the implementation, supervision and enforcement of Brazil’s regulatory framework for betting.",
+      "Since joining the Ministry of Finance in 2024, he has been directly involved in implementing Brazil’s betting regulatory framework. His work has focused particularly on monitoring authorised operators, combatting the illegal market and strengthening controls to prevent money laundering and the financing of terrorism, as well as coordinating enforcement actions with other government agencies and private sector stakeholders.",
+      "“Fabio’s appointment brings an important South American perspective to the IAGR board of trustees at a time when regulators worldwide are facing similar transnational challenges,” said IAGR President Ben Haden.",
+      "“Brazil has undergone an ambitious regulatory transformation in an extraordinarily short period, and his experience at the heart of this process will provide valuable insights to the regulators within our global community.”"
+    ]
+  }
+}

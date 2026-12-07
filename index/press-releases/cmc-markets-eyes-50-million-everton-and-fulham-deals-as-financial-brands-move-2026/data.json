@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cmc-markets-eyes-50-million-everton-and-fulham-deals-as-financial-brands-move-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cmc-markets-eyes-50-million-everton-and-fulham-deals-as-financial-brands-move-2026/data.json",
+  "title": "CMC Markets Eyes £50 Million Everton and Fulham Deals as Financial Brands Move to Fill Gambling Void — CryptoCasinoMedia",
+  "description": "With gambling sponsors set to disappear from Premier League shirts, clubs are turning to new partners, with CMC Markets reportedly in talks with Everton and Fulham. English Premier League clubs are accelerating efforts to secure replacements for lucrative fron",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/everton-crest-flag-premier-152020.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cmc-markets-eyes-50-million-everton-and-fulham-deals-as-financial-brands-move-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CMC Markets Eyes £50 Million Everton and Fulham Deals as Financial Brands Move to Fill Gambling Void",
+        "description": "With gambling sponsors set to disappear from Premier League shirts, clubs are turning to new partners, with CMC Markets reportedly in talks with Everton and Fulham. English Premier League clubs are accelerating efforts to secure replacements for lucrative fron",
+        "datePublished": "2026-04-02T10:00:59Z",
+        "dateModified": "2026-04-02T10:00:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cmc-markets-eyes-50-million-everton-and-fulham-deals-as-financial-brands-move-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/everton-crest-flag-premier-152020.jpg?v=3",
+          "caption": "CMC Markets Eyes £50 Million Everton and Fulham Deals as Financial Brands Move to Fill Gambling Void",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "With gambling sponsors set to disappear from Premier League shirts, clubs are turning to new partners, with CMC Markets reportedly in talks with Everton and Fulham. English Premier League clubs are accelerating efforts to secure replacements for lucrative front-of-shirt gambling sponsors ahead of the 2026/27 ban, with CMC Markets emerging as a potential early beneficiary. Despite the looming ban, clubs continue to cash in on gambling partnerships for as long as regulations allow. That includes involving companies without U.K. licenses, as the government considers banning such partnerships. A recent Sky News report said that CMC Markets, a London-listed financial services group, is in talks with Everton and Fulham over deals worth up to £50 million ($67 million) over three years. SportFive is reportedly acting as a broker . Neither club has confirmed the discussions, and no contracts have been signed. CMC did not choose Everton and Fulham by accident. A football industry insider said the company believes the supporter demographics of both clubs align with its existing customer base. It performs especially well in London and the north west of England.",
+        "dateline": "2026-04-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With gambling sponsors set to disappear from Premier League shirts, clubs are turning to new partners, with CMC Markets reportedly in talks with Everton and Fulham."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "English Premier League clubs are accelerating efforts to secure replacements for lucrative front-of-shirt gambling sponsors ahead of the 2026/27 ban, with CMC Markets emerging as a potential early beneficiary."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CMC Markets Eyes £50 Million Everton and Fulham Deals as Financial Brands Move to Fill Gambling Void",
+            "item": "https://cryptocasinomedia.com/press-releases/cmc-markets-eyes-50-million-everton-and-fulham-deals-as-financial-brands-move-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1316480",
+    "slug": "cmc-markets-eyes-50-million-everton-and-fulham-deals-as-financial-brands-move-2026",
+    "title": "CMC Markets Eyes £50 Million Everton and Fulham Deals as Financial Brands Move to Fill Gambling Void",
+    "publishedAt": "2026-04-02T10:00:59Z",
+    "modifiedAt": "2026-04-02T10:00:59Z",
+    "dateline": "2026-04-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/152013/cmc-markets-everton-fulham-deal-gambling-sponsors-epl",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/04/everton-crest-flag-premier-152020.jpg?v=3",
+    "excerpt": "With gambling sponsors set to disappear from Premier League shirts, clubs are turning to new partners, with CMC Markets reportedly in talks with Everton and Fulham. English Premier League clubs are accelerating efforts to secure replacements for lucrative fron",
+    "lede": "With gambling sponsors set to disappear from Premier League shirts, clubs are turning to new partners, with CMC Markets reportedly in talks with Everton and Fulham.",
+    "body": [
+      "With gambling sponsors set to disappear from Premier League shirts, clubs are turning to new partners, with CMC Markets reportedly in talks with Everton and Fulham.",
+      "English Premier League clubs are accelerating efforts to secure replacements for lucrative front-of-shirt gambling sponsors ahead of the 2026/27 ban, with CMC Markets emerging as a potential early beneficiary.",
+      "Despite the looming ban, clubs continue to cash in on gambling partnerships for as long as regulations allow. That includes involving companies without U.K. licenses, as the government considers banning such partnerships.",
+      "A recent Sky News report said that CMC Markets, a London-listed financial services group, is in talks with Everton and Fulham over deals worth up to £50 million ($67 million) over three years. SportFive is reportedly acting as a broker .",
+      "Neither club has confirmed the discussions, and no contracts have been signed.",
+      "CMC did not choose Everton and Fulham by accident. A football industry insider said the company believes the supporter demographics of both clubs align with its existing customer base. It performs especially well in London and the north west of England."
+    ]
+  }
+}

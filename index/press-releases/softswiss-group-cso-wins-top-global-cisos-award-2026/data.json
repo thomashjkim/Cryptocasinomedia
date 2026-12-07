@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-group-cso-wins-top-global-cisos-award-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-group-cso-wins-top-global-cisos-award-2026/data.json",
+  "title": "SOFTSWISS Group CSO wins Top Global CISOs Award 2026 — CryptoCasinoMedia",
+  "description": "It is his second international cybersecurity recognition this year, for securing a technology ecosystem that supports more than 1,500 brands.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-Evgeny-Zaretskov.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-group-cso-wins-top-global-cisos-award-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SOFTSWISS Group CSO wins Top Global CISOs Award 2026",
+        "description": "It is his second international cybersecurity recognition this year, for securing a technology ecosystem that supports more than 1,500 brands.",
+        "datePublished": "2026-10-21T14:37:59Z",
+        "dateModified": "2026-10-21T14:37:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-group-cso-wins-top-global-cisos-award-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-Evgeny-Zaretskov.jpg?v=3",
+          "caption": "SOFTSWISS Group CSO wins Top Global CISOs Award 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "It is his second international cybersecurity recognition this year, for securing a technology ecosystem that supports more than 1,500 brands. Press release.- SOFTSWISS Group Chief Security Officer Evgeny Zaretskov has been named a winner in the Top Global CISOs Awards for 2026 , sponsored annually by Cyber Defense Magazine. The award marks the expert’s second international cybersecurity recognition this year, following his inclusion in the 2026 HotTopics Global CISO 100. Evgeny Zaretskov was selected from thousands of candidates worldwide. The judges recognised the SOFTSWISS CISO’s ability to translate complex risks for senior leaders, prevent breaches and data loss, meet regulatory requirements, and build risk programmes with measurable impact. The award is part of Cyber Defense Magazine’s 14th annual Cyber Defense Awards , which recognise CISOs as the first responders of cyberspace. These leaders defend organisations against cybercriminals, cyber terrorists, malicious insiders, and nation-state attacks while managing the risks and compliance demands that allow businesses to grow. Gary Miliefsky, Publisher of Cyber Defense Magazine, said: “We’re pleased to name Evgeny Zaretskov as a winner among a small, elite group of information security professionals in our Top Global CISOs Awards for 2026, celebrating with them and announcing winners at CyberDefenseCon 2026 on October 20”. At SOFTSWISS, Evgeny Zaretskov leads the global cybersecurity strategy across a technology ecosystem that supports more than 1,500 brands worldwide. For the company, security is a core part of reliability. It underpins business continuity, operational resilience, and long-term partner trust. These are the values at the centre of SOFTSWISS’ new positioning as a strategic partner for operators in regulated markets.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is his second international cybersecurity recognition this year, for securing a technology ecosystem that supports more than 1,500 brands."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- SOFTSWISS Group Chief Security Officer Evgeny Zaretskov has been named a winner in the Top Global CISOs Awards for 2026 , sponsored annually by Cyber Defense Magazine. The award marks the expert’s second international cybersecurity recognition this year, following his inclusion in the 2026 HotTopics Global CISO 100."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SOFTSWISS Group CSO wins Top Global CISOs Award 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-group-cso-wins-top-global-cisos-award-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-54885221",
+    "slug": "softswiss-group-cso-wins-top-global-cisos-award-2026",
+    "title": "SOFTSWISS Group CSO wins Top Global CISOs Award 2026",
+    "publishedAt": "2026-10-21T14:37:59Z",
+    "modifiedAt": "2026-10-21T14:37:59Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/softswiss-zaretskov-top-global-cisos-award",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/SOFTSWISS-Evgeny-Zaretskov.jpg?v=3",
+    "excerpt": "It is his second international cybersecurity recognition this year, for securing a technology ecosystem that supports more than 1,500 brands.",
+    "lede": "It is his second international cybersecurity recognition this year, for securing a technology ecosystem that supports more than 1,500 brands.",
+    "body": [
+      "It is his second international cybersecurity recognition this year, for securing a technology ecosystem that supports more than 1,500 brands.",
+      "Press release.- SOFTSWISS Group Chief Security Officer Evgeny Zaretskov has been named a winner in the Top Global CISOs Awards for 2026 , sponsored annually by Cyber Defense Magazine. The award marks the expert’s second international cybersecurity recognition this year, following his inclusion in the 2026 HotTopics Global CISO 100.",
+      "Evgeny Zaretskov was selected from thousands of candidates worldwide. The judges recognised the SOFTSWISS CISO’s ability to translate complex risks for senior leaders, prevent breaches and data loss, meet regulatory requirements, and build risk programmes with measurable impact.",
+      "The award is part of Cyber Defense Magazine’s 14th annual Cyber Defense Awards , which recognise CISOs as the first responders of cyberspace. These leaders defend organisations against cybercriminals, cyber terrorists, malicious insiders, and nation-state attacks while managing the risks and compliance demands that allow businesses to grow.",
+      "Gary Miliefsky, Publisher of Cyber Defense Magazine, said: “We’re pleased to name Evgeny Zaretskov as a winner among a small, elite group of information security professionals in our Top Global CISOs Awards for 2026, celebrating with them and announcing winners at CyberDefenseCon 2026 on October 20”.",
+      "At SOFTSWISS, Evgeny Zaretskov leads the global cybersecurity strategy across a technology ecosystem that supports more than 1,500 brands worldwide. For the company, security is a core part of reliability. It underpins business continuity, operational resilience, and long-term partner trust. These are the values at the centre of SOFTSWISS’ new positioning as a strategic partner for operators in regulated markets."
+    ]
+  }
+}

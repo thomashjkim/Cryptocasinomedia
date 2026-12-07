@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/data.json",
+  "title": "Super Group sees opportunity in UK gambling market consolidation — CryptoCasinoMedia",
+  "description": "The Betway and Spin owner Super Group is eyeing opportunities in the consolidating UK market while continuing to build its presence across Africa.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2024/04/Neal-Menashe-Betway-CEO-scaled-e1730908302331.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Super Group sees opportunity in UK gambling market consolidation",
+        "description": "The Betway and Spin owner Super Group is eyeing opportunities in the consolidating UK market while continuing to build its presence across Africa.",
+        "datePublished": "2026-11-05T11:27:00Z",
+        "dateModified": "2026-11-05T11:27:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2024/04/Neal-Menashe-Betway-CEO-scaled-e1730908302331.jpg?v=3",
+          "caption": "Super Group sees opportunity in UK gambling market consolidation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Super Group CEO Neal Menashe believes the company is well placed to capture revenue as the UK market consolidates. It’s been a turbulent period for the UK’s licensed sector, with tax increases for both online and land-based businesses announced since November 2025. The increased tax burden has led to a number of operators dropping out of the market, while some of the larger companies have announced shop closures and job cuts . But for Super Group, its Q3 revenue from the UK market through its Betway and Spin brands was up 13% year-on-year, with overall group revenue increasing 10% to $611 million for the quarter. Adjusted EBITDA for Q3 was $165 million, an 8% surge compared with the same quarter of 2025, leaving Super Group with a net profit for the period of $142 million. Despite the significant increase in UK online gambling taxes, Menashe told iGB that Super Group is weathering the changes relatively well thanks to its efficient operating structure.",
+        "dateline": "2026-11-05 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Super Group CEO Neal Menashe believes the company is well placed to capture revenue as the UK market consolidates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s been a turbulent period for the UK’s licensed sector, with tax increases for both online and land-based businesses announced since November 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Super Group sees opportunity in UK gambling market consolidation",
+            "item": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55851111",
+    "slug": "super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026",
+    "title": "Super Group sees opportunity in UK gambling market consolidation",
+    "publishedAt": "2026-11-05T11:27:00Z",
+    "modifiedAt": "2026-11-05T11:27:00Z",
+    "dateline": "2026-11-05 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/super-group-sees-opportunity-uk-gambling-market-consolidation/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2024/04/Neal-Menashe-Betway-CEO-scaled-e1730908302331.jpg?v=3",
+    "excerpt": "The Betway and Spin owner Super Group is eyeing opportunities in the consolidating UK market while continuing to build its presence across Africa.",
+    "lede": "Super Group CEO Neal Menashe believes the company is well placed to capture revenue as the UK market consolidates.",
+    "body": [
+      "Super Group CEO Neal Menashe believes the company is well placed to capture revenue as the UK market consolidates.",
+      "It’s been a turbulent period for the UK’s licensed sector, with tax increases for both online and land-based businesses announced since November 2025.",
+      "The increased tax burden has led to a number of operators dropping out of the market, while some of the larger companies have announced shop closures and job cuts .",
+      "But for Super Group, its Q3 revenue from the UK market through its Betway and Spin brands was up 13% year-on-year, with overall group revenue increasing 10% to $611 million for the quarter.",
+      "Adjusted EBITDA for Q3 was $165 million, an 8% surge compared with the same quarter of 2025, leaving Super Group with a net profit for the period of $142 million.",
+      "Despite the significant increase in UK online gambling taxes, Menashe told iGB that Super Group is weathering the changes relatively well thanks to its efficient operating structure."
+    ]
+  }
+}

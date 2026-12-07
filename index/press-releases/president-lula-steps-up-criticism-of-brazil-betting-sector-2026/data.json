@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/president-lula-steps-up-criticism-of-brazil-betting-sector-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/president-lula-steps-up-criticism-of-brazil-betting-sector-2026/data.json",
+  "title": "President Lula steps up criticism of Brazil betting sector — CryptoCasinoMedia",
+  "description": "The president of Brazil has stepped up his criticism of the industry to appeal to the more conservative segment of society, stating gambling is the “scourge of lies”.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/lula-brazil-betting.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/president-lula-steps-up-criticism-of-brazil-betting-sector-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "President Lula steps up criticism of Brazil betting sector",
+        "description": "The president of Brazil has stepped up his criticism of the industry to appeal to the more conservative segment of society, stating gambling is the “scourge of lies”.",
+        "datePublished": "2026-08-20T09:03:31Z",
+        "dateModified": "2026-08-20T09:03:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/president-lula-steps-up-criticism-of-brazil-betting-sector-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/lula-brazil-betting.jpg?v=3",
+          "caption": "President Lula steps up criticism of Brazil betting sector",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "In recent months, President Lula has significantly stepped up his criticism of online betting companies in Brazil. In speeches and interviews, he has been reinforcing claims made by a more conservative segment of society that gambling has become a social problem. Citing unverified information, Lula has linked gambling to indebtedness and the erosion of labour conditions. Lula has repeatedly described these betting companies as a “scourge of lies”, specifically criticising their impact on young people and low-income workers. The president stated that, were it up to him, he would put an end to them. In a speech at the Ministry of Labour, he characterised sports betting as a financial trap for workers. In interviews with two podcasts, Lula renewed his attack on the gambling industry. “If no one can show me a social justification for these betting platforms to continue, we have to put an end to them,” he declared. Lula stated that he was aware of the existence of the “betting lobby” in Congress, suggesting that the industry exerts political influence to defend its interests. Given this situation, Lula believes that the proposal to abolish the industry will be difficult to implement. “I know there’s a gambling lobby in Congress,” he said. “But it is a fight we will have to take on, because society cannot be destabilised by something we can control.”",
+        "dateline": "2026-08-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In recent months, President Lula has significantly stepped up his criticism of online betting companies in Brazil."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In speeches and interviews, he has been reinforcing claims made by a more conservative segment of society that gambling has become a social problem. Citing unverified information, Lula has linked gambling to indebtedness and the erosion of labour conditions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "President Lula steps up criticism of Brazil betting sector",
+            "item": "https://cryptocasinomedia.com/press-releases/president-lula-steps-up-criticism-of-brazil-betting-sector-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74441513",
+    "slug": "president-lula-steps-up-criticism-of-brazil-betting-sector-2026",
+    "title": "President Lula steps up criticism of Brazil betting sector",
+    "publishedAt": "2026-08-20T09:03:31Z",
+    "modifiedAt": "2026-08-20T09:03:31Z",
+    "dateline": "2026-08-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/president-lula-criticism-brazil-betting-sector/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/lula-brazil-betting.jpg?v=3",
+    "excerpt": "The president of Brazil has stepped up his criticism of the industry to appeal to the more conservative segment of society, stating gambling is the “scourge of lies”.",
+    "lede": "In recent months, President Lula has significantly stepped up his criticism of online betting companies in Brazil.",
+    "body": [
+      "In recent months, President Lula has significantly stepped up his criticism of online betting companies in Brazil.",
+      "In speeches and interviews, he has been reinforcing claims made by a more conservative segment of society that gambling has become a social problem. Citing unverified information, Lula has linked gambling to indebtedness and the erosion of labour conditions.",
+      "Lula has repeatedly described these betting companies as a “scourge of lies”, specifically criticising their impact on young people and low-income workers. The president stated that, were it up to him, he would put an end to them. In a speech at the Ministry of Labour, he characterised sports betting as a financial trap for workers.",
+      "In interviews with two podcasts, Lula renewed his attack on the gambling industry. “If no one can show me a social justification for these betting platforms to continue, we have to put an end to them,” he declared.",
+      "Lula stated that he was aware of the existence of the “betting lobby” in Congress, suggesting that the industry exerts political influence to defend its interests. Given this situation, Lula believes that the proposal to abolish the industry will be difficult to implement.",
+      "“I know there’s a gambling lobby in Congress,” he said. “But it is a fight we will have to take on, because society cannot be destabilised by something we can control.”"
+    ]
+  }
+}

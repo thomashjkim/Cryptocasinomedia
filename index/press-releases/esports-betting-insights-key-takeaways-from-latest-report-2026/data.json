@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/data.json",
+  "title": "Esports betting insights: Key takeaways from latest report — CryptoCasinoMedia",
+  "description": "iGB looks at the key takeaways from Oddin.gg’s latest esports betting report and the emerging narratives within the vertical.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/oddin-ss-2.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Esports betting insights: Key takeaways from latest report",
+        "description": "iGB looks at the key takeaways from Oddin.gg’s latest esports betting report and the emerging narratives within the vertical.",
+        "datePublished": "2026-07-03T15:39:09Z",
+        "dateModified": "2026-07-03T15:39:09Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/oddin-ss-2.png?v=3",
+          "caption": "Esports betting insights: Key takeaways from latest report",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Esports betting is a valuable but comparatively poorly understood vertical of the wider sports betting sector. The phenomenon of watching esports events has long been popular but it accelerated in popularity significantly around the Covid-19 pandemic. It continues to attract a highly-engaged global audience both online and within physical arenas across the world. Top tournaments regularly manage to attract millions of concurrent viewers, according to data from Esports Charts . However, tracking esports betting can be harder. One of the main sources of insight into the sector comes from Oddin.gg’s State of Esports Betting Report. Each year, Oddin.gg releases a report on the state of esports betting, shedding light on the rapid pace of growth in the vertical. The report aims to replace the guesswork, hype and assumptions around esports betting with data sourced directly from those actively serving the vertical. In March, Oddin released its latest report covering 2025 . The report is based on data Oddin.gg aggregates from its broad portfolio of esports betting clients. iGB has pulled together the headline takeaways that offer insights into how the vertical is changing, as well as how different esports titles are differentiating themselves in ways that offer strategic opportunities for operators.",
+        "dateline": "2026-07-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Esports betting is a valuable but comparatively poorly understood vertical of the wider sports betting sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The phenomenon of watching esports events has long been popular but it accelerated in popularity significantly around the Covid-19 pandemic. It continues to attract a highly-engaged global audience both online and within physical arenas across the world. Top tournaments regularly manage to attract millions of concurrent viewers, according to data from Esports Charts ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Esports betting insights: Key takeaways from latest report",
+            "item": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-12760238",
+    "slug": "esports-betting-insights-key-takeaways-from-latest-report-2026",
+    "title": "Esports betting insights: Key takeaways from latest report",
+    "publishedAt": "2026-07-03T15:39:09Z",
+    "modifiedAt": "2026-07-03T15:39:09Z",
+    "dateline": "2026-07-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/esports/esports-betting-insights-key-takeaways-oddin-report/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/oddin-ss-2.png?v=3",
+    "excerpt": "iGB looks at the key takeaways from Oddin.gg’s latest esports betting report and the emerging narratives within the vertical.",
+    "lede": "Esports betting is a valuable but comparatively poorly understood vertical of the wider sports betting sector.",
+    "body": [
+      "Esports betting is a valuable but comparatively poorly understood vertical of the wider sports betting sector.",
+      "The phenomenon of watching esports events has long been popular but it accelerated in popularity significantly around the Covid-19 pandemic. It continues to attract a highly-engaged global audience both online and within physical arenas across the world. Top tournaments regularly manage to attract millions of concurrent viewers, according to data from Esports Charts .",
+      "However, tracking esports betting can be harder. One of the main sources of insight into the sector comes from Oddin.gg’s State of Esports Betting Report.",
+      "Each year, Oddin.gg releases a report on the state of esports betting, shedding light on the rapid pace of growth in the vertical. The report aims to replace the guesswork, hype and assumptions around esports betting with data sourced directly from those actively serving the vertical.",
+      "In March, Oddin released its latest report covering 2025 . The report is based on data Oddin.gg aggregates from its broad portfolio of esports betting clients.",
+      "iGB has pulled together the headline takeaways that offer insights into how the vertical is changing, as well as how different esports titles are differentiating themselves in ways that offer strategic opportunities for operators."
+    ]
+  }
+}

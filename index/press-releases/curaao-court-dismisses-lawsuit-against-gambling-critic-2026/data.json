@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/data.json",
+  "title": "Curaçao court dismisses lawsuit against gambling critic — CryptoCasinoMedia",
+  "description": "The ruling emphasises freedom of expression in public debates over gambling regulation and licensing reform.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/b80fb574-c984-42ab-8c44-aea430c31986.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Curaçao court dismisses lawsuit against gambling critic",
+        "description": "The ruling emphasises freedom of expression in public debates over gambling regulation and licensing reform.",
+        "datePublished": "2026-11-06T01:59:37Z",
+        "dateModified": "2026-11-06T01:59:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/b80fb574-c984-42ab-8c44-aea430c31986.jpg?v=3",
+          "caption": "Curaçao court dismisses lawsuit against gambling critic",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The ruling emphasises freedom of expression in public debates over gambling regulation and licensing reform. A Curaçao court has dismissed legal action against commentator and journalist Luigi Angelo Faneyte, ruling that his criticism of the island’s gambling sector was protected by freedom of expression. The case centred on allegations that his publications and public comments damaged the reputations of businessman Mario Fiorini and related parties, but the court concluded that the comments fell within the boundaries of lawful public debate on gambling regulation and licensing. Curaçao.- A court in Curaçao has dismissed a lawsuit brought by businessman Mario Fiorini and several related parties against commentator and journalist Luigi Angelo Faneyte , ruling that his commentary on the island’s online gambling sector was protected by freedom of expression. The Court of First Instance of Curaçao rejected requests from Fiorini, Phaedra Hanst and igaming company IGA Trust B.V. to have publications removed, corrected and compensated through an advance damages payment of XCG130,000 (about €64,000). The plaintiffs argued that Faneyte had made inaccurate and damaging claims regarding their alleged involvement in corruption, fraud and controversies surrounding Curaçao’s gambling licensing system. However, the court found that the publications did not amount to unlawful conduct. Faneyte, an economist, lecturer and online commentator, has been a prominent critic of Curaçao’s gambling sector and has regularly commented on regulatory reform and licensing issues. The dispute centred on a series of articles, public statements and criminal complaints relating to the gambling industry, including discussions surrounding the former licensing regime and the introduction of the National Ordinance on Games of Chance (LOK). A particular point of contention was Faneyte’s commentary following a January 2024 interview featuring Fiorini, as well as criminal complaints he submitted in late 2024 concerning alleged irregularities in gambling licensing and industry practices . In assessing the case, the court weighed the right to freedom of expression against the protection of personal reputation. It concluded that Curaçao’s gambling sector and its relationship with government regulation are matters of significant public interest. The judgment also noted that Fiorini had participated in public debates concerning gambling legislation and regulatory reform. As a result, the court found that he should be expected to tolerate a higher degree of criticism than a private individual not involved in public policy discussions.",
+        "dateline": "2026-11-06 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ruling emphasises freedom of expression in public debates over gambling regulation and licensing reform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Curaçao court has dismissed legal action against commentator and journalist Luigi Angelo Faneyte, ruling that his criticism of the island’s gambling sector was protected by freedom of expression. The case centred on allegations that his publications and public comments damaged the reputations of businessman Mario Fiorini and related parties, but the court concluded that the comments fell within the boundaries of lawful public debate on gambling regulation and licensing."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Curaçao court dismisses lawsuit against gambling critic",
+            "item": "https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76379449",
+    "slug": "curaao-court-dismisses-lawsuit-against-gambling-critic-2026",
+    "title": "Curaçao court dismisses lawsuit against gambling critic",
+    "publishedAt": "2026-11-06T01:59:37Z",
+    "modifiedAt": "2026-11-06T01:59:37Z",
+    "dateline": "2026-11-06 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/curacao-gambling-criticism-court-ruling",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/b80fb574-c984-42ab-8c44-aea430c31986.jpg?v=3",
+    "excerpt": "The ruling emphasises freedom of expression in public debates over gambling regulation and licensing reform.",
+    "lede": "The ruling emphasises freedom of expression in public debates over gambling regulation and licensing reform.",
+    "body": [
+      "The ruling emphasises freedom of expression in public debates over gambling regulation and licensing reform.",
+      "A Curaçao court has dismissed legal action against commentator and journalist Luigi Angelo Faneyte, ruling that his criticism of the island’s gambling sector was protected by freedom of expression. The case centred on allegations that his publications and public comments damaged the reputations of businessman Mario Fiorini and related parties, but the court concluded that the comments fell within the boundaries of lawful public debate on gambling regulation and licensing.",
+      "Curaçao.- A court in Curaçao has dismissed a lawsuit brought by businessman Mario Fiorini and several related parties against commentator and journalist Luigi Angelo Faneyte , ruling that his commentary on the island’s online gambling sector was protected by freedom of expression. The Court of First Instance of Curaçao rejected requests from Fiorini, Phaedra Hanst and igaming company IGA Trust B.V. to have publications removed, corrected and compensated through an advance damages payment of XCG130,000 (about €64,000).",
+      "The plaintiffs argued that Faneyte had made inaccurate and damaging claims regarding their alleged involvement in corruption, fraud and controversies surrounding Curaçao’s gambling licensing system. However, the court found that the publications did not amount to unlawful conduct. Faneyte, an economist, lecturer and online commentator, has been a prominent critic of Curaçao’s gambling sector and has regularly commented on regulatory reform and licensing issues.",
+      "The dispute centred on a series of articles, public statements and criminal complaints relating to the gambling industry, including discussions surrounding the former licensing regime and the introduction of the National Ordinance on Games of Chance (LOK). A particular point of contention was Faneyte’s commentary following a January 2024 interview featuring Fiorini, as well as criminal complaints he submitted in late 2024 concerning alleged irregularities in gambling licensing and industry practices .",
+      "In assessing the case, the court weighed the right to freedom of expression against the protection of personal reputation. It concluded that Curaçao’s gambling sector and its relationship with government regulation are matters of significant public interest. The judgment also noted that Fiorini had participated in public debates concerning gambling legislation and regulatory reform. As a result, the court found that he should be expected to tolerate a higher degree of criticism than a private individual not involved in public policy discussions."
+    ]
+  }
+}

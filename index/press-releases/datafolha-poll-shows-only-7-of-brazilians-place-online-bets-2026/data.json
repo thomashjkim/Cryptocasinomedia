@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/datafolha-poll-shows-only-7-of-brazilians-place-online-bets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/datafolha-poll-shows-only-7-of-brazilians-place-online-bets-2026/data.json",
+  "title": "Datafolha poll shows only 7% of Brazilians place online bets — CryptoCasinoMedia",
+  "description": "Data confirms online betting is not the primary cause of household debt in Brazil. The percentage has remained stable since 2024, and average spending on online casinos has dropped by 34%.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/10/How-to-Get-a-Brazil-Gaming-License.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/datafolha-poll-shows-only-7-of-brazilians-place-online-bets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Datafolha poll shows only 7% of Brazilians place online bets",
+        "description": "Data confirms online betting is not the primary cause of household debt in Brazil. The percentage has remained stable since 2024, and average spending on online casinos has dropped by 34%.",
+        "datePublished": "2026-07-16T09:33:18Z",
+        "dateModified": "2026-07-16T09:33:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/datafolha-poll-shows-only-7-of-brazilians-place-online-bets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/10/How-to-Get-a-Brazil-Gaming-License.jpg?v=3",
+          "caption": "Datafolha poll shows only 7% of Brazilians place online bets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A Datafolha survey reveals that 7% of Brazilian voters aged 18 and older currently place bets. The majority (93%) state they do not engage in this type of betting. The full survey data indicate greater financial responsibility among the population and a reduction in the proportion of income committed to betting. Average monthly spending on online casinos is BRL232 ($46.40), down from BRL354, representing a 34% decrease. In November 2024, 7% also reported placing this type of bet, compared to 93% who did not. Among those who currently consider themselves in debt, 6% place bets—a figure close to that observed in the general population. The survey was conducted on 20 and 21 May with 2,004 voters aged 18 and older across 139 cities. The margin of error for the total sample is plus or minus 2.0 percentage points. Among those who currently place some type of bet, men stand out (11%) compared to women (3%), as do those aged 18 to 24 (13%). One-third (35%) of those who currently bet or have bet at some point have compromised their finances to place bets (compared to 44% in 2024).",
+        "dateline": "2026-07-16 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Datafolha survey reveals that 7% of Brazilian voters aged 18 and older currently place bets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The majority (93%) state they do not engage in this type of betting. The full survey data indicate greater financial responsibility among the population and a reduction in the proportion of income committed to betting. Average monthly spending on online casinos is BRL232 ($46.40), down from BRL354, representing a 34% decrease."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Datafolha poll shows only 7% of Brazilians place online bets",
+            "item": "https://cryptocasinomedia.com/press-releases/datafolha-poll-shows-only-7-of-brazilians-place-online-bets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68464824",
+    "slug": "datafolha-poll-shows-only-7-of-brazilians-place-online-bets-2026",
+    "title": "Datafolha poll shows only 7% of Brazilians place online bets",
+    "publishedAt": "2026-07-16T09:33:18Z",
+    "modifiedAt": "2026-07-16T09:33:18Z",
+    "dateline": "2026-07-16 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/online-sports-betting/datafolha-poll-brazil-online-bets/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/10/How-to-Get-a-Brazil-Gaming-License.jpg?v=3",
+    "excerpt": "Data confirms online betting is not the primary cause of household debt in Brazil. The percentage has remained stable since 2024, and average spending on online casinos has dropped by 34%.",
+    "lede": "A Datafolha survey reveals that 7% of Brazilian voters aged 18 and older currently place bets.",
+    "body": [
+      "A Datafolha survey reveals that 7% of Brazilian voters aged 18 and older currently place bets.",
+      "The majority (93%) state they do not engage in this type of betting. The full survey data indicate greater financial responsibility among the population and a reduction in the proportion of income committed to betting. Average monthly spending on online casinos is BRL232 ($46.40), down from BRL354, representing a 34% decrease.",
+      "In November 2024, 7% also reported placing this type of bet, compared to 93% who did not. Among those who currently consider themselves in debt, 6% place bets—a figure close to that observed in the general population.",
+      "The survey was conducted on 20 and 21 May with 2,004 voters aged 18 and older across 139 cities. The margin of error for the total sample is plus or minus 2.0 percentage points.",
+      "Among those who currently place some type of bet, men stand out (11%) compared to women (3%), as do those aged 18 to 24 (13%).",
+      "One-third (35%) of those who currently bet or have bet at some point have compromised their finances to place bets (compared to 44% in 2024)."
+    ]
+  }
+}

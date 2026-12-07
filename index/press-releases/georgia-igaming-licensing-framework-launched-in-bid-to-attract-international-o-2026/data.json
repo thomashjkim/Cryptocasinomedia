@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/data.json",
+  "title": "Georgia igaming licensing framework launched in bid to attract international operators — CryptoCasinoMedia",
+  "description": "Georgia intends to offer international gambling licences for operators targeting overseas players, with a competitive tax rate and banking arrangements.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/869f24d5-8ee2-4890-aa3f-a3c6b1bf796b.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Georgia igaming licensing framework launched in bid to attract international operators",
+        "description": "Georgia intends to offer international gambling licences for operators targeting overseas players, with a competitive tax rate and banking arrangements.",
+        "datePublished": "2026-09-29T21:42:57Z",
+        "dateModified": "2026-09-29T21:42:57Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/869f24d5-8ee2-4890-aa3f-a3c6b1bf796b.jpg?v=3",
+          "caption": "Georgia igaming licensing framework launched in bid to attract international operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "Georgia intends to offer international gambling licences for operators targeting overseas players, with a competitive tax rate and banking arrangements. Georgia.- It has been confirmed that Georgia’s international igaming licence regime has fully launched, with the first operators expected to start operating soon. Random Systems Georgia (RSG), the firm designated by the government to advise and oversee the creation of the regime, has confirmed that the full launch is now underway following a soft launch in July . The Georgia international igaming licence framework aims to attract operators targeting players outside of Georgia with a package that includes a five-year licence along with banking, payments and compliance services, including arrangements for gambling-coded MCC 7995 payment processing. Operators will be subject to a 5 per cent tax on gross gaming revenue plus a 1 per cent regulatory monitoring fee along with an annual permit fee of GEL 100,000 (€33.370). Reinvested profits are subject to 0 per cent corporate tax, and onboarding can be completed remotely, with no requirement for a physical office in Georgia. The country already has a strong presence of software providers, live casino operations, game studios and customer-support functions serving international companies, the Georgia International Strategic Group (GISG) has noted in its promotion of the commercial offering. Vakhtang Katamadze , a supervisory board member at Random Systems Georgia, has described the approach as creating a country-level ecosystem rather than a standalone licensing jurisdiction. Legislation to establish the new Georgian online gambling licensing framework was submitted to parliament under an accelerated procedure in June. It amends the Law On the Organisation of Lotteries, Gambling and Profitable Games to introduce permits for companies offering online slots and sports betting to non‑Georgian players.",
+        "dateline": "2026-09-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Georgia intends to offer international gambling licences for operators targeting overseas players, with a competitive tax rate and banking arrangements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Georgia.- It has been confirmed that Georgia’s international igaming licence regime has fully launched, with the first operators expected to start operating soon. Random Systems Georgia (RSG), the firm designated by the government to advise and oversee the creation of the regime, has confirmed that the full launch is now underway following a soft launch in July ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Georgia igaming licensing framework launched in bid to attract international operators",
+            "item": "https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-68157916",
+    "slug": "georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026",
+    "title": "Georgia igaming licensing framework launched in bid to attract international operators",
+    "publishedAt": "2026-09-29T21:42:57Z",
+    "modifiedAt": "2026-09-29T21:42:57Z",
+    "dateline": "2026-09-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/georgia-igaming-licensing-framework-details-emerge",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/869f24d5-8ee2-4890-aa3f-a3c6b1bf796b.jpg?v=3",
+    "excerpt": "Georgia intends to offer international gambling licences for operators targeting overseas players, with a competitive tax rate and banking arrangements.",
+    "lede": "Georgia intends to offer international gambling licences for operators targeting overseas players, with a competitive tax rate and banking arrangements.",
+    "body": [
+      "Georgia intends to offer international gambling licences for operators targeting overseas players, with a competitive tax rate and banking arrangements.",
+      "Georgia.- It has been confirmed that Georgia’s international igaming licence regime has fully launched, with the first operators expected to start operating soon. Random Systems Georgia (RSG), the firm designated by the government to advise and oversee the creation of the regime, has confirmed that the full launch is now underway following a soft launch in July .",
+      "The Georgia international igaming licence framework aims to attract operators targeting players outside of Georgia with a package that includes a five-year licence along with banking, payments and compliance services, including arrangements for gambling-coded MCC 7995 payment processing.",
+      "Operators will be subject to a 5 per cent tax on gross gaming revenue plus a 1 per cent regulatory monitoring fee along with an annual permit fee of GEL 100,000 (€33.370). Reinvested profits are subject to 0 per cent corporate tax, and onboarding can be completed remotely, with no requirement for a physical office in Georgia. The country already has a strong presence of software providers, live casino operations, game studios and customer-support functions serving international companies, the Georgia International Strategic Group (GISG) has noted in its promotion of the commercial offering.",
+      "Vakhtang Katamadze , a supervisory board member at Random Systems Georgia, has described the approach as creating a country-level ecosystem rather than a standalone licensing jurisdiction.",
+      "Legislation to establish the new Georgian online gambling licensing framework was submitted to parliament under an accelerated procedure in June. It amends the Law On the Organisation of Lotteries, Gambling and Profitable Games to introduce permits for companies offering online slots and sports betting to non‑Georgian players."
+    ]
+  }
+}

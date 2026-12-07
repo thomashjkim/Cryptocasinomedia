@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/trade-body-launched-to-foster-self-regulation-in-uk-prize-draw-sector-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/trade-body-launched-to-foster-self-regulation-in-uk-prize-draw-sector-2026/data.json",
+  "title": "Trade body launched to foster self-regulation in UK prize draw sector — CryptoCasinoMedia",
+  "description": "The Council announcement follows the implementation last month of the prize sector voluntary code, focusing on player protection.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/11/a-prize-draw-winner-celebrates-win-with-elite-competitions-ceo-alex-beckett.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/trade-body-launched-to-foster-self-regulation-in-uk-prize-draw-sector-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Trade body launched to foster self-regulation in UK prize draw sector",
+        "description": "The Council announcement follows the implementation last month of the prize sector voluntary code, focusing on player protection.",
+        "datePublished": "2026-07-02T11:55:01Z",
+        "dateModified": "2026-07-02T11:55:01Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/trade-body-launched-to-foster-self-regulation-in-uk-prize-draw-sector-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/11/a-prize-draw-winner-celebrates-win-with-elite-competitions-ceo-alex-beckett.jpg?v=3",
+          "caption": "Trade body launched to foster self-regulation in UK prize draw sector",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Prize Competition Council (PCC) has officially launched as a trade association representing the UK’s prize competition (prize draws) sector. The new body, announced on Wednesday, will aim to bring together more than 50 operators to promote responsible standards, enhance player protections and encourage long-term development. Following several months of cross-industry collaboration, the PCC has established a governance framework. It played a role in establishing the voluntary code of conduct designed to improve transparency and accountability among prize draw operators. The voluntary code was published by the government in November last year, and came into effect in May of this year. The code addressed concerns around player protection and ethical marketing. It also set out a framework for players to have an option to set monthly spend limits – while operators can enforce their own spending limits to users. Daniel Swann, representing smaller operators, highlighted the importance of universal adoption of the voluntary code, stating: “It is vital that everyone embraces the Code and feels the PCC has their interests at heart.”",
+        "dateline": "2026-07-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Prize Competition Council (PCC) has officially launched as a trade association representing the UK’s prize competition (prize draws) sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new body, announced on Wednesday, will aim to bring together more than 50 operators to promote responsible standards, enhance player protections and encourage long-term development."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Trade body launched to foster self-regulation in UK prize draw sector",
+            "item": "https://cryptocasinomedia.com/press-releases/trade-body-launched-to-foster-self-regulation-in-uk-prize-draw-sector-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71956027",
+    "slug": "trade-body-launched-to-foster-self-regulation-in-uk-prize-draw-sector-2026",
+    "title": "Trade body launched to foster self-regulation in UK prize draw sector",
+    "publishedAt": "2026-07-02T11:55:01Z",
+    "modifiedAt": "2026-07-02T11:55:01Z",
+    "dateline": "2026-07-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/lottery/prize-draws/prize-competition-council-launches-foster-self-regulation-uk-prize-sector/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/11/a-prize-draw-winner-celebrates-win-with-elite-competitions-ceo-alex-beckett.jpg?v=3",
+    "excerpt": "The Council announcement follows the implementation last month of the prize sector voluntary code, focusing on player protection.",
+    "lede": "The Prize Competition Council (PCC) has officially launched as a trade association representing the UK’s prize competition (prize draws) sector.",
+    "body": [
+      "The Prize Competition Council (PCC) has officially launched as a trade association representing the UK’s prize competition (prize draws) sector.",
+      "The new body, announced on Wednesday, will aim to bring together more than 50 operators to promote responsible standards, enhance player protections and encourage long-term development.",
+      "Following several months of cross-industry collaboration, the PCC has established a governance framework. It played a role in establishing the voluntary code of conduct designed to improve transparency and accountability among prize draw operators.",
+      "The voluntary code was published by the government in November last year, and came into effect in May of this year.",
+      "The code addressed concerns around player protection and ethical marketing. It also set out a framework for players to have an option to set monthly spend limits – while operators can enforce their own spending limits to users.",
+      "Daniel Swann, representing smaller operators, highlighted the importance of universal adoption of the voluntary code, stating: “It is vital that everyone embraces the Code and feels the PCC has their interests at heart.”"
+    ]
+  }
+}

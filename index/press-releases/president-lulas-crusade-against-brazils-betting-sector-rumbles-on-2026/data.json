@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/president-lulas-crusade-against-brazils-betting-sector-rumbles-on-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/president-lulas-crusade-against-brazils-betting-sector-rumbles-on-2026/data.json",
+  "title": "President Lula’s crusade against Brazil’s betting sector rumbles on — CryptoCasinoMedia",
+  "description": "Brazil’s government is planning new restrictions and taxes on betting businesses, soon after legal ordinances limiting advertising and marketing activity came into effect in July. The federal government’s push to further restrict Brazil’s regulated betting mar",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/President-Lula-da-Silva-e1786094697714.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/president-lulas-crusade-against-brazils-betting-sector-rumbles-on-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "President Lula’s crusade against Brazil’s betting sector rumbles on",
+        "description": "Brazil’s government is planning new restrictions and taxes on betting businesses, soon after legal ordinances limiting advertising and marketing activity came into effect in July. The federal government’s push to further restrict Brazil’s regulated betting mar",
+        "datePublished": "2026-08-07T09:25:56Z",
+        "dateModified": "2026-08-07T09:25:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/president-lulas-crusade-against-brazils-betting-sector-rumbles-on-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/President-Lula-da-Silva-e1786094697714.jpg?v=3",
+          "caption": "President Lula’s crusade against Brazil’s betting sector rumbles on",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Brazil’s government is planning new restrictions and taxes on betting businesses, soon after legal ordinances limiting advertising and marketing activity came into effect in July . The federal government’s push to further restrict Brazil’s regulated betting market also comes amid debate around gambling at the Supreme Federal Court , with the 1946 ban potentially facing the chopping block. Citing Brazilian media, SBC Noticias Brasil reports that the government has already finalised a new decree. The decree is awaiting technical evaluation by the Ministry of Finance , which oversees regulated online betting via its Secretariat of Prizes and Bets (SPA). According to the Folha de S. Paulo newspaper, the restrictions will be published next week. It is unclear what exactly the restrictions will be. Measures backed by SPA include a five-second interval between each bet, the prohibition of autoplay betting, and sound effects that encourage betting activity.",
+        "dateline": "2026-08-07 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brazil’s government is planning new restrictions and taxes on betting businesses, soon after legal ordinances limiting advertising and marketing activity came into effect in July ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The federal government’s push to further restrict Brazil’s regulated betting market also comes amid debate around gambling at the Supreme Federal Court , with the 1946 ban potentially facing the chopping block."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "President Lula’s crusade against Brazil’s betting sector rumbles on",
+            "item": "https://cryptocasinomedia.com/press-releases/president-lulas-crusade-against-brazils-betting-sector-rumbles-on-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23356875",
+    "slug": "president-lulas-crusade-against-brazils-betting-sector-rumbles-on-2026",
+    "title": "President Lula’s crusade against Brazil’s betting sector rumbles on",
+    "publishedAt": "2026-08-07T09:25:56Z",
+    "modifiedAt": "2026-08-07T09:25:56Z",
+    "dateline": "2026-08-07 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/08/07/brazil-president-gambling/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/President-Lula-da-Silva-e1786094697714.jpg?v=3",
+    "excerpt": "Brazil’s government is planning new restrictions and taxes on betting businesses, soon after legal ordinances limiting advertising and marketing activity came into effect in July. The federal government’s push to further restrict Brazil’s regulated betting mar",
+    "lede": "Brazil’s government is planning new restrictions and taxes on betting businesses, soon after legal ordinances limiting advertising and marketing activity came into effect in July .",
+    "body": [
+      "Brazil’s government is planning new restrictions and taxes on betting businesses, soon after legal ordinances limiting advertising and marketing activity came into effect in July .",
+      "The federal government’s push to further restrict Brazil’s regulated betting market also comes amid debate around gambling at the Supreme Federal Court , with the 1946 ban potentially facing the chopping block.",
+      "Citing Brazilian media, SBC Noticias Brasil reports that the government has already finalised a new decree. The decree is awaiting technical evaluation by the Ministry of Finance , which oversees regulated online betting via its Secretariat of Prizes and Bets (SPA).",
+      "According to the Folha de S. Paulo newspaper, the restrictions will be published next week.",
+      "It is unclear what exactly the restrictions will be.",
+      "Measures backed by SPA include a five-second interval between each bet, the prohibition of autoplay betting, and sound effects that encourage betting activity."
+    ]
+  }
+}

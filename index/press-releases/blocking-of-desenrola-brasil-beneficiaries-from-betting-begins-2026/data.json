@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blocking-of-desenrola-brasil-beneficiaries-from-betting-begins-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blocking-of-desenrola-brasil-beneficiaries-from-betting-begins-2026/data.json",
+  "title": "Blocking of Desenrola Brasil beneficiaries from betting begins — CryptoCasinoMedia",
+  "description": "The government measure goes into effect, and bettors who join the programme will be suspended for one year. The platforms will have to block new registrations and prevent bets from those who already have accounts on the sites.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/desenrola-brasil-betting-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blocking-of-desenrola-brasil-beneficiaries-from-betting-begins-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Blocking of Desenrola Brasil beneficiaries from betting begins",
+        "description": "The government measure goes into effect, and bettors who join the programme will be suspended for one year. The platforms will have to block new registrations and prevent bets from those who already have accounts on the sites.",
+        "datePublished": "2026-05-18T09:45:47Z",
+        "dateModified": "2026-05-18T09:45:47Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blocking-of-desenrola-brasil-beneficiaries-from-betting-begins-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/desenrola-brasil-betting-1.jpg?v=3",
+          "caption": "Blocking of Desenrola Brasil beneficiaries from betting begins",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Starting last Friday, betting platforms in Brazil are required to block new registrations and prevent existing users enrolled in the New Desenrola Brasil debt renegotiation programme from placing bets. Last week, President Lula signed the Provisional Measure creating the programme. As part of this financial recovery measure for families, those who join will be prohibited from placing online bets for one year. To join the programme, individuals must contact their banks through official channels. Upon joining, beneficiaries will be prevented from placing bets. Following the signing of the Provisional Measure, the Secretariat of Prizes and Bets (SPA) met with associations to provide guidance on the blocking. The Application Programming Interface in the Betting Management System (Sigap) is already ready for operators to continuously verify participation in Desenrola Brasil. A new code has been inserted into the SPA system indicating whether a person participates in Desenrola Brasil. Those who join will be unable to place bets and, upon registration, companies must check if the new client is in the programme. If so, the Sigap search will return the result as “Blocked – New Desenrola Brasil Programme”. On 5 May, SPA published Ordinance SPA/MF No 1,237 , which regulates the prohibition of Desenrola beneficiaries from betting. On the same day, it published Normative Instruction SPA/MF No 3 , which determines that operators must prevent the registration of those who join the programme and suspend the account of the bettor if they are already registered.",
+        "dateline": "2026-05-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Starting last Friday, betting platforms in Brazil are required to block new registrations and prevent existing users enrolled in the New Desenrola Brasil debt renegotiation programme from placing bets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last week, President Lula signed the Provisional Measure creating the programme. As part of this financial recovery measure for families, those who join will be prohibited from placing online bets for one year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blocking of Desenrola Brasil beneficiaries from betting begins",
+            "item": "https://cryptocasinomedia.com/press-releases/blocking-of-desenrola-brasil-beneficiaries-from-betting-begins-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-50082183",
+    "slug": "blocking-of-desenrola-brasil-beneficiaries-from-betting-begins-2026",
+    "title": "Blocking of Desenrola Brasil beneficiaries from betting begins",
+    "publishedAt": "2026-05-18T09:45:47Z",
+    "modifiedAt": "2026-05-18T09:45:47Z",
+    "dateline": "2026-05-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/blocking-desenrola-brasil-betting-begins/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/desenrola-brasil-betting-1.jpg?v=3",
+    "excerpt": "The government measure goes into effect, and bettors who join the programme will be suspended for one year. The platforms will have to block new registrations and prevent bets from those who already have accounts on the sites.",
+    "lede": "Starting last Friday, betting platforms in Brazil are required to block new registrations and prevent existing users enrolled in the New Desenrola Brasil debt renegotiation programme from placing bets.",
+    "body": [
+      "Starting last Friday, betting platforms in Brazil are required to block new registrations and prevent existing users enrolled in the New Desenrola Brasil debt renegotiation programme from placing bets.",
+      "Last week, President Lula signed the Provisional Measure creating the programme. As part of this financial recovery measure for families, those who join will be prohibited from placing online bets for one year.",
+      "To join the programme, individuals must contact their banks through official channels. Upon joining, beneficiaries will be prevented from placing bets. Following the signing of the Provisional Measure, the Secretariat of Prizes and Bets (SPA) met with associations to provide guidance on the blocking.",
+      "The Application Programming Interface in the Betting Management System (Sigap) is already ready for operators to continuously verify participation in Desenrola Brasil.",
+      "A new code has been inserted into the SPA system indicating whether a person participates in Desenrola Brasil. Those who join will be unable to place bets and, upon registration, companies must check if the new client is in the programme. If so, the Sigap search will return the result as “Blocked – New Desenrola Brasil Programme”.",
+      "On 5 May, SPA published Ordinance SPA/MF No 1,237 , which regulates the prohibition of Desenrola beneficiaries from betting. On the same day, it published Normative Instruction SPA/MF No 3 , which determines that operators must prevent the registration of those who join the programme and suspend the account of the bettor if they are already registered."
+    ]
+  }
+}

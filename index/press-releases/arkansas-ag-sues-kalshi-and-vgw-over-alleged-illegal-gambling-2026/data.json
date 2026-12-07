@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/data.json",
+  "title": "Arkansas AG sues Kalshi and VGW over alleged illegal gambling — CryptoCasinoMedia",
+  "description": "Attorney General Tim Griffin seeks restitution, civil penalties and unpaid taxes, and says both companies misled consumers about the legality of their products.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/new-jersey-s597-underage-gambling-fines-realistic.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Arkansas AG sues Kalshi and VGW over alleged illegal gambling",
+        "description": "Attorney General Tim Griffin seeks restitution, civil penalties and unpaid taxes, and says both companies misled consumers about the legality of their products.",
+        "datePublished": "2026-11-06T14:24:29Z",
+        "dateModified": "2026-11-06T14:24:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/new-jersey-s597-underage-gambling-fines-realistic.jpg?v=3",
+          "caption": "Arkansas AG sues Kalshi and VGW over alleged illegal gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Attorney General Tim Griffin seeks restitution, civil penalties and unpaid taxes, and says both companies misled consumers about the legality of their products. US.- Arkansas Attorney General Tim Griffin has filed lawsuits against prediction market operator Kalshi and online gaming company Virtual Gaming Worlds (VGW), alleging that both offered illegal gambling services in the state without the required licenses. Filed on November 4, the complaints also accuse the companies of misleading consumers about the legality of their products . The lawsuit against Kalshi was filed at Independence County Circuit Court and the case involving VGW at White County Circuit Court. Griffin is seeking restitution for affected customers, civil penalties and unpaid taxes, as well as court orders preventing both companies from commercialising their products. In the case against Kalshi, Griffin argues that the company’s event contracts constitute gambling rather than financial prediction products. He pointed to features such as self-exclusion options, deposit limits and problem-gambling resources, which he said are typically associated with gambling operators. The attorney general also noted that Kalshi allows users aged 18 to trade contracts while Arkansas requires customers to be at least 21 to participate in casino gaming and sports wagering. The lawsuit against VGW targets its sweepstakes platforms, including Chumba Casino, LuckyLand Casino, LuckyLand Slots and Global Poker. These allow customers to purchase Gold Coins with real money and receive Sweeps Coins as a bonus. These can be used to play casino-style games, with winnings potentially redeemable for cash.",
+        "dateline": "2026-11-06 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Attorney General Tim Griffin seeks restitution, civil penalties and unpaid taxes, and says both companies misled consumers about the legality of their products."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- Arkansas Attorney General Tim Griffin has filed lawsuits against prediction market operator Kalshi and online gaming company Virtual Gaming Worlds (VGW), alleging that both offered illegal gambling services in the state without the required licenses. Filed on November 4, the complaints also accuse the companies of misleading consumers about the legality of their products ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Arkansas AG sues Kalshi and VGW over alleged illegal gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-18194793",
+    "slug": "arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026",
+    "title": "Arkansas AG sues Kalshi and VGW over alleged illegal gambling",
+    "publishedAt": "2026-11-06T14:24:29Z",
+    "modifiedAt": "2026-11-06T14:24:29Z",
+    "dateline": "2026-11-06 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/arkansas-attorney-general-kalshi-vgw-lawsuits",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/new-jersey-s597-underage-gambling-fines-realistic.jpg?v=3",
+    "excerpt": "Attorney General Tim Griffin seeks restitution, civil penalties and unpaid taxes, and says both companies misled consumers about the legality of their products.",
+    "lede": "Attorney General Tim Griffin seeks restitution, civil penalties and unpaid taxes, and says both companies misled consumers about the legality of their products.",
+    "body": [
+      "Attorney General Tim Griffin seeks restitution, civil penalties and unpaid taxes, and says both companies misled consumers about the legality of their products.",
+      "US.- Arkansas Attorney General Tim Griffin has filed lawsuits against prediction market operator Kalshi and online gaming company Virtual Gaming Worlds (VGW), alleging that both offered illegal gambling services in the state without the required licenses. Filed on November 4, the complaints also accuse the companies of misleading consumers about the legality of their products .",
+      "The lawsuit against Kalshi was filed at Independence County Circuit Court and the case involving VGW at White County Circuit Court. Griffin is seeking restitution for affected customers, civil penalties and unpaid taxes, as well as court orders preventing both companies from commercialising their products.",
+      "In the case against Kalshi, Griffin argues that the company’s event contracts constitute gambling rather than financial prediction products. He pointed to features such as self-exclusion options, deposit limits and problem-gambling resources, which he said are typically associated with gambling operators.",
+      "The attorney general also noted that Kalshi allows users aged 18 to trade contracts while Arkansas requires customers to be at least 21 to participate in casino gaming and sports wagering.",
+      "The lawsuit against VGW targets its sweepstakes platforms, including Chumba Casino, LuckyLand Casino, LuckyLand Slots and Global Poker. These allow customers to purchase Gold Coins with real money and receive Sweeps Coins as a bonus. These can be used to play casino-style games, with winnings potentially redeemable for cash."
+    ]
+  }
+}

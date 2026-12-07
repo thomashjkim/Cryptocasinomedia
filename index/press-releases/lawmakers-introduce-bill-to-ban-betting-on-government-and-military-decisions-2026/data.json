@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lawmakers-introduce-bill-to-ban-betting-on-government-and-military-decisions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lawmakers-introduce-bill-to-ban-betting-on-government-and-military-decisions-2026/data.json",
+  "title": "Lawmakers Introduce Bill to Ban Betting on Government and Military Decisions — CryptoCasinoMedia",
+  "description": "U.S. lawmakers have introduced new legislation to ban betting on government decisions and military actions, citing concerns over insider trading and suspicious market activity ahead of recent strikes. Senator Chris Murphy (D-Conn.) and Rep. Greg Casar (D-Texas",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/us-capitol-bets-off-act-prediction-markets-118013.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lawmakers-introduce-bill-to-ban-betting-on-government-and-military-decisions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lawmakers Introduce Bill to Ban Betting on Government and Military Decisions",
+        "description": "U.S. lawmakers have introduced new legislation to ban betting on government decisions and military actions, citing concerns over insider trading and suspicious market activity ahead of recent strikes. Senator Chris Murphy (D-Conn.) and Rep. Greg Casar (D-Texas",
+        "datePublished": "2026-03-18T09:02:31Z",
+        "dateModified": "2026-03-18T09:02:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lawmakers-introduce-bill-to-ban-betting-on-government-and-military-decisions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/us-capitol-bets-off-act-prediction-markets-118013.jpg?v=3",
+          "caption": "Lawmakers Introduce Bill to Ban Betting on Government and Military Decisions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "U.S. lawmakers have introduced new legislation to ban betting on government decisions and military actions, citing concerns over insider trading and suspicious market activity ahead of recent strikes. Senator Chris Murphy (D-Conn.) and Rep. Greg Casar (D-Texas) introduced bicameral legislation that would prohibit prediction markets from offering bets on government decisions, military actions, or events where a single individual controls or knows the outcome. The legislation is co-sponsored by Senator John Hickenlooper (D-Colo.) and Representatives Yassamin Ansari (D-Ariz.), Gabe Amo (D-R.I.), and Rashida Tlaib (D-Mich.). The Banning Event Trading on Sensitive Operations and Federal Functions (BETS OFF) Act would ban wagering on government actions, terrorism, war, and assassination on platforms like Kalshi and Polymarket. Murphy argued during a Tuesday press conference that they are “fundamentally corrupt markets rife with insider trading.” The bill would also amend existing illegal gambling laws to block payment processing for banned prediction market platforms. It would impose criminal penalties on U.S. individuals who promote or operate them. Prediction market operators argue that their platforms function as forecasting tools rather than gambling products and operate under federal derivatives oversight.",
+        "dateline": "2026-03-18 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S. lawmakers have introduced new legislation to ban betting on government decisions and military actions, citing concerns over insider trading and suspicious market activity ahead of recent strikes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Senator Chris Murphy (D-Conn.) and Rep. Greg Casar (D-Texas) introduced bicameral legislation that would prohibit prediction markets from offering bets on government decisions, military actions, or events where a single individual controls or knows the outcome."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lawmakers Introduce Bill to Ban Betting on Government and Military Decisions",
+            "item": "https://cryptocasinomedia.com/press-releases/lawmakers-introduce-bill-to-ban-betting-on-government-and-military-decisions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74022185",
+    "slug": "lawmakers-introduce-bill-to-ban-betting-on-government-and-military-decisions-2026",
+    "title": "Lawmakers Introduce Bill to Ban Betting on Government and Military Decisions",
+    "publishedAt": "2026-03-18T09:02:31Z",
+    "modifiedAt": "2026-03-18T09:02:31Z",
+    "dateline": "2026-03-18 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/118010/bets-off-act-ban-prediction-market-bets-government-war",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/us-capitol-bets-off-act-prediction-markets-118013.jpg?v=3",
+    "excerpt": "U.S. lawmakers have introduced new legislation to ban betting on government decisions and military actions, citing concerns over insider trading and suspicious market activity ahead of recent strikes. Senator Chris Murphy (D-Conn.) and Rep. Greg Casar (D-Texas",
+    "lede": "U.S. lawmakers have introduced new legislation to ban betting on government decisions and military actions, citing concerns over insider trading and suspicious market activity ahead of recent strikes.",
+    "body": [
+      "U.S. lawmakers have introduced new legislation to ban betting on government decisions and military actions, citing concerns over insider trading and suspicious market activity ahead of recent strikes.",
+      "Senator Chris Murphy (D-Conn.) and Rep. Greg Casar (D-Texas) introduced bicameral legislation that would prohibit prediction markets from offering bets on government decisions, military actions, or events where a single individual controls or knows the outcome.",
+      "The legislation is co-sponsored by Senator John Hickenlooper (D-Colo.) and Representatives Yassamin Ansari (D-Ariz.), Gabe Amo (D-R.I.), and Rashida Tlaib (D-Mich.).",
+      "The Banning Event Trading on Sensitive Operations and Federal Functions (BETS OFF) Act would ban wagering on government actions, terrorism, war, and assassination on platforms like Kalshi and Polymarket. Murphy argued during a Tuesday press conference that they are “fundamentally corrupt markets rife with insider trading.”",
+      "The bill would also amend existing illegal gambling laws to block payment processing for banned prediction market platforms. It would impose criminal penalties on U.S. individuals who promote or operate them.",
+      "Prediction market operators argue that their platforms function as forecasting tools rather than gambling products and operate under federal derivatives oversight."
+    ]
+  }
+}

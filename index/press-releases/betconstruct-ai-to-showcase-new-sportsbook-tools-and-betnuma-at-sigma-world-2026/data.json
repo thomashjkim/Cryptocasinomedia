@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betconstruct-ai-to-showcase-new-sportsbook-tools-and-betnuma-at-sigma-world-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betconstruct-ai-to-showcase-new-sportsbook-tools-and-betnuma-at-sigma-world-2026/data.json",
+  "title": "BetConstruct AI to showcase new sportsbook tools and BetNuma at SiGMA World — CryptoCasinoMedia",
+  "description": "BetConstruct AI is presenting five new engagement tools and its proprietary lottery ecosystem at stands H4-4042 and H4-4043 in Rome.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/BetConstruct-AI-SiGMA-World-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betconstruct-ai-to-showcase-new-sportsbook-tools-and-betnuma-at-sigma-world-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetConstruct AI to showcase new sportsbook tools and BetNuma at SiGMA World",
+        "description": "BetConstruct AI is presenting five new engagement tools and its proprietary lottery ecosystem at stands H4-4042 and H4-4043 in Rome.",
+        "datePublished": "2026-10-15T12:50:53Z",
+        "dateModified": "2026-10-15T12:50:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betconstruct-ai-to-showcase-new-sportsbook-tools-and-betnuma-at-sigma-world-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/BetConstruct-AI-SiGMA-World-2026.jpg?v=3",
+          "caption": "BetConstruct AI to showcase new sportsbook tools and BetNuma at SiGMA World",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "BetConstruct AI is presenting five new engagement tools and its proprietary lottery ecosystem at stands H4-4042 and H4-4043 in Rome. Press release.- BetConstruct AI is set to take part in SiGMA World 2026 on November 3-5 in Rome, Italy, to exhibit its latest suite of advanced gaming technology and operator solutions. The company’s showcase is spearheaded by a Sportsbook Platform featuring five player retention tools alongside its proprietary BetNuma retail lottery ecosystem. The company will be at stands H4-4042 and H4-4043, welcoming operators, suppliers, affiliates, and industry peers. SiGMA World draws the igaming community for networking, deal-making, and a close look at where the industry is heading. BetConstruct AI representatives will be on hand throughout for meetings and product walkthroughs, focusing on practical solutions that help operators strengthen their offering. The exhibit is led by the Sportsbook Platform , which now includes five new tools created to keep players engaged at every stage of a bet: The Casino Platform offers a broad selection of in-house titles and games from leading third-party providers. Anchoring the commercial side of the exhibit is The Purest Sportsbook Offer , available to partners through December 1, 2026.",
+        "dateline": "2026-10-15 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BetConstruct AI is presenting five new engagement tools and its proprietary lottery ecosystem at stands H4-4042 and H4-4043 in Rome."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BetConstruct AI is set to take part in SiGMA World 2026 on November 3-5 in Rome, Italy, to exhibit its latest suite of advanced gaming technology and operator solutions. The company’s showcase is spearheaded by a Sportsbook Platform featuring five player retention tools alongside its proprietary BetNuma retail lottery ecosystem. The company will be at stands H4-4042 and H4-4043, welcoming operators, suppliers, affiliates, and industry peers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetConstruct AI to showcase new sportsbook tools and BetNuma at SiGMA World",
+            "item": "https://cryptocasinomedia.com/press-releases/betconstruct-ai-to-showcase-new-sportsbook-tools-and-betnuma-at-sigma-world-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96126724",
+    "slug": "betconstruct-ai-to-showcase-new-sportsbook-tools-and-betnuma-at-sigma-world-2026",
+    "title": "BetConstruct AI to showcase new sportsbook tools and BetNuma at SiGMA World",
+    "publishedAt": "2026-10-15T12:50:53Z",
+    "modifiedAt": "2026-10-15T12:50:53Z",
+    "dateline": "2026-10-15 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/betconstruct-ai-sigma-world-sportsbook-tools",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/BetConstruct-AI-SiGMA-World-2026.jpg?v=3",
+    "excerpt": "BetConstruct AI is presenting five new engagement tools and its proprietary lottery ecosystem at stands H4-4042 and H4-4043 in Rome.",
+    "lede": "BetConstruct AI is presenting five new engagement tools and its proprietary lottery ecosystem at stands H4-4042 and H4-4043 in Rome.",
+    "body": [
+      "BetConstruct AI is presenting five new engagement tools and its proprietary lottery ecosystem at stands H4-4042 and H4-4043 in Rome.",
+      "Press release.- BetConstruct AI is set to take part in SiGMA World 2026 on November 3-5 in Rome, Italy, to exhibit its latest suite of advanced gaming technology and operator solutions. The company’s showcase is spearheaded by a Sportsbook Platform featuring five player retention tools alongside its proprietary BetNuma retail lottery ecosystem. The company will be at stands H4-4042 and H4-4043, welcoming operators, suppliers, affiliates, and industry peers.",
+      "SiGMA World draws the igaming community for networking, deal-making, and a close look at where the industry is heading. BetConstruct AI representatives will be on hand throughout for meetings and product walkthroughs, focusing on practical solutions that help operators strengthen their offering.",
+      "The exhibit is led by the Sportsbook Platform , which now includes five new tools created to keep players engaged at every stage of a bet:",
+      "The Casino Platform offers a broad selection of in-house titles and games from leading third-party providers.",
+      "Anchoring the commercial side of the exhibit is The Purest Sportsbook Offer , available to partners through December 1, 2026."
+    ]
+  }
+}

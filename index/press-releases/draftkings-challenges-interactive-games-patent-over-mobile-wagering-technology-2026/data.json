@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-challenges-interactive-games-patent-over-mobile-wagering-technology-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-challenges-interactive-games-patent-over-mobile-wagering-technology-2026/data.json",
+  "title": "DraftKings challenges Interactive Games patent over mobile wagering technology — CryptoCasinoMedia",
+  "description": "The sportsbook operator has asked the Patent Trial and Appeal Board to invalidate a patent covering location-based authorisation for mobile wagering.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/aacf6870-341b-47d8-bf90-35921acfbc15.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-challenges-interactive-games-patent-over-mobile-wagering-technology-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings challenges Interactive Games patent over mobile wagering technology",
+        "description": "The sportsbook operator has asked the Patent Trial and Appeal Board to invalidate a patent covering location-based authorisation for mobile wagering.",
+        "datePublished": "2026-09-21T21:14:15Z",
+        "dateModified": "2026-09-21T21:14:15Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-challenges-interactive-games-patent-over-mobile-wagering-technology-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/aacf6870-341b-47d8-bf90-35921acfbc15.jpg?v=3",
+          "caption": "DraftKings challenges Interactive Games patent over mobile wagering technology",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The sportsbook operator has asked the Patent Trial and Appeal Board to invalidate a patent covering location-based authorisation for mobile wagering. US.- DraftKings has asked the US Patent Trial and Appeal Board (PTAB) to invalidate Interactive Games LLC ‘s US Patent No. 12,406,284. The patent covers a mobile wagering system using location data to determine where betting is permitted. The petition was filed on September 17 and challenges all 18 claims of the patent. Titled Mobile device proximity tracking for selective content delivery and formatting , the patent describes a system that uses a device’s location to authorise betting only within permitted areas. It also covers the delivery and formatting of wagering and promotional content on the mobile device. DraftKings argues that the technology described was already known before its filing. The patent is one of five at the centre of a lawsuit filed against DraftKings in Massachusetts in April. Interactive Games, a successor to Cantor Gaming , alleges that DraftKings’ mobile applications infringe the patents, including technology related to geolocation and mobile wagering. The patent lists US Commerce Secretary Howard Lutnick as its lead inventor from his time at Cantor, according to reporting on the PTAB filing. Interactive Games previously brought disputes involving DraftKings and FanDuel before the PTAB over other patents. The new proceeding, DK Crown Holdings Inc. v. Interactive Games LLC , remains pending. See also: Former Resorts World Las Vegas compliance director sues over alleged whistleblower firing",
+        "dateline": "2026-09-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The sportsbook operator has asked the Patent Trial and Appeal Board to invalidate a patent covering location-based authorisation for mobile wagering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "US.- DraftKings has asked the US Patent Trial and Appeal Board (PTAB) to invalidate Interactive Games LLC ‘s US Patent No. 12,406,284. The patent covers a mobile wagering system using location data to determine where betting is permitted. The petition was filed on September 17 and challenges all 18 claims of the patent."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings challenges Interactive Games patent over mobile wagering technology",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-challenges-interactive-games-patent-over-mobile-wagering-technology-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97498451",
+    "slug": "draftkings-challenges-interactive-games-patent-over-mobile-wagering-technology-2026",
+    "title": "DraftKings challenges Interactive Games patent over mobile wagering technology",
+    "publishedAt": "2026-09-21T21:14:15Z",
+    "modifiedAt": "2026-09-21T21:14:15Z",
+    "dateline": "2026-09-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/draftkings-challenges-interactive-games-patent-over-mobile-wagering-technology",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/aacf6870-341b-47d8-bf90-35921acfbc15.jpg?v=3",
+    "excerpt": "The sportsbook operator has asked the Patent Trial and Appeal Board to invalidate a patent covering location-based authorisation for mobile wagering.",
+    "lede": "The sportsbook operator has asked the Patent Trial and Appeal Board to invalidate a patent covering location-based authorisation for mobile wagering.",
+    "body": [
+      "The sportsbook operator has asked the Patent Trial and Appeal Board to invalidate a patent covering location-based authorisation for mobile wagering.",
+      "US.- DraftKings has asked the US Patent Trial and Appeal Board (PTAB) to invalidate Interactive Games LLC ‘s US Patent No. 12,406,284. The patent covers a mobile wagering system using location data to determine where betting is permitted. The petition was filed on September 17 and challenges all 18 claims of the patent.",
+      "Titled Mobile device proximity tracking for selective content delivery and formatting , the patent describes a system that uses a device’s location to authorise betting only within permitted areas. It also covers the delivery and formatting of wagering and promotional content on the mobile device. DraftKings argues that the technology described was already known before its filing.",
+      "The patent is one of five at the centre of a lawsuit filed against DraftKings in Massachusetts in April. Interactive Games, a successor to Cantor Gaming , alleges that DraftKings’ mobile applications infringe the patents, including technology related to geolocation and mobile wagering.",
+      "The patent lists US Commerce Secretary Howard Lutnick as its lead inventor from his time at Cantor, according to reporting on the PTAB filing. Interactive Games previously brought disputes involving DraftKings and FanDuel before the PTAB over other patents. The new proceeding, DK Crown Holdings Inc. v. Interactive Games LLC , remains pending.",
+      "See also: Former Resorts World Las Vegas compliance director sues over alleged whistleblower firing"
+    ]
+  }
+}

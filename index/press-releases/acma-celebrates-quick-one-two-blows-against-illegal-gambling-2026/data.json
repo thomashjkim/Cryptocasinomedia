@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acma-celebrates-quick-one-two-blows-against-illegal-gambling-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acma-celebrates-quick-one-two-blows-against-illegal-gambling-2026/data.json",
+  "title": "ACMA celebrates quick one-two blows against illegal gambling — CryptoCasinoMedia",
+  "description": "Illegal gambling is back in the headlines in Australia, with the Australian Communications and Media Authority (ACMA) keeping itself busy over the last few days. For starters, the regulator’s administration had to stamp and send a formal warning to Jamie Mulla",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/05/boxing-gloves.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acma-celebrates-quick-one-two-blows-against-illegal-gambling-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACMA celebrates quick one-two blows against illegal gambling",
+        "description": "Illegal gambling is back in the headlines in Australia, with the Australian Communications and Media Authority (ACMA) keeping itself busy over the last few days. For starters, the regulator’s administration had to stamp and send a formal warning to Jamie Mulla",
+        "datePublished": "2026-07-08T11:59:18Z",
+        "dateModified": "2026-07-08T11:59:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acma-celebrates-quick-one-two-blows-against-illegal-gambling-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/05/boxing-gloves.jpg?v=3",
+          "caption": "ACMA celebrates quick one-two blows against illegal gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Illegal gambling is back in the headlines in Australia, with the Australian Communications and Media Authority (ACMA) keeping itself busy over the last few days. For starters, the regulator’s administration had to stamp and send a formal warning to Jamie Mullarkey , a mixed martial arts fighter. On top of getting paid to risk it all in the octagon, the UFC-signed fighter had also apparently been making money behind the scenes by promoting an illegal gambling platform. The ACMA conducted an investigation which showed that Mullarkey was posting content sponsored by the unnamed platform on his Instagram account in 2025, including direct links to the illegal gambling site and hashtags affiliated with the company’s marketing campaigns. It goes without saying that these actions are in direct breach of Australia’s online gambling regulations. Carolyn Lidgerwood , Authority Member at the ACMA, commented: “Athletes and social media personalities with large online followings can have significant influence over their audiences and can encourage the use of illegal gambling services.",
+        "dateline": "2026-07-08 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Illegal gambling is back in the headlines in Australia, with the Australian Communications and Media Authority (ACMA) keeping itself busy over the last few days."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For starters, the regulator’s administration had to stamp and send a formal warning to Jamie Mullarkey , a mixed martial arts fighter."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACMA celebrates quick one-two blows against illegal gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/acma-celebrates-quick-one-two-blows-against-illegal-gambling-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92155566",
+    "slug": "acma-celebrates-quick-one-two-blows-against-illegal-gambling-2026",
+    "title": "ACMA celebrates quick one-two blows against illegal gambling",
+    "publishedAt": "2026-07-08T11:59:18Z",
+    "modifiedAt": "2026-07-08T11:59:18Z",
+    "dateline": "2026-07-08 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/oceania/2026/07/08/acma-australia-illegal-play/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/05/boxing-gloves.jpg?v=3",
+    "excerpt": "Illegal gambling is back in the headlines in Australia, with the Australian Communications and Media Authority (ACMA) keeping itself busy over the last few days. For starters, the regulator’s administration had to stamp and send a formal warning to Jamie Mulla",
+    "lede": "Illegal gambling is back in the headlines in Australia, with the Australian Communications and Media Authority (ACMA) keeping itself busy over the last few days.",
+    "body": [
+      "Illegal gambling is back in the headlines in Australia, with the Australian Communications and Media Authority (ACMA) keeping itself busy over the last few days.",
+      "For starters, the regulator’s administration had to stamp and send a formal warning to Jamie Mullarkey , a mixed martial arts fighter.",
+      "On top of getting paid to risk it all in the octagon, the UFC-signed fighter had also apparently been making money behind the scenes by promoting an illegal gambling platform.",
+      "The ACMA conducted an investigation which showed that Mullarkey was posting content sponsored by the unnamed platform on his Instagram account in 2025, including direct links to the illegal gambling site and hashtags affiliated with the company’s marketing campaigns.",
+      "It goes without saying that these actions are in direct breach of Australia’s online gambling regulations.",
+      "Carolyn Lidgerwood , Authority Member at the ACMA, commented: “Athletes and social media personalities with large online followings can have significant influence over their audiences and can encourage the use of illegal gambling services."
+    ]
+  }
+}

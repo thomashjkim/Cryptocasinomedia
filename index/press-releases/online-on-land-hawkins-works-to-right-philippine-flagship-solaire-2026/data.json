@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/online-on-land-hawkins-works-to-right-philippine-flagship-solaire-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/online-on-land-hawkins-works-to-right-philippine-flagship-solaire-2026/data.json",
+  "title": "Online, on land Hawkins works to right Philippine flagship Solaire — CryptoCasinoMedia",
+  "description": "Second-year Bloomberry president and COO strives to revive casino market leader.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/gregoory-hawkins-solaire-bloomberry-acting-coo.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/online-on-land-hawkins-works-to-right-philippine-flagship-solaire-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Online, on land Hawkins works to right Philippine flagship Solaire",
+        "description": "Second-year Bloomberry president and COO strives to revive casino market leader.",
+        "datePublished": "2026-08-27T11:46:21Z",
+        "dateModified": "2026-08-27T11:46:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/online-on-land-hawkins-works-to-right-philippine-flagship-solaire-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/gregoory-hawkins-solaire-bloomberry-acting-coo.jpg?v=3",
+          "caption": "Online, on land Hawkins works to right Philippine flagship Solaire",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Last year, Global Gaming Business asked Greg Hawkins, then chief operating officer at Bloomberry’s Solaire North integrated resort, whether online gaming is a threat. “It’s an opportunity,” he replied. Now as Bloomberry’s group president and COO, Hawkins is doubling down on that opportunity in Asia’s biggest legal online gaming market. “Online presents very big upside if we can execute properly. And we’re at a point now where technically we have the ability to execute properly, which means effective marketing. So that’s a significant focus,” Hawkins says in an exclusive interview with iGaming Business. In July, Bloomberry officially launched FUNaloMAX , an online mass market platform built on in-house technology. “Online has been about ensuring that we have strong stability on the platforms that support our online consumer experiences,” Hawkins says. “Solaire Online, which is well established as an online brand, speaks to the Solaire premium gaming experience. Then FUNaloMax, which is a product of Solaire so it gives it that credibility, is very much focused on that broader mass online market.” Under Hawkins’ stewardship, in an acting capacity since December 2024 that became official in June last year, Bloomberry has revamped its online business. It launched MegaFUNalo in mid-2025 as a mass market gaming and entertainment platform, complementing Solaire Online, launched in 2021 when regulator Pagcor licensed Philippine Inland Gaming Operators (PIGOs) to help land-based casinos cope with Covid pandemic restrictions. MegaFUNalo, using third-party technology, featured live and digital casino games, arcade games, carnival games and even movies. “We quickly recognised some technical teething problems,” mainly regarding “the guest experience”, Hawkins says.",
+        "dateline": "2026-08-27 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Last year, Global Gaming Business asked Greg Hawkins, then chief operating officer at Bloomberry’s Solaire North integrated resort, whether online gaming is a threat. “It’s an opportunity,” he replied. Now as Bloomberry’s group president and COO, Hawkins is doubling down on that opportunity in Asia’s biggest legal online gaming market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“Online presents very big upside if we can execute properly. And we’re at a point now where technically we have the ability to execute properly, which means effective marketing. So that’s a significant focus,” Hawkins says in an exclusive interview with iGaming Business."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Online, on land Hawkins works to right Philippine flagship Solaire",
+            "item": "https://cryptocasinomedia.com/press-releases/online-on-land-hawkins-works-to-right-philippine-flagship-solaire-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97449586",
+    "slug": "online-on-land-hawkins-works-to-right-philippine-flagship-solaire-2026",
+    "title": "Online, on land Hawkins works to right Philippine flagship Solaire",
+    "publishedAt": "2026-08-27T11:46:21Z",
+    "modifiedAt": "2026-08-27T11:46:21Z",
+    "dateline": "2026-08-27 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino/online-on-land-hawkins-works-to-right-philippine-flagship-solaire/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/gregoory-hawkins-solaire-bloomberry-acting-coo.jpg?v=3",
+    "excerpt": "Second-year Bloomberry president and COO strives to revive casino market leader.",
+    "lede": "Last year, Global Gaming Business asked Greg Hawkins, then chief operating officer at Bloomberry’s Solaire North integrated resort, whether online gaming is a threat. “It’s an opportunity,” he replied. Now as Bloomberry’s group president and COO, Hawkins is doubling down on that opportunity in Asia’s biggest legal online gaming market.",
+    "body": [
+      "Last year, Global Gaming Business asked Greg Hawkins, then chief operating officer at Bloomberry’s Solaire North integrated resort, whether online gaming is a threat. “It’s an opportunity,” he replied. Now as Bloomberry’s group president and COO, Hawkins is doubling down on that opportunity in Asia’s biggest legal online gaming market.",
+      "“Online presents very big upside if we can execute properly. And we’re at a point now where technically we have the ability to execute properly, which means effective marketing. So that’s a significant focus,” Hawkins says in an exclusive interview with iGaming Business.",
+      "In July, Bloomberry officially launched FUNaloMAX , an online mass market platform built on in-house technology.",
+      "“Online has been about ensuring that we have strong stability on the platforms that support our online consumer experiences,” Hawkins says. “Solaire Online, which is well established as an online brand, speaks to the Solaire premium gaming experience. Then FUNaloMax, which is a product of Solaire so it gives it that credibility, is very much focused on that broader mass online market.”",
+      "Under Hawkins’ stewardship, in an acting capacity since December 2024 that became official in June last year, Bloomberry has revamped its online business. It launched MegaFUNalo in mid-2025 as a mass market gaming and entertainment platform, complementing Solaire Online, launched in 2021 when regulator Pagcor licensed Philippine Inland Gaming Operators (PIGOs) to help land-based casinos cope with Covid pandemic restrictions.",
+      "MegaFUNalo, using third-party technology, featured live and digital casino games, arcade games, carnival games and even movies. “We quickly recognised some technical teething problems,” mainly regarding “the guest experience”, Hawkins says."
+    ]
+  }
+}

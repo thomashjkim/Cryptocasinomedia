@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/data.json",
+  "title": "Moving farewell to Paul Gauselmann at Benkhausen Castle — CryptoCasinoMedia",
+  "description": "More than 600 guests gathered at Benkhausen Castle for a memorial service honouring Merkur Group founder Paul Gauselmann, who passed away on August 21.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/01_Memorial-Service.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Moving farewell to Paul Gauselmann at Benkhausen Castle",
+        "description": "More than 600 guests gathered at Benkhausen Castle for a memorial service honouring Merkur Group founder Paul Gauselmann, who passed away on August 21.",
+        "datePublished": "2026-09-14T10:47:05Z",
+        "dateModified": "2026-09-14T10:47:05Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/01_Memorial-Service.jpg?v=3",
+          "caption": "Moving farewell to Paul Gauselmann at Benkhausen Castle",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "More than 600 guests gathered at Benkhausen Castle for a memorial service honouring Merkur Group founder Paul Gauselmann, who passed away on August 21. Press release.- More than 600 invited guests bid farewell to Paul Gauselmann at Benkhausen Castle. In addition to family members, friends and companions, numerous representatives from politics, business, the industry, as well as clubs and associations were present, as were employees of the Merkur Group . The decorated courtyard with flowers, wreaths, mourning flags, and portraits of Paul Gauselmann framed the memorial service. To allow the staff of the group to follow the ceremony, it was streamed live. Paul Gauselmann passed away on August 21—shortly before his 92nd birthday. He founded the Merkur Group as a one-man operation and, over 67 years at the helm, developed it into an internationally successful group with currently more than 15,000 employees . The speakers praised Paul Gauselmann’s entrepreneurial lifetime achievement, his social engagement, and his impact on many people. They recalled his support for hospitals, schools, kindergartens, fire brigades, and clubs in the region. At the same time, they described him as a person who listened, took others seriously, gave impulses, and shaped his environment. Thus, different facets became visible: the family man, the entrepreneur, the politically active figure, the regional supporter, the tennis partner, and the Doppelkopf player. The opening was made by Michael Gauselmann . The chairman of the supervisory board of the Merkur Group gave personal insights into his relationship with his father. He described how Paul Gauselmann took on different roles depending on the situation—from family man to entrepreneur. One of his father’s lessons remained especially memorable: “Only an idea that is implemented is a good idea,” Michael Gauselmann reported. He had repeated this sentence in many conversations with employees years later. “Not talking, but doing,” Michael Gauselmann summed up the message his father gave to his son. As one of Paul Gauselmann’s closest confidants, Manfred Stoffers , vice chairman of the management board of the Merkur Group, moderated the memorial service. He recounted how he met the deceased 42 years ago, guided the ceremony, and introduced the speakers with personal anecdotes. Lars Felderhoff placed Paul Gauselmann’s entrepreneurial achievement in context. The spokesperson for the Merkur Group stated that the company would not exist without his courage, dedication, and tenacity, and praised him as a “brilliant tinkerer, visionary, and designer.” He also highlighted his energy and restlessness: “Stagnation was not an option.” At the same time, Felderhoff emphasised that the success of “PG,” as he was respectfully called, could not only be read in numbers but “also in the people he shaped.” Paul Gauselmann was also a politically interested and outspoken person who sought dialogue. For Manfred Stoffers, he was a “fighter for freedom,” and Hermann Otto Solms , former vice president of the Bundestag and long-time FDP member of the Bundestag, spoke of decades of exchange and mutual sympathy. “Paul Gauselmann always wanted to bring the industry out of the grey area,” said the FDP honorary chairman. Georg Stecker, spokesman for the German arcade industry, also highlighted his contributions. “No one achieved so much for the industry,” Stecker emphasised. “He was a tech enthusiast and a doer.”",
+        "dateline": "2026-09-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "More than 600 guests gathered at Benkhausen Castle for a memorial service honouring Merkur Group founder Paul Gauselmann, who passed away on August 21."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- More than 600 invited guests bid farewell to Paul Gauselmann at Benkhausen Castle. In addition to family members, friends and companions, numerous representatives from politics, business, the industry, as well as clubs and associations were present, as were employees of the Merkur Group . The decorated courtyard with flowers, wreaths, mourning flags, and portraits of Paul Gauselmann framed the memorial service. To allow the staff of the group to follow the ceremony, it was streamed live. Paul Gauselmann passed away on August 21—shortly before his 92nd birthday. He founded the Merkur Group as a one-man operation and, over 67 years at the helm, developed it into an internationally successful group with currently more than 15,000 employees . The speakers praised Paul Gauselmann’s entrepreneurial lifetime achievement, his social engagement, and his impact on many people. They recalled his support for hospitals, schools, kindergartens, fire brigades, and clubs in the region. At the same time, they described him as a person who listened, took others seriously, gave impulses, and shaped his environment. Thus, different facets became visible: the family man, the entrepreneur, the politically active figure, the regional supporter, the tennis partner, and the Doppelkopf player."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Moving farewell to Paul Gauselmann at Benkhausen Castle",
+            "item": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56933603",
+    "slug": "moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026",
+    "title": "Moving farewell to Paul Gauselmann at Benkhausen Castle",
+    "publishedAt": "2026-09-14T10:47:05Z",
+    "modifiedAt": "2026-09-14T10:47:05Z",
+    "dateline": "2026-09-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/moving-farewell-to-paul-gauselmann-at-benkhausen-castle",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/01_Memorial-Service.jpg?v=3",
+    "excerpt": "More than 600 guests gathered at Benkhausen Castle for a memorial service honouring Merkur Group founder Paul Gauselmann, who passed away on August 21.",
+    "lede": "More than 600 guests gathered at Benkhausen Castle for a memorial service honouring Merkur Group founder Paul Gauselmann, who passed away on August 21.",
+    "body": [
+      "More than 600 guests gathered at Benkhausen Castle for a memorial service honouring Merkur Group founder Paul Gauselmann, who passed away on August 21.",
+      "Press release.- More than 600 invited guests bid farewell to Paul Gauselmann at Benkhausen Castle. In addition to family members, friends and companions, numerous representatives from politics, business, the industry, as well as clubs and associations were present, as were employees of the Merkur Group . The decorated courtyard with flowers, wreaths, mourning flags, and portraits of Paul Gauselmann framed the memorial service. To allow the staff of the group to follow the ceremony, it was streamed live. Paul Gauselmann passed away on August 21—shortly before his 92nd birthday. He founded the Merkur Group as a one-man operation and, over 67 years at the helm, developed it into an internationally successful group with currently more than 15,000 employees . The speakers praised Paul Gauselmann’s entrepreneurial lifetime achievement, his social engagement, and his impact on many people. They recalled his support for hospitals, schools, kindergartens, fire brigades, and clubs in the region. At the same time, they described him as a person who listened, took others seriously, gave impulses, and shaped his environment. Thus, different facets became visible: the family man, the entrepreneur, the politically active figure, the regional supporter, the tennis partner, and the Doppelkopf player.",
+      "The opening was made by Michael Gauselmann . The chairman of the supervisory board of the Merkur Group gave personal insights into his relationship with his father. He described how Paul Gauselmann took on different roles depending on the situation—from family man to entrepreneur. One of his father’s lessons remained especially memorable: “Only an idea that is implemented is a good idea,” Michael Gauselmann reported. He had repeated this sentence in many conversations with employees years later. “Not talking, but doing,” Michael Gauselmann summed up the message his father gave to his son.",
+      "As one of Paul Gauselmann’s closest confidants, Manfred Stoffers , vice chairman of the management board of the Merkur Group, moderated the memorial service. He recounted how he met the deceased 42 years ago, guided the ceremony, and introduced the speakers with personal anecdotes.",
+      "Lars Felderhoff placed Paul Gauselmann’s entrepreneurial achievement in context. The spokesperson for the Merkur Group stated that the company would not exist without his courage, dedication, and tenacity, and praised him as a “brilliant tinkerer, visionary, and designer.” He also highlighted his energy and restlessness: “Stagnation was not an option.” At the same time, Felderhoff emphasised that the success of “PG,” as he was respectfully called, could not only be read in numbers but “also in the people he shaped.”",
+      "Paul Gauselmann was also a politically interested and outspoken person who sought dialogue. For Manfred Stoffers, he was a “fighter for freedom,” and Hermann Otto Solms , former vice president of the Bundestag and long-time FDP member of the Bundestag, spoke of decades of exchange and mutual sympathy. “Paul Gauselmann always wanted to bring the industry out of the grey area,” said the FDP honorary chairman. Georg Stecker, spokesman for the German arcade industry, also highlighted his contributions. “No one achieved so much for the industry,” Stecker emphasised. “He was a tech enthusiast and a doer.”"
+    ]
+  }
+}

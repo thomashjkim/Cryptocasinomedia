@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-corporation-cfo-resigns-amid-uncertainty-of-companys-future-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-corporation-cfo-resigns-amid-uncertainty-of-companys-future-2026/data.json",
+  "title": "Bally’s Corporation CFO resigns amid uncertainty of company’s future — CryptoCasinoMedia",
+  "description": "Bally’s Corporation is on the hunt for a new C-suite member, as Executive Vice President and Chief Financial Officer, Mira Mircheva, has announced her intention to resign. The company stated that Mircheva is leaving her role due to “personal reasons”. It comes",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Ballys.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-corporation-cfo-resigns-amid-uncertainty-of-companys-future-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Corporation CFO resigns amid uncertainty of company’s future",
+        "description": "Bally’s Corporation is on the hunt for a new C-suite member, as Executive Vice President and Chief Financial Officer, Mira Mircheva, has announced her intention to resign. The company stated that Mircheva is leaving her role due to “personal reasons”. It comes",
+        "datePublished": "2026-09-04T09:56:49Z",
+        "dateModified": "2026-09-04T09:56:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-corporation-cfo-resigns-amid-uncertainty-of-companys-future-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Ballys.jpg?v=3",
+          "caption": "Bally’s Corporation CFO resigns amid uncertainty of company’s future",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Bally’s Corporation is on the hunt for a new C-suite member, as Executive Vice President and Chief Financial Officer, Mira Mircheva , has announced her intention to resign. The company stated that Mircheva is leaving her role due to “personal reasons”. It comes amid liquidity concerns at the US-based gambling giant, whose share price tanked following the release of its Q2 results . The company’s massive $1.7bn casino project in Chicago is on pause and there is “substantial doubt” about whether the firm can remain operational in its current state. “While the company is actively engaged in discussions on several financing alternatives, the conditions and events raise substantial doubt about the company’s ability to continue as a going concern,” an SEC filing said . Its long-term debt has now reached $4.466bn, and when Bally’s Intralot – which the group is the majority shareholder in – completes its deal for evoke , that figure will likely dramatically rise again.",
+        "dateline": "2026-09-04 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s Corporation is on the hunt for a new C-suite member, as Executive Vice President and Chief Financial Officer, Mira Mircheva , has announced her intention to resign."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It comes amid liquidity concerns at the US-based gambling giant, whose share price tanked following the release of its Q2 results ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Corporation CFO resigns amid uncertainty of company’s future",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-corporation-cfo-resigns-amid-uncertainty-of-companys-future-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16804989",
+    "slug": "ballys-corporation-cfo-resigns-amid-uncertainty-of-companys-future-2026",
+    "title": "Bally’s Corporation CFO resigns amid uncertainty of company’s future",
+    "publishedAt": "2026-09-04T09:56:49Z",
+    "modifiedAt": "2026-09-04T09:56:49Z",
+    "dateline": "2026-09-04 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/09/04/ballys-cfo-resigns/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/03/Ballys.jpg?v=3",
+    "excerpt": "Bally’s Corporation is on the hunt for a new C-suite member, as Executive Vice President and Chief Financial Officer, Mira Mircheva, has announced her intention to resign. The company stated that Mircheva is leaving her role due to “personal reasons”. It comes",
+    "lede": "Bally’s Corporation is on the hunt for a new C-suite member, as Executive Vice President and Chief Financial Officer, Mira Mircheva , has announced her intention to resign.",
+    "body": [
+      "Bally’s Corporation is on the hunt for a new C-suite member, as Executive Vice President and Chief Financial Officer, Mira Mircheva , has announced her intention to resign.",
+      "The company stated that Mircheva is leaving her role due to “personal reasons”.",
+      "It comes amid liquidity concerns at the US-based gambling giant, whose share price tanked following the release of its Q2 results .",
+      "The company’s massive $1.7bn casino project in Chicago is on pause and there is “substantial doubt” about whether the firm can remain operational in its current state.",
+      "“While the company is actively engaged in discussions on several financing alternatives, the conditions and events raise substantial doubt about the company’s ability to continue as a going concern,” an SEC filing said .",
+      "Its long-term debt has now reached $4.466bn, and when Bally’s Intralot – which the group is the majority shareholder in – completes its deal for evoke , that figure will likely dramatically rise again."
+    ]
+  }
+}

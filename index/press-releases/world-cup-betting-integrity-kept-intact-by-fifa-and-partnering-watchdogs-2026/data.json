@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/world-cup-betting-integrity-kept-intact-by-fifa-and-partnering-watchdogs-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-betting-integrity-kept-intact-by-fifa-and-partnering-watchdogs-2026/data.json",
+  "title": "World Cup betting integrity kept intact by FIFA and partnering watchdogs — CryptoCasinoMedia",
+  "description": "No cause for concern about suspicious betting has been identified by FIFA during the entirety of the 2026 World Cup tournament run. FIFA, which as an organisation represents the governing body for international association football, has its own sports integrit",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/2026-World-Cup.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/world-cup-betting-integrity-kept-intact-by-fifa-and-partnering-watchdogs-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "World Cup betting integrity kept intact by FIFA and partnering watchdogs",
+        "description": "No cause for concern about suspicious betting has been identified by FIFA during the entirety of the 2026 World Cup tournament run. FIFA, which as an organisation represents the governing body for international association football, has its own sports integrit",
+        "datePublished": "2026-07-22T11:45:59Z",
+        "dateModified": "2026-07-22T11:45:59Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/world-cup-betting-integrity-kept-intact-by-fifa-and-partnering-watchdogs-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/2026-World-Cup.jpg?v=3",
+          "caption": "World Cup betting integrity kept intact by FIFA and partnering watchdogs",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "No cause for concern about suspicious betting has been identified by FIFA during the entirety of the 2026 World Cup tournament run. FIFA, which as an organisation represents the governing body for international association football, has its own sports integrity monitoring taskforce that was put into fifth gear throughout all 104 games to identify potential betting-related match manipulation, conclusively finding none. This would naturally not only reassure the billion-plus people who followed the tournament that Spain truly is the undisputed football champion of the world, but also bring praise for FIFA and all its taskforce members as football is generally considered one of the most at-risk sports for match-fixing . Large-scale monitoring was conducted through the collection of betting reports and relevant data submitted by taskforce members, the process of which was centralised by FIFA. Collected information was then cross-referenced among all involved parties to identify any possible betting-related discrepancies. Given the scope and expertise of all organisations involved in the process, it would be difficult to imagine that something has been overlooked and that the final results could be contested. Besides the football federations of the three host nations, Mexico, the US, and Canada, the other taskforce members include:",
+        "dateline": "2026-07-22 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No cause for concern about suspicious betting has been identified by FIFA during the entirety of the 2026 World Cup tournament run."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FIFA, which as an organisation represents the governing body for international association football, has its own sports integrity monitoring taskforce that was put into fifth gear throughout all 104 games to identify potential betting-related match manipulation, conclusively finding none."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "World Cup betting integrity kept intact by FIFA and partnering watchdogs",
+            "item": "https://cryptocasinomedia.com/press-releases/world-cup-betting-integrity-kept-intact-by-fifa-and-partnering-watchdogs-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-20944744",
+    "slug": "world-cup-betting-integrity-kept-intact-by-fifa-and-partnering-watchdogs-2026",
+    "title": "World Cup betting integrity kept intact by FIFA and partnering watchdogs",
+    "publishedAt": "2026-07-22T11:45:59Z",
+    "modifiedAt": "2026-07-22T11:45:59Z",
+    "dateline": "2026-07-22 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/22/fifa-match-fixing/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/2026-World-Cup.jpg?v=3",
+    "excerpt": "No cause for concern about suspicious betting has been identified by FIFA during the entirety of the 2026 World Cup tournament run. FIFA, which as an organisation represents the governing body for international association football, has its own sports integrit",
+    "lede": "No cause for concern about suspicious betting has been identified by FIFA during the entirety of the 2026 World Cup tournament run.",
+    "body": [
+      "No cause for concern about suspicious betting has been identified by FIFA during the entirety of the 2026 World Cup tournament run.",
+      "FIFA, which as an organisation represents the governing body for international association football, has its own sports integrity monitoring taskforce that was put into fifth gear throughout all 104 games to identify potential betting-related match manipulation, conclusively finding none.",
+      "This would naturally not only reassure the billion-plus people who followed the tournament that Spain truly is the undisputed football champion of the world, but also bring praise for FIFA and all its taskforce members as football is generally considered one of the most at-risk sports for match-fixing .",
+      "Large-scale monitoring was conducted through the collection of betting reports and relevant data submitted by taskforce members, the process of which was centralised by FIFA. Collected information was then cross-referenced among all involved parties to identify any possible betting-related discrepancies.",
+      "Given the scope and expertise of all organisations involved in the process, it would be difficult to imagine that something has been overlooked and that the final results could be contested.",
+      "Besides the football federations of the three host nations, Mexico, the US, and Canada, the other taskforce members include:"
+    ]
+  }
+}

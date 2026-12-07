@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lawrence-escalante-faces-new-lawsuit-as-legal-troubles-mount-for-vgw-founder-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lawrence-escalante-faces-new-lawsuit-as-legal-troubles-mount-for-vgw-founder-2026/data.json",
+  "title": "Lawrence Escalante Faces New Lawsuit as Legal Troubles Mount for VGW & Founder — CryptoCasinoMedia",
+  "description": "Lawrence Escalante is facing a new lawsuit from investment group Akru Jessy Capital. The lawsuit alleges that Escalante and VGW owe millions in unpaid dividends, options, and fees. Jasveer Jessy, the principal investor behind the group, filed the lawsuit in th",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2025/07/Growing-Concerns-sign.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lawrence-escalante-faces-new-lawsuit-as-legal-troubles-mount-for-vgw-founder-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lawrence Escalante Faces New Lawsuit as Legal Troubles Mount for VGW & Founder",
+        "description": "Lawrence Escalante is facing a new lawsuit from investment group Akru Jessy Capital. The lawsuit alleges that Escalante and VGW owe millions in unpaid dividends, options, and fees. Jasveer Jessy, the principal investor behind the group, filed the lawsuit in th",
+        "datePublished": "2026-08-21T13:03:00Z",
+        "dateModified": "2026-08-21T13:03:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lawrence-escalante-faces-new-lawsuit-as-legal-troubles-mount-for-vgw-founder-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2025/07/Growing-Concerns-sign.jpg?v=3",
+          "caption": "Lawrence Escalante Faces New Lawsuit as Legal Troubles Mount for VGW & Founder",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Lawrence Escalante is facing a new lawsuit from investment group Akru Jessy Capital . The lawsuit alleges that Escalante and VGW owe millions in unpaid dividends, options, and fees. Jasveer Jessy , the principal investor behind the group, filed the lawsuit in the Western Australia Supreme Court last week. Since the lawsuit, Florida’s Attorney General is also taking action against VGW , seeking compensation for residents who have gambled on the company’s sweepstakes casino platforms, including Chumba Casino , Global Poker , and LuckyLand Slots . The latter was recently shut down in favor of the new platform LuckyLand Casino . Escalante is also facing a series of criminal charges with his ex-girlfriend alleging he abused and stole from her. When searching his residence, police also found drugs. He now faces a total of 17 charges . While out on bail, he has resigned as VGW CEO amid the ongoing investigation. Jessy’s LinkedIn profile claims he helped finance VGW’s over $7 billion in revenue in FY2026, although he misspells the company as VWG. The financial professional claims that Escalante and VGW failed to honor several agreements dating back over a decade. In one example, he claims to be owed 2.6 million company shares, valued at AU$4.60 per share, totaling AU$11.96 million (around $8.5 million).",
+        "dateline": "2026-08-21 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawrence Escalante is facing a new lawsuit from investment group Akru Jessy Capital . The lawsuit alleges that Escalante and VGW owe millions in unpaid dividends, options, and fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jasveer Jessy , the principal investor behind the group, filed the lawsuit in the Western Australia Supreme Court last week."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lawrence Escalante Faces New Lawsuit as Legal Troubles Mount for VGW & Founder",
+            "item": "https://cryptocasinomedia.com/press-releases/lawrence-escalante-faces-new-lawsuit-as-legal-troubles-mount-for-vgw-founder-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92664630",
+    "slug": "lawrence-escalante-faces-new-lawsuit-as-legal-troubles-mount-for-vgw-founder-2026",
+    "title": "Lawrence Escalante Faces New Lawsuit as Legal Troubles Mount for VGW & Founder",
+    "publishedAt": "2026-08-21T13:03:00Z",
+    "modifiedAt": "2026-08-21T13:03:00Z",
+    "dateline": "2026-08-21 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/21/lawrence-escalante-faces-new-lawsuit-as-legal-troubles-mount-for-vgw-founder/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2025/07/Growing-Concerns-sign.jpg?v=3",
+    "excerpt": "Lawrence Escalante is facing a new lawsuit from investment group Akru Jessy Capital. The lawsuit alleges that Escalante and VGW owe millions in unpaid dividends, options, and fees. Jasveer Jessy, the principal investor behind the group, filed the lawsuit in th",
+    "lede": "Lawrence Escalante is facing a new lawsuit from investment group Akru Jessy Capital . The lawsuit alleges that Escalante and VGW owe millions in unpaid dividends, options, and fees.",
+    "body": [
+      "Lawrence Escalante is facing a new lawsuit from investment group Akru Jessy Capital . The lawsuit alleges that Escalante and VGW owe millions in unpaid dividends, options, and fees.",
+      "Jasveer Jessy , the principal investor behind the group, filed the lawsuit in the Western Australia Supreme Court last week.",
+      "Since the lawsuit, Florida’s Attorney General is also taking action against VGW , seeking compensation for residents who have gambled on the company’s sweepstakes casino platforms, including Chumba Casino , Global Poker , and LuckyLand Slots . The latter was recently shut down in favor of the new platform LuckyLand Casino .",
+      "Escalante is also facing a series of criminal charges with his ex-girlfriend alleging he abused and stole from her. When searching his residence, police also found drugs. He now faces a total of 17 charges . While out on bail, he has resigned as VGW CEO amid the ongoing investigation.",
+      "Jessy’s LinkedIn profile claims he helped finance VGW’s over $7 billion in revenue in FY2026, although he misspells the company as VWG.",
+      "The financial professional claims that Escalante and VGW failed to honor several agreements dating back over a decade. In one example, he claims to be owed 2.6 million company shares, valued at AU$4.60 per share, totaling AU$11.96 million (around $8.5 million)."
+    ]
+  }
+}

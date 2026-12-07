@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/premier-league-betting-ban-shifts-ads-rather-than-reducing-exposure-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/premier-league-betting-ban-shifts-ads-rather-than-reducing-exposure-2026/data.json",
+  "title": "Premier League betting ban shifts ads rather than reducing exposure — CryptoCasinoMedia",
+  "description": "Three months in, campaigners are already renewing calls for mandatory intervention.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/ae2b007b-f02a-441b-bb45-86246ee4fd25.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/premier-league-betting-ban-shifts-ads-rather-than-reducing-exposure-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Premier League betting ban shifts ads rather than reducing exposure",
+        "description": "Three months in, campaigners are already renewing calls for mandatory intervention.",
+        "datePublished": "2026-10-21T15:03:42Z",
+        "dateModified": "2026-10-21T15:03:42Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/premier-league-betting-ban-shifts-ads-rather-than-reducing-exposure-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/ae2b007b-f02a-441b-bb45-86246ee4fd25.jpg?v=3",
+          "caption": "Premier League betting ban shifts ads rather than reducing exposure",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Three months in, campaigners are already renewing calls for mandatory intervention. A University of Bristol study has found that the Premier League’s ban on front-of-shirt betting sponsorships has reduced gambling logo visibility by just 10.5 per cent, despite being introduced to curb advertising exposure. Researchers recorded more than 15,000 gambling messages during the opening weekend of the 2026/27 season and found that operators have increasingly shifted marketing activity towards sleeve sponsorships and pitchside advertising. The findings have reignited calls for stricter gambling advertising restrictions across football. UK.- The Premier League’s voluntary ban on front-of-shirt gambling sponsorship has done little to quell calls for mandatory intervention. Just three months in, gambling reform advocates are renewing their calls for restrictions, arguing that the compromise arrangement first announced back in 2023 did not go far enough. Sir Iain Duncan Smith and the Coalition to End Gambling Ads (CEGA) have called for government intervention after the University of Bristol released its latest findings on gambling-related harm and advertising exposure linked to top-flight football. The university has been tracking gambling marketing during Premier League broadcasts for the past four years, with this latest report representing its fourth study on the subject. Produced by the institution’s Hub for Gambling Harms Research , the analysis identified 15,571 instances of what researchers describe as “gambling messages” across the opening weekend of Premier League fixtures. According to the study, at least one gambling-related message was visible for a combined total of five hours and 16 minutes during coverage. It also found that overall visibility of gambling logos has fallen by only 10.5 per cent compared with the 2025/26 campaign. Researchers argue that these findings suggest the Premier League’s ban on front-of-shirt betting sponsorships, approved by 19 of the league’s 20 clubs in 2023, has had only a limited effect. “This cannot be presented as a success for self-regulation,” said Dr Raffaello Rossi, Senior Lecturer in Marketing at the University of Bristol Business School and Co-Director of Bristol Hub for Gambling Harms Research.",
+        "dateline": "2026-10-21 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three months in, campaigners are already renewing calls for mandatory intervention."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A University of Bristol study has found that the Premier League’s ban on front-of-shirt betting sponsorships has reduced gambling logo visibility by just 10.5 per cent, despite being introduced to curb advertising exposure. Researchers recorded more than 15,000 gambling messages during the opening weekend of the 2026/27 season and found that operators have increasingly shifted marketing activity towards sleeve sponsorships and pitchside advertising. The findings have reignited calls for stricter gambling advertising restrictions across football."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Premier League betting ban shifts ads rather than reducing exposure",
+            "item": "https://cryptocasinomedia.com/press-releases/premier-league-betting-ban-shifts-ads-rather-than-reducing-exposure-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-94192399",
+    "slug": "premier-league-betting-ban-shifts-ads-rather-than-reducing-exposure-2026",
+    "title": "Premier League betting ban shifts ads rather than reducing exposure",
+    "publishedAt": "2026-10-21T15:03:42Z",
+    "modifiedAt": "2026-10-21T15:03:42Z",
+    "dateline": "2026-10-21 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/premier-league-betting-ban-exposure",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/ae2b007b-f02a-441b-bb45-86246ee4fd25.jpg?v=3",
+    "excerpt": "Three months in, campaigners are already renewing calls for mandatory intervention.",
+    "lede": "Three months in, campaigners are already renewing calls for mandatory intervention.",
+    "body": [
+      "Three months in, campaigners are already renewing calls for mandatory intervention.",
+      "A University of Bristol study has found that the Premier League’s ban on front-of-shirt betting sponsorships has reduced gambling logo visibility by just 10.5 per cent, despite being introduced to curb advertising exposure. Researchers recorded more than 15,000 gambling messages during the opening weekend of the 2026/27 season and found that operators have increasingly shifted marketing activity towards sleeve sponsorships and pitchside advertising. The findings have reignited calls for stricter gambling advertising restrictions across football.",
+      "UK.- The Premier League’s voluntary ban on front-of-shirt gambling sponsorship has done little to quell calls for mandatory intervention. Just three months in, gambling reform advocates are renewing their calls for restrictions, arguing that the compromise arrangement first announced back in 2023 did not go far enough. Sir Iain Duncan Smith and the Coalition to End Gambling Ads (CEGA) have called for government intervention after the University of Bristol released its latest findings on gambling-related harm and advertising exposure linked to top-flight football. The university has been tracking gambling marketing during Premier League broadcasts for the past four years, with this latest report representing its fourth study on the subject.",
+      "Produced by the institution’s Hub for Gambling Harms Research , the analysis identified 15,571 instances of what researchers describe as “gambling messages” across the opening weekend of Premier League fixtures. According to the study, at least one gambling-related message was visible for a combined total of five hours and 16 minutes during coverage. It also found that overall visibility of gambling logos has fallen by only 10.5 per cent compared with the 2025/26 campaign.",
+      "Researchers argue that these findings suggest the Premier League’s ban on front-of-shirt betting sponsorships, approved by 19 of the league’s 20 clubs in 2023, has had only a limited effect.",
+      "“This cannot be presented as a success for self-regulation,” said Dr Raffaello Rossi, Senior Lecturer in Marketing at the University of Bristol Business School and Co-Director of Bristol Hub for Gambling Harms Research."
+    ]
+  }
+}

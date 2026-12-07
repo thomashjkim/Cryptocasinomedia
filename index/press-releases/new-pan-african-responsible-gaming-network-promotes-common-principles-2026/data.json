@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-pan-african-responsible-gaming-network-promotes-common-principles-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-pan-african-responsible-gaming-network-promotes-common-principles-2026/data.json",
+  "title": "New pan-African responsible gaming network promotes ‘common principles’ — CryptoCasinoMedia",
+  "description": "African responsible gambling organisations are joining forces as the continent’s online betting market continues to expand.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/argn-logo-e1789988502688.jpeg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-pan-african-responsible-gaming-network-promotes-common-principles-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New pan-African responsible gaming network promotes ‘common principles’",
+        "description": "African responsible gambling organisations are joining forces as the continent’s online betting market continues to expand.",
+        "datePublished": "2026-09-21T10:32:20Z",
+        "dateModified": "2026-09-21T10:32:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-pan-african-responsible-gaming-network-promotes-common-principles-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/argn-logo-e1789988502688.jpeg?v=3",
+          "caption": "New pan-African responsible gaming network promotes ‘common principles’",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The African Responsible Gaming Network (ARGN) launched on Monday, with the aim of strengthening player protection and tackling gambling-related harm. The initiative brings together stakeholders such as responsible gaming organisations, researchers and treatment specialists. It is said to mark a “significant step forward” in addressing gambling-related harm across the continent, facilitating relationships between representatives from a number of countries both inside and outside Africa. The ARGN’s work will focus on four key strategic priorities: Lebo Seoheng, advocacy and communications manager at the South African Responsible Gaming Foundation, has been appointed as the ARGN’s president. Seoheng said the network’s launch comes as Africa’s online gambling market continues to expand, marking stronger player protection and responsible gambling measures increasingly important.",
+        "dateline": "2026-09-21 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The African Responsible Gaming Network (ARGN) launched on Monday, with the aim of strengthening player protection and tackling gambling-related harm."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The initiative brings together stakeholders such as responsible gaming organisations, researchers and treatment specialists."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New pan-African responsible gaming network promotes ‘common principles’",
+            "item": "https://cryptocasinomedia.com/press-releases/new-pan-african-responsible-gaming-network-promotes-common-principles-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80384577",
+    "slug": "new-pan-african-responsible-gaming-network-promotes-common-principles-2026",
+    "title": "New pan-African responsible gaming network promotes ‘common principles’",
+    "publishedAt": "2026-09-21T10:32:20Z",
+    "modifiedAt": "2026-09-21T10:32:20Z",
+    "dateline": "2026-09-21 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/responsible-gambling/argn-new-pan-african-responsible-gaming-network-launched/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/argn-logo-e1789988502688.jpeg?v=3",
+    "excerpt": "African responsible gambling organisations are joining forces as the continent’s online betting market continues to expand.",
+    "lede": "The African Responsible Gaming Network (ARGN) launched on Monday, with the aim of strengthening player protection and tackling gambling-related harm.",
+    "body": [
+      "The African Responsible Gaming Network (ARGN) launched on Monday, with the aim of strengthening player protection and tackling gambling-related harm.",
+      "The initiative brings together stakeholders such as responsible gaming organisations, researchers and treatment specialists.",
+      "It is said to mark a “significant step forward” in addressing gambling-related harm across the continent, facilitating relationships between representatives from a number of countries both inside and outside Africa.",
+      "The ARGN’s work will focus on four key strategic priorities:",
+      "Lebo Seoheng, advocacy and communications manager at the South African Responsible Gaming Foundation, has been appointed as the ARGN’s president.",
+      "Seoheng said the network’s launch comes as Africa’s online gambling market continues to expand, marking stronger player protection and responsible gambling measures increasingly important."
+    ]
+  }
+}

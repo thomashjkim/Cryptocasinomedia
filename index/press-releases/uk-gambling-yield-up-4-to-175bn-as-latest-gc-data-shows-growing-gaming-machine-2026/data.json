@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-yield-up-4-to-175bn-as-latest-gc-data-shows-growing-gaming-machine-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-yield-up-4-to-175bn-as-latest-gc-data-shows-growing-gaming-machine-2026/data.json",
+  "title": "UK gambling yield up 4% to £17.5bn, as latest GC data shows growing gaming machine activity — CryptoCasinoMedia",
+  "description": "Gaming machines in arcades recorded £800.1 million in GGY (up 10.7%), mainly across adult gaming centres (£761.4 million, +11.3%).",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/betfred-high-street-uk-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-gambling-yield-up-4-to-175bn-as-latest-gc-data-shows-growing-gaming-machine-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK gambling yield up 4% to £17.5bn, as latest GC data shows growing gaming machine activity",
+        "description": "Gaming machines in arcades recorded £800.1 million in GGY (up 10.7%), mainly across adult gaming centres (£761.4 million, +11.3%).",
+        "datePublished": "2026-09-18T10:51:43Z",
+        "dateModified": "2026-09-18T10:51:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gambling-yield-up-4-to-175bn-as-latest-gc-data-shows-growing-gaming-machine-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/betfred-high-street-uk-scaled.jpg?v=3",
+          "caption": "UK gambling yield up 4% to £17.5bn, as latest GC data shows growing gaming machine activity",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Gambling Commission’s industry activity report for the financial year April 2025 to March 2026 , has reported an increase of 4.4% in GGY across all channels, to £17.5 billion. The growth, driven predominantly by remote (online) gambling activities, contrasts with a decline in physical gambling premises, highlighting shifting consumer preferences and market dynamics. When excluding all reported lottery activity, GGY increased to £13.2 billion, up 4.7% year-on-year. Remote casino, betting, and bingo activity was the standout channel, generating £8.3 billion in GGY, a 6.9% year-on-year increase and accounting for approximately 63% of the non-lottery industry yield. Online casino stood at £5.7 billion for the 12-month period, of which £4.8 billion was derived from slots. Remote betting came in at £2.4 billion, led by football (£1.2 billion) and horse racing (£769.3 million). Remote bingo GGY was at £147.8 million. Quarterly data from January to March 2026 reinforced this trend, with online verticals generating £2.2 billion, and remote casino alone accounting for 68.3% (£1.5 billion) of that total.",
+        "dateline": "2026-09-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Gambling Commission’s industry activity report for the financial year April 2025 to March 2026 , has reported an increase of 4.4% in GGY across all channels, to £17.5 billion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The growth, driven predominantly by remote (online) gambling activities, contrasts with a decline in physical gambling premises, highlighting shifting consumer preferences and market dynamics."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK gambling yield up 4% to £17.5bn, as latest GC data shows growing gaming machine activity",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-gambling-yield-up-4-to-175bn-as-latest-gc-data-shows-growing-gaming-machine-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23429842",
+    "slug": "uk-gambling-yield-up-4-to-175bn-as-latest-gc-data-shows-growing-gaming-machine-2026",
+    "title": "UK gambling yield up 4% to £17.5bn, as latest GC data shows growing gaming machine activity",
+    "publishedAt": "2026-09-18T10:51:43Z",
+    "modifiedAt": "2026-09-18T10:51:43Z",
+    "dateline": "2026-09-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/uks-17-5bn-gambling-market-gc-figures/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/betfred-high-street-uk-scaled.jpg?v=3",
+    "excerpt": "Gaming machines in arcades recorded £800.1 million in GGY (up 10.7%), mainly across adult gaming centres (£761.4 million, +11.3%).",
+    "lede": "The Gambling Commission’s industry activity report for the financial year April 2025 to March 2026 , has reported an increase of 4.4% in GGY across all channels, to £17.5 billion.",
+    "body": [
+      "The Gambling Commission’s industry activity report for the financial year April 2025 to March 2026 , has reported an increase of 4.4% in GGY across all channels, to £17.5 billion.",
+      "The growth, driven predominantly by remote (online) gambling activities, contrasts with a decline in physical gambling premises, highlighting shifting consumer preferences and market dynamics.",
+      "When excluding all reported lottery activity, GGY increased to £13.2 billion, up 4.7% year-on-year.",
+      "Remote casino, betting, and bingo activity was the standout channel, generating £8.3 billion in GGY, a 6.9% year-on-year increase and accounting for approximately 63% of the non-lottery industry yield.",
+      "Online casino stood at £5.7 billion for the 12-month period, of which £4.8 billion was derived from slots. Remote betting came in at £2.4 billion, led by football (£1.2 billion) and horse racing (£769.3 million). Remote bingo GGY was at £147.8 million.",
+      "Quarterly data from January to March 2026 reinforced this trend, with online verticals generating £2.2 billion, and remote casino alone accounting for 68.3% (£1.5 billion) of that total."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/uk-regulator-searching-for-answers-after-annual-gambling-survey-reveals-uptick-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-regulator-searching-for-answers-after-annual-gambling-survey-reveals-uptick-2026/data.json",
+  "title": "UK Regulator Searching for Answers After Annual Gambling Survey Reveals Uptick in Older Men Gambling — CryptoCasinoMedia",
+  "description": "Rising gambling participation among men aged 55 and over and falling help-seeking among older women point to a more complicated picture, despite the annual U.K. gambling survey showing an overall decline in problem gambling. The U.K. Gambling Commission’s thir",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/uk-gambling-survey-older-men-participation-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/uk-regulator-searching-for-answers-after-annual-gambling-survey-reveals-uptick-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UK Regulator Searching for Answers After Annual Gambling Survey Reveals Uptick in Older Men Gambling",
+        "description": "Rising gambling participation among men aged 55 and over and falling help-seeking among older women point to a more complicated picture, despite the annual U.K. gambling survey showing an overall decline in problem gambling. The U.K. Gambling Commission’s thir",
+        "datePublished": "2026-07-17T14:05:17Z",
+        "dateModified": "2026-07-17T14:05:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-regulator-searching-for-answers-after-annual-gambling-survey-reveals-uptick-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/uk-gambling-survey-older-men-participation-.jpg?v=3",
+          "caption": "UK Regulator Searching for Answers After Annual Gambling Survey Reveals Uptick in Older Men Gambling",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Rising gambling participation among men aged 55 and over and falling help-seeking among older women point to a more complicated picture, despite the annual U.K. gambling survey showing an overall decline in problem gambling. The U.K. Gambling Commission’s third annual survey found that problem gambling declined in 2025. Still, one demographic stood out: men aged 55 and over were the only group to record a statistically significant increase in non-lottery gambling participation. According to the Gambling Survey for Great Britain (GSGB), published by the commission on July 16, the rate of problem gambling in Great Britain fell to 2.4% in 2025, down from 2.7% the previous year. The figure represents the proportion of adults who scored at least eight on the Problem Gambling Severity Index (PGSI) and equates to approximately 1.3 million people. The figure fell for the first time in the survey’s three-year history . Gambling participation among 18 to 24-year-olds continues to fall. It was down to 48% in 2025, compared to 52% in 2024 and 54% in 2023. The 35 to 44-year-old group had the highest gambling participation rate, at 66%. One of the more interesting aspects of the publication was a seven-page trends report comparing 2023 and 2025 across six key measures. The regulator’s own summary states that most of the metrics remained evidently stable.",
+        "dateline": "2026-07-17 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are artificial intelligence and automated safeguards being utilized to advance responsible gaming standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rising gambling participation among men aged 55 and over and falling help-seeking among older women point to a more complicated picture, despite the annual U.K. gambling survey showing an overall decline in problem gambling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The U.K. Gambling Commission’s third annual survey found that problem gambling declined in 2025. Still, one demographic stood out: men aged 55 and over were the only group to record a statistically significant increase in non-lottery gambling participation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UK Regulator Searching for Answers After Annual Gambling Survey Reveals Uptick in Older Men Gambling",
+            "item": "https://cryptocasinomedia.com/press-releases/uk-regulator-searching-for-answers-after-annual-gambling-survey-reveals-uptick-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-9847983",
+    "slug": "uk-regulator-searching-for-answers-after-annual-gambling-survey-reveals-uptick-2026",
+    "title": "UK Regulator Searching for Answers After Annual Gambling Survey Reveals Uptick in Older Men Gambling",
+    "publishedAt": "2026-07-17T14:05:17Z",
+    "modifiedAt": "2026-07-17T14:05:17Z",
+    "dateline": "2026-07-17 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/175534/uk-gambling-survey-older-men-gambling-more-problem-gambling-falls",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/uk-gambling-survey-older-men-participation-.jpg?v=3",
+    "excerpt": "Rising gambling participation among men aged 55 and over and falling help-seeking among older women point to a more complicated picture, despite the annual U.K. gambling survey showing an overall decline in problem gambling. The U.K. Gambling Commission’s thir",
+    "lede": "Rising gambling participation among men aged 55 and over and falling help-seeking among older women point to a more complicated picture, despite the annual U.K. gambling survey showing an overall decline in problem gambling.",
+    "body": [
+      "Rising gambling participation among men aged 55 and over and falling help-seeking among older women point to a more complicated picture, despite the annual U.K. gambling survey showing an overall decline in problem gambling.",
+      "The U.K. Gambling Commission’s third annual survey found that problem gambling declined in 2025. Still, one demographic stood out: men aged 55 and over were the only group to record a statistically significant increase in non-lottery gambling participation.",
+      "According to the Gambling Survey for Great Britain (GSGB), published by the commission on July 16, the rate of problem gambling in Great Britain fell to 2.4% in 2025, down from 2.7% the previous year.",
+      "The figure represents the proportion of adults who scored at least eight on the Problem Gambling Severity Index (PGSI) and equates to approximately 1.3 million people. The figure fell for the first time in the survey’s three-year history .",
+      "Gambling participation among 18 to 24-year-olds continues to fall. It was down to 48% in 2025, compared to 52% in 2024 and 54% in 2023. The 35 to 44-year-old group had the highest gambling participation rate, at 66%.",
+      "One of the more interesting aspects of the publication was a seven-page trends report comparing 2023 and 2025 across six key measures. The regulator’s own summary states that most of the metrics remained evidently stable."
+    ]
+  }
+}

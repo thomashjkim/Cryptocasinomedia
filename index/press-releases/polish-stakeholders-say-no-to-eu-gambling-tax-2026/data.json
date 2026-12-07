@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polish-stakeholders-say-no-to-eu-gambling-tax-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polish-stakeholders-say-no-to-eu-gambling-tax-2026/data.json",
+  "title": "Polish stakeholders say no to EU gambling tax — CryptoCasinoMedia",
+  "description": "Representatives of some of the biggest gambling trade bodies in Poland have devised a joint statement opposing any kind of an EU-wide gambling tax. As previously reported by SBC News, the idea of such a tax was first brought forward at the start of 2026 by Vic",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/08/Shutter_Poland_EU_.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polish-stakeholders-say-no-to-eu-gambling-tax-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polish stakeholders say no to EU gambling tax",
+        "description": "Representatives of some of the biggest gambling trade bodies in Poland have devised a joint statement opposing any kind of an EU-wide gambling tax. As previously reported by SBC News, the idea of such a tax was first brought forward at the start of 2026 by Vic",
+        "datePublished": "2026-09-21T07:30:00Z",
+        "dateModified": "2026-09-21T07:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polish-stakeholders-say-no-to-eu-gambling-tax-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/08/Shutter_Poland_EU_.jpg?v=3",
+          "caption": "Polish stakeholders say no to EU gambling tax",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Representatives of some of the biggest gambling trade bodies in Poland have devised a joint statement opposing any kind of an EU-wide gambling tax. As previously reported by SBC News , the idea of such a tax was first brought forward at the start of 2026 by Victor Negrescu , Vice President of the European Parliament (EP). He is seeking a 1% blanket tax on the licensed online gambling sector in Europe as one of the additional income streams to generate billions of Euros as part of the Union’s 2028-2034 Multiannual Financial Framework. In June, Negrescu’s office confirmed for SBC News that the proposal has not been outright denied, and that in fact is gaining momentum throughout the political levels in Brussels. Piotr Serafin , European Commissioner for Budget, Anti-Fraud and Public Administration, later said that the EU Commission is looking at all budgeting options, including the collective gambling levy. EU Member State Malta and the European Gaming and Betting Association (EGBA) trade body have already voiced their opposition to the proposal, and now it seems like the sector in Poland is also making its point across.",
+        "dateline": "2026-09-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Representatives of some of the biggest gambling trade bodies in Poland have devised a joint statement opposing any kind of an EU-wide gambling tax."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As previously reported by SBC News , the idea of such a tax was first brought forward at the start of 2026 by Victor Negrescu , Vice President of the European Parliament (EP)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polish stakeholders say no to EU gambling tax",
+            "item": "https://cryptocasinomedia.com/press-releases/polish-stakeholders-say-no-to-eu-gambling-tax-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8221082",
+    "slug": "polish-stakeholders-say-no-to-eu-gambling-tax-2026",
+    "title": "Polish stakeholders say no to EU gambling tax",
+    "publishedAt": "2026-09-21T07:30:00Z",
+    "modifiedAt": "2026-09-21T07:30:00Z",
+    "dateline": "2026-09-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/09/21/poland-eu-gambling-tax/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/08/Shutter_Poland_EU_.jpg?v=3",
+    "excerpt": "Representatives of some of the biggest gambling trade bodies in Poland have devised a joint statement opposing any kind of an EU-wide gambling tax. As previously reported by SBC News, the idea of such a tax was first brought forward at the start of 2026 by Vic",
+    "lede": "Representatives of some of the biggest gambling trade bodies in Poland have devised a joint statement opposing any kind of an EU-wide gambling tax.",
+    "body": [
+      "Representatives of some of the biggest gambling trade bodies in Poland have devised a joint statement opposing any kind of an EU-wide gambling tax.",
+      "As previously reported by SBC News , the idea of such a tax was first brought forward at the start of 2026 by Victor Negrescu , Vice President of the European Parliament (EP).",
+      "He is seeking a 1% blanket tax on the licensed online gambling sector in Europe as one of the additional income streams to generate billions of Euros as part of the Union’s 2028-2034 Multiannual Financial Framework.",
+      "In June, Negrescu’s office confirmed for SBC News that the proposal has not been outright denied, and that in fact is gaining momentum throughout the political levels in Brussels.",
+      "Piotr Serafin , European Commissioner for Budget, Anti-Fraud and Public Administration, later said that the EU Commission is looking at all budgeting options, including the collective gambling levy.",
+      "EU Member State Malta and the European Gaming and Betting Association (EGBA) trade body have already voiced their opposition to the proposal, and now it seems like the sector in Poland is also making its point across."
+    ]
+  }
+}

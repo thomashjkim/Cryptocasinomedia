@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ksa-issues-first-eight-online-licence-renewals-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ksa-issues-first-eight-online-licence-renewals-2026/data.json",
+  "title": "KSA issues first eight online licence renewals — CryptoCasinoMedia",
+  "description": "Applicants have faced tighter scrutiny around any compliance failures recorded during the first five years of the legal Dutch market.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2020/08/netherlands-1279637_1280.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ksa-issues-first-eight-online-licence-renewals-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KSA issues first eight online licence renewals",
+        "description": "Applicants have faced tighter scrutiny around any compliance failures recorded during the first five years of the legal Dutch market.",
+        "datePublished": "2026-09-18T15:28:24Z",
+        "dateModified": "2026-09-18T15:28:24Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ksa-issues-first-eight-online-licence-renewals-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2020/08/netherlands-1279637_1280.jpg?v=3",
+          "caption": "KSA issues first eight online licence renewals",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "On Thursday, the Dutch Gambling Authority (KSA) reported eight online gambling licences had been reissued as part of its five year-renewal plan for the sector. This will enable them to continue legal operations in the Netherlands from 1 October 2026 through to 30 September 2031. It is the first time since the market was launched in 2021 that licences have come up for renewal and whomever is on the final list will indicate how many operators have decided not to remain in the market. The initial 2021 licences are set to expire at the end of September 2026. All licence holders were required to submit applications for the subsequent five-year period, covering 2026 to 2031. Those that have received renewals include TOTO Online BV (brands: TOTO, Winnitt), Holland Casino NV ( Holland Casino Online ), Play North Limited (Kansino), FPO Nederland BV (FairPlay Casino), Bingoal Nederland BV (Bingoal), Hillside (New Media Malta) Plc (Bet365), NSUS Malta Limited (GG Poker), and Betent BV (Betcity). This selection reflects a mix of both local and internationally-based operators. The list reflects operators that were previously active in the market, meaning so far no new operators have received an approval to operate.",
+        "dateline": "2026-09-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Thursday, the Dutch Gambling Authority (KSA) reported eight online gambling licences had been reissued as part of its five year-renewal plan for the sector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This will enable them to continue legal operations in the Netherlands from 1 October 2026 through to 30 September 2031."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KSA issues first eight online licence renewals",
+            "item": "https://cryptocasinomedia.com/press-releases/ksa-issues-first-eight-online-licence-renewals-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86962164",
+    "slug": "ksa-issues-first-eight-online-licence-renewals-2026",
+    "title": "KSA issues first eight online licence renewals",
+    "publishedAt": "2026-09-18T15:28:24Z",
+    "modifiedAt": "2026-09-18T15:28:24Z",
+    "dateline": "2026-09-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/ksa-first-eight-follow-up-licences-online-gambling-policy-changes/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/netherlands-1279637_1280.jpg?v=3",
+    "excerpt": "Applicants have faced tighter scrutiny around any compliance failures recorded during the first five years of the legal Dutch market.",
+    "lede": "On Thursday, the Dutch Gambling Authority (KSA) reported eight online gambling licences had been reissued as part of its five year-renewal plan for the sector.",
+    "body": [
+      "On Thursday, the Dutch Gambling Authority (KSA) reported eight online gambling licences had been reissued as part of its five year-renewal plan for the sector.",
+      "This will enable them to continue legal operations in the Netherlands from 1 October 2026 through to 30 September 2031.",
+      "It is the first time since the market was launched in 2021 that licences have come up for renewal and whomever is on the final list will indicate how many operators have decided not to remain in the market.",
+      "The initial 2021 licences are set to expire at the end of September 2026. All licence holders were required to submit applications for the subsequent five-year period, covering 2026 to 2031.",
+      "Those that have received renewals include TOTO Online BV (brands: TOTO, Winnitt), Holland Casino NV ( Holland Casino Online ), Play North Limited (Kansino), FPO Nederland BV (FairPlay Casino), Bingoal Nederland BV (Bingoal), Hillside (New Media Malta) Plc (Bet365), NSUS Malta Limited (GG Poker), and Betent BV (Betcity).",
+      "This selection reflects a mix of both local and internationally-based operators. The list reflects operators that were previously active in the market, meaning so far no new operators have received an approval to operate."
+    ]
+  }
+}

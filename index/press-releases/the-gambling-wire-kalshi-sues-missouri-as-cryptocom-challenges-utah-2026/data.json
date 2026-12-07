@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/data.json",
+  "title": "The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah — CryptoCasinoMedia",
+  "description": "Kalshi says Missouri’s licensing requirements offer no realistic path to compliance, while OG.com launches a separate challenge in Utah. Prediction market operators have opened two more legal fronts against state gambling regulators, with Kalshi challenging Mi",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-missouri-crypto-com-utah-robinhood-caesars-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah",
+        "description": "Kalshi says Missouri’s licensing requirements offer no realistic path to compliance, while OG.com launches a separate challenge in Utah. Prediction market operators have opened two more legal fronts against state gambling regulators, with Kalshi challenging Mi",
+        "datePublished": "2026-10-28T10:28:06Z",
+        "dateModified": "2026-10-28T10:28:06Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-missouri-crypto-com-utah-robinhood-caesars-.jpg?v=3",
+          "caption": "The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Kalshi says Missouri’s licensing requirements offer no realistic path to compliance, while OG.com launches a separate challenge in Utah. Prediction market operators have opened two more legal fronts against state gambling regulators, with Kalshi challenging Missouri’s licensing demands and Crypto.com-backed OG.com seeking protection from enforcement in Utah. Elsewhere, a new Citizens report points to slowing U.S. iGaming growth; Robinhood and Caesars Entertainment reported third-quarter earnings; Kalshi introduced deposit limits for traders under 21; and former NBA player Malik Beasley has agreed to plead guilty in a sports betting case. Kalshi has sued Missouri Attorney General Catherine Hanaway and the Missouri Gaming Commission, seeking to block enforcement of the state’s gambling laws against its sports-event contracts. The federal complaint follows a September 16 cease-and-desist letter accusing Kalshi of operating an unlicensed sports wagering platform. Missouri demanded that Kalshi either stop offering sports contracts or obtain a sports betting license. Missouri extended the original October 16 compliance deadline to October 30. However, Kalshi says Missouri’s solicitor general refused on Tuesday to guarantee that the state would withhold enforcement.",
+        "dateline": "2026-10-28 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalshi says Missouri’s licensing requirements offer no realistic path to compliance, while OG.com launches a separate challenge in Utah."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction market operators have opened two more legal fronts against state gambling regulators, with Kalshi challenging Missouri’s licensing demands and Crypto.com-backed OG.com seeking protection from enforcement in Utah."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-1679291",
+    "slug": "the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026",
+    "title": "The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah",
+    "publishedAt": "2026-10-28T10:28:06Z",
+    "modifiedAt": "2026-10-28T10:28:06Z",
+    "dateline": "2026-10-28 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/197645/kalshi-missouri-lawsuit-crypto-com-utah-prediction-markets",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/kalshi-missouri-crypto-com-utah-robinhood-caesars-.jpg?v=3",
+    "excerpt": "Kalshi says Missouri’s licensing requirements offer no realistic path to compliance, while OG.com launches a separate challenge in Utah. Prediction market operators have opened two more legal fronts against state gambling regulators, with Kalshi challenging Mi",
+    "lede": "Kalshi says Missouri’s licensing requirements offer no realistic path to compliance, while OG.com launches a separate challenge in Utah.",
+    "body": [
+      "Kalshi says Missouri’s licensing requirements offer no realistic path to compliance, while OG.com launches a separate challenge in Utah.",
+      "Prediction market operators have opened two more legal fronts against state gambling regulators, with Kalshi challenging Missouri’s licensing demands and Crypto.com-backed OG.com seeking protection from enforcement in Utah.",
+      "Elsewhere, a new Citizens report points to slowing U.S. iGaming growth; Robinhood and Caesars Entertainment reported third-quarter earnings; Kalshi introduced deposit limits for traders under 21; and former NBA player Malik Beasley has agreed to plead guilty in a sports betting case.",
+      "Kalshi has sued Missouri Attorney General Catherine Hanaway and the Missouri Gaming Commission, seeking to block enforcement of the state’s gambling laws against its sports-event contracts.",
+      "The federal complaint follows a September 16 cease-and-desist letter accusing Kalshi of operating an unlicensed sports wagering platform. Missouri demanded that Kalshi either stop offering sports contracts or obtain a sports betting license.",
+      "Missouri extended the original October 16 compliance deadline to October 30. However, Kalshi says Missouri’s solicitor general refused on Tuesday to guarantee that the state would withhold enforcement."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/turkish-minister-calls-illegal-betting-scourge-that-corrupts-society-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/turkish-minister-calls-illegal-betting-scourge-that-corrupts-society-2026/data.json",
+  "title": "Turkish minister calls illegal betting ‘scourge that corrupts society’ — CryptoCasinoMedia",
+  "description": "Interior Minister Mustafa Çiftçi blamed the growth of digital currencies for illegal gambling’s expansion in Turkey.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/michael-jerrard-jnlp1kus3ks-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/turkish-minister-calls-illegal-betting-scourge-that-corrupts-society-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Turkish minister calls illegal betting ‘scourge that corrupts society’",
+        "description": "Interior Minister Mustafa Çiftçi blamed the growth of digital currencies for illegal gambling’s expansion in Turkey.",
+        "datePublished": "2026-07-29T11:40:53Z",
+        "dateModified": "2026-07-29T11:40:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/turkish-minister-calls-illegal-betting-scourge-that-corrupts-society-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/michael-jerrard-jnlp1kus3ks-unsplash-scaled.jpg?v=3",
+          "caption": "Turkish minister calls illegal betting ‘scourge that corrupts society’",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Turkey is escalating its crackdown on illegal betting, according to Interior Minister Mustafa Çiftçi who described the black market as a national security concern. Çiftçi highlighted the extensive scale of the illegal market in Turkey in a recent interview with Habertürk . “The annual cost of illegal gambling to Türkiye is $40 billion. Gambling has moral and social dimensions. For every gambling amount, there is a young person’s ruined future. According to our beliefs, gambling is haram [forbidden],” he told the paper. “Illegal betting has long since transcended public order and has become a direct national security issue.” He emphasised that illegal betting was a “scourge that corrupts society”. “You cannot manage a threat you cannot see. Türkiye has now reached a capacity to see, analyse and respond to this threat,” he warned. The country operates an online gambling monopoly via its National Lottery Administration and the sports betting entity İddaa under the Spor Toto Organisation.",
+        "dateline": "2026-07-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Turkey is escalating its crackdown on illegal betting, according to Interior Minister Mustafa Çiftçi who described the black market as a national security concern."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Çiftçi highlighted the extensive scale of the illegal market in Turkey in a recent interview with Habertürk ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Turkish minister calls illegal betting ‘scourge that corrupts society’",
+            "item": "https://cryptocasinomedia.com/press-releases/turkish-minister-calls-illegal-betting-scourge-that-corrupts-society-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-93989290",
+    "slug": "turkish-minister-calls-illegal-betting-scourge-that-corrupts-society-2026",
+    "title": "Turkish minister calls illegal betting ‘scourge that corrupts society’",
+    "publishedAt": "2026-07-29T11:40:53Z",
+    "modifiedAt": "2026-07-29T11:40:53Z",
+    "dateline": "2026-07-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/turkish-minister-calls-illegal-betting-scourge-corrupts-society/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/michael-jerrard-jnlp1kus3ks-unsplash-scaled.jpg?v=3",
+    "excerpt": "Interior Minister Mustafa Çiftçi blamed the growth of digital currencies for illegal gambling’s expansion in Turkey.",
+    "lede": "Turkey is escalating its crackdown on illegal betting, according to Interior Minister Mustafa Çiftçi who described the black market as a national security concern.",
+    "body": [
+      "Turkey is escalating its crackdown on illegal betting, according to Interior Minister Mustafa Çiftçi who described the black market as a national security concern.",
+      "Çiftçi highlighted the extensive scale of the illegal market in Turkey in a recent interview with Habertürk .",
+      "“The annual cost of illegal gambling to Türkiye is $40 billion. Gambling has moral and social dimensions. For every gambling amount, there is a young person’s ruined future. According to our beliefs, gambling is haram [forbidden],” he told the paper.",
+      "“Illegal betting has long since transcended public order and has become a direct national security issue.” He emphasised that illegal betting was a “scourge that corrupts society”.",
+      "“You cannot manage a threat you cannot see. Türkiye has now reached a capacity to see, analyse and respond to this threat,” he warned.",
+      "The country operates an online gambling monopoly via its National Lottery Administration and the sports betting entity İddaa under the Spor Toto Organisation."
+    ]
+  }
+}

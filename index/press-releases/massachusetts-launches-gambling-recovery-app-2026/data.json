@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-launches-gambling-recovery-app-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-launches-gambling-recovery-app-2026/data.json",
+  "title": "Massachusetts launches gambling recovery app — CryptoCasinoMedia",
+  "description": "The app targets people not yet ready for clinical treatment, offering daily check-ins, progress tracking and peer support instead.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/7ed655c0-d937-47ab-87d0-6dad8154575a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-launches-gambling-recovery-app-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts launches gambling recovery app",
+        "description": "The app targets people not yet ready for clinical treatment, offering daily check-ins, progress tracking and peer support instead.",
+        "datePublished": "2026-10-02T14:02:37Z",
+        "dateModified": "2026-10-02T14:02:37Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-launches-gambling-recovery-app-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/7ed655c0-d937-47ab-87d0-6dad8154575a.jpg?v=3",
+          "caption": "Massachusetts launches gambling recovery app",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The app targets people not yet ready for clinical treatment, offering daily check-ins, progress tracking and peer support instead. U.S.- The Massachusetts Department of Public Health’s Office of Problem Gambling Services (OPGS) has launched a new mobile application to expand recovery support for people affected by gambling harm. The app became available in September alongside the Massachusetts Problem Gambling Helpline , offering an additional way for residents to access support as the state enters the football season, when gambling activity typically increases. The digital platform is designed for people who may not yet be ready to seek clinical treatment but want to begin changing their gambling habits. Users can complete daily check-ins, track their progress and access evidence-based lessons, while peer support features provide an opportunity to connect with others who are going through similar experiences. The Massachusetts Department of Public Health said the application is intended to complement, rather than replace, existing treatment and support services. It gives users access to resources at times when traditional services may not be immediately available, including outside scheduled appointments. “Gambling harm is a public health issue, and it reaches far beyond the person placing the bet,” said Robbie Goldstein, MD, PhD, Commissioner of the Massachusetts Department of Public Health . “Meeting people where they are means meeting them on the devices they already carry. Massachusetts has been deliberate about building a response grounded in evidence and in the experience of the people it serves, and this is the next step in that work for the Office of Problem Gambling Services.” The launch coincides with National Recovery Month , observed every September. The Massachusetts Gaming Commission has also launched Bet On Respect , an initiative aimed at protecting athletes from harassment by bettors. The regulator will exclude individuals found to have harassed or threatened athletes from licensed sportsbooks and casinos. The commission’s Sports Wagering Division will collect evidence and refer cases to its Investigations and Enforcement Bureau for review.",
+        "dateline": "2026-10-02 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The app targets people not yet ready for clinical treatment, offering daily check-ins, progress tracking and peer support instead."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The Massachusetts Department of Public Health’s Office of Problem Gambling Services (OPGS) has launched a new mobile application to expand recovery support for people affected by gambling harm. The app became available in September alongside the Massachusetts Problem Gambling Helpline , offering an additional way for residents to access support as the state enters the football season, when gambling activity typically increases."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts launches gambling recovery app",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-launches-gambling-recovery-app-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-71396624",
+    "slug": "massachusetts-launches-gambling-recovery-app-2026",
+    "title": "Massachusetts launches gambling recovery app",
+    "publishedAt": "2026-10-02T14:02:37Z",
+    "modifiedAt": "2026-10-02T14:02:37Z",
+    "dateline": "2026-10-02 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/massachusetts-problem-gambling-app",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/7ed655c0-d937-47ab-87d0-6dad8154575a.jpg?v=3",
+    "excerpt": "The app targets people not yet ready for clinical treatment, offering daily check-ins, progress tracking and peer support instead.",
+    "lede": "The app targets people not yet ready for clinical treatment, offering daily check-ins, progress tracking and peer support instead.",
+    "body": [
+      "The app targets people not yet ready for clinical treatment, offering daily check-ins, progress tracking and peer support instead.",
+      "U.S.- The Massachusetts Department of Public Health’s Office of Problem Gambling Services (OPGS) has launched a new mobile application to expand recovery support for people affected by gambling harm. The app became available in September alongside the Massachusetts Problem Gambling Helpline , offering an additional way for residents to access support as the state enters the football season, when gambling activity typically increases.",
+      "The digital platform is designed for people who may not yet be ready to seek clinical treatment but want to begin changing their gambling habits. Users can complete daily check-ins, track their progress and access evidence-based lessons, while peer support features provide an opportunity to connect with others who are going through similar experiences.",
+      "The Massachusetts Department of Public Health said the application is intended to complement, rather than replace, existing treatment and support services. It gives users access to resources at times when traditional services may not be immediately available, including outside scheduled appointments.",
+      "“Gambling harm is a public health issue, and it reaches far beyond the person placing the bet,” said Robbie Goldstein, MD, PhD, Commissioner of the Massachusetts Department of Public Health . “Meeting people where they are means meeting them on the devices they already carry. Massachusetts has been deliberate about building a response grounded in evidence and in the experience of the people it serves, and this is the next step in that work for the Office of Problem Gambling Services.”",
+      "The launch coincides with National Recovery Month , observed every September. The Massachusetts Gaming Commission has also launched Bet On Respect , an initiative aimed at protecting athletes from harassment by bettors. The regulator will exclude individuals found to have harassed or threatened athletes from licensed sportsbooks and casinos. The commission’s Sports Wagering Division will collect evidence and refer cases to its Investigations and Enforcement Bureau for review."
+    ]
+  }
+}

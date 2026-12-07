@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/eca-calls-for-cross-border-enforcement-on-black-market-as-eu-illegal-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/eca-calls-for-cross-border-enforcement-on-black-market-as-eu-illegal-operators-2026/data.json",
+  "title": "ECA calls for cross-border enforcement on black market as EU illegal operators make €91.6bn — CryptoCasinoMedia",
+  "description": "The European Casino Association (ECA) has become the latest organisation to call for stronger cross-border enforcement against illegal online gambling after revealing that the black market targeting EU consumers reached an estimated €91.6bn (£78.3bn) in 2025. ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Lukas-Mandl-and-Erwin-Van-Lambaart-at-the-ECA-roundtable.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/eca-calls-for-cross-border-enforcement-on-black-market-as-eu-illegal-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ECA calls for cross-border enforcement on black market as EU illegal operators make €91.6bn",
+        "description": "The European Casino Association (ECA) has become the latest organisation to call for stronger cross-border enforcement against illegal online gambling after revealing that the black market targeting EU consumers reached an estimated €91.6bn (£78.3bn) in 2025. ",
+        "datePublished": "2026-07-08T12:16:55Z",
+        "dateModified": "2026-07-08T12:16:55Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/eca-calls-for-cross-border-enforcement-on-black-market-as-eu-illegal-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Lukas-Mandl-and-Erwin-Van-Lambaart-at-the-ECA-roundtable.jpg?v=3",
+          "caption": "ECA calls for cross-border enforcement on black market as EU illegal operators make €91.6bn",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The European Casino Association (ECA) has become the latest organisation to call for stronger cross-border enforcement against illegal online gambling after revealing that the black market targeting EU consumers reached an estimated €91.6bn (£78.3bn) in 2025. The figure is up around 14% year-on-year and was presented for the first time during a high-level roundtable in the European Parliament . It replaces the previous 2024 estimate of €80bn that had originally been used in the meeting’s title and means illegal operators deprived EU member states of an estimated €22.9bn in tax revenue during 2025. Hosted by Member of European Parliament Lukas Mandl , the roundtable brought together representatives from many industry stakeholders including: The ECA report estimates that more than 6,200 illegal gambling operators are actively targeting EU consumers and claims that unlicensed businesses now account for the majority of online gambling revenue across the EU-27. “The 2025 data from the GCI report leaves no room for doubt: illegal online gambling is a fast-growing, cross-border problem that puts players, especially young adults, at high risk, deprives societies of much-needed tax revenues, and undermines trust in the regulated market,” said ECA Chair, Erwin van Lambaart.",
+        "dateline": "2026-07-08 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The European Casino Association (ECA) has become the latest organisation to call for stronger cross-border enforcement against illegal online gambling after revealing that the black market targeting EU consumers reached an estimated €91.6bn (£78.3bn) in 2025."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The figure is up around 14% year-on-year and was presented for the first time during a high-level roundtable in the European Parliament ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ECA calls for cross-border enforcement on black market as EU illegal operators make €91.6bn",
+            "item": "https://cryptocasinomedia.com/press-releases/eca-calls-for-cross-border-enforcement-on-black-market-as-eu-illegal-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70659186",
+    "slug": "eca-calls-for-cross-border-enforcement-on-black-market-as-eu-illegal-operators-2026",
+    "title": "ECA calls for cross-border enforcement on black market as EU illegal operators make €91.6bn",
+    "publishedAt": "2026-07-08T12:16:55Z",
+    "modifiedAt": "2026-07-08T12:16:55Z",
+    "dateline": "2026-07-08 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/07/08/eca-calls-for-black-market-action/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Lukas-Mandl-and-Erwin-Van-Lambaart-at-the-ECA-roundtable.jpg?v=3",
+    "excerpt": "The European Casino Association (ECA) has become the latest organisation to call for stronger cross-border enforcement against illegal online gambling after revealing that the black market targeting EU consumers reached an estimated €91.6bn (£78.3bn) in 2025. ",
+    "lede": "The European Casino Association (ECA) has become the latest organisation to call for stronger cross-border enforcement against illegal online gambling after revealing that the black market targeting EU consumers reached an estimated €91.6bn (£78.3bn) in 2025.",
+    "body": [
+      "The European Casino Association (ECA) has become the latest organisation to call for stronger cross-border enforcement against illegal online gambling after revealing that the black market targeting EU consumers reached an estimated €91.6bn (£78.3bn) in 2025.",
+      "The figure is up around 14% year-on-year and was presented for the first time during a high-level roundtable in the European Parliament .",
+      "It replaces the previous 2024 estimate of €80bn that had originally been used in the meeting’s title and means illegal operators deprived EU member states of an estimated €22.9bn in tax revenue during 2025.",
+      "Hosted by Member of European Parliament Lukas Mandl , the roundtable brought together representatives from many industry stakeholders including:",
+      "The ECA report estimates that more than 6,200 illegal gambling operators are actively targeting EU consumers and claims that unlicensed businesses now account for the majority of online gambling revenue across the EU-27.",
+      "“The 2025 data from the GCI report leaves no room for doubt: illegal online gambling is a fast-growing, cross-border problem that puts players, especially young adults, at high risk, deprives societies of much-needed tax revenues, and undermines trust in the regulated market,” said ECA Chair, Erwin van Lambaart."
+    ]
+  }
+}

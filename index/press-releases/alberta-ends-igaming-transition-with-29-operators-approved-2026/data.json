@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alberta-ends-igaming-transition-with-29-operators-approved-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alberta-ends-igaming-transition-with-29-operators-approved-2026/data.json",
+  "title": "Alberta ends igaming transition with 29 operators approved — CryptoCasinoMedia",
+  "description": "Alberta’s igaming transition ended October 13 with 29 operators and 50 brands approved. Unlicensed sites now face enforcement.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/d43ae87c-a692-4e6e-bf8d-b0131d689b48.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alberta-ends-igaming-transition-with-29-operators-approved-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alberta ends igaming transition with 29 operators approved",
+        "description": "Alberta’s igaming transition ended October 13 with 29 operators and 50 brands approved. Unlicensed sites now face enforcement.",
+        "datePublished": "2026-10-14T15:31:43Z",
+        "dateModified": "2026-10-14T15:31:43Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alberta-ends-igaming-transition-with-29-operators-approved-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/d43ae87c-a692-4e6e-bf8d-b0131d689b48.jpg?v=3",
+          "caption": "Alberta ends igaming transition with 29 operators approved",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Alberta’s igaming transition ended October 13 with 29 operators and 50 brands approved. Unlicensed sites now face enforcement. Canada.- Alberta has ended the three-month transition period for online gambling operators to enter its regulated market, requiring unlicensed sites to stop accepting bets from October 13. Alberta Gaming, Liquor and Cannabis (AGLC) says it will monitor compliance and take enforcement action against operators that continue serving Albertans without approval, including those still awaiting authorisation. By the deadline, 29 operators and 50 brands had received approval from the AGLC and the Alberta igaming Corporation (AiGC). The AiGC has a public list of approved sites on its website. The launch marks the culmination of several years of legislative work aimed at creating a competitive and locally supervised industry. Alberta’s framework was largely based on the model introduced in Ontario in 2022, which helped build confidence that a similar approach could succeed in the province. “Alberta’s regulated igaming market exists to protect Albertans. We look forward to working with operators who have chosen accountability by transitioning away from the illegal grey market,” said AiGC chief executive Dan Keene . BetMGM has reported encouraging results since launching in Alberta on July 13. The operator said its per-player metrics were exceeding those recorded during its Ontario launch. The company’s chief financial officer Gary Deutsch said Alberta accounted for about 20 per cent of the new players acquired by the company in the third quarter and had outpaced internal forecasts and daily targets.",
+        "dateline": "2026-10-14 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta’s igaming transition ended October 13 with 29 operators and 50 brands approved. Unlicensed sites now face enforcement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- Alberta has ended the three-month transition period for online gambling operators to enter its regulated market, requiring unlicensed sites to stop accepting bets from October 13. Alberta Gaming, Liquor and Cannabis (AGLC) says it will monitor compliance and take enforcement action against operators that continue serving Albertans without approval, including those still awaiting authorisation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alberta ends igaming transition with 29 operators approved",
+            "item": "https://cryptocasinomedia.com/press-releases/alberta-ends-igaming-transition-with-29-operators-approved-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-88547832",
+    "slug": "alberta-ends-igaming-transition-with-29-operators-approved-2026",
+    "title": "Alberta ends igaming transition with 29 operators approved",
+    "publishedAt": "2026-10-14T15:31:43Z",
+    "modifiedAt": "2026-10-14T15:31:43Z",
+    "dateline": "2026-10-14 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/alberta-igaming-transition-deadline",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/d43ae87c-a692-4e6e-bf8d-b0131d689b48.jpg?v=3",
+    "excerpt": "Alberta’s igaming transition ended October 13 with 29 operators and 50 brands approved. Unlicensed sites now face enforcement.",
+    "lede": "Alberta’s igaming transition ended October 13 with 29 operators and 50 brands approved. Unlicensed sites now face enforcement.",
+    "body": [
+      "Alberta’s igaming transition ended October 13 with 29 operators and 50 brands approved. Unlicensed sites now face enforcement.",
+      "Canada.- Alberta has ended the three-month transition period for online gambling operators to enter its regulated market, requiring unlicensed sites to stop accepting bets from October 13. Alberta Gaming, Liquor and Cannabis (AGLC) says it will monitor compliance and take enforcement action against operators that continue serving Albertans without approval, including those still awaiting authorisation.",
+      "By the deadline, 29 operators and 50 brands had received approval from the AGLC and the Alberta igaming Corporation (AiGC). The AiGC has a public list of approved sites on its website.",
+      "The launch marks the culmination of several years of legislative work aimed at creating a competitive and locally supervised industry. Alberta’s framework was largely based on the model introduced in Ontario in 2022, which helped build confidence that a similar approach could succeed in the province.",
+      "“Alberta’s regulated igaming market exists to protect Albertans. We look forward to working with operators who have chosen accountability by transitioning away from the illegal grey market,” said AiGC chief executive Dan Keene .",
+      "BetMGM has reported encouraging results since launching in Alberta on July 13. The operator said its per-player metrics were exceeding those recorded during its Ontario launch. The company’s chief financial officer Gary Deutsch said Alberta accounted for about 20 per cent of the new players acquired by the company in the third quarter and had outpaced internal forecasts and daily targets."
+    ]
+  }
+}

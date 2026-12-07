@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/icahn-weighs-eleventh-hour-caesars-bid-as-investors-stick-with-fertitta-deal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/icahn-weighs-eleventh-hour-caesars-bid-as-investors-stick-with-fertitta-deal-2026/data.json",
+  "title": "Icahn Weighs Eleventh-Hour Caesars Bid as Investors Stick With Fertitta Deal — CryptoCasinoMedia",
+  "description": "Despite reports of a potentially higher offer from Carl Icahn, Caesars shares continue to trade below Tilman Fertitta’s bid, suggesting investors remain skeptical of a competing takeover. Carl Icahn is reportedly assembling a higher offer for Caesars Entertain",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/caesars-palace-las-vegas-icahn-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/icahn-weighs-eleventh-hour-caesars-bid-as-investors-stick-with-fertitta-deal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Icahn Weighs Eleventh-Hour Caesars Bid as Investors Stick With Fertitta Deal",
+        "description": "Despite reports of a potentially higher offer from Carl Icahn, Caesars shares continue to trade below Tilman Fertitta’s bid, suggesting investors remain skeptical of a competing takeover. Carl Icahn is reportedly assembling a higher offer for Caesars Entertain",
+        "datePublished": "2026-07-09T10:57:36Z",
+        "dateModified": "2026-07-09T10:57:36Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/icahn-weighs-eleventh-hour-caesars-bid-as-investors-stick-with-fertitta-deal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/caesars-palace-las-vegas-icahn-.jpg?v=3",
+          "caption": "Icahn Weighs Eleventh-Hour Caesars Bid as Investors Stick With Fertitta Deal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Despite reports of a potentially higher offer from Carl Icahn, Caesars shares continue to trade below Tilman Fertitta’s bid, suggesting investors remain skeptical of a competing takeover. Carl Icahn is reportedly assembling a higher offer for Caesars Entertainment just days before the company’s go-shop period expires. However, market reaction suggests investors still expect Tilman Fertitta’s $17.6 billion acquisition to go through. Bloomberg reported Tuesday that investment bank Jefferies Financial Group is exploring investor interest in approximately $5 billion of debt financing to support a potential Icahn-led acquisition of the casino operator. People familiar with the matter told Bloomberg that no final decision has been made and that the proposal remains subject to change. The report comes less than six weeks after Fertitta Entertainment agreed to acquire Caesars in an all-cash equity deal valued at approximately $5.7 billion, assuming approximately $11.9 billion in outstanding debt. The total transaction is valued at about $17.6 billion . The agreement includes a 45-day go-shop period that allows Caesars to solicit or consider alternative proposals until July 11. According to Bloomberg , Icahn already has a $33-per-share proposal on the table, above Fertitta’s $31-per-share bid. Other reports have suggested Icahn could offer between $35 and $40 per share.",
+        "dateline": "2026-07-09 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Despite reports of a potentially higher offer from Carl Icahn, Caesars shares continue to trade below Tilman Fertitta’s bid, suggesting investors remain skeptical of a competing takeover."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Carl Icahn is reportedly assembling a higher offer for Caesars Entertainment just days before the company’s go-shop period expires. However, market reaction suggests investors still expect Tilman Fertitta’s $17.6 billion acquisition to go through."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Icahn Weighs Eleventh-Hour Caesars Bid as Investors Stick With Fertitta Deal",
+            "item": "https://cryptocasinomedia.com/press-releases/icahn-weighs-eleventh-hour-caesars-bid-as-investors-stick-with-fertitta-deal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-52691820",
+    "slug": "icahn-weighs-eleventh-hour-caesars-bid-as-investors-stick-with-fertitta-deal-2026",
+    "title": "Icahn Weighs Eleventh-Hour Caesars Bid as Investors Stick With Fertitta Deal",
+    "publishedAt": "2026-07-09T10:57:36Z",
+    "modifiedAt": "2026-07-09T10:57:36Z",
+    "dateline": "2026-07-09 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/172860/icahn-last-minute-caesars-bid",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/caesars-palace-las-vegas-icahn-.jpg?v=3",
+    "excerpt": "Despite reports of a potentially higher offer from Carl Icahn, Caesars shares continue to trade below Tilman Fertitta’s bid, suggesting investors remain skeptical of a competing takeover. Carl Icahn is reportedly assembling a higher offer for Caesars Entertain",
+    "lede": "Despite reports of a potentially higher offer from Carl Icahn, Caesars shares continue to trade below Tilman Fertitta’s bid, suggesting investors remain skeptical of a competing takeover.",
+    "body": [
+      "Despite reports of a potentially higher offer from Carl Icahn, Caesars shares continue to trade below Tilman Fertitta’s bid, suggesting investors remain skeptical of a competing takeover.",
+      "Carl Icahn is reportedly assembling a higher offer for Caesars Entertainment just days before the company’s go-shop period expires. However, market reaction suggests investors still expect Tilman Fertitta’s $17.6 billion acquisition to go through.",
+      "Bloomberg reported Tuesday that investment bank Jefferies Financial Group is exploring investor interest in approximately $5 billion of debt financing to support a potential Icahn-led acquisition of the casino operator. People familiar with the matter told Bloomberg that no final decision has been made and that the proposal remains subject to change.",
+      "The report comes less than six weeks after Fertitta Entertainment agreed to acquire Caesars in an all-cash equity deal valued at approximately $5.7 billion, assuming approximately $11.9 billion in outstanding debt. The total transaction is valued at about $17.6 billion .",
+      "The agreement includes a 45-day go-shop period that allows Caesars to solicit or consider alternative proposals until July 11.",
+      "According to Bloomberg , Icahn already has a $33-per-share proposal on the table, above Fertitta’s $31-per-share bid. Other reports have suggested Icahn could offer between $35 and $40 per share."
+    ]
+  }
+}

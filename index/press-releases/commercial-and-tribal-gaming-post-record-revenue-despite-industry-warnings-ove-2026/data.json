@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/commercial-and-tribal-gaming-post-record-revenue-despite-industry-warnings-ove-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/commercial-and-tribal-gaming-post-record-revenue-despite-industry-warnings-ove-2026/data.json",
+  "title": "Commercial and Tribal Gaming Post Record Revenue Despite Industry Warnings Over Prediction Markets — CryptoCasinoMedia",
+  "description": "New AGA and NIGC reports show that commercial and tribal gaming revenue continues to grow, despite the growing popularity of prediction markets. The U.S. gaming industry is posting record revenue even as trade groups, regulators and tribal organizations intens",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/commercial-tribal-gaming-revenue-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/commercial-and-tribal-gaming-post-record-revenue-despite-industry-warnings-ove-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Commercial and Tribal Gaming Post Record Revenue Despite Industry Warnings Over Prediction Markets",
+        "description": "New AGA and NIGC reports show that commercial and tribal gaming revenue continues to grow, despite the growing popularity of prediction markets. The U.S. gaming industry is posting record revenue even as trade groups, regulators and tribal organizations intens",
+        "datePublished": "2026-07-21T15:36:39Z",
+        "dateModified": "2026-07-21T15:36:39Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/commercial-and-tribal-gaming-post-record-revenue-despite-industry-warnings-ove-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/commercial-tribal-gaming-revenue-.jpg?v=3",
+          "caption": "Commercial and Tribal Gaming Post Record Revenue Despite Industry Warnings Over Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "New AGA and NIGC reports show that commercial and tribal gaming revenue continues to grow, despite the growing popularity of prediction markets. The U.S. gaming industry is posting record revenue even as trade groups, regulators and tribal organizations intensify warnings that prediction markets threaten sportsbooks, tribal gaming and state tax revenues. New reports released over the past week by the American Gaming Association (AGA) and the National Indian Gaming Commission (NIGC) show that commercial and tribal gaming revenue both reached record levels. While the latest revenue reports do not establish whether prediction markets have diverted betting activity from regulated sportsbooks, they also do not yet indicate the broad industry-wide revenue decline that many opponents have warned could result from exchanges’ increasing popularity. The figures, though, do not disprove the industry’s concerns, many of which focus on long-term market structure rather than short-term revenue performance. Opposition to sports event contracts has accelerated significantly throughout 2026.",
+        "dateline": "2026-07-21 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New AGA and NIGC reports show that commercial and tribal gaming revenue continues to grow, despite the growing popularity of prediction markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The U.S. gaming industry is posting record revenue even as trade groups, regulators and tribal organizations intensify warnings that prediction markets threaten sportsbooks, tribal gaming and state tax revenues."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Commercial and Tribal Gaming Post Record Revenue Despite Industry Warnings Over Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/commercial-and-tribal-gaming-post-record-revenue-despite-industry-warnings-ove-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-46091790",
+    "slug": "commercial-and-tribal-gaming-post-record-revenue-despite-industry-warnings-ove-2026",
+    "title": "Commercial and Tribal Gaming Post Record Revenue Despite Industry Warnings Over Prediction Markets",
+    "publishedAt": "2026-07-21T15:36:39Z",
+    "modifiedAt": "2026-07-21T15:36:39Z",
+    "dateline": "2026-07-21 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/176425/gaming-growth-despite-prediction-market-warnings",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/commercial-tribal-gaming-revenue-.jpg?v=3",
+    "excerpt": "New AGA and NIGC reports show that commercial and tribal gaming revenue continues to grow, despite the growing popularity of prediction markets. The U.S. gaming industry is posting record revenue even as trade groups, regulators and tribal organizations intens",
+    "lede": "New AGA and NIGC reports show that commercial and tribal gaming revenue continues to grow, despite the growing popularity of prediction markets.",
+    "body": [
+      "New AGA and NIGC reports show that commercial and tribal gaming revenue continues to grow, despite the growing popularity of prediction markets.",
+      "The U.S. gaming industry is posting record revenue even as trade groups, regulators and tribal organizations intensify warnings that prediction markets threaten sportsbooks, tribal gaming and state tax revenues.",
+      "New reports released over the past week by the American Gaming Association (AGA) and the National Indian Gaming Commission (NIGC) show that commercial and tribal gaming revenue both reached record levels.",
+      "While the latest revenue reports do not establish whether prediction markets have diverted betting activity from regulated sportsbooks, they also do not yet indicate the broad industry-wide revenue decline that many opponents have warned could result from exchanges’ increasing popularity.",
+      "The figures, though, do not disprove the industry’s concerns, many of which focus on long-term market structure rather than short-term revenue performance.",
+      "Opposition to sports event contracts has accelerated significantly throughout 2026."
+    ]
+  }
+}

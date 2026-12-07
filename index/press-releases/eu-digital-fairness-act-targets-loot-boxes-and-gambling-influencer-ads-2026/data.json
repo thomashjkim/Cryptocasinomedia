@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/eu-digital-fairness-act-targets-loot-boxes-and-gambling-influencer-ads-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/eu-digital-fairness-act-targets-loot-boxes-and-gambling-influencer-ads-2026/data.json",
+  "title": "EU Digital Fairness Act targets loot boxes and gambling influencer ads — CryptoCasinoMedia",
+  "description": "Published on November 12, 2026, the draft Regulation bans paid random rewards for minors, mandates probability disclosures and opt-out tools for all users, and scrutinises creators promoting betting products.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2025/06/photo-1450101499163-c8848c66ca85.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/eu-digital-fairness-act-targets-loot-boxes-and-gambling-influencer-ads-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EU Digital Fairness Act targets loot boxes and gambling influencer ads",
+        "description": "Published on November 12, 2026, the draft Regulation bans paid random rewards for minors, mandates probability disclosures and opt-out tools for all users, and scrutinises creators promoting betting products.",
+        "datePublished": "2026-11-12T19:48:13Z",
+        "dateModified": "2026-11-12T19:48:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/eu-digital-fairness-act-targets-loot-boxes-and-gambling-influencer-ads-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2025/06/photo-1450101499163-c8848c66ca85.jpg?v=3",
+          "caption": "EU Digital Fairness Act targets loot boxes and gambling influencer ads",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Published on November 12, 2026, the draft Regulation bans paid random rewards for minors, mandates probability disclosures and opt-out tools for all users, and scrutinises creators promoting betting products. The European Commission has unveiled the draft Digital Fairness Act, introducing sweeping EU-wide rules that clamp down on paid loot boxes, pay-to-win mechanics for minors and influencer marketing for gambling services. Published on November 12, 2026, to overhaul the 2005 Unfair Commercial Practices Directive, the proposed Regulation explicitly links paid random reward systems to the speculative features of gambling. If approved by the European Parliament and the Council of the European Union, the legislation will require businesses to disclose item odds, offer user opt-out tools and adhere to stricter scrutiny over creator-led promotions. Belgium.- The European Commission has unveiled new consumer-protection proposals targeting digital products and online marketing, including curbs on paid loot boxes, pay-to-win mechanics for minors, and influencer promotions for gambling services. Published on November 12, 2026, the draft Digital Fairness Act is designed to overhaul the 2005 Unfair Commercial Practices Directive . By introducing directly applicable rules across the European Union, the legislation aims to close regulatory gaps surrounding modern digital commercial practices. A central pillar of the proposal in as far as it affects gaming is Article 15 , which targets paid “variable reward systems.” The text defines these as virtual items providing random rewards or variable odds that are bought with real money or paid-for virtual currency. According to Recital 63, which provides the rationale for the measure, this category encompasses loot boxes, wheels of fortune, and collectible card packs. “Variable reward systems that offer random rewards or variable odds, such as L oot boxes, wheels of fortune, or collectible card packs , are prone not only to cause unwanted spending by consumers but can also be harmful due to the fact that they share the speculative features of gambling”, the text states. Under the proposed framework, businesses offering randomised paid rewards would face strict transparency mandates . Traders would have to clearly and prominently display both the range of virtual items on offer and the exact odds of winning each one before a user commits to a purchase.",
+        "dateline": "2026-11-12 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Published on November 12, 2026, the draft Regulation bans paid random rewards for minors, mandates probability disclosures and opt-out tools for all users, and scrutinises creators promoting betting products."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The European Commission has unveiled the draft Digital Fairness Act, introducing sweeping EU-wide rules that clamp down on paid loot boxes, pay-to-win mechanics for minors and influencer marketing for gambling services. Published on November 12, 2026, to overhaul the 2005 Unfair Commercial Practices Directive, the proposed Regulation explicitly links paid random reward systems to the speculative features of gambling. If approved by the European Parliament and the Council of the European Union, the legislation will require businesses to disclose item odds, offer user opt-out tools and adhere to stricter scrutiny over creator-led promotions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EU Digital Fairness Act targets loot boxes and gambling influencer ads",
+            "item": "https://cryptocasinomedia.com/press-releases/eu-digital-fairness-act-targets-loot-boxes-and-gambling-influencer-ads-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-2657432",
+    "slug": "eu-digital-fairness-act-targets-loot-boxes-and-gambling-influencer-ads-2026",
+    "title": "EU Digital Fairness Act targets loot boxes and gambling influencer ads",
+    "publishedAt": "2026-11-12T19:48:13Z",
+    "modifiedAt": "2026-11-12T19:48:13Z",
+    "dateline": "2026-11-12 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/eu-digital-fairness-act-loot-boxes-gambling",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2025/06/photo-1450101499163-c8848c66ca85.jpg?v=3",
+    "excerpt": "Published on November 12, 2026, the draft Regulation bans paid random rewards for minors, mandates probability disclosures and opt-out tools for all users, and scrutinises creators promoting betting products.",
+    "lede": "Published on November 12, 2026, the draft Regulation bans paid random rewards for minors, mandates probability disclosures and opt-out tools for all users, and scrutinises creators promoting betting products.",
+    "body": [
+      "Published on November 12, 2026, the draft Regulation bans paid random rewards for minors, mandates probability disclosures and opt-out tools for all users, and scrutinises creators promoting betting products.",
+      "The European Commission has unveiled the draft Digital Fairness Act, introducing sweeping EU-wide rules that clamp down on paid loot boxes, pay-to-win mechanics for minors and influencer marketing for gambling services. Published on November 12, 2026, to overhaul the 2005 Unfair Commercial Practices Directive, the proposed Regulation explicitly links paid random reward systems to the speculative features of gambling. If approved by the European Parliament and the Council of the European Union, the legislation will require businesses to disclose item odds, offer user opt-out tools and adhere to stricter scrutiny over creator-led promotions.",
+      "Belgium.- The European Commission has unveiled new consumer-protection proposals targeting digital products and online marketing, including curbs on paid loot boxes, pay-to-win mechanics for minors, and influencer promotions for gambling services. Published on November 12, 2026, the draft Digital Fairness Act is designed to overhaul the 2005 Unfair Commercial Practices Directive . By introducing directly applicable rules across the European Union, the legislation aims to close regulatory gaps surrounding modern digital commercial practices.",
+      "A central pillar of the proposal in as far as it affects gaming is Article 15 , which targets paid “variable reward systems.” The text defines these as virtual items providing random rewards or variable odds that are bought with real money or paid-for virtual currency. According to Recital 63, which provides the rationale for the measure, this category encompasses loot boxes, wheels of fortune, and collectible card packs.",
+      "“Variable reward systems that offer random rewards or variable odds, such as L oot boxes, wheels of fortune, or collectible card packs , are prone not only to cause unwanted spending by consumers but can also be harmful due to the fact that they share the speculative features of gambling”, the text states.",
+      "Under the proposed framework, businesses offering randomised paid rewards would face strict transparency mandates . Traders would have to clearly and prominently display both the range of virtual items on offer and the exact odds of winning each one before a user commits to a purchase."
+    ]
+  }
+}

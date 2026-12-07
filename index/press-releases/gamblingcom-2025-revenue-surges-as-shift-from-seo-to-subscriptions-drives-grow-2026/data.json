@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gamblingcom-2025-revenue-surges-as-shift-from-seo-to-subscriptions-drives-grow-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamblingcom-2025-revenue-surges-as-shift-from-seo-to-subscriptions-drives-grow-2026/data.json",
+  "title": "Gambling.com 2025 Revenue Surges as Shift From SEO to Subscriptions Drives Growth — CryptoCasinoMedia",
+  "description": "Although still in “recovery” on organic search, the proof is in the pudding for Gambling.com, with full-year 2025 revenue of $165.4 million beating 2024’s $127.1 million. Gambling.com (GAMB) missed on EBITDA, but its successful shift away from an overreliance ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/117330_GAMB_earnings_q4_2025.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gamblingcom-2025-revenue-surges-as-shift-from-seo-to-subscriptions-drives-grow-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gambling.com 2025 Revenue Surges as Shift From SEO to Subscriptions Drives Growth",
+        "description": "Although still in “recovery” on organic search, the proof is in the pudding for Gambling.com, with full-year 2025 revenue of $165.4 million beating 2024’s $127.1 million. Gambling.com (GAMB) missed on EBITDA, but its successful shift away from an overreliance ",
+        "datePublished": "2026-03-12T14:08:30Z",
+        "dateModified": "2026-03-12T14:08:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gamblingcom-2025-revenue-surges-as-shift-from-seo-to-subscriptions-drives-grow-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/117330_GAMB_earnings_q4_2025.jpg?v=3",
+          "caption": "Gambling.com 2025 Revenue Surges as Shift From SEO to Subscriptions Drives Growth",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Although still in “recovery” on organic search, the proof is in the pudding for Gambling.com, with full-year 2025 revenue of $165.4 million beating 2024’s $127.1 million. Gambling.com (GAMB) missed on EBITDA, but its successful shift away from an overreliance on organic search toward higher-margin sports data services may be the bigger story. Revenue was in line with estimates at $46.2 million (forecast $46.1 million), while Q4 2025 Non-GAAP adjusted EPS was $0.30 versus the $0.24 analyst forecast, for a 25% beat. The affiliate and media company reported adjusted EBITDA a shade below expectations, at $15.5 million versus the $15.6 forecast. The slight misses in revenue and EBITDA for Q4 2025 (and the resulting full-year miss against initial high-end expectations) were primarily driven by search engine volatility. A series of Google core updates in late 2025 negatively impacted organic search rankings for high-authority affiliate sites. This reduced traffic to Gambling.com ‘s legacy SEO-driven assets, leading to a year-over-year revenue growth of 30% – strong, but below the 35%-plus originally forecasted in early 2025.",
+        "dateline": "2026-03-12 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Although still in “recovery” on organic search, the proof is in the pudding for Gambling.com, with full-year 2025 revenue of $165.4 million beating 2024’s $127.1 million."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gambling.com (GAMB) missed on EBITDA, but its successful shift away from an overreliance on organic search toward higher-margin sports data services may be the bigger story."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gambling.com 2025 Revenue Surges as Shift From SEO to Subscriptions Drives Growth",
+            "item": "https://cryptocasinomedia.com/press-releases/gamblingcom-2025-revenue-surges-as-shift-from-seo-to-subscriptions-drives-grow-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-89425937",
+    "slug": "gamblingcom-2025-revenue-surges-as-shift-from-seo-to-subscriptions-drives-grow-2026",
+    "title": "Gambling.com 2025 Revenue Surges as Shift From SEO to Subscriptions Drives Growth",
+    "publishedAt": "2026-03-12T14:08:30Z",
+    "modifiedAt": "2026-03-12T14:08:30Z",
+    "dateline": "2026-03-12 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/117323/gambling-com-q4-2025-earnings-miss-but-shift-from-seo-to-subscriptions-drives-growth",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/117330_GAMB_earnings_q4_2025.jpg?v=3",
+    "excerpt": "Although still in “recovery” on organic search, the proof is in the pudding for Gambling.com, with full-year 2025 revenue of $165.4 million beating 2024’s $127.1 million. Gambling.com (GAMB) missed on EBITDA, but its successful shift away from an overreliance ",
+    "lede": "Although still in “recovery” on organic search, the proof is in the pudding for Gambling.com, with full-year 2025 revenue of $165.4 million beating 2024’s $127.1 million.",
+    "body": [
+      "Although still in “recovery” on organic search, the proof is in the pudding for Gambling.com, with full-year 2025 revenue of $165.4 million beating 2024’s $127.1 million.",
+      "Gambling.com (GAMB) missed on EBITDA, but its successful shift away from an overreliance on organic search toward higher-margin sports data services may be the bigger story.",
+      "Revenue was in line with estimates at $46.2 million (forecast $46.1 million), while Q4 2025 Non-GAAP adjusted EPS was $0.30 versus the $0.24 analyst forecast, for a 25% beat.",
+      "The affiliate and media company reported adjusted EBITDA a shade below expectations, at $15.5 million versus the $15.6 forecast.",
+      "The slight misses in revenue and EBITDA for Q4 2025 (and the resulting full-year miss against initial high-end expectations) were primarily driven by search engine volatility.",
+      "A series of Google core updates in late 2025 negatively impacted organic search rankings for high-authority affiliate sites. This reduced traffic to Gambling.com ‘s legacy SEO-driven assets, leading to a year-over-year revenue growth of 30% – strong, but below the 35%-plus originally forecasted in early 2025."
+    ]
+  }
+}

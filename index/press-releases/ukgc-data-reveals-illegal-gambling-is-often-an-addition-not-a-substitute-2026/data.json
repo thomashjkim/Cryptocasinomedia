@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ukgc-data-reveals-illegal-gambling-is-often-an-addition-not-a-substitute-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ukgc-data-reveals-illegal-gambling-is-often-an-addition-not-a-substitute-2026/data.json",
+  "title": "UKGC data reveals illegal gambling is often an addition, not a substitute — CryptoCasinoMedia",
+  "description": "New transaction-level research offers a rare view into how consumers actually interact with unlicensed operators.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/f555f6fa-c1ab-42a5-a979-80d130f99c5a.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ukgc-data-reveals-illegal-gambling-is-often-an-addition-not-a-substitute-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UKGC data reveals illegal gambling is often an addition, not a substitute",
+        "description": "New transaction-level research offers a rare view into how consumers actually interact with unlicensed operators.",
+        "datePublished": "2026-10-31T02:48:46Z",
+        "dateModified": "2026-10-31T02:48:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ukgc-data-reveals-illegal-gambling-is-often-an-addition-not-a-substitute-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/f555f6fa-c1ab-42a5-a979-80d130f99c5a.jpg?v=3",
+          "caption": "UKGC data reveals illegal gambling is often an addition, not a substitute",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "New transaction-level research offers a rare view into how consumers actually interact with unlicensed operators. The UK Gambling Commission has published a new study using banking transaction data to examine how consumers interact with illegal gambling operators, providing one of the most direct evidence-based views of the black market to date. The research challenges assumptions that consumers abandon licensed operators when they use unlicensed sites, while also indicating that illegal gambling participants face a higher risk of gambling-related harm. UK.- The British Gambling Commission has published a new technical report on consumer behaviours and harms associated with the unlicensed market. Following an update in April about trends in the illegal market and our methods for estimating them, this report uses the regulator’s Open Banking dataset to identify specific transactions between consumers and illegal gambling companies in Great Britain and consider the associated harms and financial behaviours. Whereas much of the available research into the illegal market uses techniques like web-traffic estimates, online surveys and focus groups to provide insight into the illegal market, the Gambling Commission’s latest research uses a large, anonymised dataset of financial transactions from Great Britain residents’ bank accounts. The regulator notes that this has the benefit of enabling direct observation of consumer behaviour in the illegal market, in contrast with most of the available evidence which relies on estimates or indirect reports. One particular area where the regulator believes the new research adds to the existing evidence base is the movement between the licensed and illegal gambling markets . “When we look at the average numbers of transactions with licensed companies in the months before and after we first detect an individual transacting with an unlicensed operator, we do not see a notable drop in the levels of engagement with legal operators afterwards,” writes Postdoctoral Data Scientist Steven Murphy . “This is consistent with findings in our earlier Consumer Voice research that illegal gambling activity is usually supplementary to legal gambling and challenges the notion that engagement in illegal gambling is a direct substitution of legal activity.",
+        "dateline": "2026-10-31 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New transaction-level research offers a rare view into how consumers actually interact with unlicensed operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The UK Gambling Commission has published a new study using banking transaction data to examine how consumers interact with illegal gambling operators, providing one of the most direct evidence-based views of the black market to date. The research challenges assumptions that consumers abandon licensed operators when they use unlicensed sites, while also indicating that illegal gambling participants face a higher risk of gambling-related harm."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UKGC data reveals illegal gambling is often an addition, not a substitute",
+            "item": "https://cryptocasinomedia.com/press-releases/ukgc-data-reveals-illegal-gambling-is-often-an-addition-not-a-substitute-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-531900",
+    "slug": "ukgc-data-reveals-illegal-gambling-is-often-an-addition-not-a-substitute-2026",
+    "title": "UKGC data reveals illegal gambling is often an addition, not a substitute",
+    "publishedAt": "2026-10-31T02:48:46Z",
+    "modifiedAt": "2026-10-31T02:48:46Z",
+    "dateline": "2026-10-31 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ukgc-illegal-gambling-harm-study",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/f555f6fa-c1ab-42a5-a979-80d130f99c5a.jpg?v=3",
+    "excerpt": "New transaction-level research offers a rare view into how consumers actually interact with unlicensed operators.",
+    "lede": "New transaction-level research offers a rare view into how consumers actually interact with unlicensed operators.",
+    "body": [
+      "New transaction-level research offers a rare view into how consumers actually interact with unlicensed operators.",
+      "The UK Gambling Commission has published a new study using banking transaction data to examine how consumers interact with illegal gambling operators, providing one of the most direct evidence-based views of the black market to date. The research challenges assumptions that consumers abandon licensed operators when they use unlicensed sites, while also indicating that illegal gambling participants face a higher risk of gambling-related harm.",
+      "UK.- The British Gambling Commission has published a new technical report on consumer behaviours and harms associated with the unlicensed market. Following an update in April about trends in the illegal market and our methods for estimating them, this report uses the regulator’s Open Banking dataset to identify specific transactions between consumers and illegal gambling companies in Great Britain and consider the associated harms and financial behaviours.",
+      "Whereas much of the available research into the illegal market uses techniques like web-traffic estimates, online surveys and focus groups to provide insight into the illegal market, the Gambling Commission’s latest research uses a large, anonymised dataset of financial transactions from Great Britain residents’ bank accounts. The regulator notes that this has the benefit of enabling direct observation of consumer behaviour in the illegal market, in contrast with most of the available evidence which relies on estimates or indirect reports.",
+      "One particular area where the regulator believes the new research adds to the existing evidence base is the movement between the licensed and illegal gambling markets .",
+      "“When we look at the average numbers of transactions with licensed companies in the months before and after we first detect an individual transacting with an unlicensed operator, we do not see a notable drop in the levels of engagement with legal operators afterwards,” writes Postdoctoral Data Scientist Steven Murphy . “This is consistent with findings in our earlier Consumer Voice research that illegal gambling activity is usually supplementary to legal gambling and challenges the notion that engagement in illegal gambling is a direct substitution of legal activity."
+    ]
+  }
+}

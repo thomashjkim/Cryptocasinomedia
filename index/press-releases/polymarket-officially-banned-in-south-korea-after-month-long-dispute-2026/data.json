@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-officially-banned-in-south-korea-after-month-long-dispute-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-officially-banned-in-south-korea-after-month-long-dispute-2026/data.json",
+  "title": "Polymarket officially banned in South Korea after month-long dispute — CryptoCasinoMedia",
+  "description": "The Korea Communications Standards Commission (KCSC) has moved to block access to Polymarket over a month after entering a dispute with the predictions platform over illegal gambling. At the start of July, South Korean regulatory bodies gave Polymarket the cha",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/South-Korea.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-officially-banned-in-south-korea-after-month-long-dispute-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket officially banned in South Korea after month-long dispute",
+        "description": "The Korea Communications Standards Commission (KCSC) has moved to block access to Polymarket over a month after entering a dispute with the predictions platform over illegal gambling. At the start of July, South Korean regulatory bodies gave Polymarket the cha",
+        "datePublished": "2026-08-18T13:00:38Z",
+        "dateModified": "2026-08-18T13:00:38Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-officially-banned-in-south-korea-after-month-long-dispute-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/South-Korea.jpg?v=3",
+          "caption": "Polymarket officially banned in South Korea after month-long dispute",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The Korea Communications Standards Commission (KCSC) has moved to block access to Polymarket over a month after entering a dispute with the predictions platform over illegal gambling . At the start of July, South Korean regulatory bodies gave Polymarket the chance to respond to these allegations, allowing the US firm the chance to state its position before outright banning it. Polymarket did argue that its blockchain-based contracts should exempt it from traditional South Korean financial regulations. It pointed out that it has removed its Korean-language service from its platform and does not support payments in Korean Won. “Because the platform operates via non-custodial peer-to-peer (P2P) transactions and smart contracts, we do not act as an ‘organiser’,” the firm argued. “Furthermore, because we do not directly collect or manage funds, nor do we issue sports lottery tickets, we do not satisfy the legal requirements for violating the Criminal Act or the National Sports Promotion Act , nor do we meet the criteria for speculative/gambling activities.”",
+        "dateline": "2026-08-18 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Korea Communications Standards Commission (KCSC) has moved to block access to Polymarket over a month after entering a dispute with the predictions platform over illegal gambling ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At the start of July, South Korean regulatory bodies gave Polymarket the chance to respond to these allegations, allowing the US firm the chance to state its position before outright banning it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket officially banned in South Korea after month-long dispute",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-officially-banned-in-south-korea-after-month-long-dispute-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-58286731",
+    "slug": "polymarket-officially-banned-in-south-korea-after-month-long-dispute-2026",
+    "title": "Polymarket officially banned in South Korea after month-long dispute",
+    "publishedAt": "2026-08-18T13:00:38Z",
+    "modifiedAt": "2026-08-18T13:00:38Z",
+    "dateline": "2026-08-18 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/08/18/polymarket-blocked-in-south-korea/",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/South-Korea.jpg?v=3",
+    "excerpt": "The Korea Communications Standards Commission (KCSC) has moved to block access to Polymarket over a month after entering a dispute with the predictions platform over illegal gambling. At the start of July, South Korean regulatory bodies gave Polymarket the cha",
+    "lede": "The Korea Communications Standards Commission (KCSC) has moved to block access to Polymarket over a month after entering a dispute with the predictions platform over illegal gambling .",
+    "body": [
+      "The Korea Communications Standards Commission (KCSC) has moved to block access to Polymarket over a month after entering a dispute with the predictions platform over illegal gambling .",
+      "At the start of July, South Korean regulatory bodies gave Polymarket the chance to respond to these allegations, allowing the US firm the chance to state its position before outright banning it.",
+      "Polymarket did argue that its blockchain-based contracts should exempt it from traditional South Korean financial regulations.",
+      "It pointed out that it has removed its Korean-language service from its platform and does not support payments in Korean Won.",
+      "“Because the platform operates via non-custodial peer-to-peer (P2P) transactions and smart contracts, we do not act as an ‘organiser’,” the firm argued.",
+      "“Furthermore, because we do not directly collect or manage funds, nor do we issue sports lottery tickets, we do not satisfy the legal requirements for violating the Criminal Act or the National Sports Promotion Act , nor do we meet the criteria for speculative/gambling activities.”"
+    ]
+  }
+}

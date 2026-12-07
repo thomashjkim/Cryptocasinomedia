@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/a-crackdown-on-gambling-ads-but-no-new-regulator-australian-government-respond-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-crackdown-on-gambling-ads-but-no-new-regulator-australian-government-respond-2026/data.json",
+  "title": "A crackdown on gambling ads but no new regulator, Australian government responds to Murphy Report — CryptoCasinoMedia",
+  "description": "The Australia government has finally published its full response to the Murphy Report inquiry. A forthcoming package comprises 31 recommendations focusing on advertising restrictions.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/claudette-wicks-afs-f8priee-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/a-crackdown-on-gambling-ads-but-no-new-regulator-australian-government-respond-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A crackdown on gambling ads but no new regulator, Australian government responds to Murphy Report",
+        "description": "The Australia government has finally published its full response to the Murphy Report inquiry. A forthcoming package comprises 31 recommendations focusing on advertising restrictions.",
+        "datePublished": "2026-05-13T11:33:07Z",
+        "dateModified": "2026-05-13T11:33:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/a-crackdown-on-gambling-ads-but-no-new-regulator-australian-government-respond-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/claudette-wicks-afs-f8priee-unsplash-scaled.jpg?v=3",
+          "caption": "A crackdown on gambling ads but no new regulator, Australian government responds to Murphy Report",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The Australian federal government has formally accepted the key findings of a parliamentary inquiry into online gambling and announced a comprehensive package of national reforms. On Wednesday it published its full response to the Murphy’s Law inquiry, which was launched in 2023. The measures are a direct response to the House of Representatives Standing Committee on Social Policy and Legal Affairs’ report titled ‘You win some, you lose more’ , which was informed by 161 submissions, 26 exhibits and 13 public hearings. Following the report’s release, a years’-long inquiry was opened to determine the best route for tackling gambling harms in the country. Reinforcing the urgency of regulatory intervention, the government cited recent statistics emphasising the sheer scale of the issue. Figures from Queensland Treasury revealed Australians lost more than AU$32 billion (US$21 million) on legal forms of gambling during the 2023-24 financial year, equating to approximately AU$1,521 per adult, the highest per capita losses globally according to officials. Additionally, the Australian Institute of Family Studies estimated in 2024 that around 15% of adults were experiencing, or were at risk of, gambling-related harm.",
+        "dateline": "2026-05-13 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Australian federal government has formally accepted the key findings of a parliamentary inquiry into online gambling and announced a comprehensive package of national reforms. On Wednesday it published its full response to the Murphy’s Law inquiry, which was launched in 2023."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The measures are a direct response to the House of Representatives Standing Committee on Social Policy and Legal Affairs’ report titled ‘You win some, you lose more’ , which was informed by 161 submissions, 26 exhibits and 13 public hearings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A crackdown on gambling ads but no new regulator, Australian government responds to Murphy Report",
+            "item": "https://cryptocasinomedia.com/press-releases/a-crackdown-on-gambling-ads-but-no-new-regulator-australian-government-respond-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-30777837",
+    "slug": "a-crackdown-on-gambling-ads-but-no-new-regulator-australian-government-respond-2026",
+    "title": "A crackdown on gambling ads but no new regulator, Australian government responds to Murphy Report",
+    "publishedAt": "2026-05-13T11:33:07Z",
+    "modifiedAt": "2026-05-13T11:33:07Z",
+    "dateline": "2026-05-13 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/australian-gov-responds-to-gambling-advertisment-report-reforms/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/claudette-wicks-afs-f8priee-unsplash-scaled.jpg?v=3",
+    "excerpt": "The Australia government has finally published its full response to the Murphy Report inquiry. A forthcoming package comprises 31 recommendations focusing on advertising restrictions.",
+    "lede": "The Australian federal government has formally accepted the key findings of a parliamentary inquiry into online gambling and announced a comprehensive package of national reforms. On Wednesday it published its full response to the Murphy’s Law inquiry, which was launched in 2023.",
+    "body": [
+      "The Australian federal government has formally accepted the key findings of a parliamentary inquiry into online gambling and announced a comprehensive package of national reforms. On Wednesday it published its full response to the Murphy’s Law inquiry, which was launched in 2023.",
+      "The measures are a direct response to the House of Representatives Standing Committee on Social Policy and Legal Affairs’ report titled ‘You win some, you lose more’ , which was informed by 161 submissions, 26 exhibits and 13 public hearings.",
+      "Following the report’s release, a years’-long inquiry was opened to determine the best route for tackling gambling harms in the country.",
+      "Reinforcing the urgency of regulatory intervention, the government cited recent statistics emphasising the sheer scale of the issue.",
+      "Figures from Queensland Treasury revealed Australians lost more than AU$32 billion (US$21 million) on legal forms of gambling during the 2023-24 financial year, equating to approximately AU$1,521 per adult, the highest per capita losses globally according to officials.",
+      "Additionally, the Australian Institute of Family Studies estimated in 2024 that around 15% of adults were experiencing, or were at risk of, gambling-related harm."
+    ]
+  }
+}

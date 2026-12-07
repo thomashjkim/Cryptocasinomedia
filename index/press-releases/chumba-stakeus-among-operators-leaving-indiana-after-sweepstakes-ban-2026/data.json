@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/chumba-stakeus-among-operators-leaving-indiana-after-sweepstakes-ban-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/chumba-stakeus-among-operators-leaving-indiana-after-sweepstakes-ban-2026/data.json",
+  "title": "Chumba, Stake.us Among Operators Leaving Indiana After Sweepstakes Ban — CryptoCasinoMedia",
+  "description": "Most of the industry’s largest sweepstakes casino operators have withdrawn from Indiana after the state’s new prohibition took effect on July 1. As Indiana’s sweepstakes casino ban took effect on July 1, many of the industry’s largest brands, including Chumba ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/exit-sign-indiana-sweepstakes-casino-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/chumba-stakeus-among-operators-leaving-indiana-after-sweepstakes-ban-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chumba, Stake.us Among Operators Leaving Indiana After Sweepstakes Ban",
+        "description": "Most of the industry’s largest sweepstakes casino operators have withdrawn from Indiana after the state’s new prohibition took effect on July 1. As Indiana’s sweepstakes casino ban took effect on July 1, many of the industry’s largest brands, including Chumba ",
+        "datePublished": "2026-07-02T13:31:21Z",
+        "dateModified": "2026-07-02T13:31:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/chumba-stakeus-among-operators-leaving-indiana-after-sweepstakes-ban-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/exit-sign-indiana-sweepstakes-casino-.jpg?v=3",
+          "caption": "Chumba, Stake.us Among Operators Leaving Indiana After Sweepstakes Ban",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Gaming, Compliance",
+        "articleBody": "Most of the industry’s largest sweepstakes casino operators have withdrawn from Indiana after the state’s new prohibition took effect on July 1. As Indiana’s sweepstakes casino ban took effect on July 1, many of the industry’s largest brands, including Chumba Casino, Stake.us, McLuck, and WOW Vegas, withdrew from the state. In addition to Chumba, industry leader VGW has withdrawn all of its brands, including LuckyLand Slots, LuckyLand Casino, Global Poker, and United Slots. Other major operators to withdraw include Sweepstakes Ltd. (Stake.us), B-Two Operations (McLuck, Hello Millions, Jackpota, Mega Bonanza, PlayFame, and SpinBlitz), and MW Services Ltd. (WOW Vegas, Rolla, and MetaWin). Rather than fully exiting Indiana, Utech Solutions transitioned its brands, including Scarlet Sands, MrGoodwin, VegasWay, SweepShark, JackpotRabbit, Playtana, Sweepico, FireSevens, and DexyPlay, to entertainment-only Gold Coin play. A1 Development similarly removed sweepstakes promotional play from Funrize, Fortune Wheelz, FunzCity, NoLimitCoins, StormRus,h and TaoFortune while continuing to offer Tournament Point (Gold Coins) gameplay.",
+        "dateline": "2026-07-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          },
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most of the industry’s largest sweepstakes casino operators have withdrawn from Indiana after the state’s new prohibition took effect on July 1."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As Indiana’s sweepstakes casino ban took effect on July 1, many of the industry’s largest brands, including Chumba Casino, Stake.us, McLuck, and WOW Vegas, withdrew from the state."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chumba, Stake.us Among Operators Leaving Indiana After Sweepstakes Ban",
+            "item": "https://cryptocasinomedia.com/press-releases/chumba-stakeus-among-operators-leaving-indiana-after-sweepstakes-ban-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16249597",
+    "slug": "chumba-stakeus-among-operators-leaving-indiana-after-sweepstakes-ban-2026",
+    "title": "Chumba, Stake.us Among Operators Leaving Indiana After Sweepstakes Ban",
+    "publishedAt": "2026-07-02T13:31:21Z",
+    "modifiedAt": "2026-07-02T13:31:21Z",
+    "dateline": "2026-07-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/169606/vgw-stake-us-indiana-sweepstakes-casino-ban-operators-exit",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Gaming",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/exit-sign-indiana-sweepstakes-casino-.jpg?v=3",
+    "excerpt": "Most of the industry’s largest sweepstakes casino operators have withdrawn from Indiana after the state’s new prohibition took effect on July 1. As Indiana’s sweepstakes casino ban took effect on July 1, many of the industry’s largest brands, including Chumba ",
+    "lede": "Most of the industry’s largest sweepstakes casino operators have withdrawn from Indiana after the state’s new prohibition took effect on July 1.",
+    "body": [
+      "Most of the industry’s largest sweepstakes casino operators have withdrawn from Indiana after the state’s new prohibition took effect on July 1.",
+      "As Indiana’s sweepstakes casino ban took effect on July 1, many of the industry’s largest brands, including Chumba Casino, Stake.us, McLuck, and WOW Vegas, withdrew from the state.",
+      "In addition to Chumba, industry leader VGW has withdrawn all of its brands, including LuckyLand Slots, LuckyLand Casino, Global Poker, and United Slots.",
+      "Other major operators to withdraw include Sweepstakes Ltd. (Stake.us), B-Two Operations (McLuck, Hello Millions, Jackpota, Mega Bonanza, PlayFame, and SpinBlitz), and MW Services Ltd. (WOW Vegas, Rolla, and MetaWin).",
+      "Rather than fully exiting Indiana, Utech Solutions transitioned its brands, including Scarlet Sands, MrGoodwin, VegasWay, SweepShark, JackpotRabbit, Playtana, Sweepico, FireSevens, and DexyPlay, to entertainment-only Gold Coin play.",
+      "A1 Development similarly removed sweepstakes promotional play from Funrize, Fortune Wheelz, FunzCity, NoLimitCoins, StormRus,h and TaoFortune while continuing to offer Tournament Point (Gold Coins) gameplay."
+    ]
+  }
+}

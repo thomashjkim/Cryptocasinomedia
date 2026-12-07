@@ -54,9 +54,15 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/scam-alert-ai-deepfake-kick-streamers-fake-no-deposit-bonus-crypto-drainer-2026/",
         "author": {
-          "@type": "Organization",
-          "name": "Global Gaming Regulatory Desk",
-          "url": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/"
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"

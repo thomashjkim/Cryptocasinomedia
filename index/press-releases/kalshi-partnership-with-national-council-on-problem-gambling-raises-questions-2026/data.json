@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kalshi-partnership-with-national-council-on-problem-gambling-raises-questions-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-partnership-with-national-council-on-problem-gambling-raises-questions-2026/data.json",
+  "title": "Kalshi Partnership with National Council on Problem Gambling Raises Questions About Policy Gaps — CryptoCasinoMedia",
+  "description": "The announcement that the NCPG and Kalshi have partnered to create a new council membership category for financial services and trading is raising eyebrows. Whether prediction markets, particularly their popular sports betting-style contracts, are gambling is ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/question-mark-inside-square-light-exposure-drawing-and-of-dark-grafitti-filled-tunnel.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kalshi-partnership-with-national-council-on-problem-gambling-raises-questions-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kalshi Partnership with National Council on Problem Gambling Raises Questions About Policy Gaps",
+        "description": "The announcement that the NCPG and Kalshi have partnered to create a new council membership category for financial services and trading is raising eyebrows. Whether prediction markets, particularly their popular sports betting-style contracts, are gambling is ",
+        "datePublished": "2026-05-20T17:12:52Z",
+        "dateModified": "2026-05-20T17:12:52Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kalshi-partnership-with-national-council-on-problem-gambling-raises-questions-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/question-mark-inside-square-light-exposure-drawing-and-of-dark-grafitti-filled-tunnel.jpg?v=3",
+          "caption": "Kalshi Partnership with National Council on Problem Gambling Raises Questions About Policy Gaps",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The announcement that the NCPG and Kalshi have partnered to create a new council membership category for financial services and trading is raising eyebrows. Whether prediction markets , particularly their popular sports betting-style contracts, are gambling is an unsettled debate. Given the legal and regulatory chaos driven by that uncertainty, the partnership announcement between the National Council on Problem Gambling (NCPG) and prediction market heavyweight Kalshi has raised a few eyebrows. Let’s recap: On May 18, the NCPG and Kalshi jointly announced a $2 million, two-year strategic initiative to support trader health and safety. To accommodate Kalshi — which is definitely not gambling but a “novel” financial product — the NCPG opened a new membership subcategory: Financial Services & Trading. Per the release , the new vertical will “expand education and awareness of responsible trading… through the development of practical, evidence-informed, and data-driven resources.” In an email, Kalshi spokesperson Elisabeth Diana told Gambling Insider that Kalshi wants to lead in addressing risks inherent in every financial product. NCPG is creating a new category – we’re joining as its first member and funding their new Financial Trader Health & Safety initiative. Gambling and trading are fundamentally different – trading is peer-to-peer, no house, you can exit your position at any time, but with any financial exchange, there are risks,” Diana wrote. “We want to lead the industry in mitigating those risks, and education plays a big part.”",
+        "dateline": "2026-05-20 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The announcement that the NCPG and Kalshi have partnered to create a new council membership category for financial services and trading is raising eyebrows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Whether prediction markets , particularly their popular sports betting-style contracts, are gambling is an unsettled debate. Given the legal and regulatory chaos driven by that uncertainty, the partnership announcement between the National Council on Problem Gambling (NCPG) and prediction market heavyweight Kalshi has raised a few eyebrows."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kalshi Partnership with National Council on Problem Gambling Raises Questions About Policy Gaps",
+            "item": "https://cryptocasinomedia.com/press-releases/kalshi-partnership-with-national-council-on-problem-gambling-raises-questions-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-73312026",
+    "slug": "kalshi-partnership-with-national-council-on-problem-gambling-raises-questions-2026",
+    "title": "Kalshi Partnership with National Council on Problem Gambling Raises Questions About Policy Gaps",
+    "publishedAt": "2026-05-20T17:12:52Z",
+    "modifiedAt": "2026-05-20T17:12:52Z",
+    "dateline": "2026-05-20 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/161542/kalshi-partnership-ncpg-raises-questions-about-policy-gaps",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/05/question-mark-inside-square-light-exposure-drawing-and-of-dark-grafitti-filled-tunnel.jpg?v=3",
+    "excerpt": "The announcement that the NCPG and Kalshi have partnered to create a new council membership category for financial services and trading is raising eyebrows. Whether prediction markets, particularly their popular sports betting-style contracts, are gambling is ",
+    "lede": "The announcement that the NCPG and Kalshi have partnered to create a new council membership category for financial services and trading is raising eyebrows.",
+    "body": [
+      "The announcement that the NCPG and Kalshi have partnered to create a new council membership category for financial services and trading is raising eyebrows.",
+      "Whether prediction markets , particularly their popular sports betting-style contracts, are gambling is an unsettled debate. Given the legal and regulatory chaos driven by that uncertainty, the partnership announcement between the National Council on Problem Gambling (NCPG) and prediction market heavyweight Kalshi has raised a few eyebrows.",
+      "Let’s recap: On May 18, the NCPG and Kalshi jointly announced a $2 million, two-year strategic initiative to support trader health and safety. To accommodate Kalshi — which is definitely not gambling but a “novel” financial product — the NCPG opened a new membership subcategory: Financial Services & Trading.",
+      "Per the release , the new vertical will “expand education and awareness of responsible trading… through the development of practical, evidence-informed, and data-driven resources.”",
+      "In an email, Kalshi spokesperson Elisabeth Diana told Gambling Insider that Kalshi wants to lead in addressing risks inherent in every financial product.",
+      "NCPG is creating a new category – we’re joining as its first member and funding their new Financial Trader Health & Safety initiative. Gambling and trading are fundamentally different – trading is peer-to-peer, no house, you can exit your position at any time, but with any financial exchange, there are risks,” Diana wrote. “We want to lead the industry in mitigating those risks, and education plays a big part.”"
+    ]
+  }
+}

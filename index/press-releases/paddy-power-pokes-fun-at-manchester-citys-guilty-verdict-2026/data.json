@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/data.json",
+  "title": "Paddy Power pokes fun at Manchester City’s guilty verdict — CryptoCasinoMedia",
+  "description": "They say there are only three constants in life: death, taxes and Paddy Power‘s marketing team. The Irish-headquartered gambling operator has built a strong reputation beyond betting, with a recognisable marketing arm that has produced widely viewed, popular a",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/maxresdefault-6ae071d362244.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Paddy Power pokes fun at Manchester City’s guilty verdict",
+        "description": "They say there are only three constants in life: death, taxes and Paddy Power‘s marketing team. The Irish-headquartered gambling operator has built a strong reputation beyond betting, with a recognisable marketing arm that has produced widely viewed, popular a",
+        "datePublished": "2026-10-05T14:54:26Z",
+        "dateModified": "2026-10-05T14:54:26Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/maxresdefault-6ae071d362244.jpg?v=3",
+          "caption": "Paddy Power pokes fun at Manchester City’s guilty verdict",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "They say there are only three constants in life: death, taxes and Paddy Power ‘s marketing team. The Irish-headquartered gambling operator has built a strong reputation beyond betting, with a recognisable marketing arm that has produced widely viewed, popular adverts for both traditional television and online. Its latest campaign poked fun at Manchester City after the Premier League announced on 29 September, 2026 that an independent commission had found the club guilty of 114 of the 115 charges relating to breaches of the league’s financial rules. According to the Premier League, the commission found City arranged “sham” contracts with commercial partners to artificially inflate the club’s revenue and reduce costs. The Premier League said the commission also found City had filed “misstated” accounts, concealing “the true state of its finances from its auditors and football regulators”. Paddy Power’s advert imagined how the Premier League’s lawyers would react to winning their case against City.",
+        "dateline": "2026-10-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They say there are only three constants in life: death, taxes and Paddy Power ‘s marketing team."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Irish-headquartered gambling operator has built a strong reputation beyond betting, with a recognisable marketing arm that has produced widely viewed, popular adverts for both traditional television and online."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Paddy Power pokes fun at Manchester City’s guilty verdict",
+            "item": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-80728605",
+    "slug": "paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026",
+    "title": "Paddy Power pokes fun at Manchester City’s guilty verdict",
+    "publishedAt": "2026-10-05T14:54:26Z",
+    "modifiedAt": "2026-10-05T14:54:26Z",
+    "dateline": "2026-10-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/10/05/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/maxresdefault-6ae071d362244.jpg?v=3",
+    "excerpt": "They say there are only three constants in life: death, taxes and Paddy Power‘s marketing team. The Irish-headquartered gambling operator has built a strong reputation beyond betting, with a recognisable marketing arm that has produced widely viewed, popular a",
+    "lede": "They say there are only three constants in life: death, taxes and Paddy Power ‘s marketing team.",
+    "body": [
+      "They say there are only three constants in life: death, taxes and Paddy Power ‘s marketing team.",
+      "The Irish-headquartered gambling operator has built a strong reputation beyond betting, with a recognisable marketing arm that has produced widely viewed, popular adverts for both traditional television and online.",
+      "Its latest campaign poked fun at Manchester City after the Premier League announced on 29 September, 2026 that an independent commission had found the club guilty of 114 of the 115 charges relating to breaches of the league’s financial rules.",
+      "According to the Premier League, the commission found City arranged “sham” contracts with commercial partners to artificially inflate the club’s revenue and reduce costs.",
+      "The Premier League said the commission also found City had filed “misstated” accounts, concealing “the true state of its finances from its auditors and football regulators”.",
+      "Paddy Power’s advert imagined how the Premier League’s lawyers would react to winning their case against City."
+    ]
+  }
+}

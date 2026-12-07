@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/entain-updates-board-with-new-independent-non-executive-director-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-updates-board-with-new-independent-non-executive-director-2026/data.json",
+  "title": "Entain updates board with new independent non-executive director — CryptoCasinoMedia",
+  "description": "Sheila Bangalore brings over two decades of experience spanning gaming, hospitality and technology sectors.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2025/03/2WP2HMG_Entain-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/entain-updates-board-with-new-independent-non-executive-director-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Entain updates board with new independent non-executive director",
+        "description": "Sheila Bangalore brings over two decades of experience spanning gaming, hospitality and technology sectors.",
+        "datePublished": "2026-05-29T09:37:32Z",
+        "dateModified": "2026-05-29T09:37:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/entain-updates-board-with-new-independent-non-executive-director-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2025/03/2WP2HMG_Entain-scaled.jpg?v=3",
+          "caption": "Entain updates board with new independent non-executive director",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "On Thursday, Entain plc, the London-listed sports betting and gaming group, announced the appointment of Sheila Bangalore as an independent non-executive director with immediate effect. Bangalore brings over two decades of experience spanning the gaming, hospitality and technology sectors. Her executive career has included senior roles at major gaming groups Bally Technologies and Aristocrat. She also currently serves on the board of Alliance Entertainment Holding Corporation (Nasdaq: AENT) and has held past board positions with US supplier Games Global Limited. Entain highlighted Bangalore’s “deep expertise in multi-jurisdictional regulation, capital markets and governance” and noted her “established network across the gaming ecosystem” as significant assets. Pierre Bouchut, chair of Entain, welcomed the appointment, stating: “On behalf of the board, I am delighted to welcome Sheila to Entain. “Sheila has a strong track record of executive and non-executive experience across multiple sectors, particularly in the gaming industry. I am confident that the board will benefit from Sheila’s judgment, rigour and breadth of expertise as Entain continues to execute its strategy.” Entain’s board underwent a reshuffle last year when short-term CEO Gavin Isaacs left the company in February.",
+        "dateline": "2026-05-29 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Thursday, Entain plc, the London-listed sports betting and gaming group, announced the appointment of Sheila Bangalore as an independent non-executive director with immediate effect. Bangalore brings over two decades of experience spanning the gaming, hospitality and technology sectors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Her executive career has included senior roles at major gaming groups Bally Technologies and Aristocrat. She also currently serves on the board of Alliance Entertainment Holding Corporation (Nasdaq: AENT) and has held past board positions with US supplier Games Global Limited."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Entain updates board with new independent non-executive director",
+            "item": "https://cryptocasinomedia.com/press-releases/entain-updates-board-with-new-independent-non-executive-director-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-23818542",
+    "slug": "entain-updates-board-with-new-independent-non-executive-director-2026",
+    "title": "Entain updates board with new independent non-executive director",
+    "publishedAt": "2026-05-29T09:37:32Z",
+    "modifiedAt": "2026-05-29T09:37:32Z",
+    "dateline": "2026-05-29 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/people/entain-appoints-independent-non-executive-director/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2025/03/2WP2HMG_Entain-scaled.jpg?v=3",
+    "excerpt": "Sheila Bangalore brings over two decades of experience spanning gaming, hospitality and technology sectors.",
+    "lede": "On Thursday, Entain plc, the London-listed sports betting and gaming group, announced the appointment of Sheila Bangalore as an independent non-executive director with immediate effect. Bangalore brings over two decades of experience spanning the gaming, hospitality and technology sectors.",
+    "body": [
+      "On Thursday, Entain plc, the London-listed sports betting and gaming group, announced the appointment of Sheila Bangalore as an independent non-executive director with immediate effect. Bangalore brings over two decades of experience spanning the gaming, hospitality and technology sectors.",
+      "Her executive career has included senior roles at major gaming groups Bally Technologies and Aristocrat. She also currently serves on the board of Alliance Entertainment Holding Corporation (Nasdaq: AENT) and has held past board positions with US supplier Games Global Limited.",
+      "Entain highlighted Bangalore’s “deep expertise in multi-jurisdictional regulation, capital markets and governance” and noted her “established network across the gaming ecosystem” as significant assets.",
+      "Pierre Bouchut, chair of Entain, welcomed the appointment, stating: “On behalf of the board, I am delighted to welcome Sheila to Entain.",
+      "“Sheila has a strong track record of executive and non-executive experience across multiple sectors, particularly in the gaming industry. I am confident that the board will benefit from Sheila’s judgment, rigour and breadth of expertise as Entain continues to execute its strategy.”",
+      "Entain’s board underwent a reshuffle last year when short-term CEO Gavin Isaacs left the company in February."
+    ]
+  }
+}

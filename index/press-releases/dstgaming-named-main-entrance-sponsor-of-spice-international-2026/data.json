@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dstgaming-named-main-entrance-sponsor-of-spice-international-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dstgaming-named-main-entrance-sponsor-of-spice-international-2026/data.json",
+  "title": "DSTGAMING named main entrance sponsor of SPiCE International — CryptoCasinoMedia",
+  "description": "The B2B casino platform provider will welcome delegates at the third edition of the Asian gaming event in Cebu, the Philippines.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200px-x-800px-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dstgaming-named-main-entrance-sponsor-of-spice-international-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DSTGAMING named main entrance sponsor of SPiCE International",
+        "description": "The B2B casino platform provider will welcome delegates at the third edition of the Asian gaming event in Cebu, the Philippines.",
+        "datePublished": "2026-11-10T11:07:54Z",
+        "dateModified": "2026-11-10T11:07:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dstgaming-named-main-entrance-sponsor-of-spice-international-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200px-x-800px-1.jpg?v=3",
+          "caption": "DSTGAMING named main entrance sponsor of SPiCE International",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The B2B casino platform provider will welcome delegates at the third edition of the Asian gaming event in Cebu, the Philippines. DSTGAMING has been named Main Entrance Sponsor of SPiCE International 2026, which takes place on November 12-13 at Shangri-La Mactan in Cebu, the Philippines. The company will have a brand presence at the main entrance of the event, now in its third annual edition, which gathers operators, suppliers, investors, and technology professionals to discuss Asia’s gaming market. DSTGAMING provides B2B platform technology for operators looking to establish or expand online casino businesses. Press release.- DSTGAMING has been named the Main Entrance Sponsor of SPiCE International 2026 , taking place on 12–13 November at Shangri-La Mactan in Cebu, Philippines . The sponsorship places the company at the forefront of the two-day industry gathering, which brings together operators, suppliers, investors, and technology professionals to examine developments shaping Asia’s gaming market. Now in its third annual edition, SPiCE International is organised by Eventus International and focuses on the commercial opportunities and technology developments influencing the regional gaming sector. Its programme covers areas including market access, payments, artificial intelligence, infrastructure, product development, and emerging entertainment models. As Main Entrance Sponsor, DSTGAMING will have a prominent brand presence at the event’s main entrance, welcoming delegates as they arrive. The sponsorship adds to the company’s involvement in international industry events and its continued visibility across the Asian igaming market . DSTGAMING provides B2B platform technology for operators seeking to establish or expand their online casino businesses. Its solutions include white-label and turnkey casino platforms, game aggregation, casino payment solutions, and technical support. By bringing essential operational components together, the company helps operators access the infrastructure and services required to manage their businesses.",
+        "dateline": "2026-11-10 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The B2B casino platform provider will welcome delegates at the third edition of the Asian gaming event in Cebu, the Philippines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DSTGAMING has been named Main Entrance Sponsor of SPiCE International 2026, which takes place on November 12-13 at Shangri-La Mactan in Cebu, the Philippines. The company will have a brand presence at the main entrance of the event, now in its third annual edition, which gathers operators, suppliers, investors, and technology professionals to discuss Asia’s gaming market. DSTGAMING provides B2B platform technology for operators looking to establish or expand online casino businesses."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DSTGAMING named main entrance sponsor of SPiCE International",
+            "item": "https://cryptocasinomedia.com/press-releases/dstgaming-named-main-entrance-sponsor-of-spice-international-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-40971814",
+    "slug": "dstgaming-named-main-entrance-sponsor-of-spice-international-2026",
+    "title": "DSTGAMING named main entrance sponsor of SPiCE International",
+    "publishedAt": "2026-11-10T11:07:54Z",
+    "modifiedAt": "2026-11-10T11:07:54Z",
+    "dateline": "2026-11-10 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/dstgaming-spice-international-sponsor",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/11/dstgaming-1200px-x-800px-1.jpg?v=3",
+    "excerpt": "The B2B casino platform provider will welcome delegates at the third edition of the Asian gaming event in Cebu, the Philippines.",
+    "lede": "The B2B casino platform provider will welcome delegates at the third edition of the Asian gaming event in Cebu, the Philippines.",
+    "body": [
+      "The B2B casino platform provider will welcome delegates at the third edition of the Asian gaming event in Cebu, the Philippines.",
+      "DSTGAMING has been named Main Entrance Sponsor of SPiCE International 2026, which takes place on November 12-13 at Shangri-La Mactan in Cebu, the Philippines. The company will have a brand presence at the main entrance of the event, now in its third annual edition, which gathers operators, suppliers, investors, and technology professionals to discuss Asia’s gaming market. DSTGAMING provides B2B platform technology for operators looking to establish or expand online casino businesses.",
+      "Press release.- DSTGAMING has been named the Main Entrance Sponsor of SPiCE International 2026 , taking place on 12–13 November at Shangri-La Mactan in Cebu, Philippines . The sponsorship places the company at the forefront of the two-day industry gathering, which brings together operators, suppliers, investors, and technology professionals to examine developments shaping Asia’s gaming market.",
+      "Now in its third annual edition, SPiCE International is organised by Eventus International and focuses on the commercial opportunities and technology developments influencing the regional gaming sector. Its programme covers areas including market access, payments, artificial intelligence, infrastructure, product development, and emerging entertainment models.",
+      "As Main Entrance Sponsor, DSTGAMING will have a prominent brand presence at the event’s main entrance, welcoming delegates as they arrive. The sponsorship adds to the company’s involvement in international industry events and its continued visibility across the Asian igaming market .",
+      "DSTGAMING provides B2B platform technology for operators seeking to establish or expand their online casino businesses. Its solutions include white-label and turnkey casino platforms, game aggregation, casino payment solutions, and technical support. By bringing essential operational components together, the company helps operators access the infrastructure and services required to manage their businesses."
+    ]
+  }
+}

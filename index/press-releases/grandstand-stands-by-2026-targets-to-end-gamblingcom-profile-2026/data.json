@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/grandstand-stands-by-2026-targets-to-end-gamblingcom-profile-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/grandstand-stands-by-2026-targets-to-end-gamblingcom-profile-2026/data.json",
+  "title": "Grandstand stands by 2026 targets to end Gambling.com profile — CryptoCasinoMedia",
+  "description": "Grandstand (formerly Gambling.com Group) underscores that its new identity is formed around a new commercial model, diversifying its business beyond affiliate marketing. The message coincides with Grandstand posting its first financial results under its new id",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/GrandStand.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/grandstand-stands-by-2026-targets-to-end-gamblingcom-profile-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Grandstand stands by 2026 targets to end Gambling.com profile",
+        "description": "Grandstand (formerly Gambling.com Group) underscores that its new identity is formed around a new commercial model, diversifying its business beyond affiliate marketing. The message coincides with Grandstand posting its first financial results under its new id",
+        "datePublished": "2026-08-14T08:49:32Z",
+        "dateModified": "2026-08-14T08:49:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/grandstand-stands-by-2026-targets-to-end-gamblingcom-profile-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/GrandStand.jpg?v=3",
+          "caption": "Grandstand stands by 2026 targets to end Gambling.com profile",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Grandstand (formerly Gambling.com Group ) underscores that its new identity is formed around a new commercial model, diversifying its business beyond affiliate marketing. The message coincides with Grandstand posting its first financial results under its new identity on the Nasdaq Global Market under the ticker GRSD. Grandstand maintains its full-year guidance range of revenues of $165m–$170m, combined with Adjusted EBITDA of $45m–$50m, despite weaker year-on-year Q2 earnings. On an H1 basis, Grandstand generated revenues of $78.2m, down 3% from $80.2m in H1 2025. Adjusted EBITDA fell 44% to $16.7m from $29.5m, as its EBITDA margin narrowed to 21% from 37%. H1 trading recorded a statutory net loss of $5.8m, compared with a $2.2m loss in the corresponding 2025 period, while adjusted net income decreased 79% to $6.3m from $29.9m. Adjusted free cash flow stood at $13.5m, down 29% from $19.1m. H1 comparatives reflect the pressures displayed in Q2, as quarterly revenue declined 5% to $37.8m, with growth in sports data unable to fully compensate for weaker marketing revenues.",
+        "dateline": "2026-08-14 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Grandstand (formerly Gambling.com Group ) underscores that its new identity is formed around a new commercial model, diversifying its business beyond affiliate marketing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The message coincides with Grandstand posting its first financial results under its new identity on the Nasdaq Global Market under the ticker GRSD."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Grandstand stands by 2026 targets to end Gambling.com profile",
+            "item": "https://cryptocasinomedia.com/press-releases/grandstand-stands-by-2026-targets-to-end-gamblingcom-profile-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-61725667",
+    "slug": "grandstand-stands-by-2026-targets-to-end-gamblingcom-profile-2026",
+    "title": "Grandstand stands by 2026 targets to end Gambling.com profile",
+    "publishedAt": "2026-08-14T08:49:32Z",
+    "modifiedAt": "2026-08-14T08:49:32Z",
+    "dateline": "2026-08-14 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/08/14/grandstand-identity-h1-20206/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/GrandStand.jpg?v=3",
+    "excerpt": "Grandstand (formerly Gambling.com Group) underscores that its new identity is formed around a new commercial model, diversifying its business beyond affiliate marketing. The message coincides with Grandstand posting its first financial results under its new id",
+    "lede": "Grandstand (formerly Gambling.com Group ) underscores that its new identity is formed around a new commercial model, diversifying its business beyond affiliate marketing.",
+    "body": [
+      "Grandstand (formerly Gambling.com Group ) underscores that its new identity is formed around a new commercial model, diversifying its business beyond affiliate marketing.",
+      "The message coincides with Grandstand posting its first financial results under its new identity on the Nasdaq Global Market under the ticker GRSD.",
+      "Grandstand maintains its full-year guidance range of revenues of $165m–$170m, combined with Adjusted EBITDA of $45m–$50m, despite weaker year-on-year Q2 earnings.",
+      "On an H1 basis, Grandstand generated revenues of $78.2m, down 3% from $80.2m in H1 2025. Adjusted EBITDA fell 44% to $16.7m from $29.5m, as its EBITDA margin narrowed to 21% from 37%.",
+      "H1 trading recorded a statutory net loss of $5.8m, compared with a $2.2m loss in the corresponding 2025 period, while adjusted net income decreased 79% to $6.3m from $29.9m. Adjusted free cash flow stood at $13.5m, down 29% from $19.1m.",
+      "H1 comparatives reflect the pressures displayed in Q2, as quarterly revenue declined 5% to $37.8m, with growth in sports data unable to fully compensate for weaker marketing revenues."
+    ]
+  }
+}

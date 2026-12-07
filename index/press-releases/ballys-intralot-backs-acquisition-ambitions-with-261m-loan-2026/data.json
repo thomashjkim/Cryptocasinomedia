@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-backs-acquisition-ambitions-with-261m-loan-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-backs-acquisition-ambitions-with-261m-loan-2026/data.json",
+  "title": "Bally’s Intralot backs acquisition ambitions with £261m loan — CryptoCasinoMedia",
+  "description": "Bally’s Intralot has secured a senior debt note facility to support its acquisition plans, with a new financial pipeline established amid the ongoing takeover of multinational betting firm evoke. The company has informed the Euronext Athens (ATSE) exchange tha",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Pound-notes-and-coins.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ballys-intralot-backs-acquisition-ambitions-with-261m-loan-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bally’s Intralot backs acquisition ambitions with £261m loan",
+        "description": "Bally’s Intralot has secured a senior debt note facility to support its acquisition plans, with a new financial pipeline established amid the ongoing takeover of multinational betting firm evoke. The company has informed the Euronext Athens (ATSE) exchange tha",
+        "datePublished": "2026-07-28T11:07:10Z",
+        "dateModified": "2026-07-28T11:07:10Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ballys-intralot-backs-acquisition-ambitions-with-261m-loan-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Pound-notes-and-coins.jpg?v=3",
+          "caption": "Bally’s Intralot backs acquisition ambitions with £261m loan",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Bally’s Intralot has secured a senior debt note facility to support its acquisition plans, with a new financial pipeline established amid the ongoing takeover of multinational betting firm evoke . The company has informed the Euronext Athens (ATSE) exchange that it had secured a senior secured sterling term facilities agreement of £261.7m with institutional lenders. This loan will be used for what Bally’s Intralot calls “general corporate and working capital purposes”, including acquisition plans and working towards the refinancing of “other indebtedness”. Bally’s Intralot carries significant debt. As outlined in its latest financial statement, the company had total debt of €1.75bn (£1.49bn) and adjusted net debt of €1.49bn as of 31 March 2026. Some of the company’s debt stems from its initial formation in July last year when Greek lottery tech company Intralot acquired the Bally’s International Interactive division from US giant Bally’s Corporation. Bally’s subsequently became a stakeholder in the combined entity, and Robeson Reeves , Bally’s Corporation’s Chief Executive Officer, took on the same leadership role at the newly formed Bally’s Intralot in November 2025.",
+        "dateline": "2026-07-28 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bally’s Intralot has secured a senior debt note facility to support its acquisition plans, with a new financial pipeline established amid the ongoing takeover of multinational betting firm evoke ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company has informed the Euronext Athens (ATSE) exchange that it had secured a senior secured sterling term facilities agreement of £261.7m with institutional lenders."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bally’s Intralot backs acquisition ambitions with £261m loan",
+            "item": "https://cryptocasinomedia.com/press-releases/ballys-intralot-backs-acquisition-ambitions-with-261m-loan-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-62363577",
+    "slug": "ballys-intralot-backs-acquisition-ambitions-with-261m-loan-2026",
+    "title": "Bally’s Intralot backs acquisition ambitions with £261m loan",
+    "publishedAt": "2026-07-28T11:07:10Z",
+    "modifiedAt": "2026-07-28T11:07:10Z",
+    "dateline": "2026-07-28 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/07/28/ballys-intralot-261m-loan/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/07/Pound-notes-and-coins.jpg?v=3",
+    "excerpt": "Bally’s Intralot has secured a senior debt note facility to support its acquisition plans, with a new financial pipeline established amid the ongoing takeover of multinational betting firm evoke. The company has informed the Euronext Athens (ATSE) exchange tha",
+    "lede": "Bally’s Intralot has secured a senior debt note facility to support its acquisition plans, with a new financial pipeline established amid the ongoing takeover of multinational betting firm evoke .",
+    "body": [
+      "Bally’s Intralot has secured a senior debt note facility to support its acquisition plans, with a new financial pipeline established amid the ongoing takeover of multinational betting firm evoke .",
+      "The company has informed the Euronext Athens (ATSE) exchange that it had secured a senior secured sterling term facilities agreement of £261.7m with institutional lenders.",
+      "This loan will be used for what Bally’s Intralot calls “general corporate and working capital purposes”, including acquisition plans and working towards the refinancing of “other indebtedness”.",
+      "Bally’s Intralot carries significant debt. As outlined in its latest financial statement, the company had total debt of €1.75bn (£1.49bn) and adjusted net debt of €1.49bn as of 31 March 2026.",
+      "Some of the company’s debt stems from its initial formation in July last year when Greek lottery tech company Intralot acquired the Bally’s International Interactive division from US giant Bally’s Corporation.",
+      "Bally’s subsequently became a stakeholder in the combined entity, and Robeson Reeves , Bally’s Corporation’s Chief Executive Officer, took on the same leadership role at the newly formed Bally’s Intralot in November 2025."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/court-rules-that-ohio-and-tennessee-can-enforce-gambling-laws-on-kalshi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/court-rules-that-ohio-and-tennessee-can-enforce-gambling-laws-on-kalshi-2026/data.json",
+  "title": "Court rules that Ohio and Tennessee can enforce gambling laws on Kalshi — CryptoCasinoMedia",
+  "description": "The court found Kalshi’s sports contracts don’t qualify as swaps, and said the CEA wouldn’t block state enforcement.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/f1fdad56-f701-4055-98f8-79d67bf365a0.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/court-rules-that-ohio-and-tennessee-can-enforce-gambling-laws-on-kalshi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Court rules that Ohio and Tennessee can enforce gambling laws on Kalshi",
+        "description": "The court found Kalshi’s sports contracts don’t qualify as swaps, and said the CEA wouldn’t block state enforcement.",
+        "datePublished": "2026-09-28T13:45:44Z",
+        "dateModified": "2026-09-28T13:45:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/court-rules-that-ohio-and-tennessee-can-enforce-gambling-laws-on-kalshi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/f1fdad56-f701-4055-98f8-79d67bf365a0.jpg?v=3",
+          "caption": "Court rules that Ohio and Tennessee can enforce gambling laws on Kalshi",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The court found Kalshi’s sports contracts don’t qualify as swaps, and said the CEA wouldn’t block state enforcement. U.S.- The US Sixth Circuit Court of Appeals has ruled that Ohio and Tennessee can enforce their gambling laws against Kalshi’s sports event contracts, rejecting the company’s argument that the products fall exclusively under federal oversight. The decision, issued on September 25, found that the Commodity Exchange Act (CEA) does not prevent the two states from applying their gambling regulations. Kalshi had argued that its products were swaps regulated exclusively by the Commodity Futures Trading Commission (CFTC), meaning state gambling laws could not apply. However, Circuit Judge Julia Smith Gibbons rejected that argument and ruled that Kalshi had not demonstrated that its sports contracts meet the CEA’s definition of a swap because they are not linked to events with the type of financial, economic or commercial consequences contemplated by the law. As for federal preemption, the court said that even if Kalshi’s contracts were considered swaps, the CEA would not prevent Ohio or Tennessee from enforcing their gambling laws against the company. Several cases have gone against Kalshi recently. The US Court of Appeals for the Ninth Circuit ruled in favour of the Blue Lake Rancheria Indians and the Chicken Ranch Rancheria of the Me-Wuk Indians in their legal dispute with Kalshi and Robinhood, stating that the tribes had valid grounds to argue that the company’s sports-event contracts could violate their rights under federal law when offered on tribal lands. Meanwhile, in Iowa, District Judge Stephen Locher rejected KalshiEX LLC’s request for a preliminary injunction that would have prevented the state from enforcing its gambling laws against the prediction market operator. The US District Court for the Southern District of Iowa found that Kalshi was unlikely to succeed in its argument that the Commodity Exchange Act (CEA) overrides Iowa’s gambling laws regarding contracts tied to sporting events.",
+        "dateline": "2026-09-28 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The court found Kalshi’s sports contracts don’t qualify as swaps, and said the CEA wouldn’t block state enforcement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S.- The US Sixth Circuit Court of Appeals has ruled that Ohio and Tennessee can enforce their gambling laws against Kalshi’s sports event contracts, rejecting the company’s argument that the products fall exclusively under federal oversight. The decision, issued on September 25, found that the Commodity Exchange Act (CEA) does not prevent the two states from applying their gambling regulations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Court rules that Ohio and Tennessee can enforce gambling laws on Kalshi",
+            "item": "https://cryptocasinomedia.com/press-releases/court-rules-that-ohio-and-tennessee-can-enforce-gambling-laws-on-kalshi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-19217940",
+    "slug": "court-rules-that-ohio-and-tennessee-can-enforce-gambling-laws-on-kalshi-2026",
+    "title": "Court rules that Ohio and Tennessee can enforce gambling laws on Kalshi",
+    "publishedAt": "2026-09-28T13:45:44Z",
+    "modifiedAt": "2026-09-28T13:45:44Z",
+    "dateline": "2026-09-28 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/kalshi-sixth-circuit-ohio-tennessee",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/f1fdad56-f701-4055-98f8-79d67bf365a0.jpg?v=3",
+    "excerpt": "The court found Kalshi’s sports contracts don’t qualify as swaps, and said the CEA wouldn’t block state enforcement.",
+    "lede": "The court found Kalshi’s sports contracts don’t qualify as swaps, and said the CEA wouldn’t block state enforcement.",
+    "body": [
+      "The court found Kalshi’s sports contracts don’t qualify as swaps, and said the CEA wouldn’t block state enforcement.",
+      "U.S.- The US Sixth Circuit Court of Appeals has ruled that Ohio and Tennessee can enforce their gambling laws against Kalshi’s sports event contracts, rejecting the company’s argument that the products fall exclusively under federal oversight. The decision, issued on September 25, found that the Commodity Exchange Act (CEA) does not prevent the two states from applying their gambling regulations.",
+      "Kalshi had argued that its products were swaps regulated exclusively by the Commodity Futures Trading Commission (CFTC), meaning state gambling laws could not apply. However, Circuit Judge Julia Smith Gibbons rejected that argument and ruled that Kalshi had not demonstrated that its sports contracts meet the CEA’s definition of a swap because they are not linked to events with the type of financial, economic or commercial consequences contemplated by the law.",
+      "As for federal preemption, the court said that even if Kalshi’s contracts were considered swaps, the CEA would not prevent Ohio or Tennessee from enforcing their gambling laws against the company.",
+      "Several cases have gone against Kalshi recently. The US Court of Appeals for the Ninth Circuit ruled in favour of the Blue Lake Rancheria Indians and the Chicken Ranch Rancheria of the Me-Wuk Indians in their legal dispute with Kalshi and Robinhood, stating that the tribes had valid grounds to argue that the company’s sports-event contracts could violate their rights under federal law when offered on tribal lands.",
+      "Meanwhile, in Iowa, District Judge Stephen Locher rejected KalshiEX LLC’s request for a preliminary injunction that would have prevented the state from enforcing its gambling laws against the prediction market operator. The US District Court for the Southern District of Iowa found that Kalshi was unlikely to succeed in its argument that the Commodity Exchange Act (CEA) overrides Iowa’s gambling laws regarding contracts tied to sporting events."
+    ]
+  }
+}

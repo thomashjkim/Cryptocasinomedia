@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/florida-reminds-residents-not-all-bingo-is-legal-after-raid-seizes-60-machines-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-reminds-residents-not-all-bingo-is-legal-after-raid-seizes-60-machines-2026/data.json",
+  "title": "Florida Reminds Residents ‘Not All Bingo is Legal’ After Raid Seizes 60 Machines From Cape Coral Venue — CryptoCasinoMedia",
+  "description": "A raid in Florida has seized 60 illegal slot machines from Uptown Bingo in Cape Coral, a venue “posing as a legal bingo establishment.” State authorities announced the enforcement action while reminding residents that “not all bingo is legal.” The Florida Gami",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2025/08/cape-coral-florida-highway.jpg.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/florida-reminds-residents-not-all-bingo-is-legal-after-raid-seizes-60-machines-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Florida Reminds Residents ‘Not All Bingo is Legal’ After Raid Seizes 60 Machines From Cape Coral Venue",
+        "description": "A raid in Florida has seized 60 illegal slot machines from Uptown Bingo in Cape Coral, a venue “posing as a legal bingo establishment.” State authorities announced the enforcement action while reminding residents that “not all bingo is legal.” The Florida Gami",
+        "datePublished": "2026-08-18T13:41:21Z",
+        "dateModified": "2026-08-18T13:41:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/florida-reminds-residents-not-all-bingo-is-legal-after-raid-seizes-60-machines-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2025/08/cape-coral-florida-highway.jpg.jpg?v=3",
+          "caption": "Florida Reminds Residents ‘Not All Bingo is Legal’ After Raid Seizes 60 Machines From Cape Coral Venue",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A raid in Florida has seized 60 illegal slot machines from Uptown Bingo in Cape Coral, a venue “posing as a legal bingo establishment.” State authorities announced the enforcement action while reminding residents that “not all bingo is legal.” The Florida Gaming Control Commission (FGCC) carried out the raid in collaboration with the Cape Coral Police Department. The enforcement, known as Operation Going Downtown , took place at Uptown Bingo, a venue on Santa Barbara Boulevard. The business is now listed as permanently closed on Google. “Bingo is fun, and the FGCC supports lawful play,” said FGCC Commissioner Peter Cuderman in a press release . “Unfortunately, criminals prey on Floridians by using a bingo theme on slot machines and falsely claiming these games are legal.” Floridians aged 18 or older may legally play bingo, including instant bingo, when the game is played using paper cards. Uptown Bingo’s website says it offers both paper and electronic bingo. Florida law strictly prohibits the play of bingo and instant bingo on electronic devices that display games of chance. Additionally, only certain organizations may offer traditional bingo in Florida, including: charitable, nonprofit, and veterans’ organizations, as well as certain residential communities and groups.",
+        "dateline": "2026-08-18 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Florida",
+            "sameAs": "https://en.wikipedia.org/wiki/Florida"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A raid in Florida has seized 60 illegal slot machines from Uptown Bingo in Cape Coral, a venue “posing as a legal bingo establishment.”"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "State authorities announced the enforcement action while reminding residents that “not all bingo is legal.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Florida Reminds Residents ‘Not All Bingo is Legal’ After Raid Seizes 60 Machines From Cape Coral Venue",
+            "item": "https://cryptocasinomedia.com/press-releases/florida-reminds-residents-not-all-bingo-is-legal-after-raid-seizes-60-machines-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-32435853",
+    "slug": "florida-reminds-residents-not-all-bingo-is-legal-after-raid-seizes-60-machines-2026",
+    "title": "Florida Reminds Residents ‘Not All Bingo is Legal’ After Raid Seizes 60 Machines From Cape Coral Venue",
+    "publishedAt": "2026-08-18T13:41:21Z",
+    "modifiedAt": "2026-08-18T13:41:21Z",
+    "dateline": "2026-08-18 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/18/florida-reminds-residents-not-all-bingo-is-legal-after-raid-seizes-60-machines-from-cape-coral-venue/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2025/08/cape-coral-florida-highway.jpg.jpg?v=3",
+    "excerpt": "A raid in Florida has seized 60 illegal slot machines from Uptown Bingo in Cape Coral, a venue “posing as a legal bingo establishment.” State authorities announced the enforcement action while reminding residents that “not all bingo is legal.” The Florida Gami",
+    "lede": "A raid in Florida has seized 60 illegal slot machines from Uptown Bingo in Cape Coral, a venue “posing as a legal bingo establishment.”",
+    "body": [
+      "A raid in Florida has seized 60 illegal slot machines from Uptown Bingo in Cape Coral, a venue “posing as a legal bingo establishment.”",
+      "State authorities announced the enforcement action while reminding residents that “not all bingo is legal.”",
+      "The Florida Gaming Control Commission (FGCC) carried out the raid in collaboration with the Cape Coral Police Department. The enforcement, known as Operation Going Downtown , took place at Uptown Bingo, a venue on Santa Barbara Boulevard. The business is now listed as permanently closed on Google.",
+      "“Bingo is fun, and the FGCC supports lawful play,” said FGCC Commissioner Peter Cuderman in a press release . “Unfortunately, criminals prey on Floridians by using a bingo theme on slot machines and falsely claiming these games are legal.”",
+      "Floridians aged 18 or older may legally play bingo, including instant bingo, when the game is played using paper cards. Uptown Bingo’s website says it offers both paper and electronic bingo.",
+      "Florida law strictly prohibits the play of bingo and instant bingo on electronic devices that display games of chance. Additionally, only certain organizations may offer traditional bingo in Florida, including: charitable, nonprofit, and veterans’ organizations, as well as certain residential communities and groups."
+    ]
+  }
+}

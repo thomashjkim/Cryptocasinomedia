@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/california-native-scott-brannon-sentenced-for-operating-illegal-gambling-busin-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/california-native-scott-brannon-sentenced-for-operating-illegal-gambling-busin-2026/data.json",
+  "title": "California Native Scott Brannon Sentenced for Operating Illegal Gambling Business in Costa Rica, Forfeits $25M — CryptoCasinoMedia",
+  "description": "Michael Lawrence Brannon Hutson, widely known as Scott Brannon, has been sentenced after pleading guilty to operating an illegal gambling business in Costa Rica. A judge in Texas sentenced Brannon to one year of probation, with the first six months to be serve",
+  "type": "article",
+  "image": "https://casinobeats.com/wp-content/uploads/2026/08/Costa-Rica.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/california-native-scott-brannon-sentenced-for-operating-illegal-gambling-busin-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "California Native Scott Brannon Sentenced for Operating Illegal Gambling Business in Costa Rica, Forfeits $25M",
+        "description": "Michael Lawrence Brannon Hutson, widely known as Scott Brannon, has been sentenced after pleading guilty to operating an illegal gambling business in Costa Rica. A judge in Texas sentenced Brannon to one year of probation, with the first six months to be serve",
+        "datePublished": "2026-08-07T16:33:54Z",
+        "dateModified": "2026-08-07T16:33:54Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/california-native-scott-brannon-sentenced-for-operating-illegal-gambling-busin-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://casinobeats.com/wp-content/uploads/2026/08/Costa-Rica.jpg?v=3",
+          "caption": "California Native Scott Brannon Sentenced for Operating Illegal Gambling Business in Costa Rica, Forfeits $25M",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Michael Lawrence Brannon Hutson , widely known as Scott Brannon , has been sentenced after pleading guilty to operating an illegal gambling business in Costa Rica . A judge in Texas sentenced Brannon to one year of probation, with the first six months to be served under home confinement. Brannon also agreed to forfeit $25 million , which he acknowledged as proceeds from the gambling operation. According to court documents, Brannon agreed to plead guilty to one count of operating an illegal gambling business in February this year. He allegedly operated the gambling platform Tradewinds between 2013 and 2021, along with several others. Costa Rican authorities first launched an investigation into Brannon and his business partner, David Patey , in 2015. At the time, Patey served as the president of one of the biggest soccer teams in the country, Club Sport Herediano . Emilia Navas , interim district attorney, said the two men were suspected of running extensive illegal businesses, including drug trafficking and money laundering. In 2018, Navas revealed Costa Rican authorities had opened a case in 2015. “The crimes Hutson and Patey are being investigated for include money laundering and drug trafficking. There are other people involved in this investigation. The purchase of gas stations acquired in the Zona Norte (North Zone of Costa Rica) are also being investigated; this is a complex case; these type of crimes, due to the type of proof we need to search for are generally slow”, Navas told local news .",
+        "dateline": "2026-08-07 / CasinoBeats",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CasinoBeats introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Michael Lawrence Brannon Hutson , widely known as Scott Brannon , has been sentenced after pleading guilty to operating an illegal gambling business in Costa Rica ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A judge in Texas sentenced Brannon to one year of probation, with the first six months to be served under home confinement. Brannon also agreed to forfeit $25 million , which he acknowledged as proceeds from the gambling operation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "California Native Scott Brannon Sentenced for Operating Illegal Gambling Business in Costa Rica, Forfeits $25M",
+            "item": "https://cryptocasinomedia.com/press-releases/california-native-scott-brannon-sentenced-for-operating-illegal-gambling-busin-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-55632424",
+    "slug": "california-native-scott-brannon-sentenced-for-operating-illegal-gambling-busin-2026",
+    "title": "California Native Scott Brannon Sentenced for Operating Illegal Gambling Business in Costa Rica, Forfeits $25M",
+    "publishedAt": "2026-08-07T16:33:54Z",
+    "modifiedAt": "2026-08-07T16:33:54Z",
+    "dateline": "2026-08-07 / CasinoBeats",
+    "company": "CasinoBeats",
+    "sourceName": "CasinoBeats",
+    "sourceUrl": "https://casinobeats.com/2026/08/07/california-native-scott-brannon-sentenced-for-operating-illegal-gambling-business-in-costa-rica-forfeits-25m/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/08/Costa-Rica.jpg?v=3",
+    "excerpt": "Michael Lawrence Brannon Hutson, widely known as Scott Brannon, has been sentenced after pleading guilty to operating an illegal gambling business in Costa Rica. A judge in Texas sentenced Brannon to one year of probation, with the first six months to be serve",
+    "lede": "Michael Lawrence Brannon Hutson , widely known as Scott Brannon , has been sentenced after pleading guilty to operating an illegal gambling business in Costa Rica .",
+    "body": [
+      "Michael Lawrence Brannon Hutson , widely known as Scott Brannon , has been sentenced after pleading guilty to operating an illegal gambling business in Costa Rica .",
+      "A judge in Texas sentenced Brannon to one year of probation, with the first six months to be served under home confinement. Brannon also agreed to forfeit $25 million , which he acknowledged as proceeds from the gambling operation.",
+      "According to court documents, Brannon agreed to plead guilty to one count of operating an illegal gambling business in February this year. He allegedly operated the gambling platform Tradewinds between 2013 and 2021, along with several others.",
+      "Costa Rican authorities first launched an investigation into Brannon and his business partner, David Patey , in 2015. At the time, Patey served as the president of one of the biggest soccer teams in the country, Club Sport Herediano .",
+      "Emilia Navas , interim district attorney, said the two men were suspected of running extensive illegal businesses, including drug trafficking and money laundering. In 2018, Navas revealed Costa Rican authorities had opened a case in 2015.",
+      "“The crimes Hutson and Patey are being investigated for include money laundering and drug trafficking. There are other people involved in this investigation. The purchase of gas stations acquired in the Zona Norte (North Zone of Costa Rica) are also being investigated; this is a complex case; these type of crimes, due to the type of proof we need to search for are generally slow”, Navas told local news ."
+    ]
+  }
+}

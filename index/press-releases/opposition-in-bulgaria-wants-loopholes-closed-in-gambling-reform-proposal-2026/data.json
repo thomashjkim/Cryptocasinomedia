@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/opposition-in-bulgaria-wants-loopholes-closed-in-gambling-reform-proposal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/opposition-in-bulgaria-wants-loopholes-closed-in-gambling-reform-proposal-2026/data.json",
+  "title": "Opposition in Bulgaria wants ‘loopholes’ closed in gambling reform proposal — CryptoCasinoMedia",
+  "description": "Assen Vassilev, Chairman of Bulgaria’s opposition party We Continue the Change (PP), has called for changes in the latest proposal to reform Bulgaria’s Gambling Act, warning that several “loopholes” could undermine its intended purpose of limiting gambling adv",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Vassilev.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/opposition-in-bulgaria-wants-loopholes-closed-in-gambling-reform-proposal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Opposition in Bulgaria wants ‘loopholes’ closed in gambling reform proposal",
+        "description": "Assen Vassilev, Chairman of Bulgaria’s opposition party We Continue the Change (PP), has called for changes in the latest proposal to reform Bulgaria’s Gambling Act, warning that several “loopholes” could undermine its intended purpose of limiting gambling adv",
+        "datePublished": "2026-09-30T08:38:27Z",
+        "dateModified": "2026-09-30T08:38:27Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/opposition-in-bulgaria-wants-loopholes-closed-in-gambling-reform-proposal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Vassilev.jpg?v=3",
+          "caption": "Opposition in Bulgaria wants ‘loopholes’ closed in gambling reform proposal",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Assen Vassilev , Chairman of Bulgaria’s opposition party We Continue the Change (PP), has called for changes in the latest proposal to reform Bulgaria’s Gambling Act, warning that several “loopholes” could undermine its intended purpose of limiting gambling advertising. On 23 September, Prime Minister Rumen Radev and his cabinet published a draft proposal to reform Bulgaria’s gambling sector through a package of comprehensive changes, including a near-total ban on gambling marketing . The restrictions, open for public consultation until 23 October, propose a full ban of affiliates and the promotion of gambling trademarks across all types of communication channels, among other measures. Where Vassilev saw room for improvement was the exact wording to describe what gambling trademarks constitute. He urged the definition to be broadened to include any brand that is associated with, or strongly resembles that of a gambling operator. As an example, the PP Chairman referenced a hypothetical scenario in which efbet , one of the prominent licensed gambling providers in Bulgaria, could instead market a brand such as ‘ efbetnews ’. This practice has emerged across European jurisdictions with broad restrictions on gambling marketing, with Belgium and Italy being two of the most prominent examples.",
+        "dateline": "2026-09-30 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Assen Vassilev , Chairman of Bulgaria’s opposition party We Continue the Change (PP), has called for changes in the latest proposal to reform Bulgaria’s Gambling Act, warning that several “loopholes” could undermine its intended purpose of limiting gambling advertising."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On 23 September, Prime Minister Rumen Radev and his cabinet published a draft proposal to reform Bulgaria’s gambling sector through a package of comprehensive changes, including a near-total ban on gambling marketing ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Opposition in Bulgaria wants ‘loopholes’ closed in gambling reform proposal",
+            "item": "https://cryptocasinomedia.com/press-releases/opposition-in-bulgaria-wants-loopholes-closed-in-gambling-reform-proposal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97832516",
+    "slug": "opposition-in-bulgaria-wants-loopholes-closed-in-gambling-reform-proposal-2026",
+    "title": "Opposition in Bulgaria wants ‘loopholes’ closed in gambling reform proposal",
+    "publishedAt": "2026-09-30T08:38:27Z",
+    "modifiedAt": "2026-09-30T08:38:27Z",
+    "dateline": "2026-09-30 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/09/30/bulgaria-gambling-marketing/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Vassilev.jpg?v=3",
+    "excerpt": "Assen Vassilev, Chairman of Bulgaria’s opposition party We Continue the Change (PP), has called for changes in the latest proposal to reform Bulgaria’s Gambling Act, warning that several “loopholes” could undermine its intended purpose of limiting gambling adv",
+    "lede": "Assen Vassilev , Chairman of Bulgaria’s opposition party We Continue the Change (PP), has called for changes in the latest proposal to reform Bulgaria’s Gambling Act, warning that several “loopholes” could undermine its intended purpose of limiting gambling advertising.",
+    "body": [
+      "Assen Vassilev , Chairman of Bulgaria’s opposition party We Continue the Change (PP), has called for changes in the latest proposal to reform Bulgaria’s Gambling Act, warning that several “loopholes” could undermine its intended purpose of limiting gambling advertising.",
+      "On 23 September, Prime Minister Rumen Radev and his cabinet published a draft proposal to reform Bulgaria’s gambling sector through a package of comprehensive changes, including a near-total ban on gambling marketing .",
+      "The restrictions, open for public consultation until 23 October, propose a full ban of affiliates and the promotion of gambling trademarks across all types of communication channels, among other measures.",
+      "Where Vassilev saw room for improvement was the exact wording to describe what gambling trademarks constitute. He urged the definition to be broadened to include any brand that is associated with, or strongly resembles that of a gambling operator.",
+      "As an example, the PP Chairman referenced a hypothetical scenario in which efbet , one of the prominent licensed gambling providers in Bulgaria, could instead market a brand such as ‘ efbetnews ’.",
+      "This practice has emerged across European jurisdictions with broad restrictions on gambling marketing, with Belgium and Italy being two of the most prominent examples."
+    ]
+  }
+}

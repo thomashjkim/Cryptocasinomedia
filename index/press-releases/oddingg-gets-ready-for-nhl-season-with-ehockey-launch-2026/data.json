@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/data.json",
+  "title": "Oddin.gg gets ready for NHL season with eHockey launch — CryptoCasinoMedia",
+  "description": "Czech betting content firm Oddin.gg is getting ready for the start of the National Hockey League (NHL) season with the launch of a new product. The Prague-based company has launched eHockey, a round-the-clock, head-to-head ice hockey product encompassing 1,600",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/an-NHL-puck.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Oddin.gg gets ready for NHL season with eHockey launch",
+        "description": "Czech betting content firm Oddin.gg is getting ready for the start of the National Hockey League (NHL) season with the launch of a new product. The Prague-based company has launched eHockey, a round-the-clock, head-to-head ice hockey product encompassing 1,600",
+        "datePublished": "2026-10-06T16:02:02Z",
+        "dateModified": "2026-10-06T16:02:02Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/an-NHL-puck.jpg?v=3",
+          "caption": "Oddin.gg gets ready for NHL season with eHockey launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Czech betting content firm Oddin.gg is getting ready for the start of the National Hockey League (NHL) season with the launch of a new product. The Prague-based company has launched eHockey, a round-the-clock, head-to-head ice hockey product encompassing 1,600 studio-produced matches a month. As is with other Oddin.gg products, eHockey is built with fast-paced betting content in mind, with matches made short, frequent, and played by real people in a studio. Betting opportunities are provided by trading and risk management services from Oddin.gg’s in-house team. The same format will be rolled out for the eFootball (NFL) and eBasketball (NBA). “Every one of these titles adds a few thousand matches a month, and that is the point,” said Marek Suchar, Co-Founder and Managing Director of Oddin.gg. “Operators aren’t short of content on a Champions League night. “They’re short of it on a Monday afternoon, and that’s where a sportsbook’s engagement numbers are decided. We’re building a catalog that makes those hours worth opening the app for, wherever the operator is.”",
+        "dateline": "2026-10-06 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Czech betting content firm Oddin.gg is getting ready for the start of the National Hockey League (NHL) season with the launch of a new product."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Prague-based company has launched eHockey, a round-the-clock, head-to-head ice hockey product encompassing 1,600 studio-produced matches a month."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Oddin.gg gets ready for NHL season with eHockey launch",
+            "item": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-74366927",
+    "slug": "oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026",
+    "title": "Oddin.gg gets ready for NHL season with eHockey launch",
+    "publishedAt": "2026-10-06T16:02:02Z",
+    "modifiedAt": "2026-10-06T16:02:02Z",
+    "dateline": "2026-10-06 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/esports-fantasy/2026/10/06/oddin-gg-nhl-product/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/an-NHL-puck.jpg?v=3",
+    "excerpt": "Czech betting content firm Oddin.gg is getting ready for the start of the National Hockey League (NHL) season with the launch of a new product. The Prague-based company has launched eHockey, a round-the-clock, head-to-head ice hockey product encompassing 1,600",
+    "lede": "Czech betting content firm Oddin.gg is getting ready for the start of the National Hockey League (NHL) season with the launch of a new product.",
+    "body": [
+      "Czech betting content firm Oddin.gg is getting ready for the start of the National Hockey League (NHL) season with the launch of a new product.",
+      "The Prague-based company has launched eHockey, a round-the-clock, head-to-head ice hockey product encompassing 1,600 studio-produced matches a month.",
+      "As is with other Oddin.gg products, eHockey is built with fast-paced betting content in mind, with matches made short, frequent, and played by real people in a studio.",
+      "Betting opportunities are provided by trading and risk management services from Oddin.gg’s in-house team. The same format will be rolled out for the eFootball (NFL) and eBasketball (NBA).",
+      "“Every one of these titles adds a few thousand matches a month, and that is the point,” said Marek Suchar, Co-Founder and Managing Director of Oddin.gg. “Operators aren’t short of content on a Champions League night.",
+      "“They’re short of it on a Monday afternoon, and that’s where a sportsbook’s engagement numbers are decided. We’re building a catalog that makes those hours worth opening the app for, wherever the operator is.”"
+    ]
+  }
+}

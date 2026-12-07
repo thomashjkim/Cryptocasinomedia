@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/after-caesars-deal-dillers-mgm-bid-is-latest-bullish-bet-on-the-future-of-las-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/after-caesars-deal-dillers-mgm-bid-is-latest-bullish-bet-on-the-future-of-las-2026/data.json",
+  "title": "After Caesars deal, Diller’s MGM bid is latest bullish bet on the future of Las Vegas — CryptoCasinoMedia",
+  "description": "Two of Las Vegas’ biggest casino players could change hands at the same time now that media mogul Barry Diller has tendered a buyout offer of MGM Resorts.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2023/10/BetMGM-on-the-Luxor--scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/after-caesars-deal-dillers-mgm-bid-is-latest-bullish-bet-on-the-future-of-las-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "After Caesars deal, Diller’s MGM bid is latest bullish bet on the future of Las Vegas",
+        "description": "Two of Las Vegas’ biggest casino players could change hands at the same time now that media mogul Barry Diller has tendered a buyout offer of MGM Resorts.",
+        "datePublished": "2026-06-03T01:12:12Z",
+        "dateModified": "2026-06-03T01:12:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/after-caesars-deal-dillers-mgm-bid-is-latest-bullish-bet-on-the-future-of-las-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2023/10/BetMGM-on-the-Luxor--scaled.jpg?v=3",
+          "caption": "After Caesars deal, Diller’s MGM bid is latest bullish bet on the future of Las Vegas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "It has been a fast-and-furious stretch for the Las Vegas casino industry, with the sale of Caesars Entertainment and a takeover offer of MGM Resorts landing within days of each other. After a lacklustre 2025, the quick timing of the two announcements is perhaps an indication that investors are more bullish than ever on the market despite persistent headwinds. Rumoured for months, the sale and take-private of Caesars by Tilman Fertitta is hardly surprising. Valued at $17.6 billion when factoring in assumed debt, Caesars has sunk to around its lowest levels in five years. But an unsolicited takeover offer from MGM’s largest shareholder, Barry Diller, on Monday was largely unforeseen, although industry insiders had told iGB for years that Diller was waiting for the right opportunity to move on the Strip giant. Diller’s People Inc, formerly IAC, announced it had offered MGM $48.30 per share for the 74% of shares it doesn’t already own, valuing the business at about $18 billion. MGM quickly confirmed receipt of the offer without committing to any timelines or next steps. Diller began investing in MGM in 2020 and has grown the stake since because he “believed it represented a rare kind of business: one with real world assets that AI cannot easily replicate or disintermediate exceptional digital growth opportunities,” according to a statement released on Monday. “We continue to believe the market materially undervalues the power and durability of MGM’s assets,” Diller continued. “We believe MGM’s management team is superb, and that there is a compelling opportunity to support MGM’s next phase of growth and help unlock its full value.” Caesars and MGM share some similarities that Fertitta and now Diller seem to be in positions to capitalise on. Both companies’ share prices had mostly languished over the past year or so, influenced heavily by struggles in Las Vegas.",
+        "dateline": "2026-06-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It has been a fast-and-furious stretch for the Las Vegas casino industry, with the sale of Caesars Entertainment and a takeover offer of MGM Resorts landing within days of each other. After a lacklustre 2025, the quick timing of the two announcements is perhaps an indication that investors are more bullish than ever on the market despite persistent headwinds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rumoured for months, the sale and take-private of Caesars by Tilman Fertitta is hardly surprising. Valued at $17.6 billion when factoring in assumed debt, Caesars has sunk to around its lowest levels in five years. But an unsolicited takeover offer from MGM’s largest shareholder, Barry Diller, on Monday was largely unforeseen, although industry insiders had told iGB for years that Diller was waiting for the right opportunity to move on the Strip giant."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "After Caesars deal, Diller’s MGM bid is latest bullish bet on the future of Las Vegas",
+            "item": "https://cryptocasinomedia.com/press-releases/after-caesars-deal-dillers-mgm-bid-is-latest-bullish-bet-on-the-future-of-las-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-70163681",
+    "slug": "after-caesars-deal-dillers-mgm-bid-is-latest-bullish-bet-on-the-future-of-las-2026",
+    "title": "After Caesars deal, Diller’s MGM bid is latest bullish bet on the future of Las Vegas",
+    "publishedAt": "2026-06-03T01:12:12Z",
+    "modifiedAt": "2026-06-03T01:12:12Z",
+    "dateline": "2026-06-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/ma/barry-diller-mgm-bid/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2023/10/BetMGM-on-the-Luxor--scaled.jpg?v=3",
+    "excerpt": "Two of Las Vegas’ biggest casino players could change hands at the same time now that media mogul Barry Diller has tendered a buyout offer of MGM Resorts.",
+    "lede": "It has been a fast-and-furious stretch for the Las Vegas casino industry, with the sale of Caesars Entertainment and a takeover offer of MGM Resorts landing within days of each other. After a lacklustre 2025, the quick timing of the two announcements is perhaps an indication that investors are more bullish than ever on the market despite persistent headwinds.",
+    "body": [
+      "It has been a fast-and-furious stretch for the Las Vegas casino industry, with the sale of Caesars Entertainment and a takeover offer of MGM Resorts landing within days of each other. After a lacklustre 2025, the quick timing of the two announcements is perhaps an indication that investors are more bullish than ever on the market despite persistent headwinds.",
+      "Rumoured for months, the sale and take-private of Caesars by Tilman Fertitta is hardly surprising. Valued at $17.6 billion when factoring in assumed debt, Caesars has sunk to around its lowest levels in five years. But an unsolicited takeover offer from MGM’s largest shareholder, Barry Diller, on Monday was largely unforeseen, although industry insiders had told iGB for years that Diller was waiting for the right opportunity to move on the Strip giant.",
+      "Diller’s People Inc, formerly IAC, announced it had offered MGM $48.30 per share for the 74% of shares it doesn’t already own, valuing the business at about $18 billion. MGM quickly confirmed receipt of the offer without committing to any timelines or next steps.",
+      "Diller began investing in MGM in 2020 and has grown the stake since because he “believed it represented a rare kind of business: one with real world assets that AI cannot easily replicate or disintermediate exceptional digital growth opportunities,” according to a statement released on Monday.",
+      "“We continue to believe the market materially undervalues the power and durability of MGM’s assets,” Diller continued. “We believe MGM’s management team is superb, and that there is a compelling opportunity to support MGM’s next phase of growth and help unlock its full value.”",
+      "Caesars and MGM share some similarities that Fertitta and now Diller seem to be in positions to capitalise on. Both companies’ share prices had mostly languished over the past year or so, influenced heavily by struggles in Las Vegas."
+    ]
+  }
+}

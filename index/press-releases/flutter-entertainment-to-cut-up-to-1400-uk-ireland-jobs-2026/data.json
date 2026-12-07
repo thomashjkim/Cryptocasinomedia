@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/data.json",
+  "title": "Flutter Entertainment to cut up to 1,400 UK & Ireland jobs — CryptoCasinoMedia",
+  "description": "Flutter Entertainment will make mass redundancies in its UK & Ireland operations as tax burdens continue to weigh heavily on the biggest gambling business on these shores. The company will cut up to 1,400 jobs across a number of locations including Leeds and D",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Flutter-Entertainment.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter Entertainment to cut up to 1,400 UK & Ireland jobs",
+        "description": "Flutter Entertainment will make mass redundancies in its UK & Ireland operations as tax burdens continue to weigh heavily on the biggest gambling business on these shores. The company will cut up to 1,400 jobs across a number of locations including Leeds and D",
+        "datePublished": "2026-10-20T16:43:31Z",
+        "dateModified": "2026-10-20T16:43:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Flutter-Entertainment.jpg?v=3",
+          "caption": "Flutter Entertainment to cut up to 1,400 UK & Ireland jobs",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Flutter Entertainment will make mass redundancies in its UK & Ireland operations as tax burdens continue to weigh heavily on the biggest gambling business on these shores. The company will cut up to 1,400 jobs across a number of locations including Leeds and Dublin, as well as UK & Ireland staff at Flutter hubs including Porto, Portugal and Cluj-Napoca, Romania. It currently employs around 9,000 UK & Ireland staff. Betfair Romania Development confirmed on LinkedIn that around 300 UK&I workers in Cluj-Napoca are set to be affected. This has been attributed to “the significant increase in UK gaming taxation announced in last year’s Autumn Budget by the UK Government”. Remote Gaming Duty (RGD) rose from 21%-40% in April 2026, and General Betting Duty (GBD) will increase from 15%-25% in April 2027. The industry is also awaiting a likely rise in Machine Games Duty (MGD) to 40%, which would add further pressure on Flutter’s UK operations.",
+        "dateline": "2026-10-20 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Flutter Entertainment",
+            "sameAs": "https://www.flutter.com/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter Entertainment will make mass redundancies in its UK & Ireland operations as tax burdens continue to weigh heavily on the biggest gambling business on these shores."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company will cut up to 1,400 jobs across a number of locations including Leeds and Dublin, as well as UK & Ireland staff at Flutter hubs including Porto, Portugal and Cluj-Napoca, Romania. It currently employs around 9,000 UK & Ireland staff."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter Entertainment to cut up to 1,400 UK & Ireland jobs",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-57871541",
+    "slug": "flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026",
+    "title": "Flutter Entertainment to cut up to 1,400 UK & Ireland jobs",
+    "publishedAt": "2026-10-20T16:43:31Z",
+    "modifiedAt": "2026-10-20T16:43:31Z",
+    "dateline": "2026-10-20 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/20/flutter-cuts-1400-uki-jobs/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Flutter-Entertainment.jpg?v=3",
+    "excerpt": "Flutter Entertainment will make mass redundancies in its UK & Ireland operations as tax burdens continue to weigh heavily on the biggest gambling business on these shores. The company will cut up to 1,400 jobs across a number of locations including Leeds and D",
+    "lede": "Flutter Entertainment will make mass redundancies in its UK & Ireland operations as tax burdens continue to weigh heavily on the biggest gambling business on these shores.",
+    "body": [
+      "Flutter Entertainment will make mass redundancies in its UK & Ireland operations as tax burdens continue to weigh heavily on the biggest gambling business on these shores.",
+      "The company will cut up to 1,400 jobs across a number of locations including Leeds and Dublin, as well as UK & Ireland staff at Flutter hubs including Porto, Portugal and Cluj-Napoca, Romania. It currently employs around 9,000 UK & Ireland staff.",
+      "Betfair Romania Development confirmed on LinkedIn that around 300 UK&I workers in Cluj-Napoca are set to be affected.",
+      "This has been attributed to “the significant increase in UK gaming taxation announced in last year’s Autumn Budget by the UK Government”.",
+      "Remote Gaming Duty (RGD) rose from 21%-40% in April 2026, and General Betting Duty (GBD) will increase from 15%-25% in April 2027.",
+      "The industry is also awaiting a likely rise in Machine Games Duty (MGD) to 40%, which would add further pressure on Flutter’s UK operations."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/data.json",
+  "title": "The Star Entertainment Group to pay AU$260 million penalty — CryptoCasinoMedia",
+  "description": "The case opened in 2022 and has also led to two former executive being guilty of breaching the Corporations Act 2001.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/04/star-brisbane-3cgm544-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Star Entertainment Group to pay AU$260 million penalty",
+        "description": "The case opened in 2022 and has also led to two former executive being guilty of breaching the Corporations Act 2001.",
+        "datePublished": "2026-10-28T11:10:17Z",
+        "dateModified": "2026-10-28T11:10:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/04/star-brisbane-3cgm544-scaled.jpg?v=3",
+          "caption": "The Star Entertainment Group to pay AU$260 million penalty",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Following lengthy civil proceedings The Federal Court has issued a landmark ruling against The Star Entertainment Group, imposing a penalty of AU$260 million ($182 million) for breaches of Australia’s anti‑money laundering and counter‑terrorism financing (AML/CTF) laws. The judgment, delivered by Justice Moore and published on Wednesday , follows extensive investigations and regulatory actions at both state and Commonwealth levels into the casino operator’s activities in Queensland and New South Wales. Justice Moore found The Star responsible for significant compliance failures, stating that the company “failed to maintain a compliant AML/CTF programme and failed to monitor customers to identify, mitigate and manage money laundering and terrorism financing risks”. According to the court, The Star’s breaches included inadequate verification of customer identity and sources of funds. It also found insufficient due diligence and ongoing monitoring of customer activities. The Star had also allowed transactions and cash deposits from third parties without recording their identities in addition to continued access to private gaming rooms despite observation of suspicious activity. These failings were found to hinder AUSTRAC and law enforcement’s ability to track illicit funds and disrupt criminal activity effectively.",
+        "dateline": "2026-10-28 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Following lengthy civil proceedings The Federal Court has issued a landmark ruling against The Star Entertainment Group, imposing a penalty of AU$260 million ($182 million) for breaches of Australia’s anti‑money laundering and counter‑terrorism financing (AML/CTF) laws."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The judgment, delivered by Justice Moore and published on Wednesday , follows extensive investigations and regulatory actions at both state and Commonwealth levels into the casino operator’s activities in Queensland and New South Wales."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Star Entertainment Group to pay AU$260 million penalty",
+            "item": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-93323120",
+    "slug": "the-star-entertainment-group-to-pay-au260-million-penalty-2026",
+    "title": "The Star Entertainment Group to pay AU$260 million penalty",
+    "publishedAt": "2026-10-28T11:10:17Z",
+    "modifiedAt": "2026-10-28T11:10:17Z",
+    "dateline": "2026-10-28 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/the-star-entertainment-group-pay-a260-million-penalty-civil-proceedings/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/04/star-brisbane-3cgm544-scaled.jpg?v=3",
+    "excerpt": "The case opened in 2022 and has also led to two former executive being guilty of breaching the Corporations Act 2001.",
+    "lede": "Following lengthy civil proceedings The Federal Court has issued a landmark ruling against The Star Entertainment Group, imposing a penalty of AU$260 million ($182 million) for breaches of Australia’s anti‑money laundering and counter‑terrorism financing (AML/CTF) laws.",
+    "body": [
+      "Following lengthy civil proceedings The Federal Court has issued a landmark ruling against The Star Entertainment Group, imposing a penalty of AU$260 million ($182 million) for breaches of Australia’s anti‑money laundering and counter‑terrorism financing (AML/CTF) laws.",
+      "The judgment, delivered by Justice Moore and published on Wednesday , follows extensive investigations and regulatory actions at both state and Commonwealth levels into the casino operator’s activities in Queensland and New South Wales.",
+      "Justice Moore found The Star responsible for significant compliance failures, stating that the company “failed to maintain a compliant AML/CTF programme and failed to monitor customers to identify, mitigate and manage money laundering and terrorism financing risks”.",
+      "According to the court, The Star’s breaches included inadequate verification of customer identity and sources of funds. It also found insufficient due diligence and ongoing monitoring of customer activities.",
+      "The Star had also allowed transactions and cash deposits from third parties without recording their identities in addition to continued access to private gaming rooms despite observation of suspicious activity.",
+      "These failings were found to hinder AUSTRAC and law enforcement’s ability to track illicit funds and disrupt criminal activity effectively."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/survey-shows-sports-betting-suffers-perception-issue-heres-what-it-misses-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/survey-shows-sports-betting-suffers-perception-issue-heres-what-it-misses-2026/data.json",
+  "title": "Survey Shows Sports Betting Suffers Perception Issue; Here’s What it Misses — CryptoCasinoMedia",
+  "description": "Regulated sportsbooks not to blame but still take a hit when new incidents are uncovered A recent survey about sports betting generated some attention earlier this week as it found that half of Utahns and Americans polled believe pro athletes “sometimes” or “o",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/sportsbook.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/survey-shows-sports-betting-suffers-perception-issue-heres-what-it-misses-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Survey Shows Sports Betting Suffers Perception Issue; Here’s What it Misses",
+        "description": "Regulated sportsbooks not to blame but still take a hit when new incidents are uncovered A recent survey about sports betting generated some attention earlier this week as it found that half of Utahns and Americans polled believe pro athletes “sometimes” or “o",
+        "datePublished": "2026-02-26T12:05:00Z",
+        "dateModified": "2026-02-26T12:05:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/survey-shows-sports-betting-suffers-perception-issue-heres-what-it-misses-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/sportsbook.jpg?v=3",
+          "caption": "Survey Shows Sports Betting Suffers Perception Issue; Here’s What it Misses",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Regulated sportsbooks not to blame but still take a hit when new incidents are uncovered A recent survey about sports betting generated some attention earlier this week as it found that half of Utahns and Americans polled believe pro athletes “sometimes” or “often” change how they perform in games to help bettors. Maybe that was meant to shock people and get them to read the story posted Monday by the Deseret News , a Salt Lake City-based news organization owned by the Church of Jesus Christ of Latter-day Saints. That finding was first mentioned in the second paragraph of the Deseret News’ article on the survey. The Deseret News commissioned the poll in conjunction with the Hinckley Institute of Politics at the University of Utah, and 12% of the 769 registered voters in the state thought athletes did it “often,” while 38% believed it happened “sometimes.” Of the 2,002 registered voters polled nationally, 11% said often, and 39% answered sometimes. Let’s get something clear before we go any further. Yes, some athletes have fixed games. Some athletes have fixed games since legalized sports betting became available in more states over the last eight years. However, some athletes did it beforehand, too, when people could only bet legally in Vegas. All the while, people have also been able to bet illegally either with a local bookie or online with an offshore sportsbook. Those won’t go away if legal sports betting ever does.",
+        "dateline": "2026-02-26 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Regulated sportsbooks not to blame but still take a hit when new incidents are uncovered"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A recent survey about sports betting generated some attention earlier this week as it found that half of Utahns and Americans polled believe pro athletes “sometimes” or “often” change how they perform in games to help bettors."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Survey Shows Sports Betting Suffers Perception Issue; Here’s What it Misses",
+            "item": "https://cryptocasinomedia.com/press-releases/survey-shows-sports-betting-suffers-perception-issue-heres-what-it-misses-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-25223319",
+    "slug": "survey-shows-sports-betting-suffers-perception-issue-heres-what-it-misses-2026",
+    "title": "Survey Shows Sports Betting Suffers Perception Issue; Here’s What it Misses",
+    "publishedAt": "2026-02-26T12:05:00Z",
+    "modifiedAt": "2026-02-26T12:05:00Z",
+    "dateline": "2026-02-26 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/114324/survey-shows-u-s-sports-betting-suffers-perception-issue-when-dealing-with-match-fixing",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/sportsbook.jpg?v=3",
+    "excerpt": "Regulated sportsbooks not to blame but still take a hit when new incidents are uncovered A recent survey about sports betting generated some attention earlier this week as it found that half of Utahns and Americans polled believe pro athletes “sometimes” or “o",
+    "lede": "Regulated sportsbooks not to blame but still take a hit when new incidents are uncovered",
+    "body": [
+      "Regulated sportsbooks not to blame but still take a hit when new incidents are uncovered",
+      "A recent survey about sports betting generated some attention earlier this week as it found that half of Utahns and Americans polled believe pro athletes “sometimes” or “often” change how they perform in games to help bettors.",
+      "Maybe that was meant to shock people and get them to read the story posted Monday by the Deseret News , a Salt Lake City-based news organization owned by the Church of Jesus Christ of Latter-day Saints. That finding was first mentioned in the second paragraph of the Deseret News’ article on the survey.",
+      "The Deseret News commissioned the poll in conjunction with the Hinckley Institute of Politics at the University of Utah, and 12% of the 769 registered voters in the state thought athletes did it “often,” while 38% believed it happened “sometimes.” Of the 2,002 registered voters polled nationally, 11% said often, and 39% answered sometimes.",
+      "Let’s get something clear before we go any further. Yes, some athletes have fixed games. Some athletes have fixed games since legalized sports betting became available in more states over the last eight years. However, some athletes did it beforehand, too, when people could only bet legally in Vegas.",
+      "All the while, people have also been able to bet illegally either with a local bookie or online with an offshore sportsbook. Those won’t go away if legal sports betting ever does."
+    ]
+  }
+}

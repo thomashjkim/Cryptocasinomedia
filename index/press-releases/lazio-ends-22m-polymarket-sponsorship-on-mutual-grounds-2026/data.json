@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lazio-ends-22m-polymarket-sponsorship-on-mutual-grounds-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lazio-ends-22m-polymarket-sponsorship-on-mutual-grounds-2026/data.json",
+  "title": "Lazio ends €22m Polymarket sponsorship on mutual grounds — CryptoCasinoMedia",
+  "description": "Lazio AS has terminated its record sponsorship with US prediction markets platform Polymarket with immediate effect. Yesterday, the Serie A club released a statement announcing that the record €22m shirt sponsorship had been terminated by “mutual agreement”, i",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/ShutterStock_Lazio-e1786531467946.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lazio-ends-22m-polymarket-sponsorship-on-mutual-grounds-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lazio ends €22m Polymarket sponsorship on mutual grounds",
+        "description": "Lazio AS has terminated its record sponsorship with US prediction markets platform Polymarket with immediate effect. Yesterday, the Serie A club released a statement announcing that the record €22m shirt sponsorship had been terminated by “mutual agreement”, i",
+        "datePublished": "2026-08-12T10:10:31Z",
+        "dateModified": "2026-08-12T10:10:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lazio-ends-22m-polymarket-sponsorship-on-mutual-grounds-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/ShutterStock_Lazio-e1786531467946.jpg?v=3",
+          "caption": "Lazio ends €22m Polymarket sponsorship on mutual grounds",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Lazio AS has terminated its record sponsorship with US prediction markets platform Polymarket with immediate effect. Yesterday, the Serie A club released a statement announcing that the record €22m shirt sponsorship had been terminated by “mutual agreement”, in light of regulatory action against Polymarket taken by Italian authorities. The partnership had only been announced in April, ending the Biancocelesti’s near-three-year period without a main shirt sponsor. The agreement was scheduled to run until June 2028, with an option to extend for a further season. However, the sponsorship was thrown into jeopardy by the intervention of the ADM, Italy’s Customs and Monopolies Agency. The ADM reaffirmed that Polymarket’s prediction-market offering falls within Italy’s regulated gambling framework. On 10 July, ADM reinserted Polymarket onto its blacklist of websites deemed unauthorised to offer gambling services to Italian consumers. The measure treated Polymarket’s activities as the collection or provision of gambling without the necessary Italian concession. The classification carried direct consequences for Lazio. By treating Polymarket as a gambling operator, its headline sponsorship of the Serie A club became incompatible with the advertising restrictions of Italy’s Dignity Decree of 2018 , which prohibits direct and indirect advertising and sponsorship of gambling products.",
+        "dateline": "2026-08-12 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lazio AS has terminated its record sponsorship with US prediction markets platform Polymarket with immediate effect."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yesterday, the Serie A club released a statement announcing that the record €22m shirt sponsorship had been terminated by “mutual agreement”, in light of regulatory action against Polymarket taken by Italian authorities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lazio ends €22m Polymarket sponsorship on mutual grounds",
+            "item": "https://cryptocasinomedia.com/press-releases/lazio-ends-22m-polymarket-sponsorship-on-mutual-grounds-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-8526427",
+    "slug": "lazio-ends-22m-polymarket-sponsorship-on-mutual-grounds-2026",
+    "title": "Lazio ends €22m Polymarket sponsorship on mutual grounds",
+    "publishedAt": "2026-08-12T10:10:31Z",
+    "modifiedAt": "2026-08-12T10:10:31Z",
+    "dateline": "2026-08-12 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/italy/2026/08/12/lazio-polymarket-2026/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/ShutterStock_Lazio-e1786531467946.jpg?v=3",
+    "excerpt": "Lazio AS has terminated its record sponsorship with US prediction markets platform Polymarket with immediate effect. Yesterday, the Serie A club released a statement announcing that the record €22m shirt sponsorship had been terminated by “mutual agreement”, i",
+    "lede": "Lazio AS has terminated its record sponsorship with US prediction markets platform Polymarket with immediate effect.",
+    "body": [
+      "Lazio AS has terminated its record sponsorship with US prediction markets platform Polymarket with immediate effect.",
+      "Yesterday, the Serie A club released a statement announcing that the record €22m shirt sponsorship had been terminated by “mutual agreement”, in light of regulatory action against Polymarket taken by Italian authorities.",
+      "The partnership had only been announced in April, ending the Biancocelesti’s near-three-year period without a main shirt sponsor. The agreement was scheduled to run until June 2028, with an option to extend for a further season.",
+      "However, the sponsorship was thrown into jeopardy by the intervention of the ADM, Italy’s Customs and Monopolies Agency. The ADM reaffirmed that Polymarket’s prediction-market offering falls within Italy’s regulated gambling framework.",
+      "On 10 July, ADM reinserted Polymarket onto its blacklist of websites deemed unauthorised to offer gambling services to Italian consumers. The measure treated Polymarket’s activities as the collection or provision of gambling without the necessary Italian concession.",
+      "The classification carried direct consequences for Lazio. By treating Polymarket as a gambling operator, its headline sponsorship of the Serie A club became incompatible with the advertising restrictions of Italy’s Dignity Decree of 2018 , which prohibits direct and indirect advertising and sponsorship of gambling products."
+    ]
+  }
+}

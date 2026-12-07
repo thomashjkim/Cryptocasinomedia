@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/super-bowl-halftime-dispute-exposes-settlement-gaps-as-markets-clash-on-cardi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-bowl-halftime-dispute-exposes-settlement-gaps-as-markets-clash-on-cardi-2026/data.json",
+  "title": "Super Bowl Halftime Dispute Exposes Settlement Gaps as Markets Clash on Cardi B — CryptoCasinoMedia",
+  "description": "A fleeting Super Bowl appearance by Cardi B was enough to spark conflicting settlement decisions that left some traders with unexpected losses and rattled prediction platforms. Cardi B’s Super Bowl halftime cameo highlighted settlement inconsistencies across p",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/prediction-markets-trading-screen-settlement-110488.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/super-bowl-halftime-dispute-exposes-settlement-gaps-as-markets-clash-on-cardi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Super Bowl Halftime Dispute Exposes Settlement Gaps as Markets Clash on Cardi B",
+        "description": "A fleeting Super Bowl appearance by Cardi B was enough to spark conflicting settlement decisions that left some traders with unexpected losses and rattled prediction platforms. Cardi B’s Super Bowl halftime cameo highlighted settlement inconsistencies across p",
+        "datePublished": "2026-02-10T12:33:44Z",
+        "dateModified": "2026-02-10T12:33:44Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/super-bowl-halftime-dispute-exposes-settlement-gaps-as-markets-clash-on-cardi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/prediction-markets-trading-screen-settlement-110488.jpg?v=3",
+          "caption": "Super Bowl Halftime Dispute Exposes Settlement Gaps as Markets Clash on Cardi B",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A fleeting Super Bowl appearance by Cardi B was enough to spark conflicting settlement decisions that left some traders with unexpected losses and rattled prediction platforms. Cardi B’s Super Bowl halftime cameo highlighted settlement inconsistencies across prediction markets after Kalshi and Polymarket reached opposing decisions on the same event. They both ran markets on whether the Bronx native would perform on Feb. 8. Cardi B appeared during Bad Bunny’s set, but she only danced and never picked up a microphone to sing. That distinction led Kalshi and Polymarket to reach different conclusions. At least one person filed a formal complaint with the Commodity Futures Trading Commission (CFTC). The individual alleges that Kalshi violated the Commodity Exchange Act through unfair and deceptive conduct. Specifically, the complaint alleges the platform failed to provide clear, objective rules and later “arbitrarily invok[ed] an extraordinary and discretionary remedy” after the event. That deprived the trader of the benefit of a correct prediction and caused financial harm. Kalshi’s rulebook created ambiguity. The platform stated that dancing counts as a type of performance, yet also said that appearing on stage does not automatically qualify as performing.",
+        "dateline": "2026-02-10 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A fleeting Super Bowl appearance by Cardi B was enough to spark conflicting settlement decisions that left some traders with unexpected losses and rattled prediction platforms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cardi B’s Super Bowl halftime cameo highlighted settlement inconsistencies across prediction markets after Kalshi and Polymarket reached opposing decisions on the same event. They both ran markets on whether the Bronx native would perform on Feb. 8."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Super Bowl Halftime Dispute Exposes Settlement Gaps as Markets Clash on Cardi B",
+            "item": "https://cryptocasinomedia.com/press-releases/super-bowl-halftime-dispute-exposes-settlement-gaps-as-markets-clash-on-cardi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92991313",
+    "slug": "super-bowl-halftime-dispute-exposes-settlement-gaps-as-markets-clash-on-cardi-2026",
+    "title": "Super Bowl Halftime Dispute Exposes Settlement Gaps as Markets Clash on Cardi B",
+    "publishedAt": "2026-02-10T12:33:44Z",
+    "modifiedAt": "2026-02-10T12:33:44Z",
+    "dateline": "2026-02-10 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/110468/kalshi-polymarket-cardi-b-halftime-settlement-cftc-complaint",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/prediction-markets-trading-screen-settlement-110488.jpg?v=3",
+    "excerpt": "A fleeting Super Bowl appearance by Cardi B was enough to spark conflicting settlement decisions that left some traders with unexpected losses and rattled prediction platforms. Cardi B’s Super Bowl halftime cameo highlighted settlement inconsistencies across p",
+    "lede": "A fleeting Super Bowl appearance by Cardi B was enough to spark conflicting settlement decisions that left some traders with unexpected losses and rattled prediction platforms.",
+    "body": [
+      "A fleeting Super Bowl appearance by Cardi B was enough to spark conflicting settlement decisions that left some traders with unexpected losses and rattled prediction platforms.",
+      "Cardi B’s Super Bowl halftime cameo highlighted settlement inconsistencies across prediction markets after Kalshi and Polymarket reached opposing decisions on the same event. They both ran markets on whether the Bronx native would perform on Feb. 8.",
+      "Cardi B appeared during Bad Bunny’s set, but she only danced and never picked up a microphone to sing. That distinction led Kalshi and Polymarket to reach different conclusions.",
+      "At least one person filed a formal complaint with the Commodity Futures Trading Commission (CFTC). The individual alleges that Kalshi violated the Commodity Exchange Act through unfair and deceptive conduct.",
+      "Specifically, the complaint alleges the platform failed to provide clear, objective rules and later “arbitrarily invok[ed] an extraordinary and discretionary remedy” after the event. That deprived the trader of the benefit of a correct prediction and caused financial harm.",
+      "Kalshi’s rulebook created ambiguity. The platform stated that dancing counts as a type of performance, yet also said that appearing on stage does not automatically qualify as performing."
+    ]
+  }
+}

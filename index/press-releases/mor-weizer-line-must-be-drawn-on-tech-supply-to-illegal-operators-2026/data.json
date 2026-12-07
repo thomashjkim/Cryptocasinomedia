@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mor-weizer-line-must-be-drawn-on-tech-supply-to-illegal-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mor-weizer-line-must-be-drawn-on-tech-supply-to-illegal-operators-2026/data.json",
+  "title": "Mor Weizer: Line must be drawn on tech supply to illegal operators — CryptoCasinoMedia",
+  "description": "Put straight to bat in Playtech’s H1 earnings call, CEO Mor Weizer and CFO Chris McGinnis refused to answer questions concerning the LSE technology group’s ongoing litigation with Evolution AB in the New Jersey courts. “We are not going to answer any questions",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-10-at-09.07.23.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mor-weizer-line-must-be-drawn-on-tech-supply-to-illegal-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Mor Weizer: Line must be drawn on tech supply to illegal operators",
+        "description": "Put straight to bat in Playtech’s H1 earnings call, CEO Mor Weizer and CFO Chris McGinnis refused to answer questions concerning the LSE technology group’s ongoing litigation with Evolution AB in the New Jersey courts. “We are not going to answer any questions",
+        "datePublished": "2026-09-11T10:03:00Z",
+        "dateModified": "2026-09-11T10:03:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mor-weizer-line-must-be-drawn-on-tech-supply-to-illegal-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-10-at-09.07.23.jpg?v=3",
+          "caption": "Mor Weizer: Line must be drawn on tech supply to illegal operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Put straight to bat in Playtech’s H1 earnings call, CEO Mor Weizer and CFO Chris McGinnis refused to answer questions concerning the LSE technology group’s ongoing litigation with Evolution AB in the New Jersey courts. “We are not going to answer any questions on litigation,” Weizer stated. “I have lots to say, but I can’t, as we are under legal privilege and can’t take any questions.” Though the ‘ Spectrum litigation ’ continues to grab headlines, Playtech’s leadership duo preferred to stay on the script of its H1 results, declared as a “step change back to profitability” as the business restores its core discipline as a B2B technology supplier to global gambling markets. The step change has been led by an unmatched commercial pipeline across North and Latin America. Partnerships with FanDuel, DraftKings and bet365, alongside Playtech’s exposure to market-leading Mexican operator Caliente, helped the group deliver a pre-tax profit of €113m (£97m). Confidence was further buoyed by Weizer and McGinnis reporting no evidence of the compressed margins affecting some competitors. Playtech’s revised operating model expanded its B2B margin from 21% to 31%, supported by cost controls and the operating leverage generated as previously developed products began producing revenue. Leadership nevertheless warned investors that earnings and margins would normalise during the second half. Particular attention remains on the UK, where the increase in Remote Gaming Duty to 40% will place further pressure on Playtech’s tier-one operator partners.",
+        "dateline": "2026-09-11 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Put straight to bat in Playtech’s H1 earnings call, CEO Mor Weizer and CFO Chris McGinnis refused to answer questions concerning the LSE technology group’s ongoing litigation with Evolution AB in the New Jersey courts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“We are not going to answer any questions on litigation,” Weizer stated. “I have lots to say, but I can’t, as we are under legal privilege and can’t take any questions.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Mor Weizer: Line must be drawn on tech supply to illegal operators",
+            "item": "https://cryptocasinomedia.com/press-releases/mor-weizer-line-must-be-drawn-on-tech-supply-to-illegal-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-76919152",
+    "slug": "mor-weizer-line-must-be-drawn-on-tech-supply-to-illegal-operators-2026",
+    "title": "Mor Weizer: Line must be drawn on tech supply to illegal operators",
+    "publishedAt": "2026-09-11T10:03:00Z",
+    "modifiedAt": "2026-09-11T10:03:00Z",
+    "dateline": "2026-09-11 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/09/11/playtech-mor-weizer-2/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Screenshot-2026-09-10-at-09.07.23.jpg?v=3",
+    "excerpt": "Put straight to bat in Playtech’s H1 earnings call, CEO Mor Weizer and CFO Chris McGinnis refused to answer questions concerning the LSE technology group’s ongoing litigation with Evolution AB in the New Jersey courts. “We are not going to answer any questions",
+    "lede": "Put straight to bat in Playtech’s H1 earnings call, CEO Mor Weizer and CFO Chris McGinnis refused to answer questions concerning the LSE technology group’s ongoing litigation with Evolution AB in the New Jersey courts.",
+    "body": [
+      "Put straight to bat in Playtech’s H1 earnings call, CEO Mor Weizer and CFO Chris McGinnis refused to answer questions concerning the LSE technology group’s ongoing litigation with Evolution AB in the New Jersey courts.",
+      "“We are not going to answer any questions on litigation,” Weizer stated. “I have lots to say, but I can’t, as we are under legal privilege and can’t take any questions.”",
+      "Though the ‘ Spectrum litigation ’ continues to grab headlines, Playtech’s leadership duo preferred to stay on the script of its H1 results, declared as a “step change back to profitability” as the business restores its core discipline as a B2B technology supplier to global gambling markets.",
+      "The step change has been led by an unmatched commercial pipeline across North and Latin America. Partnerships with FanDuel, DraftKings and bet365, alongside Playtech’s exposure to market-leading Mexican operator Caliente, helped the group deliver a pre-tax profit of €113m (£97m).",
+      "Confidence was further buoyed by Weizer and McGinnis reporting no evidence of the compressed margins affecting some competitors. Playtech’s revised operating model expanded its B2B margin from 21% to 31%, supported by cost controls and the operating leverage generated as previously developed products began producing revenue.",
+      "Leadership nevertheless warned investors that earnings and margins would normalise during the second half. Particular attention remains on the UK, where the increase in Remote Gaming Duty to 40% will place further pressure on Playtech’s tier-one operator partners."
+    ]
+  }
+}

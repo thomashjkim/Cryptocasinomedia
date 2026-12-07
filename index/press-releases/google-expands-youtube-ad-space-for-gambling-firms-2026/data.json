@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/google-expands-youtube-ad-space-for-gambling-firms-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/google-expands-youtube-ad-space-for-gambling-firms-2026/data.json",
+  "title": "Google expands YouTube ad space for gambling firms — CryptoCasinoMedia",
+  "description": "YouTube Masthead campaigns are set to become available for online gambling advertisers, according to new policy updates from Google. The updates come at a time when campaigning against gambling adverts is arguably at an all-time high in countries such as the U",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/03/YouTube.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/google-expands-youtube-ad-space-for-gambling-firms-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Google expands YouTube ad space for gambling firms",
+        "description": "YouTube Masthead campaigns are set to become available for online gambling advertisers, according to new policy updates from Google. The updates come at a time when campaigning against gambling adverts is arguably at an all-time high in countries such as the U",
+        "datePublished": "2026-10-09T15:39:20Z",
+        "dateModified": "2026-10-09T15:39:20Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/google-expands-youtube-ad-space-for-gambling-firms-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/03/YouTube.jpg?v=3",
+          "caption": "Google expands YouTube ad space for gambling firms",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "YouTube Masthead campaigns are set to become available for online gambling advertisers, according to new policy updates from Google . The updates come at a time when campaigning against gambling adverts is arguably at an all-time high in countries such as the UK, Australia and the US. But Google has gone against the grain, opting to maximise revenue from any sector which is well-known for paying hefty amounts on marketing strategies. Online gambling advertisers will be able to run YouTube Masthead campaigns – one of the most premium spots on the site, appearing at the top of the YouTube homepage – from 21 October. The advertising unit can vary in appearance from device to device, but is generally the first thing seen by a YouTube user, with video ads usually playing on mute. As expected, the update still requires gambling advertisers to comply with Google ’s wider Gambling and games policy.",
+        "dateline": "2026-10-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "YouTube Masthead campaigns are set to become available for online gambling advertisers, according to new policy updates from Google ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The updates come at a time when campaigning against gambling adverts is arguably at an all-time high in countries such as the UK, Australia and the US."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Google expands YouTube ad space for gambling firms",
+            "item": "https://cryptocasinomedia.com/press-releases/google-expands-youtube-ad-space-for-gambling-firms-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-38776191",
+    "slug": "google-expands-youtube-ad-space-for-gambling-firms-2026",
+    "title": "Google expands YouTube ad space for gambling firms",
+    "publishedAt": "2026-10-09T15:39:20Z",
+    "modifiedAt": "2026-10-09T15:39:20Z",
+    "dateline": "2026-10-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/10/09/youtube-google-gambling/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/03/YouTube.jpg?v=3",
+    "excerpt": "YouTube Masthead campaigns are set to become available for online gambling advertisers, according to new policy updates from Google. The updates come at a time when campaigning against gambling adverts is arguably at an all-time high in countries such as the U",
+    "lede": "YouTube Masthead campaigns are set to become available for online gambling advertisers, according to new policy updates from Google .",
+    "body": [
+      "YouTube Masthead campaigns are set to become available for online gambling advertisers, according to new policy updates from Google .",
+      "The updates come at a time when campaigning against gambling adverts is arguably at an all-time high in countries such as the UK, Australia and the US.",
+      "But Google has gone against the grain, opting to maximise revenue from any sector which is well-known for paying hefty amounts on marketing strategies.",
+      "Online gambling advertisers will be able to run YouTube Masthead campaigns – one of the most premium spots on the site, appearing at the top of the YouTube homepage – from 21 October.",
+      "The advertising unit can vary in appearance from device to device, but is generally the first thing seen by a YouTube user, with video ads usually playing on mute.",
+      "As expected, the update still requires gambling advertisers to comply with Google ’s wider Gambling and games policy."
+    ]
+  }
+}

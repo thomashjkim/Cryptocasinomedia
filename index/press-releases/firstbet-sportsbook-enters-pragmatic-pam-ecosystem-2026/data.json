@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/firstbet-sportsbook-enters-pragmatic-pam-ecosystem-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/firstbet-sportsbook-enters-pragmatic-pam-ecosystem-2026/data.json",
+  "title": "FIRST.bet sportsbook enters Pragmatic PAM ecosystem — CryptoCasinoMedia",
+  "description": "FIRST.bet has executed a key technology and commercial agreement by integrating its sportsbook platform with Pragmatic Solutions PAM systems. Announced this morning, Pragmatic Solutions has integrated the full-services sportsbook solutions offered by FIRST.bet",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tech-upgrade.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/firstbet-sportsbook-enters-pragmatic-pam-ecosystem-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FIRST.bet sportsbook enters Pragmatic PAM ecosystem",
+        "description": "FIRST.bet has executed a key technology and commercial agreement by integrating its sportsbook platform with Pragmatic Solutions PAM systems. Announced this morning, Pragmatic Solutions has integrated the full-services sportsbook solutions offered by FIRST.bet",
+        "datePublished": "2026-07-21T10:40:00Z",
+        "dateModified": "2026-07-21T10:40:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/firstbet-sportsbook-enters-pragmatic-pam-ecosystem-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tech-upgrade.jpg?v=3",
+          "caption": "FIRST.bet sportsbook enters Pragmatic PAM ecosystem",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "FIRST.bet has executed a key technology and commercial agreement by integrating its sportsbook platform with Pragmatic Solutions PAM systems. Announced this morning, Pragmatic Solutions has integrated the full-services sportsbook solutions offered by FIRST.bet, that will be made available to new and upcoming customers of the Pragmatic ‘player account management (PAM)’ environment. The agreement sees FIRST.bet become the second proprietary sportsbook platform to be integrated by Pragmatic, who first offered sportsbook solutions via a partnership with Altenar in 2023. Led by betting and entertainment entrepreneur Tom Light, FIRST.bet has positioned itself as a challenger to conventional sportsbook suppliers, differentiating itself through managed trading services, customisable technology and proprietary engagement tools. The deal significantly broadens the supplier’s commercial reach. Pragmatic Solutions’ PAM platform is used by a portfolio of Tier-1 operators, with publicly announced clients including LeoVegas Group, Betsson Group, Stake and DAZN Bet , alongside a growing number of regulated brands across Europe and Latin America. Tom Light , Founder and Chief Executive Officer of FIRST.bet, said: “ This is a major step for FIRST.bet. Operators don’t need another basic sportsbook connection – they need real trading depth, product innovation and managed execution that moves the business.",
+        "dateline": "2026-07-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FIRST.bet has executed a key technology and commercial agreement by integrating its sportsbook platform with Pragmatic Solutions PAM systems."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Announced this morning, Pragmatic Solutions has integrated the full-services sportsbook solutions offered by FIRST.bet, that will be made available to new and upcoming customers of the Pragmatic ‘player account management (PAM)’ environment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FIRST.bet sportsbook enters Pragmatic PAM ecosystem",
+            "item": "https://cryptocasinomedia.com/press-releases/firstbet-sportsbook-enters-pragmatic-pam-ecosystem-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-84893651",
+    "slug": "firstbet-sportsbook-enters-pragmatic-pam-ecosystem-2026",
+    "title": "FIRST.bet sportsbook enters Pragmatic PAM ecosystem",
+    "publishedAt": "2026-07-21T10:40:00Z",
+    "modifiedAt": "2026-07-21T10:40:00Z",
+    "dateline": "2026-07-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/07/21/first-bet-pragmatic-pam/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2025/11/Tech-upgrade.jpg?v=3",
+    "excerpt": "FIRST.bet has executed a key technology and commercial agreement by integrating its sportsbook platform with Pragmatic Solutions PAM systems. Announced this morning, Pragmatic Solutions has integrated the full-services sportsbook solutions offered by FIRST.bet",
+    "lede": "FIRST.bet has executed a key technology and commercial agreement by integrating its sportsbook platform with Pragmatic Solutions PAM systems.",
+    "body": [
+      "FIRST.bet has executed a key technology and commercial agreement by integrating its sportsbook platform with Pragmatic Solutions PAM systems.",
+      "Announced this morning, Pragmatic Solutions has integrated the full-services sportsbook solutions offered by FIRST.bet, that will be made available to new and upcoming customers of the Pragmatic ‘player account management (PAM)’ environment.",
+      "The agreement sees FIRST.bet become the second proprietary sportsbook platform to be integrated by Pragmatic, who first offered sportsbook solutions via a partnership with Altenar in 2023.",
+      "Led by betting and entertainment entrepreneur Tom Light, FIRST.bet has positioned itself as a challenger to conventional sportsbook suppliers, differentiating itself through managed trading services, customisable technology and proprietary engagement tools.",
+      "The deal significantly broadens the supplier’s commercial reach. Pragmatic Solutions’ PAM platform is used by a portfolio of Tier-1 operators, with publicly announced clients including LeoVegas Group, Betsson Group, Stake and DAZN Bet , alongside a growing number of regulated brands across Europe and Latin America.",
+      "Tom Light , Founder and Chief Executive Officer of FIRST.bet, said: “ This is a major step for FIRST.bet. Operators don’t need another basic sportsbook connection – they need real trading depth, product innovation and managed execution that moves the business."
+    ]
+  }
+}

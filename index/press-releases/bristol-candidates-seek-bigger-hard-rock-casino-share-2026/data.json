@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bristol-candidates-seek-bigger-hard-rock-casino-share-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bristol-candidates-seek-bigger-hard-rock-casino-share-2026/data.json",
+  "title": "Bristol candidates seek bigger Hard Rock Casino share — CryptoCasinoMedia",
+  "description": "Bristol gets just over 7 per cent of casino tax revenue, like 13 other localities, and any change needs General Assembly approval.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/fbef3f1a-537b-4b36-9efb-29aa06bc5c0b.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bristol-candidates-seek-bigger-hard-rock-casino-share-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bristol candidates seek bigger Hard Rock Casino share",
+        "description": "Bristol gets just over 7 per cent of casino tax revenue, like 13 other localities, and any change needs General Assembly approval.",
+        "datePublished": "2026-10-23T13:53:07Z",
+        "dateModified": "2026-10-23T13:53:07Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bristol-candidates-seek-bigger-hard-rock-casino-share-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/fbef3f1a-537b-4b36-9efb-29aa06bc5c0b.jpg?v=3",
+          "caption": "Bristol candidates seek bigger Hard Rock Casino share",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bristol gets just over 7 per cent of casino tax revenue, like 13 other localities, and any change needs General Assembly approval. U.S. The six candidates running for three seats on the Bristol City Council in Virginia’s November 3 election are all backing calls to increase the city’s share of tax revenue from Hard Rock Casino . Under the current agreement, Bristol shares the revenue with 13 other localities in Southwest Virginia, each receiving slightly more than 7 per cent. Mayor Jake Holmes , Vice Mayor Neal Osborne and council member Michael Pollard , all running for re-election as independents, argue that Bristol should receive more because it bears the costs of casino-related traffic, road maintenance and public safety. Holmes stated: “I would like to see something of a host city’s fee of some sort. We do have more visitors coming from outside the area to the casino. There is more wear and tear on our roads, there’s more need for public safety, that type of thing.” Holmes also cited the costs of addressing odours and other issues at the city’s quarry landfill. Meanwhile, Osborne and Pollard argue that Bristol faces infrastructure and public safety costs that other localities do not have to cover for a casino, while other Virginia casino host cities receive all the gaming tax revenue generated locally. Projections presented earlier this year to the Southwest Virginia Regional Improvement Commission estimated that each locality would receive about US$1m in 2026. Any change to the arrangement would require approval from the Virginia General Assembly. Former city manager Randy Eads previously suggested that Bristol should receive between 27 per cent and 50 per cent of the revenue. However, other local governments have opposed the proposal, saying they rely on the funds for their annual budgets.",
+        "dateline": "2026-10-23 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bristol gets just over 7 per cent of casino tax revenue, like 13 other localities, and any change needs General Assembly approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S. The six candidates running for three seats on the Bristol City Council in Virginia’s November 3 election are all backing calls to increase the city’s share of tax revenue from Hard Rock Casino . Under the current agreement, Bristol shares the revenue with 13 other localities in Southwest Virginia, each receiving slightly more than 7 per cent. Mayor Jake Holmes , Vice Mayor Neal Osborne and council member Michael Pollard , all running for re-election as independents, argue that Bristol should receive more because it bears the costs of casino-related traffic, road maintenance and public safety."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bristol candidates seek bigger Hard Rock Casino share",
+            "item": "https://cryptocasinomedia.com/press-releases/bristol-candidates-seek-bigger-hard-rock-casino-share-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-3015334",
+    "slug": "bristol-candidates-seek-bigger-hard-rock-casino-share-2026",
+    "title": "Bristol candidates seek bigger Hard Rock Casino share",
+    "publishedAt": "2026-10-23T13:53:07Z",
+    "modifiedAt": "2026-10-23T13:53:07Z",
+    "dateline": "2026-10-23 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bristol-hard-rock-revenue-sharing",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/fbef3f1a-537b-4b36-9efb-29aa06bc5c0b.jpg?v=3",
+    "excerpt": "Bristol gets just over 7 per cent of casino tax revenue, like 13 other localities, and any change needs General Assembly approval.",
+    "lede": "Bristol gets just over 7 per cent of casino tax revenue, like 13 other localities, and any change needs General Assembly approval.",
+    "body": [
+      "Bristol gets just over 7 per cent of casino tax revenue, like 13 other localities, and any change needs General Assembly approval.",
+      "U.S. The six candidates running for three seats on the Bristol City Council in Virginia’s November 3 election are all backing calls to increase the city’s share of tax revenue from Hard Rock Casino . Under the current agreement, Bristol shares the revenue with 13 other localities in Southwest Virginia, each receiving slightly more than 7 per cent. Mayor Jake Holmes , Vice Mayor Neal Osborne and council member Michael Pollard , all running for re-election as independents, argue that Bristol should receive more because it bears the costs of casino-related traffic, road maintenance and public safety.",
+      "Holmes stated: “I would like to see something of a host city’s fee of some sort. We do have more visitors coming from outside the area to the casino. There is more wear and tear on our roads, there’s more need for public safety, that type of thing.”",
+      "Holmes also cited the costs of addressing odours and other issues at the city’s quarry landfill. Meanwhile, Osborne and Pollard argue that Bristol faces infrastructure and public safety costs that other localities do not have to cover for a casino, while other Virginia casino host cities receive all the gaming tax revenue generated locally.",
+      "Projections presented earlier this year to the Southwest Virginia Regional Improvement Commission estimated that each locality would receive about US$1m in 2026. Any change to the arrangement would require approval from the Virginia General Assembly.",
+      "Former city manager Randy Eads previously suggested that Bristol should receive between 27 per cent and 50 per cent of the revenue. However, other local governments have opposed the proposal, saying they rely on the funds for their annual budgets."
+    ]
+  }
+}

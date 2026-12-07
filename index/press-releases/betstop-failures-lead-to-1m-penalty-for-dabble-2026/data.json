@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/betstop-failures-lead-to-1m-penalty-for-dabble-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/betstop-failures-lead-to-1m-penalty-for-dabble-2026/data.json",
+  "title": "BetStop failures lead to $1m penalty for Dabble — CryptoCasinoMedia",
+  "description": "Australian sportsbook Dabble has paid a penalty of AU$1.1m (£582,000) as a result of breaching online gambling self-exclusion rules. The operator was investigated by the Australian Communications and Media Authority (ACMA), which found a large number of cases ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/AU-dollars.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/betstop-failures-lead-to-1m-penalty-for-dabble-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BetStop failures lead to $1m penalty for Dabble",
+        "description": "Australian sportsbook Dabble has paid a penalty of AU$1.1m (£582,000) as a result of breaching online gambling self-exclusion rules. The operator was investigated by the Australian Communications and Media Authority (ACMA), which found a large number of cases ",
+        "datePublished": "2026-09-17T08:00:00Z",
+        "dateModified": "2026-09-17T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/betstop-failures-lead-to-1m-penalty-for-dabble-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/AU-dollars.jpg?v=3",
+          "caption": "BetStop failures lead to $1m penalty for Dabble",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Australian sportsbook Dabble has paid a penalty of AU$1.1m (£582,000) as a result of breaching online gambling self-exclusion rules. The operator was investigated by the Australian Communications and Media Authority (ACMA), which found a large number of cases (157) where Dabble failed to close down the accounts of individuals who have self-excluded on BetStop . In addition to the penalty, ACMA has placed Dabble under a two-year, court-enforceable order to ensure that the operator remains fully compliant with Australia’s player protection laws in the future. An investigation established that 165 self-excluded individuals were sent a total of 839 targeted messages through mobile phone, emails and app notifications. Self exclusion commands under the BetStop programme, require Australian operators to cut all promotional engagement with self-excluded customers and stop facilitating their gambling behaviour. Another breach identified a total of 45 affected regular customers which were sent over 2,000 push notifications messages without any information about BetStop, which again is required under the local gambling regulations.",
+        "dateline": "2026-09-17 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Australian sportsbook Dabble has paid a penalty of AU$1.1m (£582,000) as a result of breaching online gambling self-exclusion rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The operator was investigated by the Australian Communications and Media Authority (ACMA), which found a large number of cases (157) where Dabble failed to close down the accounts of individuals who have self-excluded on BetStop ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BetStop failures lead to $1m penalty for Dabble",
+            "item": "https://cryptocasinomedia.com/press-releases/betstop-failures-lead-to-1m-penalty-for-dabble-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-48486216",
+    "slug": "betstop-failures-lead-to-1m-penalty-for-dabble-2026",
+    "title": "BetStop failures lead to $1m penalty for Dabble",
+    "publishedAt": "2026-09-17T08:00:00Z",
+    "modifiedAt": "2026-09-17T08:00:00Z",
+    "dateline": "2026-09-17 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/09/17/australia-dabble/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/AU-dollars.jpg?v=3",
+    "excerpt": "Australian sportsbook Dabble has paid a penalty of AU$1.1m (£582,000) as a result of breaching online gambling self-exclusion rules. The operator was investigated by the Australian Communications and Media Authority (ACMA), which found a large number of cases ",
+    "lede": "Australian sportsbook Dabble has paid a penalty of AU$1.1m (£582,000) as a result of breaching online gambling self-exclusion rules.",
+    "body": [
+      "Australian sportsbook Dabble has paid a penalty of AU$1.1m (£582,000) as a result of breaching online gambling self-exclusion rules.",
+      "The operator was investigated by the Australian Communications and Media Authority (ACMA), which found a large number of cases (157) where Dabble failed to close down the accounts of individuals who have self-excluded on BetStop .",
+      "In addition to the penalty, ACMA has placed Dabble under a two-year, court-enforceable order to ensure that the operator remains fully compliant with Australia’s player protection laws in the future.",
+      "An investigation established that 165 self-excluded individuals were sent a total of 839 targeted messages through mobile phone, emails and app notifications.",
+      "Self exclusion commands under the BetStop programme, require Australian operators to cut all promotional engagement with self-excluded customers and stop facilitating their gambling behaviour.",
+      "Another breach identified a total of 45 affected regular customers which were sent over 2,000 push notifications messages without any information about BetStop, which again is required under the local gambling regulations."
+    ]
+  }
+}

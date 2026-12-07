@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/albania-puts-tax-at-heart-of-sports-betting-re-regulation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/albania-puts-tax-at-heart-of-sports-betting-re-regulation-2026/data.json",
+  "title": "Albania puts tax at heart of sports betting re-regulation — CryptoCasinoMedia",
+  "description": "Ending seven years of prohibition, Albania is ready to bring online sports betting from the shadows and back into the national economy. Prime Minister Edi Rama has acknowledged that prohibition failed to eliminate demand, with betting instead moving offshore a",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Edi-Rama-Albania.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/albania-puts-tax-at-heart-of-sports-betting-re-regulation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Albania puts tax at heart of sports betting re-regulation",
+        "description": "Ending seven years of prohibition, Albania is ready to bring online sports betting from the shadows and back into the national economy. Prime Minister Edi Rama has acknowledged that prohibition failed to eliminate demand, with betting instead moving offshore a",
+        "datePublished": "2026-08-21T09:54:40Z",
+        "dateModified": "2026-08-21T09:54:40Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/albania-puts-tax-at-heart-of-sports-betting-re-regulation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Edi-Rama-Albania.jpg?v=3",
+          "caption": "Albania puts tax at heart of sports betting re-regulation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ending seven years of prohibition, Albania is ready to bring online sports betting from the shadows and back into the national economy . Prime Minister Edi Rama has acknowledged that prohibition failed to eliminate demand, with betting instead moving offshore and underground. A new regime seeks to reverse that dynamic, as the government does not hide from its ambitions to channel taxes from gambling. This week it was confirmed that Albania would allow for 10 betting licences to become available as attention now turns to the opening of Albania’s first licensing window. Stasya Yautodzyeva, Head of Analytics at 4H Agency, provides SBC with an full-breakdown of the framework provisions, economic elements and first-mover opportunities shaping Albania’s return to regulated online sports betting. Albania has completed the main regulatory work required to relaunch online sports betting, but the market has not yet entered the licensing or operational stage.",
+        "dateline": "2026-08-21 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ending seven years of prohibition, Albania is ready to bring online sports betting from the shadows and back into the national economy ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prime Minister Edi Rama has acknowledged that prohibition failed to eliminate demand, with betting instead moving offshore and underground."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Albania puts tax at heart of sports betting re-regulation",
+            "item": "https://cryptocasinomedia.com/press-releases/albania-puts-tax-at-heart-of-sports-betting-re-regulation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-56446245",
+    "slug": "albania-puts-tax-at-heart-of-sports-betting-re-regulation-2026",
+    "title": "Albania puts tax at heart of sports betting re-regulation",
+    "publishedAt": "2026-08-21T09:54:40Z",
+    "modifiedAt": "2026-08-21T09:54:40Z",
+    "dateline": "2026-08-21 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/08/21/albania-4h-agency/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/08/Edi-Rama-Albania.jpg?v=3",
+    "excerpt": "Ending seven years of prohibition, Albania is ready to bring online sports betting from the shadows and back into the national economy. Prime Minister Edi Rama has acknowledged that prohibition failed to eliminate demand, with betting instead moving offshore a",
+    "lede": "Ending seven years of prohibition, Albania is ready to bring online sports betting from the shadows and back into the national economy .",
+    "body": [
+      "Ending seven years of prohibition, Albania is ready to bring online sports betting from the shadows and back into the national economy .",
+      "Prime Minister Edi Rama has acknowledged that prohibition failed to eliminate demand, with betting instead moving offshore and underground.",
+      "A new regime seeks to reverse that dynamic, as the government does not hide from its ambitions to channel taxes from gambling.",
+      "This week it was confirmed that Albania would allow for 10 betting licences to become available as attention now turns to the opening of Albania’s first licensing window.",
+      "Stasya Yautodzyeva, Head of Analytics at 4H Agency, provides SBC with an full-breakdown of the framework provisions, economic elements and first-mover opportunities shaping Albania’s return to regulated online sports betting.",
+      "Albania has completed the main regulatory work required to relaunch online sports betting, but the market has not yet entered the licensing or operational stage."
+    ]
+  }
+}

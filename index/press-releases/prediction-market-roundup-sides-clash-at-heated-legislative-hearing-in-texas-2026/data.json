@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/data.json",
+  "title": "Prediction market roundup: Sides clash at heated legislative hearing in Texas — CryptoCasinoMedia",
+  "description": "The AGA advised Texas to sue prediction markets, while Kalshi warned legislators on offshore alternatives at the Austin hearing.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/brianne-texas-hearing.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: Sides clash at heated legislative hearing in Texas",
+        "description": "The AGA advised Texas to sue prediction markets, while Kalshi warned legislators on offshore alternatives at the Austin hearing.",
+        "datePublished": "2026-09-18T21:56:18Z",
+        "dateModified": "2026-09-18T21:56:18Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/brianne-texas-hearing.jpg?v=3",
+          "caption": "Prediction market roundup: Sides clash at heated legislative hearing in Texas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The old adage “Everything is Bigger in Texas” does not refer solely to the state’s massive geographic size, which, at 268,820 square miles, ranks as the second-largest state in the US behind Alaska. Instead, the phrase embodies the ethos of the Lone Star State, where Texans demonstrate a sense of pride and identity that exemplifies the state’s outsized persona. As event contracts proliferate, the adage could be applied to prediction markets, where volume ranks among the highest in the nation. Last Sunday, for instance, trading activity for an NFL matchup between the Dallas Cowboys and the New York Giants topped $208 million across US markets , figures from Aldrin Research show. At Kalshi, volume for the NFC East showdown on Sunday Night Football eclipsed that of any NFL regular-season game last year. The volume is not only seen across NFL markets, but also on those in college football, which is practically a religion in Texas. When Ohio State faced Texas in a Top 5 matchup on 12 September, volume surpassed 50.7 million contracts traded, according to Odds Shopper , a prediction market tracking site. The robust activity set the stage for an intense legislative hearing three days later in the Texas Senate. The 62-minute hearing featuring Kalshi and a prominent lobbyist from the American Gaming Association provided a blueprint for the state’s evaluation of prediction markets next year. Before the calendar turns to 2027, though, stakeholders will monitor races for governor, attorney general and the US Senate on election night. The results in all three Texas races will likely have a major impact on the future of prediction markets inside the state. Convened by Texas State Senator Bryan Hughes, the hearing in the Senate Committee on State Affairs examined the relationship between federally regulated derivatives markets and state-prohibited gambling. Research from Eilers & Krejcik Gaming in April found that 43% of activity from sports event contracts came from two states, Texas and California. A separate breakout of Texas activity alone is not publicly available. At Tuesday’s hearing, AGA Vice President Tres York testified before the committee alongside Robert DeNault, head of enforcement and legal counsel at Kalshi. The AGA, one of the nation’s most strident critics of prediction markets, argued that an event contract on the Cowboys to beat the Giants does not differ fundamentally from the same wager placed at a sportsbook.",
+        "dateline": "2026-09-18 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The old adage “Everything is Bigger in Texas” does not refer solely to the state’s massive geographic size, which, at 268,820 square miles, ranks as the second-largest state in the US behind Alaska."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instead, the phrase embodies the ethos of the Lone Star State, where Texans demonstrate a sense of pride and identity that exemplifies the state’s outsized persona. As event contracts proliferate, the adage could be applied to prediction markets, where volume ranks among the highest in the nation. Last Sunday, for instance, trading activity for an NFL matchup between the Dallas Cowboys and the New York Giants topped $208 million across US markets , figures from Aldrin Research show. At Kalshi, volume for the NFC East showdown on Sunday Night Football eclipsed that of any NFL regular-season game last year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: Sides clash at heated legislative hearing in Texas",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-29033513",
+    "slug": "prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026",
+    "title": "Prediction market roundup: Sides clash at heated legislative hearing in Texas",
+    "publishedAt": "2026-09-18T21:56:18Z",
+    "modifiedAt": "2026-09-18T21:56:18Z",
+    "dateline": "2026-09-18 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/prediction-market-roundup-91826/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/brianne-texas-hearing.jpg?v=3",
+    "excerpt": "The AGA advised Texas to sue prediction markets, while Kalshi warned legislators on offshore alternatives at the Austin hearing.",
+    "lede": "The old adage “Everything is Bigger in Texas” does not refer solely to the state’s massive geographic size, which, at 268,820 square miles, ranks as the second-largest state in the US behind Alaska.",
+    "body": [
+      "The old adage “Everything is Bigger in Texas” does not refer solely to the state’s massive geographic size, which, at 268,820 square miles, ranks as the second-largest state in the US behind Alaska.",
+      "Instead, the phrase embodies the ethos of the Lone Star State, where Texans demonstrate a sense of pride and identity that exemplifies the state’s outsized persona. As event contracts proliferate, the adage could be applied to prediction markets, where volume ranks among the highest in the nation. Last Sunday, for instance, trading activity for an NFL matchup between the Dallas Cowboys and the New York Giants topped $208 million across US markets , figures from Aldrin Research show. At Kalshi, volume for the NFC East showdown on Sunday Night Football eclipsed that of any NFL regular-season game last year.",
+      "The volume is not only seen across NFL markets, but also on those in college football, which is practically a religion in Texas. When Ohio State faced Texas in a Top 5 matchup on 12 September, volume surpassed 50.7 million contracts traded, according to Odds Shopper , a prediction market tracking site. The robust activity set the stage for an intense legislative hearing three days later in the Texas Senate.",
+      "The 62-minute hearing featuring Kalshi and a prominent lobbyist from the American Gaming Association provided a blueprint for the state’s evaluation of prediction markets next year. Before the calendar turns to 2027, though, stakeholders will monitor races for governor, attorney general and the US Senate on election night. The results in all three Texas races will likely have a major impact on the future of prediction markets inside the state.",
+      "Convened by Texas State Senator Bryan Hughes, the hearing in the Senate Committee on State Affairs examined the relationship between federally regulated derivatives markets and state-prohibited gambling. Research from Eilers & Krejcik Gaming in April found that 43% of activity from sports event contracts came from two states, Texas and California. A separate breakout of Texas activity alone is not publicly available.",
+      "At Tuesday’s hearing, AGA Vice President Tres York testified before the committee alongside Robert DeNault, head of enforcement and legal counsel at Kalshi. The AGA, one of the nation’s most strident critics of prediction markets, argued that an event contract on the Cowboys to beat the Giants does not differ fundamentally from the same wager placed at a sportsbook."
+    ]
+  }
+}

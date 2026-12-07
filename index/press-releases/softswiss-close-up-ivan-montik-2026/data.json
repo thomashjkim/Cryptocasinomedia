@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-ivan-montik-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-ivan-montik-2026/data.json",
+  "title": "SOFTSWISS Close-Up: Ivan Montik — CryptoCasinoMedia",
+  "description": "SOFTSWISS Close-Up explores the ideas, perspectives and ambitions shaping the company’s next chapter.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/ivan-montik-close-up-e1783498785726.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-ivan-montik-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SOFTSWISS Close-Up: Ivan Montik",
+        "description": "SOFTSWISS Close-Up explores the ideas, perspectives and ambitions shaping the company’s next chapter.",
+        "datePublished": "2026-07-08T07:00:00Z",
+        "dateModified": "2026-07-08T07:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-ivan-montik-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/ivan-montik-close-up-e1783498785726.png?v=3",
+          "caption": "SOFTSWISS Close-Up: Ivan Montik",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "In this conversation, founder Ivan Montik reflects on how SOFTSWISS has evolved over the years, why flexibility remains one of the company’s greatest strengths and what it takes to stay ahead in a fast-moving industry. When you look at SOFTSWISS today, what’s the biggest difference between the company you started and the company you lead now? Today, SOFTSWISS is a large-scale global business that stands firmly on its own feet. Over the years, we’ve built an entire ecosystem of products, developed strong leadership teams and grown into a mature company operating on a global scale. It’s obviously no longer a startup. When you start a company, there’s always a lot of uncertainty. You have a vision, you make plans and you know where you want to go, but you can’t really predict what comes next. Today, we’re in a very different position. SOFTSWISS has become a stable B2B company with a strong foundation, a global presence and the experience that comes from years of growth. What I’m most proud of is that we haven’t lost the flexibility that helped us grow in the first place. We continue to look for new management approaches, rethink the way we operate and adapt to changes in the market.",
+        "dateline": "2026-07-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In this conversation, founder Ivan Montik reflects on how SOFTSWISS has evolved over the years, why flexibility remains one of the company’s greatest strengths and what it takes to stay ahead in a fast-moving industry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When you look at SOFTSWISS today, what’s the biggest difference between the company you started and the company you lead now?"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SOFTSWISS Close-Up: Ivan Montik",
+            "item": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-ivan-montik-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-86227105",
+    "slug": "softswiss-close-up-ivan-montik-2026",
+    "title": "SOFTSWISS Close-Up: Ivan Montik",
+    "publishedAt": "2026-07-08T07:00:00Z",
+    "modifiedAt": "2026-07-08T07:00:00Z",
+    "dateline": "2026-07-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/strategy/softswiss-close-up-ivan-montik/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/ivan-montik-close-up-e1783498785726.png?v=3",
+    "excerpt": "SOFTSWISS Close-Up explores the ideas, perspectives and ambitions shaping the company’s next chapter.",
+    "lede": "In this conversation, founder Ivan Montik reflects on how SOFTSWISS has evolved over the years, why flexibility remains one of the company’s greatest strengths and what it takes to stay ahead in a fast-moving industry.",
+    "body": [
+      "In this conversation, founder Ivan Montik reflects on how SOFTSWISS has evolved over the years, why flexibility remains one of the company’s greatest strengths and what it takes to stay ahead in a fast-moving industry.",
+      "When you look at SOFTSWISS today, what’s the biggest difference between the company you started and the company you lead now?",
+      "Today, SOFTSWISS is a large-scale global business that stands firmly on its own feet. Over the years, we’ve built an entire ecosystem of products, developed strong leadership teams and grown into a mature company operating on a global scale. It’s obviously no longer a startup.",
+      "When you start a company, there’s always a lot of uncertainty. You have a vision, you make plans and you know where you want to go, but you can’t really predict what comes next.",
+      "Today, we’re in a very different position. SOFTSWISS has become a stable B2B company with a strong foundation, a global presence and the experience that comes from years of growth.",
+      "What I’m most proud of is that we haven’t lost the flexibility that helped us grow in the first place. We continue to look for new management approaches, rethink the way we operate and adapt to changes in the market."
+    ]
+  }
+}

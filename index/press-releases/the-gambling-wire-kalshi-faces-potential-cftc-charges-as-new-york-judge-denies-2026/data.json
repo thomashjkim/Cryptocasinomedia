@@ -1,0 +1,188 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/data.json",
+  "title": "The Gambling Wire: Kalshi Faces Potential CFTC Charges as New York Judge Denies Novig Injunction — CryptoCasinoMedia",
+  "description": "The CFTC could penalize Kalshi over contract filings, while a New York judge rejects Novig’s attempt to block state gambling laws. Prediction markets faced fresh regulatory and legal setbacks Tuesday, as reports emerged that the Commodity Futures Trading Commi",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/new-york-federal-courthouse-novig-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Gambling Wire: Kalshi Faces Potential CFTC Charges as New York Judge Denies Novig Injunction",
+        "description": "The CFTC could penalize Kalshi over contract filings, while a New York judge rejects Novig’s attempt to block state gambling laws. Prediction markets faced fresh regulatory and legal setbacks Tuesday, as reports emerged that the Commodity Futures Trading Commi",
+        "datePublished": "2026-11-11T10:42:49Z",
+        "dateModified": "2026-11-11T10:42:49Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/new-york-federal-courthouse-novig-.jpg?v=3",
+          "caption": "The Gambling Wire: Kalshi Faces Potential CFTC Charges as New York Judge Denies Novig Injunction",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "The CFTC could penalize Kalshi over contract filings, while a New York judge rejects Novig’s attempt to block state gambling laws. Prediction markets faced fresh regulatory and legal setbacks Tuesday, as reports emerged that the Commodity Futures Trading Commission (CFTC) could charge Kalshi. A federal judge in New York also denied Novig’s request for an injunction against state officials. The developments came as Rep. Ro Khanna called for Congress to ban sports prediction markets, adding to growing political scrutiny of the industry. Elsewhere, DraftKings acknowledged sending a personalized NBA player video to a customer, Texas lawmakers filed new bills to legalize casino gaming and sports betting, and Pennsylvania State Police reported 99% compliance with skill game removal. The CFTC has privately warned Kalshi that it could face imminent enforcement charges over possible failures to properly notify the agency about new contracts, according to reports from Politico and Reuters. A person with direct knowledge told Politico the investigation has been underway for months and concerns whether Kalshi complied with federal product notification requirements for dozens of contracts. No public charges have been announced, but the warning suggests they could be imminent. A settlement is also possible.",
+        "dateline": "2026-11-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          },
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CFTC could penalize Kalshi over contract filings, while a New York judge rejects Novig’s attempt to block state gambling laws."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prediction markets faced fresh regulatory and legal setbacks Tuesday, as reports emerged that the Commodity Futures Trading Commission (CFTC) could charge Kalshi. A federal judge in New York also denied Novig’s request for an injunction against state officials."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Gambling Wire: Kalshi Faces Potential CFTC Charges as New York Judge Denies Novig Injunction",
+            "item": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-28138969",
+    "slug": "the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026",
+    "title": "The Gambling Wire: Kalshi Faces Potential CFTC Charges as New York Judge Denies Novig Injunction",
+    "publishedAt": "2026-11-11T10:42:49Z",
+    "modifiedAt": "2026-11-11T10:42:49Z",
+    "dateline": "2026-11-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/203305/kalshi-cftc-charges-novig-new-york-injunction",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/new-york-federal-courthouse-novig-.jpg?v=3",
+    "excerpt": "The CFTC could penalize Kalshi over contract filings, while a New York judge rejects Novig’s attempt to block state gambling laws. Prediction markets faced fresh regulatory and legal setbacks Tuesday, as reports emerged that the Commodity Futures Trading Commi",
+    "lede": "The CFTC could penalize Kalshi over contract filings, while a New York judge rejects Novig’s attempt to block state gambling laws.",
+    "body": [
+      "The CFTC could penalize Kalshi over contract filings, while a New York judge rejects Novig’s attempt to block state gambling laws.",
+      "Prediction markets faced fresh regulatory and legal setbacks Tuesday, as reports emerged that the Commodity Futures Trading Commission (CFTC) could charge Kalshi. A federal judge in New York also denied Novig’s request for an injunction against state officials.",
+      "The developments came as Rep. Ro Khanna called for Congress to ban sports prediction markets, adding to growing political scrutiny of the industry.",
+      "Elsewhere, DraftKings acknowledged sending a personalized NBA player video to a customer, Texas lawmakers filed new bills to legalize casino gaming and sports betting, and Pennsylvania State Police reported 99% compliance with skill game removal.",
+      "The CFTC has privately warned Kalshi that it could face imminent enforcement charges over possible failures to properly notify the agency about new contracts, according to reports from Politico and Reuters.",
+      "A person with direct knowledge told Politico the investigation has been underway for months and concerns whether Kalshi complied with federal product notification requirements for dozens of contracts. No public charges have been announced, but the warning suggests they could be imminent. A settlement is also possible."
+    ]
+  }
+}

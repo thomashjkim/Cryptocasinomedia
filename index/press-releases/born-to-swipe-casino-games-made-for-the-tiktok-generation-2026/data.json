@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/born-to-swipe-casino-games-made-for-the-tiktok-generation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/born-to-swipe-casino-games-made-for-the-tiktok-generation-2026/data.json",
+  "title": "Born to swipe: Casino games made for the TikTok Generation — CryptoCasinoMedia",
+  "description": "The next generation of casino players has grown up swiping through endless streams of fast, engaging content. Swipe Games founder and CEO George Yashin explains how his company is bringing that behaviour into iGaming, combining short-form video, instant bettin",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/09/img-4498.png?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/born-to-swipe-casino-games-made-for-the-tiktok-generation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Born to swipe: Casino games made for the TikTok Generation",
+        "description": "The next generation of casino players has grown up swiping through endless streams of fast, engaging content. Swipe Games founder and CEO George Yashin explains how his company is bringing that behaviour into iGaming, combining short-form video, instant bettin",
+        "datePublished": "2026-09-02T11:00:12Z",
+        "dateModified": "2026-09-02T11:00:12Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/born-to-swipe-casino-games-made-for-the-tiktok-generation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/09/img-4498.png?v=3",
+          "caption": "Born to swipe: Casino games made for the TikTok Generation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Casino operators looking for the next generation of players face an unusual problem. Their prospective customers have grown up in a digital world built around simplicity, speed and instant gratification, yet much of the betting and gaming experience still speaks a very different language. Sports betting can confront the newcomer with unfamiliar odds, markets and terminology, while the event itself may take minutes or hours to produce a result. Traditional casino games, meanwhile, can feel far removed from the endless stream of short-form, constantly changing content that dominates TikTok , Instagram Reels and other social platforms. It was an encounter with that disconnect during the 2022 FIFA World Cup that ultimately set entrepreneur George Yashin on the path to founding Swipe Games . Yashin had spent around 15 years building businesses across industries ranging from fashion technology and retail hardware to sneaker cleaning, as well as investing in early-stage technology companies. Yet when he attempted to place a football bet, he found the interface so impenetrable that he eventually headed to a betting shop to ask how to do it. When he subsequently looked at casino games, something else struck him – the experience did not seem dramatically different from the slot machines he remembered seeing years earlier. “I started thinking about how to combine the really great monetisation of randomness in casino games with the attention loop of social media platforms,” Yashin says. “The idea was: what if you could bet on the result of a short video or a short TikTok?”",
+        "dateline": "2026-09-02 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Casino operators looking for the next generation of players face an unusual problem. Their prospective customers have grown up in a digital world built around simplicity, speed and instant gratification, yet much of the betting and gaming experience still speaks a very different language."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sports betting can confront the newcomer with unfamiliar odds, markets and terminology, while the event itself may take minutes or hours to produce a result. Traditional casino games, meanwhile, can feel far removed from the endless stream of short-form, constantly changing content that dominates TikTok , Instagram Reels and other social platforms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Born to swipe: Casino games made for the TikTok Generation",
+            "item": "https://cryptocasinomedia.com/press-releases/born-to-swipe-casino-games-made-for-the-tiktok-generation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-97396987",
+    "slug": "born-to-swipe-casino-games-made-for-the-tiktok-generation-2026",
+    "title": "Born to swipe: Casino games made for the TikTok Generation",
+    "publishedAt": "2026-09-02T11:00:12Z",
+    "modifiedAt": "2026-09-02T11:00:12Z",
+    "dateline": "2026-09-02 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/slots/swipe-games-casino-tiktok-generation/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/09/img-4498.png?v=3",
+    "excerpt": "The next generation of casino players has grown up swiping through endless streams of fast, engaging content. Swipe Games founder and CEO George Yashin explains how his company is bringing that behaviour into iGaming, combining short-form video, instant bettin",
+    "lede": "Casino operators looking for the next generation of players face an unusual problem. Their prospective customers have grown up in a digital world built around simplicity, speed and instant gratification, yet much of the betting and gaming experience still speaks a very different language.",
+    "body": [
+      "Casino operators looking for the next generation of players face an unusual problem. Their prospective customers have grown up in a digital world built around simplicity, speed and instant gratification, yet much of the betting and gaming experience still speaks a very different language.",
+      "Sports betting can confront the newcomer with unfamiliar odds, markets and terminology, while the event itself may take minutes or hours to produce a result. Traditional casino games, meanwhile, can feel far removed from the endless stream of short-form, constantly changing content that dominates TikTok , Instagram Reels and other social platforms.",
+      "It was an encounter with that disconnect during the 2022 FIFA World Cup that ultimately set entrepreneur George Yashin on the path to founding Swipe Games .",
+      "Yashin had spent around 15 years building businesses across industries ranging from fashion technology and retail hardware to sneaker cleaning, as well as investing in early-stage technology companies. Yet when he attempted to place a football bet, he found the interface so impenetrable that he eventually headed to a betting shop to ask how to do it.",
+      "When he subsequently looked at casino games, something else struck him – the experience did not seem dramatically different from the slot machines he remembered seeing years earlier.",
+      "“I started thinking about how to combine the really great monetisation of randomness in casino games with the attention loop of social media platforms,” Yashin says. “The idea was: what if you could bet on the result of a short video or a short TikTok?”"
+    ]
+  }
+}

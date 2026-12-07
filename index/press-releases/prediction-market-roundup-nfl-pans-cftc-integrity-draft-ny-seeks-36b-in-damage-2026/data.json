@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-pans-cftc-integrity-draft-ny-seeks-36b-in-damage-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-pans-cftc-integrity-draft-ny-seeks-36b-in-damage-2026/data.json",
+  "title": "Prediction market roundup: NFL pans CFTC integrity draft, NY seeks $36B in damages against Kalshi — CryptoCasinoMedia",
+  "description": "The NFL joined several leagues in urging the CFTC to establish minimum age standards for sports-event trading, while New York took Kalshi to court in a hectic week.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/trump-goodell.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-pans-cftc-integrity-draft-ny-seeks-36b-in-damage-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Prediction market roundup: NFL pans CFTC integrity draft, NY seeks $36B in damages against Kalshi",
+        "description": "The NFL joined several leagues in urging the CFTC to establish minimum age standards for sports-event trading, while New York took Kalshi to court in a hectic week.",
+        "datePublished": "2026-07-31T23:06:56Z",
+        "dateModified": "2026-07-31T23:06:56Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-pans-cftc-integrity-draft-ny-seeks-36b-in-damage-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/trump-goodell.jpg?v=3",
+          "caption": "Prediction market roundup: NFL pans CFTC integrity draft, NY seeks $36B in damages against Kalshi",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Ahead of Super Bowl 60 in February, NFL Executive Vice President Jeff Miller appeared to warm up somewhat to the widespread adoption of sports event contracts without fully endorsing the shiny new toy. In an interview with Front Office Sports, Miller described the asset class as “innovative”, while cautioning that the league needed more regulatory clarity before establishing a course of action. Last December, in written testimony to the US House Committee on Agriculture, Miller wrote that the league was “particularly troubled” that certain contracts fell outside the “purview of state regulatory authorities and the safeguards they impose upon the industry”. This week, the NFL submitted a letter to the Commodity Futures Trading Commission before a public comment period for proposed rules on sports-event contracts closed on 27 July. The CFTC’s 267-page draft rule proposal released in June established a comprehensive set of guidelines for determinations on whether the contracts involve unlawful activity or are contrary to public interest. Although the NFL believes the proposed rules contain several productive aspects, it still wrote that the draft fell “significantly short” of protecting the integrity of sports and the fans who participate in the markets. The NFL is advocating for outright bans on micro-bets, player props and award markets it views as susceptible to manipulation by a single player. The league also called on the CFTC to establish stronger rules to curb insider trading and establish a registry for league-specific prohibited bettors. “It is surprising that further common-sense integrity and consumer protection measures provided in the prior league comment letter were not adopted,” the NFL wrote.",
+        "dateline": "2026-07-31 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          },
+          {
+            "@type": "Thing",
+            "name": "CFTC",
+            "sameAs": "https://en.wikipedia.org/wiki/Commodity_Futures_Trading_Commission"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ahead of Super Bowl 60 in February, NFL Executive Vice President Jeff Miller appeared to warm up somewhat to the widespread adoption of sports event contracts without fully endorsing the shiny new toy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an interview with Front Office Sports, Miller described the asset class as “innovative”, while cautioning that the league needed more regulatory clarity before establishing a course of action. Last December, in written testimony to the US House Committee on Agriculture, Miller wrote that the league was “particularly troubled” that certain contracts fell outside the “purview of state regulatory authorities and the safeguards they impose upon the industry”."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Prediction market roundup: NFL pans CFTC integrity draft, NY seeks $36B in damages against Kalshi",
+            "item": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-pans-cftc-integrity-draft-ny-seeks-36b-in-damage-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-24031533",
+    "slug": "prediction-market-roundup-nfl-pans-cftc-integrity-draft-ny-seeks-36b-in-damage-2026",
+    "title": "Prediction market roundup: NFL pans CFTC integrity draft, NY seeks $36B in damages against Kalshi",
+    "publishedAt": "2026-07-31T23:06:56Z",
+    "modifiedAt": "2026-07-31T23:06:56Z",
+    "dateline": "2026-07-31 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-nfl-pans-cftc-integrity-draft-ny-seeks-36b-in-damages-against-kalshi/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/trump-goodell.jpg?v=3",
+    "excerpt": "The NFL joined several leagues in urging the CFTC to establish minimum age standards for sports-event trading, while New York took Kalshi to court in a hectic week.",
+    "lede": "Ahead of Super Bowl 60 in February, NFL Executive Vice President Jeff Miller appeared to warm up somewhat to the widespread adoption of sports event contracts without fully endorsing the shiny new toy.",
+    "body": [
+      "Ahead of Super Bowl 60 in February, NFL Executive Vice President Jeff Miller appeared to warm up somewhat to the widespread adoption of sports event contracts without fully endorsing the shiny new toy.",
+      "In an interview with Front Office Sports, Miller described the asset class as “innovative”, while cautioning that the league needed more regulatory clarity before establishing a course of action. Last December, in written testimony to the US House Committee on Agriculture, Miller wrote that the league was “particularly troubled” that certain contracts fell outside the “purview of state regulatory authorities and the safeguards they impose upon the industry”.",
+      "This week, the NFL submitted a letter to the Commodity Futures Trading Commission before a public comment period for proposed rules on sports-event contracts closed on 27 July. The CFTC’s 267-page draft rule proposal released in June established a comprehensive set of guidelines for determinations on whether the contracts involve unlawful activity or are contrary to public interest.",
+      "Although the NFL believes the proposed rules contain several productive aspects, it still wrote that the draft fell “significantly short” of protecting the integrity of sports and the fans who participate in the markets.",
+      "The NFL is advocating for outright bans on micro-bets, player props and award markets it views as susceptible to manipulation by a single player. The league also called on the CFTC to establish stronger rules to curb insider trading and establish a registry for league-specific prohibited bettors.",
+      "“It is surprising that further common-sense integrity and consumer protection measures provided in the prior league comment letter were not adopted,” the NFL wrote."
+    ]
+  }
+}

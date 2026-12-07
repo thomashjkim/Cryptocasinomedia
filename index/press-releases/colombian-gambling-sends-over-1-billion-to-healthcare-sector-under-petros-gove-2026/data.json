@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/colombian-gambling-sends-over-1-billion-to-healthcare-sector-under-petros-gove-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/colombian-gambling-sends-over-1-billion-to-healthcare-sector-under-petros-gove-2026/data.json",
+  "title": "Colombian gambling sends over $1 billion to healthcare sector under Petro’s government — CryptoCasinoMedia",
+  "description": "Nearly half of the COP9.2 trillion transferred from gambling to the Colombian healthcare system since Coljuegos’ inception in 2012 has come after the election of current president Gustavo Petro in 2022.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-daniel-cely-111152608-13823694-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/colombian-gambling-sends-over-1-billion-to-healthcare-sector-under-petros-gove-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Colombian gambling sends over $1 billion to healthcare sector under Petro’s government",
+        "description": "Nearly half of the COP9.2 trillion transferred from gambling to the Colombian healthcare system since Coljuegos’ inception in 2012 has come after the election of current president Gustavo Petro in 2022.",
+        "datePublished": "2026-05-08T10:19:00Z",
+        "dateModified": "2026-05-08T10:19:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/colombian-gambling-sends-over-1-billion-to-healthcare-sector-under-petros-gove-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-daniel-cely-111152608-13823694-scaled.jpg?v=3",
+          "caption": "Colombian gambling sends over $1 billion to healthcare sector under Petro’s government",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "On Thursday, Colombian gambling regulator Coljuegos reported the sector had transferred over COP4 trillion ($1.07 billion) in funding to the nation’s healthcare system since 2022. Since Gustavo Petro’s election as Colombia’s president in 2022, COP4.01 trillion has been collected in taxes and forwarded to the healthcare sector , more than during any other administration. The figure makes up 44.46% of the COP9.2 trillion total that has been transferred to Colombian healthcare by the gambling sector since Coljuegos’ formation in 2012. Coljuegos President Marco Emilio Hincapié said Petro’s government had “made history in the industry”, while voicing his confidence that 2026 would prove to be a record-breaking year in terms of supporting healthcare in Colombia. “During our administration, the gambling sector has experienced its best period ever,” Hincapié said at the 10th Ibero-American Gaming Summit in Bogotá. “This year alone, between January and May, we have already reached a revenue of COP532.573 billion. “In 2026, we will surpass our own previous figures.”",
+        "dateline": "2026-05-08 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Thursday, Colombian gambling regulator Coljuegos reported the sector had transferred over COP4 trillion ($1.07 billion) in funding to the nation’s healthcare system since 2022."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since Gustavo Petro’s election as Colombia’s president in 2022, COP4.01 trillion has been collected in taxes and forwarded to the healthcare sector , more than during any other administration."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Colombian gambling sends over $1 billion to healthcare sector under Petro’s government",
+            "item": "https://cryptocasinomedia.com/press-releases/colombian-gambling-sends-over-1-billion-to-healthcare-sector-under-petros-gove-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-83428387",
+    "slug": "colombian-gambling-sends-over-1-billion-to-healthcare-sector-under-petros-gove-2026",
+    "title": "Colombian gambling sends over $1 billion to healthcare sector under Petro’s government",
+    "publishedAt": "2026-05-08T10:19:00Z",
+    "modifiedAt": "2026-05-08T10:19:00Z",
+    "dateline": "2026-05-08 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/finance/tax/colombian-gambling-healthcare-sector-transfers-petro-government/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/05/pexels-daniel-cely-111152608-13823694-scaled.jpg?v=3",
+    "excerpt": "Nearly half of the COP9.2 trillion transferred from gambling to the Colombian healthcare system since Coljuegos’ inception in 2012 has come after the election of current president Gustavo Petro in 2022.",
+    "lede": "On Thursday, Colombian gambling regulator Coljuegos reported the sector had transferred over COP4 trillion ($1.07 billion) in funding to the nation’s healthcare system since 2022.",
+    "body": [
+      "On Thursday, Colombian gambling regulator Coljuegos reported the sector had transferred over COP4 trillion ($1.07 billion) in funding to the nation’s healthcare system since 2022.",
+      "Since Gustavo Petro’s election as Colombia’s president in 2022, COP4.01 trillion has been collected in taxes and forwarded to the healthcare sector , more than during any other administration.",
+      "The figure makes up 44.46% of the COP9.2 trillion total that has been transferred to Colombian healthcare by the gambling sector since Coljuegos’ formation in 2012.",
+      "Coljuegos President Marco Emilio Hincapié said Petro’s government had “made history in the industry”, while voicing his confidence that 2026 would prove to be a record-breaking year in terms of supporting healthcare in Colombia.",
+      "“During our administration, the gambling sector has experienced its best period ever,” Hincapié said at the 10th Ibero-American Gaming Summit in Bogotá. “This year alone, between January and May, we have already reached a revenue of COP532.573 billion.",
+      "“In 2026, we will surpass our own previous figures.”"
+    ]
+  }
+}

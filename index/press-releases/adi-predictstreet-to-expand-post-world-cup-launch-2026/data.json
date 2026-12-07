@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-expand-post-world-cup-launch-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-expand-post-world-cup-launch-2026/data.json",
+  "title": "ADI Predictstreet to expand post-World Cup launch — CryptoCasinoMedia",
+  "description": "The platform remains under investigation from the GGL for its advertising during the World Cup.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/07/fauzan-saari-amhdn68wjpc-unsplash-2-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-expand-post-world-cup-launch-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ADI Predictstreet to expand post-World Cup launch",
+        "description": "The platform remains under investigation from the GGL for its advertising during the World Cup.",
+        "datePublished": "2026-07-03T12:26:28Z",
+        "dateModified": "2026-07-03T12:26:28Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-expand-post-world-cup-launch-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/07/fauzan-saari-amhdn68wjpc-unsplash-2-scaled.jpg?v=3",
+          "caption": "ADI Predictstreet to expand post-World Cup launch",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "ADI Predictstreet, a Gibraltar-licensed prediction market platform and FIFA’s Official Prediction Market Partner for the 2026 World Cup, has secured regulatory clearance to broaden its offering beyond football. The company announced on Thursday that it planned to extend its prediction markets to cover a wider array of sectors including other sports, entertainment, culture, weather and selected political events. Gibraltar’s regulatory authorities have approved ADI Predictstreet’s initial regulatory framework following an extensive review of the platform’s operations. The endorsement allows the platform to progress with a phased rollout of new, regulated prediction markets beyond the football season. Dimitrios Psarrakis, chief executive of ADI Predictstreet, highlighted the importance of this development. “Successfully completing this first phase with Gibraltar validates both our platform and our approach to responsible innovation,” he said. Psarrakis emphasised that while sport served as the ideal entry point for their global launch, the company’s long-term goal is to establish a platform enabling users to forecast a variety of real-world events that influence society.",
+        "dateline": "2026-07-03 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ADI Predictstreet, a Gibraltar-licensed prediction market platform and FIFA’s Official Prediction Market Partner for the 2026 World Cup, has secured regulatory clearance to broaden its offering beyond football."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company announced on Thursday that it planned to extend its prediction markets to cover a wider array of sectors including other sports, entertainment, culture, weather and selected political events."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ADI Predictstreet to expand post-World Cup launch",
+            "item": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-expand-post-world-cup-launch-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-891119",
+    "slug": "adi-predictstreet-to-expand-post-world-cup-launch-2026",
+    "title": "ADI Predictstreet to expand post-World Cup launch",
+    "publishedAt": "2026-07-03T12:26:28Z",
+    "modifiedAt": "2026-07-03T12:26:28Z",
+    "dateline": "2026-07-03 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/adi-predictstreet-to-expand-post-world-cup-launch/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/07/fauzan-saari-amhdn68wjpc-unsplash-2-scaled.jpg?v=3",
+    "excerpt": "The platform remains under investigation from the GGL for its advertising during the World Cup.",
+    "lede": "ADI Predictstreet, a Gibraltar-licensed prediction market platform and FIFA’s Official Prediction Market Partner for the 2026 World Cup, has secured regulatory clearance to broaden its offering beyond football.",
+    "body": [
+      "ADI Predictstreet, a Gibraltar-licensed prediction market platform and FIFA’s Official Prediction Market Partner for the 2026 World Cup, has secured regulatory clearance to broaden its offering beyond football.",
+      "The company announced on Thursday that it planned to extend its prediction markets to cover a wider array of sectors including other sports, entertainment, culture, weather and selected political events.",
+      "Gibraltar’s regulatory authorities have approved ADI Predictstreet’s initial regulatory framework following an extensive review of the platform’s operations.",
+      "The endorsement allows the platform to progress with a phased rollout of new, regulated prediction markets beyond the football season.",
+      "Dimitrios Psarrakis, chief executive of ADI Predictstreet, highlighted the importance of this development. “Successfully completing this first phase with Gibraltar validates both our platform and our approach to responsible innovation,” he said.",
+      "Psarrakis emphasised that while sport served as the ideal entry point for their global launch, the company’s long-term goal is to establish a platform enabling users to forecast a variety of real-world events that influence society."
+    ]
+  }
+}

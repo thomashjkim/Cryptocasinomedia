@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kambi-how-15-years-of-trading-data-turned-into-an-ai-edge-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-how-15-years-of-trading-data-turned-into-an-ai-edge-2026/data.json",
+  "title": "Kambi: How 15 years of trading data turned into an AI edge — CryptoCasinoMedia",
+  "description": "AI has become a buzzword in the sports betting industry over the last couple of years. But for Kambi, AI trading is part of its core sportsbook infrastructure, with more than 70% of betting activity across its network now processed by AI. The technology suppor",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Kambi-OL.webp?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kambi-how-15-years-of-trading-data-turned-into-an-ai-edge-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kambi: How 15 years of trading data turned into an AI edge",
+        "description": "AI has become a buzzword in the sports betting industry over the last couple of years. But for Kambi, AI trading is part of its core sportsbook infrastructure, with more than 70% of betting activity across its network now processed by AI. The technology suppor",
+        "datePublished": "2026-10-16T08:00:00Z",
+        "dateModified": "2026-10-16T08:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kambi-how-15-years-of-trading-data-turned-into-an-ai-edge-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Kambi-OL.webp?v=3",
+          "caption": "Kambi: How 15 years of trading data turned into an AI edge",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "AI has become a buzzword in the sports betting industry over the last couple of years. But for Kambi , AI trading is part of its core sportsbook infrastructure, with more than 70% of betting activity across its network now processed by AI. The technology supports increasingly complex products, from Bet Builders to player props and in-play markets, while helping operators improve pricing, risk management and margins. Kambi’s SVP Trading Oliver Lamb tells SBC that the company’s advantage comes from combining AI with more than 15 years of historical trading, pricing and outcome data. After years of development, the technology now underpins its trading operations, including every match of the FIFA World Cup this last summer. Kambi’s AI models draw on accumulated trading data to improve pricing and risk management over time. That’s why Lamb explains that the provider gains an edge that “doesn’t really come from just the AI on its own,” but from building on more than 15 years of historical trading, pricing, and outcome data. Kambi began developing its AI trading capabilities in 2021, with the technology proven in production by 2022. By 2024, AI was fully embedded across its trading operation. This year, the system expanded to handle multiple sports concurrently and now processes more than 70% of bets across the network. Lamb says this reflects years of investment rather than a feature added to an existing product, with the technology becoming core infrastructure for the company. AI allows Kambi to generate and update prices in real time, while continuously learning from historical and current trading activity. For operators, this can mean more accurate pricing, stronger margin protection and greater flexibility to introduce complex products. The network also gives Kambi access to trading patterns across multiple operators and markets, helping it identify anomalies that individual operators might struggle to detect independently.",
+        "dateline": "2026-10-16 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI has become a buzzword in the sports betting industry over the last couple of years. But for Kambi , AI trading is part of its core sportsbook infrastructure, with more than 70% of betting activity across its network now processed by AI. The technology supports increasingly complex products, from Bet Builders to player props and in-play markets, while helping operators improve pricing, risk management and margins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kambi’s SVP Trading Oliver Lamb tells SBC that the company’s advantage comes from combining AI with more than 15 years of historical trading, pricing and outcome data. After years of development, the technology now underpins its trading operations, including every match of the FIFA World Cup this last summer."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kambi: How 15 years of trading data turned into an AI edge",
+            "item": "https://cryptocasinomedia.com/press-releases/kambi-how-15-years-of-trading-data-turned-into-an-ai-edge-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-4355503",
+    "slug": "kambi-how-15-years-of-trading-data-turned-into-an-ai-edge-2026",
+    "title": "Kambi: How 15 years of trading data turned into an AI edge",
+    "publishedAt": "2026-10-16T08:00:00Z",
+    "modifiedAt": "2026-10-16T08:00:00Z",
+    "dateline": "2026-10-16 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/10/16/kambi-ai-trading-data-edge/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/Kambi-OL.webp?v=3",
+    "excerpt": "AI has become a buzzword in the sports betting industry over the last couple of years. But for Kambi, AI trading is part of its core sportsbook infrastructure, with more than 70% of betting activity across its network now processed by AI. The technology suppor",
+    "lede": "AI has become a buzzword in the sports betting industry over the last couple of years. But for Kambi , AI trading is part of its core sportsbook infrastructure, with more than 70% of betting activity across its network now processed by AI. The technology supports increasingly complex products, from Bet Builders to player props and in-play markets, while helping operators improve pricing, risk management and margins.",
+    "body": [
+      "AI has become a buzzword in the sports betting industry over the last couple of years. But for Kambi , AI trading is part of its core sportsbook infrastructure, with more than 70% of betting activity across its network now processed by AI. The technology supports increasingly complex products, from Bet Builders to player props and in-play markets, while helping operators improve pricing, risk management and margins.",
+      "Kambi’s SVP Trading Oliver Lamb tells SBC that the company’s advantage comes from combining AI with more than 15 years of historical trading, pricing and outcome data. After years of development, the technology now underpins its trading operations, including every match of the FIFA World Cup this last summer.",
+      "Kambi’s AI models draw on accumulated trading data to improve pricing and risk management over time. That’s why Lamb explains that the provider gains an edge that “doesn’t really come from just the AI on its own,” but from building on more than 15 years of historical trading, pricing, and outcome data.",
+      "Kambi began developing its AI trading capabilities in 2021, with the technology proven in production by 2022. By 2024, AI was fully embedded across its trading operation. This year, the system expanded to handle multiple sports concurrently and now processes more than 70% of bets across the network.",
+      "Lamb says this reflects years of investment rather than a feature added to an existing product, with the technology becoming core infrastructure for the company.",
+      "AI allows Kambi to generate and update prices in real time, while continuously learning from historical and current trading activity. For operators, this can mean more accurate pricing, stronger margin protection and greater flexibility to introduce complex products. The network also gives Kambi access to trading patterns across multiple operators and markets, helping it identify anomalies that individual operators might struggle to detect independently."
+    ]
+  }
+}

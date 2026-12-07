@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/glasgow-awarded-levy-grant-to-tackle-gambling-related-harms-as-cost-of-harm-ex-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/glasgow-awarded-levy-grant-to-tackle-gambling-related-harms-as-cost-of-harm-ex-2026/data.json",
+  "title": "Glasgow awarded levy grant to tackle gambling-related harms as cost of harm exceeds £15 million — CryptoCasinoMedia",
+  "description": "The grant will fund The Glasgow Project which aims to expand work carried out by the city’s established gambling harms group.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/08/artur-kraft-mzk3lqzf0xo-unsplash-scaled.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/glasgow-awarded-levy-grant-to-tackle-gambling-related-harms-as-cost-of-harm-ex-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Glasgow awarded levy grant to tackle gambling-related harms as cost of harm exceeds £15 million",
+        "description": "The grant will fund The Glasgow Project which aims to expand work carried out by the city’s established gambling harms group.",
+        "datePublished": "2026-08-10T11:21:46Z",
+        "dateModified": "2026-08-10T11:21:46Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/glasgow-awarded-levy-grant-to-tackle-gambling-related-harms-as-cost-of-harm-ex-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/08/artur-kraft-mzk3lqzf0xo-unsplash-scaled.jpg?v=3",
+          "caption": "Glasgow awarded levy grant to tackle gambling-related harms as cost of harm exceeds £15 million",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Glasgow City Council has been granted more than £3.44 million over the next three years, to extend its initiatives addressing gambling-related harm across the city. Reported by GlasgowLive , the funding will come from the industry’s statutory levy and will be used to support and expand “The Glasgow Project”, building on previous work led by the city’s established gambling harms groups. The funding will enable the expansion of prevention work within schools and youth services, providing support for young people facing gambling-related debt. Training for the workforce across health, community and public services is also planned, alongside targeted investment in three neighbourhoods identified as having the highest concentration of betting outlets. Key priorities for 2026-27 include recruiting additional staff for the prevention team, revitalising the multi-agency partnership and developing a specialist financial inclusion service to further aid those impacted. According to a recent report from Glasgow City Council Wellbeing, Equalities, Communities, Culture and Engagement City Policy Committee, the cost of gambling harm to Glasgow is the highest across Scotland at over £15 million a year.",
+        "dateline": "2026-08-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Glasgow City Council has been granted more than £3.44 million over the next three years, to extend its initiatives addressing gambling-related harm across the city."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reported by GlasgowLive , the funding will come from the industry’s statutory levy and will be used to support and expand “The Glasgow Project”, building on previous work led by the city’s established gambling harms groups."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Glasgow awarded levy grant to tackle gambling-related harms as cost of harm exceeds £15 million",
+            "item": "https://cryptocasinomedia.com/press-releases/glasgow-awarded-levy-grant-to-tackle-gambling-related-harms-as-cost-of-harm-ex-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-11149707",
+    "slug": "glasgow-awarded-levy-grant-to-tackle-gambling-related-harms-as-cost-of-harm-ex-2026",
+    "title": "Glasgow awarded levy grant to tackle gambling-related harms as cost of harm exceeds £15 million",
+    "publishedAt": "2026-08-10T11:21:46Z",
+    "modifiedAt": "2026-08-10T11:21:46Z",
+    "dateline": "2026-08-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/glasgow-awarded-grant-tackle-gambling-related-harms-fiscal-cost-15m/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/08/artur-kraft-mzk3lqzf0xo-unsplash-scaled.jpg?v=3",
+    "excerpt": "The grant will fund The Glasgow Project which aims to expand work carried out by the city’s established gambling harms group.",
+    "lede": "Glasgow City Council has been granted more than £3.44 million over the next three years, to extend its initiatives addressing gambling-related harm across the city.",
+    "body": [
+      "Glasgow City Council has been granted more than £3.44 million over the next three years, to extend its initiatives addressing gambling-related harm across the city.",
+      "Reported by GlasgowLive , the funding will come from the industry’s statutory levy and will be used to support and expand “The Glasgow Project”, building on previous work led by the city’s established gambling harms groups.",
+      "The funding will enable the expansion of prevention work within schools and youth services, providing support for young people facing gambling-related debt.",
+      "Training for the workforce across health, community and public services is also planned, alongside targeted investment in three neighbourhoods identified as having the highest concentration of betting outlets.",
+      "Key priorities for 2026-27 include recruiting additional staff for the prevention team, revitalising the multi-agency partnership and developing a specialist financial inclusion service to further aid those impacted.",
+      "According to a recent report from Glasgow City Council Wellbeing, Equalities, Communities, Culture and Engagement City Policy Committee, the cost of gambling harm to Glasgow is the highest across Scotland at over £15 million a year."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/data.json",
+  "title": "WagerWire receives approval in principle to launch predictions market in Gibraltar — CryptoCasinoMedia",
+  "description": "WagerWire has set its sights on international expansion with lofty plans to establish a prediction markets operation in Gibraltar.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/06/wiremarkets-release-medres.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "WagerWire receives approval in principle to launch predictions market in Gibraltar",
+        "description": "WagerWire has set its sights on international expansion with lofty plans to establish a prediction markets operation in Gibraltar.",
+        "datePublished": "2026-06-10T07:03:17Z",
+        "dateModified": "2026-06-10T07:03:17Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/06/wiremarkets-release-medres.jpg?v=3",
+          "caption": "WagerWire receives approval in principle to launch predictions market in Gibraltar",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "WagerWire is primed to launch a predictions market operation in Gibraltar after its parent company Wire Industries Inc received licence approval in principle, from the market’s regulator. The move will grant Wire Markets Ltd, Wire Industries’ predictions market subsidiary, the opportunity to establish a regulated operator in Gibraltar. Notably, the company stated “the approval in principle” positions the company to support future expansion into other jurisdictions globally. Gibraltar’s Minister for Justice, Trade and Industry Nigel Feetham set out plans in April for the peninsula to become among the first European jurisdictions to target and license the predictions market vertical. He told iGB: “Gibraltar has long served as a gateway for innovative gaming businesses seeking to operate on an international stage. “In WagerWire, we see a company with ambitions that extend well beyond a single market and a team that understands the importance of building within a robust regulatory framework. We look forward to continuing our engagement with the company through this process.”",
+        "dateline": "2026-06-10 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WagerWire is primed to launch a predictions market operation in Gibraltar after its parent company Wire Industries Inc received licence approval in principle, from the market’s regulator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The move will grant Wire Markets Ltd, Wire Industries’ predictions market subsidiary, the opportunity to establish a regulated operator in Gibraltar."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "WagerWire receives approval in principle to launch predictions market in Gibraltar",
+            "item": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-92089108",
+    "slug": "wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026",
+    "title": "WagerWire receives approval in principle to launch predictions market in Gibraltar",
+    "publishedAt": "2026-06-10T07:03:17Z",
+    "modifiedAt": "2026-06-10T07:03:17Z",
+    "dateline": "2026-06-10 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/wagerwire-receives-approval-in-principle-launch-prediction-market-gibraltar/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/06/wiremarkets-release-medres.jpg?v=3",
+    "excerpt": "WagerWire has set its sights on international expansion with lofty plans to establish a prediction markets operation in Gibraltar.",
+    "lede": "WagerWire is primed to launch a predictions market operation in Gibraltar after its parent company Wire Industries Inc received licence approval in principle, from the market’s regulator.",
+    "body": [
+      "WagerWire is primed to launch a predictions market operation in Gibraltar after its parent company Wire Industries Inc received licence approval in principle, from the market’s regulator.",
+      "The move will grant Wire Markets Ltd, Wire Industries’ predictions market subsidiary, the opportunity to establish a regulated operator in Gibraltar.",
+      "Notably, the company stated “the approval in principle” positions the company to support future expansion into other jurisdictions globally.",
+      "Gibraltar’s Minister for Justice, Trade and Industry Nigel Feetham set out plans in April for the peninsula to become among the first European jurisdictions to target and license the predictions market vertical.",
+      "He told iGB: “Gibraltar has long served as a gateway for innovative gaming businesses seeking to operate on an international stage.",
+      "“In WagerWire, we see a company with ambitions that extend well beyond a single market and a team that understands the importance of building within a robust regulatory framework. We look forward to continuing our engagement with the company through this process.”"
+    ]
+  }
+}

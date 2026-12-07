@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/jumpman-gamings-13m-tax-bill-wiped-clean-in-milestone-legal-decision-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/jumpman-gamings-13m-tax-bill-wiped-clean-in-milestone-legal-decision-2026/data.json",
+  "title": "Jumpman Gaming’s £13m tax bill wiped clean in milestone legal decision — CryptoCasinoMedia",
+  "description": "A landmark UK legal decision has reduced an online casino company’s tax bill from £13.2m to nothing, at least for now, all amidst yet another fiery debate around gambling taxation in the country. Jumpman Gaming, a Guernsey company which mainly provides slots, ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/10/UK-government-and-paper-bank-notes-e1791208088877.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/jumpman-gamings-13m-tax-bill-wiped-clean-in-milestone-legal-decision-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Jumpman Gaming’s £13m tax bill wiped clean in milestone legal decision",
+        "description": "A landmark UK legal decision has reduced an online casino company’s tax bill from £13.2m to nothing, at least for now, all amidst yet another fiery debate around gambling taxation in the country. Jumpman Gaming, a Guernsey company which mainly provides slots, ",
+        "datePublished": "2026-10-05T13:49:31Z",
+        "dateModified": "2026-10-05T13:49:31Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/jumpman-gamings-13m-tax-bill-wiped-clean-in-milestone-legal-decision-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/10/UK-government-and-paper-bank-notes-e1791208088877.jpg?v=3",
+          "caption": "Jumpman Gaming’s £13m tax bill wiped clean in milestone legal decision",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "A landmark UK legal decision has reduced an online casino company’s tax bill from £13.2m to nothing, at least for now, all amidst yet another fiery debate around gambling taxation in the country . Jumpman Gaming , a Guernsey company which mainly provides slots, secured a favourable ruling from the Upper Tribunal last week in its case against a Remote Gaming Duty (RGD) online gaming tax bill it was issued by HM Revenue and Customs (HMRC). The case concerned promotional free spins, and specifically the money won from these spins. For many, the logic would seem obvious – how can a promotional free spin which an operator gives a customer for free be taxed? The issue relates to re-wagering. As money won by customers via free spins was often subsequently re-gambled on the online casino, HMRC saw this as revenue that could be taxed. Jumpman saw things differently. HMRC had issued Jumpman the £13.2m RGD bill covering July 2018-December 2022. After assessing the bill, Jumpman took umbrage with the inclusion of one of its promotional products, ‘ Mega Reel ’, within it. Jumpman first took its case to the First-tier Tribunal (FTT), which sided with HMRC in September 2025. It then took its case to the Upper Tribunal, which in a surprising case has decided to reverse two of the FTT’s decisions.",
+        "dateline": "2026-10-05 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A landmark UK legal decision has reduced an online casino company’s tax bill from £13.2m to nothing, at least for now, all amidst yet another fiery debate around gambling taxation in the country ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jumpman Gaming , a Guernsey company which mainly provides slots, secured a favourable ruling from the Upper Tribunal last week in its case against a Remote Gaming Duty (RGD) online gaming tax bill it was issued by HM Revenue and Customs (HMRC)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Jumpman Gaming’s £13m tax bill wiped clean in milestone legal decision",
+            "item": "https://cryptocasinomedia.com/press-releases/jumpman-gamings-13m-tax-bill-wiped-clean-in-milestone-legal-decision-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-47233411",
+    "slug": "jumpman-gamings-13m-tax-bill-wiped-clean-in-milestone-legal-decision-2026",
+    "title": "Jumpman Gaming’s £13m tax bill wiped clean in milestone legal decision",
+    "publishedAt": "2026-10-05T13:49:31Z",
+    "modifiedAt": "2026-10-05T13:49:31Z",
+    "dateline": "2026-10-05 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/10/05/jumpman-gamings-tax-bill/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/10/UK-government-and-paper-bank-notes-e1791208088877.jpg?v=3",
+    "excerpt": "A landmark UK legal decision has reduced an online casino company’s tax bill from £13.2m to nothing, at least for now, all amidst yet another fiery debate around gambling taxation in the country. Jumpman Gaming, a Guernsey company which mainly provides slots, ",
+    "lede": "A landmark UK legal decision has reduced an online casino company’s tax bill from £13.2m to nothing, at least for now, all amidst yet another fiery debate around gambling taxation in the country .",
+    "body": [
+      "A landmark UK legal decision has reduced an online casino company’s tax bill from £13.2m to nothing, at least for now, all amidst yet another fiery debate around gambling taxation in the country .",
+      "Jumpman Gaming , a Guernsey company which mainly provides slots, secured a favourable ruling from the Upper Tribunal last week in its case against a Remote Gaming Duty (RGD) online gaming tax bill it was issued by HM Revenue and Customs (HMRC).",
+      "The case concerned promotional free spins, and specifically the money won from these spins. For many, the logic would seem obvious – how can a promotional free spin which an operator gives a customer for free be taxed?",
+      "The issue relates to re-wagering. As money won by customers via free spins was often subsequently re-gambled on the online casino, HMRC saw this as revenue that could be taxed. Jumpman saw things differently.",
+      "HMRC had issued Jumpman the £13.2m RGD bill covering July 2018-December 2022. After assessing the bill, Jumpman took umbrage with the inclusion of one of its promotional products, ‘ Mega Reel ’, within it.",
+      "Jumpman first took its case to the First-tier Tribunal (FTT), which sided with HMRC in September 2025. It then took its case to the Upper Tribunal, which in a surprising case has decided to reverse two of the FTT’s decisions."
+    ]
+  }
+}

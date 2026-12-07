@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gr8tech-launches-new-mts-product-for-sportsbook-operators-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-launches-new-mts-product-for-sportsbook-operators-2026/data.json",
+  "title": "GR8_TECH launches new MTS product for sportsbook operators — CryptoCasinoMedia",
+  "description": "GR8_TECH is continuing to expand its product range, this time launching Managed Trading Services (MTS) for sportsbook operators. The launch, the B2B tech firm said, is set to improve trading performance, reduce operational costs and strengthen risk management.",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/02/Dinos-Doxiadis-Head-of-Sportsbook-Business-at-GR8-Tech-1.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gr8tech-launches-new-mts-product-for-sportsbook-operators-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GR8_TECH launches new MTS product for sportsbook operators",
+        "description": "GR8_TECH is continuing to expand its product range, this time launching Managed Trading Services (MTS) for sportsbook operators. The launch, the B2B tech firm said, is set to improve trading performance, reduce operational costs and strengthen risk management.",
+        "datePublished": "2026-08-13T10:50:13Z",
+        "dateModified": "2026-08-13T10:50:13Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gr8tech-launches-new-mts-product-for-sportsbook-operators-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/02/Dinos-Doxiadis-Head-of-Sportsbook-Business-at-GR8-Tech-1.jpg?v=3",
+          "caption": "GR8_TECH launches new MTS product for sportsbook operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "GR8_TECH is continuing to expand its product range, this time launching Managed Trading Services (MTS) for sportsbook operators. The launch, the B2B tech firm said, is set to improve trading performance, reduce operational costs and strengthen risk management. Its key aim is to combine reliable and high-quality data sources with proprietary models, in-house trading and automated risk controls. “Managed Trading Services was created for operators who already have a sportsbook but want to trade smarter, spend less, and gain more control over performance,” said Dinos Doxiadis , Head of Sportsbook at GR8_TECH. “We help clients strengthen one of the most complex parts of sportsbook operations – odds, trading, bet acceptance, and risk management – without replacing their existing frontend, platform, or brand experience.” The launch of MTS follows last month’s upgrade for GR8_TECH’s affiliate management platform .",
+        "dateline": "2026-08-13 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GR8_TECH is continuing to expand its product range, this time launching Managed Trading Services (MTS) for sportsbook operators."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The launch, the B2B tech firm said, is set to improve trading performance, reduce operational costs and strengthen risk management."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GR8_TECH launches new MTS product for sportsbook operators",
+            "item": "https://cryptocasinomedia.com/press-releases/gr8tech-launches-new-mts-product-for-sportsbook-operators-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-16865362",
+    "slug": "gr8tech-launches-new-mts-product-for-sportsbook-operators-2026",
+    "title": "GR8_TECH launches new MTS product for sportsbook operators",
+    "publishedAt": "2026-08-13T10:50:13Z",
+    "modifiedAt": "2026-08-13T10:50:13Z",
+    "dateline": "2026-08-13 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/latestnews/2026/08/13/gr8-tech-mts-launch/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/02/Dinos-Doxiadis-Head-of-Sportsbook-Business-at-GR8-Tech-1.jpg?v=3",
+    "excerpt": "GR8_TECH is continuing to expand its product range, this time launching Managed Trading Services (MTS) for sportsbook operators. The launch, the B2B tech firm said, is set to improve trading performance, reduce operational costs and strengthen risk management.",
+    "lede": "GR8_TECH is continuing to expand its product range, this time launching Managed Trading Services (MTS) for sportsbook operators.",
+    "body": [
+      "GR8_TECH is continuing to expand its product range, this time launching Managed Trading Services (MTS) for sportsbook operators.",
+      "The launch, the B2B tech firm said, is set to improve trading performance, reduce operational costs and strengthen risk management.",
+      "Its key aim is to combine reliable and high-quality data sources with proprietary models, in-house trading and automated risk controls.",
+      "“Managed Trading Services was created for operators who already have a sportsbook but want to trade smarter, spend less, and gain more control over performance,” said Dinos Doxiadis , Head of Sportsbook at GR8_TECH.",
+      "“We help clients strengthen one of the most complex parts of sportsbook operations – odds, trading, bet acceptance, and risk management – without replacing their existing frontend, platform, or brand experience.”",
+      "The launch of MTS follows last month’s upgrade for GR8_TECH’s affiliate management platform ."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/data.json",
+  "title": "Crypto.com’s OG Sues Washington After Kalshi Injunction — CryptoCasinoMedia",
+  "description": "The prediction market operators filed a preemptive federal lawsuit days after Washington secured a preliminary injunction against Kalshi. Crypto.com’s prediction market platform, OG, has sued the State of Washington in federal court. The operator seeks to bloc",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/seattle-washington-skyline-og-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Crypto.com’s OG Sues Washington After Kalshi Injunction",
+        "description": "The prediction market operators filed a preemptive federal lawsuit days after Washington secured a preliminary injunction against Kalshi. Crypto.com’s prediction market platform, OG, has sued the State of Washington in federal court. The operator seeks to bloc",
+        "datePublished": "2026-07-23T12:48:32Z",
+        "dateModified": "2026-07-23T12:48:32Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/seattle-washington-skyline-og-.jpg?v=3",
+          "caption": "Crypto.com’s OG Sues Washington After Kalshi Injunction",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Crypto Infrastructure, Settlement",
+        "articleBody": "The prediction market operators filed a preemptive federal lawsuit days after Washington secured a preliminary injunction against Kalshi. Crypto.com’s prediction market platform, OG, has sued the State of Washington in federal court. The operator seeks to block the state from taking an enforcement action after a Washington judge granted officials a preliminary injunction against Kalshi. OG argues that the court victory and repeated public statements demonstrate an imminent threat that regulators will pursue similar claims against its federally regulated exchange. The complaint was filed on July 22, two days after the Kalshi ruling. The state court found Washington was likely to succeed on its claims that Kalshi’s event contracts violate state gambling laws. The judge also rejected the operator’s federal preemption arguments. The complaint also cites Washington’s December 2025 guidance declaring prediction markets “unauthorized,” public statements describing the platform as illegal gambling and the state’s participation in multi-state briefs supporting state authority to regulate prediction markets. Together, OG says those actions create a “concrete and imminent threat” that Washington will bring a similar enforcement action against the company.",
+        "dateline": "2026-07-23 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Kalshi",
+            "sameAs": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The prediction market operators filed a preemptive federal lawsuit days after Washington secured a preliminary injunction against Kalshi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Crypto.com’s prediction market platform, OG, has sued the State of Washington in federal court. The operator seeks to block the state from taking an enforcement action after a Washington judge granted officials a preliminary injunction against Kalshi."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Crypto.com’s OG Sues Washington After Kalshi Injunction",
+            "item": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-82505734",
+    "slug": "cryptocoms-og-sues-washington-after-kalshi-injunction-2026",
+    "title": "Crypto.com’s OG Sues Washington After Kalshi Injunction",
+    "publishedAt": "2026-07-23T12:48:32Z",
+    "modifiedAt": "2026-07-23T12:48:32Z",
+    "dateline": "2026-07-23 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/178320/crypto-com-og-sues-washington-kalshi-injunction",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Crypto Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/seattle-washington-skyline-og-.jpg?v=3",
+    "excerpt": "The prediction market operators filed a preemptive federal lawsuit days after Washington secured a preliminary injunction against Kalshi. Crypto.com’s prediction market platform, OG, has sued the State of Washington in federal court. The operator seeks to bloc",
+    "lede": "The prediction market operators filed a preemptive federal lawsuit days after Washington secured a preliminary injunction against Kalshi.",
+    "body": [
+      "The prediction market operators filed a preemptive federal lawsuit days after Washington secured a preliminary injunction against Kalshi.",
+      "Crypto.com’s prediction market platform, OG, has sued the State of Washington in federal court. The operator seeks to block the state from taking an enforcement action after a Washington judge granted officials a preliminary injunction against Kalshi.",
+      "OG argues that the court victory and repeated public statements demonstrate an imminent threat that regulators will pursue similar claims against its federally regulated exchange.",
+      "The complaint was filed on July 22, two days after the Kalshi ruling. The state court found Washington was likely to succeed on its claims that Kalshi’s event contracts violate state gambling laws. The judge also rejected the operator’s federal preemption arguments.",
+      "The complaint also cites Washington’s December 2025 guidance declaring prediction markets “unauthorized,” public statements describing the platform as illegal gambling and the state’s participation in multi-state briefs supporting state authority to regulate prediction markets.",
+      "Together, OG says those actions create a “concrete and imminent threat” that Washington will bring a similar enforcement action against the company."
+    ]
+  }
+}

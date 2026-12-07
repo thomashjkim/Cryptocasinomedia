@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-followed-by-surge-in-illegal-domains-offshore-search-demand-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-followed-by-surge-in-illegal-domains-offshore-search-demand-2026/data.json",
+  "title": "Brazil Betting Ban Followed by Surge in Illegal Domains, Offshore Search Demand — CryptoCasinoMedia",
+  "description": "Separate data from Bet Legal and Blask show unauthorized sites proliferating and offshore search interest rising during the first week of Brazil’s betting prohibition. Since Brazil introduced its online betting ban on Sept. 25, there has been a sharp increase ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/brazil-betting-ban-illegal-domains-offshore-.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-followed-by-surge-in-illegal-domains-offshore-search-demand-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazil Betting Ban Followed by Surge in Illegal Domains, Offshore Search Demand",
+        "description": "Separate data from Bet Legal and Blask show unauthorized sites proliferating and offshore search interest rising during the first week of Brazil’s betting prohibition. Since Brazil introduced its online betting ban on Sept. 25, there has been a sharp increase ",
+        "datePublished": "2026-10-02T17:48:21Z",
+        "dateModified": "2026-10-02T17:48:21Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-followed-by-surge-in-illegal-domains-offshore-search-demand-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/brazil-betting-ban-illegal-domains-offshore-.jpg?v=3",
+          "caption": "Brazil Betting Ban Followed by Surge in Illegal Domains, Offshore Search Demand",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Separate data from Bet Legal and Blask show unauthorized sites proliferating and offshore search interest rising during the first week of Brazil’s betting prohibition. Since Brazil introduced its online betting ban on Sept. 25, there has been a sharp increase in detected unauthorized domains and growing consumer search demand for offshore operators. Some of the clearest signals come from Bet Legal, which tracks betting domains operating in Brazil, and iGaming analytics company Blask, which measures search-based consumer demand. Other monitoring systems and government enforcement data are pointing in the same direction, although none of the figures measure how much actual wagering has shifted offshore. On Sept. 25, Brazilian President Luiz Inácio Lula da Silva signed a provisional measure to ban all sports betting and online casinos, which took effect immediately. Customers have until Oct. 5 to withdraw balances before licensed betting sites and apps go offline on Oct. 6. Congress must ultimately approve the measure to become permanent. Bet Legal data shows a sharp increase in unauthorized betting domains detected immediately after Brazil’s betting ban, followed by a leveling off at around 1,000 domains. The monitoring platform, run by Iron Security, recorded 381 detected unauthorized domains as of the end of Sept. 25, the day the prohibition took effect. That figure rose to 726 the following day, to 799 on Sept. 27, and to 1,004 by Sept. 28. It peaked at 1,071 on Sept. 29 before easing slightly, remaining at roughly 1,000 through Oct. 2.",
+        "dateline": "2026-10-02 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What structural shifts are occurring in international offshore gaming jurisdictions and master licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Separate data from Bet Legal and Blask show unauthorized sites proliferating and offshore search interest rising during the first week of Brazil’s betting prohibition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since Brazil introduced its online betting ban on Sept. 25, there has been a sharp increase in detected unauthorized domains and growing consumer search demand for offshore operators."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazil Betting Ban Followed by Surge in Illegal Domains, Offshore Search Demand",
+            "item": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-followed-by-surge-in-illegal-domains-offshore-search-demand-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-66482105",
+    "slug": "brazil-betting-ban-followed-by-surge-in-illegal-domains-offshore-search-demand-2026",
+    "title": "Brazil Betting Ban Followed by Surge in Illegal Domains, Offshore Search Demand",
+    "publishedAt": "2026-10-02T17:48:21Z",
+    "modifiedAt": "2026-10-02T17:48:21Z",
+    "dateline": "2026-10-02 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/196516/brazil-betting-ban-illegal-domains-offshore-search-demand",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/brazil-betting-ban-illegal-domains-offshore-.jpg?v=3",
+    "excerpt": "Separate data from Bet Legal and Blask show unauthorized sites proliferating and offshore search interest rising during the first week of Brazil’s betting prohibition. Since Brazil introduced its online betting ban on Sept. 25, there has been a sharp increase ",
+    "lede": "Separate data from Bet Legal and Blask show unauthorized sites proliferating and offshore search interest rising during the first week of Brazil’s betting prohibition.",
+    "body": [
+      "Separate data from Bet Legal and Blask show unauthorized sites proliferating and offshore search interest rising during the first week of Brazil’s betting prohibition.",
+      "Since Brazil introduced its online betting ban on Sept. 25, there has been a sharp increase in detected unauthorized domains and growing consumer search demand for offshore operators.",
+      "Some of the clearest signals come from Bet Legal, which tracks betting domains operating in Brazil, and iGaming analytics company Blask, which measures search-based consumer demand. Other monitoring systems and government enforcement data are pointing in the same direction, although none of the figures measure how much actual wagering has shifted offshore.",
+      "On Sept. 25, Brazilian President Luiz Inácio Lula da Silva signed a provisional measure to ban all sports betting and online casinos, which took effect immediately. Customers have until Oct. 5 to withdraw balances before licensed betting sites and apps go offline on Oct. 6. Congress must ultimately approve the measure to become permanent.",
+      "Bet Legal data shows a sharp increase in unauthorized betting domains detected immediately after Brazil’s betting ban, followed by a leveling off at around 1,000 domains.",
+      "The monitoring platform, run by Iron Security, recorded 381 detected unauthorized domains as of the end of Sept. 25, the day the prohibition took effect. That figure rose to 726 the following day, to 799 on Sept. 27, and to 1,004 by Sept. 28. It peaked at 1,071 on Sept. 29 before easing slightly, remaining at roughly 1,000 through Oct. 2."
+    ]
+  }
+}

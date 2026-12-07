@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/olli-sarekoski-veikkaus-ceo-fair-competition-is-only-way-forward-for-finland-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/olli-sarekoski-veikkaus-ceo-fair-competition-is-only-way-forward-for-finland-2026/data.json",
+  "title": "Olli Sarekoski, Veikkaus CEO: fair competition is only way forward for Finland — CryptoCasinoMedia",
+  "description": "Having a monopoly is all well and good, but if your target audience is going elsewhere, is it serving its purpose? This is a question that Veikkaus, Finland’s gambling monopoly, is all too familiar with. Olli Sarekoski, Veikkaus’ President and Chief Executive ",
+  "type": "article",
+  "image": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Veikkaus-offices.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/olli-sarekoski-veikkaus-ceo-fair-competition-is-only-way-forward-for-finland-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Olli Sarekoski, Veikkaus CEO: fair competition is only way forward for Finland",
+        "description": "Having a monopoly is all well and good, but if your target audience is going elsewhere, is it serving its purpose? This is a question that Veikkaus, Finland’s gambling monopoly, is all too familiar with. Olli Sarekoski, Veikkaus’ President and Chief Executive ",
+        "datePublished": "2026-09-09T08:12:30Z",
+        "dateModified": "2026-09-09T08:12:30Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/olli-sarekoski-veikkaus-ceo-fair-competition-is-only-way-forward-for-finland-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Veikkaus-offices.jpg?v=3",
+          "caption": "Olli Sarekoski, Veikkaus CEO: fair competition is only way forward for Finland",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "Having a monopoly is all well and good, but if your target audience is going elsewhere, is it serving its purpose? This is a question that Veikkaus , Finland’s gambling monopoly, is all too familiar with. Olli Sarekoski , Veikkaus’ President and Chief Executive Officer, walks SBC News through exactly why the Finnish state-owned lottery, betting and gaming company is backing government plans to end the monopoly it has held for decades . “The key point is the channeling rate,” he says. “A lot of gaming is outside the official channels. What is the point of the monopoly if this is the case? “There are apparently 1,500 gaming companies targeting Finland, so we don’t have a monopoly. In 2024, half of the total gaming volume was going outside the official market.” From July 2027, Finland will bring an end to the monopoly it has held over gambling activities for decades. Veikkaus maintained this monopoly in 2012, when it was formed by the merger of Veikkaus, Fintoto , and the Slot Machines Association (RAY). Both Veikkaus and the government shared the same concern – that the monopoly system was struggling to compete with the thousands of offshore, unlicensed platforms readily available to Finnish consumers.",
+        "dateline": "2026-09-09 / SBC News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SBC News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Having a monopoly is all well and good, but if your target audience is going elsewhere, is it serving its purpose? This is a question that Veikkaus , Finland’s gambling monopoly, is all too familiar with."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Olli Sarekoski , Veikkaus’ President and Chief Executive Officer, walks SBC News through exactly why the Finnish state-owned lottery, betting and gaming company is backing government plans to end the monopoly it has held for decades ."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Olli Sarekoski, Veikkaus CEO: fair competition is only way forward for Finland",
+            "item": "https://cryptocasinomedia.com/press-releases/olli-sarekoski-veikkaus-ceo-fair-competition-is-only-way-forward-for-finland-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-17005334",
+    "slug": "olli-sarekoski-veikkaus-ceo-fair-competition-is-only-way-forward-for-finland-2026",
+    "title": "Olli Sarekoski, Veikkaus CEO: fair competition is only way forward for Finland",
+    "publishedAt": "2026-09-09T08:12:30Z",
+    "modifiedAt": "2026-09-09T08:12:30Z",
+    "dateline": "2026-09-09 / SBC News",
+    "company": "SBC News",
+    "sourceName": "SBC News",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/09/09/veikkaus-ceo-market-launch/",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/09/Veikkaus-offices.jpg?v=3",
+    "excerpt": "Having a monopoly is all well and good, but if your target audience is going elsewhere, is it serving its purpose? This is a question that Veikkaus, Finland’s gambling monopoly, is all too familiar with. Olli Sarekoski, Veikkaus’ President and Chief Executive ",
+    "lede": "Having a monopoly is all well and good, but if your target audience is going elsewhere, is it serving its purpose? This is a question that Veikkaus , Finland’s gambling monopoly, is all too familiar with.",
+    "body": [
+      "Having a monopoly is all well and good, but if your target audience is going elsewhere, is it serving its purpose? This is a question that Veikkaus , Finland’s gambling monopoly, is all too familiar with.",
+      "Olli Sarekoski , Veikkaus’ President and Chief Executive Officer, walks SBC News through exactly why the Finnish state-owned lottery, betting and gaming company is backing government plans to end the monopoly it has held for decades .",
+      "“The key point is the channeling rate,” he says. “A lot of gaming is outside the official channels. What is the point of the monopoly if this is the case?",
+      "“There are apparently 1,500 gaming companies targeting Finland, so we don’t have a monopoly. In 2024, half of the total gaming volume was going outside the official market.”",
+      "From July 2027, Finland will bring an end to the monopoly it has held over gambling activities for decades. Veikkaus maintained this monopoly in 2012, when it was formed by the merger of Veikkaus, Fintoto , and the Slot Machines Association (RAY).",
+      "Both Veikkaus and the government shared the same concern – that the monopoly system was struggling to compete with the thousands of offshore, unlicensed platforms readily available to Finnish consumers."
+    ]
+  }
+}

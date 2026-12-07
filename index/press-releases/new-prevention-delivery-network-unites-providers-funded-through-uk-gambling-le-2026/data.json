@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-prevention-delivery-network-unites-providers-funded-through-uk-gambling-le-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-prevention-delivery-network-unites-providers-funded-through-uk-gambling-le-2026/data.json",
+  "title": "New Prevention Delivery Network unites providers funded through UK gambling levy — CryptoCasinoMedia",
+  "description": "Ygam’s initiative aims to encourage collaboration, address common challenges and improve the effectiveness of gambling harm prevention programmes.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/09/a3422d19-0b9f-4535-bf8f-807d8c14ca92.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-prevention-delivery-network-unites-providers-funded-through-uk-gambling-le-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New Prevention Delivery Network unites providers funded through UK gambling levy",
+        "description": "Ygam’s initiative aims to encourage collaboration, address common challenges and improve the effectiveness of gambling harm prevention programmes.",
+        "datePublished": "2026-09-29T21:18:29Z",
+        "dateModified": "2026-09-29T21:18:29Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-prevention-delivery-network-unites-providers-funded-through-uk-gambling-le-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/09/a3422d19-0b9f-4535-bf8f-807d8c14ca92.jpg?v=3",
+          "caption": "New Prevention Delivery Network unites providers funded through UK gambling levy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Ygam’s initiative aims to encourage collaboration, address common challenges and improve the effectiveness of gambling harm prevention programmes. UK.- The Young Gamers and Gamblers Education Trust (Ygam) has hailed the first meeting of its Prevention Delivery Network as a step towards strengthening gambling harm prevention efforts under the UK gambling levy system. The inaugural gathering brought together organisations that have received funding through the Gambling Harms Prevention and Resilience Fund , which is administered by the Office for Health Improvement and Disparities (OHID). Funding allocations under the scheme were confirmed in April following the rollout of the new levy framework. Ygam established the Prevention Delivery Network in a bid to create closer links between organisations responsible for delivering prevention programmes funded through the levy. The initiative aims to encourage collaboration, share expertise and develop more effective approaches to reducing gambling-related harm. The network will meet quarterly , providing members with opportunities to discuss shared challenges, exchange best practice and identify areas where joint working could improve outcomes. Emily Tofield , Chief Executive Officer of Ygam, said: “The creation of the Prevention Delivery Network marks an important step towards building a more connected and collaborative approach to gambling harm prevention under the new statutory levy. It was encouraging to see such strong engagement at the inaugural meeting.",
+        "dateline": "2026-09-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ygam’s initiative aims to encourage collaboration, address common challenges and improve the effectiveness of gambling harm prevention programmes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UK.- The Young Gamers and Gamblers Education Trust (Ygam) has hailed the first meeting of its Prevention Delivery Network as a step towards strengthening gambling harm prevention efforts under the UK gambling levy system."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New Prevention Delivery Network unites providers funded through UK gambling levy",
+            "item": "https://cryptocasinomedia.com/press-releases/new-prevention-delivery-network-unites-providers-funded-through-uk-gambling-le-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-61628591",
+    "slug": "new-prevention-delivery-network-unites-providers-funded-through-uk-gambling-le-2026",
+    "title": "New Prevention Delivery Network unites providers funded through UK gambling levy",
+    "publishedAt": "2026-09-29T21:18:29Z",
+    "modifiedAt": "2026-09-29T21:18:29Z",
+    "dateline": "2026-09-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/new-prevention-delivery-network-unites-providers-funded-through-uk-gambling-levy",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/a3422d19-0b9f-4535-bf8f-807d8c14ca92.jpg?v=3",
+    "excerpt": "Ygam’s initiative aims to encourage collaboration, address common challenges and improve the effectiveness of gambling harm prevention programmes.",
+    "lede": "Ygam’s initiative aims to encourage collaboration, address common challenges and improve the effectiveness of gambling harm prevention programmes.",
+    "body": [
+      "Ygam’s initiative aims to encourage collaboration, address common challenges and improve the effectiveness of gambling harm prevention programmes.",
+      "UK.- The Young Gamers and Gamblers Education Trust (Ygam) has hailed the first meeting of its Prevention Delivery Network as a step towards strengthening gambling harm prevention efforts under the UK gambling levy system.",
+      "The inaugural gathering brought together organisations that have received funding through the Gambling Harms Prevention and Resilience Fund , which is administered by the Office for Health Improvement and Disparities (OHID). Funding allocations under the scheme were confirmed in April following the rollout of the new levy framework.",
+      "Ygam established the Prevention Delivery Network in a bid to create closer links between organisations responsible for delivering prevention programmes funded through the levy. The initiative aims to encourage collaboration, share expertise and develop more effective approaches to reducing gambling-related harm.",
+      "The network will meet quarterly , providing members with opportunities to discuss shared challenges, exchange best practice and identify areas where joint working could improve outcomes.",
+      "Emily Tofield , Chief Executive Officer of Ygam, said: “The creation of the Prevention Delivery Network marks an important step towards building a more connected and collaborative approach to gambling harm prevention under the new statutory levy. It was encouraging to see such strong engagement at the inaugural meeting."
+    ]
+  }
+}

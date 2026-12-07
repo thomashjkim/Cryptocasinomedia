@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wildz-group-ceo-reveals-ambitious-finland-plans-after-securing-licence-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wildz-group-ceo-reveals-ambitious-finland-plans-after-securing-licence-2026/data.json",
+  "title": "Wildz Group CEO reveals ambitious Finland plans after securing licence — CryptoCasinoMedia",
+  "description": "Buoyed by its successful Finland licence application, Wildz CEO Sam Brown lays out the group’s plans for the market – which include launching 11 brands.",
+  "type": "article",
+  "image": "https://igamingbusiness.com/wp-content/uploads/2026/10/wildz-group.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wildz-group-ceo-reveals-ambitious-finland-plans-after-securing-licence-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Wildz Group CEO reveals ambitious Finland plans after securing licence",
+        "description": "Buoyed by its successful Finland licence application, Wildz CEO Sam Brown lays out the group’s plans for the market – which include launching 11 brands.",
+        "datePublished": "2026-10-20T15:25:53Z",
+        "dateModified": "2026-10-20T15:25:53Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wildz-group-ceo-reveals-ambitious-finland-plans-after-securing-licence-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://igamingbusiness.com/wp-content/uploads/2026/10/wildz-group.jpg?v=3",
+          "caption": "Wildz Group CEO reveals ambitious Finland plans after securing licence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "As the group celebrates the news of being granted a Finnish gambling license, Wildz CEO Sam Brown is clear-eyed on the work ahead to fulfil grand ambitions. Wildz Group was told last week it had been granted a licence to operate in Finland’s new online gambling market come 2027, the first operator to publicly announce licence approval. Finland is undergoing a major gambling regulatory reform that will see the Nordic country liberalise its monopoly, opening online gaming up to private operators for the first time on 1 July 2027. Around 80 companies have applied for licences so far. Wildz and Hippos ATG have been the first to announce licence approval, with more decisions expected soon as it approaches eight months since the application window opened. Sitting down with iGB, Brown outlines the group’s ambitions in the Finnish market, which the CEO says will form a core part of its strategy to grow its regulated market footprint going forward. Wildz is based in Malta and operates a handful of different brands, most of them casino-focused. It currently operates its flagship Wildz Casino brand in Germany’s regulated market.",
+        "dateline": "2026-10-20 / iGaming Business",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iGaming Business introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As the group celebrates the news of being granted a Finnish gambling license, Wildz CEO Sam Brown is clear-eyed on the work ahead to fulfil grand ambitions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wildz Group was told last week it had been granted a licence to operate in Finland’s new online gambling market come 2027, the first operator to publicly announce licence approval."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wildz Group CEO reveals ambitious Finland plans after securing licence",
+            "item": "https://cryptocasinomedia.com/press-releases/wildz-group-ceo-reveals-ambitious-finland-plans-after-securing-licence-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-64111357",
+    "slug": "wildz-group-ceo-reveals-ambitious-finland-plans-after-securing-licence-2026",
+    "title": "Wildz Group CEO reveals ambitious Finland plans after securing licence",
+    "publishedAt": "2026-10-20T15:25:53Z",
+    "modifiedAt": "2026-10-20T15:25:53Z",
+    "dateline": "2026-10-20 / iGaming Business",
+    "company": "iGaming Business",
+    "sourceName": "iGaming Business",
+    "sourceUrl": "https://igamingbusiness.com/gaming/wildz-group-finland-market-plans/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2026/10/wildz-group.jpg?v=3",
+    "excerpt": "Buoyed by its successful Finland licence application, Wildz CEO Sam Brown lays out the group’s plans for the market – which include launching 11 brands.",
+    "lede": "As the group celebrates the news of being granted a Finnish gambling license, Wildz CEO Sam Brown is clear-eyed on the work ahead to fulfil grand ambitions.",
+    "body": [
+      "As the group celebrates the news of being granted a Finnish gambling license, Wildz CEO Sam Brown is clear-eyed on the work ahead to fulfil grand ambitions.",
+      "Wildz Group was told last week it had been granted a licence to operate in Finland’s new online gambling market come 2027, the first operator to publicly announce licence approval.",
+      "Finland is undergoing a major gambling regulatory reform that will see the Nordic country liberalise its monopoly, opening online gaming up to private operators for the first time on 1 July 2027.",
+      "Around 80 companies have applied for licences so far. Wildz and Hippos ATG have been the first to announce licence approval, with more decisions expected soon as it approaches eight months since the application window opened.",
+      "Sitting down with iGB, Brown outlines the group’s ambitions in the Finnish market, which the CEO says will form a core part of its strategy to grow its regulated market footprint going forward.",
+      "Wildz is based in Malta and operates a handful of different brands, most of them casino-focused. It currently operates its flagship Wildz Casino brand in Germany’s regulated market."
+    ]
+  }
+}

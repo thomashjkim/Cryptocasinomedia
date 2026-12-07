@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ontario-seeks-niagara-casino-investments-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ontario-seeks-niagara-casino-investments-2026/data.json",
+  "title": "Ontario seeks Niagara Casino investments — CryptoCasinoMedia",
+  "description": "Up to three new operators would pay a C$100m entrance fee and a 9.75 per cent gaming tax, ending MGE’s exclusivity in the region.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/dd553526-cf84-454b-a39e-ca27bffae6ca.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ontario-seeks-niagara-casino-investments-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ontario seeks Niagara Casino investments",
+        "description": "Up to three new operators would pay a C$100m entrance fee and a 9.75 per cent gaming tax, ending MGE’s exclusivity in the region.",
+        "datePublished": "2026-10-29T13:40:35Z",
+        "dateModified": "2026-10-29T13:40:35Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ontario-seeks-niagara-casino-investments-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/dd553526-cf84-454b-a39e-ca27bffae6ca.jpg?v=3",
+          "caption": "Ontario seeks Niagara Casino investments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Up to three new operators would pay a C$100m entrance fee and a 9.75 per cent gaming tax, ending MGE’s exclusivity in the region. Canada.- The Ontario government and the Ontario Lottery and Gaming Corporation (OLG) have launched a Call for Investment to attract new casino operators to the Niagara Region. The plan is to open the market to up to three new entrants initially. The initiative forms part of the province’s Destination Niagara Strategy and is expected to attract more than C$3bn in direct gaming investment, alongside over C$600m in additional private-sector investment across the wider tourism plan over 20 years. Each successful operator will be required to invest at least C$1.5bn and pay a C$100m market entrance fee. Ontario will introduce a 9.75 per cent gaming tax rate for Niagara operators. The government estimates that the expansion could generate more than 10,000 construction jobs and additional public revenue. The first phase will invite established gaming companies to register their interest in entering Niagara. Shortlisted applicants will then compete by submitting detailed proposals for new integrated casino developments, accommodating a maximum of three new operators . Further expansion could be considered after a fixed 10-year term, depending on indicators such as tourism growth and operator performance. “Niagara has enormous potential for growth and our Destination Niagara Strategy is unlocking new opportunities to attract investment, create jobs and strengthen the region’s tourism economy,” said Zee Hamid , Minister of Tourism, Culture and Gaming. “New gaming investment will bring exciting attractions and experiences to the region, helping drive tourism, create good-paying jobs and support Niagara’s future as a world-class, year-round destination.”",
+        "dateline": "2026-10-29 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Up to three new operators would pay a C$100m entrance fee and a 9.75 per cent gaming tax, ending MGE’s exclusivity in the region."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canada.- The Ontario government and the Ontario Lottery and Gaming Corporation (OLG) have launched a Call for Investment to attract new casino operators to the Niagara Region. The plan is to open the market to up to three new entrants initially."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ontario seeks Niagara Casino investments",
+            "item": "https://cryptocasinomedia.com/press-releases/ontario-seeks-niagara-casino-investments-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-96982501",
+    "slug": "ontario-seeks-niagara-casino-investments-2026",
+    "title": "Ontario seeks Niagara Casino investments",
+    "publishedAt": "2026-10-29T13:40:35Z",
+    "modifiedAt": "2026-10-29T13:40:35Z",
+    "dateline": "2026-10-29 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/ontario-seeks-niagara-casino-investments",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/dd553526-cf84-454b-a39e-ca27bffae6ca.jpg?v=3",
+    "excerpt": "Up to three new operators would pay a C$100m entrance fee and a 9.75 per cent gaming tax, ending MGE’s exclusivity in the region.",
+    "lede": "Up to three new operators would pay a C$100m entrance fee and a 9.75 per cent gaming tax, ending MGE’s exclusivity in the region.",
+    "body": [
+      "Up to three new operators would pay a C$100m entrance fee and a 9.75 per cent gaming tax, ending MGE’s exclusivity in the region.",
+      "Canada.- The Ontario government and the Ontario Lottery and Gaming Corporation (OLG) have launched a Call for Investment to attract new casino operators to the Niagara Region. The plan is to open the market to up to three new entrants initially.",
+      "The initiative forms part of the province’s Destination Niagara Strategy and is expected to attract more than C$3bn in direct gaming investment, alongside over C$600m in additional private-sector investment across the wider tourism plan over 20 years.",
+      "Each successful operator will be required to invest at least C$1.5bn and pay a C$100m market entrance fee. Ontario will introduce a 9.75 per cent gaming tax rate for Niagara operators. The government estimates that the expansion could generate more than 10,000 construction jobs and additional public revenue.",
+      "The first phase will invite established gaming companies to register their interest in entering Niagara. Shortlisted applicants will then compete by submitting detailed proposals for new integrated casino developments, accommodating a maximum of three new operators . Further expansion could be considered after a fixed 10-year term, depending on indicators such as tourism growth and operator performance.",
+      "“Niagara has enormous potential for growth and our Destination Niagara Strategy is unlocking new opportunities to attract investment, create jobs and strengthen the region’s tourism economy,” said Zee Hamid , Minister of Tourism, Culture and Gaming. “New gaming investment will bring exciting attractions and experiences to the region, helping drive tourism, create good-paying jobs and support Niagara’s future as a world-class, year-round destination.”"
+    ]
+  }
+}

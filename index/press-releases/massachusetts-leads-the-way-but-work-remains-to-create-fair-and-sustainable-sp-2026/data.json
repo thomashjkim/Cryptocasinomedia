@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/massachusetts-leads-the-way-but-work-remains-to-create-fair-and-sustainable-sp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-leads-the-way-but-work-remains-to-create-fair-and-sustainable-sp-2026/data.json",
+  "title": "Massachusetts Leads the Way, But Work Remains to Create Fair and Sustainable Sports Betting Ecosystem — CryptoCasinoMedia",
+  "description": "A new regulation in Massachusetts didn’t exactly go over well with sharp bettors, but the state’s gaming commission is commended for recognizing their plight. Sportsbooks’ initial adherence to a new rule in Massachusetts requiring them to notify customers why ",
+  "type": "article",
+  "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/massachusetts-sports-betting-regulations-1200-shutterstock.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/massachusetts-leads-the-way-but-work-remains-to-create-fair-and-sustainable-sp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Massachusetts Leads the Way, But Work Remains to Create Fair and Sustainable Sports Betting Ecosystem",
+        "description": "A new regulation in Massachusetts didn’t exactly go over well with sharp bettors, but the state’s gaming commission is commended for recognizing their plight. Sportsbooks’ initial adherence to a new rule in Massachusetts requiring them to notify customers why ",
+        "datePublished": "2026-06-11T18:30:14Z",
+        "dateModified": "2026-06-11T18:30:14Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/massachusetts-leads-the-way-but-work-remains-to-create-fair-and-sustainable-sp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/massachusetts-sports-betting-regulations-1200-shutterstock.jpg?v=3",
+          "caption": "Massachusetts Leads the Way, But Work Remains to Create Fair and Sustainable Sports Betting Ecosystem",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Sports Betting, Market Intelligence",
+        "articleBody": "A new regulation in Massachusetts didn’t exactly go over well with sharp bettors, but the state’s gaming commission is commended for recognizing their plight. Sportsbooks’ initial adherence to a new rule in Massachusetts requiring them to notify customers why they’re being limited was pretty much what many around the industry expected. “We don’t want your business,” is a loose but largely fair interpretation of the notices sharp bettors have received from operators since June 1, the effective date of the regulation. While the rule marks a critical step in player advocates’ efforts to create a fairer and more sustainable sports betting environment, more work needs to be done, according to the American Bettors’ Voice board member known as Sigma Squirrel , who consulted with Massachusetts Gaming Commission in crafting the rule. “It’s an important development that state regulatory agencies are seeing that player limits are in fact real and happen at a much higher frequency than the OSBs are telling their regulators and for reasons other than outright cheating,’” Sigma Squirrel told Gambling Insider this week. “… I think what they found in Massachusetts is actually players who show skill at identifying good prices are the ones who get limited.” As examples, FanDuel told customers that taking advantage of “pricing inefficiencies and/or market timing” isn’t okay, and BetMGM let bettors know that playing “low-volume or unusual markets” will get them backed off.",
+        "dateline": "2026-06-11 / Gambling Insider",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gambling Insider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new regulation in Massachusetts didn’t exactly go over well with sharp bettors, but the state’s gaming commission is commended for recognizing their plight."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportsbooks’ initial adherence to a new rule in Massachusetts requiring them to notify customers why they’re being limited was pretty much what many around the industry expected."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Massachusetts Leads the Way, But Work Remains to Create Fair and Sustainable Sports Betting Ecosystem",
+            "item": "https://cryptocasinomedia.com/press-releases/massachusetts-leads-the-way-but-work-remains-to-create-fair-and-sustainable-sp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-67675129",
+    "slug": "massachusetts-leads-the-way-but-work-remains-to-create-fair-and-sustainable-sp-2026",
+    "title": "Massachusetts Leads the Way, But Work Remains to Create Fair and Sustainable Sports Betting Ecosystem",
+    "publishedAt": "2026-06-11T18:30:14Z",
+    "modifiedAt": "2026-06-11T18:30:14Z",
+    "dateline": "2026-06-11 / Gambling Insider",
+    "company": "Gambling Insider",
+    "sourceName": "Gambling Insider",
+    "sourceUrl": "https://www.gamblinginsider.com/news/166582/massachusetts-leads-way-work-remains-to-create-fair-sustainable-sports-betting-ecosystem",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Sports Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/06/massachusetts-sports-betting-regulations-1200-shutterstock.jpg?v=3",
+    "excerpt": "A new regulation in Massachusetts didn’t exactly go over well with sharp bettors, but the state’s gaming commission is commended for recognizing their plight. Sportsbooks’ initial adherence to a new rule in Massachusetts requiring them to notify customers why ",
+    "lede": "A new regulation in Massachusetts didn’t exactly go over well with sharp bettors, but the state’s gaming commission is commended for recognizing their plight.",
+    "body": [
+      "A new regulation in Massachusetts didn’t exactly go over well with sharp bettors, but the state’s gaming commission is commended for recognizing their plight.",
+      "Sportsbooks’ initial adherence to a new rule in Massachusetts requiring them to notify customers why they’re being limited was pretty much what many around the industry expected.",
+      "“We don’t want your business,” is a loose but largely fair interpretation of the notices sharp bettors have received from operators since June 1, the effective date of the regulation.",
+      "While the rule marks a critical step in player advocates’ efforts to create a fairer and more sustainable sports betting environment, more work needs to be done, according to the American Bettors’ Voice board member known as Sigma Squirrel , who consulted with Massachusetts Gaming Commission in crafting the rule.",
+      "“It’s an important development that state regulatory agencies are seeing that player limits are in fact real and happen at a much higher frequency than the OSBs are telling their regulators and for reasons other than outright cheating,’” Sigma Squirrel told Gambling Insider this week. “… I think what they found in Massachusetts is actually players who show skill at identifying good prices are the ones who get limited.”",
+      "As examples, FanDuel told customers that taking advantage of “pricing inefficiencies and/or market timing” isn’t okay, and BetMGM let bettors know that playing “low-volume or unusual markets” will get them backed off."
+    ]
+  }
+}

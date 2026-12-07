@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bgaming-turns-sustainability-pledge-into-measurable-action-at-sbc-lisbon-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgaming-turns-sustainability-pledge-into-measurable-action-at-sbc-lisbon-2026/data.json",
+  "title": "BGaming turns sustainability pledge into measurable action at SBC Lisbon — CryptoCasinoMedia",
+  "description": "Recycled stand materials, eco merchandise, a beach clean-up and a schools partnership show how BGaming is putting its “WE CARE. WE ACT” commitment into practice.",
+  "type": "article",
+  "image": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Sustainability-Project.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bgaming-turns-sustainability-pledge-into-measurable-action-at-sbc-lisbon-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BGaming turns sustainability pledge into measurable action at SBC Lisbon",
+        "description": "Recycled stand materials, eco merchandise, a beach clean-up and a schools partnership show how BGaming is putting its “WE CARE. WE ACT” commitment into practice.",
+        "datePublished": "2026-10-07T08:01:19Z",
+        "dateModified": "2026-10-07T08:01:19Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bgaming-turns-sustainability-pledge-into-measurable-action-at-sbc-lisbon-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Sustainability-Project.jpg?v=3",
+          "caption": "BGaming turns sustainability pledge into measurable action at SBC Lisbon",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Recycled stand materials, eco merchandise, a beach clean-up and a schools partnership show how BGaming is putting its “WE CARE. WE ACT” commitment into practice. Press release.- BGaming has brought its WE CARE. WE ACT sustainability initiative to Portugal, using SBC Summit in Lisbon as a platform to move from commitment to measurable action. Between a recycled stand design, eco-focused merchandise, a beach clean-up and a schools partnership with VIVA Lab, the provider is quantifying its environmental and social impact in concrete terms. As part of the project, BGaming has incorporated recycled materials into its SBC Summit stand and merchandise, supported local non-profit organisation VIVA Lab, and taken part in a team beach clean-up in Lisbon. Together, these activities take the project beyond the exhibition floor, combining more conscious choices with tangible support for the local community and environment. BGaming’s stand at SBC Summit gave the initiative a tangible physical presence, incorporating panels made from recycled materials into its design. The studio also reduced its use of printed materials at the event, providing visitors with a single recyclable card featuring a QR code instead of traditional brochures and product leaflets. By switching to digital materials, BGaming avoided printing approximately 16 kg of paper . The merchandise includes a line made from organic, eco-friendly cotton, as well as custom poker sets made from 100 per cent recycled plastic , with more than 95 per cent of the material coming from post-consumer waste and no glue or toxic additives used. The gifts also included carabiners made using 7 kg of recycled plastic , giving the material a new purpose. As a result, the merchandise serves as a tangible reminder of the environmental and sustainability principles BGaming seeks to promote. After the expo, BGaming took part in a beach clean-up organised by the Lisbon Oceanarium. In just two hours, the BGaming team collected 2 kg of plastic and 1 kg of cigarette butts from the beach, cleaning up waste near Lisbon that might have otherwise been swept into the ocean and damaged the wider ecosystem.",
+        "dateline": "2026-10-07 / Focus Gaming News",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Focus Gaming News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recycled stand materials, eco merchandise, a beach clean-up and a schools partnership show how BGaming is putting its “WE CARE. WE ACT” commitment into practice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press release.- BGaming has brought its WE CARE. WE ACT sustainability initiative to Portugal, using SBC Summit in Lisbon as a platform to move from commitment to measurable action. Between a recycled stand design, eco-focused merchandise, a beach clean-up and a schools partnership with VIVA Lab, the provider is quantifying its environmental and social impact in concrete terms."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BGaming turns sustainability pledge into measurable action at SBC Lisbon",
+            "item": "https://cryptocasinomedia.com/press-releases/bgaming-turns-sustainability-pledge-into-measurable-action-at-sbc-lisbon-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "igw4k-95283222",
+    "slug": "bgaming-turns-sustainability-pledge-into-measurable-action-at-sbc-lisbon-2026",
+    "title": "BGaming turns sustainability pledge into measurable action at SBC Lisbon",
+    "publishedAt": "2026-10-07T08:01:19Z",
+    "modifiedAt": "2026-10-07T08:01:19Z",
+    "dateline": "2026-10-07 / Focus Gaming News",
+    "company": "Focus Gaming News",
+    "sourceName": "Focus Gaming News",
+    "sourceUrl": "https://focusgn.com/bgaming-sustainability-initiative-portugal",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/BGaming-Sustainability-Project.jpg?v=3",
+    "excerpt": "Recycled stand materials, eco merchandise, a beach clean-up and a schools partnership show how BGaming is putting its “WE CARE. WE ACT” commitment into practice.",
+    "lede": "Recycled stand materials, eco merchandise, a beach clean-up and a schools partnership show how BGaming is putting its “WE CARE. WE ACT” commitment into practice.",
+    "body": [
+      "Recycled stand materials, eco merchandise, a beach clean-up and a schools partnership show how BGaming is putting its “WE CARE. WE ACT” commitment into practice.",
+      "Press release.- BGaming has brought its WE CARE. WE ACT sustainability initiative to Portugal, using SBC Summit in Lisbon as a platform to move from commitment to measurable action. Between a recycled stand design, eco-focused merchandise, a beach clean-up and a schools partnership with VIVA Lab, the provider is quantifying its environmental and social impact in concrete terms.",
+      "As part of the project, BGaming has incorporated recycled materials into its SBC Summit stand and merchandise, supported local non-profit organisation VIVA Lab, and taken part in a team beach clean-up in Lisbon. Together, these activities take the project beyond the exhibition floor, combining more conscious choices with tangible support for the local community and environment.",
+      "BGaming’s stand at SBC Summit gave the initiative a tangible physical presence, incorporating panels made from recycled materials into its design. The studio also reduced its use of printed materials at the event, providing visitors with a single recyclable card featuring a QR code instead of traditional brochures and product leaflets. By switching to digital materials, BGaming avoided printing approximately 16 kg of paper .",
+      "The merchandise includes a line made from organic, eco-friendly cotton, as well as custom poker sets made from 100 per cent recycled plastic , with more than 95 per cent of the material coming from post-consumer waste and no glue or toxic additives used. The gifts also included carabiners made using 7 kg of recycled plastic , giving the material a new purpose. As a result, the merchandise serves as a tangible reminder of the environmental and sustainability principles BGaming seeks to promote.",
+      "After the expo, BGaming took part in a beach clean-up organised by the Lisbon Oceanarium. In just two hours, the BGaming team collected 2 kg of plastic and 1 kg of cigarette butts from the beach, cleaning up waste near Lisbon that might have otherwise been swept into the ocean and damaged the wider ecosystem."
+    ]
+  }
+}
